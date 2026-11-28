@@ -384,12 +384,35 @@ struct PolicyDetailView: View {
     let data: PolicyData
     @State private var expanded: Set<String> = []
     @State private var showAllVotes = false
+    @State private var showAssistant = false
 
     var body: some View {
         List {
             Section {
                 Text("Supporters of this policy believe \(policy.description).")
                     .font(.subheadline)
+            }
+
+            Section {
+                Button { showAssistant = true } label: {
+                    HStack(spacing: 12) {
+                        Image(systemName: "sparkles")
+                            .font(.title3.weight(.semibold))
+                            .foregroundStyle(.white)
+                            .frame(width: 36, height: 36)
+                            .background(LinearGradient(colors: [.indigo, .purple], startPoint: .topLeading, endPoint: .bottomTrailing),
+                                        in: .rect(cornerRadius: 9))
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Hear each side").font(.headline).foregroundStyle(.primary)
+                            Text("AI explains what each party stood for and why it voted that way")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                        Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                    }
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
             }
 
             Section {
@@ -468,6 +491,7 @@ struct PolicyDetailView: View {
                 Text("Current federal MPs and senators only. Data from \(data.source).")
             }
         }
+        .sheet(isPresented: $showAssistant) { PolicyAssistantView(policy: policy) }
         .navigationTitle(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
         .navigationBarTitleDisplayMode(.inline)
     }
