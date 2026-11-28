@@ -155,6 +155,22 @@ enum Party: String, Codable, CaseIterable, Identifiable {
         }
     }
 
+    /// Compact name for tight spaces (chips, small labels).
+    var shortName: String {
+        switch self {
+        case .LNP: "LNP"
+        case .IND: "Ind."
+        case .ONP: "One Nation"
+        case .KAP: "KAP"
+        case .UAP: "UAP"
+        case .CA: "Centre All."
+        case .SFF: "SFF"
+        case .JLN: "Lambie"
+        case .CLP: "CLP"
+        default: name
+        }
+    }
+
     var color: Color {
         switch self {
         case .ALP: Color(hex: 0xDE3533)

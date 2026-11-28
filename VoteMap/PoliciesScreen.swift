@@ -36,6 +36,15 @@ struct Policy: Codable, Identifiable {
     /// [person index, agreement 0–100] for current MPs/senators who voted on this policy.
     let votes: [[Double]]
 
+    /// How current members split: mostly for (60%+ agreement), mixed, mostly against (under 40%).
+    var split: (forCount: Int, mixed: Int, against: Int) {
+        var f = 0, m = 0, a = 0
+        for v in votes where v.count == 2 {
+            if v[1] >= 60 { f += 1 } else if v[1] < 40 { a += 1 } else { m += 1 }
+        }
+        return (f, m, a)
+    }
+
     func stance(of party: Party) -> PartyStance? {
         parties.filter { $0.party == party }.max { $0.members < $1.members }
     }
@@ -132,6 +141,9 @@ struct PoliciesScreen: View {
                                     PolicyRow(policy: policy, focusParty: focusParty)
                                 }
                             }
+                        } header: {
+                            Text("Bars show how today's MPs and senators voted: green mostly for, red mostly against, grey mixed.")
+                                .font(.footnote).textCase(nil)
                         } footer: {
                             Text("Federal Parliament voting records from \(data.source), updated \(data.fetched). Current members only.")
                         }
@@ -234,6 +246,37 @@ enum PolicySort: String, CaseIterable, Identifiable {
     }
 }
 
+/// One bar: green = members who mostly voted for, grey = mixed, red = mostly against.
+struct SplitBar: View {
+    let split: (forCount: Int, mixed: Int, against: Int)
+
+    var body: some View {
+        let total = max(split.forCount + split.mixed + split.against, 1)
+        let f = Double(split.forCount) / Double(total), m = Double(split.mixed) / Double(total)
+        let pct = { (n: Int) in Int((100 * Double(n) / Double(total)).rounded()) }
+        VStack(alignment: .leading, spacing: 3) {
+            GeometryReader { geo in
+                HStack(spacing: 0) {
+                    Rectangle().fill(.green).frame(width: geo.size.width * f)
+                    Rectangle().fill(Color.gray.opacity(0.5)).frame(width: geo.size.width * m)
+                    Rectangle().fill(.red)
+                }
+                .clipShape(.capsule)
+            }
+            .frame(height: 8)
+            HStack(spacing: 10) {
+                Text("\(pct(split.forCount))% for").foregroundStyle(.green)
+                if split.mixed > 0 { Text("\(pct(split.mixed))% mixed").foregroundStyle(.secondary) }
+                Text("\(pct(split.against))% against").foregroundStyle(.red)
+            }
+            .font(.caption2.weight(.medium).monospacedDigit())
+        }
+        .padding(.top, 2)
+        .accessibilityElement()
+        .accessibilityLabel("Members of Parliament: \(pct(split.forCount)) percent mostly for, \(pct(split.mixed)) percent mixed, \(pct(split.against)) percent mostly against")
+    }
+}
+
 private struct PolicyRow: View {
     let policy: Policy
     let focusParty: Party?
@@ -260,20 +303,7 @@ private struct PolicyRow: View {
                 if let p = focusParty, let s = policy.stance(of: p) {
                     Text(s.stance).font(.caption).foregroundStyle(agreementColor(s.agreement))
                 } else {
-                    // Mini summary: main parties' positions as coloured dots.
-                    HStack(spacing: 4) {
-                        ForEach(policy.parties.prefix(5)) { s in
-                            HStack(spacing: 2) {
-                                Circle().fill(s.party.color).frame(width: 7, height: 7)
-                                Image(systemName: s.agreement >= 60 ? "hand.thumbsup.fill"
-                                                  : s.agreement < 40 ? "hand.thumbsdown.fill" : "minus")
-                                    .font(.system(size: 9))
-                                    .foregroundStyle(agreementColor(s.agreement))
-                            }
-                        }
-                    }
-                    .accessibilityElement()
-                    .accessibilityLabel(policy.parties.prefix(5).map { "\($0.displayName) \(Int($0.agreement))%" }.joined(separator: ", "))
+                    SplitBar(split: policy.split)
                 }
             }
             Spacer()
