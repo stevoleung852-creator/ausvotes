@@ -1,0 +1,89 @@
+import SwiftUI
+import Charts
+
+/// Tap a chart to show the exact figures for that point (tap the same spot again to hide them),
+/// or press, hold and slide to sweep across it. The readout stays after you lift your finger.
+/// A plain swipe still scrolls the page.
+struct PressAndHoldSelection<X: Plottable>: ViewModifier {
+    @Binding var selection: X?
+    /// Where the current selection was made, so a second tap on the same spot can clear it.
+    @State private var lastX: CGFloat?
+
+    func body(content: Content) -> some View {
+        content.chartOverlay { proxy in
+            GeometryReader { geo in
+                Rectangle().fill(.clear).contentShape(Rectangle())
+                    .onTapGesture(coordinateSpace: .local) { location in
+                        if selection != nil, let last = lastX, abs(location.x - last) < 14 {
+                            selection = nil
+                            lastX = nil
+                        } else {
+                            select(at: location, proxy: proxy, geo: geo)
+                        }
+                    }
+                    .gesture(
+                        LongPressGesture(minimumDuration: 0.25)
+                            .sequenced(before: DragGesture(minimumDistance: 0, coordinateSpace: .local))
+                            .onChanged { value in
+                                guard case .second(true, let drag?) = value else { return }
+                                select(at: drag.location, proxy: proxy, geo: geo)
+                            }
+                    )
+            }
+        }
+        .sensoryFeedback(.selection, trigger: selection.map { "\($0)" })
+    }
+
+    private func select(at location: CGPoint, proxy: ChartProxy, geo: GeometryProxy) {
+        guard let anchor = proxy.plotFrame else { return }
+        let frame = geo[anchor]
+        let x = min(max(location.x - frame.origin.x, 0), frame.width - 1)
+        if let v: X = proxy.value(atX: x) {
+            selection = v
+            lastX = location.x
+        }
+    }
+}
+
+extension View {
+    func pressAndHoldSelection<X: Plottable>(_ selection: Binding<X?>) -> some View {
+        modifier(PressAndHoldSelection(selection: selection))
+    }
+}
+
+/// Small card shown above a selected point.
+struct ChartReadout<Content: View>: View {
+    @ViewBuilder let content: Content
+    var body: some View {
+        VStack(alignment: .leading, spacing: 2) { content }
+            .font(.caption)
+            .padding(.horizontal, 8).padding(.vertical, 6)
+            .background(Color(.secondarySystemBackground).opacity(0.97), in: .rect(cornerRadius: 8))
+            .shadow(color: .black.opacity(0.25), radius: 4, y: 2)
+            .overlay(RoundedRectangle(cornerRadius: 8).stroke(.separator, lineWidth: 0.5))
+            .fixedSize()
+    }
+}
+
+/// One line in a readout: coloured dot, label, value.
+struct ReadoutRow: View {
+    let color: Color
+    let label: String
+    let value: String
+    var body: some View {
+        HStack(spacing: 5) {
+            Circle().fill(color).frame(width: 7, height: 7)
+            Text(label).foregroundStyle(.secondary)
+            Spacer(minLength: 8)
+            Text(value).monospacedDigit().fontWeight(.semibold)
+        }
+    }
+}
+
+/// Hint line under charts that support press-and-hold.
+struct PressHint: View {
+    var body: some View {
+        Label("Tap the chart for exact numbers, or press and slide", systemImage: "hand.point.up.left")
+            .font(.caption2).foregroundStyle(.secondary)
+    }
+}

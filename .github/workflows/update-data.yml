@@ -1,8 +1,10 @@
 # Rebuilds the VoteMap data site and publishes it to GitHub Pages.
-#  - every 10 minutes: re-download the live Victorian count from the VEC (one fetch serves every app user)
+#  - every 10 minutes: re-check the RBA cash rate (one page) and, while a count is live, the Victorian count
+#    from the VEC (one fetch serves every app user)
 #  - daily (03:00 Melbourne time): also refresh voting records, Hansard, news and RBA/ABS/ASIC figures, and commit them
 # Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia), GUARDIAN_KEY (Guardian Open Platform).
-# When the live count is finished, delete the */10 schedule line to stop polling the VEC.
+# When the live count is finished, stop polling the VEC (the RBA check keeps running):
+#   gh variable set LIVE_COUNT --body off
 name: Update data
 
 on:
@@ -28,7 +30,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45   # the daily full refresh takes ~25 min (rate-limited downloads)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,6 +43,9 @@ jobs:
           if [ "${{ github.event.schedule }}" = "0 16 * * *" ] || [ "${{ inputs.policies }}" = "true" ]; then
             echo "policies=--fetch-policies --fetch-econ" >> "$GITHUB_OUTPUT"
           fi
+          if [ "${{ vars.LIVE_COUNT }}" != "off" ]; then
+            echo "live=--fetch-live" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Install spreadsheet reader
         run: python3 -m pip install --quiet openpyxl
@@ -50,7 +55,7 @@ jobs:
           TVFY_KEY: ${{ secrets.TVFY_KEY }}
           OA_KEY: ${{ secrets.OA_KEY }}
           GUARDIAN_KEY: ${{ secrets.GUARDIAN_KEY }}
-        run: python3 -I tools/publish.py --fetch-live ${{ steps.what.outputs.policies }}
+        run: python3 -I tools/publish.py --fetch-rba ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }}
 
       - name: Commit refreshed voting records
         if: steps.what.outputs.policies != ''

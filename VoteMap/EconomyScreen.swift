@@ -76,6 +76,7 @@ struct EconomyScreen: View {
                             case .insolvencies: YearBars(years: data.insolvencies.years, terms: data.terms, unit: "companies")
                             }
                             PartyKey()
+                            PressHint()
                         } header: {
                             Text(title).textCase(nil).font(.headline).foregroundStyle(.primary)
                         } footer: {
@@ -166,6 +167,14 @@ private struct PartyKey: View {
 
 private struct CashRateChart: View {
     let data: EconomyData
+    @State private var selected: Date?
+
+    /// Rate in force on a date, when it started, and who was PM.
+    private func info(at d: Date) -> (rate: Double, since: String, term: EconomyData.Term?) {
+        let p = data.cashRate.points.last { isoDate($0.date) <= d } ?? data.cashRate.points[0]
+        let t = data.terms.last { isoDate($0.start) <= d }
+        return (p.rate, p.date, t)
+    }
 
     var body: some View {
         let end = Date.now
@@ -182,14 +191,34 @@ private struct CashRateChart: View {
                     .foregroundStyle(.primary)
                     .lineStyle(StrokeStyle(lineWidth: 2))
             }
+            if let d = selected {
+                let i = info(at: d)
+                RuleMark(x: .value("Selected", d))
+                    .foregroundStyle(.secondary)
+                    .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                    .annotation(position: .topTrailing, spacing: 6,
+                                overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                        ChartReadout {
+                            Text(d.formatted(.dateTime.month(.abbreviated).year())).fontWeight(.semibold)
+                            Text("\(String(format: "%.2f", i.rate))% cash rate").monospacedDigit()
+                            Text("since \(monthYear(i.since))").foregroundStyle(.secondary)
+                            if let t = i.term {
+                                ReadoutRow(color: t.party.color, label: "PM", value: t.pm)
+                            }
+                        }
+                    }
+                PointMark(x: .value("Selected", d), y: .value("Rate", i.rate))
+                    .symbolSize(40).foregroundStyle(.primary)
+            }
         }
+        .pressAndHoldSelection($selected)
         .chartYAxis { AxisMarks(values: .stride(by: 2)) { v in
             AxisGridLine(); AxisValueLabel { if let d = v.as(Double.self) { Text("\(Int(d))%") } }
         } }
         .chartXAxis { AxisMarks(values: .stride(by: .year, count: 4)) { _ in
             AxisGridLine(); AxisValueLabel(format: .dateTime.year())
         } }
-        .frame(height: 220)
+        .frame(height: 240)
         .padding(.top, 4)
         .accessibilityLabel("Cash rate from \(data.cashRate.points.first?.rate ?? 0)% in 2006 to \(data.cashRate.latest.rate)% now")
     }
@@ -199,6 +228,7 @@ private struct YearBars: View {
     let years: [EconomyData.YearValue]
     let terms: [EconomyData.Term]
     let unit: String
+    @State private var selected: String?
 
     /// Fit the bars with a little headroom for the labels (and include negatives only if any).
     private var yDomain: ClosedRange<Int> {
@@ -207,15 +237,35 @@ private struct YearBars: View {
     }
 
     var body: some View {
-        Chart(years) { y in
-            BarMark(x: .value("Year", y.fy), y: .value(unit, y.value))
-                .foregroundStyle(y.party.color.opacity(y.partialMonths == nil ? 1 : 0.35))
-                .annotation(position: y.value >= 0 ? .top : .bottom, spacing: 2) {
-                    if y == years.max(by: { $0.value < $1.value }) || y == years.min(by: { $0.value < $1.value }) {
-                        Text(compact(y.value)).font(.system(size: 9, weight: .semibold)).foregroundStyle(.secondary)
+        Chart {
+            ForEach(years) { y in
+                BarMark(x: .value("Year", y.fy), y: .value(unit, y.value))
+                    .foregroundStyle(y.party.color.opacity(y.partialMonths == nil ? 1 : 0.35))
+                    .opacity(selected == nil || selected == y.fy ? 1 : 0.4)
+                    .annotation(position: y.value >= 0 ? .top : .bottom, spacing: 2) {
+                        if selected == nil,
+                           y == years.max(by: { $0.value < $1.value }) || y == years.min(by: { $0.value < $1.value }) {
+                            Text(compact(y.value)).font(.system(size: 9, weight: .semibold)).foregroundStyle(.secondary)
+                        }
                     }
-                }
+            }
+            if let fy = selected, let y = years.first(where: { $0.fy == fy }) {
+                RuleMark(x: .value("Year", fy))
+                    .foregroundStyle(.clear)
+                    .annotation(position: .topTrailing, spacing: 6,
+                                overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                        ChartReadout {
+                            Text("20\(y.fy.prefix(2))–\(y.fy.suffix(2))").fontWeight(.semibold)
+                            Text("\(y.value.formatted()) \(unit)").monospacedDigit()
+                            if let m = y.partialMonths {
+                                Text("first \(m) months only").foregroundStyle(.secondary)
+                            }
+                            ReadoutRow(color: y.party.color, label: "PM", value: y.pm)
+                        }
+                    }
+            }
         }
+        .pressAndHoldSelection($selected)
         .chartXAxis { AxisMarks { v in
             if let s = v.as(String.self), let i = years.firstIndex(where: { $0.fy == s }), i % 4 == 0 {
                 AxisValueLabel { Text(s) }
@@ -225,7 +275,7 @@ private struct YearBars: View {
             AxisGridLine(); AxisValueLabel { if let d = v.as(Int.self) { Text(compact(d)) } }
         } }
         .chartYScale(domain: yDomain)
-        .frame(height: 220)
+        .frame(height: 240)
         .padding(.top, 4)
     }
 }
@@ -265,7 +315,7 @@ private func period(_ t: EconomyData.Term) -> String {
 private struct RateMovesByPM: View {
     let data: EconomyData
     var body: some View {
-        ForEach(data.terms) { t in
+        ForEach(data.terms.reversed()) { t in
             let moves = data.cashRate.moves.filter {
                 $0.date >= t.start && (t.end == nil || $0.date < t.end!)
             }
@@ -291,7 +341,11 @@ private struct AveragesByPM: View {
     var body: some View {
         // Merge Rudd's two terms; full years only.
         let full = years.filter { $0.partialMonths == nil }
-        let order = terms.reduce(into: [String]()) { if !$0.contains($1.pm) { $0.append($1.pm) } }
+        let terms = Array(terms)
+        // Newest first, by the latest financial year counted for each PM (Rudd's years are 2007–10).
+        let order = Dictionary(grouping: full, by: \.pm)
+            .map { ($0.key, $0.value.map(\.start).max() ?? 0) }
+            .sorted { $0.1 > $1.1 }.map(\.0)
         ForEach(order, id: \.self) { pm in
             let ys = full.filter { $0.pm == pm }
             if let t = terms.first(where: { $0.pm == pm }), !ys.isEmpty {

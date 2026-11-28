@@ -6,8 +6,11 @@
   - ASIC Series 1 insolvencies: companies entering external administration for the first time
 
     tools/.venv/bin/python -I tools/build_econ.py [--fetch]
+    python3 -I tools/build_econ.py --rba-only
 
 --fetch downloads the latest files first (finds current ABS/ASIC links on their pages).
+--rba-only re-checks just the RBA cash rate page and updates that part of the existing economy.json
+  (one small request; no spreadsheets or openpyxl needed). Used by the 10-minute data job.
 Needs openpyxl (tools/.venv: python3 -m venv tools/.venv && tools/.venv/bin/pip install openpyxl).
 """
 import html
@@ -18,7 +21,6 @@ import urllib.request
 from datetime import date, datetime
 from pathlib import Path
 
-import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data-raw" / "econ"
@@ -111,6 +113,7 @@ def cash_rate():
 
 
 def migration():
+    import openpyxl
     ws = openpyxl.load_workbook(RAW / "abs_310101.xlsx", read_only=True, data_only=True)["Data1"]
     rows = list(ws.iter_rows(values_only=True))
     col = next(i for i, h in enumerate(rows[0]) if h and str(h).startswith("Net Overseas Migration"))
@@ -136,6 +139,7 @@ def migration():
 
 
 def insolvencies():
+    import openpyxl
     out = {}
     ws = openpyxl.load_workbook(RAW / "asic_series1_hist.xlsx", read_only=True, data_only=True)["1.1"]
     for r in ws.iter_rows(values_only=True):
@@ -172,7 +176,25 @@ def insolvencies():
     return {"years": years}
 
 
+def rba_only():
+    RAW.mkdir(parents=True, exist_ok=True)
+    (RAW / "rba_cashrate.html").write_bytes(get("https://www.rba.gov.au/statistics/cash-rate/"))
+    doc = json.loads(OUT.read_text())
+    before = doc["cashRate"]["latest"]
+    doc["cashRate"] = cash_rate()
+    if not doc["cashRate"]["points"]:
+        sys.exit("RBA page parsed to nothing; leaving economy.json unchanged.")
+    if doc["cashRate"]["latest"] != before:
+        OUT.write_text(json.dumps(doc, separators=(",", ":")))
+        print(f"cash rate changed: {before} -> {doc['cashRate']['latest']}")
+    else:
+        print(f"cash rate unchanged: {before}")
+
+
 def main():
+    if "--rba-only" in sys.argv:
+        rba_only()
+        return
     if "--fetch" in sys.argv:
         fetch()
     doc = {

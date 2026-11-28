@@ -18,6 +18,7 @@
 		C4EFEB6D11863260240C9D41 /* HistoryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C650EDD42FE95910024FE1E /* HistoryScreen.swift */; };
 		C78DB8857E101A321CA304CD /* SeatDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97B52C1750246960B12AB129 /* SeatDetailView.swift */; };
 		D6D6EF8AA68F6564232140FE /* VoteMapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 910CCAADAD66037C93FE0150 /* VoteMapApp.swift */; };
+		F92E5F8CD643EDAF651B8730 /* ChartSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */; };
 		FCE6F2C7AF29BAE393A6C537 /* PoliciesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */; };
 /* End PBXBuildFile section */
 
@@ -36,6 +37,7 @@
 		C219164A08D9D0FFAEB71DAA /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoliciesScreen.swift; sourceTree = "<group>"; };
 		D5D4347EC6885D2E9196A553 /* RemoteData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteData.swift; sourceTree = "<group>"; };
+		E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartSelection.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -50,6 +52,7 @@
 		52BC92E9332EAB3C697A6CE0 /* VoteMap */ = {
 			isa = PBXGroup;
 			children = (
+				E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */,
 				0325BB60C79AD95965854C21 /* DataStore.swift */,
 				7AC8D18BF59B5F886C099C1C /* EconomyScreen.swift */,
 				0C650EDD42FE95910024FE1E /* HistoryScreen.swift */,
@@ -153,6 +156,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F92E5F8CD643EDAF651B8730 /* ChartSelection.swift in Sources */,
 				7B57FD382D2ECFB4C3F74556 /* DataStore.swift in Sources */,
 				203AD25DBD637193196ACF68 /* EconomyScreen.swift in Sources */,
 				C4EFEB6D11863260240C9D41 /* HistoryScreen.swift in Sources */,

@@ -17,6 +17,28 @@ struct HistoryScreen: View {
     }
     @State private var chart: ChartKind = .seats
     @State private var expanded: Set<String> = []
+    @State private var selectedYear: String?
+
+    /// Marker line plus a card listing every party's figure for the selected election.
+    @ChartContentBuilder
+    private func readout(_ pts: [Point], isPercent: Bool) -> some ChartContent {
+        if let y = selectedYear {
+            let rows = pts.filter { String($0.year) == y && $0.value > 0 }.sorted { $0.value > $1.value }
+            RuleMark(x: .value("Year", y))
+                .foregroundStyle(isPercent ? Color.secondary : Color.clear)
+                .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                .annotation(position: .topTrailing, spacing: 6,
+                            overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                    ChartReadout {
+                        Text("\(y) election").fontWeight(.semibold)
+                        ForEach(rows) { r in
+                            ReadoutRow(color: r.party.color, label: r.party.shortName,
+                                       value: isPercent ? String(format: "%.1f%%", r.value) : "\(Int(r.value))")
+                        }
+                    }
+                }
+        }
+    }
 
     var body: some View {
         let elections = store.elections(for: app.jurisdiction).compactMap { store.election($0.id) }
@@ -33,25 +55,36 @@ struct HistoryScreen: View {
                     VStack(alignment: .leading, spacing: 10) {
                     Group {
                         if chart == .seats {
-                            Chart(points(elections, parties) { $0.seats }) { pt in
-                                BarMark(x: .value("Year", String(pt.year)), y: .value("Seats", pt.value))
-                                    .foregroundStyle(by: .value("Party", pt.party.name))
+                            let pts = points(elections, parties) { $0.seats }
+                            Chart {
+                                ForEach(pts) { pt in
+                                    BarMark(x: .value("Year", String(pt.year)), y: .value("Seats", pt.value))
+                                        .foregroundStyle(by: .value("Party", pt.party.name))
+                                        .opacity(selectedYear == nil || selectedYear == String(pt.year) ? 1 : 0.4)
+                                }
+                                readout(pts, isPercent: false)
                             }
                         } else {
-                            Chart(points(elections, parties) { $0.pct }) { pt in
-                                LineMark(x: .value("Year", String(pt.year)), y: .value("Vote %", pt.value))
-                                    .foregroundStyle(by: .value("Party", pt.party.name))
-                                    .symbol(by: .value("Party", pt.party.name))
+                            let pts = points(elections, parties) { $0.pct }
+                            Chart {
+                                ForEach(pts) { pt in
+                                    LineMark(x: .value("Year", String(pt.year)), y: .value("Vote %", pt.value))
+                                        .foregroundStyle(by: .value("Party", pt.party.name))
+                                        .symbol(by: .value("Party", pt.party.name))
+                                }
+                                readout(pts, isPercent: true)
                             }
                             .chartYAxisLabel("First-preference %")
                         }
                     }
+                    .pressAndHoldSelection($selectedYear)
                     .chartForegroundStyleScale(domain: parties.map(\.name), range: parties.map(\.color))
                     .chartLegend(.hidden)
-                    .frame(height: 200)
+                    .frame(height: 240)
                     .padding(.top, 4)
 
                     PartyLegend(parties: parties)
+                    PressHint()
                     }
                 }
 
