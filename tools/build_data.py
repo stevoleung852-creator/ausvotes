@@ -558,8 +558,11 @@ def build_policies():
                    for (k, n), v in groups.items()]
         parties.sort(key=lambda x: -x["members"])
         speeches = pick_speeches(d["id"])
+        vote_dates = sorted(pd["division"]["date"] for pd in d.get("policy_divisions", []) if pd.get("division", {}).get("date"))
         policies.append({"id": d["id"], "name": d["name"], "description": d["description"], "speeches": speeches, "news": pick_news(d["id"]),
-                         "divisions": len(d.get("policy_divisions", [])), "updated": (d.get("last_edited_at") or "")[:10],
+                         "divisions": len(d.get("policy_divisions", [])),
+                         "firstVote": vote_dates[0] if vote_dates else "", "lastVote": vote_dates[-1] if vote_dates else "",
+                         "voteYears": sorted({int(x[:4]) for x in vote_dates}), "updated": (d.get("last_edited_at") or "")[:10],
                          "parties": parties, "votes": votes})
     policies.sort(key=lambda p: p["name"].lower())
     fetched = max(f.stat().st_mtime for f in (TVFY_DIR / "policies").glob("*.json"))

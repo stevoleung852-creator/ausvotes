@@ -30,10 +30,12 @@ targets:
           NSAllowsLocalNetworking: true
     settings:
       configs:
+        # To test against a local copy instead: python3 -I tools/publish.py, serve site/ on :8765,
+        # and set Debug to "http://localhost:8765/v1/".
         Debug:
-          DATA_BASE_URL: "http://localhost:8765/v1/"
+          DATA_BASE_URL: "https://stevoleung852-creator.github.io/votemap/v1/"
         Release:
-          DATA_BASE_URL: ""
+          DATA_BASE_URL: "https://stevoleung852-creator.github.io/votemap/v1/"
       base:
         PRODUCT_BUNDLE_IDENTIFIER: au.votemap.app
         GENERATE_INFOPLIST_FILE: YES

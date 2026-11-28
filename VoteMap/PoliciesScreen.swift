@@ -24,6 +24,10 @@ struct Policy: Codable, Identifiable {
     let description: String
     let divisions: Int
     let updated: String
+    /// Dates of the first and latest parliamentary votes on this policy ("yyyy-MM-dd"), and every year it was voted on.
+    let firstVote: String?
+    let lastVote: String?
+    let voteYears: [Int]?
     let parties: [PartyStance]
     /// Short excerpts from Hansard (OpenAustralia), most recent first. Optional for older data files.
     let speeches: [Speech]?
@@ -93,7 +97,8 @@ struct PoliciesScreen: View {
     @Environment(DataStore.self) private var store
     @State private var search = ""
     @State private var focusParty: Party?
-    @State private var sortByAgreement = false
+    @State private var sort: PolicySort = .recent
+    @State private var year: Int?
 
     private var data: PolicyData? { store.policyData }
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
@@ -103,10 +108,20 @@ struct PoliciesScreen: View {
             Group {
                 if let data {
                     List {
-                        if let p = focusParty {
+                        if focusParty != nil || year != nil {
                             Section {
-                                Text("How \(p.name) MPs and senators voted on each policy. Green means mostly for, red mostly against.")
-                                    .font(.footnote).foregroundStyle(.secondary)
+                                if let p = focusParty {
+                                    Text("How \(p.name) MPs and senators voted on each policy. Green means mostly for, red mostly against.")
+                                        .font(.footnote).foregroundStyle(.secondary)
+                                }
+                                if let y = year {
+                                    HStack {
+                                        Text("\(filtered(data).count) policies voted on in Parliament in \(String(y))")
+                                            .font(.footnote).foregroundStyle(.secondary)
+                                        Spacer()
+                                        Button("Clear") { year = nil }.font(.footnote)
+                                    }
+                                }
                             }
                         }
                         Section {
@@ -131,15 +146,31 @@ struct PoliciesScreen: View {
             .refreshable { await store.refreshPolicies() }
             .navigationTitle("Policies")
             .navigationBarTitleDisplayMode(.inline)
+            .onChange(of: focusParty) { _, p in if p == nil && sort == .support { sort = .recent } }
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Menu {
+                        Picker("Sort", selection: $sort) {
+                            ForEach(PolicySort.allCases.filter { $0 != .support || focusParty != nil }) { s in
+                                Label(s.label(focusParty), systemImage: s.icon).tag(s)
+                            }
+                        }
+                        Picker("Voted in", selection: $year) {
+                            Text("Any year").tag(Int?.none)
+                            ForEach(years, id: \.self) { Text(String($0)).tag(Int?.some($0)) }
+                        }
+                        .pickerStyle(.menu)
+                    } label: {
+                        Label(year.map { "Sort · \(String($0))" } ?? "Sort", systemImage: "arrow.up.arrow.down")
+                            .labelStyle(.titleAndIcon)
+                            .font(.subheadline.weight(.medium))
+                    }
+                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Menu {
                         Picker("Show party", selection: $focusParty) {
                             Text("No party").tag(Party?.none)
                             ForEach(partyChoices) { Text($0.name).tag(Party?.some($0)) }
-                        }
-                        if focusParty != nil {
-                            Toggle("Sort by support", isOn: $sortByAgreement)
                         }
                     } label: {
                         HStack(spacing: 4) {
@@ -160,11 +191,46 @@ struct PoliciesScreen: View {
         }
         if let p = focusParty {
             list = list.filter { $0.stance(of: p) != nil }
-            if sortByAgreement {
+        }
+        if let y = year {
+            list = list.filter { $0.voteYears?.contains(y) ?? false }
+        }
+        switch sort {
+        case .recent: list.sort { ($0.lastVote ?? "", $1.name) > ($1.lastVote ?? "", $0.name) }
+        case .oldest: list.sort { ($0.firstVote ?? "9999", $0.name) < ($1.firstVote ?? "9999", $1.name) }
+        case .alphabetical: list.sort { $0.name.localizedCaseInsensitiveCompare($1.name) == .orderedAscending }
+        case .support:
+            if let p = focusParty {
                 list.sort { ($0.stance(of: p)?.agreement ?? 0) > ($1.stance(of: p)?.agreement ?? 0) }
             }
         }
         return list
+    }
+
+    /// Years with at least one policy vote, newest first.
+    private var years: [Int] {
+        Array(Set((data?.policies ?? []).flatMap { $0.voteYears ?? [] })).sorted(by: >)
+    }
+}
+
+enum PolicySort: String, CaseIterable, Identifiable {
+    case recent, oldest, alphabetical, support
+    var id: String { rawValue }
+    func label(_ party: Party?) -> String {
+        switch self {
+        case .recent: "Most recently voted on"
+        case .oldest: "Oldest first"
+        case .alphabetical: "A to Z"
+        case .support: "Most support from \(party?.name ?? "party")"
+        }
+    }
+    var icon: String {
+        switch self {
+        case .recent: "calendar.badge.clock"
+        case .oldest: "calendar"
+        case .alphabetical: "textformat"
+        case .support: "hand.thumbsup"
+        }
     }
 }
 
@@ -172,11 +238,25 @@ private struct PolicyRow: View {
     let policy: Policy
     let focusParty: Party?
 
+    /// "Voted on 2011–2021 · last 18 Mar 2021"
+    private var voteRange: String {
+        let years = policy.voteYears ?? []
+        let span = years.isEmpty ? "" : (years.first == years.last ? String(years[0]) : "\(years.first!)–\(years.last!)")
+        let inF = DateFormatter(); inF.dateFormat = "yyyy-MM-dd"; inF.locale = Locale(identifier: "en_AU")
+        let out = DateFormatter(); out.dateFormat = "d MMM yyyy"; out.locale = Locale(identifier: "en_AU")
+        let last = policy.lastVote.flatMap(inF.date(from:)).map(out.string(from:)) ?? ""
+        return "Voted on \(span) · last \(last)"
+    }
+
     var body: some View {
         HStack(alignment: .center, spacing: 10) {
             VStack(alignment: .leading, spacing: 3) {
                 Text(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
                     .font(.subheadline.weight(.semibold))
+                if let last = policy.lastVote, !last.isEmpty {
+                    Text(voteRange)
+                        .font(.caption2).foregroundStyle(.secondary)
+                }
                 if let p = focusParty, let s = policy.stance(of: p) {
                     Text(s.stance).font(.caption).foregroundStyle(agreementColor(s.agreement))
                 } else {

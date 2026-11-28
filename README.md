@@ -89,7 +89,7 @@ Data that changes after the app ships is served as static JSON instead of being 
 
 - `tools/publish.py` builds `site/v1/` (`manifest.json` with a SHA-256 per file, `vic-2026.json`, `policies.json`). `--fetch-live` and `--fetch-policies` re-download first.
 - `.github/workflows/update-data.yml` runs it on GitHub every 10 minutes (live count) and daily at 03:00 (voting records), then deploys `site/` to GitHub Pages. It needs a repository secret `TVFY_KEY`. Delete the `*/10` schedule once the count is finished.
-- The app reads the site URL from Info.plist key `VoteMapDataURL`, set by build setting `DATA_BASE_URL` in `project.yml`: Debug uses `http://localhost:8765/v1/`, Release is empty (bundled data only) until the site is live. It downloads only files whose hash changed and falls back to bundled data offline. With no URL set, live counts are fetched straight from the VEC instead.
+- The app reads the site URL from Info.plist key `VoteMapDataURL`, set by build setting `DATA_BASE_URL` in `project.yml`: both point at the live site https://stevoleung852-creator.github.io/votemap/v1/ (switch Debug to `http://localhost:8765/v1/` to test a local copy). It downloads only files whose hash changed and falls back to bundled data offline. With no URL set, live counts are fetched straight from the VEC instead.
 
 Test locally:
 
