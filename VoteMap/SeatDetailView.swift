@@ -60,7 +60,7 @@ struct SeatDetailView: View {
                         }
                     }
                     SeatTrendChart(history: history)
-                        .frame(height: 200)
+                        .frame(height: 250)
                         .padding(.vertical, 6)
                 }
             }
@@ -229,6 +229,7 @@ struct SeatTrendChart: View {
         let points = history.flatMap { info, seat in
             parties.map { p in Point(year: info.year, party: p, pct: seat.share(of: p)) }
         }
+        VStack(alignment: .leading, spacing: 8) {
         Chart(points) { pt in
             LineMark(x: .value("Year", String(pt.year)), y: .value("First preference %", pt.pct))
                 .foregroundStyle(by: .value("Party", pt.party.name))
@@ -236,6 +237,9 @@ struct SeatTrendChart: View {
         }
         .chartForegroundStyleScale(domain: parties.map(\.name), range: parties.map(\.color))
         .chartYAxisLabel("First preference %")
+        .chartLegend(.hidden)
+        PartyLegend(parties: parties)
+        }
     }
 
     private var topParties: [Party] {

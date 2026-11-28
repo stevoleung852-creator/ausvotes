@@ -30,6 +30,7 @@ struct HistoryScreen: View {
                     }
                     .pickerStyle(.segmented)
 
+                    VStack(alignment: .leading, spacing: 10) {
                     Group {
                         if chart == .seats {
                             Chart(points(elections, parties) { $0.seats }) { pt in
@@ -46,8 +47,12 @@ struct HistoryScreen: View {
                         }
                     }
                     .chartForegroundStyleScale(domain: parties.map(\.name), range: parties.map(\.color))
+                    .chartLegend(.hidden)
                     .frame(height: 200)
-                    .padding(.vertical, 4)
+                    .padding(.top, 4)
+
+                    PartyLegend(parties: parties)
+                    }
                 }
 
                 Section {
@@ -178,6 +183,25 @@ private struct ElectionChangeRow: View {
                 .lineLimit(1)
             }
         }
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// Chart legend that wraps onto as many lines as needed (the built-in one clips long names).
+struct PartyLegend: View {
+    let parties: [Party]
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 6, alignment: .leading)],
+                  alignment: .leading, spacing: 6) {
+            ForEach(parties) { p in
+                HStack(spacing: 5) {
+                    Circle().fill(p.color).frame(width: 8, height: 8)
+                    Text(p.name).font(.caption).foregroundStyle(.secondary)
+                        .lineLimit(1).minimumScaleFactor(0.8)
+                }
+            }
+        }
+        .padding(.bottom, 4)
         .accessibilityElement(children: .combine)
     }
 }
