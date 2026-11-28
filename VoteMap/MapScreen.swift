@@ -67,6 +67,9 @@ struct MapScreen: View {
     @State private var selectedSeat: Seat?
     @State private var camera: MapCameraPosition = .region(Self.region(federalPlaces[0]))
     @State private var visibleRect: MKMapRect?
+    /// Zoom to the selected jurisdiction the first time the map appears (e.g. opened from Home's LIVE card),
+    /// but keep the user's own zoom when they come back to it.
+    @State private var didFrameInitially = false
 
     private var election: Election? { app.electionID(in: store).flatMap(store.election) }
 
@@ -140,6 +143,11 @@ struct MapScreen: View {
             .onChange(of: app.jurisdiction) { _, j in
                 selectedSeat = nil
                 camera = .region(Self.region(places(for: j)[0]))
+            }
+            .onAppear {
+                guard !didFrameInitially else { return }
+                didFrameInitially = true
+                camera = .region(Self.region(places(for: app.jurisdiction)[0]))
             }
         }
     }
