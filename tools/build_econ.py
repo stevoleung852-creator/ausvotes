@@ -80,6 +80,9 @@ def fetch():
     page = get("https://www.asic.gov.au/regulatory-resources/find-a-document/statistics/insolvency-statistics/").decode()
     m = re.search(r'href="(https://download\.asic\.gov\.au/[^"]*series-1-and-series-2[^"]*\.xlsx)"', page)
     (RAW / "asic_series1.xlsx").write_bytes(get(m.group(1)))
+    page = get("https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release").decode()
+    m = re.search(r'href="([^"]*/62020001\.xlsx)"', page)
+    (RAW / "abs_6202001.xlsx").write_bytes(get("https://www.abs.gov.au" + m.group(1)))
     hist = RAW / "asic_series1_hist.xlsx"  # frozen historical table (Jan 1999 - Jul 2022); fetch once
     if not hist.exists():
         hist.write_bytes(get("https://download.asic.gov.au/media/ayrfmlft/asic-insolvency-statistics-series-1-published-8-september-2022.xlsx"))
@@ -110,6 +113,19 @@ def cash_rate():
         moves.append({"date": d.isoformat(), "change": chg, "pm": t_["pm"], "party": t_["party"]})
     latest = changes[-1]
     return {"points": points, "moves": moves, "latest": {"date": latest[0].isoformat(), "rate": latest[2]}}
+
+
+def unemployment():
+    """Monthly seasonally adjusted unemployment rate (persons), ABS Labour Force Table 1, since START."""
+    import openpyxl
+    ws = openpyxl.load_workbook(RAW / "abs_6202001.xlsx", read_only=True, data_only=True)["Data1"]
+    rows = list(ws.iter_rows(values_only=True))
+    kind = next(r for r in rows[:12] if r[0] == "Series Type")
+    col = next(i for i, h in enumerate(rows[0])
+               if h and str(h).startswith("Unemployment rate ;  Persons") and kind[i] == "Seasonally Adjusted")
+    points = [{"date": r[0].date().isoformat(), "rate": round(float(r[col]), 1)}
+              for r in rows[10:] if isinstance(r[0], datetime) and r[col] is not None and r[0].date() >= START]
+    return {"points": points, "latest": points[-1]}
 
 
 def migration():
@@ -200,11 +216,13 @@ def main():
     doc = {
         "terms": [t for t in term_list() if t["end"] is None or t["end"] > START.isoformat()],
         "cashRate": cash_rate(),
+        "unemployment": unemployment(),
         "migration": migration(),
         "insolvencies": insolvencies(),
         "built": date.today().isoformat(),
         "sources": {
             "cashRate": "Reserve Bank of Australia, cash rate target decisions (rba.gov.au/statistics/cash-rate)",
+            "unemployment": "Australian Bureau of Statistics, Labour Force, Australia, Table 1 (unemployment rate, persons, seasonally adjusted)",
             "migration": "Australian Bureau of Statistics, National, state and territory population, Table 1 (net overseas migration)",
             "insolvencies": "ASIC Insolvency Statistics Series 1 (historical table Sept 2022 and current release)",
         },
@@ -212,6 +230,7 @@ def main():
     OUT.write_text(json.dumps(doc, separators=(",", ":")))
     cr, mi, ins = doc["cashRate"], doc["migration"]["years"], doc["insolvencies"]["years"]
     print(f"cash rate: {len(cr['points'])} points, latest {cr['latest']}")
+    print(f"unemployment: {len(doc['unemployment']['points'])} months, latest {doc['unemployment']['latest']}")
     print("migration:", ", ".join(f"{m['fy']} {m['value'] // 1000}k {m['party']}" for m in mi))
     print("insolvencies:", ", ".join(f"{m['fy']} {m['value']}{'*' if m.get('partialMonths') else ''} {m['party']}" for m in ins))
     for pm in ("Howard", "Rudd", "Gillard", "Abbott", "Turnbull", "Morrison", "Albanese"):

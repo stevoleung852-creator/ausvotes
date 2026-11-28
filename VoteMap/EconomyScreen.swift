@@ -24,9 +24,12 @@ struct EconomyData: Codable {
         let years: [YearValue], latest12m: Latest
     }
     struct Insolvencies: Codable { let years: [YearValue] }
+    struct Unemployment: Codable { let points: [RatePoint], latest: RatePoint }
 
     let terms: [Term]
     let cashRate: CashRate
+    /// Monthly unemployment rate. Optional so older data files still load.
+    let unemployment: Unemployment?
     let migration: Migration
     let insolvencies: Insolvencies
     let built: String
@@ -57,7 +60,7 @@ struct EconomyScreen: View {
     @State private var indicator: Indicator = .cashRate
 
     enum Indicator: String, CaseIterable, Identifiable {
-        case cashRate = "Interest rate", migration = "Migration", insolvencies = "Insolvencies"
+        case cashRate = "Rates", unemployment = "Jobs", migration = "Migration", insolvencies = "Insolvencies"
         var id: String { rawValue }
     }
 
@@ -68,11 +71,15 @@ struct EconomyScreen: View {
                     List {
                         Section {
                             Picker("Indicator", selection: $indicator) {
-                                ForEach(Indicator.allCases) { Text($0.rawValue).tag($0) }
+                                ForEach(Indicator.allCases.filter { $0 != .unemployment || data.unemployment != nil }) {
+                                    Text($0.rawValue).tag($0)
+                                }
                             }
                             .pickerStyle(.segmented)
                             switch indicator {
                             case .cashRate: CashRateChart(data: data)
+                            case .unemployment:
+                                if let u = data.unemployment { UnemploymentChart(data: u, terms: data.terms) }
                             case .migration: YearBars(years: data.migration.years, terms: data.terms, unit: "people")
                             case .insolvencies: YearBars(years: data.insolvencies.years, terms: data.terms, unit: "companies")
                             }
@@ -87,6 +94,8 @@ struct EconomyScreen: View {
                         Section("By prime minister") {
                             switch indicator {
                             case .cashRate: RateMovesByPM(data: data)
+                            case .unemployment:
+                                if let u = data.unemployment { UnemploymentByPM(data: u, terms: data.terms) }
                             case .migration: AveragesByPM(years: data.migration.years, terms: data.terms, perYear: "people a year")
                             case .insolvencies: AveragesByPM(years: data.insolvencies.years, terms: data.terms, perYear: "a year")
                             }
@@ -114,6 +123,7 @@ struct EconomyScreen: View {
     private var title: String {
         switch indicator {
         case .cashRate: "RBA cash rate"
+        case .unemployment: "Unemployment rate"
         case .migration: "Net overseas migration"
         case .insolvencies: "Company insolvencies"
         }
@@ -123,6 +133,9 @@ struct EconomyScreen: View {
         switch indicator {
         case .cashRate:
             return "The Reserve Bank's official cash rate target since 2006, shaded by the party in government. Now \(String(format: "%.2f", d.cashRate.latest.rate))% (since \(monthYear(d.cashRate.latest.date)))."
+        case .unemployment:
+            guard let u = d.unemployment else { return "" }
+            return "Share of people in the labour force who are out of work and looking for a job, each month since 2006 (seasonally adjusted), shaded by the party in government. Now \(String(format: "%.1f", u.latest.rate))% (\(monthYear(u.latest.date)))."
         case .migration:
             return "People arriving to live in Australia minus people leaving, per financial year (July–June). Latest 12 months to \(monthYear(d.migration.latest12m.to)): \(d.migration.latest12m.value.formatted())."
         case .insolvencies:
@@ -135,6 +148,8 @@ struct EconomyScreen: View {
         switch indicator {
         case .cashRate:
             "The Reserve Bank sets interest rates independently of the government, responding to inflation, wages, jobs and world conditions. Government spending is one input among many, so a rise or cut under a prime minister doesn't mean they caused it."
+        case .unemployment:
+            "Unemployment moves with the world economy, interest rates and events like the 2008 financial crisis and COVID, as well as government policy. The ABS updates it every month and revises recent months slightly. Someone counts as unemployed only if they have no paid work and are actively looking."
         case .migration:
             "Much of net overseas migration — students, New Zealand citizens, returning Australians, visa processing times, and world events like COVID — sits outside the government's annual planning caps. Each year is shown under the party in office for most of it. Recent years are subject to ABS revision."
         case .insolvencies:
@@ -145,6 +160,7 @@ struct EconomyScreen: View {
     private func source(_ d: EconomyData) -> String {
         switch indicator {
         case .cashRate: d.sources["cashRate"] ?? ""
+        case .unemployment: d.sources["unemployment"] ?? ""
         case .migration: d.sources["migration"] ?? ""
         case .insolvencies: d.sources["insolvencies"] ?? ""
         }
@@ -360,6 +376,92 @@ private struct AveragesByPM: View {
             }
         }
         Text("Each financial year is counted under the prime minister in office for most of it.")
+            .font(.caption).foregroundStyle(.secondary)
+    }
+}
+
+
+// MARK: - Unemployment
+
+private struct UnemploymentChart: View {
+    let data: EconomyData.Unemployment
+    let terms: [EconomyData.Term]
+    @State private var selected: Date?
+
+    private func point(at d: Date) -> EconomyData.RatePoint {
+        data.points.last { isoDate($0.date) <= d } ?? data.points[0]
+    }
+
+    var body: some View {
+        let end = isoDate(data.latest.date)
+        Chart {
+            ForEach(terms) { t in
+                RectangleMark(xStart: .value("From", max(isoDate(t.start), isoDate("2006-01-01"))),
+                              xEnd: .value("To", t.end.map(isoDate) ?? end))
+                    .foregroundStyle(t.party.color.opacity(0.18))
+            }
+            ForEach(data.points, id: \.date) { p in
+                LineMark(x: .value("Month", isoDate(p.date)), y: .value("Unemployment", p.rate))
+                    .foregroundStyle(.primary)
+                    .lineStyle(StrokeStyle(lineWidth: 2))
+            }
+            if let d = selected {
+                let p = point(at: d)
+                let t = terms.last { isoDate($0.start) <= isoDate(p.date) }
+                RuleMark(x: .value("Selected", isoDate(p.date)))
+                    .foregroundStyle(.secondary)
+                    .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                    .annotation(position: .topTrailing, spacing: 6,
+                                overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                        ChartReadout {
+                            Text(monthYear(p.date)).fontWeight(.semibold)
+                            Text("\(String(format: "%.1f", p.rate))% unemployed").monospacedDigit()
+                            if let t { ReadoutRow(color: t.party.color, label: "PM", value: t.pm) }
+                        }
+                    }
+                PointMark(x: .value("Selected", isoDate(p.date)), y: .value("Rate", p.rate))
+                    .symbolSize(40).foregroundStyle(.primary)
+            }
+        }
+        .pressAndHoldSelection($selected)
+        .chartYScale(domain: 0...max(8, (data.points.map(\.rate).max() ?? 8).rounded(.up)))
+        .chartYAxis { AxisMarks(values: .stride(by: 2)) { v in
+            AxisGridLine(); AxisValueLabel { if let d = v.as(Double.self) { Text("\(Int(d))%") } }
+        } }
+        .chartXAxis { AxisMarks(values: .stride(by: .year, count: 4)) { _ in
+            AxisGridLine(); AxisValueLabel(format: .dateTime.year())
+        } }
+        .frame(height: 240)
+        .padding(.top, 4)
+        .accessibilityLabel("Unemployment rate from \(data.points.first?.rate ?? 0)% in 2006 to \(data.latest.rate)% now")
+    }
+}
+
+/// Unemployment when each prime minister started and when they left (or now), newest first.
+private struct UnemploymentByPM: View {
+    let data: EconomyData.Unemployment
+    let terms: [EconomyData.Term]
+
+    private func rate(on s: String) -> Double? {
+        (data.points.last { $0.date <= s } ?? data.points.first)?.rate
+    }
+
+    var body: some View {
+        ForEach(terms.reversed()) { t in
+            if let a = rate(on: max(t.start, "2006-01-01")), let b = rate(on: t.end ?? data.latest.date) {
+                let change = b - a
+                PMRow(pm: t.pm, party: t.party, period: period(t)) {
+                    VStack(alignment: .trailing, spacing: 1) {
+                        Text("\(String(format: "%.1f", a))% → \(String(format: "%.1f", b))%")
+                            .font(.subheadline.monospacedDigit().weight(.semibold))
+                        Text(abs(change) < 0.05 ? "no change"
+                             : "\(change > 0 ? "up" : "down") \(String(format: "%.1f", abs(change))) pts")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        Text("Rate at the start and end of each term (or the latest month). Howard's covers 2006–07 only.")
             .font(.caption).foregroundStyle(.secondary)
     }
 }
