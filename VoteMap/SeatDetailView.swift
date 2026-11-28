@@ -29,6 +29,10 @@ struct SeatDetailView: View {
                 }
             }
 
+            if seat.tcp.count == 2 {
+                Section("Two-candidate preferred") { TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1]) }
+            }
+
             Section("First preferences") {
                 ForEach(seat.candidates) { c in
                     VoteRow(title: c.name, subtitle: c.partyName, party: c.party, pct: c.pct,
@@ -36,10 +40,6 @@ struct SeatDetailView: View {
                 }
                 LabeledContent("Formal votes", value: seat.formal.formatted())
                     .font(.footnote)
-            }
-
-            if seat.tcp.count == 2 {
-                Section("Two-candidate preferred") { TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1]) }
             }
 
             if history.count > 1 {
