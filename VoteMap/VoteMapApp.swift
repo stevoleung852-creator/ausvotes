@@ -9,6 +9,7 @@ struct VoteMapApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                .opensLinksInApp()
                 .environment(store)
                 .environment(app)
         }
