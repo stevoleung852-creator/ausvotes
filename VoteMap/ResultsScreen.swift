@@ -8,7 +8,7 @@ struct ResultsScreen: View {
 
     var body: some View {
         let election = app.electionID(in: store).flatMap(store.election)
-        NavigationStack {
+        NavigationSplitView {
             List {
                 if let election {
                     Section(election.isProvisional ? "Seats leading (count in progress)" : "Seats won") {
@@ -57,6 +57,10 @@ struct ResultsScreen: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .topBarLeading) { JurisdictionMenu() } }
             .onChange(of: app.jurisdiction) { regionFilter = "All" }
+        } detail: {
+            // Shown in the right-hand column on wide screens (iPhone Duo open, iPad) until a seat is picked.
+            ContentUnavailableView("Pick an electorate", systemImage: "list.bullet.rectangle",
+                                   description: Text("Candidates, preferences and history appear here."))
         }
     }
 

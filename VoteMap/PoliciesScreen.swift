@@ -113,7 +113,7 @@ struct PoliciesScreen: View {
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
 
     var body: some View {
-        NavigationStack {
+        NavigationSplitView {
             Group {
                 if let data {
                     List {
@@ -192,6 +192,10 @@ struct PoliciesScreen: View {
                     }
                 }
             }
+        } detail: {
+            // Shown in the right-hand column on wide screens (iPhone Duo open, iPad) until a policy is picked.
+            ContentUnavailableView("Pick a policy", systemImage: "checklist",
+                                   description: Text("See how each party and member voted."))
         }
     }
 
