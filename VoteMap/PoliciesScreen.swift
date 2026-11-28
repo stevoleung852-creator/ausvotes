@@ -159,6 +159,8 @@ struct PoliciesScreen: View {
             .navigationTitle("Policies")
             .navigationBarTitleDisplayMode(.inline)
             .onChange(of: focusParty) { _, p in if p == nil && sort == .support { sort = .recent } }
+            // Wide enough on big screens (iPhone Duo open, iPad) for the title and both buttons.
+            .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     Menu {

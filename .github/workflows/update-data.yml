@@ -14,7 +14,11 @@ on:
   workflow_dispatch:
     inputs:
       policies:
-        description: "Also refresh voting records"
+        description: "Also refresh voting records, Hansard, news and economy figures"
+        type: boolean
+        default: false
+      econ:
+        description: "Also refresh economy figures (RBA, ABS, ASIC) only"
         type: boolean
         default: false
 
@@ -43,6 +47,9 @@ jobs:
           if [ "${{ github.event.schedule }}" = "0 16 * * *" ] || [ "${{ inputs.policies }}" = "true" ]; then
             echo "policies=--fetch-policies --fetch-econ" >> "$GITHUB_OUTPUT"
           fi
+          if [ "${{ inputs.econ }}" = "true" ] && [ "${{ inputs.policies }}" != "true" ]; then
+            echo "econ=--fetch-econ" >> "$GITHUB_OUTPUT"
+          fi
           if [ "${{ vars.LIVE_COUNT }}" != "off" ]; then
             echo "live=--fetch-live" >> "$GITHUB_OUTPUT"
           fi
@@ -55,10 +62,10 @@ jobs:
           TVFY_KEY: ${{ secrets.TVFY_KEY }}
           OA_KEY: ${{ secrets.OA_KEY }}
           GUARDIAN_KEY: ${{ secrets.GUARDIAN_KEY }}
-        run: python3 -I tools/publish.py --fetch-rba ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }}
+        run: python3 -I tools/publish.py --fetch-rba ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
 
       - name: Commit refreshed voting records
-        if: steps.what.outputs.policies != ''
+        if: steps.what.outputs.policies != '' || steps.what.outputs.econ != ''
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"

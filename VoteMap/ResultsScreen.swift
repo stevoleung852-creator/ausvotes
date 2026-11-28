@@ -57,6 +57,7 @@ struct ResultsScreen: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .topBarLeading) { JurisdictionMenu() } }
             .onChange(of: app.jurisdiction) { regionFilter = "All" }
+            .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
         } detail: {
             // Shown in the right-hand column on wide screens (iPhone Duo open, iPad) until a seat is picked.
             ContentUnavailableView("Pick an electorate", systemImage: "list.bullet.rectangle",

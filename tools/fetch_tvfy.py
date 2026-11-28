@@ -48,7 +48,8 @@ def main():
     print(f"Saved {len(people)} people and {len(policies) - len(failed)}/{len(policies)} policies to {OUT}")
     for pid, err in failed:
         print("FAILED policy", pid, err)
-    sys.exit(1 if failed else 0)
+    # A few failed lookups keep their previous file; only fail the run if many go wrong.
+    sys.exit(1 if len(failed) > max(3, len(policies) // 10) else 0)
 
 
 if __name__ == "__main__":
