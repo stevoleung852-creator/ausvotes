@@ -58,6 +58,7 @@ struct RootView: View {
         .onChange(of: savedTabs) {
             if let t = app.selectedTab, !TabBarLayout.tabs(savedTabs).contains(t) { app.selectedTab = nil }
         }
+        .task { await store.loadLocalData() }
         // While a live count is on screen and the app is in the foreground, refresh it every few minutes.
         // Leaving the election, backgrounding the app, or the count finishing cancels the loop.
         .task(id: liveID) {

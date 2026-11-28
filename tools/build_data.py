@@ -535,6 +535,57 @@ def policy_votes(d, keep=40):
     return rows[:keep], movers
 
 
+_VOTES = None
+PRESIDING_NAMES = {"PRES": "President", "DPRES": "Deputy President", "SPK": "Speaker", "CWM": "Chair of Committees"}
+
+
+def division_votes(div_id, index, people):
+    """How everyone voted in one division, for the app's Yes/No screen (from data-raw/tvfy/division_votes.json).
+
+    a / n: current members (indices into people) who voted aye / no.  r: those of them who voted against
+    most of their own party.  x: former members who did that (name, party key, party name, electorate, a|n).
+    p: {party key, name (minor parties only), a: ayes, n: noes} for everyone, current or not, biggest first.
+    """
+    global _VOTES
+    if _VOTES is None:
+        f = TVFY_DIR / "division_votes.json"
+        _VOTES = json.loads(f.read_text()) if f.exists() else {}
+    d = (_VOTES.get("divisions") or {}).get(str(div_id))
+    if not d:
+        return None
+    who = _VOTES.get("people", {})
+    voters = []
+    for vote, ids in (("a", d["a"]), ("n", d["n"])):
+        for pid in ids:
+            name, party, electorate = who.get(str(pid), ["", "", ""])
+            party = (d.get("pp") or {}).get(str(pid), party)
+            party = PRESIDING_NAMES.get(party, party)   # "PRES" -> "President"
+            key = TVFY_PARTY.get(party) or party_key(party)
+            group = party if key == "OTH" else key
+            voters.append((pid, name, key, party, electorate, vote, group))
+    tally = defaultdict(lambda: [0, 0])
+    for v in voters:
+        tally[(v[2], v[6])][0 if v[5] == "a" else 1] += 1
+    majority = {g: ("a" if t[0] > t[1] else "n" if t[1] > t[0] else None) for (_, g), t in tally.items()}
+    size = {g: sum(t) for (_, g), t in tally.items()}
+    out = {"a": [], "n": [], "r": [], "x": []}
+    for pid, name, key, party, electorate, vote, group in voters:
+        rebel = key != "IND" and size[group] >= 2 and majority[group] not in (None, vote)
+        i = index.get(pid)
+        if i is not None:
+            out[vote].append(i)
+            if rebel:
+                out["r"].append(i)
+        elif rebel:
+            out["x"].append([name, key, party, electorate, vote])
+    out["p"] = sorted(({"party": k, "name": g if k == "OTH" else "", "a": t[0], "n": t[1]} for (k, g), t in tally.items()),
+                      key=lambda row: -(row["a"] + row["n"]))
+    for k in ("r", "x"):
+        if not out[k]:
+            del out[k]
+    return out
+
+
 def build_policies():
     if not (TVFY_DIR / "people.json").exists():
         return None
@@ -548,7 +599,7 @@ def build_policies():
         index[p["id"]] = len(people)
         people.append({"name": f"{m['name']['first']} {m['name']['last']}", "party": key, "partyName": m["party"],
                        "electorate": m["electorate"], "house": m["house"]})
-    policies = []
+    policies, division_lists = [], {}
     for meta in json.loads((TVFY_DIR / "policies.json").read_text()):
         path = TVFY_DIR / "policies" / f"{meta['id']}.json"
         if meta.get("provisional") or not path.exists():
@@ -573,6 +624,15 @@ def build_policies():
         parties.sort(key=lambda x: -x["members"])
         speeches = pick_speeches(d["id"])
         vote_list, movers = policy_votes(d)
+        # Yes/No lists for the newest votes (shared between policies, so stored once at the top level).
+        newest = sorted(d.get("policy_divisions", []), key=lambda pd: pd["division"].get("date", ""), reverse=True)[:10]
+        for pd in newest:
+            div = pd["division"]
+            vid = f"{div.get('house', '')}-{div.get('date', '')}-{div.get('number', 0)}"
+            if vid not in division_lists:
+                dv = division_votes(div["id"], index, people)
+                if dv:
+                    division_lists[vid] = dv
         vote_dates = sorted(pd["division"]["date"] for pd in d.get("policy_divisions", []) if pd.get("division", {}).get("date"))
         policies.append({"id": d["id"], "name": d["name"], "description": d["description"], "speeches": speeches,
                          "divisions": len(d.get("policy_divisions", [])),
@@ -583,7 +643,8 @@ def build_policies():
     fetched = max(f.stat().st_mtime for f in (TVFY_DIR / "policies").glob("*.json"))
     from datetime import datetime
     return {"source": "They Vote For You (OpenAustralia Foundation)", "sourceURL": "https://theyvoteforyou.org.au",
-            "fetched": datetime.fromtimestamp(fetched).strftime("%-d %b %Y"), "people": people, "policies": policies}
+            "fetched": datetime.fromtimestamp(fetched).strftime("%-d %b %Y"), "people": people, "policies": policies,
+            "divisionVotes": division_lists}
 
 
 # ---------------------------------------------------------------- assembly
@@ -637,7 +698,7 @@ def write(doc, index):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.json"):
-        if old.name != "economy.json":   # built separately by build_econ.py
+        if old.name not in ("economy.json", "photos.json"):   # built separately (build_econ.py, fetch_photos.py)
             old.unlink()
     index, canonical, docs = [], set(), []
     for eid, ev, year, date, geo in FED_EVENTS:

@@ -58,6 +58,7 @@ struct EconomyScreen: View {
     var embedded = false
     @Environment(DataStore.self) private var store
     @State private var indicator: Indicator = .cashRate
+    @Environment(\.horizontalSizeClass) private var sizeClass
 
     enum Indicator: String, CaseIterable, Identifiable {
         case cashRate = "Rates", unemployment = "Jobs", migration = "Migration", insolvencies = "Insolvencies"
@@ -68,44 +69,29 @@ struct EconomyScreen: View {
         StackRoot(embedded: embedded) {
             Group {
                 if let data = store.economyData {
-                    List {
-                        Section {
-                            Picker("Indicator", selection: $indicator) {
-                                ForEach(Indicator.allCases.filter { $0 != .unemployment || data.unemployment != nil }) {
-                                    Text($0.rawValue).tag($0)
+                    if sizeClass == .regular {
+                        // Wide screens (iPad, unfolded iPhone Duo): chart on the left, the prime-minister
+                        // breakdown on the right, half each (on the Duo the split sits on the fold).
+                        GeometryReader { geo in
+                            let total = geo.size.width + geo.safeAreaInsets.leading + geo.safeAreaInsets.trailing
+                            HStack(spacing: 0) {
+                                List {
+                                    chartSection(data)
+                                    keepInMindSection(data)
                                 }
-                            }
-                            .pickerStyle(.segmented)
-                            switch indicator {
-                            case .cashRate: CashRateChart(data: data)
-                            case .unemployment:
-                                if let u = data.unemployment { UnemploymentChart(data: u, terms: data.terms) }
-                            case .migration: YearBars(years: data.migration.years, terms: data.terms, unit: "people")
-                            case .insolvencies: YearBars(years: data.insolvencies.years, terms: data.terms, unit: "companies")
-                            }
-                            PartyKey()
-                            PressHint()
-                        } header: {
-                            Text(title).textCase(nil).font(.headline).foregroundStyle(.primary)
-                        } footer: {
-                            Text(subtitle(data))
-                        }
-
-                        Section("By prime minister") {
-                            switch indicator {
-                            case .cashRate: RateMovesByPM(data: data)
-                            case .unemployment:
-                                if let u = data.unemployment { UnemploymentByPM(data: u, terms: data.terms) }
-                            case .migration: AveragesByPM(years: data.migration.years, terms: data.terms, perYear: "people a year")
-                            case .insolvencies: AveragesByPM(years: data.insolvencies.years, terms: data.terms, perYear: "a year")
+                                // Breathing room either side of the divider (the Duo's fold).
+                                .contentMargins(.trailing, 24, for: .scrollContent)
+                                List { byPMSection(data) }
+                                    .contentMargins(.leading, 24, for: .scrollContent)
+                                    .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
+                                    .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
                             }
                         }
-
-                        Section {
-                            Text(context).font(.footnote)
-                            Text("Source: \(source(data))").font(.caption).foregroundStyle(.secondary)
-                        } header: {
-                            Text("Keep in mind")
+                    } else {
+                        List {
+                            chartSection(data)
+                            byPMSection(data)
+                            keepInMindSection(data)
                         }
                     }
                 } else {
@@ -117,6 +103,54 @@ struct EconomyScreen: View {
             .refreshable { await store.refreshEconomy() }
             .navigationTitle("Economy")
             .navigationBarTitleDisplayMode(.inline)
+        }
+    }
+
+    @ViewBuilder
+    private func chartSection(_ data: EconomyData) -> some View {
+        Section {
+            Picker("Indicator", selection: $indicator) {
+                ForEach(Indicator.allCases.filter { $0 != .unemployment || data.unemployment != nil }) {
+                    Text($0.rawValue).tag($0)
+                }
+            }
+            .pickerStyle(.segmented)
+            switch indicator {
+            case .cashRate: CashRateChart(data: data)
+            case .unemployment:
+                if let u = data.unemployment { UnemploymentChart(data: u, terms: data.terms) }
+            case .migration: YearBars(years: data.migration.years, terms: data.terms, unit: "people")
+            case .insolvencies: YearBars(years: data.insolvencies.years, terms: data.terms, unit: "companies")
+            }
+            PartyKey()
+            PressHint()
+        } header: {
+            Text(title).textCase(nil).font(.headline).foregroundStyle(.primary)
+        } footer: {
+            Text(subtitle(data))
+        }
+    }
+
+    @ViewBuilder
+    private func byPMSection(_ data: EconomyData) -> some View {
+        Section("By prime minister") {
+            switch indicator {
+            case .cashRate: RateMovesByPM(data: data)
+            case .unemployment:
+                if let u = data.unemployment { UnemploymentByPM(data: u, terms: data.terms) }
+            case .migration: AveragesByPM(years: data.migration.years, terms: data.terms, perYear: "people a year")
+            case .insolvencies: AveragesByPM(years: data.insolvencies.years, terms: data.terms, perYear: "a year")
+            }
+        }
+    }
+
+    @ViewBuilder
+    private func keepInMindSection(_ data: EconomyData) -> some View {
+        Section {
+            Text(context).font(.footnote)
+            Text("Source: \(source(data))").font(.caption).foregroundStyle(.secondary)
+        } header: {
+            Text("Keep in mind")
         }
     }
 

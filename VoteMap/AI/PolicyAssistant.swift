@@ -111,13 +111,19 @@ struct PolicyAssistantView: View {
                         }
                     }
 
-                    Section {
-                        PartyVoteChart(policy: policy)
+                    // The chart normally sits inside the first answer (under "How each party voted");
+                    // on its own only when there's no answer to put it in.
+                    let firstAnswer = messages.first { $0.role == .assistant && !$0.text.isEmpty }?.id
+                    if !ready || (firstAnswer == nil && error != nil) {
+                        Section { PartyVoteChart(policy: policy) }
                     }
 
                     if ready {
                         ForEach(messages.filter { !$0.hidden && !$0.text.isEmpty }) { m in
-                            MessageBubble(message: m).id(m.id)
+                            MessageBubble(message: m,
+                                          chart: m.id == firstAnswer ? policy : nil,
+                                          finished: !(busy && m.id == messages.last?.id))
+                                .id(m.id)
                         }
                         if busy && (messages.last?.text.isEmpty ?? true) {
                             HStack(spacing: 8) { ProgressView(); Text("Thinking…").foregroundStyle(.secondary) }
@@ -257,6 +263,11 @@ struct PolicyAssistantView: View {
 
 private struct MessageBubble: View {
     let message: ChatMessage
+    /// The policy whose party chart goes inside this answer (the first answer only).
+    var chart: Policy?
+    /// False while the answer is still streaming in.
+    var finished = true
+
     var body: some View {
         if message.role == .user {
             HStack {
@@ -267,8 +278,10 @@ private struct MessageBubble: View {
             }
             .listRowBackground(Color.clear)
         } else {
+            let blocks = Self.blocks(message.text)
+            let chartAt = chartIndex(blocks)
             VStack(alignment: .leading, spacing: 10) {
-                ForEach(Array(Self.blocks(message.text).enumerated()), id: \.offset) { _, block in
+                ForEach(Array(blocks.enumerated()), id: \.offset) { i, block in
                     switch block {
                     case .heading(let t):
                         Text(Self.render(t)).font(.headline).padding(.top, 6)
@@ -280,11 +293,33 @@ private struct MessageBubble: View {
                     case .paragraph(let t):
                         Text(Self.render(t))
                     }
+                    if let chart, i == chartAt {
+                        PartyVoteChart(policy: chart)
+                            .padding(12)
+                            .background(.quaternary.opacity(0.5), in: .rect(cornerRadius: 12))
+                            .padding(.vertical, 4)
+                    }
                 }
             }
             .textSelection(.enabled)
             .padding(.vertical, 4)
         }
+    }
+
+    /// Where the chart goes: right after the "How each party voted" heading; at the very end if the finished
+    /// answer has no such heading; nowhere yet while it's still streaming without one.
+    private func chartIndex(_ blocks: [Block]) -> Int? {
+        guard chart != nil, !blocks.isEmpty else { return nil }
+        let heading = blocks.firstIndex { block in
+            if case .heading(let t) = block {
+                let l = t.lowercased()
+                return l.contains("how each party voted") || l.contains("each party")
+                    || (l.contains("party") && (l.contains("voted") || l.contains("stand")))
+            }
+            return false
+        }
+        if let heading { return heading }
+        return finished ? blocks.count - 1 : nil
     }
 
     enum Block { case heading(String), bullet(String), paragraph(String) }
@@ -325,6 +360,7 @@ struct PartyVoteChart: View {
         VStack(alignment: .leading, spacing: 14) {
             Text("Percentage of votes in favour of \(policy.name)")
                 .font(.subheadline).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
             ForEach(policy.parties.prefix(6)) { p in
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(alignment: .firstTextBaseline) {

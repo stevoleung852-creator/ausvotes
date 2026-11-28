@@ -11,7 +11,14 @@ struct SeatDetailView: View {
     var body: some View {
         let history = store.history(of: seat.key, in: election.jurisdiction)
         List {
-            Section { header(history) }
+            Section {
+                // The winner of a federal seat who's a current MP: tap for their profile.
+                if let member = currentMember {
+                    NavigationLink { MemberProfileView(person: member) } label: { header(history) }
+                } else {
+                    header(history)
+                }
+            }
 
             if let members = seat.members, !members.isEmpty {
                 Section("\(members.count) members elected") {
@@ -87,10 +94,16 @@ struct SeatDetailView: View {
         VStack(alignment: .leading, spacing: 6) {
             Text("\(seat.region) · \(election.title)").font(.caption).foregroundStyle(.secondary)
             if let w = seat.winner {
-                HStack {
+                // Photos are of federal members, so only look them up for federal elections.
+                let photo = election.jurisdiction == .federal ? store.photos.photo(for: w.name) : nil
+                HStack(spacing: 12) {
+                    if photo != nil { MemberAvatar(name: w.name, party: w.party, size: 56) }
                     Text(w.name).font(.title3.bold())
                     Spacer()
                     PartyChip(party: w.party, label: w.partyName)
+                }
+                if let photo {
+                    Text(photo.creditLine).font(.caption2).foregroundStyle(.tertiary).lineLimit(1)
                 }
                 HStack(spacing: 12) {
                     if let status = status(history) { Text(status).font(.subheadline.weight(.semibold)) }
@@ -103,6 +116,15 @@ struct SeatDetailView: View {
             }
         }
         .padding(.vertical, 4)
+    }
+
+    /// The winner as a current federal member in the voting records, if they are one.
+    private var currentMember: PolicyPerson? {
+        guard election.jurisdiction == .federal, let w = seat.winner,
+              let latest = store.elections.filter({ $0.jurisdiction == .federal }).map(\.year).max(),
+              election.year == latest else { return nil }
+        let key = MemberPhotos.key(w.name)
+        return store.policyData?.people.first { $0.house != "senate" && MemberPhotos.key($0.name) == key }
     }
 
     /// First-preference votes added up per party (by party name, so independents count together), largest first.

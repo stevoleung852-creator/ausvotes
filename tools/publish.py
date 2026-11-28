@@ -10,7 +10,8 @@ Historical results and boundaries stay bundled in the app.
   --fetch-econ       re-download RBA / ABS / ASIC figures first (tools/build_econ.py; needs openpyxl)
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
   --fetch-policies   re-download They Vote For You and OpenAustralia first
-                     (needs TVFY_KEY / OA_KEY env vars, or the tools/.*_key files)
+                     (needs TVFY_KEY / OA_KEY env vars, or the tools/.*_key files),
+                     then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
 Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026 and data-raw/tvfy,
@@ -85,6 +86,18 @@ def main():
         manifest["files"]["policies.json"] = entry
         print(f"policies: {len(pol['policies'])}")
 
+    if "--fetch-policies" in args:
+        # Photos are a nice-to-have: if Wikidata or Commons is down, keep the last set rather than fail.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_photos.py")])
+        if r.returncode:
+            print("fetch_photos.py failed; keeping the previous photos")
+    photos = BUNDLED / "photos.json"
+    if photos.exists():
+        data = photos.read_bytes()
+        (SITE / "photos.json").write_bytes(data)
+        manifest["files"]["photos.json"] = {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
+                                            "kind": "photos"}
+
     econ = BUNDLED / "economy.json"
     if econ.exists():
         doc = json.loads(econ.read_text())
@@ -97,7 +110,8 @@ def main():
     (SITE.parent / "index.html").write_text(
         "<!doctype html><meta charset=utf-8><title>VoteMap data</title>"
         "<p>Data feed for the VoteMap app. See <a href=v1/manifest.json>v1/manifest.json</a>.</p>"
-        "<p>Results: Victorian Electoral Commission. Voting records: They Vote For You (OpenAustralia Foundation).</p>")
+        "<p>Results: Victorian Electoral Commission. Voting records: They Vote For You (OpenAustralia Foundation). "
+        "MP photos: Wikimedia Commons, each under its own free licence (credits in photos.json).</p>")
     print(f"wrote {SITE}")
 
 

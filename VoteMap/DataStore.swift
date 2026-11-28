@@ -89,7 +89,28 @@ final class DataStore {
             if let s = Self.vecDate(newest.updated), let b = Self.vecDate(election(id)?.updated), s <= b { continue }
             apply(newest)
         }
-        policyData = Self.loadPolicies()
+    }
+
+    /// Read the larger bundled files (voting records, photos) off the main thread, so launch isn't held up.
+    func loadLocalData() async {
+        async let policies = Task.detached(priority: .userInitiated) { DataStore.loadPolicies() }.value
+        async let photoData = Task.detached(priority: .utility) {
+            DataStore.loadNewest("photos.json", as: PhotoData.self)
+        }.value
+        if policyData == nil { policyData = await policies }
+        policiesLoaded = true
+        photos = MemberPhotos(await photoData)
+    }
+
+    /// Photos of current federal MPs and senators (Wikimedia Commons), newest of downloaded and bundled.
+    /// Read off the main thread so a large photo file doesn't hold up launch; views fill in when it's ready.
+    private(set) var photos = MemberPhotos(nil)
+
+    private func loadPhotos() async {
+        let data = await Task.detached(priority: .utility) {
+            DataStore.loadNewest("photos.json", as: PhotoData.self)
+        }.value
+        photos = MemberPhotos(data)
     }
 
     private static func loadRemote(_ id: String) -> Election? {
@@ -101,8 +122,10 @@ final class DataStore {
 
     /// They Vote For You data: the site's copy if downloaded, else the bundled one.
     private(set) var policyData: PolicyData?
+    /// False until the bundled voting records have been read (screens show a spinner meanwhile).
+    private(set) var policiesLoaded = false
 
-    private static func loadPolicies() -> PolicyData? {
+    nonisolated private static func loadPolicies() -> PolicyData? {
         // Use whichever copy is newer: one downloaded from the data site, or the one shipped in the app.
         let candidates = [RemoteData.cachedFile("policies.json"),
                           Bundle.main.url(forResource: "policies", withExtension: "json", subdirectory: "Data")]
@@ -127,7 +150,7 @@ final class DataStore {
     }
 
     /// Newer of the downloaded and bundled copies of a data file.
-    static func loadNewest<T: Decodable>(_ name: String, as: T.Type) -> T? {
+    nonisolated static func loadNewest<T: Decodable>(_ name: String, as: T.Type) -> T? {
         let base = (name as NSString).deletingPathExtension
         let candidates = [RemoteData.cachedFile(name),
                           Bundle.main.url(forResource: base, withExtension: "json", subdirectory: "Data")].compactMap { $0 }
@@ -142,9 +165,11 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        if (try? await RemoteData.sync(["policies.json"]))?.isEmpty == false {
-            policyData = Self.loadPolicies()
+        let updated = (try? await RemoteData.sync(["policies.json", "photos.json"])) ?? []
+        if updated.contains("policies.json") {
+            policyData = await Task.detached(priority: .userInitiated) { DataStore.loadPolicies() }.value
         }
+        if updated.contains("photos.json") { await loadPhotos() }
     }
 
     /// Parses the electoral commission's "Saturday, 28 November 2026 23:20:16" timestamps.

@@ -8,6 +8,30 @@ struct PolicyData: Codable {
     let fetched: String
     let people: [PolicyPerson]
     let policies: [Policy]
+    /// How everyone voted in each policy's newest votes, keyed by `PolicyVote.id`. Optional for older files.
+    let divisionVotes: [String: DivisionVotes]?
+}
+
+/// Yes/No lists for one vote in Parliament (built by tools/build_data.py from They Vote For You).
+struct DivisionVotes: Codable {
+    struct Tally: Codable, Identifiable {
+        let party: String
+        /// Set for minor parties grouped under "Other".
+        let name: String
+        let a: Int
+        let n: Int
+        var id: String { party + name }
+        var partyValue: Party { Party(rawValue: party) ?? .OTH }
+        var displayName: String { name.isEmpty ? partyValue.name : name }
+    }
+    /// Current members (indices into `PolicyData.people`) who voted Yes / No.
+    let a: [Int]
+    let n: [Int]
+    /// Current members who voted against most of their party.
+    let r: [Int]?
+    /// Former members who did: name, party key, party name, electorate, "a" or "n".
+    let x: [[String]]?
+    let p: [Tally]
 }
 
 struct PolicyPerson: Codable {
@@ -145,6 +169,7 @@ struct PoliciesScreen: View {
     @State private var focusParty: Party?
     @State private var sort: PolicySort = .recent
     @State private var year: Int?
+    @Environment(\.horizontalSizeClass) private var sizeClass
 
     private var data: PolicyData? { store.policyData }
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
@@ -173,7 +198,13 @@ struct PoliciesScreen: View {
                         Section {
                             ForEach(filtered(data)) { policy in
                                 NavigationLink {
-                                    PolicyDetailView(policy: policy, data: data)
+                                    // Side by side, the detail column needs its own stack so a member's
+                                    // profile opens on top of the policy (with Back) instead of replacing it.
+                                    if sizeClass == .regular && !embedded {
+                                        NavigationStack { PolicyDetailView(policy: policy, data: data) }
+                                    } else {
+                                        PolicyDetailView(policy: policy, data: data)
+                                    }
                                 } label: {
                                     PolicyRow(policy: policy, focusParty: focusParty)
                                 }
@@ -186,6 +217,8 @@ struct PoliciesScreen: View {
                         }
                     }
                     .searchable(text: $search, prompt: "Search policies")
+                } else if !store.policiesLoaded {
+                    ProgressView("Loading voting records…")
                 } else {
                     ContentUnavailableView("No voting records", systemImage: "checklist",
                                            description: Text("Run tools/fetch_tvfy.py, then rebuild the data."))
@@ -412,7 +445,11 @@ struct PolicyDetailView: View {
                 ForEach(policy.parties) { s in
                     DisclosureGroup(isExpanded: binding(for: s.id)) {
                         ForEach(Array(members(of: s).enumerated()), id: \.offset) { _, row in
-                            MemberRow(person: row.person, agreement: row.agreement)
+                            NavigationLink {
+                                MemberProfileView(person: row.person)
+                            } label: {
+                                MemberRow(person: row.person, agreement: row.agreement)
+                            }
                         }
                         if let url = s.party.policiesPage ?? s.party.website, s.partyName.isEmpty {
                             Link(destination: url) {
@@ -435,7 +472,15 @@ struct PolicyDetailView: View {
                     if let movers = policy.movers, !movers.isEmpty {
                         MoversSummary(movers: movers)
                     }
-                    ForEach(showAllVotes ? list : Array(list.prefix(5))) { PolicyVoteRow(vote: $0) }
+                    ForEach(showAllVotes ? list : Array(list.prefix(5))) { vote in
+                        if let lists = data.divisionVotes?[vote.id] {
+                            NavigationLink { VoteDetailView(vote: vote, lists: lists, data: data) } label: {
+                                PolicyVoteRow(vote: vote, opensLink: false)
+                            }
+                        } else {
+                            PolicyVoteRow(vote: vote)
+                        }
+                    }
                     if list.count > 5 {
                         Button(showAllVotes ? "Show fewer" : "Show all \(list.count) votes") {
                             withAnimation { showAllVotes.toggle() }
@@ -445,7 +490,7 @@ struct PolicyDetailView: View {
                 } header: {
                     Text("Who brought these votes")
                 } footer: {
-                    Text("Who moved each motion, bill or amendment, with their party at the time. Some votes, like procedural ones, don't name anyone. Tap a vote to read it on They Vote For You.")
+                    Text("Who moved each motion, bill or amendment, with their party at the time. Some votes, like procedural ones, don't name anyone. Tap a recent vote to see how every member voted; older ones open on They Vote For You.")
                 }
             }
 
@@ -471,7 +516,7 @@ struct PolicyDetailView: View {
                     Label("See the votes on They Vote For You", systemImage: "arrow.up.right.square")
                 }
             } footer: {
-                Text("Current federal MPs and senators only. Data from \(data.source).")
+                Text("Current federal MPs and senators only. Data from \(data.source). Photos from Wikimedia Commons: touch and hold a photo for its credit.")
             }
         }
         .sheet(isPresented: $showAssistant) { PolicyAssistantView(policy: policy) }
@@ -534,7 +579,7 @@ private struct PartyStanceRow: View {
     }
 }
 
-private struct SpeechRow: View {
+struct SpeechRow: View {
     let speech: Speech
     var body: some View {
         Link(destination: URL(string: speech.url) ?? URL(string: "https://www.openaustralia.org.au")!) {
@@ -571,7 +616,8 @@ private struct MemberRow: View {
     let person: PolicyPerson
     let agreement: Double
     var body: some View {
-        HStack {
+        HStack(spacing: 12) {
+            MemberAvatar(name: person.name, party: person.party)
             VStack(alignment: .leading, spacing: 1) {
                 Text(person.name).font(.subheadline)
                 Text(person.house == "senate" ? "Senator for \(person.electorate)" : "Member for \(person.electorate)")
@@ -637,28 +683,36 @@ private struct FlowChips: View {
 
 private struct PolicyVoteRow: View {
     let vote: PolicyVote
+    /// Off when the row sits inside a link to the in-app Yes/No screen.
+    var opensLink = true
     @Environment(\.openURL) private var openURL
 
     var body: some View {
-        Button { if let u = vote.url { openURL(u) } } label: {
-            VStack(alignment: .leading, spacing: 4) {
-                Text(vote.title).font(.subheadline).foregroundStyle(.primary).lineLimit(3)
-                Text("\(vote.displayDate) · \(vote.house == "senate" ? "Senate" : "House") · \(vote.passed ? "Passed" : "Failed")")
-                    .font(.caption).foregroundStyle(.secondary)
-                if !vote.mover.isEmpty || vote.moverPartyName == "Government" {
-                    HStack(spacing: 5) {
-                        Circle().fill(vote.party?.color ?? Party.OTH.color).frame(width: 7, height: 7)
-                        Text(vote.mover.isEmpty ? "Moved by the Government"
-                             : "Moved by \(vote.mover)\(vote.moverPartyLabel.isEmpty ? "" : " (\(vote.moverPartyLabel))")")
-                            .font(.caption.weight(.medium))
-                            .foregroundStyle(.primary)
-                    }
+        if opensLink {
+            Button { if let u = vote.url { openURL(u) } } label: { content }
+                .buttonStyle(.plain)
+        } else {
+            content
+        }
+    }
+
+    private var content: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(vote.title).font(.subheadline).foregroundStyle(.primary).lineLimit(3)
+            Text("\(vote.displayDate) · \(vote.house == "senate" ? "Senate" : "House") · \(vote.passed ? "Passed" : "Failed")")
+                .font(.caption).foregroundStyle(.secondary)
+            if !vote.mover.isEmpty || vote.moverPartyName == "Government" {
+                HStack(spacing: 5) {
+                    Circle().fill(vote.party?.color ?? Party.OTH.color).frame(width: 7, height: 7)
+                    Text(vote.mover.isEmpty ? "Moved by the Government"
+                         : "Moved by \(vote.mover)\(vote.moverPartyLabel.isEmpty ? "" : " (\(vote.moverPartyLabel))")")
+                        .font(.caption.weight(.medium))
+                        .foregroundStyle(.primary)
                 }
             }
-            .padding(.vertical, 2)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .contentShape(Rectangle())
         }
-        .buttonStyle(.plain)
+        .padding(.vertical, 2)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .contentShape(Rectangle())
     }
 }

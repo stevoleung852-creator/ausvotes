@@ -4,6 +4,10 @@
 Reads the policy files saved by fetch_tvfy.py and keeps a small cache in data-raw/tvfy/divisions.json.
 Only votes not already in the cache are downloaded, so after the first run this takes seconds.
 
+It also keeps how every member voted (Yes/No) for each policy's RECENT_PER_POLICY newest votes, in
+data-raw/tvfy/division_votes.json (people listed once, votes as person ids), so the app can show a vote's
+Yes/No list without calling the API itself.
+
 For each vote we keep: title, date, house, ayes/noes, a short plain-text summary, any bills, and the
 mover ("introduced by Greens Senator [Sarah Hanson-Young]..."). The mover's party is taken from how
 parties were recorded in that same vote, so it's correct for the time (e.g. an MP who later changed party).
@@ -23,6 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TVFY = ROOT / "data-raw" / "tvfy"
 CACHE = TVFY / "divisions.json"
+VOTES = TVFY / "division_votes.json"
+RECENT_PER_POLICY = 10
 KEY_FILE = ROOT / "tools" / ".tvfy_key"
 API = "https://theyvoteforyou.org.au/api/v1/"
 
@@ -80,17 +86,42 @@ def get(path, key):
         return json.load(r)
 
 
+def keep_votes(store, div_id, votes):
+    """Record who voted aye/no in one division. Party is kept per vote only when it differs from the
+    person's usual party (someone who later changed party)."""
+    people = store.setdefault("people", {})
+    aye, no, party_then = [], [], {}
+    for v in votes:
+        m = v.get("member", {})
+        pid = str((m.get("person") or {}).get("id") or "")
+        if not pid:
+            continue
+        name = f"{m.get('first_name', '')} {m.get('last_name', '')}".strip()
+        party = m.get("party") or ""
+        if pid not in people:
+            people[pid] = [name, party, m.get("electorate") or ""]
+        if party != people[pid][1]:
+            party_then[pid] = party
+        (aye if v.get("vote") == "aye" else no).append(int(pid))
+    store.setdefault("divisions", {})[str(div_id)] = {"a": sorted(aye), "n": sorted(no), **({"pp": party_then} if party_then else {})}
+
+
 def main():
     key = os.environ.get("TVFY_KEY") or (KEY_FILE.read_text().strip() if KEY_FILE.exists() else "")
     if not key:
         sys.exit(f"Put your They Vote For You API key in {KEY_FILE}")
-    wanted = set()
+    wanted, recent = set(), set()
     for f in (TVFY / "policies").glob("*.json"):
-        for pd in json.loads(f.read_text()).get("policy_divisions", []):
+        pds = json.loads(f.read_text()).get("policy_divisions", [])
+        for pd in pds:
             wanted.add(pd["division"]["id"])
+        newest = sorted(pds, key=lambda pd: pd["division"].get("date", ""), reverse=True)[:RECENT_PER_POLICY]
+        recent.update(pd["division"]["id"] for pd in newest)
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
-    todo = sorted(i for i in wanted if str(i) not in cache)
-    print(f"{len(wanted)} votes in policies, {len(todo)} to download")
+    votes = json.loads(VOTES.read_text()) if VOTES.exists() else {}
+    have_votes = set(votes.get("divisions", {}))
+    todo = sorted(i for i in wanted if str(i) not in cache or (i in recent and str(i) not in have_votes))
+    print(f"{len(wanted)} votes in policies ({len(recent)} recent), {len(todo)} to download")
     lock, failed, done = threading.Lock(), [], [0]
 
     def one(i):
@@ -103,6 +134,8 @@ def main():
                    "mover": find_mover(d.get("summary"), d.get("votes") or [])}
             with lock:
                 cache[str(i)] = rec
+                if i in recent:
+                    keep_votes(votes, i, d.get("votes") or [])
         except Exception as e:  # keep going; report at the end
             with lock:
                 failed.append((i, str(e)))
@@ -111,11 +144,18 @@ def main():
             if done[0] % 200 == 0:
                 print(f"{done[0]}/{len(todo)}")
                 CACHE.write_text(json.dumps(cache, separators=(",", ":")))
+                VOTES.write_text(json.dumps(votes, separators=(",", ":")))
         time.sleep(0.15)
 
     with ThreadPoolExecutor(max_workers=3) as pool:
         list(pool.map(one, todo))
     CACHE.write_text(json.dumps(cache, separators=(",", ":"), sort_keys=True))
+    # Drop Yes/No lists for votes that are no longer among a policy's newest.
+    votes["divisions"] = {k: v for k, v in votes.get("divisions", {}).items() if int(k) in recent}
+    used = {str(p) for d in votes["divisions"].values() for p in d["a"] + d["n"]}
+    votes["people"] = {k: v for k, v in votes.get("people", {}).items() if k in used}
+    VOTES.write_text(json.dumps(votes, separators=(",", ":"), sort_keys=True))
+    print(f"Yes/No lists kept for {len(votes['divisions'])} recent votes")
     named = sum(1 for i in wanted if (cache.get(str(i)) or {}).get("mover"))
     print(f"Saved {len(cache)} votes; {named}/{len(wanted)} name who moved them")
     for i, err in failed[:20]:
