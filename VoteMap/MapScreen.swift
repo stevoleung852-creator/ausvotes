@@ -80,60 +80,74 @@ struct MapScreen: View {
         let pieces = pieces(for: election)
 
         StackRoot(embedded: embedded) {
-            MapReader { proxy in
-                Map(position: $camera, interactionModes: [.pan, .zoom]) {
-                    // In "Party vote %" mode, grey out the base map so a green or blue party's
-                    // shading isn't lost against green land or blue sea. Town names stay on top.
-                    if colorMode == .strength {
-                        MapPolygon(coordinates: Self.greyWash)
-                            .foregroundStyle(Color(white: 0.9).opacity(0.88))
+            // Wide screens (iPad, unfolded iPhone Duo): the electorate's details sit beside the map,
+            // which stays usable and undimmed. Map and panel take half the screen each (on the Duo
+            // that puts the divider on the fold). Narrow screens use a half-height sheet instead.
+            GeometryReader { geo in
+                let total = geo.size.width + geo.safeAreaInsets.leading + geo.safeAreaInsets.trailing
+                HStack(spacing: 0) {
+                    MapReader { proxy in
+                        Map(position: $camera, interactionModes: [.pan, .zoom]) {
+                            // In "Party vote %" mode, grey out the base map so a green or blue party's
+                            // shading isn't lost against green land or blue sea. Town names stay on top.
+                            if colorMode == .strength {
+                                MapPolygon(coordinates: Self.greyWash)
+                                    .foregroundStyle(Color(white: 0.9).opacity(0.88))
+                                    .mapOverlayLevel(level: .aboveRoads)
+                            }
+                            ForEach(pieces) { piece in
+                                let seat = seatsByMap[piece.seatName]
+                                let isSelected = selectedSeat?.mapName == piece.seatName
+                                MapPolygon(piece.polygon)
+                                    .foregroundStyle(fill(for: seat))
+                                    .stroke(isSelected ? Color.primary : Color.white.opacity(0.8),
+                                            lineWidth: isSelected ? 2.5 : 0.6)
+                            }
+                            // Keep place names and road labels drawn on top of the electorate colours.
                             .mapOverlayLevel(level: .aboveRoads)
-                    }
-                    ForEach(pieces) { piece in
-                        let seat = seatsByMap[piece.seatName]
-                        let isSelected = selectedSeat?.mapName == piece.seatName
-                        MapPolygon(piece.polygon)
-                            .foregroundStyle(fill(for: seat))
-                            .stroke(isSelected ? Color.primary : Color.white.opacity(0.8),
-                                    lineWidth: isSelected ? 2.5 : 0.6)
-                    }
-                    // Keep place names and road labels drawn on top of the electorate colours.
-                    .mapOverlayLevel(level: .aboveRoads)
 
-                    ForEach(visibleLabels(election)) { shape in
-                        Annotation("", coordinate: shape.labelPoint.coordinate, anchor: .center) {
-                            Text(shape.name)
-                                .font(.caption2.weight(.bold))
-                                .foregroundStyle(.white)
-                                .padding(.horizontal, 5).padding(.vertical, 2)
-                                .background(.black.opacity(0.55), in: .capsule)
-                                .allowsHitTesting(false)
+                            ForEach(visibleLabels(election)) { shape in
+                                Annotation("", coordinate: shape.labelPoint.coordinate, anchor: .center) {
+                                    Text(shape.name)
+                                        .font(.caption2.weight(.bold))
+                                        .foregroundStyle(.white)
+                                        .padding(.horizontal, 5).padding(.vertical, 2)
+                                        .background(.black.opacity(0.55), in: .capsule)
+                                        .allowsHitTesting(false)
+                                }
+                                .annotationTitles(.hidden)
+                            }
                         }
-                        .annotationTitles(.hidden)
+                        .onMapCameraChange(frequency: .onEnd) { ctx in visibleRect = ctx.rect }
+                        .mapStyle(.standard(elevation: .flat, pointsOfInterest: .excludingAll))
+                        // Dark-mode map labels (grey text, dark halo) disappear on party colours;
+                        // light-mode labels have a white halo that stays readable on any fill.
+                        .environment(\.colorScheme, .light)
+                        .onTapGesture { point in
+                            guard let coord = proxy.convert(point, from: .local),
+                                  let election else { return }
+                            let mp = MKMapPoint(coord)
+                            if let shape = store.shapes(election.boundarySet).first(where: { $0.contains(mp) }) {
+                                selectedSeat = seatsByMap[shape.name]
+                            }
+                        }
+                    }
+                    .safeAreaInset(edge: .top) {
+                        VStack(spacing: 0) {
+                            YearStrip()
+                            if let election { CountingBanner(election: election) }
+                        }
+                        .background(.bar)
+                    }
+                    .safeAreaInset(edge: .bottom) { legend(election).padding(.bottom, 4) }
+                    if sizeClass == .regular, let seat = selectedSeat, let election {
+                        sidePanel(seat, election)
+                            .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
+                            .transition(.move(edge: .trailing))
                     }
                 }
-                .onMapCameraChange(frequency: .onEnd) { ctx in visibleRect = ctx.rect }
-                .mapStyle(.standard(elevation: .flat, pointsOfInterest: .excludingAll))
-                // Dark-mode map labels (grey text, dark halo) disappear on party colours;
-                // light-mode labels have a white halo that stays readable on any fill.
-                .environment(\.colorScheme, .light)
-                .onTapGesture { point in
-                    guard let coord = proxy.convert(point, from: .local),
-                          let election else { return }
-                    let mp = MKMapPoint(coord)
-                    if let shape = store.shapes(election.boundarySet).first(where: { $0.contains(mp) }) {
-                        selectedSeat = seatsByMap[shape.name]
-                    }
-                }
+                .animation(.snappy, value: selectedSeat == nil)
             }
-            .safeAreaInset(edge: .top) {
-                VStack(spacing: 0) {
-                    YearStrip()
-                    if let election { CountingBanner(election: election) }
-                }
-                .background(.bar)
-            }
-            .safeAreaInset(edge: .bottom) { legend(election).padding(.bottom, 4) }
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) { JurisdictionMenu() }
@@ -141,29 +155,6 @@ struct MapScreen: View {
                     colourMenu
                     placesMenu
                 }
-            }
-            // Wide screens (iPad, unfolded iPhone Duo): a side panel next to the map, which stays
-            // usable and undimmed; tap another electorate to switch. Narrow screens: a half-height sheet.
-            .inspector(isPresented: Binding(get: { sizeClass == .regular && selectedSeat != nil },
-                                            set: { if !$0 { selectedSeat = nil } })) {
-                Group {
-                    if let seat = selectedSeat, let election {
-                        VStack(spacing: 0) {
-                            HStack {
-                                Text(seat.name).font(.title3.bold()).lineLimit(1)
-                                Spacer()
-                                Button("Close", systemImage: "xmark") { selectedSeat = nil }
-                                    .labelStyle(.iconOnly)
-                                    .buttonStyle(.bordered)
-                                    .buttonBorderShape(.circle)
-                            }
-                            .padding(.horizontal, 20).padding(.top, 16).padding(.bottom, 4)
-                            SeatDetailView(seat: seat, election: election, setsNavigationTitle: false)
-                        }
-                        .id(seat.id)
-                    }
-                }
-                .inspectorColumnWidth(min: 340, ideal: 400, max: 480)
             }
             .sheet(item: Binding(get: { sizeClass == .regular ? nil : selectedSeat },
                                  set: { selectedSeat = $0 })) { seat in
@@ -182,6 +173,25 @@ struct MapScreen: View {
                 camera = .region(Self.region(places(for: app.jurisdiction)[0]))
             }
         }
+    }
+
+    /// Electorate details beside the map on wide screens.
+    private func sidePanel(_ seat: Seat, _ election: Election) -> some View {
+        VStack(spacing: 0) {
+            HStack {
+                Text(seat.name).font(.title3.bold()).lineLimit(1)
+                Spacer()
+                Button("Close", systemImage: "xmark") { selectedSeat = nil }
+                    .labelStyle(.iconOnly)
+                    .buttonStyle(.bordered)
+                    .buttonBorderShape(.circle)
+            }
+            .padding(.horizontal, 20).padding(.top, 16).padding(.bottom, 4)
+            SeatDetailView(seat: seat, election: election, setsNavigationTitle: false)
+        }
+        .id(seat.id)
+        .background(Color(.systemGroupedBackground).ignoresSafeArea())
+        .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
     }
 
     // MARK: Controls
