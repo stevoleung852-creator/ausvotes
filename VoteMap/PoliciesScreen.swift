@@ -271,12 +271,19 @@ struct SplitBar: View {
                 .clipShape(.capsule)
             }
             .frame(height: 8)
-            HStack(spacing: 10) {
+            // "for" under the left end, "mixed" centred, "against" under the right end of the bar.
+            ZStack {
                 Text("\(pct(split.forCount))% for").foregroundStyle(.green)
-                if split.mixed > 0 { Text("\(pct(split.mixed))% mixed").foregroundStyle(.secondary) }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                if split.mixed > 0 {
+                    Text("\(pct(split.mixed))% mixed").foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity, alignment: .center)
+                }
                 Text("\(pct(split.against))% against").foregroundStyle(.red)
+                    .frame(maxWidth: .infinity, alignment: .trailing)
             }
             .font(.caption2.weight(.medium).monospacedDigit())
+            .lineLimit(1)
         }
         .padding(.top, 2)
         .accessibilityElement()
