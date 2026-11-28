@@ -1,0 +1,6748 @@
+{{Short description|none}}
+{{Use dmy dates|date=January 2018}}
+{{Use Australian English|date=January 2018}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title        = Queensland state election, 31 January 2015
+| house        = [[Legislative Assembly of Queensland|Legislative Assembly]]
+| series       = Queensland state election
+| back         = 2012
+| forward      = 2017
+| enrolled     = 2,981,145
+| total_votes  = 2,679,874
+| turnout %    = 89.89
+| turnout chg  = −1.11
+| informal     = 56,431
+| informal %   = 2.11
+| informal chg = −0.05
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal National
+  |votes       = 1,084,060
+  |votes %     = 41.32
+  |votes chg   = –8.33
+  |seats       = 42
+  |seats chg   = –34
+}}
+{{Australian elections/Party summary|
+  |party_id    = Labor QLD
+  |government = yes
+  |votes       = 983,054
+  |votes %     = 37.47
+  |votes chg   = +10.81
+  |seats       = 44
+  |seats chg   = +35
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens QLD
+  |party       = [[Queensland Greens|Greens]]
+  |votes       = 221,157
+  |votes %     = 8.43
+  |votes chg   = +0.90
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Palmer United Party
+  |votes       = 133,929
+  |votes %     = 5.11
+  |votes chg   = +5.11
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Katter's Australian Party
+  |votes       = 50,588
+  |votes %     = 1.93
+  |votes chg   = –9.61
+  |seats       = 2
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Family First
+  |votes       = 31,231
+  |votes %     = 1.19
+  |votes chg   = –0.17
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = One Nation
+  |votes       = 24,111
+  |votes %     = 0.92
+  |votes chg   = +0.82
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 95,313
+  |votes %     = 3.63
+  |votes chg   = +0.47
+  |seats       = 1
+  |seats chg   = −1
+}}
+{{Australian elections/Total row |
+  |total_votes = 2,623,443
+  |total_seats = 89
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor QLD
+  |2pp votes 1 = 
+  |2pp % 1     = 51.1
+  |2pp chg 1   = +14.0
+  |party id 2  = Liberal National
+  |2pp votes 2 = 
+  |2pp % 2     = 48.9
+  |2pp chg 2   = −14.0
+}}
+| colspan=7 |<sup>* The statewide two-party preferred summary is [https://www.abc.net.au/news/2015-02-17/final-queensland-election-results-preferences-and-a-new-pendulum/9388558 an estimate calculated] by [[Antony Green]].</sup>
+{{Australian elections/End}}
+This is a list of [[Electoral districts of Queensland|electoral district]] results for the [[2015 Queensland state election|Queensland 2015 election]].
+
+==Results by electoral district==
+===Albert===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Albert|Albert]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district1.html 2015 State General Election - Albert - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Boothman]]
+|party = Liberal National
+|votes = 13,597
+|percentage = 43.13
+|change = −6.46
+}}
+{{Election box candidate AU party|
+|candidate = [[Melissa McMahon]]
+|party = Labor QLD
+|votes = 11,145
+|percentage = 35.35
+|change = +6.99
+}}
+{{Election box candidate AU party|
+|candidate = Blair Brewster
+|party = Palmer United Party
+|votes = 3,428
+|percentage = 10.87
+|change = +10.87
+}}
+{{Election box candidate AU party|
+|candidate = Jane Cajdler
+|party = Greens QLD
+|votes = 1,923
+|percentage = 6.10
+|change = +0.70
+}}
+{{Election box candidate AU party|
+|candidate = Amanda Best
+|party = Family First
+|votes = 1,434
+|percentage = 4.55
+|change = −1.24
+}}
+{{Election box formal|
+|votes = 31,527
+|percentage = 97.21
+|change = +0.04
+}}
+{{Election box informal|
+|votes = 906
+|percentage = 2.79
+|change = −0.04
+}}
+{{Election box turnout|
+|votes = 32,433
+|percentage = 88.33
+|change = −3.09
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Boothman]]
+|party = Liberal National
+|votes = 14,872
+|percentage = 51.67
+|change = −10.22
+}}
+{{Election box candidate AU party|
+|candidate = [[Melissa McMahon]]
+|party = Labor QLD
+|votes = 13,911
+|percentage = 48.33
+|change = +10.22
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −10.22
+}}
+{{Election box end}}
+
+===Algester===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Algester|Algester]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district2.html 2015 State General Election - Algester - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Leeanne Enoch]]
+|party = Labor QLD
+|votes = 14,089
+|percentage = 49.56
+|change = +15.71
+}}
+{{Election box candidate AU party|
+|candidate = [[Anthony Shorten]]
+|party = Liberal National
+|votes = 11,247
+|percentage = 39.56
+|change = −11.16
+}}
+{{Election box candidate AU party|
+|candidate = Susan Wolf
+|party = Greens QLD
+|votes = 2,056
+|percentage = 7.23
+|change = +0.28
+}}
+{{Election box candidate AU party|
+|candidate = Kevin Forshaw
+|party = Independent
+|votes = 1,037
+|percentage = 3.65
+|change = +3.65
+}}
+{{Election box formal|
+|votes = 28,429
+|percentage = 97.67
+|change = +0.34
+}}
+{{Election box informal|
+|votes = 679
+|percentage = 2.33
+|change = −0.34
+}}
+{{Election box turnout|
+|votes = 29,108
+|percentage = 90.55
+|change = −2.27
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leeanne Enoch]]
+|party = Labor QLD
+|votes = 15,594
+|percentage = 56.99
+|change = +16.14
+}}
+{{Election box candidate AU party|
+|candidate = [[Anthony Shorten]]
+|party = Liberal National
+|votes = 11,770
+|percentage = 43.01
+|change = −16.14
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +16.14
+}}
+{{Election box end}}
+
+===Ashgrove===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Ashgrove|Ashgrove]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district3.html 2015 State General Election - Ashgrove - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|party = Labor QLD
+|votes = 13,372
+|percentage = 44.45
+|change = +7.85
+}}
+{{Election box candidate AU party|
+|candidate = [[Campbell Newman]]
+|party = Liberal National
+|votes = 13,125
+|percentage = 43.63
+|change = −8.18
+}}
+{{Election box candidate AU party|
+|candidate = Robert Hogg
+|party = Greens QLD
+|votes = 3,047
+|percentage = 10.13
+|change = +0.96
+}}
+{{Election box candidate AU party|
+|candidate = Connie Cicchini
+|party = Independent
+|votes = 279
+|percentage = 0.93
+|change = +0.39
+}}
+{{Election box candidate AU party|
+|candidate = Peter Jeremijenko
+|party = Independent
+|votes = 261
+|percentage = 0.87
+|change = +0.33
+}}
+{{Election box formal|
+|votes = 30,084
+|percentage = 98.97
+|change = −0.25
+}}
+{{Election box informal|
+|votes = 313
+|percentage = 1.03
+|change = +0.25
+}}
+{{Election box turnout|
+|votes = 30,397
+|percentage = 91.34
+|change = −1.06
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|party = Labor QLD
+|votes = 16,009
+|percentage = 54.25
+|change = +9.95
+}}
+{{Election box candidate AU party|
+|candidate = [[Campbell Newman]]
+|party = Liberal National
+|votes = 13,498
+|percentage = 45.75
+|change = −9.95
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +9.95
+}}
+{{Election box end}}
+
+===Aspley===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Aspley|Aspley]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district4.html 2015 State General Election - Aspley - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tracy Davis]]
+|party = Liberal National
+|votes = 14,868
+|percentage = 52.41
+|change = −13.02
+}}
+{{Election box candidate AU party|
+|candidate = Gayle Dallaston
+|party = Labor QLD
+|votes = 10,835
+|percentage = 38.20
+|change = +14.65
+}}
+{{Election box candidate AU party|
+|candidate = Noel Clothier
+|party = Greens QLD
+|votes = 2,663
+|percentage = 9.39
+|change = +1.96
+}}
+{{Election box formal|
+|votes = 28,366
+|percentage = 98.28
+|change = −0.12
+}}
+{{Election box informal|
+|votes = 497
+|percentage = 1.72
+|change = +0.12
+}}
+{{Election box turnout|
+|votes = 28,863
+|percentage = 91.95
+|change = −2.47
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tracy Davis]]
+|party = Liberal National
+|votes = 15,276
+|percentage = 55.17
+|change = −16.58
+}}
+{{Election box candidate AU party|
+|candidate = Gayle Dallaston
+|party = Labor QLD
+|votes = 12,412
+|percentage = 44.83
+|change = +16.58
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −16.58
+}}
+{{Election box end}}
+
+===Barron River===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Barron River|Barron River]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district5.html 2015 State General Election - Barron River - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Trout (Australian politician)|Michael Trout]]
+|party = Liberal National
+|votes = 13,866
+|percentage = 41.60
+|change = −4.11
+}}
+{{Election box candidate AU party|
+|candidate = [[Craig Crawford (politician)|Craig Crawford]]
+|party = Labor QLD
+|votes = 13,138
+|percentage = 39.41
+|change = +11.57
+}}
+{{Election box candidate AU party|
+|candidate = Noel Castley-Wright
+|party = Greens QLD
+|votes = 3,392
+|percentage = 10.18
+|change = +1.02
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Schebella
+|party = Palmer United Party
+|votes = 2,937
+|percentage = 8.81
+|change = +8.81
+}}
+{{Election box formal|
+|votes = 33,333
+|percentage = 97.91
+|change = +0.16
+}}
+{{Election box informal|
+|votes = 710
+|percentage = 2.09
+|change = −0.16
+}}
+{{Election box turnout|
+|votes = 34,043
+|percentage = 88.49
+|change = −0.98
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Craig Crawford (politician)|Craig Crawford]]
+|party = Labor QLD
+|votes = 16,764
+|percentage = 53.12
+|change = +12.60
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Trout (Australian politician)|Michael Trout]]
+|party = Liberal National
+|votes = 14,794
+|percentage = 46.88
+|change = −12.60
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +12.60
+}}
+{{Election box end}}
+
+===Beaudesert===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Beaudesert|Beaudesert]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district6.html 2015 State General Election - Beaudesert - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jon Krause]]
+|party = Liberal National
+|votes = 15,086
+|percentage = 47.47
+|change = +0.36
+}}
+{{Election box candidate AU party|
+|candidate = Kay Hohenhaus
+|party = Labor QLD
+|votes = 9,281
+|percentage = 29.20
+|change = +15.23
+}}
+{{Election box candidate AU party|
+|candidate = Pietro Agnoletto
+|party = Greens QLD
+|votes = 2,613
+|percentage = 8.22
+|change = −0.11
+}}
+{{Election box candidate AU party|
+|candidate = Robert Bowyer
+|party = One Nation
+|votes = 2,145
+|percentage = 6.75
+|change = +4.16
+}}
+{{Election box candidate AU party|
+|candidate = Adele Ishaac
+|party = Palmer United Party
+|votes = 1,989
+|percentage = 6.26
+|change = +6.26
+}}
+{{Election box candidate AU party|
+|candidate = Jeremy Fredericks
+|party = Family First
+|votes = 668
+|percentage = 2.10
+|change = +0.47
+}}
+{{Election box formal|
+|votes = 31,782
+|percentage = 97.69
+|change = −0.16
+}}
+{{Election box informal|
+|votes = 753
+|percentage = 2.31
+|change = +0.16
+}}
+{{Election box turnout|
+|votes = 32,535
+|percentage = 91.28
+|change = −1.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jon Krause]]
+|party = Liberal National
+|votes = 16,440
+|percentage = 57.53
+|change = −3.03
+}}
+{{Election box candidate AU party|
+|candidate = Kay Hohenhaus
+|party = Labor QLD
+|votes = 12,138
+|percentage = 42.47
+|change = +3.03
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −3.03
+}}
+{{Election box end}}
+
+===Brisbane Central===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Brisbane Central|Brisbane Central]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district7.html 2015 State General Election - Brisbane Central - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Robert Cavallucci]]
+|party = Liberal National
+|votes = 12,042
+|percentage = 41.81
+|change = −6.89
+}}
+{{Election box candidate AU party|
+|candidate = [[Grace Grace]]
+|party = Labor QLD
+|votes = 10,590
+|percentage = 36.77
+|change = +3.10
+}}
+{{Election box candidate AU party|
+|candidate = Kirsten Lovejoy
+|party = Greens QLD
+|votes = 5,355
+|percentage = 18.59
+|change = +3.26
+}}
+{{Election box candidate AU party|
+|candidate = Kai Jones
+|party = Independent
+|votes = 815
+|percentage = 2.83
+|change = +0.53
+}}
+{{Election box formal|
+|votes = 28,802
+|percentage = 98.36
+|change = +0.01
+}}
+{{Election box informal|
+|votes = 481
+|percentage = 1.64
+|change = −0.01
+}}
+{{Election box turnout|
+|votes = 29,283
+|percentage = 84.96
+|change = −1.93
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Grace Grace]]
+|party = Labor QLD
+|votes = 14,334
+|percentage = 53.25
+|change = +8.13
+}}
+{{Election box candidate AU party|
+|candidate = [[Robert Cavallucci]]
+|party = Liberal National
+|votes = 12,584
+|percentage = 46.75
+|change = −8.13
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +8.13
+}}
+{{Election box end}}
+
+===Broadwater===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Broadwater|Broadwater]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district8.html 2015 State General Election - Broadwater - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Verity Barton]]
+|party = Liberal National
+|votes = 13,537
+|percentage = 47.46
+|change = −3.84
+}}
+{{Election box candidate AU party|
+|candidate = Penny Toland
+|party = Labor QLD
+|votes = 8,844
+|percentage = 31.01
+|change = −0.64
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Kwon
+|party = Greens QLD
+|votes = 2,145
+|percentage = 7.52
+|change = +4.31
+}}
+{{Election box candidate AU party|
+|candidate = Gueorgui Sokolov
+|party = Palmer United Party
+|votes = 1,696
+|percentage = 5.95
+|change = +5.95
+}}
+{{Election box candidate AU party|
+|candidate = Phil Pollock
+|party = One Nation
+|votes = 1,061
+|percentage = 3.72
+|change = +3.72
+}}
+{{Election box candidate AU party|
+|candidate = Stuart Ballantyne
+|party = Family First
+|votes = 988
+|percentage = 3.46
+|change = +1.63
+}}
+{{Election box candidate AU party|
+|candidate = Amin-Reza Javanmard
+|party = Independent
+|votes = 252
+|percentage = 0.88
+|change = +0.88
+}}
+{{Election box formal|
+|votes = 28,523
+|percentage = 97.44
+|change = −0.27
+}}
+{{Election box informal|
+|votes = 748
+|percentage = 2.56
+|change = +0.27
+}}
+{{Election box turnout|
+|votes = 29,271
+|percentage = 86.62
+|change = −1.95
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Verity Barton]]
+|party = Liberal National
+|votes = 14,544
+|percentage = 57.19
+|change = −4.10
+}}
+{{Election box candidate AU party|
+|candidate = Penny Toland
+|party = Labor QLD
+|votes = 10,885
+|percentage = 42.81
+|change = +4.10
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −4.10
+}}
+{{Election box end}}
+
+===Buderim===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Buderim|Buderim]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district9.html 2015 State General Election - Buderim - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Steve Dickson]]
+|party = Liberal National
+|votes = 15,297
+|percentage = 52.62
+|change = −9.55
+}}
+{{Election box candidate AU party|
+|candidate = Elaine Hughes
+|party = Labor QLD
+|votes = 6,627
+|percentage = 22.80
+|change = +6.61
+}}
+{{Election box candidate AU party|
+|candidate = Tess Lazarus
+|party = Palmer United Party
+|votes = 3,781
+|percentage = 13.01
+|change = +13.01
+}}
+{{Election box candidate AU party|
+|candidate = Susan Etheridge
+|party = Greens QLD
+|votes = 3,366
+|percentage = 11.58
+|change = +0.93
+}}
+{{Election box formal|
+|votes = 29,071
+|percentage = 97.90
+|change = −0.15
+}}
+{{Election box informal|
+|votes = 625
+|percentage = 2.10
+|change = +0.15
+}}
+{{Election box turnout|
+|votes = 29,696
+|percentage = 89.75
+|change = −0.01
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steve Dickson]]
+|party = Liberal National
+|votes = 16,353
+|percentage = 62.16
+|change = −13.85
+}}
+{{Election box candidate AU party|
+|candidate = Elaine Hughes
+|party = Labor QLD
+|votes = 9,954
+|percentage = 37.84
+|change = +13.85
+}}
+{{Election box hold AU party
+|winner = Liberal National
+|swing = −13.85
+}}
+{{Election box end}}
+
+===Bulimba===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Bulimba|Bulimba]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district10.html 2015 State General Election - Bulimba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Di Farmer]]
+|party = Labor QLD
+|votes = 14,539
+|percentage = 47.72
+|change = +4.81
+}}
+{{Election box candidate AU party|
+|candidate = [[Aaron Dillaway]]
+|party = Liberal National
+|votes = 12,755
+|percentage = 41.87
+|change = −4.83
+}}
+{{Election box candidate AU party|
+|candidate = David Hale
+|party = Greens QLD
+|votes = 3,173
+|percentage = 10.41
+|change = +0.02
+}}
+{{Election box formal|
+|votes = 30,467
+|percentage = 98.54
+|change = +0.27
+}}
+{{Election box informal|
+|votes = 450
+|percentage = 1.46
+|change = −0.27
+}}
+{{Election box turnout|
+|votes = 30,917
+|percentage = 90.18
+|change = −0.93
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Di Farmer]]
+|party = Labor QLD
+|votes = 16,741
+|percentage = 56.14
+|change = +6.28
+}}
+{{Election box candidate AU party|
+|candidate = [[Aaron Dillaway]]
+|party = Liberal National
+|votes = 13,077
+|percentage = 43.86
+|change = −6.28
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +6.28
+}}
+{{Election box end}}
+
+===Bundaberg===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Bundaberg|Bundaberg]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district11.html 2015 State General Election - Bundaberg - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jack Dempsey (politician)|Jack Dempsey]]
+|party = Liberal National
+|votes = 11,128
+|percentage = 41.45
+|change = −11.71
+}}
+{{Election box candidate AU party|
+|candidate = [[Leanne Donaldson]]
+|party = Labor QLD
+|votes = 10,654
+|percentage = 39.68
+|change = +15.96
+}}
+{{Election box candidate AU party|
+|candidate = Robert Brown
+|party = Palmer United Party
+|votes = 3,208
+|percentage = 11.95
+|change = +11.95
+}}
+{{Election box candidate AU party|
+|candidate = Meg Anderson
+|party = Greens QLD
+|votes = 1,112
+|percentage = 4.14
+|change = +1.20
+}}
+{{Election box candidate AU party|
+|candidate = Richard Freudenberg
+|party = Independent
+|votes = 746
+|percentage = 2.78
+|change = +2.78
+}}
+{{Election box formal|
+|votes = 26,848
+|percentage = 97.81
+|change = +0.21
+}}
+{{Election box informal|
+|votes = 602
+|percentage = 2.19
+|change = −0.21
+}}
+{{Election box turnout|
+|votes = 27,450
+|percentage = 91.67
+|change = +0.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leanne Donaldson]]
+|party = Labor QLD
+|votes = 12,783
+|percentage = 51.62
+|change = +19.79
+}}
+{{Election box candidate AU party|
+|candidate = [[Jack Dempsey (politician)|Jack Dempsey]]
+|party = Liberal National
+|votes = 11,980
+|percentage = 48.38
+|change = −19.79
+}}
+{{Election box gain AU party
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +19.79
+}}
+{{Election box end}}
+
+===Bundamba===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Bundamba|Bundamba]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district12.html 2015 State General Election - Bundamba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jo-Ann Miller]]
+|party = Labor QLD
+|votes = 20,413
+|percentage = 61.20
+|change = +22.27
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Fenton
+|party = Liberal National
+|votes = 8,204
+|percentage = 24.60
+|change = −11.05
+}}
+{{Election box candidate AU party|
+|candidate = Ava Greenwood
+|party = Greens QLD
+|votes = 2,732
+|percentage = 8.19
+|change = +3.05
+}}
+{{Election box candidate AU party|
+|candidate = Luke Harris
+|party = Family First
+|votes = 2,007
+|percentage = 6.02
+|change = +2.83
+}}
+{{Election box formal|
+|votes = 33,356
+|percentage = 97.71
+|change = +0.33
+}}
+{{Election box informal|
+|votes = 782
+|percentage = 2.29
+|change = −0.33
+}}
+{{Election box turnout|
+|votes = 34,138
+|percentage = 88.82
+|change = −2.26
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jo-Ann Miller]]
+|party = Labor QLD
+|votes = 22,753
+|percentage = 71.43
+|change = +19.61
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Fenton
+|party = Liberal National
+|votes = 9,101
+|percentage = 28.57
+|change = −19.61
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +19.61
+}}
+{{Election box end}}
+
+===Burdekin===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Burdekin|Burdekin]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district13.html 2015 State General Election - Burdekin - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Dale Last]]
+|party = Liberal National
+|votes = 10,510
+|percentage = 37.30
+|change = −10.69
+}}
+{{Election box candidate AU party|
+|candidate = Angela Zyla
+|party = Labor QLD
+|votes = 7,522
+|percentage = 26.70
+|change = +6.12
+}}
+{{Election box candidate AU party|
+|candidate = Steven Isles
+|party = Katter's Australian Party
+|votes = 3,396
+|percentage = 12.05
+|change = −14.21
+}}
+{{Election box candidate AU party|
+|candidate = Jacinta Warland
+|party = Palmer United Party
+|votes = 2,330
+|percentage = 8.27
+|change = +8.27
+}}
+{{Election box candidate AU party|
+|candidate = BJ Davison
+|party = Independent
+|votes = 2,306
+|percentage = 8.18
+|change = +8.18
+}}
+{{Election box candidate AU party|
+|candidate = Belinda Johnson
+|party = One Nation
+|votes = 1,305
+|percentage = 4.63
+|change = +4.63
+}}
+{{Election box candidate AU party|
+|candidate = Lindy Collins
+|party = Greens QLD
+|votes = 807
+|percentage = 2.86
+|change = +0.14
+}}
+{{Election box formal|
+|votes = 28,176
+|percentage = 98.03
+|change = −0.07
+}}
+{{Election box informal|
+|votes = 567
+|percentage = 1.97
+|change = +0.07
+}}
+{{Election box turnout|
+|votes = 28,743
+|percentage = 90.90
+|change = −0.07
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dale Last]]
+|party = Liberal National
+|votes = 12,201
+|percentage = 52.88
+|change = −9.59
+}}
+{{Election box candidate AU party|
+|candidate = Angela Zyla
+|party = Labor QLD
+|votes = 10,872
+|percentage = 47.12
+|change = +9.59
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −9.59
+}}
+{{Election box end}}
+
+===Burleigh===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Burleigh|Burleigh]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district14.html 2015 State General Election - Burleigh - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|party = Liberal National
+|votes = 13,784
+|percentage = 46.67
+|change = −4.51
+}}
+{{Election box candidate AU party|
+|candidate = Gail Hislop
+|party = Labor QLD
+|votes = 9,175
+|percentage = 31.07
+|change = +0.22
+}}
+{{Election box candidate AU party|
+|candidate = Jane Power
+|party = Greens QLD
+|votes = 3,108
+|percentage = 10.52
+|change = +2.08
+}}
+{{Election box candidate AU party|
+|candidate = James Mac Anally
+|party = Palmer United Party
+|votes = 2,299
+|percentage = 7.78
+|change = +7.78
+}}
+{{Election box candidate AU party|
+|candidate = Susan Baynes
+|party = Family First
+|votes = 1,167
+|percentage = 3.95
+|change = +1.54
+}}
+{{Election box formal|
+|votes = 29,533
+|percentage = 97.42
+|change = −0.61
+}}
+{{Election box informal|
+|votes = 783
+|percentage = 2.58
+|change = +0.61
+}}
+{{Election box turnout|
+|votes = 30,316
+|percentage = 87.00
+|change = −1.40
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|party = Liberal National
+|votes = 14,984
+|percentage = 56.16
+|change = −4.89
+}}
+{{Election box candidate AU party|
+|candidate = Gail Hislop
+|party = Labor QLD
+|votes = 11,696
+|percentage = 43.84
+|change = +4.89
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −4.89
+}}
+{{Election box end}}
+
+===Burnett===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Burnett|Burnett]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district15.html 2015 State General Election - Burnett - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|party = Liberal National
+|votes = 14,434
+|percentage = 47.19
+|change = +7.18
+}}
+{{Election box candidate AU party|
+|candidate = Bryan Mustill
+|party = Labor QLD
+|votes = 9,134
+|percentage = 29.86
+|change = +13.61
+}}
+{{Election box candidate AU party|
+|candidate = Richard Love
+|party = Palmer United Party
+|votes = 4,445
+|percentage = 14.53
+|change = +14.53
+}}
+{{Election box candidate AU party|
+|candidate = Colin Sheppard
+|party = Greens QLD
+|votes = 1,439
+|percentage = 4.70
+|change = +0.95
+}}
+{{Election box candidate AU party|
+|candidate = Peter Wyatt
+|party = Independent
+|votes = 1,134
+|percentage = 3.71
+|change = +3.71
+}}
+{{Election box formal|
+|votes = 30,586
+|percentage = 97.57
+|change = −0.34
+}}
+{{Election box informal|
+|votes = 763
+|percentage = 2.43
+|change = +0.34
+}}
+{{Election box turnout|
+|votes = 31,349
+|percentage = 92.19
+|change = +0.30
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|party = Liberal National
+|votes = 15,494
+|percentage = 56.80
+|change = –1.69
+}}
+{{Election box candidate AU party|
+|candidate = Bryan Mustill
+|party = Labor QLD
+|votes = 11,782
+|percentage = 43.20
+|change = +1.69
+}}
+{{Election box hold AU party
+|winner = Liberal National
+|swing = –1.69
+}}
+{{Election box end}}
+
+===Cairns===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Cairns|Cairns]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district16.html 2015 State General Election - Cairns - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Rob Pyne]]
+|party = Labor QLD
+|votes = 13,770
+|percentage = 45.60
+|change = +18.12
+}}
+{{Election box candidate AU party|
+|candidate = [[Gavin King]]
+|party = Liberal National
+|votes = 10,960
+|percentage = 36.30
+|change = −6.21
+}}
+{{Election box candidate AU party|
+|candidate = Jeanette Sackley
+|party = Palmer United Party
+|votes = 2,902
+|percentage = 9.61
+|change = +9.61
+}}
+{{Election box candidate AU party|
+|candidate = Myra Gold
+|party = Greens QLD
+|votes = 2,010
+|percentage = 6.66
+|change = −0.45
+}}
+{{Election box candidate AU party|
+|candidate = Bernice Kelly
+|party = Independent
+|votes = 553
+|percentage = 1.83
+|change = +1.83
+}}
+{{Election box formal|
+|votes = 30,195
+|percentage = 97.61
+|change = −0.07
+}}
+{{Election box informal|
+|votes = 739
+|percentage = 2.39
+|change = +0.07
+}}
+{{Election box turnout|
+|votes = 30,934
+|percentage = 85.24
+|change = −2.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Rob Pyne]]
+|party = Labor QLD
+|votes = 16,563
+|percentage = 58.45
+|change = +17.32
+}}
+{{Election box candidate AU party|
+|candidate = [[Gavin King]]
+|party = Liberal National
+|votes = 11,774
+|percentage = 41.55
+|change = −17.32
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +17.32
+}}
+{{Election box end}}
+
+===Callide===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Callide|Callide]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district17.html 2015 State General Election - Callide - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jeff Seeney]]
+|party = Liberal National
+|votes = 12,815
+|percentage = 46.50
+|change = −6.83
+}}
+{{Election box candidate AU party|
+|candidate = [[Bjelke-Petersen family|John Bjelke-Petersen]]
+|party = Palmer United Party
+|votes = 6,944
+|percentage = 25.20
+|change = +25.20
+}}
+{{Election box candidate AU party|
+|candidate = Graeme Martin
+|party = Labor QLD
+|votes = 5,312
+|percentage = 19.28
+|change = +4.52
+}}
+{{Election box candidate AU party|
+|candidate = Erich Schulz
+|party = Greens QLD
+|votes = 848
+|percentage = 3.08
+|change = −0.17
+}}
+{{Election box candidate AU party|
+|candidate = Steve Ensby
+|party = Independent
+|votes = 718
+|percentage = 2.61
+|change = +2.61
+}}
+{{Election box candidate AU party|
+|candidate = Michael Higginson
+|party = Independent
+|votes = 538
+|percentage = 1.95
+|change = +1.95
+}}
+{{Election box candidate AU party|
+|candidate = Duncan Scott
+|party = Independent
+|votes = 384
+|percentage = 1.39
+|change = −0.67
+}}
+{{Election box formal|
+|votes = 27,559
+|percentage = 98.40
+|change = −0.07
+}}
+{{Election box informal|
+|votes = 449
+|percentage = 1.60
+|change = +0.07
+}}
+{{Election box turnout|
+|votes = 28,008
+|percentage = 91.98
+|change = −0.34
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Jeff Seeney]]
+|party = Liberal National
+|votes = 13,444
+|percentage = 56.67
+|change = −6.84
+}}
+{{Election box candidate AU party|
+|candidate = [[Bjelke-Petersen family|John Bjelke-Petersen]]
+|party = Palmer United Party
+|votes = 10,280
+|percentage = 43.33
+|change = +43.33
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −6.84
+}}
+{{Election box end}}
+
+===Caloundra===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Caloundra|Caloundra]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district18.html 2015 State General Election - Caloundra - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark McArdle]]
+|party = Liberal National
+|votes = 13,021
+|percentage = 43.84
+|change = −20.39
+}}
+{{Election box candidate AU party|
+|candidate = [[Jason Hunt]]
+|party = Labor QLD
+|votes = 8,595
+|percentage = 28.94
+|change = +6.50
+}}
+{{Election box candidate AU party|
+|candidate = Phillip Collins
+|party = Palmer United Party
+|votes = 3,071
+|percentage = 10.34
+|change = +10.34
+}}
+{{Election box candidate AU party|
+|candidate = Fiona Anderson
+|party = Greens QLD
+|votes = 3,026
+|percentage = 10.19
+|change = −3.15
+}}
+{{Election box candidate AU party|
+|candidate = Barry Jones
+|party = Independent
+|votes = 1,991
+|percentage = 6.70
+|change = +6.70
+}}
+{{Election box formal|
+|votes = 29,704
+|percentage = 97.75
+|change = +0.35
+}}
+{{Election box informal|
+|votes = 684
+|percentage = 2.25
+|change = −0.35
+}}
+{{Election box turnout|
+|votes = 30,388
+|percentage = 90.76
+|change = −0.71
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark McArdle]]
+|party = Liberal National
+|votes = 14,223
+|percentage = 53.82
+|change = −17.41
+}}
+{{Election box candidate AU party|
+|candidate = [[Jason Hunt]]
+|party = Labor QLD
+|votes = 12,202
+|percentage = 46.18
+|change = +17.41
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −17.41
+}}
+{{Election box end}}
+
+===Capalaba===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Capalaba|Capalaba]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district19.html 2015 State General Election - Capalaba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Don Brown (Australian politician)|Don Brown]]
+|party = Labor QLD
+|votes = 14,046
+|percentage = 47.94
+|change = +9.57
+}}
+{{Election box candidate AU party|
+|candidate = [[Steve Davies (politician)|Steve Davies]]
+|party = Liberal National
+|votes = 11,602
+|percentage = 39.60
+|change = −6.94
+}}
+{{Election box candidate AU party|
+|candidate = Erin Payne
+|party = Greens QLD
+|votes = 3,649
+|percentage = 12.46
+|change = +4.89
+}}
+{{Election box formal|
+|votes = 29,297
+|percentage = 97.40
+|change = −0.09
+}}
+{{Election box informal|
+|votes = 782
+|percentage = 2.60
+|change = +0.09
+}}
+{{Election box turnout|
+|votes = 30,079
+|percentage = 91.80
+|change = −1.17
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Don Brown (Australian politician)|Don Brown]]
+|party = Labor QLD
+|votes = 16,160
+|percentage = 57.06
+|change = +10.79
+}}
+{{Election box candidate AU party|
+|candidate = [[Steve Davies (politician)|Steve Davies]]
+|party = Liberal National
+|votes = 12,163
+|percentage = 42.94
+|change = −10.79
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +10.79
+}}
+{{Election box end}}
+
+===Chatsworth===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Chatsworth|Chatsworth]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district20.html 2015 State General Election - Chatsworth - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Steve Minnikin]]
+|party = Liberal National
+|votes = 15,216
+|percentage = 48.93
+|change = −7.11
+}}
+{{Election box candidate AU party|
+|candidate = Paul Keene
+|party = Labor QLD
+|votes = 12,255
+|percentage = 39.41
+|change = +9.95
+}}
+{{Election box candidate AU party|
+|candidate = Jarred Reilly
+|party = Greens QLD
+|votes = 2,677
+|percentage = 8.61
+|change = +2.39
+}}
+{{Election box candidate AU party|
+|candidate = Aaron Deecke
+|party = Family First
+|votes = 947
+|percentage = 3.05
+|change = +1.06
+}}
+{{Election box formal|
+|votes = 31,095
+|percentage = 98.33
+|change = +0.19
+}}
+{{Election box informal|
+|votes = 528
+|percentage = 1.67
+|change = −0.19
+}}
+{{Election box turnout|
+|votes = 31,623
+|percentage = 91.26
+|change = −1.09
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steve Minnikin]]
+|party = Liberal National
+|votes = 15,864
+|percentage = 52.62
+|change = −11.52
+}}
+{{Election box candidate AU party|
+|candidate = Paul Keene
+|party = Labor QLD
+|votes = 14,285
+|percentage = 47.38
+|change = +11.52
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −11.52
+}}
+{{Election box end}}
+
+===Clayfield===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Clayfield|Clayfield]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district21.html 2015 State General Election - Clayfield - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tim Nicholls]]
+|party = Liberal National
+|votes = 16,113
+|percentage = 52.89
+|change = −9.44
+}}
+{{Election box candidate AU party|
+|candidate = John Martin
+|party = Labor QLD
+|votes = 9,769
+|percentage = 32.07
+|change = +10.47
+}}
+{{Election box candidate AU party|
+|candidate = Anthony Pink
+|party = Greens QLD
+|votes = 3,393
+|percentage = 11.14
+|change = +0.30
+}}
+{{Election box candidate AU party|
+|candidate = Katrina MacDonald
+|party = Independent
+|votes = 1,188
+|percentage = 3.90
+|change = +3.90
+}}
+{{Election box formal|
+|votes = 30,463
+|percentage = 98.39
+|change = +0.02
+}}
+{{Election box informal|
+|votes = 498
+|percentage = 1.61
+|change = −0.02
+}}
+{{Election box turnout|
+|votes = 30,961
+|percentage = 89.38
+|change = −1.93
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Nicholls]]
+|party = Liberal National
+|votes = 16,735
+|percentage = 57.21
+|change = −13.35
+}}
+{{Election box candidate AU party|
+|candidate = John Martin
+|party = Labor QLD
+|votes = 12,515
+|percentage = 42.79
+|change = +13.35
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −13.35
+}}
+{{Election box end}}
+
+===Cleveland===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Cleveland|Cleveland]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district22.html 2015 State General Election - Cleveland - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|party = Liberal National
+|votes = 16,434
+|percentage = 52.14
+|change = −9.75
+}}
+{{Election box candidate AU party|
+|candidate = Tracey Huges
+|party = Labor QLD
+|votes = 11,288
+|percentage = 35.82
+|change = +9.37
+}}
+{{Election box candidate AU party|
+|candidate = Amanda White
+|party = Greens QLD
+|votes = 3,795
+|percentage = 12.04
+|change = +4.47
+}}
+{{Election box formal|
+|votes = 31,517
+|percentage = 98.15
+|change = +0.13
+}}
+{{Election box informal|
+|votes = 593
+|percentage = 1.85
+|change = −0.13
+}}
+{{Election box turnout|
+|votes = 32,110
+|percentage = 91.88
+|change = −1.13
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|party = Liberal National
+|votes = 16,929
+|percentage = 55.45
+|change = −12.65
+}}
+{{Election box candidate AU party|
+|candidate = Tracey Huges
+|party = Labor QLD
+|votes = 13,599
+|percentage = 44.55
+|change = +12.65
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −12.65
+}}
+{{Election box end}}
+
+===Condamine===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Condamine|Condamine]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district23.html 2015 State General Election - Condamine - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Pat Weir]]
+|party = Liberal National
+|votes = 17,028
+|percentage = 51.18
+|change = −7.12
+}}
+{{Election box candidate AU party|
+|candidate = Brendon Huybregts
+|party = Labor QLD
+|votes = 7,271
+|percentage = 21.86
+|change = +7.70
+}}
+{{Election box candidate AU party|
+|candidate = Ben Hopper
+|party = Katter's Australian Party
+|votes = 5,059
+|percentage = 15.21
+|change = −6.11
+}}
+{{Election box candidate AU party|
+|candidate = Alexandra Todd
+|party = Family First
+|votes = 1,455
+|percentage = 4.37
+|change = +4.37
+}}
+{{Election box candidate AU party|
+|candidate = Pamela Fay Weekes
+|party = Greens QLD
+|votes = 1,306
+|percentage = 3.93
+|change = −0.11
+}}
+{{Election box candidate AU party|
+|candidate = Shane White
+|party = Independent
+|votes = 1,150
+|percentage = 3.46
+|change = +1.27
+}}
+{{Election box formal|
+|votes = 33,269
+|percentage = 97.91
+|change = −0.11
+}}
+{{Election box informal|
+|votes = 710
+|percentage = 2.09
+|change = +0.11
+}}
+{{Election box turnout|
+|votes = 33,979
+|percentage = 92.67
+|change = −1.52
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Pat Weir]]
+|party = Liberal National
+|votes = 18,837
+|percentage = 66.28
+|change = −3.82
+}}
+{{Election box candidate AU party|
+|candidate = Brendon Huybregts
+|party = Labor QLD
+|votes = 9,584
+|percentage = 33.72
+|change = +3.82
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −3.82
+}}
+{{Election box end}}
+
+===Cook===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Cook|Cook]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district24.html 2015 State General Election - Cook - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Billy Gordon]]
+|party = Labor QLD
+|votes = 10,119
+|percentage = 40.41
+|change = +7.99
+}}
+{{Election box candidate AU party|
+|candidate = [[David Kempton]]
+|party = Liberal National
+|votes = 8,424
+|percentage = 33.64
+|change = −3.87
+}}
+{{Election box candidate AU party|
+|candidate = Lee Marriott
+|party = Katter's Australian Party
+|votes = 3,134
+|percentage = 12.52
+|change = −9.83
+}}
+{{Election box candidate AU party|
+|candidate = Jason Booth
+|party = Palmer United Party
+|votes = 1,678
+|percentage = 6.70
+|change = +6.70
+}}
+{{Election box candidate AU party|
+|candidate = Daryl Desjardin
+|party = Greens QLD
+|votes = 1,353
+|percentage = 5.40
+|change = −0.10
+}}
+{{Election box candidate AU party|
+|candidate = Michaelangelo Newie
+|party = Independent
+|votes = 332
+|percentage = 1.33
+|change = +1.33
+}}
+{{Election box formal|
+|votes = 25,040
+|percentage = 98.05
+|change = −0.44
+}}
+{{Election box informal|
+|votes = 497
+|percentage = 1.95
+|change = +0.44
+}}
+{{Election box turnout|
+|votes = 25,537
+|percentage = 86.24
+|change = −0.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Billy Gordon]]
+|party = Labor QLD
+|votes = 12,527
+|percentage = 56.77
+|change = +10.20
+}}
+{{Election box candidate AU party|
+|candidate = [[David Kempton]]
+|party = Liberal National
+|votes = 9,540
+|percentage = 43.23
+|change = −10.20
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +10.20
+}}
+{{Election box end}}
+
+===Coomera===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Coomera|Coomera]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district25.html 2015 State General Election - Coomera - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Crandon]]
+|party = Liberal National
+|votes = 16,916
+|percentage = 50.53
+|change = −11.36
+}}
+{{Election box candidate AU party|
+|candidate = Brett McCreadie
+|party = Labor QLD
+|votes = 10,377
+|percentage = 31.00
+|change = +11.10
+}}
+{{Election box candidate AU party|
+|candidate = Shirley Morgan
+|party = Palmer United Party
+|votes = 3,115
+|percentage = 9.30
+|change = +9.30
+}}
+{{Election box candidate AU party|
+|candidate = Chris Wisbey
+|party = Greens QLD
+|votes = 1,834
+|percentage = 5.48
+|change = −0.56
+}}
+{{Election box candidate AU party|
+|candidate = Cathy O'Brien
+|party = Family First
+|votes = 1,236
+|percentage = 3.69
+|change = +3.69
+}}
+{{Election box formal|
+|votes = 33,478
+|percentage = 97.41
+|change = +0.11
+}}
+{{Election box informal|
+|votes = 889
+|percentage = 2.59
+|change = −0.11
+}}
+{{Election box turnout|
+|votes = 34,367
+|percentage = 87.87
+|change = −2.76
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Crandon]]
+|party = Liberal National
+|votes = 18,018
+|percentage = 58.53
+|change = −14.73
+}}
+{{Election box candidate AU party|
+|candidate = Brett McCreadie
+|party = Labor QLD
+|votes = 12,766
+|percentage = 41.47
+|change = +14.73
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −14.73
+}}
+{{Election box end}}
+
+===Currumbin===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Currumbin|Currumbin]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district26.html 2015 State General Election - Currumbin - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jann Stuckey]]
+|party = Liberal National
+|votes = 13,389
+|percentage = 45.39
+|change = −13.45
+}}
+{{Election box candidate AU party|
+|candidate = Ashley Wain
+|party = Labor QLD
+|votes = 8,804
+|percentage = 29.84
+|change = +7.92
+}}
+{{Election box candidate AU party|
+|candidate = David Wyatt
+|party = Greens QLD
+|votes = 3,442
+|percentage = 11.67
+|change = +2.16
+}}
+{{Election box candidate AU party|
+|candidate = [[Kristian Rees]]
+|party = Palmer United Party
+|votes = 2,046
+|percentage = 6.94
+|change = +6.94
+}}
+{{Election box candidate AU party|
+|candidate = Deborah Gravenall
+|party = One Nation
+|votes = 1,073
+|percentage = 3.64
+|change = +3.64
+}}
+{{Election box candidate AU party|
+|candidate = Ben Donovan
+|party = Family First
+|votes = 746
+|percentage = 2.53
+|change = −0.04
+}}
+{{Election box formal|
+|votes = 29,500
+|percentage = 97.59
+|change = −0.02
+}}
+{{Election box informal|
+|votes = 727
+|percentage = 2.41
+|change = +0.02
+}}
+{{Election box turnout|
+|votes = 30,227
+|percentage = 87.49
+|change = −1.43
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jann Stuckey]]
+|party = Liberal National
+|votes = 14,475
+|percentage = 55.23
+|change = −14.96
+}}
+{{Election box candidate AU party|
+|candidate = Ashley Wain
+|party = Labor QLD
+|votes = 11,734
+|percentage = 44.77
+|change = +14.96
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −14.96
+}}
+{{Election box end}}
+
+===Dalrymple===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Dalrymple|Dalrymple]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district27.html 2015 State General Election - Dalrymple - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Shane Knuth]]
+|party = Katter's Australian Party
+|votes = 11,127
+|percentage = 41.59
+|change = −12.13
+}}
+{{Election box candidate AU party|
+|candidate = Liz Schmidt
+|party = Liberal National
+|votes = 8,004
+|percentage = 29.92
+|change = +0.81
+}}
+{{Election box candidate AU party|
+|candidate = Leanne Kettleton
+|party = Labor QLD
+|votes = 6,489
+|percentage = 24.26
+|change = +13.17
+}}
+{{Election box candidate AU party|
+|candidate = Valerie Weier
+|party = Greens QLD
+|votes = 1,131
+|percentage = 4.23
+|change = −0.50
+}}
+{{Election box formal|
+|votes = 26,751
+|percentage = 98.31
+|change = −0.22
+}}
+{{Election box informal|
+|votes = 459
+|percentage = 1.69
+|change = +0.22
+}}
+{{Election box turnout|
+|votes = 27,210
+|percentage = 90.11
+|change = −0.36
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Shane Knuth]]
+|party = Katter's Australian Party
+|votes = 15,987
+|percentage = 65.10
+|change = −0.12
+}}
+{{Election box candidate AU party|
+|candidate = Liz Schmidt
+|party = Liberal National
+|votes = 8,571
+|percentage = 34.90
+|change = +0.12
+}}
+{{Election box hold AU party
+|winner = Katter's Australian Party
+|swing = −0.12
+}}
+{{Election box end}}
+
+===Everton===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Everton|Everton]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district28.html 2015 State General Election - Everton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tim Mander]]
+|party = Liberal National
+|votes = 14,601
+|percentage = 49.34
+|change = −8.16
+}}
+{{Election box candidate AU party|
+|candidate = Jeff Frew
+|party = Labor QLD
+|votes = 11,910
+|percentage = 40.24
+|change = +9.14
+}}
+{{Election box candidate AU party|
+|candidate = Aidan Norrie
+|party = Greens QLD
+|votes = 3,084
+|percentage = 10.42
+|change = +3.21
+}}
+{{Election box formal|
+|votes = 29,595
+|percentage = 98.31
+|change = −0.16
+}}
+{{Election box informal|
+|votes = 508
+|percentage = 1.69
+|change = +0.16
+}}
+{{Election box turnout|
+|votes = 30,103
+|percentage = 92.38
+|change = −1.27
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Mander]]
+|party = Liberal National
+|votes = 14,965
+|percentage = 51.77
+|change = −11.38
+}}
+{{Election box candidate AU party|
+|candidate = Jeff Frew
+|party = Labor QLD
+|votes = 13,944
+|percentage = 48.23
+|change = +11.38
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −11.38
+}}
+{{Election box end}}
+
+===Ferny Grove===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Ferny Grove|Ferny Grove]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district29.html 2015 State General Election - Ferny Grove - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Dale Shuttleworth]]
+|party = Liberal National
+|votes = 13,214
+|percentage = 44.59
+|change = −9.77
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Furner]]
+|party = Labor QLD
+|votes = 11,253
+|percentage = 37.97
+|change = +6.57
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Berkman]]
+|party = Greens QLD
+|votes = 3,589
+|percentage = 12.11
+|change = −2.14
+}}
+{{Election box candidate AU party|
+|candidate = Mark Taverner
+|party = Palmer United Party
+|votes = 993
+|percentage = 3.35
+|change = +3.35
+}}
+{{Election box candidate AU party|
+|candidate = Di Gittins
+|party = Arts Party
+|votes = 588
+|percentage = 1.98
+|change = +1.98
+}}
+{{Election box formal|
+|votes = 29,637
+|percentage = 98.47
+|change = +0.21
+}}
+{{Election box informal|
+|votes = 459
+|percentage = 1.53
+|change = −0.21
+}}
+{{Election box turnout|
+|votes = 30,096
+|percentage = 92.66
+|change = −1.39
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Furner]]
+|party = Labor QLD
+|votes = 14,445
+|percentage = 50.82
+|change = +10.34
+}}
+{{Election box candidate AU party|
+|candidate = [[Dale Shuttleworth]]
+|party = Liberal National
+|votes = 13,979
+|percentage = 49.18
+|change = −10.34
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +10.34
+}}
+{{Election box end}}
+
+===Gaven===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Gaven|Gaven]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district30.html 2015 State General Election - Gaven - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Sid Cramp]]
+|party = Liberal National
+|votes = 11,786
+|percentage = 38.95
+|change = −16.21
+}}
+{{Election box candidate AU party|
+|candidate = Michael Riordan
+|party = Labor QLD
+|votes = 8,700
+|percentage = 28.75
+|change = +5.89
+}}
+{{Election box candidate AU party|
+|candidate = [[Alex Douglas (politician)|Alex Douglas]]
+|party = Independent
+|votes = 3,779
+|percentage = 12.49
+|change = +12.49
+}}
+{{Election box candidate AU party|
+|candidate = Adam Marcinkowski
+|party = Palmer United Party
+|votes = 2,740
+|percentage = 9.05
+|change = +9.05
+}}
+{{Election box candidate AU party|
+|candidate = Toni McPherson
+|party = Greens QLD
+|votes = 1,852
+|percentage = 6.12
+|change = +0.54
+}}
+{{Election box candidate AU party|
+|candidate = Ben O'Brien
+|party = Family First
+|votes = 1,083
+|percentage = 3.58
+|change = −1.14
+}}
+{{Election box candidate AU party|
+|candidate = Chris Ivory
+|party = Independent
+|votes = 321
+|percentage = 1.06
+|change = +1.06
+}}
+{{Election box formal|
+|votes = 30,261
+|percentage = 96.86
+|change = −0.14
+}}
+{{Election box informal|
+|votes = 980
+|percentage = 3.14
+|change = +0.14
+}}
+{{Election box turnout|
+|votes = 31,241
+|percentage = 88.39
+|change = −1.15
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Sid Cramp]]
+|party = Liberal National
+|votes = 13,362
+|percentage = 52.24
+|change = −16.86
+}}
+{{Election box candidate AU party|
+|candidate = Michael Riordan
+|party = Labor QLD
+|votes = 12,214
+|percentage = 47.76
+|change = +16.86
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −16.86
+}}
+{{Election box end}}
+
+===Gladstone===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Gladstone|Gladstone]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district31.html 2015 State General Election - Gladstone - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|party = Labor QLD
+|votes = 16,512
+|percentage = 52.42
+|change = +23.23
+}}
+{{Election box candidate AU party|
+|candidate = Craig Butler
+|party = Independent
+|votes = 8,981
+|percentage = 28.51
+|change = −20.45
+}}
+{{Election box candidate AU party|
+|candidate = Michael Duggan
+|party = Liberal National
+|votes = 4,784
+|percentage = 15.19
+|change = +4.33
+}}
+{{Election box candidate AU party|
+|candidate = Craig Tomsett
+|party = Greens QLD
+|votes = 1,221
+|percentage = 3.88
+|change = +1.77
+}}
+{{Election box formal|
+|votes = 31,498
+|percentage = 98.18
+|change = −0.18
+}}
+{{Election box informal|
+|votes = 583
+|percentage = 1.82
+|change = +0.18
+}}
+{{Election box turnout|
+|votes = 32,081
+|percentage = 90.67
+|change = −0.24
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|party = Labor QLD
+|votes = 17,152
+|percentage = 61.89
+|change = +25.92
+}}
+{{Election box candidate AU party|
+|candidate = Craig Butler
+|party = Independent
+|votes = 10,561
+|percentage = 38.11
+|change = +38.11
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Independent
+|swing = +25.92
+}}
+{{Election box end}}
+
+===Glass House===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Glass House|Glass House]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district32.html 2015 State General Election - Glass House - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|party = Liberal National
+|votes = 13,727
+|percentage = 43.72
+|change = −12.13
+}}
+{{Election box candidate AU party|
+|candidate = Brent Hampstead
+|party = Labor QLD
+|votes = 9,587
+|percentage = 30.54
+|change = +12.87
+}}
+{{Election box candidate AU party|
+|candidate = David Knobel
+|party = Greens QLD
+|votes = 4,511
+|percentage = 14.37
+|change = −1.27
+}}
+{{Election box candidate AU party|
+|candidate = [[Scott Higgins]]
+|party = Palmer United Party
+|votes = 3,570
+|percentage = 11.37
+|change = +11.37
+}}
+{{Election box formal|
+|votes = 31,395
+|percentage = 97.82
+|change = +0.18
+}}
+{{Election box informal|
+|votes = 700
+|percentage = 2.18
+|change = −0.18
+}}
+{{Election box turnout|
+|votes = 32,095
+|percentage = 90.60
+|change = −2.02
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|party = Liberal National
+|votes = 14,890
+|percentage = 51.41
+|change = −18.98
+}}
+{{Election box candidate AU party|
+|candidate = Brent Hampstead
+|party = Labor QLD
+|votes = 14,074
+|percentage = 48.59
+|change = +18.98
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −18.98
+}}
+{{Election box end}}
+
+=== Greenslopes===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Greenslopes|Greenslopes]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district33.html 2015 State General Election - Greenslopes - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Joe Kelly (Queensland politician)|Joseph Kelly]]
+|party = Labor QLD
+|votes = 12,077
+|percentage = 42.42
+|change = +3.21
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Kaye]]
+|party = Liberal National
+|votes = 12,013
+|percentage = 42.20
+|change = −5.67
+}}
+{{Election box candidate AU party|
+|candidate = Darren Ellis
+|party = Greens QLD
+|votes = 3,682
+|percentage = 12.93
+|change = +0.02
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Darragh
+|party = Family First
+|votes = 696
+|percentage = 2.44
+|change = +2.44
+}}
+{{Election box formal|
+|votes = 28,468
+|percentage = 98.42
+|change = +0.04
+}}
+{{Election box informal|
+|votes = 456
+|percentage = 1.58
+|change = −0.04
+}}
+{{Election box turnout|
+|votes = 28,924
+|percentage = 90.75
+|change = −1.25
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Joe Kelly (Queensland politician)|Joseph Kelly]]
+|party = Labor QLD
+|votes = 14,947
+|percentage = 54.25
+|change = +6.70
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Kaye]]
+|party = Liberal National
+|votes = 12,607
+|percentage = 45.75
+|change = −6.70
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +6.70
+}}
+{{Election box end}}
+
+===Gregory===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Gregory|Gregory]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district34.html 2015 State General Election - Gregory - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lachlan Millar]]
+|party = Liberal National
+|votes = 10,987
+|percentage = 46.38
+|change = −12.72
+}}
+{{Election box candidate AU party|
+|candidate = Cheryl Thompson
+|party = Labor QLD
+|votes = 6,249
+|percentage = 26.38
+|change = +8.87
+}}
+{{Election box candidate AU party|
+|candidate = Ross Stockham
+|party = Katter's Australian Party
+|votes = 2,388
+|percentage = 10.08
+|change = −6.92
+}}
+{{Election box candidate AU party|
+|candidate = Michael Linton-Helliar
+|party = Palmer United Party
+|votes = 2,236
+|percentage = 9.44
+|change = +9.44
+}}
+{{Election box candidate AU party|
+|candidate = Bruce Currie
+|party = Independent
+|votes = 1,370
+|percentage = 5.78
+|change = +2.12
+}}
+{{Election box candidate AU party|
+|candidate = Norm Weston
+|party = Greens QLD
+|votes = 457
+|percentage = 1.93
+|change = −0.79
+}}
+{{Election box formal|
+|votes = 23,687
+|percentage = 98.21
+|change = −0.21
+}}
+{{Election box informal|
+|votes = 432
+|percentage = 1.79
+|change = +0.21
+}}
+{{Election box turnout|
+|votes = 24,119
+|percentage = 90.92
+|change = +1.06
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lachlan Millar]]
+|party = Liberal National
+|votes = 12,342
+|percentage = 61.07
+|change = −14.40
+}}
+{{Election box candidate AU party|
+|candidate = Cheryl Thompson
+|party = Labor QLD
+|votes = 7,866
+|percentage = 38.93
+|change = +14.40
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −14.40
+}}
+{{Election box end}}
+
+===Gympie===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Gympie|Gympie]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district35.html 2015 State General Election - Gympie - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Perrett]]
+|party = Liberal National
+|votes = 12,366
+|percentage = 41.30
+|change = −11.72
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Meredith
+|party = Labor QLD
+|votes = 6,971
+|percentage = 23.28
+|change = +11.04
+}}
+{{Election box candidate AU party|
+|candidate = Shane Paulger
+|party = Katter's Australian Party
+|votes = 4,804
+|percentage = 16.05
+|change = −5.79
+}}
+{{Election box candidate AU party|
+|candidate = Mitchell Frost
+|party = Palmer United Party
+|votes = 3,384
+|percentage = 11.30
+|change = +11.30
+}}
+{{Election box candidate AU party|
+|candidate = Shena Macdonald
+|party = Greens QLD
+|votes = 2,414
+|percentage = 8.06
+|change = −0.43
+}}
+{{Election box formal|
+|votes = 29,939
+|percentage = 97.80
+|change = −0.04
+}}
+{{Election box informal|
+|votes = 673
+|percentage = 2.20
+|change = +0.04
+}}
+{{Election box turnout|
+|votes = 30,612
+|percentage = 91.52
+|change = −1.01
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tony Perrett]]
+|party = Liberal National
+|votes = 13,833
+|percentage = 57.10
+|change = −10.16
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Meredith
+|party = Labor QLD
+|votes = 10,394
+|percentage = 42.90
+|change = +10.16
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −10.16
+}}
+{{Election box end}}
+
+===Hervey Bay===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Hervey Bay|Hervey Bay]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district36.html 2015 State General Election - Hervey Bay - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|party = Liberal National
+|votes = 15,316
+|percentage = 47.96
+|change = −11.27
+}}
+{{Election box candidate AU party|
+|candidate = Tony Gubbins
+|party = Labor QLD
+|votes = 10,088
+|percentage = 31.59
+|change = +10.39
+}}
+{{Election box candidate AU party|
+|candidate = Lynette Pearsall
+|party = Palmer United Party
+|votes = 3,469
+|percentage = 10.86
+|change = +10.86
+}}
+{{Election box candidate AU party|
+|candidate = Jannean Dean
+|party = Independent
+|votes = 1,216
+|percentage = 3.81
+|change = +3.81
+}}
+{{Election box candidate AU party|
+|candidate = Kristen Lyons
+|party = Greens QLD
+|votes = 1,177
+|percentage = 3.69
+|change = +0.24
+}}
+{{Election box candidate AU party|
+|candidate = Axel Beard
+|party = Family First
+|votes = 669
+|percentage = 2.09
+|change = −1.67
+}}
+{{Election box formal|
+|votes = 31,935
+|percentage = 97.65
+|change = −0.18
+}}
+{{Election box informal|
+|votes = 768
+|percentage = 2.35
+|change = +0.18
+}}
+{{Election box turnout|
+|votes = 32,703
+|percentage = 90.13
+|change = −0.92
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|party = Liberal National
+|votes = 16,334
+|percentage = 56.62
+|change = −15.10
+}}
+{{Election box candidate AU party|
+|candidate = Tony Gubbins
+|party = Labor QLD
+|votes = 12,517
+|percentage = 43.38
+|change = +15.11
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −15.10
+}}
+{{Election box end}}
+
+===Hinchinbrook===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Hinchinbrook|Hinchinbrook]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district37.html 2015 State General Election - Hinchinbrook - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Cripps]]
+|party = Liberal National
+|votes = 12,156
+|percentage = 40.67
+|change = −3.37
+}}
+{{Election box candidate AU party|
+|candidate = Jesse Trecco-Alexander
+|party = Labor QLD
+|votes = 7,155
+|percentage = 23.94
+|change = +7.39
+}}
+{{Election box candidate AU party|
+|candidate = Barry Barnes
+|party = Katter's Australian Party
+|votes = 5,224
+|percentage = 17.48
+|change = −17.77
+}}
+{{Election box candidate AU party|
+|candidate = Martin Brewster
+|party = Palmer United Party
+|votes = 3,029
+|percentage = 10.13
+|change = +10.13
+}}
+{{Election box candidate AU party|
+|candidate = William Hankin
+|party = One Nation
+|votes = 1,224
+|percentage = 4.10
+|change = +4.10
+}}
+{{Election box candidate AU party|
+|candidate = Jenny Stirling
+|party = Greens QLD
+|votes = 1,101
+|percentage = 3.68
+|change = +0.49
+}}
+{{Election box formal|
+|votes = 29,889
+|percentage = 98.29
+|change = −0.22
+}}
+{{Election box informal|
+|votes = 520
+|percentage = 1.71
+|change = +0.22
+}}
+{{Election box turnout|
+|votes = 30,409
+|percentage = 90.61
+|change = −1.57
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Cripps]]
+|party = Liberal National
+|votes = 15,494
+|percentage = 58.92
+|change = +5.29
+}}
+{{Election box candidate AU party|
+|candidate = Jesse Trecco-Alexander
+|party = Labor QLD
+|votes = 10,804
+|percentage = 41.08
+|change = +41.08
+}}
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +5.29
+}}
+{{Election box end}}
+
+===Inala===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Inala|Inala]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district38.html 2015 State General Election - Inala - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Annastacia Palaszczuk]]
+|party = Labor QLD
+|votes = 18,915
+|percentage = 68.46
+|change = +22.24
+}}
+{{Election box candidate AU party|
+|candidate = Adam Hannant
+|party = Liberal National
+|votes = 6,442
+|percentage = 23.32
+|change = −11.74
+}}
+{{Election box candidate AU party|
+|candidate = Silke Volkmann
+|party = Greens QLD
+|votes = 2,272
+|percentage = 8.22
+|change = +1.01
+}}
+{{Election box formal|
+|votes = 27,629
+|percentage = 97.76
+|change = +0.76
+}}
+{{Election box informal|
+|votes = 632
+|percentage = 2.24
+|change = −0.76
+}}
+{{Election box turnout|
+|votes = 28,261
+|percentage = 89.67
+|change = −1.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Annastacia Palaszczuk]]
+|party = Labor QLD
+|votes = 20,271
+|percentage = 75.12
+|change = +18.22
+}}
+{{Election box candidate AU party|
+|candidate = Adam Hannant
+|party = Liberal National
+|votes = 6,715
+|percentage = 24.88
+|change = −18.22
+}}
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = +18.22
+}}
+{{Election box end}}
+
+===Indooroopilly===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Indooroopilly|Indooroopilly]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district39.html 2015 State General Election - Indooroopilly - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|party = Liberal National
+|votes = 13,502
+|percentage = 50.98
+|change = −9.91
+}}
+{{Election box candidate AU party|
+|candidate = Christopher Horacek
+|party = Labor QLD
+|votes = 7,260
+|percentage = 27.41
+|change = +8.74
+}}
+{{Election box candidate AU party|
+|candidate = Jake Schoermer
+|party = Greens QLD
+|votes = 4,933
+|percentage = 18.63
+|change = +0.14
+}}
+{{Election box candidate AU party|
+|candidate = Anita Diamond
+|party = Independent
+|votes = 490
+|percentage = 1.85
+|change = +1.85
+}}
+{{Election box candidate AU party|
+|candidate = Paul Swan
+|party = Independent
+|votes = 165
+|percentage = 0.62
+|change = +0.62
+}}
+{{Election box candidate AU party|
+|candidate = Ben Freney
+|party = Independent
+|votes = 134
+|percentage = 0.51
+|change = +0.51
+}}
+{{Election box formal|
+|votes = 26,484
+|percentage = 98.64
+|change = +0.03
+}}
+{{Election box informal|
+|votes = 364
+|percentage = 1.36
+|change = −0.03
+}}
+{{Election box turnout|
+|votes = 26,848
+|percentage = 88.62
+|change = −1.26
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|party = Liberal National
+|votes = 14,111
+|percentage = 56.73
+|change = −12.82
+}}
+{{Election box candidate AU party|
+|candidate = Christopher Horacek
+|party = Labor QLD
+|votes = 10,763
+|percentage = 43.27
+|change = +12.82
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −12.82
+}}
+{{Election box end}}
+
+===Ipswich===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Ipswich|Ipswich]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district40.html 2015 State General Election - Ipswich - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jennifer Howard (Australian politician)|Jennifer Howard]]
+|party = Labor QLD
+|votes = 15,904
+|percentage = 53.23
+|change = +22.08
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Berry (politician)|Ian Berry]]
+|party = Liberal National
+|votes = 8,526
+|percentage = 28.53
+|change = −7.33
+}}
+{{Election box candidate AU party|
+|candidate = Pat Walsh
+|party = Greens QLD
+|votes = 2,245
+|percentage = 7.51
+|change = +1.90
+}}
+{{Election box candidate AU party|
+|candidate = [[Patricia Petersen]]
+|party = Independent
+|votes = 1,767
+|percentage = 5.91
+|change = −2.93
+}}
+{{Election box candidate AU party|
+|candidate = Tim Stieler
+|party = Family First
+|votes = 1,438
+|percentage = 4.81
+|change = +1.66
+}}
+{{Election box formal|
+|votes = 29,880
+|percentage = 97.94
+|change = +0.61
+}}
+{{Election box informal|
+|votes = 629
+|percentage = 2.06
+|change = −0.61
+}}
+{{Election box turnout|
+|votes = 30,509
+|percentage = 91.42
+|change = −0.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jennifer Howard (Australian politician)|Jennifer Howard]]
+|party = Labor QLD
+|votes = 18,517
+|percentage = 65.90
+|change = +20.09
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Berry (politician)|Ian Berry]]
+|party = Liberal National
+|votes = 9,581
+|percentage = 34.10
+|change = −20.09
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +20.09
+}}
+{{Election box end}}
+
+===Ipswich West===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Ipswich West|Ipswich West]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district41.html 2015 State General Election - Ipswich West - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jim Madden]]
+|party = Labor QLD
+|votes = 14,025
+|percentage = 45.66
+|change = +13.83
+}}
+{{Election box candidate AU party|
+|candidate = [[Sean Choat]]
+|party = Liberal National
+|votes = 10,911
+|percentage = 35.52
+|change = −8.02
+}}
+{{Election box candidate AU party|
+|candidate = Christopher Reynolds
+|party = One Nation
+|votes = 3,076
+|percentage = 10.01
+|change = +10.01
+}}
+{{Election box candidate AU party|
+|candidate = Ian Simons
+|party = Greens QLD
+|votes = 1,782
+|percentage = 5.80
+|change = −0.52
+}}
+{{Election box candidate AU party|
+|candidate = Leo Talty
+|party = Independent
+|votes = 925
+|percentage = 3.01
+|change = +3.01
+}}
+{{Election box formal|
+|votes = 30,719
+|percentage = 97.98
+|change = +0.23
+}}
+{{Election box informal|
+|votes = 632
+|percentage = 2.02
+|change = −0.23
+}}
+{{Election box turnout|
+|votes = 31,351
+|percentage = 91.09
+|change = −2.15
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jim Madden]]
+|party = Labor QLD
+|votes = 16,376
+|percentage = 57.71
+|change = +14.87
+}}
+{{Election box candidate AU party|
+|candidate = [[Sean Choat]]
+|party = Liberal National
+|votes = 11,998
+|percentage = 42.29
+|change = −14.87
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +14.87
+}}
+{{Election box end}}
+
+===Kallangur===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Kallangur|Kallangur]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district42.html 2015 State General Election - Kallangur - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Shane King (politician)|Shane King]]
+|party = Labor QLD
+|votes = 14,285
+|percentage = 48.12
+|change = +19.27
+}}
+{{Election box candidate AU party|
+|candidate = [[Trevor Ruthenberg]]
+|party = Liberal National
+|votes = 12,235
+|percentage = 41.21
+|change = −10.84
+}}
+{{Election box candidate AU party|
+|candidate = Jason Kennedy
+|party = Greens QLD
+|votes = 3,166
+|percentage = 10.67
+|change = +2.75
+}}
+{{Election box formal|
+|votes = 29,686
+|percentage = 97.49
+|change = −0.03
+}}
+{{Election box informal|
+|votes = 763
+|percentage = 2.51
+|change = +0.03
+}}
+{{Election box turnout|
+|votes = 30,449
+|percentage = 91.18
+|change = −1.06
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Shane King (politician)|Shane King]]
+|party = Labor QLD
+|votes = 16,196
+|percentage = 56.13
+|change = +18.56
+}}
+{{Election box candidate AU party|
+|candidate = [[Trevor Ruthenberg]]
+|party = Liberal National
+|votes = 12,657
+|percentage = 43.87
+|change = −18.56
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +18.56
+}}
+{{Election box end}}
+
+===Kawana===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Kawana|Kawana]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district43.html 2015 State General Election - Kawana - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jarrod Bleijie]]
+|party = Liberal National
+|votes = 15,909
+|percentage = 50.39
+|change = −16.45
+}}
+{{Election box candidate AU party|
+|candidate = Mark Moss
+|party = Labor QLD
+|votes = 8,422
+|percentage = 26.68
+|change = +8.81
+}}
+{{Election box candidate AU party|
+|candidate = Jeremy Davey
+|party = Palmer United Party
+|votes = 3,693
+|percentage = 11.70
+|change = +11.70
+}}
+{{Election box candidate AU party|
+|candidate = Marcus Finch
+|party = Greens QLD
+|votes = 2,743
+|percentage = 8.69
+|change = +0.36
+}}
+{{Election box candidate AU party|
+|candidate = Michael Jessop
+|party = Independent
+|votes = 516
+|percentage = 1.63
+|change = +1.63
+}}
+{{Election box candidate AU party|
+|candidate = Jason Deller
+|party = Independent
+|votes = 287
+|percentage = 0.91
+|change = +0.91
+}}
+{{Election box formal|
+|votes = 31,570
+|percentage = 97.71
+|change = −0.11
+}}
+{{Election box informal|
+|votes = 740
+|percentage = 2.29
+|change = +0.11
+}}
+{{Election box turnout|
+|votes = 32,310
+|percentage = 89.76
+|change = −0.87
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jarrod Bleijie]]
+|party = Liberal National
+|votes = 16,991
+|percentage = 60.09
+|change = −16.17
+}}
+{{Election box candidate AU party|
+|candidate = Mark Moss
+|party = Labor QLD
+|votes = 11,285
+|percentage = 39.91
+|change = +16.17
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −16.17
+}}
+{{Election box end}}
+
+===Keppel===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Keppel|Keppel]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district44.html 2015 State General Election - Keppel - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Brittany Lauga]]
+|party = Labor QLD
+|votes = 14,403
+|percentage = 44.43
+|change = +10.98
+}}
+{{Election box candidate AU party|
+|candidate = [[Bruce Young (politician)|Bruce Young]]
+|party = Liberal National
+|votes = 12,698
+|percentage = 39.17
+|change = −5.08
+}}
+{{Election box candidate AU party|
+|candidate = Warren Purnell
+|party = Palmer United Party
+|votes = 2,679
+|percentage = 8.26
+|change = +8.26
+}}
+{{Election box candidate AU party|
+|candidate = Brandon Jones
+|party = Greens QLD
+|votes = 1,497
+|percentage = 4.62
+|change = −1.80
+}}
+{{Election box candidate AU party|
+|candidate = Bruce Diamond
+|party = Independent
+|votes = 1,143
+|percentage = 3.53
+|change = +3.53
+}}
+{{Election box formal|
+|votes = 32,420
+|percentage = 98.32
+|change = +0.37
+}}
+{{Election box informal|
+|votes = 554
+|percentage = 1.68
+|change = −0.37
+}}
+{{Election box turnout|
+|votes = 32,974
+|percentage = 92.56
+|change = −0.14
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Brittany Lauga]]
+|party = Labor QLD
+|votes = 16,465
+|percentage = 54.80
+|change = +11.19
+}}
+{{Election box candidate AU party|
+|candidate = [[Bruce Young (politician)|Bruce Young]]
+|party = Liberal National
+|votes = 13,583
+|percentage = 45.20
+|change = −11.19
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +11.19
+}}
+{{Election box end}}
+
+===Lockyer===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Lockyer|Lockyer]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district45.html 2015 State General Election - Lockyer - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Rickuss]]
+|party = Liberal National
+|votes = 10,259
+|percentage = 33.73
+|change = −18.28
+}}
+{{Election box candidate AU party|
+|candidate = [[Pauline Hanson]]
+|party = One Nation
+|votes = 8,132
+|percentage = 26.74
+|change = +26.74
+}}
+{{Election box candidate AU party|
+|candidate = Steve Leese
+|party = Labor QLD
+|votes = 7,652
+|percentage = 25.16
+|change = +7.48
+}}
+{{Election box candidate AU party|
+|candidate = David Neuendorf
+|party = Katter's Australian Party
+|votes = 2,111
+|percentage = 6.94
+|change = −16.88
+}}
+{{Election box candidate AU party|
+|candidate = Clare Rudkin
+|party = Greens QLD
+|votes = 1,190
+|percentage = 3.91
+|change = −2.58
+}}
+{{Election box candidate AU party|
+|candidate = Craig Gunnis
+|party = Palmer United Party
+|votes = 1,068
+|percentage = 3.51
+|change = +3.51
+}}
+{{Election box formal|
+|votes = 30,412
+|percentage = 98.46
+|change = +0.80
+}}
+{{Election box informal|
+|votes = 476
+|percentage = 1.54
+|change = −0.80
+}}
+{{Election box turnout|
+|votes = 30,888
+|percentage = 92.14
+|change = −1.52
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Ian Rickuss]]
+|party = Liberal National
+|votes = 13,230
+|percentage = 50.22
+|change = −14.65
+}}
+{{Election box candidate AU party|
+|candidate = [[Pauline Hanson]]
+|party = One Nation
+|votes = 13,116
+|percentage = 49.78
+|change = +14.65
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −14.65
+}}
+{{Election box end}}
+
+===Logan===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Logan|Logan]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district46.html 2015 State General Election - Logan - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Linus Power]]
+|party = Labor QLD
+|votes = 13,839
+|percentage = 51.69
+|change = +18.40
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Pucci]]
+|party = Liberal National
+|votes = 9,267
+|percentage = 34.61
+|change = −6.40
+}}
+{{Election box candidate AU party|
+|candidate = Kim Southwood
+|party = Greens QLD
+|votes = 1,654
+|percentage = 6.18
+|change = +0.80
+}}
+{{Election box candidate AU party|
+|candidate = David Pellowe
+|party = Family First
+|votes = 1,098
+|percentage = 4.10
+|change = +4.10
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Murphy
+|party = Independent
+|votes = 523
+|percentage = 1.95
+|change = +1.95
+}}
+{{Election box candidate AU party|
+|candidate = Peter Ervik
+|party = Independent
+|votes = 393
+|percentage = 1.47
+|change = +1.47
+}}
+{{Election box formal|
+|votes = 26,774
+|percentage = 96.89
+|change = +0.26
+}}
+{{Election box informal|
+|votes = 859
+|percentage = 3.11
+|change = −0.26
+}}
+{{Election box turnout|
+|votes = 27,633
+|percentage = 89.94
+|change = −1.34
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Linus Power]]
+|party = Labor QLD
+|votes = 15,346
+|percentage = 60.82
+|change = +15.62
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Pucci]]
+|party = Liberal National
+|votes = 9,884
+|percentage = 39.18
+|change = −15.62
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +15.62
+}}
+{{Election box end}}
+
+===Lytton===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Lytton|Lytton]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district47.html 2015 State General Election - Lytton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Joan Pease]]
+|party = Labor QLD
+|votes = 14,368
+|percentage = 49.00
+|change = +9.71
+}}
+{{Election box candidate AU party|
+|candidate = [[Neil Symes]]
+|party = Liberal National
+|votes = 10,657
+|percentage = 36.35
+|change = −7.32
+}}
+{{Election box candidate AU party|
+|candidate = Dave Nelson
+|party = Greens QLD
+|votes = 2,616
+|percentage = 8.92
+|change = +0.84
+}}
+{{Election box candidate AU party|
+|candidate = Tamera Michel
+|party = Independent
+|votes = 849
+|percentage = 2.90
+|change = +2.90
+}}
+{{Election box candidate AU party|
+|candidate = Jamie Evans
+|party = Independent
+|votes = 831
+|percentage = 2.83
+|change = +2.83
+}}
+{{Election box formal|
+|votes = 29,321
+|percentage = 98.11
+|change = +0.63
+}}
+{{Election box informal|
+|votes = 564
+|percentage = 1.89
+|change = −0.63
+}}
+{{Election box turnout|
+|votes = 29,885
+|percentage = 91.30
+|change = −0.89
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Joan Pease]]
+|party = Labor QLD
+|votes = 16,754
+|percentage = 59.80
+|change = +11.38
+}}
+{{Election box candidate AU party|
+|candidate = [[Neil Symes]]
+|party = Liberal National
+|votes = 11,265
+|percentage = 40.20
+|change = −11.38
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +11.38
+}}
+{{Election box end}}
+
+===Mackay===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mackay|Mackay]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district48.html 2015 State General Election - Mackay - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Julieanne Gilbert]]
+|party = Labor QLD
+|votes = 11,346
+|percentage = 43.83
+|change = +5.25
+}}
+{{Election box candidate AU party|
+|candidate = Deon Attard
+|party = Liberal National
+|votes = 6,680
+|percentage = 25.80
+|change = −11.14
+}}
+{{Election box candidate AU party|
+|candidate = Julie Boyd
+|party = Independent
+|votes = 5,720
+|percentage = 22.10
+|change = +22.10
+}}
+{{Election box candidate AU party|
+|candidate = Jonathon Dykyj
+|party = Greens QLD
+|votes = 1,285
+|percentage = 4.96
+|change = −0.58
+}}
+{{Election box candidate AU party|
+|candidate = Lindsay Temple
+|party = Family First
+|votes = 857
+|percentage = 3.31
+|change = +3.31
+}}
+{{Election box formal|
+|votes = 25,888
+|percentage = 97.54
+|change = −0.26
+}}
+{{Election box informal|
+|votes = 653
+|percentage = 2.46
+|change = +0.26
+}}
+{{Election box turnout|
+|votes = 26,541
+|percentage = 89.44
+|change = −0.31
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Julieanne Gilbert]]
+|party = Labor QLD
+|votes = 13,542
+|percentage = 62.39
+|change = +11.86
+}}
+{{Election box candidate AU party|
+|candidate = Deon Attard
+|party = Liberal National
+|votes = 8,162
+|percentage = 37.61
+|change = −11.86
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +11.86
+}}
+{{Election box end}}
+
+===Mansfield===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mansfield|Mansfield]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district49.html 2015 State General Election - Mansfield - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Walker (politician)|Ian Walker]]
+|party = Liberal National
+|votes = 12,574
+|percentage = 46.88
+|change = −6.79
+}}
+{{Election box candidate AU party|
+|candidate = Adam Obeid
+|party = Labor QLD
+|votes = 10,875
+|percentage = 40.55
+|change = +8.18
+}}
+{{Election box candidate AU party|
+|candidate = Nick Jelicic
+|party = Greens QLD
+|votes = 2,476
+|percentage = 9.23
+|change = +3.11
+}}
+{{Election box candidate AU party|
+|candidate = Jarrod Wirth
+|party = Independent
+|votes = 895
+|percentage = 3.34
+|change = +2.54
+}}
+{{Election box formal|
+|votes = 26,820
+|percentage = 98.31
+|change = +0.03
+}}
+{{Election box informal|
+|votes = 460
+|percentage = 1.69
+|change = −0.03
+}}
+{{Election box turnout|
+|votes = 27,280
+|percentage = 90.59
+|change = −1.35
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ian Walker (politician)|Ian Walker]]
+|party = Liberal National
+|votes = 13,113
+|percentage = 50.55
+|change = −10.59
+}}
+{{Election box candidate AU party|
+|candidate = Adam Obeid
+|party = Labor QLD
+|votes = 12,829
+|percentage = 49.45
+|change = +10.59
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −10.59
+}}
+{{Election box end}}
+
+===Maroochydore===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Maroochydore|Maroochydore]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district50.html 2015 State General Election - Maroochydore - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Fiona Simpson]]
+|party = Liberal National
+|votes = 15,267
+|percentage = 48.46
+|change = −9.70
+}}
+{{Election box candidate AU party|
+|candidate = Bill Gissane
+|party = Labor QLD
+|votes = 7,743
+|percentage = 24.58
+|change = +4.43
+}}
+{{Election box candidate AU party|
+|candidate = James McDonald
+|party = Palmer United Party
+|votes = 4,356
+|percentage = 13.83
+|change = +13.83
+}}
+{{Election box candidate AU party|
+|candidate = Trudy Byrnes
+|party = Greens QLD
+|votes = 4,138
+|percentage = 13.13
+|change = +0.13
+}}
+{{Election box formal|
+|votes = 31,504
+|percentage = 97.93
+|change = +0.10
+}}
+{{Election box informal|
+|votes = 666
+|percentage = 2.07
+|change = −0.10
+}}
+{{Election box turnout|
+|votes = 32,170
+|percentage = 87.78
+|change = −0.44
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Fiona Simpson]]
+|party = Liberal National
+|votes = 16,767
+|percentage = 59.27
+|change = −11.66
+}}
+{{Election box candidate AU party|
+|candidate = Bill Gissane
+|party = Labor QLD
+|votes = 11,523
+|percentage = 40.73
+|change = +11.66
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −11.66
+}}
+{{Election box end}}
+
+===Maryborough===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Maryborough (Queensland)|Maryborough]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district51.html 2015 State General Election - Maryborough - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Anne Maddern]]
+|party = Liberal National
+|votes = 9,702
+|percentage = 30.56
+|change = −5.19
+}}
+{{Election box candidate AU party|
+|candidate = [[Bruce Saunders]]
+|party = Labor QLD
+|votes = 8,031
+|percentage = 25.29
+|change = +13.52
+}}
+{{Election box candidate AU party|
+|candidate = [[Chris Foley (Australian politician)|Chris Foley]]
+|party = Independent
+|votes = 6,749
+|percentage = 21.26
+|change = −8.92
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Anderson
+|party = Palmer United Party
+|votes = 3,931
+|percentage = 12.38
+|change = +12.38
+}}
+{{Election box candidate AU party|
+|candidate = Damian Huxham
+|party = One Nation
+|votes = 2,217
+|percentage = 6.98
+|change = +6.98
+}}
+{{Election box candidate AU party|
+|candidate = Katherine Webb
+|party = Greens QLD
+|votes = 813
+|percentage = 2.56
+|change = −0.20
+}}
+{{Election box candidate AU party|
+|candidate = Russell Wattie
+|party = Independent
+|votes = 309
+|percentage = 0.97
+|change = −29.20
+}}
+{{Election box formal|
+|votes = 31,752
+|percentage = 98.05
+|change = +0.09
+}}
+{{Election box informal|
+|votes = 630
+|percentage = 1.95
+|change = −0.09
+}}
+{{Election box turnout|
+|votes = 32,382
+|percentage = 92.02
+|change = −0.51
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Bruce Saunders]]
+|party = Labor QLD
+|votes = 12,723
+|percentage = 51.65
+|change = +1.96
+}}
+{{Election box candidate AU party|
+|candidate = [[Anne Maddern]]
+|party = Liberal National
+|votes = 11,910
+|percentage = 48.35
+|change = −1.96
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +1.96
+}}
+{{Election box end}}
+
+===Mermaid Beach===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mermaid Beach|Mermaid Beach]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district52.html 2015 State General Election - Mermaid Beach - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|party = Liberal National
+|votes = 15,287
+|percentage = 52.35
+|change = −12.78
+}}
+{{Election box candidate AU party|
+|candidate = Gary Pead
+|party = Labor QLD
+|votes = 7,333
+|percentage = 25.11
+|change = +6.64
+}}
+{{Election box candidate AU party|
+|candidate = Helen Wainwright
+|party = Greens QLD
+|votes = 2,577
+|percentage = 8.83
+|change = +1.37
+}}
+{{Election box candidate AU party|
+|candidate = Alex Caraco
+|party = Palmer United Party
+|votes = 2,286
+|percentage = 7.83
+|change = +7.83
+}}
+{{Election box candidate AU party|
+|candidate = Simon Green
+|party = Family First
+|votes = 1,718
+|percentage = 5.88
+|change = +3.01
+}}
+{{Election box formal|
+|votes = 29,201
+|percentage = 97.17
+|change = −0.51
+}}
+{{Election box informal|
+|votes = 852
+|percentage = 2.84
+|change = +0.51
+}}
+{{Election box turnout|
+|votes = 30,053
+|percentage = 85.62
+|change = −2.36
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|party = Liberal National
+|votes = 16,374
+|percentage = 62.93
+|change = −13.12
+}}
+{{Election box candidate AU party|
+|candidate = Gary Pead
+|party = Labor QLD
+|votes = 9,647
+|percentage = 37.07
+|change = +13.12
+}}
+{{Election box hold AU party
+|winner = Liberal National
+|swing = −13.12
+}}
+{{Election box end}}
+
+===Mirani===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mirani|Mirani]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district53.html 2015 State General Election - Mirani - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jim Pearce (politician)|Jimmy Pearce]]
+|party = Labor QLD
+|votes = 12,919
+|percentage = 41.89
+|change = +13.19
+}}
+{{Election box candidate AU party|
+|candidate = John Kerslake
+|party = Liberal National
+|votes = 11,505
+|percentage = 37.31
+|change = −9.34
+}}
+{{Election box candidate AU party|
+|candidate = Michael Hall
+|party = Palmer United Party
+|votes = 5,146
+|percentage = 16.69
+|change = +16.69
+}}
+{{Election box candidate AU party|
+|candidate = Trisha Brindley
+|party = Greens QLD
+|votes = 1,268
+|percentage = 4.11
+|change = +0.77
+}}
+{{Election box formal|
+|votes = 30,838
+|percentage = 97.99
+|change = −0.26
+}}
+{{Election box informal|
+|votes = 633
+|percentage = 2.01
+|change = +0.26
+}}
+{{Election box turnout|
+|votes = 31,471
+|percentage = 92.28
+|change = −0.10
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jim Pearce (politician)|Jimmy Pearce]]
+|party = Labor QLD
+|votes = 15,206
+|percentage = 54.82
+|change = +16.01
+}}
+{{Election box candidate AU party|
+|candidate = John Kerslake
+|party = Liberal National
+|votes = 12,534
+|percentage = 45.18
+|change = −16.01
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +16.01
+}}
+{{Election box end}}
+
+===Moggill===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Moggill|Moggill]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district54.html 2015 State General Election - Moggill - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Christian Rowan]]
+|party = Liberal National
+|votes = 15,104
+|percentage = 50.16
+|change = −13.11
+}}
+{{Election box candidate AU party|
+|candidate = Louisa Pink
+|party = Labor QLD
+|votes = 7,600
+|percentage = 25.24
+|change = +9.58
+}}
+{{Election box candidate AU party|
+|candidate = Charles Worringham
+|party = Greens QLD
+|votes = 4,758
+|percentage = 15.80
+|change = +2.00
+}}
+{{Election box candidate AU party|
+|candidate = Barry Anthony Searle
+|party = Independent
+|votes = 1,959
+|percentage = 6.51
+|change = +6.51
+}}
+{{Election box candidate AU party|
+|candidate = Dion Van Zyl
+|party = Palmer United Party
+|votes = 692
+|percentage = 2.30
+|change = +2.30
+}}
+{{Election box formal|
+|votes = 30,113
+|percentage = 98.51
+|change = −0.01
+}}
+{{Election box informal|
+|votes = 455
+|percentage = 1.49
+|change = +0.01
+}}
+{{Election box turnout|
+|votes = 30,568
+|percentage = 91.93
+|change = −0.91
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Christian Rowan]]
+|party = Liberal National
+|votes = 16,403
+|percentage = 58.21
+|change = −15.70
+}}
+{{Election box candidate AU party|
+|candidate = Louisa Pink
+|party = Labor QLD
+|votes = 11,778
+|percentage = 41.79
+|change = +15.70
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −15.70
+}}
+{{Election box end}}
+
+===Morayfield===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Morayfield|Morayfield]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district55.html 2015 State General Election - Morayfield - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|party = Labor QLD
+|votes = 14,952
+|percentage = 50.65
+|change = +13.90
+}}
+{{Election box candidate AU party|
+|candidate = [[Darren Grimwade]]
+|party = Liberal National
+|votes = 9,708
+|percentage = 32.88
+|change = −14.14
+}}
+{{Election box candidate AU party|
+|candidate = William Rogan
+|party = Palmer United Party
+|votes = 1,918
+|percentage = 6.50
+|change = +6.50
+}}
+{{Election box candidate AU party|
+|candidate = Paul Costin
+|party = Greens QLD
+|votes = 1,309
+|percentage = 4.43
+|change = −1.20
+}}
+{{Election box candidate AU party|
+|candidate = Jon Eaton
+|party = Family First
+|votes = 890
+|percentage = 3.01
+|change = +3.01
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Beck
+|party = Independent
+|votes = 572
+|percentage = 1.94
+|change = +1.94
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Charles Tyrrell
+|party = Independent
+|votes = 174
+|percentage = 0.59
+|change = +0.59
+}}
+{{Election box formal|
+|votes = 29,523
+|percentage = 97.52
+|change = +0.15
+}}
+{{Election box informal|
+|votes = 750
+|percentage = 2.48
+|change = −0.15
+}}
+{{Election box turnout|
+|votes = 30,273
+|percentage = 90.80
+|change = −1.37
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|party = Labor QLD
+|votes = 17,073
+|percentage = 61.91
+|change = +17.48
+}}
+{{Election box candidate AU party|
+|candidate = [[Darren Grimwade]]
+|party = Liberal National
+|votes = 10,502
+|percentage = 38.09
+|change = −17.48
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +17.48
+}}
+{{Election box end}}
+
+===Mount Coot-tha===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mount Coot-tha|Mount Coot-tha]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district56.html 2015 State General Election - Mount Coot-tha - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Saxon Rice]]
+|party = Liberal National
+|votes = 11,814
+|percentage = 42.98
+|change = −4.76
+}}
+{{Election box candidate AU party|
+|candidate = [[Steven Miles (politician)|Steven Miles]]
+|party = Labor QLD
+|votes = 8,966
+|percentage = 32.62
+|change = +3.98
+}}
+{{Election box candidate AU party|
+|candidate = Omar Ameer
+|party = Greens QLD
+|votes = 6,095
+|percentage = 22.17
+|change = +1.46
+}}
+{{Election box candidate AU party|
+|candidate = Charles McAlister
+|party = Independent
+|votes = 611
+|percentage = 2.22
+|change = +2.22
+}}
+{{Election box formal|
+|votes = 27,486
+|percentage = 98.75
+|change = −0.02
+}}
+{{Election box informal|
+|votes = 349
+|percentage = 1.25
+|change = +0.02
+}}
+{{Election box turnout|
+|votes = 27,835
+|percentage = 87.64
+|change = −1.89
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steven Miles (politician)|Steven Miles]]
+|party = Labor QLD
+|votes = 13,920
+|percentage = 52.59
+|change = +7.95
+}}
+{{Election box candidate AU party|
+|candidate = [[Saxon Rice]]
+|party = Liberal National
+|votes = 12,550
+|percentage = 47.41
+|change = −7.95
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +7.95
+}}
+{{Election box end}}
+
+===Mount Isa===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mount Isa|Mount Isa]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district57.html 2015 State General Election - Mount Isa - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Rob Katter]]
+|party = Katter's Australian Party
+|votes = 7,468
+|percentage = 46.77
+|change = +5.16
+}}
+{{Election box candidate AU party|
+|candidate = John Wharton
+|party = Liberal National
+|votes = 4,646
+|percentage = 29.09
+|change = −0.47
+}}
+{{Election box candidate AU party|
+|candidate = Simon Tayler
+|party = Labor QLD
+|votes = 2,899
+|percentage = 18.15
+|change = −8.49
+}}
+{{Election box candidate AU party|
+|candidate = Scott Sheard
+|party = One Nation
+|votes = 638
+|percentage = 4.00
+|change = +4.00
+}}
+{{Election box candidate AU party|
+|candidate = Marcus Foth
+|party = Greens QLD
+|votes = 318
+|percentage = 1.99
+|change = −0.18
+}}
+{{Election box formal|
+|votes = 15,969
+|percentage = 98.37
+|change = +0.01
+}}
+{{Election box informal|
+|votes = 264
+|percentage = 1.63
+|change = −0.01
+}}
+{{Election box turnout|
+|votes = 16,233
+|percentage = 83.59
+|change = −1.83
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Rob Katter]]
+|party = Katter's Australian Party
+|votes = 9,304
+|percentage = 65.19
+|change = +5.15
+}}
+{{Election box candidate AU party|
+|candidate = John Wharton
+|party = Liberal National
+|votes = 4,968
+|percentage = 34.81
+|change = −5.15
+}}
+{{Election box hold AU party|
+|winner = Katter's Australian Party
+|swing = +5.15
+}}
+{{Election box end}}
+
+===Mount Ommaney===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mount Ommaney|Mount Ommaney]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district58.html 2015 State General Election - Mount Ommaney - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tarnya Smith]]
+|party = Liberal National
+|votes = 13,264
+|percentage = 46.25
+|change = −11.05
+}}
+{{Election box candidate AU party|
+|candidate = [[Jess Pugh]]
+|party = Labor QLD
+|votes = 11,152
+|percentage = 38.89
+|change = +13.16
+}}
+{{Election box candidate AU party|
+|candidate = Jenny Mulkearns
+|party = Greens QLD
+|votes = 3,161
+|percentage = 11.02
+|change = +1.24
+}}
+{{Election box candidate AU party|
+|candidate = Kathleen Hewlett
+|party = Palmer United Party
+|votes = 1,102
+|percentage = 3.84
+|change = +3.84
+}}
+{{Election box formal|
+|votes = 28,679
+|percentage = 98.16
+|change = +0.19
+}}
+{{Election box informal|
+|votes = 537
+|percentage = 1.84
+|change = −0.19
+}}
+{{Election box turnout|
+|votes = 29,216
+|percentage = 92.22
+|change = −0.66
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tarnya Smith]]
+|party = Liberal National
+|votes = 13,902
+|percentage = 50.23
+|change = −16.25
+}}
+{{Election box candidate AU party|
+|candidate = [[Jess Pugh]]
+|party = Labor QLD
+|votes = 13,776
+|percentage = 49.77
+|change = +16.25
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −16.25
+}}
+{{Election box end}}
+
+===Mudgeeraba===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mudgeeraba|Mudgeeraba]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district59.html 2015 State General Election - Mudgeeraba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ros Bates]]
+|party = Liberal National
+|votes = 14,846
+|percentage = 50.58
+|change = −11.11
+}}
+{{Election box candidate AU party|
+|candidate = Georgi Leader
+|party = Labor QLD
+|votes = 8,117
+|percentage = 27.66
+|change = +9.92
+}}
+{{Election box candidate AU party|
+|candidate = Roger Brisbane
+|party = Greens QLD
+|votes = 2,279
+|percentage = 7.76
+|change = +0.09
+}}
+{{Election box candidate AU party|
+|candidate = Benedict Figueroa
+|party = Palmer United Party
+|votes = 2,244
+|percentage = 7.65
+|change = +7.65
+}}
+{{Election box candidate AU party|
+|candidate = Chris Petersen
+|party = Family First
+|votes = 1,339
+|percentage = 4.56
+|change = −0.67
+}}
+{{Election box candidate AU party|
+|candidate = Bill Sherwood
+|party = Independent
+|votes = 525
+|percentage = 1.79
+|change = +1.79
+}}
+{{Election box formal|
+|votes = 29,350
+|percentage = 97.29
+|change = −0.43
+}}
+{{Election box informal|
+|votes = 819
+|percentage = 2.71
+|change = +0.43
+}}
+{{Election box turnout|
+|votes = 30,169
+|percentage = 88.43
+|change = −1.18
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ros Bates]]
+|party = Liberal National
+|votes = 16,151
+|percentage = 60.97
+|change = −14.96
+}}
+{{Election box candidate AU party|
+|candidate = Georgi Leader
+|party = Labor QLD
+|votes = 10,337
+|percentage = 39.03
+|change = +14.96
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −14.96
+}}
+{{Election box end}}
+
+===Mulgrave===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mulgrave (Queensland)|Mulgrave]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district60.html 2015 State General Election - Mulgrave - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Curtis Pitt]]
+|party = Labor QLD
+|votes = 13,605
+|percentage = 51.05
+|change = +16.55
+}}
+{{Election box candidate AU party|
+|candidate = Robyn Quick
+|party = Liberal National
+|votes = 8,334
+|percentage = 31.27
+|change = −0.73
+}}
+{{Election box candidate AU party|
+|candidate = Christian Wolff
+|party = Palmer United Party
+|votes = 2,821
+|percentage = 10.59
+|change = +10.59
+}}
+{{Election box candidate AU party|
+|candidate = Henry Boer
+|party = Greens QLD
+|votes = 1,021
+|percentage = 3.83
+|change = +0.28
+}}
+{{Election box candidate AU party|
+|candidate = Damian Byrnes
+|party = Independent
+|votes = 867
+|percentage = 3.25
+|change = +3.25
+}}
+{{Election box formal|
+|votes = 26,648
+|percentage = 97.73
+|change = −0.40
+}}
+{{Election box informal|
+|votes = 618
+|percentage = 2.27
+|change = +0.40
+}}
+{{Election box turnout|
+|votes = 27,266
+|percentage = 88.66
+|change = −1.71
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Curtis Pitt]]
+|party = Labor QLD
+|votes = 15,516
+|percentage = 62.76
+|change = +11.62
+}}
+{{Election box candidate AU party|
+|candidate = Robyn Quick
+|party = Liberal National
+|votes = 9,205
+|percentage = 37.24
+|change = −11.62
+}}
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = +11.62
+}}
+{{Election box end}}
+
+===Mundingburra===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Mundingburra|Mundingburra]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district61.html 2015 State General Election - Mundingburra - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[David Crisafulli]]
+|party = Liberal National
+|votes = 10,921
+|percentage = 41.32
+|change = −2.02
+}}
+{{Election box candidate AU party|
+|candidate = [[Coralee O'Rourke]]
+|party = Labor QLD
+|votes = 10,596
+|percentage = 40.09
+|change = +14.37
+}}
+{{Election box candidate AU party|
+|candidate = Clive Mensink
+|party = Palmer United Party
+|votes = 2,874
+|percentage = 10.87
+|change = +10.87
+}}
+{{Election box candidate AU party|
+|candidate = Jenny Brown
+|party = Greens QLD
+|votes = 2,040
+|percentage = 7.72
+|change = +2.69
+}}
+{{Election box formal|
+|votes = 26,431
+|percentage = 97.76
+|change = +0.11
+}}
+{{Election box informal|
+|votes = 606
+|percentage = 2.24
+|change = −0.11
+}}
+{{Election box turnout|
+|votes = 27,037
+|percentage = 89.60
+|change = −0.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Coralee O'Rourke]]
+|party = Labor QLD
+|votes = 13,104
+|percentage = 52.76
+|change = +12.95
+}}
+{{Election box candidate AU party|
+|candidate = [[David Crisafulli]]
+|party = Liberal National
+|votes = 11,733
+|percentage = 47.24
+|change = −12.95
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +12.95
+}}
+{{Election box end}}
+
+===Murrumba===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Murrumba|Murrumba]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district62.html 2015 State General Election - Murrumba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Chris Whiting]]
+|party = Labor QLD
+|votes = 16,997
+|percentage = 49.45
+|change = +17.03
+}}
+{{Election box candidate AU party|
+|candidate = [[Reg Gulley]]
+|party = Liberal National
+|votes = 13,194
+|percentage = 38.38
+|change = −10.73
+}}
+{{Election box candidate AU party|
+|candidate = Simone Dejun
+|party = Greens QLD
+|votes = 2,131
+|percentage = 6.20
+|change = +1.32
+}}
+{{Election box candidate AU party|
+|candidate = Ray Hutchinson
+|party = Family First
+|votes = 2,051
+|percentage = 5.97
+|change = +0.29
+}}
+{{Election box formal|
+|votes = 34,373
+|percentage = 97.82
+|change = +0.11
+}}
+{{Election box informal|
+|votes = 767
+|percentage = 2.18
+|change = −0.11
+}}
+{{Election box turnout|
+|votes = 35,140
+|percentage = 89.80
+|change = −2.09
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Chris Whiting]]
+|party = Labor QLD
+|votes = 18,934
+|percentage = 57.35
+|change = +16.87
+}}
+{{Election box candidate AU party|
+|candidate = [[Reg Gulley]]
+|party = Liberal National
+|votes = 14,079
+|percentage = 42.65
+|change = −16.87
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +16.87
+}}
+{{Election box end}}
+
+===Nanango===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Nanango|Nanango]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district63.html 2015 State General Election - Nanango - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Deb Frecklington]]
+|party = Liberal National
+|votes = 14,698
+|percentage = 47.11
+|change = +1.67
+}}
+{{Election box candidate AU party|
+|candidate = Liz Hollens-Riley
+|party = Labor QLD
+|votes = 6,397
+|percentage = 20.50
+|change = +9.95
+}}
+{{Election box candidate AU party|
+|candidate = [[Ray Hopper]]
+|party = Katter's Australian Party
+|votes = 4,827
+|percentage = 15.47
+|change = −10.86
+}}
+{{Election box candidate AU party|
+|candidate = Jason Ford
+|party = Palmer United Party
+|votes = 3,269
+|percentage = 10.48
+|change = +10.48
+}}
+{{Election box candidate AU party|
+|candidate = Grant Newson
+|party = Greens QLD
+|votes = 1,170
+|percentage = 3.75
+|change = +0.08
+}}
+{{Election box candidate AU party|
+|candidate = Dean Love
+|party = Independent
+|votes = 841
+|percentage = 2.70
+|change = +2.70
+}}
+{{Election box formal|
+|votes = 31,202
+|percentage = 98.09
+|change = −0.01
+}}
+{{Election box informal|
+|votes = 606
+|percentage = 1.91
+|change = +0.01
+}}
+{{Election box turnout|
+|votes = 31,808
+|percentage = 91.89
+|change = −0.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Deb Frecklington]]
+|party = Liberal National
+|votes = 16,491
+|percentage = 63.16
+|change = +4.19
+}}
+{{Election box candidate AU party|
+|candidate = Liz Hollens-Riley
+|party = Labor QLD
+|votes = 9,617
+|percentage = 36.84
+|change = +36.84
+}}
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +4.19
+}}
+{{Election box end}}
+
+===Nicklin===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Nicklin|Nicklin]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district64.html 2015 State General Election - Nicklin - District Summary], ECQ.</ref><ref>https://www.pollbludger.net/qld2017/Nicklin.htm</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Wellington]]
+|party = Independent
+|votes = 13,237
+|percentage = 43.79
+|change = +4.65
+}}
+{{Election box candidate AU party|
+|candidate = Matt Trace
+|party = Liberal National
+|votes = 9,379
+|percentage = 31.03
+|change = −4.84
+}}
+{{Election box candidate AU party|
+|candidate = Justin Raethel
+|party = Labor QLD
+|votes = 4,941
+|percentage = 16.34
+|change = +8.48
+}}
+{{Election box candidate AU party|
+|candidate = Julie Doolan
+|party = Greens QLD
+|votes = 2,673
+|percentage = 8.84
+|change = +1.77
+}}
+{{Election box formal|
+|votes = 30,230
+|percentage = 97.78
+|change = −0.49
+}}
+{{Election box informal|
+|votes = 686
+|percentage = 2.22
+|change = +0.49
+}}
+{{Election box turnout|
+|votes = 30,916
+|percentage = 90.59
+|change = −0.26
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = Matt Trace
+|party = Liberal National
+|votes =
+|percentage = 54.7
+|change =
+}}
+{{Election box candidate AU party
+|candidate = Justin Raethel
+|party = Labor QLD
+|votes =
+|percentage = 45.3
+|change =
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Wellington]]
+|party = Independent
+|votes = 18,058
+|percentage = 64.89
+|change = +10.01
+}}
+{{Election box candidate AU party|
+|candidate = Matt Trace
+|party = Liberal National
+|votes = 9,770
+|percentage = 35.11
+|change = −10.01
+}}
+{{Election box hold AU party|
+|winner = Independent
+|swing = +10.01
+}}
+{{Election box end}}
+
+===Noosa===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Noosa|Noosa]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district65.html 2015 State General Election - Noosa - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Glen Elmes]]
+|party = Liberal National
+|votes = 15,455
+|percentage = 48.64
+|change = −11.95
+}}
+{{Election box candidate AU party|
+|candidate = Joe Shlegeris
+|party = Greens QLD
+|votes = 6,789
+|percentage = 21.37
+|change = +5.86
+}}
+{{Election box candidate AU party|
+|candidate = Mark Denham
+|party = Labor QLD
+|votes = 6,506
+|percentage = 20.48
+|change = +8.04
+}}
+{{Election box candidate AU party|
+|candidate = Ian Woods
+|party = Palmer United Party
+|votes = 3,023
+|percentage = 9.51
+|change = +9.51
+}}
+{{Election box formal|
+|votes = 31,773
+|percentage = 97.90
+|change = −0.09
+}}
+{{Election box informal|
+|votes = 681
+|percentage = 2.10
+|change = +0.09
+}}
+{{Election box turnout|
+|votes = 32,454
+|percentage = 90.47
+|change = +0.97
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Glen Elmes]]
+|party = Liberal National
+|votes = 16,513
+|percentage = 58.62
+|change = −16.84
+}}
+{{Election box candidate AU party|
+|candidate = Joe Shlegeris
+|party = Greens QLD
+|votes = 11,657
+|percentage = 41.38
+|change = +16.84
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −16.84
+}}
+{{Election box end}}
+
+===Nudgee===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Nudgee|Nudgee]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district66.html 2015 State General Election - Nudgee - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Leanne Linard]]
+|party = Labor QLD
+|votes = 15,470
+|percentage = 49.69
+|change = +12.20
+}}
+{{Election box candidate AU party|
+|candidate = [[Jason Woodforth]]
+|party = Liberal National
+|votes = 10,531
+|percentage = 33.82
+|change = −10.67
+}}
+{{Election box candidate AU party|
+|candidate = Claire Ogden
+|party = Greens QLD
+|votes = 2,979
+|percentage = 9.57
+|change = +1.48
+}}
+{{Election box candidate AU party|
+|candidate = Peter Dufficy
+|party = Palmer United Party
+|votes = 1,361
+|percentage = 4.37
+|change = +4.37
+}}
+{{Election box candidate AU party|
+|candidate = Edward Monaei
+|party = Independent
+|votes = 793
+|percentage = 2.55
+|change = +2.55
+}}
+{{Election box formal|
+|votes = 31,134
+|percentage = 98.24
+|change = +0.43
+}}
+{{Election box informal|
+|votes = 559
+|percentage = 1.76
+|change = −0.43
+}}
+{{Election box turnout|
+|votes = 31,693
+|percentage = 90.30
+|change = −1.80
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leanne Linard]]
+|party = Labor QLD
+|votes = 18,046
+|percentage = 61.25
+|change = +14.36
+}}
+{{Election box candidate AU party|
+|candidate = [[Jason Woodforth]]
+|party = Liberal National
+|votes = 11,418
+|percentage = 38.75
+|change = −14.36
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +14.36
+}}
+{{Election box end}}
+
+===Pine Rivers===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Pine Rivers|Pine Rivers]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district67.html 2015 State General Election - Pine Rivers - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Nikki Boyd]]
+|party = Labor QLD
+|votes = 14,752
+|percentage = 48.47
+|change = +21.06
+}}
+{{Election box candidate AU party|
+|candidate = [[Seath Holswich]]
+|party = Liberal National
+|votes = 11,820
+|percentage = 38.84
+|change = −14.10
+}}
+{{Election box candidate AU party|
+|candidate = John Marshall
+|party = Greens QLD
+|votes = 2,444
+|percentage = 8.03
+|change = −0.41
+}}
+{{Election box candidate AU party|
+|candidate = Thor Prohaska
+|party = Independent
+|votes = 1,419
+|percentage = 4.66
+|change = +4.66
+}}
+{{Election box formal|
+|votes = 30,435
+|percentage = 97.91
+|change = +0.52
+}}
+{{Election box informal|
+|votes = 651
+|percentage = 2.09
+|change = −0.52
+}}
+{{Election box turnout|
+|votes = 31,086
+|percentage = 92.34
+|change = −0.84
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Nikki Boyd]]
+|party = Labor QLD
+|votes = 16,953
+|percentage = 57.68
+|change = +21.34
+}}
+{{Election box candidate AU party|
+|candidate = [[Seath Holswich]]
+|party = Liberal National
+|votes = 12,440
+|percentage = 42.32
+|change = −21.34
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +21.34
+}}
+{{Election box end}}
+
+===Pumicestone===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Pumicestone|Pumicestone]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district68.html 2015 State General Election - Pumicestone - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lisa France]]
+|party = Liberal National
+|votes = 13,975
+|percentage = 42.13
+|change = −11.02
+}}
+{{Election box candidate AU party|
+|candidate = [[Rick Williams (Australian politician)|Rick Williams]]
+|party = Labor QLD
+|votes = 13,589
+|percentage = 40.97
+|change = +10.53
+}}
+{{Election box candidate AU party|
+|candidate = Blair Verrier
+|party = Palmer United Party
+|votes = 2,451
+|percentage = 7.39
+|change = +7.39
+}}
+{{Election box candidate AU party|
+|candidate = Daniel O'Connell
+|party = Greens QLD
+|votes = 1,824
+|percentage = 5.50
+|change = −0.55
+}}
+{{Election box candidate AU party|
+|candidate = Bevan Collingwood
+|party = Independent
+|votes = 901
+|percentage = 2.72
+|change = +2.72
+}}
+{{Election box candidate AU party|
+|candidate = Denis Johnson
+|party = Independent
+|votes = 431
+|percentage = 1.30
+|change = +1.30
+}}
+{{Election box formal|
+|votes = 33,171
+|percentage = 97.79
+|change = +0.10
+}}
+{{Election box informal|
+|votes = 749
+|percentage = 2.21
+|change = −0.10
+}}
+{{Election box turnout|
+|votes = 33,920
+|percentage = 90.24
+|change = −1.35
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Rick Williams (Australian politician)|Rick Williams]]
+|party = Labor QLD
+|votes = 16,166
+|percentage = 52.08
+|change = +14.15
+}}
+{{Election box candidate AU party|
+|candidate = [[Lisa France]]
+|party = Liberal National
+|votes = 14,874
+|percentage = 47.92
+|change = −14.15
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +14.15
+}}
+{{Election box end}}
+
+===Redcliffe===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Redcliffe|Redcliffe]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district69.html 2015 State General Election - Redcliffe - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Yvette D'Ath]]
+|party = Labor QLD
+|votes = 14,399
+|percentage = 47.24
+|change = +16.48
+}}
+{{Election box candidate AU party|
+|candidate = Kerri-Anne Dooley
+|party = Liberal National
+|votes = 11,497
+|percentage = 37.72
+|change = −11.52
+}}
+{{Election box candidate AU party|
+|candidate = Peter Johnson
+|party = Greens QLD
+|votes = 1,698
+|percentage = 5.57
+|change = −1.16
+}}
+{{Election box candidate AU party|
+|candidate = Steven Griffith
+|party = Palmer United Party
+|votes = 1,477
+|percentage = 4.85
+|change = +4.85
+}}
+{{Election box candidate AU party|
+|candidate = Mark A White
+|party = Family First
+|votes = 710
+|percentage = 2.33
+|change = −2.20
+}}
+{{Election box candidate AU party|
+|candidate = Shayne Jarvis
+|party = Independent
+|votes = 701
+|percentage = 2.30
+|change = +2.30
+}}
+{{Election box formal|
+|votes = 30,482
+|percentage = 98.01
+|change = +0.39
+}}
+{{Election box informal|
+|votes = 620
+|percentage = 1.99
+|change = −0.39
+}}
+{{Election box turnout|
+|votes = 31,102
+|percentage = 90.98
+|change = −0.13
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Yvette D'Ath]]
+|party = Labor QLD
+|votes = 16,602
+|percentage = 57.58
+|change = +17.68
+}}
+{{Election box candidate AU party|
+|candidate = Kerri-Anne Dooley
+|party = Liberal National
+|votes = 12,230
+|percentage = 42.42
+|change = −17.68
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +17.68
+}}
+{{Election box end}}
+
+===Redlands===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Redlands|Redlands]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district70.html 2015 State General Election - Redlands - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Matt McEachan]]
+|party = Liberal National
+|votes = 13,340
+|percentage = 43.86
+|change = −21.94
+}}
+{{Election box candidate AU party|
+|candidate = Deborah Kellie
+|party = Labor QLD
+|votes = 10,442
+|percentage = 34.33
+|change = +10.28
+}}
+{{Election box candidate AU party|
+|candidate = David Keogh
+|party = Greens QLD
+|votes = 2,261
+|percentage = 7.43
+|change = −2.72
+}}
+{{Election box candidate AU party|
+|candidate = Sheena Hewlett
+|party = Independent
+|votes = 1,939
+|percentage = 6.37
+|change = +6.37
+}}
+{{Election box candidate AU party|
+|candidate = Susan Bylett
+|party = Palmer United Party
+|votes = 1,809
+|percentage = 5.95
+|change = +5.95
+}}
+{{Election box candidate AU party|
+|candidate = Carolyn Ferrando
+|party = Family First
+|votes = 625
+|percentage = 2.05
+|change = +2.05
+}}
+{{Election box formal|
+|votes = 30,416
+|percentage = 97.67
+|change = +0.10
+}}
+{{Election box informal|
+|votes = 726
+|percentage = 2.33
+|change = −0.10
+}}
+{{Election box turnout|
+|votes = 31,142
+|percentage = 91.52
+|change = −0.64
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Matt McEachan]]
+|party = Liberal National
+|votes = 14,399
+|percentage = 52.23
+|change = −18.87
+}}
+{{Election box candidate AU party|
+|candidate = Deborah Kellie
+|party = Labor QLD
+|votes = 13,167
+|percentage = 47.77
+|change = +18.87
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −18.87
+}}
+{{Election box end}}
+
+===Rockhampton===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Rockhampton|Rockhampton]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district71.html 2015 State General Election - Rockhampton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Byrne (politician)|Bill Byrne]]
+|party = Labor QLD
+|votes = 15,432
+|percentage = 52.88
+|change = +13.09
+}}
+{{Election box candidate AU party|
+|candidate = Bridie Luva
+|party = Liberal National
+|votes = 8,869
+|percentage = 30.39
+|change = −1.37
+}}
+{{Election box candidate AU party|
+|candidate = Michelle Taylor
+|party = Greens QLD
+|votes = 1,863
+|percentage = 6.38
+|change = +2.93
+}}
+{{Election box candidate AU party|
+|candidate = Sally-Anne Vincent
+|party = Family First
+|votes = 1,703
+|percentage = 5.84
+|change = +3.18
+}}
+{{Election box candidate AU party|
+|candidate = Anne O'Connor
+|party = Independent
+|votes = 1,317
+|percentage = 4.51
+|change = +3.48
+}}
+{{Election box formal|
+|votes = 29,184
+|percentage = 97.27
+|change = +0.26
+}}
+{{Election box informal|
+|votes = 818
+|percentage = 2.73
+|change = −0.26
+}}
+{{Election box turnout|
+|votes = 30,002
+|percentage = 91.76
+|change = +0.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Bill Byrne (politician)|Bill Byrne]]
+|party = Labor QLD
+|votes = 17,301
+|percentage = 63.87
+|change = +9.92
+}}
+{{Election box candidate AU party|
+|candidate = Bridie Luva
+|party = Liberal National
+|votes = 9,787
+|percentage = 36.13
+|change = −9.92
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +9.92
+}}
+{{Election box end}}
+
+===Sandgate===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Sandgate|Sandgate]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district72.html 2015 State General Election - Sandgate - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Stirling Hinchliffe]]
+|party = Labor QLD
+|votes = 14,802
+|percentage = 49.74
+|change = +12.09
+}}
+{{Election box candidate AU party|
+|candidate = [[Kerry Millard]]
+|party = Liberal National
+|votes = 10,967
+|percentage = 36.85
+|change = −6.90
+}}
+{{Election box candidate AU party|
+|candidate = John Harbison
+|party = Greens QLD
+|votes = 3,033
+|percentage = 10.19
+|change = +1.21
+}}
+{{Election box candidate AU party|
+|candidate = Hamish Gray
+|party = Independent
+|votes = 959
+|percentage = 3.22
+|change = +1.58
+}}
+{{Election box formal|
+|votes = 29,761
+|percentage = 98.09
+|change = +0.33
+}}
+{{Election box informal|
+|votes = 580
+|percentage = 1.91
+|change = −0.33
+}}
+{{Election box turnout|
+|votes = 30,341
+|percentage = 91.90
+|change = −1.16
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stirling Hinchliffe]]
+|party = Labor QLD
+|votes = 17,262
+|percentage = 60.10
+|change = +12.97
+}}
+{{Election box candidate AU party|
+|candidate = [[Kerry Millard]]
+|party = Liberal National
+|votes = 11,462
+|percentage = 39.90
+|change = −12.97
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +12.97
+}}
+{{Election box end}}
+
+===South Brisbane===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of South Brisbane|South Brisbane]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district73.html 2015 State General Election - South Brisbane - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jackie Trad]]
+|party = Labor QLD
+|votes = 12,355
+|percentage = 42.71
+|change = +4.15
+}}
+{{Election box candidate AU party|
+|candidate = Fiona Ward
+|party = Liberal National
+|votes = 9,321
+|percentage = 32.22
+|change = −5.85
+}}
+{{Election box candidate AU party|
+|candidate = [[Jonathan Sriranganathan|Jonathan Sri]]
+|party = Greens QLD
+|votes = 6,320
+|percentage = 21.85
+|change = +3.78
+}}
+{{Election box candidate AU party|
+|candidate = Karel Boele
+|party = Independent
+|votes = 930
+|percentage = 3.22
+|change = +1.32
+}}
+{{Election box formal|
+|votes = 28,926
+|percentage = 98.35
+|change = +0.42
+}}
+{{Election box informal|
+|votes = 484
+|percentage = 1.65
+|change = −0.42
+}}
+{{Election box turnout|
+|votes = 29,410
+|percentage = 86.75
+|change = −0.36
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jackie Trad]]
+|party = Labor QLD
+|votes = 17,697
+|percentage = 63.79
+|change = +9.13
+}}
+{{Election box candidate AU party|
+|candidate = Fiona Ward
+|party = Liberal National
+|votes = 10,045
+|percentage = 36.21
+|change = −9.13
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +9.13
+}}
+{{Election box end}}
+
+===Southern Downs===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Southern Downs|Southern Downs]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district74.html 2015 State General Election - Southern Downs - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lawrence Springborg]]
+|party = Liberal National
+|votes = 19,275
+|percentage = 62.79
+|change = −3.83
+}}
+{{Election box candidate AU party|
+|candidate = Louise Ryan
+|party = Labor QLD
+|votes = 7,201
+|percentage = 23.46
+|change = +10.05
+}}
+{{Election box candidate AU party|
+|candidate = Elizabeth Ure
+|party = Greens QLD
+|votes = 2,200
+|percentage = 7.17
+|change = +3.25
+}}
+{{Election box candidate AU party|
+|candidate = John Spellman
+|party = Family First
+|votes = 2,022
+|percentage = 6.59
+|change = +4.39
+}}
+{{Election box formal|
+|votes = 30,698
+|percentage = 98.01
+|change = −0.26
+}}
+{{Election box informal|
+|votes = 623
+|percentage = 1.99
+|change = +0.26
+}}
+{{Election box turnout|
+|votes = 31,321
+|percentage = 92.46
+|change = +0.13
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lawrence Springborg]]
+|party = Liberal National
+|votes = 20,008
+|percentage = 69.20
+|change = −10.57
+}}
+{{Election box candidate AU party|
+|candidate = Louise Ryan
+|party = Labor QLD
+|votes = 8,906
+|percentage = 30.80
+|change = +10.57
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −10.57
+}}
+{{Election box end}}
+
+===Southport===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Southport|Southport]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district75.html 2015 State General Election - Southport - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Rob Molhoek]]
+|party = Liberal National
+|votes = 13,287
+|percentage = 45.92
+|change = −9.92
+}}
+{{Election box candidate AU party|
+|candidate = Rowan Holzberger
+|party = Labor QLD
+|votes = 10,153
+|percentage = 35.09
+|change = +6.66
+}}
+{{Election box candidate AU party|
+|candidate = Petrina Maizey
+|party = Greens QLD
+|votes = 2,446
+|percentage = 8.45
+|change = +1.76
+}}
+{{Election box candidate AU party|
+|candidate = Nicole Stanton
+|party = Palmer United Party
+|votes = 2,402
+|percentage = 8.30
+|change = +8.30
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Mackechnie
+|party = Independent
+|votes = 646
+|percentage = 2.23
+|change = +0.64
+}}
+{{Election box formal|
+|votes = 28,934
+|percentage = 97.19
+|change = +0.12
+}}
+{{Election box informal|
+|votes = 836
+|percentage = 2.81
+|change = −0.12
+}}
+{{Election box turnout|
+|votes = 29,770
+|percentage = 85.30
+|change = −2.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Rob Molhoek]]
+|party = Liberal National
+|votes = 14,133
+|percentage = 53.24
+|change = −11.48
+}}
+{{Election box candidate AU party|
+|candidate = Rowan Holzberger
+|party = Labor QLD
+|votes = 12,415
+|percentage = 46.76
+|change = +11.48
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −11.48
+}}
+{{Election box end}}
+
+===Springwood===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Springwood|Springwood]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district76.html 2015 State General Election - Springwood - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[John Grant (Queensland politician)|John Grant]]
+|party = Liberal National
+|votes = 12,547
+|percentage = 42.08
+|change = −13.58
+}}
+{{Election box candidate AU party|
+|candidate = [[Mick de Brenni]]
+|party = Labor QLD
+|votes = 12,260
+|percentage = 41.12
+|change = +13.13
+}}
+{{Election box candidate AU party|
+|candidate = Janina Leo
+|party = Greens QLD
+|votes = 2,595
+|percentage = 8.70
+|change = +2.03
+}}
+{{Election box candidate AU party|
+|candidate = Peter Chamberlain
+|party = Palmer United Party
+|votes = 1,504
+|percentage = 5.04
+|change = +5.04
+}}
+{{Election box candidate AU party|
+|candidate = Chris Lawrie
+|party = Family First
+|votes = 908
+|percentage = 3.05
+|change = +0.09
+}}
+{{Election box formal|
+|votes = 29,814
+|percentage = 98.13
+|change = +0.27
+}}
+{{Election box informal|
+|votes = 567
+|percentage = 1.87
+|change = −0.27
+}}
+{{Election box turnout|
+|votes = 30,381
+|percentage = 90.97
+|change = −0.38
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mick de Brenni]]
+|party = Labor QLD
+|votes = 14,661
+|percentage = 51.73
+|change = +17.12
+}}
+{{Election box candidate AU party|
+|candidate = [[John Grant (Queensland politician)|John Grant]]
+|party = Liberal National
+|votes = 13,678
+|percentage = 48.27
+|change = −17.12
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +17.12
+}}
+{{Election box end}}
+
+===Stafford===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Stafford|Stafford]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district77.html 2015 State General Election - Stafford - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Anthony Lynham]]
+|party = Labor QLD
+|votes = 13,824
+|percentage = 48.14
+|change = +14.57
+}}
+{{Election box candidate AU party|
+|candidate = Bob Andersen
+|party = Liberal National
+|votes = 10,822
+|percentage = 37.69
+|change = −12.54
+}}
+{{Election box candidate AU party|
+|candidate = Anne Boccabella
+|party = Greens QLD
+|votes = 4,069
+|percentage = 14.17
+|change = +2.87
+}}
+{{Election box formal|
+|votes = 28,715
+|percentage = 98.35
+|change = +0.25
+}}
+{{Election box informal|
+|votes = 482
+|percentage = 1.65
+|change = −0.25
+}}
+{{Election box turnout|
+|votes = 29,197
+|percentage = 91.16
+|change = −0.20
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Anthony Lynham]]
+|party = Labor QLD
+|votes = 16,590
+|percentage = 59.59
+|change = +16.65
+}}
+{{Election box candidate AU party|
+|candidate = Bob Andersen
+|party = Liberal National
+|votes = 11,249
+|percentage = 40.41
+|change = −16.65
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +16.65
+}}
+{{Election box end}}
+
+===Stretton===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Stretton|Stretton]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district78.html 2015 State General Election - Stretton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Duncan Pegg]]
+|party = Labor QLD
+|votes = 11,876
+|percentage = 41.39
+|change = +12.67
+}}
+{{Election box candidate AU party|
+|candidate = [[Freya Ostapovitch]]
+|party = Liberal National
+|votes = 10,884
+|percentage = 37.93
+|change = −8.92
+}}
+{{Election box candidate AU party|
+|candidate = David Forde
+|party = Independent
+|votes = 4,431
+|percentage = 15.44
+|change = −3.51
+}}
+{{Election box candidate AU party|
+|candidate = Brian Sadler
+|party = Greens QLD
+|votes = 1,502
+|percentage = 5.23
+|change = −0.25
+}}
+{{Election box formal|
+|votes = 28,693
+|percentage = 97.99
+|change = +0.42
+}}
+{{Election box informal|
+|votes = 588
+|percentage = 2.01
+|change = −0.42
+}}
+{{Election box turnout|
+|votes = 29,281
+|percentage = 88.56
+|change = −1.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Duncan Pegg]]
+|party = Labor QLD
+|votes = 14,386
+|percentage = 54.98
+|change = +14.54
+}}
+{{Election box candidate AU party|
+|candidate = [[Freya Ostapovitch]]
+|party = Liberal National
+|votes = 11,778
+|percentage = 45.02
+|change = −14.54
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +14.54
+}}
+{{Election box end}}
+
+===Sunnybank===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Sunnybank|Sunnybank]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district79.html 2015 State General Election - Sunnybank - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Russo (politician)|Peter Russo]]
+|party = Labor QLD
+|votes = 12,993
+|percentage = 49.27
+|change = +16.54
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Stewart (politician)|Mark Stewart]]
+|party = Liberal National
+|votes = 10,537
+|percentage = 39.96
+|change = −12.74
+}}
+{{Election box candidate AU party|
+|candidate = Gordon King
+|party = Greens QLD
+|votes = 2,839
+|percentage = 10.77
+|change = +1.21
+}}
+{{Election box formal|
+|votes = 26,369
+|percentage = 97.68
+|change = +0.47
+}}
+{{Election box informal|
+|votes = 626
+|percentage = 2.32
+|change = −0.47
+}}
+{{Election box turnout|
+|votes = 26,995
+|percentage = 87.67
+|change = −1.27
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Russo (politician)|Peter Russo]]
+|party = Labor QLD
+|votes = 14,564
+|percentage = 57.19
+|change = +17.42
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Stewart (politician)|Mark Stewart]]
+|party = Liberal National
+|votes = 10,901
+|percentage = 42.81
+|change = −17.42
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +17.42
+}}
+{{Election box end}}
+
+===Surfers Paradise===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Surfers Paradise|Surfers Paradise]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district80.html 2015 State General Election - Surfers Paradise - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[John-Paul Langbroek]]
+|party = Liberal National
+|votes = 17,569
+|percentage = 61.06
+|change = −11.57
+}}
+{{Election box candidate AU party|
+|candidate = Josh Blundell-Thornton
+|party = Labor QLD
+|votes = 6,544
+|percentage = 22.74
+|change = +6.20
+}}
+{{Election box candidate AU party|
+|candidate = Helen Hunt
+|party = Greens QLD
+|votes = 2,221
+|percentage = 7.72
+|change = +0.60
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Gardner
+|party = Palmer United Party
+|votes = 1,749
+|percentage = 6.08
+|change = +6.08
+}}
+{{Election box candidate AU party|
+|candidate = Jonathon Scoones
+|party = Family First
+|votes = 692
+|percentage = 2.40
+|change = −1.31
+}}
+{{Election box formal|
+|votes = 28,775
+|percentage = 97.94
+|change = +0.18
+}}
+{{Election box informal|
+|votes = 605
+|percentage = 2.06
+|change = −0.18
+}}
+{{Election box turnout|
+|votes = 29,380
+|percentage = 84.12
+|change = −2.57
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John-Paul Langbroek]]
+|party = Liberal National
+|votes = 18,405
+|percentage = 69.21
+|change = −10.29
+}}
+{{Election box candidate AU party|
+|candidate = Josh Blundell-Thornton
+|party = Labor QLD
+|votes = 8,188
+|percentage = 30.79
+|change = +10.29
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −10.29
+}}
+{{Election box end}}
+
+===Thuringowa===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Thuringowa|Thuringowa]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district81.html 2015 State General Election - Thuringowa - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Aaron Harper (politician)|Aaron Harper]]
+|party = Labor QLD
+|votes = 11,584
+|percentage = 39.51
+|change = +12.15
+}}
+{{Election box candidate AU party|
+|candidate = [[Sam Cox (Australian politician)|Sam Cox]]
+|party = Liberal National
+|votes = 9,945
+|percentage = 33.92
+|change = −2.22
+}}
+{{Election box candidate AU party|
+|candidate = Ian Ferguson
+|party = Palmer United Party
+|votes = 3,407
+|percentage = 11.62
+|change = +11.62
+}}
+{{Election box candidate AU party|
+|candidate = [[Jeff Knuth]]
+|party = One Nation
+|votes = 2,161
+|percentage = 7.37
+|change = +7.37
+}}
+{{Election box candidate AU party|
+|candidate = Karen Thompson
+|party = Greens QLD
+|votes = 1,028
+|percentage = 3.51
+|change = −0.12
+}}
+{{Election box candidate AU party|
+|candidate = Michael Waters
+|party = Family First
+|votes = 617
+|percentage = 2.10
+|change = −0.65
+}}
+{{Election box candidate AU party|
+|candidate = Margaret Bell
+|party = Independent
+|votes = 579
+|percentage = 1.97
+|change = +1.97
+}}
+{{Election box formal|
+|votes = 29,321
+|percentage = 97.37
+|change = +0.07
+}}
+{{Election box informal|
+|votes = 792
+|percentage = 2.63
+|change = −0.07
+}}
+{{Election box turnout|
+|votes = 30,113
+|percentage = 89.49
+|change = −0.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Aaron Harper (politician)|Aaron Harper]]
+|party = Labor QLD
+|votes = 14,312
+|percentage = 55.54
+|change = +6.92
+}}
+{{Election box candidate AU party|
+|candidate = [[Sam Cox (Australian politician)|Sam Cox]]
+|party = Liberal National
+|votes = 11,456
+|percentage = 44.46
+|change = −6.92
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +6.92
+}}
+{{Election box end}}
+
+===Toowoomba North===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Toowoomba North|Toowoomba North]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district82.html 2015 State General Election - Toowoomba North - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|party = Liberal National
+|votes = 13,932
+|percentage = 44.41
+|change = −5.35
+}}
+{{Election box candidate AU party|
+|candidate = [[Kerry Shine]]
+|party = Labor QLD
+|votes = 12,166
+|percentage = 38.78
+|change = +6.49
+}}
+{{Election box candidate AU party|
+|candidate = Mandeep Sandhu
+|party = Palmer United Party
+|votes = 1,578
+|percentage = 5.03
+|change = +5.03
+}}
+{{Election box candidate AU party|
+|candidate = Ken Gover
+|party = Greens QLD
+|votes = 1,430
+|percentage = 4.56
+|change = −0.32
+}}
+{{Election box candidate AU party|
+|candidate = Ken Elliott
+|party = Katter's Australian Party
+|votes = 1,050
+|percentage = 3.35
+|change = −8.29
+}}
+{{Election box candidate AU party|
+|candidate = John Sands
+|party = Family First
+|votes = 871
+|percentage = 2.78
+|change = +2.78
+}}
+{{Election box candidate AU party|
+|candidate = Greg Keane
+|party = Independent
+|votes = 347
+|percentage = 1.11
+|change = −0.34
+}}
+{{Election box formal|
+|votes = 31,374
+|percentage = 98.11
+|change = −0.05
+}}
+{{Election box informal|
+|votes = 606
+|percentage = 1.89
+|change = +0.05
+}}
+{{Election box turnout|
+|votes = 31,980
+|percentage = 91.00
+|change = −1.36
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|party = Liberal National
+|votes = 14,999
+|percentage = 51.61
+|change = −7.97
+}}
+{{Election box candidate AU party|
+|candidate = [[Kerry Shine]]
+|party = Labor QLD
+|votes = 14,064
+|percentage = 48.39
+|change = +7.97
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −7.97
+}}
+{{Election box end}}
+
+===Toowoomba South===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Toowoomba South|Toowoomba South]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district83.html 2015 State General Election - Toowoomba South - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[John McVeigh (politician)|John McVeigh]]
+|party = Liberal National
+|votes = 16,851
+|percentage = 55.33
+|change = −3.20
+}}
+{{Election box candidate AU party|
+|candidate = Graham Storey
+|party = Labor QLD
+|votes = 10,601
+|percentage = 34.81
+|change = +13.78
+}}
+{{Election box candidate AU party|
+|candidate = Anne Waters
+|party = Greens QLD
+|votes = 3,003
+|percentage = 9.86
+|change = +4.38
+}}
+{{Election box formal|
+|votes = 30,455
+|percentage = 97.54
+|change = −0.40
+}}
+{{Election box informal|
+|votes = 767
+|percentage = 2.46
+|change = +0.40
+}}
+{{Election box turnout|
+|votes = 31,222
+|percentage = 90.99
+|change = −0.95
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John McVeigh (politician)|John McVeigh]]
+|party = Liberal National
+|votes = 17,216
+|percentage = 58.89
+|change = −12.73
+}}
+{{Election box candidate AU party|
+|candidate = Graham Storey
+|party = Labor QLD
+|votes = 12,018
+|percentage = 41.11
+|change = +12.73
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −12.73
+}}
+{{Election box end}}
+
+===Townsville===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Townsville|Townsville]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district84.html 2015 State General Election - Townsville - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Scott Stewart (politician)|Scott Stewart]]
+|party = Labor QLD
+|votes = 11,267
+|percentage = 40.06
+|change = +10.79
+}}
+{{Election box candidate AU party|
+|candidate = [[John Hathaway (Australian politician)|John Hathaway]]
+|party = Liberal National
+|votes = 10,130
+|percentage = 36.02
+|change = −2.62
+}}
+{{Election box candidate AU party|
+|candidate = Alan Birrell
+|party = Palmer United Party
+|votes = 2,697
+|percentage = 9.59
+|change = +9.59
+}}
+{{Election box candidate AU party|
+|candidate = Gail Hamilton
+|party = Greens QLD
+|votes = 2,356
+|percentage = 8.38
+|change = +0.70
+}}
+{{Election box candidate AU party|
+|candidate = Leanne Rissman
+|party = One Nation
+|votes = 1,079
+|percentage = 3.84
+|change = +3.84
+}}
+{{Election box candidate AU party|
+|candidate = Michael Punshon
+|party = Family First
+|votes = 596
+|percentage = 2.12
+|change = −0.48
+}}
+{{Election box formal|
+|votes = 28,125
+|percentage = 97.87
+|change = +0.11
+}}
+{{Election box informal|
+|votes = 613
+|percentage = 2.13
+|change = −0.11
+}}
+{{Election box turnout|
+|votes = 28,738
+|percentage = 87.12
+|change = −0.38
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Scott Stewart (politician)|Scott Stewart]]
+|party = Labor QLD
+|votes = 14,280
+|percentage = 55.69
+|change = +10.52
+}}
+{{Election box candidate AU party|
+|candidate = [[John Hathaway (Australian politician)|John Hathaway]]
+|party = Liberal National
+|votes = 11,360
+|percentage = 44.31
+|change = −10.52
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +10.52
+}}
+{{Election box end}}
+
+===Warrego===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Warrego|Warrego]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district85.html 2015 State General Election - Warrego - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ann Leahy]]
+|party = Liberal National
+|votes = 13,285
+|percentage = 54.96
+|change = −3.17
+}}
+{{Election box candidate AU party|
+|candidate = Mark O'Brien
+|party = Labor QLD
+|votes = 6,398
+|percentage = 26.47
+|change = +13.82
+}}
+{{Election box candidate AU party|
+|candidate = Guy Sara
+|party = Palmer United Party
+|votes = 2,179
+|percentage = 9.01
+|change = +9.01
+}}
+{{Election box candidate AU party|
+|candidate = Ruth Golden
+|party = Independent
+|votes = 1,663
+|percentage = 6.88
+|change = −6.31
+}}
+{{Election box candidate AU party|
+|candidate = Sandra Bayley
+|party = Greens QLD
+|votes = 649
+|percentage = 2.68
+|change = +0.70
+}}
+{{Election box formal|
+|votes = 24,174
+|percentage = 97.93
+|change = −0.47
+}}
+{{Election box informal|
+|votes = 510
+|percentage = 2.07
+|change = +0.47
+}}
+{{Election box turnout|
+|votes = 24,684
+|percentage = 91.45
+|change = −0.32
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ann Leahy]]
+|party = Liberal National
+|votes = 14,255
+|percentage = 65.43
+|change = −9.63
+}}
+{{Election box candidate AU party|
+|candidate = Mark O'Brien
+|party = Labor QLD
+|votes = 7,531
+|percentage = 34.57
+|change = +9.63
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −9.63
+}}
+{{Election box end}}
+
+===Waterford===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Waterford|Waterford]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district86.html 2015 State General Election - Waterford - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Shannon Fentiman]]
+|party = Labor QLD
+|votes = 15,645
+|percentage = 52.40
+|change = +13.77
+}}
+{{Election box candidate AU party|
+|candidate = [[Mike Latter]]
+|party = Liberal National
+|votes = 9,347
+|percentage = 31.30
+|change = −8.31
+}}
+{{Election box candidate AU party|
+|candidate = Ray Smith
+|party = Greens QLD
+|votes = 2,537
+|percentage = 8.50
+|change = +1.49
+}}
+{{Election box candidate AU party|
+|candidate = Jeffrey Hodges
+|party = Independent
+|votes = 1,454
+|percentage = 4.87
+|change = +3.49
+}}
+{{Election box candidate AU party|
+|candidate = Jason Dickson
+|party = Independent
+|votes = 876
+|percentage = 2.93
+|change = +1.55
+}}
+{{Election box formal|
+|votes = 29,859
+|percentage = 96.95
+|change = +0.37
+}}
+{{Election box informal|
+|votes = 938
+|percentage = 3.05
+|change = −0.37
+}}
+{{Election box turnout|
+|votes = 30,797
+|percentage = 87.00
+|change = −2.31
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Shannon Fentiman]]
+|party = Labor QLD
+|votes = 17,820
+|percentage = 63.33
+|change = +14.37
+}}
+{{Election box candidate AU party|
+|candidate = [[Mike Latter]]
+|party = Liberal National
+|votes = 10,319
+|percentage = 36.67
+|change = −14.37
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +14.37
+}}
+{{Election box end}}
+
+===Whitsunday===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Whitsunday|Whitsunday]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district87.html 2015 State General Election - Whitsunday - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jason Costigan]]
+|party = Liberal National
+|votes = 13,474
+|percentage = 41.76
+|change = −2.62
+}}
+{{Election box candidate AU party|
+|candidate = Bronwyn Taha
+|party = Labor QLD
+|votes = 11,775
+|percentage = 36.49
+|change = +9.07
+}}
+{{Election box candidate AU party|
+|candidate = Kylee Stanton
+|party = Palmer United Party
+|votes = 4,047
+|percentage = 12.54
+|change = +12.54
+}}
+{{Election box candidate AU party|
+|candidate = Tony Fontes
+|party = Greens QLD
+|votes = 1,972
+|percentage = 6.11
+|change = +0.23
+}}
+{{Election box candidate AU party|
+|candidate = Dan Van Blarcom
+|party = Independent
+|votes = 997
+|percentage = 3.09
+|change = +3.09
+}}
+{{Election box formal|
+|votes = 32,265
+|percentage = 97.89
+|change = −0.43
+}}
+{{Election box informal|
+|votes = 695
+|percentage = 2.11
+|change = +0.43
+}}
+{{Election box turnout|
+|votes = 32,960
+|percentage = 89.54
+|change = −0.85
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jason Costigan]]
+|party = Liberal National
+|votes = 14,565
+|percentage = 50.38
+|change = −10.30
+}}
+{{Election box candidate AU party|
+|candidate = Bronwyn Taha
+|party = Labor QLD
+|votes = 14,347
+|percentage = 49.62
+|change = +10.30
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −10.30
+}}
+{{Election box end}}
+
+===Woodridge===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Woodridge|Woodridge]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district88.html 2015 State General Election - Woodridge - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Cameron Dick]]
+|party = Labor QLD
+|votes = 16,375
+|percentage = 62.72
+|change = +15.97
+}}
+{{Election box candidate AU party|
+|candidate = Steve Viliamu
+|party = Liberal National
+|votes = 5,140
+|percentage = 19.69
+|change = −16.23
+}}
+{{Election box candidate AU party|
+|candidate = Scott Thomson
+|party = Greens QLD
+|votes = 1,922
+|percentage = 7.36
+|change = −1.21
+}}
+{{Election box candidate AU party|
+|candidate = Trevor Palmer
+|party = Independent
+|votes = 1,718
+|percentage = 6.58
+|change = +6.58
+}}
+{{Election box candidate AU party|
+|candidate = Dave Beard
+|party = Independent
+|votes = 954
+|percentage = 3.65
+|change = +3.65
+}}
+{{Election box formal|
+|votes = 26,109
+|percentage = 96.49
+|change = +0.59
+}}
+{{Election box informal|
+|votes = 951
+|percentage = 3.51
+|change = −0.59
+}}
+{{Election box turnout|
+|votes = 27,060
+|percentage = 86.54
+|change = −1.50
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Cameron Dick]]
+|party = Labor QLD
+|votes = 18,437
+|percentage = 75.95
+|change = +20.15
+}}
+{{Election box candidate AU party|
+|candidate = Steve Viliamu
+|party = Liberal National
+|votes = 5,839
+|percentage = 24.05
+|change = −20.15
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +20.15
+}}
+{{Election box end}}
+
+===Yeerongpilly===
+{{Election box begin
+|title=[[2015 Queensland state election]]: [[Electoral district of Yeerongpilly|Yeerongpilly]]<ref>[http://results.ecq.qld.gov.au/elections/state/State2015/results/district89.html 2015 State General Election - Yeerongpilly - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Bailey (politician)|Mark Bailey]]
+|party = Labor QLD
+|votes = 13,148
+|percentage = 43.07
+|change = +8.53
+}}
+{{Election box candidate AU party|
+|candidate = [[Leila Abukar]]
+|party = Liberal National
+|votes = 9,579
+|percentage = 31.38
+|change = −11.84
+}}
+{{Election box candidate AU party|
+|candidate = Gillian Marshall-Pierce
+|party = Greens QLD
+|votes = 5,084
+|percentage = 16.66
+|change = +0.69
+}}
+{{Election box candidate AU party|
+|candidate = [[Carl Judge]]
+|party = Independent
+|votes = 1,837
+|percentage = 6.02
+|change = +6.02
+}}
+{{Election box candidate AU party|
+|candidate = Georgina Walton
+|party = Palmer United Party
+|votes = 876
+|percentage = 2.87
+|change = +2.87
+}}
+{{Election box formal|
+|votes = 30,524
+|percentage = 98.37
+|change = +0.08
+}}
+{{Election box informal|
+|votes = 507
+|percentage = 1.63
+|change = −0.08
+}}
+{{Election box turnout|
+|votes = 31,031
+|percentage = 90.33
+|change = −1.63
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Bailey (politician)|Mark Bailey]]
+|party = Labor QLD
+|votes = 18,202
+|percentage = 63.30
+|change = +14.74
+}}
+{{Election box candidate AU party|
+|candidate = [[Leila Abukar]]
+|party = Liberal National
+|votes = 10,551
+|percentage = 36.70
+|change = −14.74
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +14.74
+}}
+{{Election box end}}
+
+==References==
+{{reflist|2}}
+
+[[Category:Results of Queensland elections]]

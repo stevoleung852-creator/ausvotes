@@ -1,0 +1,5211 @@
+{{Short description|none}}
+{{Use dmy dates|date=March 2025}}
+{{Use Australian English|date=March 2025}}
+This is a list of [[Electoral districts of Western Australia|electoral district]] results for the [[2025 Western Australian state election]].
+
+Percentages, margins and swings are calculated on notional estimates based on analysis of the redistributed electoral boundaries by the ABC's [[Antony Green]] for the Western Australian Parliamentary Library.<ref name="redist_est">{{cite web |last1=Green |first1=Antony |title=2023 Redistribution Western Australia: Analysis of New Electoral Boundaries |url=https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-2023electoralboundaryredistribution/$file/WA2023_RedistributionForPrint_FINAL.pdf |publisher=Parliament of Western Australia |access-date=8 March 2025}}</ref>
+
+==Statewide results==
+{{Excerpt|2025 Western Australian state election|section=Legislative Assembly}}
+
+==Results by electoral district==
+
+===Albany===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Albany|Albany]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/ALB/results 2025 State General Election – Albany District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rebecca Stephens (politician)|Rebecca Stephens]]
+|party = Labor WA
+|votes = 8,825
+|percentage = 29.9
+|change = −18.8
+}}
+{{Election box candidate AU party
+|candidate = [[Scott Leary (politician)|Scott Leary]]
+|party = WA Nationals
+|votes = 6,496
+|percentage = 22.0
+|change = +7.4
+}}
+{{Election box candidate AU party
+|candidate = Tom Brough
+|party = Liberal WA
+|votes = 6,451
+|percentage = 21.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = [[Lynn MacLaren]]
+|party = Greens WA
+|votes = 2,348
+|percentage = 7.9
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Mario Lionetti
+|party = Independent
+|votes = 2,121
+|percentage = 7.2
+|change = +7.2
+}}
+{{Election box candidate AU party
+|candidate = Gerrit Ballast
+|party = Christians
+|votes = 1,504
+|percentage = 5.1
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Quintin Bisschoff
+|party = One Nation
+|votes = 813
+|percentage = 2.8
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Philip Arnatt
+|party = Legalise Cannabis WA
+|votes = 693
+|percentage = 2.3
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Synjon Anstee-Brook
+|party = Shooters, Fishers and Farmers
+|votes = 311
+|percentage = 1.1
+|change = −1.3
+}}
+{{Election box formal
+|votes = 29,562
+|percentage = 96.6
+|change= −0.0
+}}
+{{Election box informal
+|votes = 1,050
+|percentage = 3.4
+|change = +0.0
+}}
+{{Election box turnout|votes=30,612|percentage=90.4|change=+5.2}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Scott Leary (politician)|Scott Leary]]
+|party = WA Nationals
+|votes = 16,615
+|percentage = 56.3
+|change = +56.3
+}}
+{{Election box candidate AU party
+|candidate = [[Rebecca Stephens (politician)|Rebecca Stephens]]
+|party = Labor WA
+|votes = 12,914
+|percentage = 43.7
+|change = −17.3
+}}
+{{Election box gain AU party
+|winner = WA Nationals
+|loser = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Armadale===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Armadale|Armadale]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/ARM/results 2025 State General Election – Armadale District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Buti]]
+|party = Labor WA
+|votes = 13,141
+|percentage = 52.5
+|change = −20.6
+}}
+{{Election box candidate AU party
+|candidate = Jason McNamara
+|party = Liberal WA
+|votes = 4,374
+|percentage = 17.5
+|change = +8.4
+}}
+{{Election box candidate AU party
+|candidate = Shelley Harrington
+|party = Greens WA
+|votes = 3,033
+|percentage = 12.1
+|change = +7.4
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth Ierardi
+|party = One Nation
+|votes = 2,060
+|percentage = 8.2
+|change = +5.6
+}}
+{{Election box candidate AU party
+|candidate = Arthur Kleyn
+|party = Christians
+|votes = 1,750
+|percentage = 7.0
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = C. Ling
+|party = Stop Pedophiles
+|votes = 673
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box formal
+|votes = 25,031
+|percentage = 94.6
+|change = −0.8
+}}
+{{Election box informal
+|votes = 1,441
+|percentage = 5.4
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 26,472
+|percentage = 81.0
+|change = +2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tony Buti]]
+|party = Labor WA
+|votes = 17,223
+|percentage = 68.9
+|change = −15.0
+}}
+{{Election box candidate AU party
+|candidate = Jason McNamara
+|party = Liberal WA
+|votes = 7,792
+|percentage = 31.1
+|change = +15.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −15.0
+}}
+{{Election box end}}
+
+===Balcatta===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Balcatta|Balcatta]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BAC/results 2025 State General Election – Balcatta District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Michael (politician)|David Michael]]
+|party = Labor WA
+|votes = 12,404
+|percentage = 49.4
+|change = −17.1
+}}
+{{Election box candidate AU party
+|candidate = James Helliwell
+|party = Liberal WA
+|votes = 6,500
+|percentage = 25.9
+|change = +7.1
+}}
+{{Election box candidate AU party
+|candidate = Trevor Don
+|party = Greens WA
+|votes = 3,120
+|percentage = 12.4
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = David Potter
+|party = One Nation
+|votes = 1,055
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Chris Cole
+|party = Legalise Cannabis WA
+|votes = 896
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Wesley D'Costa
+|party = Christians
+|votes = 632
+|percentage = 2.5
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Robert Hollier
+|party = Shooters, Fishers and Farmers
+|votes = 514
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box formal
+|votes = 25,121
+|percentage = 95.0
+|change = −0.1
+}}
+{{Election box informal
+|votes = 1,318
+|percentage = 5.0
+|change = +0.1
+}}
+{{Election box turnout
+|votes = 26,439
+|percentage = 86.6
+|change = +3.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Michael (politician)|David Michael]]
+|party = Labor WA
+|votes = 16,192
+|percentage = 64.5
+|change = −11.2
+}}
+{{Election box candidate AU party
+|candidate = James Helliwell
+|party = Liberal WA
+|votes = 8,908
+|percentage = 35.5
+|change = +11.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −11.2
+}}
+{{Election box end}}
+
+===Baldivis===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Baldivis|Baldivis]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BAD/results 2025 State General Election – Baldivis District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Reece Whitby]]
+|party = Labor WA
+|votes = 12,546
+|percentage = 50.7
+|change = −28.4
+}}
+{{Election box candidate AU party
+|candidate = Dylan Mbano
+|party = Liberal WA
+|votes = 5,193
+|percentage = 21.0
+|change = +11.9
+}}
+{{Election box candidate AU party
+|candidate = Annabelle Newbury
+|party = Greens WA
+|votes = 2,491
+|percentage = 10.1
+|change = +6.4
+}}
+{{Election box candidate AU party
+|candidate = Dylan Vermeulen
+|party = One Nation
+|votes = 2,023
+|percentage = 8.2
+|change = +6.0
+}}
+{{Election box candidate AU party
+|candidate = Mark Charles
+|party = Legalise Cannabis WA
+|votes = 1,285
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box candidate AU party
+|candidate = Yvette Holmes
+|party = Christians
+|votes = 739
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Phillip Da Silva
+|party = Shooters, Fishers and Farmers
+|votes = 460
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box formal
+|votes = 24,737
+|percentage = 95.2
+|change = −1.3
+}}
+{{Election box informal
+|votes = 1,252
+|percentage = 4.8
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 25,989
+|percentage = 83.6
+|change = +4.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Reece Whitby]]
+|party = Labor WA
+|votes = 16,480
+|percentage = 66.7
+|change = −19.1
+}}
+{{Election box candidate AU party
+|candidate = Dylan Mbano
+|party = Liberal WA
+|votes = 8,240
+|percentage = 33.3
+|change = +19.1
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −19.1
+}}
+{{Election box end}}
+
+===Bassendean===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Bassendean|Bassendean]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BAS/results 2025 State General Election – Bassendean District Results], WAEC. Retrieved   2 April 2025.</ref><ref>{{Cite news|title=Bassendean - WA Electorate, Candidates, Results|work=ABC News|url=https://www.abc.net.au/news/elections/wa/2025/guide/bass|access-date=30 April 2025|archive-date=26 March 2025|archive-url=https://web.archive.org/web/20250326110320/https://www.abc.net.au/news/elections/wa/2025/guide/bass|url-status=live}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|party = Labor WA
+|votes = 13,961
+|percentage = 52.3
+|change = −19.0
+}}
+{{Election box candidate AU party
+|candidate = Ash Kumar
+|party = Liberal WA
+|votes = 4,220
+|percentage = 15.8
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Renée McLennan
+|party = Independent
+|votes = 3,083
+|percentage = 11.5
+|change = +11.5
+}}
+{{Election box candidate AU party
+|candidate = Callan Gray
+|party = Greens WA
+|votes = 2,854
+|percentage = 10.7
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Chris Fenech
+|party = One Nation
+|votes = 1,301
+|percentage = 4.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = David Kingston
+|party = Christians
+|votes = 1,300
+|percentage = 4.9
+|change = +1.9
+}}
+{{Election box formal
+|votes = 26,719
+|percentage = 95.1
+|change = −0.3
+}}
+{{Election box informal
+|votes = 1,388
+|percentage = 4.9
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 28,107
+|percentage = 86.1
+|change = +3.0
+}}
+{{Election box n2pp}}<ref>{{cite web |last1=Green |first1=Antony |title=Western Australian State Election 2025 Analysis of Results|url=https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-electionresults2025/$file/Western%20Australian%20State%20Election%202025%20Analysis%20of%20Results%20FINAL.pdf|access-date=2 April 2026}}</ref>{{efn|Estimated [[two-party-preferred]] count by [[Antony Green]].}}
+{{Election box candidate AU party
+|candidate =  [[Dave Kelly (politician)|Dave Kelly]]
+|party = Labor WA
+|votes = 19,882
+|percentage = 74.5
+|change = −7.2
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ash Kumar
+|votes = 6,820
+|percentage = 25.5
+|change = +7.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|party = Labor WA
+|votes = 17,532
+|percentage = 65.7
+|change = −16.0
+}}
+{{Election box candidate AU party
+|candidate = Renée McLennan
+|party = Independent
+|votes = 9,163
+|percentage = 34.3
+|change = +34.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Bateman===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Bateman|Bateman]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BAT/results 2025 State General Election – Bateman District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kim Giddens]]
+|party = Labor WA
+|votes = 11,093
+|percentage = 40.2
+|change = −5.6
+}}
+{{Election box candidate AU party
+|candidate = Nitin Vashisht
+|party = Liberal WA
+|votes = 9,455
+|percentage = 34.3
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Juanita Doorey
+|party = Greens WA
+|votes = 2,910
+|percentage = 10.5
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Donna Gordin
+|party = WA Nationals
+|votes = 1,689
+|percentage = 6.1
+|change = +6.1
+}}
+{{Election box candidate AU party
+|candidate = Kirsty Robbie
+|party = Christians
+|votes = 1,000
+|percentage = 3.6
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Michael Mabood
+|party = One Nation
+|votes = 478
+|percentage = 1.7
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Tony Stokes
+|party = Independent
+|votes = 431
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Colleen Saporita
+|party = Animal Justice
+|votes = 353
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Anahita Ghassemifar
+|party = Libertarian
+|votes = 180
+|percentage = 0.7
+|change = −0.6
+}}
+{{Election box formal
+|votes = 27,589
+|percentage = 96.6
+|change = −0.6
+}}
+{{Election box informal
+|votes = 962
+|percentage = 3.4
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 28,551
+|percentage = 90.5
+|change = +2.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Kim Giddens]]
+|party = Labor WA
+|votes = 14,700
+|percentage = 53.3
+|change = −3.4
+}}
+{{Election box candidate AU party
+|candidate = Nitin Vashisht
+|party = Liberal WA
+|votes = 12,881
+|percentage = 46.7
+|change = +3.4
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −3.4
+}}
+{{Election box end}}
+
+===Belmont===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Belmont|Belmont]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BEL/results 2025 State General Election – Belmont District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Cassie Rowe]]
+|party = Labor WA
+|votes = 12,807
+|percentage = 53.6
+|change = −17.2
+}}
+{{Election box candidate AU party
+|candidate = Biju Anthony
+|party = Liberal WA
+|votes = 5,492
+|percentage = 23.0
+|change = +7.2
+}}
+{{Election box candidate AU party
+|candidate = Helen Olivieri
+|party = Greens WA
+|votes = 3,656
+|percentage = 15.3
+|change = +8.5
+}}
+{{Election box candidate AU party
+|candidate = Liviu Filip Tomules
+|party = One Nation
+|votes = 1,237
+|percentage = 5.2
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Nathanael Yap
+|party = Christians
+|votes = 718
+|percentage = 3.0
+|change = +0.6
+}}
+{{Election box formal
+|votes = 23,910
+|percentage = 94.8
+|change = −1.1
+}}
+{{Election box informal
+|votes = 1,310
+|percentage = 5.2
+|change = +1.1
+}}
+{{Election box turnout
+|votes = 25,220
+|percentage = 81.2
+|change = +2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Cassie Rowe]]
+|party = Labor WA
+|votes = 16,577
+|percentage = 69.4
+|change = −10.1
+}}
+{{Election box candidate AU party
+|candidate = Biju Anthony
+|party = Liberal WA
+|votes = 7,326
+|percentage = 30.6
+|change = +10.1
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −10.1
+}}
+{{Election box end}}
+
+===Bibra Lake===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Bibra Lake|Bibra Lake]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BBL/results 2025 State General Election – Bibra Lake District Results], WAEC. Retrieved 2 April 2025.</ref><ref>{{Cite news|title=Bibra Lake - WA Electorate, Candidates, Results|work=ABC News|url=https://www.abc.net.au/news/elections/wa/2025/guide/bibr|access-date=30 April 2025|archive-date=26 March 2025|archive-url=https://web.archive.org/web/20250326110832/https://www.abc.net.au/news/elections/wa/2025/guide/bibr|url-status=live}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sook Yee Lai]]
+|party = Labor WA
+|votes = 10,664
+|percentage = 41.8
+|change = −23.9
+}}
+{{Election box candidate AU party
+|candidate = Atul Garg
+|party = Liberal WA
+|votes = 4,450
+|percentage = 17.5
+|change= −0.0
+}}
+{{Election box candidate AU party
+|candidate = Robyn Walsh
+|party = Greens WA
+|votes = 4,282
+|percentage = 16.8
+|change = +6.5
+}}
+{{Election box candidate AU party
+|candidate = Michael Separovich
+|party = Independent
+|votes = 2,059
+|percentage = 8.1
+|change = +8.1
+}}
+{{Election box candidate AU party
+|candidate = Lisa Griffiths
+|party = Independent
+|votes = 1,288
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box candidate AU party
+|candidate = Bradley Dickinson
+|party = One Nation
+|votes = 1,063
+|percentage = 4.2
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Bradley Gibb
+|party = Legalise Cannabis WA
+|votes = 926
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Leon Yeap
+|party = Christians
+|votes = 753
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 25,485
+|percentage = 94.4
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,512
+|percentage = 5.6
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 26,997
+|percentage = 84.2
+|change = +0.8
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[Sook Yee Lai]]
+|party = Labor WA
+|votes = 18,193
+|percentage = 71.4
+|change = −6.7
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Atul Garg
+|votes = 7,292
+|percentage = 28.6
+|change = +6.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Sook Yee Lai]]
+|party = Labor WA
+|votes = 16,339
+|percentage = 64.2
+|change = −13.9
+}}
+{{Election box candidate AU party
+|candidate = Robyn Walsh
+|party = Greens WA
+|votes = 9,092
+|percentage = 35.8
+|change = +35.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Bicton===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Bicton|Bicton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BCT/results 2025 State General Election – Bicton District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lisa O'Malley]]
+|party = Labor WA
+|votes = 12,438
+|percentage = 45.1
+|change = −11.2
+}}
+{{Election box candidate AU party
+|candidate = Chris Dowson
+|party = Liberal WA
+|votes = 9,562
+|percentage = 34.7
+|change = +4.6
+}}
+{{Election box candidate AU party
+|candidate = Adam Bennett
+|party = Greens WA
+|votes = 3,982
+|percentage = 14.5
+|change = +5.3
+}}
+{{Election box candidate AU party
+|candidate = Tim Smith
+|party = One Nation
+|votes = 868
+|percentage = 3.2
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Bill Koul
+|party = WA Nationals
+|votes = 704
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box formal
+|votes = 27,554
+|percentage = 96.8
+|change = −0.6
+}}
+{{Election box informal
+|votes = 924
+|percentage = 3.2
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 28,478
+|percentage = 89.3
+|change = +2.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lisa O'Malley]]
+|party = Labor WA
+|votes = 16,346
+|percentage = 59.3
+|change = −6.8
+}}
+{{Election box candidate AU party
+|candidate = Chris Dowson
+|party = Liberal WA
+|votes = 11,200
+|percentage = 40.7
+|change = +6.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −6.8
+}}
+{{Election box end}}
+
+===Bunbury===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Bunbury|Bunbury]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BUN/results 2025 State General Election – Bunbury District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Don Punch]]
+|party = Labor WA
+|votes = 10,669
+|percentage = 40.9
+|change = −19.6
+}}
+{{Election box candidate AU party
+|candidate = Heather Reid
+|party = Liberal WA
+|votes = 7,223
+|percentage = 27.7
+|change = +8.8
+}}
+{{Election box candidate AU party
+|candidate = Patricia Perks
+|party = Greens WA
+|votes = 2,530
+|percentage = 9.7
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = John Bell
+|party = Legalise Cannabis WA
+|votes = 1,631
+|percentage = 6.2
+|change = +3.9
+}}
+{{Election box candidate AU party
+|candidate = Shane Myles
+|party = One Nation
+|votes = 1,556
+|percentage = 6.0
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Codee-Lee Down
+|party = WA Nationals
+|votes = 1,425
+|percentage = 5.5
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Boyd Davey
+|party = Christians
+|votes = 721
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Cameron Van Veen
+|party = Shooters, Fishers and Farmers
+|votes = 351
+|percentage = 1.3
+|change = −1.2
+}}
+{{Election box formal
+|votes = 26,106
+|percentage = 94.8
+|change = −0.6
+}}
+{{Election box informal
+|votes = 1,425
+|percentage = 5.2
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 27,531
+|percentage = 83.8
+|change = +3.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Don Punch]]
+|party = Labor WA
+|votes = 14,901
+|percentage = 57.1
+|change = −15.4
+}}
+{{Election box candidate AU party
+|candidate = Heather Reid
+|party = Liberal WA
+|votes = 11,178
+|percentage = 42.9
+|change = +15.4
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −15.4
+}}
+{{Election box end}}
+
+===Butler===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Butler|Butler]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/BTL/results 2025 State General Election – Butler District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lorna Clarke]]
+|party = Labor WA
+|votes = 12,605
+|percentage = 47.2
+|change = −30.0
+}}
+{{Election box candidate AU party
+|candidate = Rikki Baulch
+|party = Liberal WA
+|votes = 6,007
+|percentage = 22.5
+|change = +8.9
+}}
+{{Election box candidate AU party
+|candidate = Matthew Price
+|party = Greens WA
+|votes = 2,851
+|percentage = 10.7
+|change = +6.6
+}}
+{{Election box candidate AU party
+|candidate = Mark Powley
+|party = One Nation
+|votes = 2,088
+|percentage = 7.8
+|change = +7.8
+}}
+{{Election box candidate AU party
+|candidate = Ramon Granados
+|party = Legalise Cannabis WA
+|votes = 2,025
+|percentage = 7.6
+|change = +7.6
+}}
+{{Election box candidate AU party
+|candidate = Vanessa Montgomery
+|party = Christians
+|votes = 1,151
+|percentage = 4.3
+|change = +2.2
+}}
+{{Election box formal
+|votes = 26,727
+|percentage = 94.8
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,470
+|percentage = 5.2
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 28,197
+|percentage = 79.0
+|change = +7.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lorna Clarke]]
+|party = Labor WA
+|votes = 17,276
+|percentage = 64.7
+|change = −17.9
+}}
+{{Election box candidate AU party
+|candidate = Rikki Baulch
+|party = Liberal WA
+|votes = 9,433
+|percentage = 35.3
+|change = +17.9
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −17.9
+}}
+{{Election box end}}
+
+===Cannington===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Cannington|Cannington]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/CAN/results 2025 State General Election – Cannington District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ron Sao]]
+|party = Labor WA
+|votes = 13,178
+|percentage = 54.2
+|change = −17.7
+}}
+{{Election box candidate AU party
+|candidate = Bruce Henderson
+|party = Liberal WA
+|votes = 5,882
+|percentage = 24.2
+|change = +11.3
+}}
+{{Election box candidate AU party
+|candidate = Eric Hayward
+|party = Greens WA
+|votes = 3,730
+|percentage = 15.4
+|change = +8.9
+}}
+{{Election box candidate AU party
+|candidate = Mark Staer
+|party = Christians
+|votes = 1,507
+|percentage = 6.2
+|change = +1.9
+}}
+{{Election box formal
+|votes = 24,297
+|percentage = 94.3
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,465
+|percentage = 5.7
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 25,762
+|percentage = 82.3
+|change = +2.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ron Sao]]
+|party = Labor WA
+|votes = 16,490
+|percentage = 67.9
+|change = −12.8
+}}
+{{Election box candidate AU party
+|candidate = Bruce Henderson
+|party = Liberal WA
+|votes = 7,798
+|percentage = 32.1
+|change = +12.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −12.8
+}}
+{{Election box end}}
+
+===Carine===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Carine|Carine]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/CAR/results 2025 State General Election – Carine District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Liam Staltari]]
+|party = Liberal WA
+|votes = 15,027
+|percentage = 52.1
+|change = +9.1
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Lilburne]]
+|party = Labor WA
+|votes = 9,096
+|percentage = 31.5
+|change = −14.5
+}}
+{{Election box candidate AU party
+|candidate = Lisa Hindmarsh
+|party = Greens WA
+|votes = 3,805
+|percentage = 13.2
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Sallyann Bone
+|party = Christians
+|votes = 927
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box formal
+|votes = 28,855
+|percentage = 97.0
+|change = −0.1
+}}
+{{Election box informal
+|votes = 892
+|percentage = 3.0
+|change = +0.1
+}}
+{{Election box turnout
+|votes = 29,747
+|percentage = 91.2
+|change = +1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Liam Staltari]]
+|party = Liberal WA
+|votes = 16,608
+|percentage = 57.6
+|change = +11.4
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Lilburne]]
+|party = Labor WA
+|votes = 12,244
+|percentage = 42.4
+|change = −11.4
+}}
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +11.4
+}}
+{{Election box end}}
+
+===Central Wheatbelt===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Central Wheatbelt|Central Wheatbelt]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/CEW/results 2025 State General Election – Central Wheatbelt District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lachlan Hunter (politician)|Lachlan Hunter]]
+|party = WA Nationals
+|votes = 12,417
+|percentage = 46.7
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Atkinson
+|party = Labor WA
+|votes = 5,314
+|percentage = 20.0
+|change = −14.8
+}}
+{{Election box candidate AU party
+|candidate = Lance French
+|party = Liberal WA
+|votes = 3,928
+|percentage = 14.8
+|change = +5.8
+}}
+{{Election box candidate AU party
+|candidate = Peter Lines
+|party = One Nation
+|votes = 2,475
+|percentage = 9.3
+|change = +7.3
+}}
+{{Election box candidate AU party
+|candidate = Peter Stephen Leam
+|party = Greens WA
+|votes = 1,447
+|percentage = 5.4
+|change = +3.2
+}}
+{{Election box candidate AU party
+|candidate = Les Holten
+|party = Christians
+|votes = 1,030
+|percentage = 3.9
+|change = +2.2
+}}
+{{Election box formal
+|votes = 26,611
+|percentage = 96.5
+|change = +0.6
+}}
+{{Election box informal
+|votes = 976
+|percentage = 3.5
+|change = −0.6
+}}
+{{Election box turnout
+|votes = 27,587
+|percentage = 85.8
+|change = +4.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Lachlan Hunter (politician)|Lachlan Hunter]]
+|party = WA Nationals
+|votes = 19,490
+|percentage = 73.3
+|change = +14.1
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Atkinson
+|party = Labor WA
+|votes = 7,096
+|percentage = 26.7
+|change = −14.1
+}}
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = +14.1
+}}
+{{Election box end}}
+
+===Churchlands===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Churchlands|Churchlands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/CHU/results 2025 State General Election – Churchlands District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Basil Zempilas]]
+|party = Liberal WA
+|votes = 12,199
+|percentage = 43.7
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = [[Christine Tonkin]]
+|party = Labor WA
+|votes = 8,049
+|percentage = 28.8
+|change = −11.4
+}}
+{{Election box candidate AU party
+|candidate = Lisa Thornton
+|party = Independent
+|votes = 3,912
+|percentage = 14.0
+|change = +14.0
+}}
+{{Election box candidate AU party
+|candidate = Caroline McLean
+|party = Greens WA
+|votes = 2,838
+|percentage = 10.2
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = James Rai
+|party = Christians
+|votes = 477
+|percentage = 1.7
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = [[Anthony Fels]]
+|party = Independent
+|votes = 268
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Tian Carrie-Wilson
+|party = Fusion
+|votes = 169
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 27,912
+|percentage = 97.1
+|change = −0.3
+}}
+{{Election box informal
+|votes = 823
+|percentage = 2.9
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 28,735
+|percentage = 90.2
+|change = +3.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Basil Zempilas]]
+|party = Liberal WA
+|votes = 14,271
+|percentage = 51.1
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = [[Christine Tonkin]]
+|party = Labor WA
+|votes = 13,635
+|percentage = 48.9
+|change = −2.7
+}}
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +2.7
+}}
+{{Election box end}}
+
+===Cockburn===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Cockburn|Cockburn]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/COB/results 2025 State General Election – Cockburn District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Scaife]]
+|party = Labor WA
+|votes = 14,219
+|percentage = 52.2
+|change = −17.7
+}}
+{{Election box candidate AU party
+|candidate = Brunetta Di Russo
+|party = Liberal WA
+|votes = 6,750
+|percentage = 24.8
+|change = +7.2
+}}
+{{Election box candidate AU party
+|candidate = Brendan Graham Sturcke
+|party = Greens WA
+|votes = 3,282
+|percentage = 12.0
+|change = +5.9
+}}
+{{Election box candidate AU party
+|candidate = Christopher Rennick
+|party = Legalise Cannabis WA
+|votes = 1,577
+|percentage = 5.8
+|change = +5.8
+}}
+{{Election box candidate AU party
+|candidate = Gopi Veloo
+|party = Christians
+|votes = 1,424
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box formal
+|votes = 27,252
+|percentage = 95.0
+|change = −1.2
+}}
+{{Election box informal
+|votes = 1,422
+|percentage = 5.0
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 28,674
+|percentage = 87.4
+|change = +6.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Scaife]]
+|party = Labor WA
+|votes = 18,479
+|percentage = 67.8
+|change = −10.2
+}}
+{{Election box candidate AU party
+|candidate = Brunetta Di Russo
+|party = Liberal WA
+|votes = 8,764
+|percentage = 32.2
+|change = +10.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −10.2
+}}
+{{Election box end}}
+
+===Collie-Preston===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Collie-Preston|Collie-Preston]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/COP/results 2025 State General Election – Collie-Preston District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jodie Hanns]]
+|party = Labor WA
+|votes = 11,361
+|percentage = 40.6
+|change = −21.0
+}}
+{{Election box candidate AU party
+|candidate = Matt Sharp
+|party = Liberal WA
+|votes = 6,393
+|percentage = 22.9
+|change = +8.5
+}}
+{{Election box candidate AU party
+|candidate = Cam Parsons
+|party = WA Nationals
+|votes = 3,571
+|percentage = 12.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = Jess Adams
+|party = One Nation
+|votes = 2,076
+|percentage = 7.4
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = Robert Mann
+|party = Greens WA
+|votes = 1,919
+|percentage = 6.9
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Paul Gullan
+|party = Legalise Cannabis WA
+|votes = 1,142
+|percentage = 4.1
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Joshua Wray Coffey
+|party = Shooters, Fishers and Farmers
+|votes = 764
+|percentage = 2.7
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Norm Wiese
+|party = Christians
+|votes = 736
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box formal
+|votes = 27,962
+|percentage = 95.2
+|change = −0.8
+}}
+{{Election box informal
+|votes = 1,412
+|percentage = 4.8
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 29,374
+|percentage = 88.6
+|change = +5.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jodie Hanns]]
+|party = Labor WA
+|votes = 15,177
+|percentage = 54.3
+|change = −19.0
+}}
+{{Election box candidate AU party
+|candidate = Matt Sharp
+|party = Liberal WA
+|votes = 12,760
+|percentage = 45.7
+|change = +19.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −19.0
+}}
+{{Election box end}}
+
+===Cottesloe===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Cottesloe|Cottesloe]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/COT/results 2025 State General Election – Cottesloe District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sandra Brewer]]
+|party = Liberal WA
+|votes = 14,612
+|percentage = 50.7
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = Rachel Horncastle
+|party = Independent
+|votes = 7,771
+|percentage = 26.9
+|change = +26.9
+}}
+{{Election box candidate AU party
+|candidate = Amy Astill
+|party = Labor WA
+|votes = 3,445
+|percentage = 11.9
+|change = −16.4
+}}
+{{Election box candidate AU party
+|candidate = Heidi Hardisty
+|party = Greens WA
+|votes = 2,376
+|percentage = 8.2
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Jessica Yu
+|party = Legalise Cannabis WA
+|votes = 636
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box formal
+|votes = 28,840
+|percentage = 97.8
+|change = +0.4
+}}
+{{Election box informal
+|votes = 657
+|percentage = 2.2
+|change = −0.4
+}}
+{{Election box turnout
+|votes = 29,497
+|percentage = 89.0
+|change = +3.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Sandra Brewer]]
+|party = Liberal WA
+|votes = 16,019
+|percentage = 55.6
+|change = −1.9
+}}
+{{Election box candidate AU party
+|candidate = Rachel Horncastle
+|party = Independent
+|votes = 12,817
+|percentage = 44.4
+|change = +44.4
+}}
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = No
+}}
+{{Election box end}}
+
+===Darling Range===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Darling Range|Darling Range]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/DAR/results 2025 State General Election – Darling Range District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Hugh Jones (politician)|Hugh Jones]]
+|party = Labor WA
+|votes = 10,983
+|percentage = 40.9
+|change = −16.0
+}}
+{{Election box candidate AU party
+|candidate = Paul Mansfield
+|party = Liberal WA
+|votes = 6,462
+|percentage = 24.1
+|change = −3.5
+}}
+{{Election box candidate AU party
+|candidate = Liam John Heerema
+|party = One Nation
+|votes = 2,174
+|percentage = 8.1
+|change = +6.0
+}}
+{{Election box candidate AU party
+|candidate = Dominic Firmager
+|party = Greens WA
+|votes = 2,151
+|percentage = 8.0
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Quintin Kleyn
+|party = Christians
+|votes = 1,540
+|percentage = 5.7
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Morgan Byas
+|party = WA Nationals
+|votes = 1,522
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box candidate AU party
+|candidate = Robert Peters
+|party = Legalise Cannabis WA
+|votes = 1,331
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Ian Blevin
+|party = Shooters, Fishers and Farmers
+|votes = 665
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box formal
+|votes = 26,828
+|percentage = 95.3
+|change = −1.1
+}}
+{{Election box informal
+|votes = 1,309
+|percentage = 4.7
+|change = +1.1
+}}
+{{Election box turnout
+|votes = 28,137
+|percentage = 87.3
+|change = +5.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Hugh Jones (politician)|Hugh Jones]]
+|party = Labor WA
+|votes = 14,765
+|percentage = 55.1
+|change = −9.0
+}}
+{{Election box candidate AU party
+|candidate = Paul Mansfield
+|party = Liberal WA
+|votes = 12,046
+|percentage = 44.9
+|change = +9.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −9.0
+}}
+{{Election box end}}
+
+===Dawesville===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Dawesville|Dawesville]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/DAW/results 2025 State General Election – Dawesville District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lisa Munday]]
+|party = Labor WA
+|votes = 10,900
+|percentage = 41.6
+|change = −15.4
+}}
+{{Election box candidate AU party
+|candidate = Owen Mulder
+|party = Liberal WA
+|votes = 10,151
+|percentage = 38.7
+|change = +6.0
+}}
+{{Election box candidate AU party
+|candidate = Wayne Fuller
+|party = One Nation
+|votes = 1,826
+|percentage = 7.0
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = Susanne Godden
+|party = Greens WA
+|votes = 1,699
+|percentage = 6.5
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Sharlene Mavor
+|party = Legalise Cannabis WA
+|votes = 788
+|percentage = 3.0
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Kerry Stewart
+|party = Christians
+|votes = 417
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Sam Walker
+|party = Shooters, Fishers and Farmers
+|votes = 416
+|percentage = 1.6
+|change = +0.1
+}}
+{{Election box formal
+|votes = 26,197
+|percentage = 96.3
+|change = +0.0
+}}
+{{Election box informal
+|votes = 1,014
+|percentage = 3.7
+|change= −0.0
+}}
+{{Election box turnout
+|votes = 27,211
+|percentage = 86.4
+|change = +6.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lisa Munday]]
+|party = Labor WA
+|votes = 13,430
+|percentage = 51.3
+|change = −11.9
+}}
+{{Election box candidate AU party
+|candidate = Owen Mulder
+|party = Liberal WA
+|votes = 12,761
+|percentage = 48.7
+|change = +11.9
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −11.9
+}}
+{{Election box end}}
+
+===Forrestfield===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Forrestfield|Forrestfield]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/FOR/results 2025 State General Election – Forrestfield District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Price (Australian politician)|Stephen Price]]
+|party = Labor WA
+|votes = 11,241
+|percentage = 41.3
+|change = −24.3
+}}
+{{Election box candidate AU party
+|candidate = George Tilbury
+|party = Liberal WA
+|votes = 8,894
+|percentage = 32.7
+|change = +10.9
+}}
+{{Election box candidate AU party
+|candidate = River Clarke
+|party = Greens WA
+|votes = 2,496
+|percentage = 9.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Peter Nicholls
+|party = One Nation
+|votes = 1,283
+|percentage = 4.7
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = [[Ian Blayney]]
+|party = WA Nationals
+|votes = 1,078
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Steve Emmons
+|party = Legalise Cannabis WA
+|votes = 969
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Jacob Morrow
+|party = Christians
+|votes = 839
+|percentage = 3.1
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Chris D. Munro
+|party = Shooters, Fishers and Farmers
+|votes = 407
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 27,207
+|percentage = 95.5
+|change = −0.7
+}}
+{{Election box informal
+|votes = 1,286
+|percentage = 4.5
+|change = +0.7
+}}
+{{Election box turnout
+|votes = 28,493
+|percentage = 86.5
+|change = +2.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stephen Price (Australian politician)|Stephen Price]]
+|party = Labor WA
+|votes = 14,707
+|percentage = 54.1
+|change = −18.8
+}}
+{{Election box candidate AU party
+|candidate = George Tilbury
+|party = Liberal WA
+|votes = 12,479
+|percentage = 45.9
+|change = +18.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −18.8
+}}
+{{Election box end}}
+
+===Fremantle===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Fremantle|Fremantle]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/FRE/results 2025 State General Election – Fremantle District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Simone McGurk]]
+|party = Labor WA
+|votes = 8,418
+|percentage = 33.6
+|change = −21.8
+}}
+{{Election box candidate AU party
+|candidate = Kate Hulett
+|party = Independent
+|votes = 6,411
+|percentage = 25.6
+|change = +25.6
+}}
+{{Election box candidate AU party
+|candidate = Serena Kipling
+|party = Liberal WA
+|votes = 4,709
+|percentage = 18.8
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Felicity Townsend
+|party = Greens WA
+|votes = 3,983
+|percentage = 15.9
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Dave Foley
+|party = Legalise Cannabis WA
+|votes = 596
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Natashia Boland
+|party = Animal Justice
+|votes = 399
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Peter Watt
+|party = Christians
+|votes = 344
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Nicoletta Raffaelli
+|party = Shooters, Fishers and Farmers
+|votes = 217
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 25,077
+|percentage = 96.6
+|change = −0.3
+}}
+{{Election box informal
+|votes = 887
+|percentage = 3.4
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 25,964
+|percentage = 84.7
+|change = +6.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Simone McGurk]]
+|party = Labor WA
+|votes = 12,734
+|percentage = 50.8
+|change = −13.0
+}}
+{{Election box candidate AU party
+|candidate = Kate Hulett
+|party = Independent
+|votes = 12,310
+|percentage = 49.2
+|change = +49.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Geraldton===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Geraldton|Geraldton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/GER/results 2025 State General Election – Geraldton District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kirrilee Warr]]
+|party = WA Nationals
+|votes = 7,452
+|percentage = 28.4
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = [[Lara Dalton]]
+|party = Labor WA
+|votes = 6,390
+|percentage = 24.3
+|change = −28.0
+}}
+{{Election box candidate AU party
+|candidate = Shane van Styn
+|party = Independent
+|votes = 5,339
+|percentage = 20.3
+|change = +20.3
+}}
+{{Election box candidate AU party
+|candidate = Tim Milnes
+|party = Liberal WA
+|votes = 4,212
+|percentage = 16.0
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Madeline Doncon
+|party = Greens WA
+|votes = 994
+|percentage = 3.8
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = David Van Beek
+|party = Legalise Cannabis WA
+|votes = 594
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Eugenie Harris
+|party = Christians
+|votes = 571
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Aaron Horsman
+|party = Independent
+|votes = 468
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Jack Ostle
+|party = Shooters, Fishers and Farmers
+|votes = 241
+|percentage = 0.9
+|change = −1.1
+}}
+{{Election box formal
+|votes = 26,261
+|percentage = 96.0
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,090
+|percentage = 4.0
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 27,351
+|percentage = 82.9
+|change = +3.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Kirrilee Warr]]
+|party = WA Nationals
+|votes = 16,812
+|percentage = 64.1
+|change = +64.1
+}}
+{{Election box candidate AU party
+|candidate = [[Lara Dalton]]
+|party = Labor WA
+|votes = 9,414
+|percentage = 35.9
+|change = −23.4
+}}
+{{Election box gain AU party
+|winner = WA Nationals
+|loser = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Girrawheen===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Girrawheen|Girrawheen]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/GIR/results 2025 State General Election – Girrawheen District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Meredith Hammat]]
+|party = Labor WA
+|votes = 12,915
+|percentage = 52.2
+|change = −20.2
+}}
+{{Election box candidate AU party
+|candidate = Jacques Lombard
+|party = Liberal WA
+|votes = 4,458
+|percentage = 18.0
+|change = +7.7
+}}
+{{Election box candidate AU party
+|candidate = Evan Beasley
+|party = Greens WA
+|votes = 2,940
+|percentage = 11.9
+|change = +6.2
+}}
+{{Election box candidate AU party
+|candidate = Nathan Kirk
+|party = Legalise Cannabis WA
+|votes = 2,229
+|percentage = 9.0
+|change = +9.0
+}}
+{{Election box candidate AU party
+|candidate = Tracey Purser
+|party = Christians
+|votes = 1,346
+|percentage = 5.4
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Kim Mubarak
+|party = Independent
+|votes = 873
+|percentage = 3.5
+|change = +2.7
+}}
+{{Election box formal
+|votes = 24,761
+|percentage = 92.8
+|change = −0.4
+}}
+{{Election box informal
+|votes = 1,935
+|percentage = 7.2
+|change = +0.4
+}}
+{{Election box turnout
+|votes = 26,696
+|percentage = 82.8
+|change = +3.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Meredith Hammat]]
+|party = Labor WA
+|votes = 17,649
+|percentage = 71.3
+|change = −12.1
+}}
+{{Election box candidate AU party
+|candidate = Jacques Lombard
+|party = Liberal WA
+|votes = 7,090
+|percentage = 28.7
+|change = +12.1
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −12.1
+}}
+{{Election box end}}
+
+===Hillarys===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Hillarys|Hillarys]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/HIL/results 2025 State General Election – Hillarys District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Caitlin Collins]]
+|party = Labor WA
+|votes = 15,021
+|percentage = 52.5
+|change = −8.7
+}}
+{{Election box candidate AU party
+|candidate = Lisa Olsson
+|party = Liberal WA
+|votes = 9,825
+|percentage = 34.3
+|change = +7.4
+}}
+{{Election box candidate AU party
+|candidate = Nicholas D'Alonzo
+|party = Greens WA
+|votes = 2,733
+|percentage = 9.6
+|change = +4.4
+}}
+{{Election box candidate AU party
+|candidate = Dwight Randall
+|party = Christians
+|votes = 1,026
+|percentage = 3.6
+|change = +3.4
+}}
+{{Election box formal
+|votes = 28,605
+|percentage = 96.7
+|change = −0.2
+}}
+{{Election box informal
+|votes = 977
+|percentage = 3.3
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 29,582
+|percentage = 89.0
+|change = +3.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Caitlin Collins]]
+|party = Labor WA
+|votes = 17,201
+|percentage = 60.1
+|change = −8.6
+}}
+{{Election box candidate AU party
+|candidate = Lisa Olsson
+|party = Liberal WA
+|votes = 11,401
+|percentage = 39.9
+|change = +8.6
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −8.6
+}}
+{{Election box end}}
+
+===Jandakot===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Jandakot|Jandakot]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/JAN/results 2025 State General Election – Jandakot District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Pratt]]
+|party = Labor WA
+|votes = 12,006
+|percentage = 45.1
+|change = −16.0
+}}
+{{Election box candidate AU party
+|candidate = Nicole Robins
+|party = Liberal WA
+|votes = 9,152
+|percentage = 34.3
+|change = +8.1
+}}
+{{Election box candidate AU party
+|candidate = Ariana Carot Collins
+|party = Greens WA
+|votes = 2,891
+|percentage = 10.9
+|change = +5.2
+}}
+{{Election box candidate AU party
+|candidate = Igor Mironenko
+|party = One Nation
+|votes = 1,139
+|percentage = 4.3
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Marianne Pretorius
+|party = Christians
+|votes = 1,087
+|percentage = 4.1
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Alan Brian Strahan
+|party = Shooters, Fishers and Farmers
+|votes = 369
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 26,644
+|percentage = 96.3
+|change = −0.7
+}}
+{{Election box informal
+|votes = 1,034
+|percentage = 3.7
+|change = +0.7
+}}
+{{Election box turnout
+|votes = 27,678
+|percentage = 90.5
+|change = +6.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stephen Pratt]]
+|party = Labor WA
+|votes = 15,028
+|percentage = 56.4
+|change = −11.7
+}}
+{{Election box candidate AU party
+|candidate = Nicole Robins
+|party = Liberal WA
+|votes = 11,608
+|percentage = 43.6
+|change = +11.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −11.7
+}}
+{{Election box end}}
+
+===Joondalup===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Joondalup|Joondalup]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/JOO/results 2025 State General Election – Joondalup District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Emily Hamilton (politician)|Emily Hamilton]]
+|party = Labor WA
+|votes = 12,274
+|percentage = 44.0
+|change = −22.5
+}}
+{{Election box candidate AU party
+|candidate = Michael Dudek
+|party = Liberal WA
+|votes = 9,782
+|percentage = 35.1
+|change = +15.9
+}}
+{{Election box candidate AU party
+|candidate = Brian Sova
+|party = Greens WA
+|votes = 2,229
+|percentage = 8.0
+|change = +3.4
+}}
+{{Election box candidate AU party
+|candidate = Trevor Bartley
+|party = Christians
+|votes = 927
+|percentage = 3.3
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Samantha Law
+|party = Legalise Cannabis WA
+|votes = 847
+|percentage = 3.0
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Neil Jensen
+|party = Animal Justice
+|votes = 612
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Nicole Butler
+|party = Independent
+|votes = 561
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Michael Kannis
+|party = Shooters, Fishers and Farmers
+|votes = 337
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = M. Waghorn
+|party = Stop Pedophiles
+|votes = 323
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 27,892
+|percentage = 95.8
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,226
+|percentage = 4.2
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 29,118
+|percentage = 88.1
+|change = +3.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Emily Hamilton (politician)|Emily Hamilton]]
+|party = Labor WA
+|votes = 15,685
+|percentage = 56.3
+|change = −19.2
+}}
+{{Election box candidate AU party
+|candidate = Michael Dudek
+|party = Liberal WA
+|votes = 12,196
+|percentage = 43.7
+|change = +19.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −19.2
+}}
+{{Election box end}}
+
+===Kalamunda===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Kalamunda|Kalamunda]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/KAA/results 2025 State General Election – Kalamunda District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Karen Beale
+|party = Labor WA
+|votes = 9,120
+|percentage = 32.2
+|change = −21.9
+}}
+{{Election box candidate AU party
+|candidate = [[Adam Hort]]
+|party = Liberal WA
+|votes = 8,874
+|percentage = 31.4
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Janelle Sewell
+|party = Greens WA
+|votes = 4,197
+|percentage = 14.8
+|change = +6.5
+}}
+{{Election box candidate AU party
+|candidate = Lisa Logan
+|party = WA Nationals
+|votes = 2,588
+|percentage = 9.1
+|change = +9.1
+}}
+{{Election box candidate AU party
+|candidate = Robert Critchley
+|party = One Nation
+|votes = 1,375
+|percentage = 4.9
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Penelope Young
+|party = Legalise Cannabis WA
+|votes = 991
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Shemma Timney
+|party = Christians
+|votes = 715
+|percentage = 2.5
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = George Taylor
+|party = Shooters, Fishers and Farmers
+|votes = 438
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 28,298
+|percentage = 96.3
+|change = −0.3
+}}
+{{Election box informal
+|votes = 1,093
+|percentage = 3.7
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 29,391
+|percentage = 89.4
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Adam Hort]]
+|party = Liberal WA
+|votes = 14,178
+|percentage = 50.1
+|change = +14.7
+}}
+{{Election box candidate AU party
+|candidate = Karen Beale
+|party = Labor WA
+|votes = 14,096
+|percentage = 49.9
+|change = −14.7
+}}
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +14.7
+}}
+{{Election box end}}
+
+===Kalgoorlie===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Kalgoorlie|Kalgoorlie]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/KAL/results 2025 State General Election – Kalgoorlie District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ali Kent]]
+|party = Labor WA
+|votes = 5,110
+|percentage = 34.4
+|change = −17.6
+}}
+{{Election box candidate AU party
+|candidate = Rowena Olsen
+|party = Liberal WA
+|votes = 3,081
+|percentage = 20.7
+|change = −3.9
+}}
+{{Election box candidate AU party
+|candidate = Tony Herron
+|party = WA Nationals
+|votes = 2,277
+|percentage = 15.3
+|change = +3.4
+}}
+{{Election box candidate AU party
+|candidate = [[Kyran O'Donnell]]
+|party = Independent
+|votes = 1,931
+|percentage = 13.0
+|change = +13.0
+}}
+{{Election box candidate AU party
+|candidate = Kelly Malcolm
+|party = Legalise Cannabis WA
+|votes = 706
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = Jordan Whitten
+|party = One Nation
+|votes = 684
+|percentage = 4.6
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Donald Shane Clarke
+|party = Greens WA
+|votes = 580
+|percentage = 3.9
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Ross G. Patterson
+|party = Christians
+|votes = 307
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Stefan Colagiuri
+|party = Shooters, Fishers and Farmers
+|votes = 199
+|percentage = 1.3
+|change = −1.8
+}}
+{{Election box formal
+|votes = 14,875
+|percentage = 95.0
+|change = −1.1
+}}
+{{Election box informal
+|votes = 787
+|percentage = 5.0
+|change = +1.1
+}}
+{{Election box turnout
+|votes = 15,662
+|percentage = 71.9
+|change = −3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ali Kent]]
+|party = Labor WA
+|votes = 7,655
+|percentage = 51.6
+|change = −9.6
+}}
+{{Election box candidate AU party
+|candidate = Rowena Olsen
+|party = Liberal WA
+|votes = 7,188
+|percentage = 48.4
+|change = +9.6
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −9.6
+}}
+{{Election box end}}
+
+===Kimberley===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Kimberley|Kimberley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/KIM/results 2025 State General Election – Kimberley District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Divina D'Anna]]
+|party = Labor WA
+|votes = 4,574
+|percentage = 43.4
+|change = −10.5
+}}
+{{Election box candidate AU party
+|candidate = Darren Spackman
+|party = Liberal WA
+|votes = 2,351
+|percentage = 22.3
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Jaala Edith Ozies
+|party = Greens WA
+|votes = 1,848
+|percentage = 17.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Millie Hills
+|party = WA Nationals
+|votes = 1,169
+|percentage = 11.1
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = Zoe Golding
+|party = Christians
+|votes = 605
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box formal
+|votes = 10,547
+|percentage = 96.5
+|change = +0.2
+}}
+{{Election box informal
+|votes = 386
+|percentage = 3.5
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 10,933
+|percentage = 59.3
+|change = −7.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Divina D'Anna]]
+|party = Labor WA
+|votes = 6,751
+|percentage = 64.0
+|change = −7.4
+}}
+{{Election box candidate AU party
+|candidate = Darren Spackman
+|party = Liberal WA
+|votes = 3,791
+|percentage = 36.0
+|change = +7.4
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −7.4
+}}
+{{Election box end}}
+
+===Kingsley===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Kingsley|Kingsley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/KNG/results 2025 State General Election – Kingsley District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jessica Stojkovski]]
+|party = Labor WA
+|votes = 11,714
+|percentage = 42.3
+|change = −18.2
+}}
+{{Election box candidate AU party
+|candidate = Scott Edwardes
+|party = Liberal WA
+|votes = 10,420
+|percentage = 37.6
+|change = +7.4
+}}
+{{Election box candidate AU party
+|candidate = Sheridan Young
+|party = Greens WA
+|votes = 3,027
+|percentage = 10.9
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = Natalie Whitten
+|party = One Nation
+|votes = 917
+|percentage = 3.3
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Josephine Bartley
+|party = Christians
+|votes = 707
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = Martyn Shipton
+|party = Independent
+|votes = 635
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Adam Johnson
+|party = Shooters, Fishers and Farmers
+|votes = 280
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 27,700
+|percentage = 96.3
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,079
+|percentage = 3.7
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 28,779
+|percentage = 91.0
+|change = +3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jessica Stojkovski]]
+|party = Labor WA
+|votes = 14,802
+|percentage = 53.5
+|change = −13.4
+}}
+{{Election box candidate AU party
+|candidate = Scott Edwardes
+|party = Liberal WA
+|votes = 12,888
+|percentage = 46.5
+|change = +13.4
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −13.4
+}}
+{{Election box end}}
+
+===Kwinana===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Kwinana|Kwinana]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/KWI/results 2025 State General Election – Kwinana District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|party = Labor WA
+|votes = 15,269
+|percentage = 58.7
+|change = −20.5
+}}
+{{Election box candidate AU party
+|candidate = Cameron Foord
+|party = Liberal WA
+|votes = 3,205
+|percentage = 12.3
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Jody Freeman
+|party = Greens WA
+|votes = 2,546
+|percentage = 9.8
+|change = +4.3
+}}
+{{Election box candidate AU party
+|candidate = Andrej Pajewski
+|party = One Nation
+|votes = 1,459
+|percentage = 5.6
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Paul Mavor
+|party = Legalise Cannabis WA
+|votes = 1,057
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box candidate AU party
+|candidate = Paul Howard
+|party = Independent
+|votes = 799
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Vizia Daniel Devarap
+|party = Christians
+|votes = 737
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Esther Forest
+|party = Animal Justice
+|votes = 480
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Tim Hamilton
+|party = Shooters, Fishers and Farmers
+|votes = 450
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 26,002
+|percentage = 94.1
+|change = −2.0
+}}
+{{Election box informal
+|votes = 1,626
+|percentage = 5.9
+|change = +2.0
+}}
+{{Election box turnout
+|votes = 27,628
+|percentage = 82.1
+|change = +7.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|party = Labor WA
+|votes = 19,486
+|percentage = 75.0
+|change = −13.2
+}}
+{{Election box candidate AU party
+|candidate = Cameron Foord
+|party = Liberal WA
+|votes = 6,496
+|percentage = 25.0
+|change = +13.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −13.2
+}}
+{{Election box end}}
+
+===Landsdale===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Landsdale|Landsdale]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/LAN/results 2025 State General Election – Landsdale District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Daniel Pastorelli]]
+|party = Labor WA
+|votes = 13,756
+|percentage = 49.8
+|change = −19.2
+}}
+{{Election box candidate AU party
+|candidate = Marizane Moore
+|party = Liberal WA
+|votes = 8,775
+|percentage = 31.8
+|change = +11.8
+}}
+{{Election box candidate AU party
+|candidate = Michaela King
+|party = Greens WA
+|votes = 2,417
+|percentage = 8.8
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Candice Parsons
+|party = Christians
+|votes = 1,398
+|percentage = 5.1
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Ziggi Murphy
+|party = Independent
+|votes = 1,268
+|percentage = 4.6
+|change = +4.6
+}}
+{{Election box formal
+|votes = 27,614
+|percentage = 95.1
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,428
+|percentage = 4.9
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 29,042
+|percentage = 89.9
+|change = +6.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Daniel Pastorelli]]
+|party = Labor WA
+|votes = 16,444
+|percentage = 59.6
+|change = −16.0
+}}
+{{Election box candidate AU party
+|candidate = Marizane Moore
+|party = Liberal WA
+|votes = 11,163
+|percentage = 40.4
+|change = +16.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −16.0
+}}
+{{Election box end}}
+
+===Mandurah===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Mandurah|Mandurah]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MAN/results 2025 State General Election – Mandurah District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rhys Williams (Australian politician)|Rhys Williams]]
+|party = Labor WA
+|votes = 11,930
+|percentage = 46.9
+|change = −20.7
+}}
+{{Election box candidate AU party
+|candidate = Kaye Seeber
+|party = Liberal WA
+|votes = 7,508
+|percentage = 29.5
+|change = +8.7
+}}
+{{Election box candidate AU party
+|candidate = Nicholas Gemmell
+|party = One Nation
+|votes = 2,249
+|percentage = 8.8
+|change = +7.2
+}}
+{{Election box candidate AU party
+|candidate = Chance Riley Bruening
+|party = Greens WA
+|votes = 2,186
+|percentage = 8.6
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = C. Hill
+|party = Stop Pedophiles
+|votes = 1,025
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Lenka Pesch
+|party = Christians
+|votes = 552
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box formal
+|votes = 25,450
+|percentage = 94.7
+|change = −0.2
+}}
+{{Election box informal
+|votes = 1,413
+|percentage = 5.3
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 26,863
+|percentage = 81.9
+|change = +7.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Rhys Williams (Australian politician)|Rhys Williams]]
+|party = Labor WA
+|votes = 15,144
+|percentage = 59.5
+|change = −14.7
+}}
+{{Election box candidate AU party
+|candidate = Kaye Seeber
+|party = Liberal WA
+|votes = 10,294
+|percentage = 40.5
+|change = +14.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −14.7
+}}
+{{Election box end}}
+
+===Maylands===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Maylands|Maylands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MAY/results 2025 State General Election – Maylands District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dan Bull (politician)|Dan Bull]]
+|party = Labor WA
+|votes = 13,471
+|percentage = 50.8
+|change = −11.3
+}}
+{{Election box candidate AU party
+|candidate = Caroline Marisa Perks
+|party = Greens WA
+|votes = 6,056
+|percentage = 22.8
+|change = +6.7
+}}
+{{Election box candidate AU party
+|candidate = Paula Tan
+|party = Liberal WA
+|votes = 5,743
+|percentage = 21.7
+|change = +6.1
+}}
+{{Election box candidate AU party
+|candidate = Gaye Burnett
+|party = Christians
+|votes = 720
+|percentage = 2.7
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Peter Cornish
+|party = Libertarian
+|votes = 534
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box formal
+|votes = 26,524
+|percentage = 96.3
+|change = −0.2
+}}
+{{Election box informal
+|votes = 1,033
+|percentage = 3.7
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 27,557
+|percentage = 86.5
+|change = +3.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Dan Bull (politician)|Dan Bull]]
+|party = Labor WA
+|votes = 19,214
+|percentage = 72.5
+|change = −6.9
+}}
+{{Election box candidate AU party
+|candidate = Paula Tan
+|party = Liberal WA
+|votes = 7,305
+|percentage = 27.5
+|change = +6.9
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −6.9
+}}
+{{Election box end}}
+
+===Midland===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Midland|Midland]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MID/results 2025 State General Election – Midland District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Catania]]
+|party = Labor WA
+|votes = 10,514
+|percentage = 40.4
+|change = −26.6
+}}
+{{Election box candidate AU party
+|candidate = Mike Matich
+|party = Liberal WA
+|votes = 6,942
+|percentage = 26.7
+|change = +8.7
+}}
+{{Election box candidate AU party
+|candidate = Sarah Nielsen-Harvey
+|party = Greens WA
+|votes = 2,616
+|percentage = 10.1
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Sarah Howlett
+|party = Independent
+|votes = 1,895
+|percentage = 7.3
+|change = +7.3
+}}
+{{Election box candidate AU party
+|candidate = Julie Anne Cottam
+|party = One Nation
+|votes = 1,529
+|percentage = 5.9
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Jane-Marie Southworth
+|party = Legalise Cannabis WA
+|votes = 1,287
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = Brian Warburton
+|party = Christians
+|votes = 657
+|percentage = 2.5
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Delia Richardson
+|party = Animal Justice
+|votes = 562
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box formal
+|votes = 26,002
+|percentage = 95.1
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,350
+|percentage = 4.9
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 27,352
+|percentage = 83.4
+|change = +5.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Steve Catania]]
+|party = Labor WA
+|votes = 15,818
+|percentage = 60.9
+|change = −16.0
+}}
+{{Election box candidate AU party
+|candidate = Mike Matich
+|party = Liberal WA
+|votes = 10,155
+|percentage = 39.1
+|change = +16.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −16.0
+}}
+{{Election box end}}
+
+===Mid-West===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Mid-West|Mid-West]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MDW/results 2025 State General Election – Mid-West District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shane Love]]
+|party = WA Nationals
+|votes = 8,464
+|percentage = 42.9
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = [[Merome Beard]]
+|party = Liberal WA
+|votes = 4,563
+|percentage = 23.1
+|change = +6.6
+}}
+{{Election box candidate AU party
+|candidate = Jenna Denton
+|party = Labor WA
+|votes = 3,362
+|percentage = 17.1
+|change = −16.7
+}}
+{{Election box candidate AU party
+|candidate = Mark Douglas Burns
+|party = One Nation
+|votes = 1,218
+|percentage = 6.2
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = [[Chilla Bulbeck]]
+|party = Greens WA
+|votes = 845
+|percentage = 4.3
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Shannon Yeh
+|party = Legalise Cannabis WA
+|votes = 650
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Mike Reymond
+|party = Christians
+|votes = 401
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Chrystal Sclater
+|party = Libertarian
+|votes = 214
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 19,717
+|percentage = 95.8
+|change = −0.3
+}}
+{{Election box informal
+|votes = 864
+|percentage = 4.2
+|change = +0.3
+}}
+{{Election box turnout|votes=20,581|percentage=84.4|change=+1.6}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Shane Love]]
+|party = WA Nationals
+|votes = 12,551
+|percentage = 63.7
+|change = +5.1
+}}
+{{Election box candidate AU party
+|candidate = [[Merome Beard]]
+|party = Liberal WA
+|votes = 7,140
+|percentage = 36.3
+|change = +36.3
+}}
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = No
+}}
+{{Election box end}}
+
+===Mindarie===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Mindarie|Mindarie]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MIN/results 2025 State General Election – Mindarie District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Folkard]]
+|party = Labor WA
+|votes = 11,454
+|percentage = 44.7
+|change = −26.6
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|party = Liberal WA
+|votes = 6,606
+|percentage = 25.8
+|change = +8.2
+}}
+{{Election box candidate AU party
+|candidate = Scott McCarthy
+|party = Greens WA
+|votes = 2,418
+|percentage = 9.4
+|change = +3.9
+}}
+{{Election box candidate AU party
+|candidate = John Burton
+|party = One Nation
+|votes = 1,798
+|percentage = 7.0
+|change = +7.0
+}}
+{{Election box candidate AU party
+|candidate = Lee Hunt
+|party = Legalise Cannabis WA
+|votes = 1,325
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box candidate AU party
+|candidate = Penelope Hall
+|party = Animal Justice
+|votes = 913
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Patrick Thomas
+|party = Christians
+|votes = 820
+|percentage = 3.2
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Christian Mellon
+|party = Shooters, Fishers and Farmers
+|votes = 306
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 25,640
+|percentage = 95.3
+|change = −1.0
+}}
+{{Election box informal
+|votes = 1,277
+|percentage = 4.7
+|change = +1.0
+}}
+{{Election box turnout
+|votes = 26,917
+|percentage = 83.7
+|change = +3.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mark Folkard]]
+|party = Labor WA
+|votes = 15,710
+|percentage = 61.3
+|change = −16.6
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|party = Liberal WA
+|votes = 9,910
+|percentage = 38.7
+|change = +16.6
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −16.6
+}}
+{{Election box end}}
+
+===Morley===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Morley|Morley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MOR/results 2025 State General Election – Morley District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Amber-Jade Sanderson]]
+|party = Labor WA
+|votes = 12,918
+|percentage = 50.7
+|change = −18.6
+}}
+{{Election box candidate AU party
+|candidate = Aswath Chavittupara
+|party = Liberal WA
+|votes = 7,479
+|percentage = 29.4
+|change = +12.7
+}}
+{{Election box candidate AU party
+|candidate = Kaelin Charles Abrahams
+|party = Greens WA
+|votes = 2,888
+|percentage = 11.3
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Conor Doyle
+|party = One Nation
+|votes = 1,179
+|percentage = 4.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = Giulio G. Di Somma
+|party = Christians
+|votes = 660
+|percentage = 2.6
+|change = −0.5
+}}
+{{Election box candidate AU party
+|candidate = Cameron Yates
+|party = Shooters, Fishers and Farmers
+|votes = 351
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 25,475
+|percentage = 94.7
+|change = −0.6
+}}
+{{Election box informal
+|votes = 1,439
+|percentage = 5.3
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 26,914
+|percentage = 87.1
+|change = +2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Amber-Jade Sanderson]]
+|party = Labor WA
+|votes = 15,795
+|percentage = 62.0
+|change = −15.8
+}}
+{{Election box candidate AU party
+|candidate = Aswath Chavittupara
+|party = Liberal WA
+|votes = 9,671
+|percentage = 38.0
+|change = +15.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −15.8
+}}
+{{Election box end}}
+
+===Mount Lawley===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Mount Lawley|Mount Lawley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MTL/results 2025 State General Election – Mount Lawley District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Frank Paolino]]
+|party = Labor WA
+|votes = 11,516
+|percentage = 42.7
+|change = −16.5
+}}
+{{Election box candidate AU party
+|candidate = Michelle Sutherland
+|party = Liberal WA
+|votes = 8,780
+|percentage = 32.6
+|change = +9.4
+}}
+{{Election box candidate AU party
+|candidate = Lucy Nicol
+|party = Greens WA
+|votes = 4,346
+|percentage = 16.1
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Leo Treasure
+|party = Legalise Cannabis WA
+|votes = 878
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Graeme Morrison
+|party = One Nation
+|votes = 746
+|percentage = 2.8
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Nathaly Key-Elliss
+|party = Christians
+|votes = 494
+|percentage = 1.8
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = S. L. Singleton
+|party = Shooters, Fishers and Farmers
+|votes = 204
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 26,964
+|percentage = 96.4
+|change = −0.1
+}}
+{{Election box informal
+|votes = 1,000
+|percentage = 3.6
+|change = +0.1
+}}
+{{Election box turnout
+|votes = 27,964
+|percentage = 88.3
+|change = +3.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Frank Paolino]]
+|party = Labor WA
+|votes = 16,352
+|percentage = 60.7
+|change = −11.2
+}}
+{{Election box candidate AU party
+|candidate = Michelle Sutherland
+|party = Liberal WA
+|votes = 10,607
+|percentage = 39.3
+|change = +11.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −11.2
+}}
+{{Election box end}}
+
+===Murray-Wellington===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Murray-Wellington|Murray-Wellington]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/MUR/results 2025 State General Election – Murray-Wellington District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Robyn Clarke]]
+|party = Labor WA
+|votes = 9,777
+|percentage = 34.8
+|change = −23.1
+}}
+{{Election box candidate AU party
+|candidate = [[David Bolt (politician)|David Bolt]]
+|party = Liberal WA
+|votes = 9,518
+|percentage = 33.9
+|change = +9.6
+}}
+{{Election box candidate AU party
+|candidate = Lucas Zwikielberg
+|party = One Nation
+|votes = 2,388
+|percentage = 8.5
+|change = +6.4
+}}
+{{Election box candidate AU party
+|candidate = Paul Gillett
+|party = WA Nationals
+|votes = 1,995
+|percentage = 7.1
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Vince Puccio
+|party = Greens WA
+|votes = 1,774
+|percentage = 6.3
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Mark Schneider
+|party = Legalise Cannabis WA
+|votes = 1,249
+|percentage = 4.4
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Joe Gurak
+|party = Shooters, Fishers and Farmers
+|votes = 865
+|percentage = 3.1
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Deonne Kingsford
+|party = Christians
+|votes = 552
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box formal
+|votes = 28,118
+|percentage = 95.2
+|change = +0.1
+}}
+{{Election box informal
+|votes = 1,407
+|percentage = 4.8
+|change = −0.1
+}}
+{{Election box turnout
+|votes = 29,525
+|percentage = 86.8
+|change = +4.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Bolt (politician)|David Bolt]]
+|party = Liberal WA
+|votes = 14,520
+|percentage = 51.7
+|change = +18.9
+}}
+{{Election box candidate AU party
+|candidate = [[Robyn Clarke]]
+|party = Labor WA
+|votes = 13,581
+|percentage = 48.3
+|change = −18.9
+}}
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +18.9
+}}
+{{Election box end}}
+
+===Nedlands===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Nedlands|Nedlands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/NED/results 2025 State General Election – Nedlands District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jonathan Huston]]
+|party = Liberal WA
+|votes = 12,533
+|percentage = 44.5
+|change = +9.6
+}}
+{{Election box candidate AU party
+|candidate = Mary Monkhouse
+|party = Labor WA
+|votes = 6,977
+|percentage = 24.8
+|change = −11.2
+}}
+{{Election box candidate AU party
+|candidate = Viv Glance
+|party = Greens WA
+|votes = 4,065
+|percentage = 14.4
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Rosemarie de Vries
+|party = Independent
+|votes = 2,524
+|percentage = 9.0
+|change = +9.0
+}}
+{{Election box candidate AU party
+|candidate = Cilla de Lacy
+|party = Independent
+|votes = 908
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|candidate = Alex Ironside
+|party = One Nation
+|votes = 429
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Laura Yow
+|party = Christians
+|votes = 427
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Jonathan Hippisley
+|party = Independent
+|votes = 181
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Peter D. Dunne
+|party = Independent
+|votes = 129
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 28,173
+|percentage = 97.4
+|change = −0.2
+}}
+{{Election box informal
+|votes = 752
+|percentage = 2.6
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 28,925
+|percentage = 88.5
+|change = +4.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jonathan Huston]]
+|party = Liberal WA
+|votes = 14,845
+|percentage = 52.7
+|change = +5.8
+}}
+{{Election box candidate AU party
+|candidate = Mary Monkhouse
+|party = Labor WA
+|votes = 13,314
+|percentage = 47.3
+|change = −5.8
+}}
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +5.8
+}}
+{{Election box end}}
+
+===Oakford===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Oakford|Oakford]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/OAK/results 2025 State General Election – Oakford District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Yaz Mubarakai]]
+|party = Labor WA
+|votes = 12,794
+|percentage = 45.5
+|change = −24.8
+}}
+{{Election box candidate AU party
+|candidate = Tait Marston
+|party = Liberal WA
+|votes = 6,715
+|percentage = 23.9
+|change = +7.0
+}}
+{{Election box candidate AU party
+|candidate = Heather Lonsdale
+|party = Greens WA
+|votes = 2,792
+|percentage = 9.9
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Jiby Joy
+|party = Christians
+|votes = 1,973
+|percentage = 7.0
+|change = +4.1
+}}
+{{Election box candidate AU party
+|candidate = Mandy Dhandli
+|party = One Nation
+|votes = 1,825
+|percentage = 6.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Srdjan Lazarevic
+|party = Legalise Cannabis WA
+|votes = 877
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Ronald Lean
+|party = Shooters, Fishers and Farmers
+|votes = 587
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Lawrence Levett
+|party = Independent
+|votes = 528
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box formal
+|votes = 28,091
+|percentage = 95.2
+|change = −1.1
+}}
+{{Election box informal
+|votes = 1,407
+|percentage = 4.8
+|change = +1.1
+}}
+{{Election box turnout
+|votes = 29,498
+|percentage = 87.8
+|change = +6.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Yaz Mubarakai]]
+|party = Labor WA
+|votes = 17,381
+|percentage = 61.9
+|change = −15.8
+}}
+{{Election box candidate AU party
+|candidate = Tait Marston
+|party = Liberal WA
+|votes = 10,696
+|percentage = 38.1
+|change = +15.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −15.8
+}}
+{{Election box end}}
+
+===Perth===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Perth|Perth]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/PER/results 2025 State General Election – Perth District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John Carey (Australian politician)|John Carey]]
+|party = Labor WA
+|votes = 12,592
+|percentage = 48.9
+|change = −14.5
+}}
+{{Election box candidate AU party
+|candidate = Sean Butler
+|party = Liberal WA
+|votes = 6,520
+|percentage = 25.3
+|change = +7.4
+}}
+{{Election box candidate AU party
+|candidate = Simone Springer
+|party = Greens WA
+|votes = 5,710
+|percentage = 22.2
+|change = +6.2
+}}
+{{Election box candidate AU party
+|candidate = Grant Stewart
+|party = Animal Justice
+|votes = 925
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box formal
+|votes = 25,747
+|percentage = 97.1
+|change = +0.3
+}}
+{{Election box informal
+|votes = 774
+|percentage = 2.9
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 26,521
+|percentage = 83.1
+|change = +1.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Carey (Australian politician)|John Carey]]
+|party = Labor WA
+|votes = 18,267
+|percentage = 71.0
+|change = −8.3
+}}
+{{Election box candidate AU party
+|candidate = Sean Butler
+|party = Liberal WA
+|votes = 7,477
+|percentage = 29.0
+|change = +8.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −8.3
+}}
+{{Election box end}}
+
+===Pilbara===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Pilbara|Pilbara]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/PIL/results 2025 State General Election – Pilbara District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kevin Michel]]
+|party = Labor WA
+|votes = 6,582
+|percentage = 36.1
+|change = −22.1
+}}
+{{Election box candidate AU party
+|candidate = Amanda Kailis
+|party = Liberal WA
+|votes = 4,382
+|percentage = 24.0
+|change = +15.7
+}}
+{{Election box candidate AU party
+|candidate = Kieran Dart
+|party = WA Nationals
+|votes = 2,983
+|percentage = 16.4
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = Brenton Johannsen
+|party = One Nation
+|votes = 1,594
+|percentage = 8.7
+|change = +5.8
+}}
+{{Election box candidate AU party
+|candidate = Niels Glahn-Bertelsen
+|party = Greens WA
+|votes = 1,299
+|percentage = 7.1
+|change = +3.4
+}}
+{{Election box candidate AU party
+|candidate = Georgina Wilkinson
+|party = Legalise Cannabis WA
+|votes = 817
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Leanne Lockyer
+|party = Shooters, Fishers and Farmers
+|votes = 584
+|percentage = 3.2
+|change = +0.1
+}}
+{{Election box formal
+|votes = 18,241
+|percentage = 94.8
+|change = −0.5
+}}
+{{Election box informal
+|votes = 995
+|percentage = 5.2
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 19,236
+|percentage = 64.7
+|change = −4.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Kevin Michel]]
+|party = Labor WA
+|votes = 9,218
+|percentage = 50.6
+|change = −17.1
+}}
+{{Election box candidate AU party
+|candidate = Amanda Kailis
+|party = Liberal WA
+|votes = 9,011
+|percentage = 49.4
+|change = +49.4
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Riverton===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Riverton|Riverton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/RIV/results 2025 State General Election – Riverton District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jags Krishnan]]
+|party = Labor WA
+|votes = 12,005
+|percentage = 43.2
+|change = −8.9
+}}
+{{Election box candidate AU party
+|candidate = Amanda Spencer-Teo
+|party = Liberal WA
+|votes = 10,121
+|percentage = 36.4
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Tim Hall
+|party = Greens WA
+|votes = 3,224
+|percentage = 11.6
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Joan Lee Ng
+|party = Christians
+|votes = 1,551
+|percentage = 5.6
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Flint Adarne
+|party = One Nation
+|votes = 893
+|percentage = 3.2
+|change = +3.0
+}}
+{{Election box formal
+|votes = 27,794
+|percentage = 96.9
+|change = −0.5
+}}
+{{Election box informal
+|votes = 891
+|percentage = 3.1
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 28,685
+|percentage = 91.8
+|change = +4.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jags Krishnan]]
+|party = Labor WA
+|votes = 15,064
+|percentage = 54.2
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Amanda Spencer-Teo
+|party = Liberal WA
+|votes = 12,714
+|percentage = 45.8
+|change = +6.6
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −6.6
+}}
+{{Election box end}}
+
+===Rockingham===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Rockingham|Rockingham]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/ROC/results 2025 State General Election – Rockingham District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Magenta Marshall]]
+|party = Labor WA
+|votes = 11,581
+|percentage = 46.5
+|change = −36.2
+}}
+{{Election box candidate AU party
+|candidate = [[Hayley Edwards]]
+|party = Liberal WA
+|votes = 6,660
+|percentage = 26.8
+|change = +17.0
+}}
+{{Election box candidate AU party
+|candidate = Robert Delves
+|party = Greens WA
+|votes = 1,981
+|percentage = 8.0
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Cristina Oregioni
+|party = One Nation
+|votes = 1,551
+|percentage = 6.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Phillip Leslie
+|party = Legalise Cannabis WA
+|votes = 1,215
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = Jason Keane
+|party = Independent
+|votes = 813
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Tim Pearce
+|party = Christians
+|votes = 630
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Sarah Gould
+|party = Animal Justice
+|votes = 448
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 24,879
+|percentage = 95.5
+|change = −1.3
+}}
+{{Election box informal
+|votes = 1,181
+|percentage = 4.5
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 26,060
+|percentage = 85.5
+|change = +4.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Magenta Marshall]]
+|party = Labor WA
+|votes = 15,370
+|percentage = 61.8
+|change = −25.9
+}}
+{{Election box candidate AU party
+|candidate = [[Hayley Edwards]]
+|party = Liberal WA
+|votes = 9,495
+|percentage = 38.2
+|change = +25.9
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −25.9
+}}
+{{Election box end}}
+
+===Roe===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Roe|Roe]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/ROE/results 2025 State General Election – Roe District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Rundle]]
+|party = WA Nationals
+|votes = 12,502
+|percentage = 53.3
+|change = +10.2
+}}
+{{Election box candidate AU party
+|candidate = Marie O'Dea
+|party = Liberal WA
+|votes = 4,047
+|percentage = 17.3
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Brad Willis
+|party = Labor WA
+|votes = 3,014
+|percentage = 12.9
+|change = −15.8
+}}
+{{Election box candidate AU party
+|candidate = Ethann Sinclair
+|party = One Nation
+|votes = 1,985
+|percentage = 8.5
+|change = +6.7
+}}
+{{Election box candidate AU party
+|candidate = David John Worth
+|party = Greens WA
+|votes = 1,306
+|percentage = 5.6
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Diana Reymond
+|party = Christians
+|votes = 596
+|percentage = 2.5
+|change = +0.2
+}}
+{{Election box formal
+|votes = 23,450
+|percentage = 96.3
+|change = +0.2
+}}
+{{Election box informal
+|votes = 895
+|percentage = 3.7
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 24,345
+|percentage = 86.0
+|change = +1.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Peter Rundle]]
+|party = WA Nationals
+|votes = 17,598
+|percentage = 75.1
+|change = +12.9
+}}
+{{Election box candidate AU party
+|candidate = Marie O'Dea
+|party = Liberal WA
+|votes = 5,846
+|percentage = 24.9
+|change = +24.9
+}}
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = No
+}}
+{{Election box end}}
+
+===Scarborough===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Scarborough|Scarborough]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/SCA/results 2025 State General Election – Scarborough District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stuart Aubrey]]
+|party = Labor WA
+|votes = 11,019
+|percentage = 41.6
+|change = −7.5
+}}
+{{Election box candidate AU party
+|candidate = Damien Kelly
+|party = Liberal WA
+|votes = 10,199
+|percentage = 38.5
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Mark Twiss
+|party = Greens WA
+|votes = 3,270
+|percentage = 12.4
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth Re
+|party = WA Nationals
+|votes = 1,254
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = Emily Stokes
+|party = Animal Justice
+|votes = 725
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box formal
+|votes = 26,467
+|percentage = 97.0
+|change = −0.1
+}}
+{{Election box informal
+|votes = 819
+|percentage = 3.0
+|change = +0.1
+}}
+{{Election box turnout
+|votes = 27,286
+|percentage = 86.0
+|change = +4.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stuart Aubrey]]
+|party = Labor WA
+|votes = 14,563
+|percentage = 55.0
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = Damien Kelly
+|party = Liberal WA
+|votes = 11,897
+|percentage = 45.0
+|change = +4.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −4.5
+}}
+{{Election box end}}
+
+===Secret Harbour===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Secret Harbour|Secret Harbour]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/SCH/results 2025 State General Election – Secret Harbour District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Papalia]]
+|party = Labor WA
+|votes = 12,876
+|percentage = 46.5
+|change = −28.5
+}}
+{{Election box candidate AU party
+|candidate = Mark Jones
+|party = Liberal WA
+|votes = 6,913
+|percentage = 25.0
+|change = +9.7
+}}
+{{Election box candidate AU party
+|candidate = Tamsyn Heynes
+|party = Greens WA
+|votes = 2,439
+|percentage = 8.8
+|change = +5.3
+}}
+{{Election box candidate AU party
+|candidate = Liam Hall
+|party = One Nation
+|votes = 2,332
+|percentage = 8.4
+|change = +6.3
+}}
+{{Election box candidate AU party
+|candidate = Jim Matters
+|party = Legalise Cannabis WA
+|votes = 1,623
+|percentage = 5.9
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Robert Burdett
+|party = Christians
+|votes = 755
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth Storer
+|party = Animal Justice
+|votes = 723
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box formal
+|votes = 27,661
+|percentage = 95.4
+|change = −0.6
+}}
+{{Election box informal
+|votes = 1,323
+|percentage = 4.6
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 28,984
+|percentage = 84.5
+|change = +4.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Paul Papalia]]
+|party = Labor WA
+|votes = 17,011
+|percentage = 61.5
+|change = −19.8
+}}
+{{Election box candidate AU party
+|candidate = Mark Jones
+|party = Liberal WA
+|votes = 10,630
+|percentage = 38.5
+|change = +19.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −19.8
+}}
+{{Election box end}}
+
+===South Perth===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of South Perth|South Perth]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/SPH/results 2025 State General Election – South Perth District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Bronwyn Waugh
+|party = Liberal WA
+|votes = 10,467
+|percentage = 40.4
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = [[Geoff Baker (politician)|Geoff Baker]]
+|party = Labor WA
+|votes = 9,497
+|percentage = 36.6
+|change = −13.3
+}}
+{{Election box candidate AU party
+|candidate = Carl Evers
+|party = Greens WA
+|votes = 3,517
+|percentage = 13.6
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Jeremy Miles
+|party = WA Nationals
+|votes = 1,236
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Andrew Quin
+|party = Independent
+|votes = 643
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Rachel Yuan Zhuang
+|party = Christians
+|votes = 574
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box formal
+|votes = 25,934
+|percentage = 96.9
+|change = −0.1
+}}
+{{Election box informal
+|votes = 834
+|percentage = 3.1
+|change = +0.1
+}}
+{{Election box turnout
+|votes = 26,768
+|percentage = 88.0
+|change = +2.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Geoff Baker (politician)|Geoff Baker]]
+|party = Labor WA
+|votes = 13,375
+|percentage = 51.6
+|change = −8.5
+}}
+{{Election box candidate AU party
+|candidate = Bronwyn Waugh
+|party = Liberal WA
+|votes = 12,551
+|percentage = 48.4
+|change = +8.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −8.5
+}}
+{{Election box end}}
+
+===Southern River===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Southern River|Southern River]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/SRV/results 2025 State General Election – Southern River District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Terry Healy (politician)|Terry Healy]]
+|party = Labor WA
+|votes = 15,693
+|percentage = 58.5
+|change = +12.6
+}}
+{{Election box candidate AU party
+|candidate = Sudhir Chowdhary
+|party = Liberal WA
+|votes = 4,405
+|percentage = 16.4
+|change = −19.5
+}}
+{{Election box candidate AU party
+|candidate = Angela Hecquet
+|party = Greens WA
+|votes = 2,103
+|percentage = 7.8
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Alvin Mathew Vadakkedathu
+|party = Christians
+|votes = 1,190
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party
+|candidate = Ingrid Parkin
+|party = One Nation
+|votes = 1,174
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party
+|candidate = Graham Pereira
+|party = Legalise Cannabis WA
+|votes = 1,068
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Glenn P. W. Dewhurst
+|party = Independent
+|votes = 637
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Simon Simson
+|party = Independent
+|votes = 295
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Caleb Thomas
+|party = Shooters, Fishers and Farmers
+|votes = 263
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 26,828
+|percentage = 94.7
+|change = −1.3
+}}
+{{Election box informal
+|votes = 1,504
+|percentage = 5.3
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 28,332
+|percentage = 86.6
+|change = +4.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Terry Healy (politician)|Terry Healy]]
+|party = Labor WA
+|votes = 19,658
+|percentage = 73.4
+|change = −9.8
+}}
+{{Election box candidate AU party
+|candidate = Sudhir Chowdhary
+|party = Liberal WA
+|votes = 7,142
+|percentage = 26.6
+|change = +9.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −9.8
+}}
+{{Election box end}}
+
+===Swan Hills===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Swan Hills|Swan Hills]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/SWN/results 2025 State General Election – Swan Hills District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michelle Maynard]]
+|party = Labor WA
+|votes = 11,839
+|percentage = 43.2
+|change = −27.5
+}}
+{{Election box candidate AU party
+|candidate = Rod Henderson
+|party = Liberal WA
+|votes = 6,883
+|percentage = 25.1
+|change = +6.7
+}}
+{{Election box candidate AU party
+|candidate = Christopher Poulton
+|party = Greens WA
+|votes = 2,760
+|percentage = 10.1
+|change = +6.1
+}}
+{{Election box candidate AU party
+|candidate = Ben Giblett
+|party = WA Nationals
+|votes = 2,174
+|percentage = 7.9
+|change = +7.9
+}}
+{{Election box candidate AU party
+|candidate = Scott Wilkinson
+|party = One Nation
+|votes = 2,115
+|percentage = 7.7
+|change = +7.7
+}}
+{{Election box candidate AU party
+|candidate = Magdeleen Strauss
+|party = Christians
+|votes = 993
+|percentage = 3.6
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Ross Williamson
+|party = Shooters, Fishers and Farmers
+|votes = 617
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box formal
+|votes = 27,381
+|percentage = 95.1
+|change = −0.3
+}}
+{{Election box informal
+|votes = 1,421
+|percentage = 4.9
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 28,802
+|percentage = 86.2
+|change = +9.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Michelle Maynard]]
+|party = Labor WA
+|votes = 15,979
+|percentage = 58.4
+|change = −18.8
+}}
+{{Election box candidate AU party
+|candidate = Rod Henderson
+|party = Liberal WA
+|votes = 11,375
+|percentage = 41.6
+|change = +18.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −18.8
+}}
+{{Election box end}}
+
+===Thornlie===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Thornlie|Thornlie]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/THN/results 2025 State General Election – Thornlie District Results], WAEC. Retrieved 2 April 2025.</ref><ref>[https://www.abc.net.au/news/elections/wa/2025/guide/thor Thornlie - WA Electorate, Candidates, Results], ABC News. Retrieved 30 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Colleen Egan]]
+|party = Labor WA
+|votes = 11,574
+|percentage = 46.5
+|change = −27.4
+}}
+{{Election box candidate AU party
+|candidate = Mahesh Arumugam
+|party = Liberal WA
+|votes = 3,761
+|percentage = 15.1
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Adam Abdul Razak
+|party = Greens WA
+|votes = 2,644
+|percentage = 10.6
+|change = +5.7
+}}
+{{Election box candidate AU party
+|candidate = Kevin McDonald
+|party = Independent
+|votes = 2,548
+|percentage = 10.2
+|change = +10.2
+}}
+{{Election box candidate AU party
+|candidate = Timothy Larcombe
+|party = One Nation
+|votes = 2,072
+|percentage = 8.3
+|change = +8.3
+}}
+{{Election box candidate AU party
+|candidate = Madeleine Goiran
+|party = Christians
+|votes = 1,344
+|percentage = 5.4
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Fred Mulholland
+|party = Legalise Cannabis WA
+|votes = 959
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box formal
+|votes = 24,902
+|percentage = 94.2
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,544
+|percentage = 5.8
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 26,446
+|percentage = 82.7
+|change = +5.0
+}}
+{{Election box n2pp}}<ref>{{cite web |last1=Green |first1=Antony |title=Western Australian State Election 2025 Analysis of Results|url=https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-electionresults2025/$file/Western%20Australian%20State%20Election%202025%20Analysis%20of%20Results%20FINAL.pdf|access-date=2 April 2026}}</ref>{{efn|Estimated [[two-party-preferred]] count by [[Antony Green]].}}
+{{Election box candidate AU party
+|candidate = [[Colleen Egan]]
+|party = Labor WA
+|votes = 17,246
+|percentage = 69.3
+|change = −11.2
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Mahesh Arumugam
+|votes = 7,630
+|percentage = 30.7
+|change = +11.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Colleen Egan]]
+|party = Labor WA
+|votes = 15,916
+|percentage = 64.0
+|change = −16.6
+}}
+{{Election box candidate AU party
+|candidate = Kevin McDonald
+|party = Independent
+|votes = 8,952
+|percentage = 36.0
+|change = +36.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Vasse===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Vasse|Vasse]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/VAS/results 2025 State General Election – Vasse District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Libby Mettam]]
+|party = Liberal WA
+|votes = 14,511
+|percentage = 52.0
+|change = +7.5
+}}
+{{Election box candidate AU party
+|candidate = Evan Lewis
+|party = Labor WA
+|votes = 6,499
+|percentage = 23.3
+|change = −11.5
+}}
+{{Election box candidate AU party
+|candidate = Mia Krasenstein
+|party = Greens WA
+|votes = 3,814
+|percentage = 13.7
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Steve Kefalinos
+|party = One Nation
+|votes = 1,352
+|percentage = 4.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = Shelley Leech
+|party = Legalise Cannabis WA
+|votes = 1,097
+|percentage = 3.9
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Stephen Cox
+|party = Christians
+|votes = 621
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box formal
+|votes = 27,894
+|percentage = 95.9
+|change = −0.6
+}}
+{{Election box informal
+|votes = 1,190
+|percentage = 4.1
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 29,084
+|percentage = 87.3
+|change = +5.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Libby Mettam]]
+|party = Liberal WA
+|votes = 17,688
+|percentage = 63.4
+|change = +9.1
+}}
+{{Election box candidate AU party
+|candidate = Evan Lewis
+|party = Labor WA
+|votes = 10,196
+|percentage = 36.6
+|change = −9.1
+}}
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +9.1
+}}
+{{Election box end}}
+
+===Victoria Park===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Victoria Park|Victoria Park]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/VIC/results 2025 State General Election – Victoria Park District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Hannah Beazley]]
+|party = Labor WA
+|votes = 11,323
+|percentage = 45.7
+|change = −18.0
+}}
+{{Election box candidate AU party
+|candidate = Andra Biondi
+|party = Liberal WA
+|votes = 6,512
+|percentage = 26.3
+|change = +9.8
+}}
+{{Election box candidate AU party
+|candidate = Jack Gordon-Manley
+|party = Greens WA
+|votes = 5,113
+|percentage = 20.6
+|change = +8.1
+}}
+{{Election box candidate AU party
+|candidate = Linda Watson
+|party = Christians
+|votes = 1,116
+|percentage = 4.5
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Roberta Vlaar
+|party = Animal Justice
+|votes = 738
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 24,802
+|percentage = 96.4
+|change = −0.3
+}}
+{{Election box informal
+|votes = 924
+|percentage = 3.6
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 25,726
+|percentage = 83.7
+|change = +3.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Hannah Beazley]]
+|party = Labor WA
+|votes = 16,550
+|percentage = 66.7
+|change = −10.9
+}}
+{{Election box candidate AU party
+|candidate = Andra Biondi
+|party = Liberal WA
+|votes = 8,249
+|percentage = 33.3
+|change = +10.9
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −10.9
+}}
+{{Election box end}}
+
+===Wanneroo===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Wanneroo|Wanneroo]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/WAN/results 2025 State General Election – Wanneroo District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sabine Winton]]
+|party = Labor WA
+|votes = 13,585
+|percentage = 50.9
+|change = −21.0
+}}
+{{Election box candidate AU party
+|candidate = Joshua Kingshott
+|party = Liberal WA
+|votes = 7,557
+|percentage = 28.3
+|change = +10.0
+}}
+{{Election box candidate AU party
+|candidate = Martin Dupont
+|party = Greens WA
+|votes = 2,302
+|percentage = 8.6
+|change = +4.1
+}}
+{{Election box candidate AU party
+|candidate = Kunal Naresh Parbat
+|party = Legalise Cannabis WA
+|votes = 1,367
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box candidate AU party
+|candidate = Hendrik Holtzhausen
+|party = Christians
+|votes = 1,244
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = Trevor Ruwoldt
+|party = Shooters, Fishers and Farmers
+|votes = 629
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box formal
+|votes = 26,684
+|percentage = 95.2
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,342
+|percentage = 4.8
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 28,026
+|percentage = 84.7
+|change = +3.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Sabine Winton]]
+|party = Labor WA
+|votes = 16,661
+|percentage = 62.5
+|change = −16.0
+}}
+{{Election box candidate AU party
+|candidate = Joshua Kingshott
+|party = Liberal WA
+|votes = 10,013
+|percentage = 37.5
+|change = +16.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −16.0
+}}
+{{Election box end}}
+
+===Warren-Blackwood===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of Warren-Blackwood|Warren-Blackwood]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/WBW/results 2025 State General Election – Warren-Blackwood District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jane Kelsbie]]
+|party = Labor WA
+|votes = 7,184
+|percentage = 27.2
+|change = −5.0
+}}
+{{Election box candidate AU party
+|candidate = [[Bevan Eatts]]
+|party = WA Nationals
+|votes = 5,757
+|percentage = 21.8
+|change = −7.2
+}}
+{{Election box candidate AU party
+|candidate = Wade De Campo
+|party = Liberal WA
+|votes = 5,721
+|percentage = 21.6
+|change = +8.9
+}}
+{{Election box candidate AU party
+|candidate = Julie Marsh
+|party = Greens WA
+|votes = 4,407
+|percentage = 16.7
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Aaron Peet
+|party = Legalise Cannabis WA
+|votes = 1,276
+|percentage = 4.8
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Stephen James O'Connor
+|party = One Nation
+|votes = 1,144
+|percentage = 4.3
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Martin Hartigan
+|party = Christians
+|votes = 525
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Paul John Da Silva
+|party = Shooters, Fishers and Farmers
+|votes = 428
+|percentage = 1.6
+|change = −2.3
+}}
+{{Election box formal
+|votes = 26,442
+|percentage = 95.9
+|change = −0.4
+}}
+{{Election box informal
+|votes = 1,141
+|percentage = 4.1
+|change = +0.4
+}}
+{{Election box turnout
+|votes = 27,583
+|percentage = 88.0
+|change = +6.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Bevan Eatts]]
+|party = WA Nationals
+|votes = 13,683
+|percentage = 51.8
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = [[Jane Kelsbie]]
+|party = Labor WA
+|votes = 12,733
+|percentage = 48.2
+|change = −4.0
+}}
+{{Election box gain AU party
+|winner = WA Nationals
+|loser = Labor WA
+|swing = +4.0
+}}
+{{Election box end}}
+
+===West Swan===
+{{Election box begin
+|title = [[2025 Western Australian state election]]: [[Electoral district of West Swan|West Swan]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2025/electorate/WES/results 2025 State General Election – West Swan District Results], WAEC. Retrieved   2 April 2025.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rita Saffioti]]
+|party = Labor WA
+|votes = 16,011
+|percentage = 57.3
+|change = −21.2
+}}
+{{Election box candidate AU party
+|candidate = Lucky Saini
+|party = Liberal WA
+|votes = 4,990
+|percentage = 17.9
+|change = +6.5
+}}
+{{Election box candidate AU party
+|candidate = Ben Hermann
+|party = Greens WA
+|votes = 2,947
+|percentage = 10.6
+|change = +6.7
+}}
+{{Election box candidate AU party
+|candidate = Cristina Pomana
+|party = One Nation
+|votes = 1,651
+|percentage = 5.9
+|change = +5.9
+}}
+{{Election box candidate AU party
+|candidate = Elliott Taylor
+|party = Legalise Cannabis WA
+|votes = 1,257
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Dara Connors
+|party = Christians
+|votes = 1,077
+|percentage = 3.9
+|change = +0.8
+}}
+{{Election box formal
+|votes = 27,933
+|percentage = 94.9
+|change = −0.6
+}}
+{{Election box informal
+|votes = 1,495
+|percentage = 5.1
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 29,428
+|percentage = 85.4
+|change = +5.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Rita Saffioti]]
+|party = Labor WA
+|votes = 19,864
+|percentage = 71.2
+|change = −13.6
+}}
+{{Election box candidate AU party
+|candidate = Lucky Saini
+|party = Liberal WA
+|votes = 8,054
+|percentage = 28.8
+|change = +13.6
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −13.6
+}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Results of Western Australian elections]]
+[[Category:2025 Western Australian state election]]

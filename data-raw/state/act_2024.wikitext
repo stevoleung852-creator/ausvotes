@@ -1,0 +1,1704 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2025}}
+This is a list of [[Australian Capital Territory Legislative Assembly|Legislative Assembly]] results for the [[2024 Australian Capital Territory election]].
+
+==Results summary==
+{{Australian elections/Title row
+| title        = Australian Capital Territory election, 19 October 2024<ref name="elecact">{{cite web |title=2024 ACT Legislative Assembly Election|url=https://www.elections.act.gov.au/elections_and_voting/past_act_legislative_assembly_elections/2024-election/2024-election-results|publisher=Elections ACT |accessdate=30 April 2025}}</ref>
+| house        = [[Australian Capital Territory Legislative Assembly|Legislative Assembly]]
+| series       = Australian Capital Territory election
+| back         = 2020
+| forward      = 2028
+| enrolled     = 321,721
+| total_votes  = 279,370
+| turnout %    = 86.8%
+| turnout chg  = −2.5
+| informal     = 5,347
+| informal %   = 1.9%
+| informal chg = +0.5
+}}
+{{Australian elections/Party summary|
+  |government= yes
+  |party_id  = Labor ACT
+  |votes     = 93,571
+  |votes %   = 34.1
+  |votes chg = −3.7
+  |seats     = 10
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary| 
+  |party_id  = Liberal ACT
+  |votes     = 91,659
+  |votes %   = 33.4
+  |votes chg = −0.4
+  |seats     = 9
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id  = ACT Greens
+  |votes     = 36,369
+  |votes %   = 12.2
+  |votes chg = −1.3
+  |seats     = 4
+  |seats chg = −2
+}}
+{{Australian elections/Party summary|
+  |party_id  = Independents for Canberra
+  |votes     = 23,329
+  |votes %   = 8.5
+  |votes chg = +8.5
+  |seats     = 1
+  |seats chg = +1
+}}
+{{Australian elections/Party summary|
+  |party_id  = Fiona Carrick Independent
+  |votes     = 7,303
+  |votes %   = 2.7
+  |votes chg = +2.7
+  |seats     = 1
+  |seats chg = +1
+}}
+{{Australian elections/Party summary|
+  |party_id  = Family First 2021
+  |votes     = 6,643
+  |votes %   = 2.4
+  |votes chg = +2.4
+  |seats     = 0
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id  = Animal Justice
+  |votes     = 3,703
+  |votes %   = 1.4
+  |votes chg = −0.4
+  |seats     = 0
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id  = First Nation
+  |votes     = 3,586
+  |votes %   = 1.3
+  |votes chg = +1.3
+  |seats     = 0
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary| 
+  |party_id  = Independent
+  |votes     = 3,540
+  |votes %   = 1.3
+  |votes chg = −8.2
+  |seats     = 0
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id  = Belco
+  |votes     = 3,508
+  |votes %   = 1.3
+  |votes chg = −0.7
+  |seats     = 0
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary| 
+  |party_id  = Democratic Labour
+  |votes     = 2,283
+  |votes %   = 0.8
+  |votes chg = −0.6
+  |seats     = 0
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary| 
+  |party_id  = Strong Independents
+  |votes     = 1,131
+  |votes %   = 0.4
+  |votes chg = +0.4
+  |seats     = 0
+  |seats chg = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id  = Libertarian
+  |votes     = 399
+  |votes %   = 0.1
+  |votes chg = −0.3
+  |seats     = 0
+  |seats chg = ±0
+}}
+|-
+{{Australian elections/Total row |
+  |total_votes = 274,023
+  |total_seats = 25
+}}
+|}
+
+==Results by electorate==
+===Brindabella===
+{{Election box begin
+|title = [[2024 Australian Capital Territory election]]: [[Brindabella electorate|Brindabella]]<ref name=actec>{{cite web|title=2024 Results for Electorate|url=https://www.elections.act.gov.au/elections_and_voting/past_act_legislative_assembly_elections/2024-election/2024-election-results/electorate-results|publisher=Elections ACT|accessdate=30 April 2025}}</ref> 
+}}
+{{Election box quota
+|quota = 9,708
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Mark Parton]] '''(elected 1)'''
+|votes = 9,606
+|percentage = 16.5
+|change = +5.3
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Deborah Morris (politician)|Deborah Morris]] '''(elected 2)'''
+|votes = 5,780
+|percentage = 9.9
+|change = +9.9
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = James Daniels
+|votes = 4,062
+|percentage = 7.0
+|change = +3.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Sandi Mitra
+|votes = 2,906
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Rosa Harber
+|votes = 2,781
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Caitlin Tough]] '''(elected 3)'''
+|votes = 6,085
+|percentage = 10.4
+|change = +10.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Taimus Werner-Gibbings]] '''(elected 4)'''
+|votes = 4,867
+|percentage = 8.4
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Mick Gentleman]]
+|votes = 4,261
+|percentage = 7.3
+|change = −4.2
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Louise Crossman
+|votes = 2,790
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Brendan Forde
+|votes = 1,693
+|percentage = 2.9
+|change = −1.7
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Laura Nuttall]] '''(elected 5)'''
+|votes = 3,244
+|percentage = 5.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Sam Nugent
+|votes = 1,140
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Troy Swan
+|votes = 875
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Vanessa Picker
+|votes = 2,411
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Elise Searson
+|votes = 1,055
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Riley Fernandes
+|votes = 953
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Bruce Gartshore
+|votes = 766
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Merle Graham
+|votes = 667
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Robyn Soxsmith
+|votes = 540
+|percentage = 0.9
+|change = −0.2
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Gareth Ballard
+|votes = 418
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Wendy Brookman
+|votes = 328
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Jack McDougall
+|votes = 241
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Dylan Robb
+|votes = 177
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Emmanuel Ezekiel-Hart
+|votes = 600
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 58,246
+|percentage = 97.6
+|change = −0.6
+}}
+{{Election box informal
+|votes = 1,416
+|percentage = 2.4
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 59,662
+|percentage = 88.3
+|change = −2.4
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Liberal ACT
+|votes = 25,135
+|percentage = 43.2
+|change = +4.7
+}}
+{{Election box ticket AU party
+|party = Labor ACT
+|votes = 19,696
+|percentage = 33.8
+|change = −6.9
+}}
+{{Election box ticket AU party
+|party = ACT Greens
+|votes = 5,259
+|percentage = 9.0
+|change = −1.8
+}}
+{{Election box ticket AU party
+|party = Independents for Canberra
+|votes = 4,419
+|percentage = 7.6
+|change = +7.6
+}}
+{{Election box ticket AU party
+|party = Family First 2021
+|votes = 1,433
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|votes = 958
+|percentage = 1.6
+|change = −0.6
+}}
+{{Election box ticket AU party
+|party = First Nation
+|votes = 746
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Emmanuel Ezekiel-Hart
+|votes = 600
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +5.3
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +9.9
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +10.4
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +0.2
+}}
+{{Election box hold AU party
+|winner = ACT Greens
+|swing = +2.6
+}}
+{{Election box end}}
+
+===Ginninderra===
+{{Election box begin
+|title = [[2024 Australian Capital Territory election]]: [[Ginninderra electorate|Ginninderra]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 9,343
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Tara Cheyne]] '''(elected 1)'''
+|votes = 7,813
+|percentage = 13.9
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Yvette Berry]] '''(elected 2)'''
+|votes = 7,727
+|percentage = 13.8
+|change = −1.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Heidi Prowse
+|votes = 2,190
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Tim Bavinton
+|votes = 2,095
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Sean Sadimoen
+|votes = 1,001
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Peter Cain (politician)|Peter Cain]] '''(elected 3)'''
+|votes = 5,782
+|percentage = 10.3
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Chiaka Barry]] '''(elected 5)'''
+|votes = 3,601
+|percentage = 6.4
+|change = +6.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Joe Prevedello
+|votes = 2,894
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Darren Roberts
+|votes = 2,494
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Jo Clay]] '''(elected 4)'''
+|votes = 3,426
+|percentage = 6.1
+|change = −0.1
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Adele Sinclair
+|votes = 2,090
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Dani Hunter
+|votes = 1,238
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Tim Liersch
+|votes = 1,126
+|percentage = 2.0
+|change = −0.3
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Mark Richardson
+|votes = 2,116
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Leanne Foresti
+|votes = 1,443
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Suzanne Nucifora
+|votes = 670
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Belco Party
+|candidate = [[Bill Stefaniak]]
+|votes = 1,527
+|percentage = 2.7
+|change = −1.3
+}}
+{{Election box candidate AU party
+|party = Belco Party
+|candidate = Alan Tutt
+|votes = 696
+|percentage = 1.2
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Belco Party
+|candidate = Angela Lount
+|votes = 397
+|percentage = 0.7
+|change = −0.2
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = [[Elizabeth Kikkert]]
+|votes = 1,926
+|percentage = 3.4
+|change = −5.9
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Andrew Wallace
+|votes = 445
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Sunil Baby
+|votes = 223
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Lara Drew
+|votes = 514
+|percentage = 0.9
+|change = −0.1
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Carolyne Drew
+|votes = 443
+|percentage = 0.8
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Helen Crowe
+|votes = 223
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Maxwell Spencer
+|votes = 152
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = John Vandenburgh
+|votes = 149
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Douglas Cooper
+|votes = 146
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Rick Howard
+|votes = 129
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Janine Haskins
+|votes = 643
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Libertarian
+|candidate = Guy Jakeman
+|votes = 221
+|percentage = 0.4
+|change = −0.1
+}}
+{{Election box candidate AU party
+|party = Libertarian
+|candidate = Arved von Brasch
+|votes = 178
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mignonne Cullen
+|votes = 324
+|percentage = 0.6
+|change = −0.7
+}}
+{{Election box formal
+|votes = 56,052
+|percentage = 98.0
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,156
+|percentage = 2.0
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 57,208
+|percentage = 86.9
+|change = −2.2
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Labor ACT
+|votes = 20,826
+|percentage = 37.2
+|change = −2.8
+}}
+{{Election box ticket AU party
+|party = Liberal ACT
+|votes = 14,771
+|percentage = 26.4
+|change = −0.4
+}}
+{{Election box ticket AU party
+|party = ACT Greens
+|votes = 7,880
+|percentage = 14.1
+|change = +1.6
+}}
+{{Election box ticket AU party
+|party = Independents for Canberra
+|votes = 4,229
+|percentage = 7.5
+|change = +7.5
+}}
+{{Election box ticket AU party
+|party = Belco Party
+|votes = 2,620
+|percentage = 4.7
+|change = −4.7
+}}
+{{Election box ticket AU party
+|party = Family First 2021
+|votes = 2,594
+|percentage = 4.6
+|change = +4.6
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|votes = 957
+|percentage = 1.7
+|change = −0.0
+}}
+{{Election box ticket AU party
+|party = Democratic Labour
+|votes = 809
+|percentage = 1.4
+|change = −1.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Janine Haskins
+|votes = 643
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box ticket AU party
+|party = Libertarian
+|votes = 399
+|percentage = 0.7
+|change = −0.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mignonne Cullen
+|votes = 324
+|percentage = 0.6
+|change = −0.7
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +2.6
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = −1.8
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +4.8
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +6.4
+}}
+{{Election box hold AU party
+|winner = ACT Greens
+|swing = −0.1
+}}
+{{Election box end}}
+
+===Kurrajong===
+{{Election box begin
+|title = [[2024 Australian Capital Territory election]]: [[Kurrajong electorate|Kurrajong]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 8,154
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Andrew Barr]] '''(elected 1)'''
+|votes = 10,337
+|percentage = 21.1
+|change = −0.9
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Rachel Stephen-Smith]] '''(elected 3)'''
+|votes = 3,500
+|percentage = 7.2
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Marina Talevski
+|votes = 1,425
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Aggi Court
+|votes = 1,263
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Martin Greenwood
+|votes = 1,153
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Elizabeth Lee (politician)|Elizabeth Lee]] '''(elected 2)'''
+|votes = 6,861
+|percentage = 14.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Patrick Pentony
+|votes = 2,219
+|percentage = 4.5
+|change = −0.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Sarah Luscombe
+|votes = 1,143
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Ramon Bouckaert
+|votes = 899
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Efthimios Calatzis
+|votes = 764
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Shane Rattenbury]] '''(elected 4)'''
+|votes = 4,087
+|percentage = 8.4
+|change = −4.2
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Rebecca Vassarotti]]
+|votes = 2,296
+|percentage = 4.7
+|change = −1.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Isabel Mudford
+|votes = 1,126
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Jillian Reid
+|votes = 668
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = James Cruz
+|votes = 456
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = [[Thomas Emerson (politician)|Thomas Emerson]] '''(elected 5)'''
+|votes = 4,817
+|percentage = 9.8
+|change = +9.8
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Sara Poguet
+|votes = 618
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Ben Johnston
+|votes = 527
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Sue Read
+|votes = 476
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Tenzin Mayne
+|votes = 183
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Paul Girrawah House
+|votes = 962
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Jessika Spencer
+|votes = 99
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Thaddeus Connors
+|votes = 89
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Rhiannon Connors
+|votes = 88
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Harrison Pike
+|votes = 85
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Strong Independents
+|candidate = Peter Strong
+|votes = 607
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Strong Independents
+|candidate = Ann Bray
+|votes = 524
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Teresa McTaggart
+|votes = 342
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Walter Kudrycz
+|votes = 302
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Jenny Hentzschel
+|votes = 309
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Andrew Charles Adair
+|votes = 299
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Marilena Damiano
+|votes = 238
+|percentage = 0.5
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Belinda Haley
+|votes = 87
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Boston White
+|votes = 73
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box formal
+|votes = 48,922
+|percentage = 98.5
+|change = −0.4
+}}
+{{Election box informal
+|votes = 750
+|percentage = 1.5
+|change = +0.4
+}}
+{{Election box turnout
+|votes = 49,672
+|percentage = 82.9
+|change = −3.2
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Labor ACT
+|votes = 17,678
+|percentage = 36.1
+|change = −1.8
+}}
+{{Election box ticket AU party
+|party = Liberal ACT
+|votes = 11,886
+|percentage = 24.3
+|change = −3.3
+}}
+{{Election box ticket AU party
+|party = ACT Greens
+|votes = 8,633
+|percentage = 17.6
+|change = −5.4
+}}
+{{Election box ticket AU party
+|party = Independents for Canberra
+|votes = 6,621
+|percentage = 13.5
+|change = +13.5
+}}
+{{Election box ticket AU party
+|party = First Nation
+|votes = 1,323
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box ticket AU party
+|party = Strong Independents
+|votes = 1,131
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|votes = 644
+|percentage = 1.3
+|change = −0.2
+}}
+{{Election box ticket AU party
+|party = Family First 2021
+|votes = 608
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Marilena Damiano
+|votes = 238
+|percentage = 0.5
+|change = +0.1
+}}
+{{Election box ticket AU party
+|party = Democratic Labour
+|votes = 160
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = −0.9
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +1.7
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +4.0
+}}
+{{Election box hold AU party
+|winner = ACT Greens
+|swing = −4.2
+}}
+{{Election box gain AU party
+|winner = Independents for Canberra
+|loser = ACT Greens
+|swing = +9.8
+}}
+{{Election box end}}
+
+===Murrumbidgee===
+{{Election box begin
+|title = [[2024 Australian Capital Territory election]]: [[Murrumbidgee electorate|Murrumbidgee]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 9,309
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Jeremy Hanson]] '''(elected 1)'''
+|votes = 7,380
+|percentage = 13.2
+|change = −2.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Ed Cocks]] '''(elected 4)'''
+|votes = 4,027
+|percentage = 7.2
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Amardeep Singh
+|votes = 4,019
+|percentage = 7.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Karen Walsh
+|votes = 2,486
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Elyse Heslehurst
+|votes = 1,666
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Chris Steel]] '''(elected 2)'''
+|votes = 6,345
+|percentage = 11.4
+|change = −2.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Marisa Paterson]] '''(elected 5)'''
+|votes = 5,176
+|percentage = 9.3
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Nelson Tang
+|votes = 3,542
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Anna Whitty
+|votes = 1,990
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Noor El-Asadi
+|votes = 1,476
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Fiona Carrick Independent
+|candidate = [[Fiona Carrick]] '''(elected 3)'''
+|votes = 6,691
+|percentage = 12.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|party = Fiona Carrick Independent
+|candidate = Marea Fatseas
+|votes = 341
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Fiona Carrick Independent
+|candidate = Bruce Paine
+|votes = 271
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Emma Davidson]]
+|votes = 2,967
+|percentage = 5.3
+|change = −1.5
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Sam Carter (athlete)|Sam Carter]]
+|votes = 840
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Harini Rangarajan
+|votes = 791
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Michael Brewer
+|votes = 605
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Paula McGrady
+|votes = 792
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Anne-Louise Dawes
+|votes = 624
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Nathan Naicker
+|votes = 593
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Robert Knight
+|votes = 375
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Kathleen Bolt
+|votes = 356
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Andrew Copp
+|votes = 503
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Andy Verri
+|votes = 389
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Rima Diab
+|votes = 862
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Gwenda Griffiths
+|votes = 389
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Ashleigh Griffiths-Smith
+|votes = 353
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 55,849
+|percentage = 98.4
+|change = −0.4
+}}
+{{Election box informal
+|votes = 930
+|percentage = 1.6
+|change = +0.4
+}}
+{{Election box turnout
+|votes = 56,779
+|percentage = 88.1
+|change = −2.7
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Liberal ACT
+|votes = 19,578
+|percentage = 35.1
+|change = −0.5
+}}
+{{Election box ticket AU party
+|party = Labor ACT
+|votes = 18,529
+|percentage = 33.2
+|change = −2.9
+}}
+{{Election box ticket AU party
+|party = Fiona Carrick Independent
+|votes = 7,303
+|percentage = 13.1
+|change = +13.1
+}}
+{{Election box ticket AU party
+|party = ACT Greens
+|votes = 5,203
+|percentage = 9.3
+|change = −2.4
+}}
+{{Election box ticket AU party
+|party = Independents for Canberra
+|votes = 2,740
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box ticket AU party
+|party = Family First 2021
+|votes = 892
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Rima Diab
+|votes = 862
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|votes = 742
+|percentage = 1.3
+|change = −0.7
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = −2.1
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +2.3
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = −2.4
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +1.5
+}}
+{{Election box gain AU party
+|winner = Fiona Carrick Independent
+|loser = ACT Greens
+|swing = +5.0
+}}
+{{Election box end}}
+
+===Yerrabi===
+{{Election box begin
+|title = [[2024 Australian Capital Territory election]]: [[Yerrabi electorate|Yerrabi]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 9,160
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Leanne Castley]] '''(elected 3)'''
+|votes = 6,745
+|percentage = 12.3
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[James Milligan (politician)|James Milligan]] '''(elected 4)'''
+|votes = 5,681
+|percentage = 10.3
+|change = +3.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = John Mikita
+|votes = 4,032
+|percentage = 7.3
+|change = +7.3
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Krishna Nadimpalli
+|votes = 2,721
+|percentage = 5.0
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Ralitsa Dimitrova
+|votes = 1,110
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Michael Pettersson]] '''(elected 1)'''
+|votes = 6,495
+|percentage = 11.8
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Suzanne Orr]] '''(elected 2)'''
+|votes = 4,906
+|percentage = 8.9
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Mallika Raj
+|votes = 2,689
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Pradeep Sornaraj
+|votes = 1,679
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Ravinder Sahni
+|votes = 1,073
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Andrew Braddock (politician)|Andrew Braddock]] '''(elected 5)'''
+|votes = 3,308
+|percentage = 6.0
+|change = −0.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Soelily Consen-Lynch
+|votes = 1,853
+|percentage = 3.4
+|change = +3.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Alex Gias
+|votes = 1,232
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = David Pollard
+|votes = 2,769
+|percentage = 5.0
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Sneha KC
+|votes = 1,642
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Trent Pollard
+|votes = 460
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independents for Canberra
+|candidate = Vikram Kulkarni
+|votes = 449
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Cooper Pike
+|votes = 969
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Lisa Barnes
+|votes = 191
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Michael Duncan
+|votes = 142
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Tyson Powell
+|votes = 127
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = First Nation
+|candidate = Kye Moggridge
+|votes = 88
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Michael Hanna
+|votes = 821
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Democratic Labour
+|candidate = Colin Jory
+|votes = 493
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Greg Amos
+|votes = 706
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Family First 2021
+|candidate = Henry Kivimaki
+|votes = 410
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Belco Party
+|candidate = Jason Taylor
+|votes = 584
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Belco Party
+|candidate = Gregory Burke
+|votes = 304
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Fuxin Li
+|votes = 502
+|percentage = 0.9
+|change = −0.3
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Joanne McKinley
+|votes = 402
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mohammad Munir Hussain
+|votes = 371
+|percentage = 0.7
+|change = +0.5
+}}
+{{Election box formal
+|votes = 54,954
+|percentage = 98.0
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,095
+|percentage = 2.0
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 56,049
+|percentage = 87.6
+|change = −2.0
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Liberal ACT
+|votes = 20,289
+|percentage = 36.9
+|change = −3.7
+}}
+{{Election box ticket AU party
+|party = Labor ACT
+|votes = 16,842
+|percentage = 30.6
+|change = −3.5
+}}
+{{Election box ticket AU party
+|party = ACT Greens
+|votes = 6,393
+|percentage = 11.6
+|change = +1.5
+}}
+{{Election box ticket AU party
+|party = Independents for Canberra
+|votes = 5,320
+|percentage = 9.7
+|change = +9.7
+}}
+{{Election box ticket AU party
+|party = First Nation
+|votes = 1,517
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box ticket AU party
+|party = Democratic Labour
+|votes = 1,314
+|percentage = 2.4
+|change = −2.3
+}}
+{{Election box ticket AU party
+|party = Family First 2021
+|votes = 1,116
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box ticket AU party
+|party = Belco Party
+|votes = 888
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Fuxin Li
+|votes = 502
+|percentage = 0.9
+|change = −0.3
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|votes = 402
+|percentage = 0.7
+|change = −0.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mohammad Munir Hussain
+|votes = 371
+|percentage = 0.7
+|change = +0.5
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +3.7
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +3.1
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +2.3
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +0.8
+}}
+{{Election box hold AU party
+|winner = ACT Greens
+|swing = −0.4
+}}
+{{Election box end}}
+
+==See also==
+* [[List of Australian Capital Territory elections]]
+
+==References==
+{{reflist}}
+
+[[Category:Results of Australian Capital Territory elections|2024]]

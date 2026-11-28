@@ -1,0 +1,5535 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2022}}
+This is a list of [[Electoral districts of Western Australia|electoral district]] results of the [[2017 Western Australian state election|2017 Western Australian election]].
+
+Percentages, margins and swings are calculated on notional estimates based on analysis of the redistributed electoral boundaries by the ABC's [[Antony Green]].<ref>Green,
+ Antony: [https://www.abc.net.au/dat/news/elections/wa/2017/guide/WA2015_Redistribution.pdf 2015 Redistribution Western Australia – Analysis of New Electoral Boundaries], Parliamentary Library Western Australia, 2015.</ref>
+
+==Statewide results==
+[[File:2017 Western Australian Legislative Assembly.svg|thumb|[[Government of Western Australia|Government]] (41){{legend|#F10012|Labor (41)}}[[Opposition (parliamentary)|Opposition (13)]]
+{{legend|#080CAB|Liberal (13)}}
+[[Crossbencher|Crossbench (5)]]
+{{legend|#008001|National (5)}}
+]]
+{| class="wikitable" style="text-align:right;  margin-bottom:0"
+|+Legislative Assembly ([[Instant-runoff voting|IRV]]) – turnout 86.90% ([[Compulsory voting|CV]])<ref>{{cite web|url=https://elections.wa.gov.au/elections/state/sgelection#/sg2017|title=2017 State General Election Results|publisher=[[Western Australian Electoral Commission]]|date=11 March 2017|access-date=12 March 2017|url-status=dead|archive-url=https://web.archive.org/web/20170312200650/https://elections.wa.gov.au/elections/state/sgelection#/sg2017|archive-date=12 March 2017|df=dmy-all}}</ref><ref name="analysis">{{cite web|last1=Green|first1=Antony|title=2017 Western Australian State Election – Analysis of Results |url=http://parliament.wa.gov.au/intranet/libpages.nsf/WebFiles/Publications+Antony+Green+2017+election+analysis/$FILE/Publications+Antony+Green+2017+election+analysis.pdf |publisher=Parliamentary Library Western Australia |access-date=23 June 2017 |url-status=live |archive-url=https://web.archive.org/web/20171001044641/http://parliament.wa.gov.au/intranet/libpages.nsf/WebFiles/Publications+Antony+Green+2017+election+analysis/$FILE/Publications+Antony+Green+2017+election+analysis.pdf |archive-date=1 October 2017 |df=dmy-all}}</ref>
+|-
+! style="width:10px" colspan=3 | Party
+! style="width:70px;"|Votes
+! style="width:40px;"|%
+! style="width:50px;"|Swing
+! style="width:40px;"|Seats
+! +/–
+|-
+| {{Australian party style|Labor|width:1px}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Australian Labor Party (Western Australian Branch)|Labor]]
+| 557,794
+| 42.20
+| +9.07
+| 41
+| {{Increase}} 20
+|-
+| {{Australian party style|Liberal|width:1px}} | &nbsp;
+|style="text-align:left;" colspan="2"| [[Liberal Party of Australia (Western Australian Division)|Liberal]]
+| 412,710
+| 31.23
+| −15.88
+| 13
+| {{Decrease}} 18
+|-
+| {{Australian party style|Greens}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Greens Western Australia|Greens]]
+| 117,723
+| 8.91
+| +0.51
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|National}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[National Party of Australia (WA)|National]]
+| 71,313
+| 5.40
+| -0.66
+| 5
+|{{Decrease}} 2
+|- 
+| {{Australian party style|One Nation}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Pauline Hanson's One Nation|One Nation]]
+| 65,192
+| 4.93
+| +4.93
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Australian Christians}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Australian Christians (political party)|Christians]]
+| 27,724
+| 2.10
+| +0.29
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Shooters, Fishers and Farmers}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Shooters, Fishers and Farmers Party|Shooters, Fishers, Farmers]]
+| 17,317
+| 1.31
+| +1.31
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Micro Business}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Micro Business Party|Micro Business]]
+| 13,211
+| 1.00
+| +1.00
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Julie Matheson for WA}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Julie Matheson|Matheson for WA]]
+| 6,145
+| 0.47
+| +0.47
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Animal Justice}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Animal Justice Party|Animal Justice]]
+| 2,836
+| 0.21
+| +0.21
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Flux the System}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Flux the System|Flux the System!]]
+| 2,188
+| 0.17
+| +0.17
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Family First}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Family First Party|Family First]]
+| 1,443
+| 0.11
+| -0.49
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Socialist Alliance}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Socialist Alliance (Australia)|Socialist Alliance]]
+| 694
+| 0.05
+| +0.05
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Liberal Democrats}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Liberal Democratic Party (Australia)|Liberal Democrats]]
+| 561
+| 0.04
+| +0.04
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Independent}} | &nbsp;
+| colspan="2" style="text-align:left;" | [[Independent politician|Independents]]
+| 24,327
+| 1.84
+| -1.07
+| 0
+|{{Steady}}
+|- 
+| {{Australian party style|Other}} | &nbsp;
+| colspan="2" style="text-align:left;" | Other
+| 462
+| 0.04
+| +0.04
+| 0
+|{{Steady}}
+|- 
+! colspan="3" rowspan="1" | &nbsp;Formal votes
+| 1,321,640
+| 95.46
+| +1.46
+| 
+|
+|-
+! colspan="3" rowspan="1" | &nbsp;Informal votes
+| 62,860
+| 4.54
+| −1.46
+| 
+|
+|-
+! colspan="3" rowspan="1" | &nbsp;'''Total '''
+| 1,384,500
+| 
+| 
+| 59
+|
+|-
+! colspan="3" rowspan="1" | &nbsp;Registered voters / turnout
+| 1,593,222
+| 86.90
+| −2.31
+| 
+|
+|-
+! colspan="8" | [[Two-party-preferred vote]]
+|-
+| {{Australian party style|Labor}} |  
+| style="text-align:left;" colspan="2"| [[Australian Labor Party (Western Australian Branch)|Labor]]
+| 733,738
+| 55.5
+| {{increase}}&nbsp;12.8
+| 
+| 
+|-
+| {{Australian party style|Liberal}} |  
+| style="text-align:left;" colspan="2"| [[Liberal Party of Australia (Western Australian Division)|Liberal]]
+| 587,353
+| 44.5
+| {{decrease}} 12.8
+| 
+| 
+|}
+
+== Results by electoral district ==
+===Albany===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Albany|Albany]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/ALB/results Albany District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Watson (politician)|Peter Watson]]
+|party = Labor WA
+|votes = 10,349
+|percentage = 43.9
+|change = +5.5
+}}
+{{Election box candidate AU party|
+|candidate = Robert Sutton
+|party = WA Nationals
+|votes = 4,750
+|percentage = 20.1
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Greg Stocks
+|party = Liberal WA
+|votes = 4,149
+|percentage = 17.6
+|change = −10.9
+}}
+{{Election box candidate AU party|
+|candidate = Anthony Griffiths
+|party = One Nation
+|votes = 1,624
+|percentage = 6.9
+|change = +6.9
+}}
+{{Election box candidate AU party|
+|candidate = David Rastrick
+|party = Greens WA
+|votes = 1,547
+|percentage = 6.6
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Ian 't Hart
+|party = Christians
+|votes = 1,167
+|percentage = 4.9
+|change = +1.1
+}}
+{{Election box formal
+|votes = 23,586
+|percentage = 96.6
+|change = +0.4
+}}
+{{Election box informal
+|votes = 838
+|percentage = 3.4
+|change = −0.4
+}}
+{{Election box turnout
+|votes = 24,424
+|percentage = 90.0
+|change = −0.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Watson (politician)|Peter Watson]]
+|party = Labor WA
+|votes = 12,988
+|percentage = 55.1
+|change = +4.1
+}}
+{{Election box candidate AU party|
+|candidate = Robert Sutton
+|party = WA Nationals
+|votes = 10,585
+|percentage = 44.9
+|change = +44.9
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +4.1
+}}
+{{Election box end}}
+
+===Armadale===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Armadale|Armadale]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/ARM/results Armadale District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Buti]]
+|party = Labor WA
+|votes = 15,091
+|percentage = 66.7
+|change = +13.0
+}}
+{{Election box candidate AU party|
+|candidate = Wendy Jeffery
+|party = Liberal WA
+|votes = 3,814
+|percentage = 16.9
+|change = −15.9
+}}
+{{Election box candidate AU party|
+|candidate = Anthony Pyle
+|party = Greens WA
+|votes = 1,456
+|percentage = 6.4
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Nitasha Naidu
+|party = Christians
+|votes = 1,448
+|percentage = 6.4
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Cameron Huynh
+|party = Independent
+|votes = 556
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Edward Flaherty
+|party = Micro Business
+|votes = 269
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 22,634
+|percentage = 94.5
+|change = +1.7
+}}
+{{Election box informal
+|votes = 1,325
+|percentage = 5.5
+|change = −1.7
+}}
+{{Election box turnout
+|votes = 23,959
+|percentage = 84.6
+|change = +0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tony Buti]]
+|party = Labor WA
+|votes = 17,008
+|percentage = 75.2
+|change = +15.5
+}}
+{{Election box candidate AU party|
+|candidate = Wendy Jeffery
+|party = Liberal WA
+|votes = 5,619
+|percentage = 24.8
+|change = −15.5
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +15.5
+}}
+{{Election box end}}
+
+===Balcatta===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Balcatta|Balcatta]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BAC/results Balcatta District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[David Michael (politician)|David Michael]]
+|party = Labor WA
+|votes = 10,265
+|percentage = 44.2
+|change = +8.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Chris Hatton]]
+|party = Liberal WA
+|votes = 8,885
+|percentage = 38.3
+|change = −13.3
+}}
+{{Election box candidate AU party|
+|candidate = Nicole Harvey
+|party = Greens WA
+|votes = 2,508
+|percentage = 10.8
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Keith McEncroe
+|party = Christians
+|votes = 749
+|percentage = 3.2
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Mile Nasteski
+|party = Micro Business
+|votes = 544
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Richard Tait
+|party = Liberal Democrats
+|votes = 252
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 23,203
+|percentage = 94.2
+|change = +1.7
+}}
+{{Election box informal
+|votes = 1,426
+|percentage = 5.8
+|change = −1.7
+}}
+{{Election box turnout
+|votes = 24,629
+|percentage = 88.1
+|change = +0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Michael (politician)|David Michael]]
+|party = Labor WA
+|votes = 12,950
+|percentage = 55.8
+|change = +12.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Chris Hatton]]
+|party = Liberal WA
+|votes = 10,247
+|percentage = 44.2
+|change = −12.9
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +12.9
+}}
+{{Election box end}}
+
+===Baldivis===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Baldivis|Baldivis]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BAD/results Baldivis District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Reece Whitby]]
+|party = Labor WA
+|votes = 11,339
+|percentage = 45.3
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = Matt Whitfield
+|party = Independent
+|votes = 5,346
+|percentage = 21.4
+|change = +21.4
+}}
+{{Election box candidate AU party|
+|candidate = Malcolm George
+|party = Liberal WA
+|votes = 3,571
+|percentage = 14.3
+|change = −18.8
+}}
+{{Election box candidate AU party|
+|candidate = John Zurakowski
+|party = One Nation
+|votes = 1,854
+|percentage = 7.4
+|change = +7.4
+}}
+{{Election box candidate AU party|
+|candidate = Christine Fegebank
+|party = Greens WA
+|votes = 1,412
+|percentage = 5.6
+|change = −0.8
+}}
+{{Election box candidate AU party|
+|candidate = Yvette Holmes
+|party = Christians
+|votes = 614
+|percentage = 2.5
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Craig Hamersley
+|party = Independent
+|votes = 390
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Prabhpreet Makkar
+|party = Micro Business
+|votes = 249
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Kath Summers
+|party = Independent
+|votes = 237
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 25,012
+|percentage = 95.5
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,188
+|percentage = 4.5
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 26,200
+|percentage = 85.1
+|change = +12.7
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Reece Whitby]]
+|party = Labor WA
+|votes = 16,987 			
+|percentage = 67.9 
+|change = +11.5			
+}}
+{{Election box candidate AU party|
+|candidate = Malcolm George
+|party = Liberal WA
+|votes = 8,023 
+|percentage = 32.1 
+|change = −11.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Reece Whitby]]
+|party = Labor WA
+|votes = 14,306
+|percentage = 57.2
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Matt Whitfield
+|party = Independent
+|votes = 10,695
+|percentage = 42.8
+|change = +42.8
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +0.8
+}}
+{{Election box end}}
+
+===Bassendean===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Bassendean|Bassendean]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BAS/results Bassendean District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|party = Labor WA
+|votes = 13,203
+|percentage = 59.1
+|change = +12.4
+}}
+{{Election box candidate AU party|
+|candidate = Jim Seth
+|party = Liberal WA
+|votes = 5,192
+|percentage = 23.2
+|change = −16.3
+}}
+{{Election box candidate AU party|
+|candidate = Sarah Quinton
+|party = Greens WA
+|votes = 2,532
+|percentage = 11.3
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Paul Mewhor
+|party = Christians
+|votes = 735
+|percentage = 3.3
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Graeme Martin
+|party = Micro Business
+|votes = 680
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 22,342
+|percentage = 93.9
+|change = +2.1
+}}
+{{Election box informal
+|votes = 1,455
+|percentage = 6.1
+|change = −2.1
+}}
+{{Election box turnout
+|votes = 23,797
+|percentage = 87.2
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|party = Labor WA
+|votes = 15,967
+|percentage = 71.5
+|change = +16.4
+}}
+{{Election box candidate AU party|
+|candidate = Jim Seth
+|party = Liberal WA
+|votes = 6,365
+|percentage = 28.5
+|change = −16.4
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +16.4
+}}
+{{Election box end}}
+
+===Bateman===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Bateman|Bateman]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BAT/results Bateman District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Dean Nalder]]
+|party = Liberal WA
+|votes = 11,515
+|percentage = 51.0
+|change = −15.3
+}}
+{{Election box candidate AU party|
+|candidate = Tomas Fitzgerald
+|party = Labor WA
+|votes = 6,469
+|percentage = 28.7
+|change = +9.9
+}}
+{{Election box candidate AU party|
+|candidate = Adie Wilmot
+|party = Greens WA
+|votes = 2,315
+|percentage = 10.3
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Michelle Meyers
+|party = One Nation
+|votes = 1,032
+|percentage = 4.6
+|change = +4.6
+}}
+{{Election box candidate AU party|
+|candidate = Don Huggins
+|party = Christians
+|votes = 698
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party|
+|candidate = Jonathan Masih
+|party = Micro Business
+|votes = 334
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Adrian Arnold
+|party = Julie Matheson for WA
+|votes = 206
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 22,569
+|percentage = 96.6
+|change = +2.1
+}}
+{{Election box informal
+|votes = 792
+|percentage = 3.4
+|change = −2.1
+}}
+{{Election box turnout
+|votes = 23,361
+|percentage = 89.8
+|change = −1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dean Nalder]]
+|party = Liberal WA
+|votes = 13,418
+|percentage = 59.5
+|change = −13.7
+}}
+{{Election box candidate AU party|
+|candidate = Tomas Fitzgerald
+|party = Labor WA
+|votes = 9,148
+|percentage = 40.5
+|change = +13.7
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −13.7
+}}
+{{Election box end}}
+
+===Belmont===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Belmont|Belmont]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BEL/results Belmont District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Cassie Rowe]]
+|party = Labor WA
+|votes = 10,547
+|percentage = 49.2
+|change = +6.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Glenys Godfrey]]
+|party = Liberal WA
+|votes = 6,500
+|percentage = 30.3
+|change = −17.0
+}}
+{{Election box candidate AU party|
+|candidate = Bhuwan Khadka
+|party = Greens WA
+|votes = 1,621
+|percentage = 7.6
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Julie Mitchell
+|party = One Nation
+|votes = 1,397
+|percentage = 6.5
+|change = +6.5
+}}
+{{Election box candidate AU party|
+|candidate = Sue Fraser
+|party = Christians
+|votes = 394
+|percentage = 1.8
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Ian Blevin
+|party = Shooters, Fishers and Farmers
+|votes = 356
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = Brigit Anderson
+|party = Animal Justice
+|votes = 355
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = Miral Soboh
+|party = Micro Business
+|votes = 280
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 21,450
+|percentage = 94.8
+|change = +1.5
+}}
+{{Election box informal
+|votes = 1,169
+|percentage = 5.2
+|change = −1.5
+}}
+{{Election box turnout
+|votes = 22,619
+|percentage = 84.5
+|change = −0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Cassie Rowe]]
+|party = Labor WA
+|votes = 13,162
+|percentage = 61.4
+|change = +12.4
+}}
+{{Election box candidate AU party|
+|candidate = [[Glenys Godfrey]]
+|party = Liberal WA
+|votes = 8,273
+|percentage = 38.6
+|change = −12.4
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +12.4
+}}
+{{Election box end}}
+
+===Bicton===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Bicton|Bicton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BCT/results Bicton District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Matt Taylor (politician)|Matt Taylor]]
+|party = Liberal WA
+|votes = 9,734
+|percentage = 43.0
+|change = −9.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Lisa O'Malley]]
+|party = Labor WA
+|votes = 8,955
+|percentage = 39.6
+|change = +11.8
+}}
+{{Election box candidate AU party|
+|candidate = Louise Dickmann
+|party = Greens WA
+|votes = 2,406
+|percentage = 10.6
+|change = −1.1
+}}
+{{Election box candidate AU party|
+|candidate = Steve Kepert
+|party = Independent
+|votes = 734
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party|
+|candidate = Colleen Saporita
+|party = Animal Justice
+|votes = 325
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Wardell-Johnson
+|party = Christians
+|votes = 237
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Richard Korfanty
+|party = Micro Business
+|votes = 226
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 22,617
+|percentage = 97.0
+|change = +2.1
+}}
+{{Election box informal
+|votes = 695
+|percentage = 3.0
+|change = −2.1
+}}
+{{Election box turnout
+|votes = 23,312
+|percentage = 89.6
+|change = +3.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lisa O'Malley]]
+|party = Labor WA
+|votes = 11,968
+|percentage = 52.9
+|change = +13.0
+}}
+{{Election box candidate AU party|
+|candidate = [[Matt Taylor (politician)|Matt Taylor]]
+|party = Liberal WA
+|votes = 10,641
+|percentage = 47.1
+|change = −13.0
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +13.0
+}}
+{{Election box end}}
+
+===Bunbury===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Bunbury|Bunbury]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BUN/results Bunbury District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Don Punch]]
+|party = Labor WA
+|votes = 10,099
+|percentage = 43.9
+|change = +14.4
+}}
+{{Election box candidate AU party|
+|candidate = Ian Morison
+|party = Liberal WA
+|votes = 5,118
+|percentage = 22.2
+|change = −30.0
+}}
+{{Election box candidate AU party|
+|candidate = [[James Hayward (politician)|James Hayward]]
+|party = WA Nationals
+|votes = 3,162
+|percentage = 13.7
+|change = +6.4
+}}
+{{Election box candidate AU party|
+|candidate = Samuel Brown
+|party = One Nation
+|votes = 2,050
+|percentage = 8.9
+|change = +8.9
+}}
+{{Election box candidate AU party|
+|candidate = Michael Baldock
+|party = Greens WA
+|votes = 1,559
+|percentage = 6.8
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = [[Bernie Masters]]
+|party = Shooters, Fishers and Farmers
+|votes = 804
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party|
+|candidate = Anthony Shannon
+|party = Flux the System
+|votes = 172
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Aldo Del Popolo
+|party = Micro Business
+|votes = 65
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 23,029
+|percentage = 95.2
+|change = +1.3
+}}
+{{Election box informal
+|votes = 1,150
+|percentage = 4.8
+|change = −1.3
+}}
+{{Election box turnout
+|votes = 24,179
+|percentage = 86.5
+|change = +0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Don Punch]]
+|party = Labor WA
+|votes = 14,003
+|percentage = 60.8
+|change = +23.0
+}}
+{{Election box candidate AU party|
+|candidate = Ian Morison
+|party = Liberal WA
+|votes = 9,010
+|percentage = 39.2
+|change = −23.0
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +23.0
+}}
+{{Election box end}}
+
+===Burns Beach===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Burns Beach|Burns Beach]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BRN/results Burns Beach District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Folkard]]
+|party = Labor WA
+|votes = 10,069
+|percentage = 42.6
+|change = +10.0
+}}
+{{Election box candidate AU party|
+|candidate = [[Albert Jacob]]
+|party = Liberal WA
+|votes = 9,768
+|percentage = 41.4
+|change = −15.7
+}}
+{{Election box candidate AU party|
+|candidate = Mark Cooper
+|party = Greens WA
+|votes = 2,060
+|percentage = 8.7
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = Joy Drennan
+|party = Family First
+|votes = 504
+|percentage = 2.1
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = Rudolph Crous
+|party = Christians
+|votes = 476
+|percentage = 2.0
+|change = −0.0
+}}
+{{Election box candidate AU party|
+|candidate = Carl Maddox
+|party = Julie Matheson for WA
+|votes = 471
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = Sandy Culum-Buzak
+|party = Micro Business
+|votes = 266
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 23,614
+|percentage = 94.7
+|change = +1.4
+}}
+{{Election box informal
+|votes = 1,325
+|percentage = 5.3
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 24,939
+|percentage = 86.7
+|change = +4.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Folkard]]
+|party = Labor WA
+|votes = 12,400
+|percentage = 52.5
+|change = +13.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Albert Jacob]]
+|party = Liberal WA
+|votes = 11,207
+|percentage = 47.5
+|change = −13.9
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +13.9
+}}
+{{Election box end}}
+
+===Butler===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Butler|Butler]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/BTL/results Butler District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[John Quigley (politician)|John Quigley]]
+|party = Labor WA
+|votes = 13,392
+|percentage = 55.9
+|change = +10.7
+}}
+{{Election box candidate AU party|
+|candidate = Linda Aitken
+|party = Liberal WA
+|votes = 5,006
+|percentage = 20.9
+|change = −23.6
+}}
+{{Election box candidate AU party|
+|candidate = Susan Hoddinott
+|party = One Nation
+|votes = 2,131
+|percentage = 8.9
+|change = +8.9
+}}
+{{Election box candidate AU party|
+|candidate = Tom Webster
+|party = Greens WA
+|votes = 1,659
+|percentage = 6.9
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Jan van Niekerk
+|party = Shooters, Fishers and Farmers
+|votes = 884
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Ryno Joubert
+|party = Christians
+|votes = 439
+|percentage = 1.8
+|change = −0.0
+}}
+{{Election box candidate AU party|
+|candidate = Ola Sommer
+|party = Micro Business
+|votes = 231
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Ron Smith
+|party = Julie Matheson for WA
+|votes = 224
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 23,966
+|percentage = 95.1
+|change = +2.0
+}}
+{{Election box informal
+|votes = 1,226
+|percentage = 4.9
+|change = −2.0
+}}
+{{Election box turnout
+|votes = 25,192
+|percentage = 82.9
+|change = +6.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John Quigley (politician)|John Quigley]]
+|party = Labor WA
+|votes = 16,641
+|percentage = 69.5
+|change = +18.5
+}}
+{{Election box candidate AU party|
+|candidate = Linda Aitken
+|party = Liberal WA
+|votes = 7,321
+|percentage = 30.6
+|change = −18.5
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +18.5
+}}
+{{Election box end}}
+
+===Cannington===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Cannington|Cannington]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/CAN/results Cannington District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|party = Labor WA
+|votes = 11,474
+|percentage = 55.0
+|change = +10.8
+}}
+{{Election box candidate AU party|
+|candidate = Jesse Jacobs
+|party = Liberal WA
+|votes = 4,970
+|percentage = 23.8
+|change = −19.4
+}}
+{{Election box candidate AU party|
+|candidate = Elliot Thompson
+|party = Greens WA
+|votes = 1,850
+|percentage = 8.9
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Rozane Bezuidenhout
+|party = One Nation
+|votes = 1,372
+|percentage = 6.6
+|change = +6.6
+}}
+{{Election box candidate AU party|
+|candidate = Gary Smith
+|party = Christians
+|votes = 692
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party|
+|candidate = Zena Rihani
+|party = Micro Business
+|votes = 303
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Mohsin Virk
+|party = 
+|votes = 210
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 20,871
+|percentage = 95.1
+|change = +2.3
+}}
+{{Election box informal
+|votes = 1,086
+|percentage = 4.9
+|change = −2.3
+}}
+{{Election box turnout
+|votes = 21,957
+|percentage = 85.3
+|change = −0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|party = Labor WA
+|votes = 14,190
+|percentage = 68.1
+|change = +16.0
+}}
+{{Election box candidate AU party|
+|candidate = Jesse Jacobs
+|party = Liberal WA
+|votes = 6,662
+|percentage = 31.9
+|change = −16.0
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +16.0
+}}
+{{Election box end}}
+
+===Carine===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Carine|Carine]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/CAR/results Carine District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Krsticevic]]
+|party = Liberal WA
+|votes = 12,083
+|percentage = 50.1
+|change = −13.4
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Owens
+|party = Labor WA
+|votes = 6,851
+|percentage = 28.4
+|change = +4.0
+}}
+{{Election box candidate AU party|
+|candidate = Nadine Reeves-Hennessey
+|party = Greens WA
+|votes = 2,728
+|percentage = 11.3
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Terry Popham
+|party = One Nation
+|votes = 1,231
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box candidate AU party|
+|candidate = Ray Moran
+|party = Christians
+|votes = 505
+|percentage = 2.1
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Athan Tsirigotis
+|party = Micro Business
+|votes = 424
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = Annette Almond
+|party = Julie Matheson for WA
+|votes = 289
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 24,111
+|percentage = 96.5
+|change = +0.9
+}}
+{{Election box informal
+|votes = 885
+|percentage = 3.5
+|change = −0.9
+}}
+{{Election box turnout
+|votes = 24,996
+|percentage = 90.8
+|change = −0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tony Krsticevic]]
+|party = Liberal WA
+|votes = 14,233
+|percentage = 59.0
+|change = −9.3
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Owens
+|party = Labor WA
+|votes = 9,871
+|percentage = 41.0
+|change = +9.3
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −9.3
+}}
+{{Election box end}}
+
+===Central Wheatbelt===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Central Wheatbelt|Central Wheatbelt]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/CEW/results Central Wheatbelt District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mia Davies]]
+|party = WA Nationals
+|votes = 10,489
+|percentage = 47.1
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Gary Templeman
+|party = Labor WA
+|votes = 4,297
+|percentage = 19.3
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Shaun Reid
+|party = One Nation
+|votes = 2,571
+|percentage = 11.5
+|change = +11.5
+}}
+{{Election box candidate AU party|
+|candidate = Bill Crabtree
+|party = Liberal WA
+|votes = 2,496
+|percentage = 11.2
+|change = −20.0
+}}
+{{Election box candidate AU party|
+|candidate = Diff Reynders
+|party = Shooters, Fishers and Farmers
+|votes = 1,158
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box candidate AU party|
+|candidate = Audrey Foote
+|party = Greens WA
+|votes = 684
+|percentage = 3.1
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Dennis Pease
+|party = Christians
+|votes = 448
+|percentage = 2.0
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Estelle Gom
+|party = Independent
+|votes = 150
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 22,293
+|percentage = 95.9
+|change = +1.2
+}}
+{{Election box informal
+|votes = 954
+|percentage = 4.1
+|change = −1.2
+}}
+{{Election box turnout
+|votes = 23,247
+|percentage = 88.3
+|change = −1.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Mia Davies]]
+|party = WA Nationals
+|votes = 16,166
+|percentage = 72.6
+|change = +13.6
+}}
+{{Election box candidate AU party|
+|candidate = Gary Templeman
+|party = Labor WA
+|votes = 6,111
+|percentage = 27.4
+|change = +27.4
+}}
+{{Election box hold AU party|
+|winner = WA Nationals
+|swing = +13.6
+}}
+{{Election box end}}
+
+===Churchlands===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Churchlands|Churchlands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/CHU/results Churchlands District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Sean L'Estrange]]
+|party = Liberal WA
+|votes = 12,841
+|percentage = 54.9
+|change = −3.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Lilburne]]
+|party = Labor WA
+|votes = 5,310
+|percentage = 22.7
+|change = +6.9
+}}
+{{Election box candidate AU party|
+|candidate = Joanna Gurak
+|party = Greens WA
+|votes = 3,103
+|percentage = 13.3
+|change = +5.6
+}}
+{{Election box candidate AU party|
+|candidate = Jim Bivoltsis
+|party = Independent
+|votes = 1,056
+|percentage = 4.5
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Paul Phillips
+|party = Christians
+|votes = 481
+|percentage = 2.1
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Daljeet Gill
+|party = Micro Business
+|votes = 348
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Jack Garber
+|party = Julie Matheson for WA
+|votes = 245
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,384
+|percentage = 96.7
+|change = +0.3
+}}
+{{Election box informal
+|votes = 787
+|percentage = 3.3
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 24,171
+|percentage = 90.0
+|change = +1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Sean L'Estrange]]
+|party = Liberal WA
+|votes = 14,778
+|percentage = 63.2
+|change = −6.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Lilburne]]
+|party = Labor WA
+|votes = 8,599
+|percentage = 36.8
+|change = +6.7
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −6.7
+}}
+{{Election box end}}
+
+===Cockburn===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Cockburn|Cockburn]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/COB/results Cockburn District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Fran Logan]]
+|party = Labor WA
+|votes = 12,460
+|percentage = 53.6
+|change = +5.4
+}}
+{{Election box candidate AU party|
+|candidate = Lavin Raja-Yogam
+|party = Liberal WA
+|votes = 6,389
+|percentage = 27.5
+|change = −14.0
+}}
+{{Election box candidate AU party|
+|candidate = Shannon Hewitt
+|party = Greens WA
+|votes = 2,071
+|percentage = 8.9
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = Steve Portelli
+|party = Independent
+|votes = 1,194
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box candidate AU party|
+|candidate = Edward Roose
+|party = Christians
+|votes = 592
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Connor McHugh
+|party = Micro Business
+|votes = 264
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Erinn Stanfield
+|party = Flux the System
+|votes = 264
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 23,234
+|percentage = 94.5
+|change = +0.0
+}}
+{{Election box informal
+|votes = 1,354
+|percentage = 5.5
+|change = −0.0
+}}
+{{Election box turnout
+|votes = 24,588
+|percentage = 88.1
+|change = +3.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Fran Logan]]
+|party = Labor WA
+|votes = 15,311
+|percentage = 65.9
+|change = +11.3
+}}
+{{Election box candidate AU party|
+|candidate = Lavin Raja-Yogam
+|party = Liberal WA
+|votes = 7,911
+|percentage = 34.1
+|change = −11.3
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +11.3
+}}
+{{Election box end}}
+
+===Collie-Preston===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Collie-Preston|Collie-Preston]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/COP/results Collie-Preston District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mick Murray (politician)|Mick Murray]]
+|party = Labor WA
+|votes = 12,246
+|percentage = 49.5
+|change = +10.7
+}}
+{{Election box candidate AU party|
+|candidate = Elysia Harverson
+|party = Liberal WA
+|votes = 4,408
+|percentage = 17.8
+|change = −22.7
+}}
+{{Election box candidate AU party|
+|candidate = Monique Warnock
+|party = WA Nationals
+|votes = 3,306
+|percentage = 13.4
+|change = +2.8
+}}
+{{Election box candidate AU party|
+|candidate = David Miller
+|party = One Nation
+|votes = 2,069
+|percentage = 8.4
+|change = +8.4
+}}
+{{Election box candidate AU party|
+|candidate = Gordon Tayler
+|party = Greens WA
+|votes = 1,170
+|percentage = 4.7
+|change = −1.4
+}}
+{{Election box candidate AU party|
+|candidate = Clinton Thomas
+|party = Shooters, Fishers and Farmers
+|votes = 975
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box candidate AU party|
+|candidate = Louie Scibilia
+|party = Independent
+|votes = 347
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Don Hyland
+|party = Independent
+|votes = 230
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 24,751
+|percentage = 95.8
+|change = +1.1
+}}
+{{Election box informal
+|votes = 1,086
+|percentage = 4.2
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 25,837
+|percentage = 89.9
+|change = +0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mick Murray (politician)|Mick Murray]]
+|party = Labor WA
+|votes = 16,003
+|percentage = 64.7
+|change = +17.6
+}}
+{{Election box candidate AU party|
+|candidate = Elysia Harverson
+|party = Liberal WA
+|votes = 8,728
+|percentage = 35.3
+|change = −17.6
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +17.6
+}}
+{{Election box end}}
+
+===Cottesloe===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Cottesloe|Cottesloe]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/COT/results Cottesloe District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Colin Barnett]]
+|party = Liberal WA
+|votes = 13,264
+|percentage = 56.7
+|change = −8.1
+}}
+{{Election box candidate AU party|
+|candidate = [[Caitlin Collins]]
+|party = Labor WA
+|votes = 5,280
+|percentage = 22.6
+|change = +10.4
+}}
+{{Election box candidate AU party|
+|candidate = Greg Boland
+|party = Greens WA
+|votes = 2,826
+|percentage = 12.1
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = Alida Lancee
+|party = Independent
+|votes = 1,332
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box candidate AU party|
+|candidate = Riaan Groenewald
+|party = Christians
+|votes = 226
+|percentage = 1.0
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Nicole Poppas
+|party = Micro Business
+|votes = 198
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Michael Watson
+|party = 
+|votes = 176
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Dmitry Malov
+|party = Independent
+|votes = 103
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 23,405
+|percentage = 96.6
+|change = +0.1
+}}
+{{Election box informal
+|votes = 819
+|percentage = 3.4
+|change = −0.1
+}}
+{{Election box turnout
+|votes = 24,224
+|percentage = 88.4
+|change = +0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Colin Barnett]]
+|party = Liberal WA
+|votes = 14,799
+|percentage = 63.3
+|change = −7.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Caitlin Collins]]
+|party = Labor WA
+|votes = 8,590
+|percentage = 36.7
+|change = +7.8
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −7.8
+}}
+{{Election box end}}
+
+===Darling Range===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Darling Range|Darling Range]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/DAR/results Darling Range District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Barry Urban]]
+|party = Labor WA
+|votes = 11,012
+|percentage = 41.5
+|change = +12.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Simpson]]
+|party = Liberal WA
+|votes = 8,056
+|percentage = 30.4
+|change = −25.2
+}}
+{{Election box candidate AU party|
+|candidate = Sharon Polgar
+|party = One Nation
+|votes = 2,313
+|percentage = 8.7
+|change = +8.7
+}}
+{{Election box candidate AU party|
+|candidate = Iwan Boskamp
+|party = Greens WA
+|votes = 2,033
+|percentage = 7.7
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Derek Bruning
+|party = Christians
+|votes = 1,174
+|percentage = 4.4
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Stuart Ostle
+|party = Shooters, Fishers and Farmers
+|votes = 1,123
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party|
+|candidate = Craig Ballinger
+|party = Micro Business
+|votes = 317
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Chris Barker
+|party = Flux the System
+|votes = 194
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Jake McCoull
+|party = Liberal Democrats
+|votes = 163
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Manamal Froumis
+|party = Independent
+|votes = 134
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 26,519
+|percentage = 95.1
+|change = +1.5
+}}
+{{Election box informal
+|votes = 1,357
+|percentage = 4.9
+|change = −1.5
+}}
+{{Election box turnout
+|votes = 27,876
+|percentage = 89.5
+|change = +6.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Barry Urban]]
+|party = Labor WA
+|votes = 14,788
+|percentage = 55.8
+|change = +18.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Simpson]]
+|party = Liberal WA
+|votes = 11,712
+|percentage = 44.2
+|change = −18.9
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +18.9
+}}
+{{Election box end}}
+
+===Dawesville===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Dawesville|Dawesville]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/DAW/results Dawesville District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Zak Kirkup]]
+|party = Liberal WA
+|votes = 9,090
+|percentage = 36.7
+|change = −19.3
+}}
+{{Election box candidate AU party|
+|candidate = Adam Woodage
+|party = Labor WA
+|votes = 8,290
+|percentage = 33.5
+|change = +4.5
+}}
+{{Election box candidate AU party|
+|candidate = Dave Schumacher
+|party = Independent
+|votes = 2,494
+|percentage = 10.1
+|change = +4.2
+}}
+{{Election box candidate AU party|
+|candidate = Lawrence Shave
+|party = One Nation
+|votes = 2,311
+|percentage = 9.3
+|change = +9.3
+}}
+{{Election box candidate AU party|
+|candidate = Aeron Blundell-Camden
+|party = Greens WA
+|votes = 1,085
+|percentage = 4.4
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Russell McCarthy
+|party = Shooters, Fishers and Farmers
+|votes = 641
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Luke Pilkington
+|party = WA Nationals
+|votes = 559
+|percentage = 2.3
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = Alan Svilicic
+|party = Micro Business
+|votes = 169
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Liam Spence
+|party = Flux the System
+|votes = 126
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 24,765
+|percentage = 95.1
+|change = +1.0
+}}
+{{Election box informal
+|votes = 1,267
+|percentage = 4.9
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 26,032
+|percentage = 87.9
+|change = +4.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Zak Kirkup]]
+|party = Liberal WA
+|votes = 12,547
+|percentage = 50.7
+|change = −12.0
+}}
+{{Election box candidate AU party|
+|candidate = Adam Woodage
+|party = Labor WA
+|votes = 12,204
+|percentage = 49.3
+|change = +12.0
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −12.0
+}}
+{{Election box end}}
+
+===Forrestfield===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Forrestfield|Forrestfield]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/FOR/results Forrestfield District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Price (Australian politician)|Stephen Price]]
+|party = Labor WA
+|votes = 10,357
+|percentage = 46.3
+|change = +5.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Nathan Morton]]
+|party = Liberal WA
+|votes = 6,709
+|percentage = 30.0
+|change = −16.4
+}}
+{{Election box candidate AU party|
+|candidate = Jenny Bennett
+|party = One Nation
+|votes = 2,244
+|percentage = 10.0
+|change = +10.0
+}}
+{{Election box candidate AU party|
+|candidate = Eugene Marshall
+|party = Greens WA
+|votes = 1,443
+|percentage = 6.5
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Ashley Jago
+|party = Animal Justice
+|votes = 747
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party|
+|candidate = Brett Crook
+|party = Christians
+|votes = 631
+|percentage = 2.8
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = M. Shahalam
+|party = Micro Business
+|votes = 222
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 22,353
+|percentage = 94.8
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,217
+|percentage = 5.2
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 23,570
+|percentage = 87.3
+|change = +1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Price (Australian politician)|Stephen Price]]
+|party = Labor WA
+|votes = 13,281
+|percentage = 59.4
+|change = +11.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Nathan Morton]]
+|party = Liberal WA
+|votes = 9,067
+|percentage = 40.6
+|change = −11.6
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +11.6
+}}
+{{Election box end}}
+
+===Fremantle===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Fremantle|Fremantle]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/FRE/results Fremantle District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Simone McGurk]]
+|party = Labor WA
+|votes = 12,008
+|percentage = 51.2
+|change = +7.0
+}}
+{{Election box candidate AU party|
+|candidate = Hayden Shenton
+|party = Liberal WA
+|votes = 4,799
+|percentage = 20.5
+|change = −8.8
+}}
+{{Election box candidate AU party|
+|candidate = Martin Spencer
+|party = Greens WA
+|votes = 4,408
+|percentage = 18.8
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Warren Duffy
+|party = One Nation
+|votes = 1,004
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = Chris Jenkins
+|party = Socialist Alliance
+|votes = 482
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Gabrielle van der Linde
+|party = Christians
+|votes = 453
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Janetia Knapp
+|party = Julie Matheson for WA
+|votes = 160
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Ayre
+|party = Micro Business
+|votes = 144
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 23,458
+|percentage = 95.5
+|change = +2.1
+}}
+{{Election box informal
+|votes = 1,112
+|percentage = 4.5
+|change = −2.1
+}}
+{{Election box turnout
+|votes = 24,570
+|percentage = 85.4
+|change = +1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Simone McGurk]]
+|party = Labor WA
+|votes = 17,127
+|percentage = 73.1
+|change = +7.7
+}}
+{{Election box candidate AU party|
+|candidate = Hayden Shenton
+|party = Liberal WA
+|votes = 6,318
+|percentage = 26.9
+|change = −7.7
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +7.7
+}}
+{{Election box end}}
+
+===Geraldton===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Geraldton|Geraldton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/GER/results Geraldton District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lara Dalton]]
+|party = Labor WA
+|votes = 7,071
+|percentage = 33.7
+|change = +16.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Blayney]]
+|party = Liberal WA
+|votes = 5,808
+|percentage = 27.7
+|change = −19.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Brown (Australian politician)|Paul Brown]]
+|party = WA Nationals
+|votes = 3,669
+|percentage = 17.5
+|change = −8.9
+}}
+{{Election box candidate AU party|
+|candidate = Wayne Martin
+|party = One Nation
+|votes = 1,979
+|percentage = 9.4
+|change = +9.4
+}}
+{{Election box candidate AU party|
+|candidate = Paul Connolly
+|party = Greens WA
+|votes = 849
+|percentage = 4.0
+|change = −2.4
+}}
+{{Election box candidate AU party|
+|candidate = David Caudwell
+|party = Shooters, Fishers and Farmers
+|votes = 791
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box candidate AU party|
+|candidate = Greg Hall
+|party = Christians
+|votes = 413
+|percentage = 2.0
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Victor Tanti
+|party = Independent
+|votes = 394
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box formal
+|votes = 20,974
+|percentage = 95.7
+|change = +1.4
+}}
+{{Election box informal
+|votes = 937
+|percentage = 4.3
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 21,911
+|percentage = 85.5
+|change = −2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ian Blayney]]
+|party = Liberal WA
+|votes = 10,759
+|percentage = 51.3
+|change = −21.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Lara Dalton]]
+|party = Labor WA
+|votes = 10,201
+|percentage = 48.7
+|change = +21.5
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −21.5
+}}
+{{Election box end}}
+
+===Girrawheen===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Girrawheen|Girrawheen]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/GIR/results Girrawheen District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Margaret Quirk]]
+|party = Labor WA
+|votes = 13,452
+|percentage = 56.5
+|change = +12.0
+}}
+{{Election box candidate AU party|
+|candidate = Dame Krcoski
+|party = Liberal WA
+|votes = 6,484
+|percentage = 27.2
+|change = −14.9
+}}
+{{Election box candidate AU party|
+|candidate = Mushfiq Shah
+|party = Greens WA
+|votes = 1,353
+|percentage = 5.7
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = David Phillips
+|party = Christians
+|votes = 905
+|percentage = 3.8
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Che Tam Nguyen
+|party = Family First
+|votes = 662
+|percentage = 2.8
+|change = −1.3
+}}
+{{Election box candidate AU party|
+|candidate = Raymond Roach
+|party = Shooters, Fishers and Farmers
+|votes = 607
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Sahaj Singh
+|party = Micro Business
+|votes = 356
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 23,819
+|percentage = 94.5
+|change = +2.3
+}}
+{{Election box informal
+|votes = 1,375
+|percentage = 5.5
+|change = −2.3
+}}
+{{Election box turnout
+|votes = 25,194
+|percentage = 88.6
+|change = +6.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Margaret Quirk]]
+|party = Labor WA
+|votes = 15,883
+|percentage = 66.7
+|change = +14.0
+}}
+{{Election box candidate AU party|
+|candidate = Dame Krcoski
+|party = Liberal WA
+|votes = 7,927
+|percentage = 33.3
+|change = −14.0
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +14.0
+}}
+{{Election box end}}
+
+===Hillarys===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Hillarys|Hillarys]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/HIL/results Hillarys District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Katsambanis]]
+|party = Liberal WA
+|votes = 9,343
+|percentage = 39.6
+|change = −21.7
+}}
+{{Election box candidate AU party|
+|candidate = Teresa Ritchie
+|party = Labor WA
+|votes = 6,773
+|percentage = 28.7
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Rob Johnson (Australian politician)|Rob Johnson]]
+|party = Independent
+|votes = 4,745
+|percentage = 20.1
+|change = +20.1
+}}
+{{Election box candidate AU party|
+|candidate = Louahna Lloyd
+|party = Greens WA
+|votes = 2,124
+|percentage = 9.0
+|change = −0.8
+}}
+{{Election box candidate AU party|
+|candidate = Elisabete Robinson
+|party = Christians
+|votes = 590
+|percentage = 2.5
+|change = −0.2
+}}
+{{Election box formal
+|votes = 23,575
+|percentage = 96.2
+|change = +1.8
+}}
+{{Election box informal
+|votes = 938
+|percentage = 3.8
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 24,513
+|percentage = 88.9
+|change = +0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Katsambanis]]
+|party = Liberal WA
+|votes = 12,749
+|percentage = 54.1
+|change = −11.9
+}}
+{{Election box candidate AU party|
+|candidate = Teresa Ritchie
+|party = Labor WA
+|votes = 10,820
+|percentage = 45.9
+|change = +11.9
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −11.9
+}}
+{{Election box end}}
+
+===Jandakot===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Jandakot|Jandakot]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/JAN/results Jandakot District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Yaz Mubarakai]]
+|party = Labor WA
+|votes = 9,973
+|percentage = 39.6
+|change = +12.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Joe Francis (politician)|Joe Francis]]
+|party = Liberal WA
+|votes = 9,830
+|percentage = 39.1
+|change = −25.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Dorinda Cox]]
+|party = Greens WA
+|votes = 1,735
+|percentage = 6.9
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = John Murphy
+|party = One Nation
+|votes = 1,681
+|percentage = 6.7
+|change = +6.7
+}}
+{{Election box candidate AU party|
+|candidate = Warnar Spyker
+|party = Christians
+|votes = 901
+|percentage = 3.6
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Francesca Gobbert
+|party = Animal Justice
+|votes = 587
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Sat Samra
+|party = Micro Business
+|votes = 456
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 25,163
+|percentage = 96.1
+|change = +2.0
+}}
+{{Election box informal
+|votes = 1,030
+|percentage = 3.9
+|change = −2.0
+}}
+{{Election box turnout
+|votes = 26,193
+|percentage = 90.2
+|change = +10.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Yaz Mubarakai]]
+|party = Labor WA
+|votes = 12,835
+|percentage = 51.0
+|change = +19.4
+}}
+{{Election box candidate AU party|
+|candidate = [[Joe Francis (politician)|Joe Francis]]
+|party = Liberal WA
+|votes = 12,323
+|percentage = 49.0
+|change = −19.4
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +19.4
+}}
+{{Election box end}}
+
+===Joondalup===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Joondalup|Joondalup]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/JOO/results Joondalup District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jan Norberger]]
+|party = Liberal WA
+|votes = 10,037
+|percentage = 43.3
+|change = −13.1
+}}
+{{Election box candidate AU party|
+|candidate = [[Emily Hamilton (politician)|Emily Hamilton]]
+|party = Labor WA
+|votes = 9,423
+|percentage = 40.6
+|change = +7.6
+}}
+{{Election box candidate AU party|
+|candidate = Lisa Webb
+|party = Greens WA
+|votes = 2,009
+|percentage = 8.7
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = Brian Brightman
+|party = Independent
+|votes = 703
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party|
+|candidate = Rex Host
+|party = Christians
+|votes = 387
+|percentage = 1.7
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Nicholas Hart
+|party = Family First
+|votes = 277
+|percentage = 1.2
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Peter Martin
+|party = Micro Business
+|votes = 185
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Aaron Malloy
+|party = Julie Matheson for WA
+|votes = 183
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 23,204
+|percentage = 95.6
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,070
+|percentage = 4.4
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 24,274
+|percentage = 88.3
+|change = −0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Emily Hamilton (politician)|Emily Hamilton]]
+|party = Labor WA
+|votes = 11,737
+|percentage = 50.6
+|change = +11.0
+}}
+{{Election box candidate AU party|
+|candidate = [[Jan Norberger]]
+|party = Liberal WA
+|votes = 11,460
+|percentage = 49.4
+|change = −11.0
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +11.0
+}}
+{{Election box end}}
+
+===Kalamunda===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Kalamunda|Kalamunda]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/KAA/results Kalamunda District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[John Day (Australian politician)|John Day]]
+|party = Liberal WA
+|votes = 8,768
+|percentage = 37.5
+|change = −12.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Matthew Hughes (politician)|Matthew Hughes]]
+|party = Labor WA
+|votes = 8,683
+|percentage = 37.1
+|change = +13.9
+}}
+{{Election box candidate AU party|
+|candidate = Lee-Anne Miles
+|party = Greens WA
+|votes = 3,039
+|percentage = 13.0
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = Ray Gould
+|party = One Nation
+|votes = 1,691
+|percentage = 7.2
+|change = +7.2
+}}
+{{Election box candidate AU party|
+|candidate = Brady Williams
+|party = Christians
+|votes = 653
+|percentage = 2.8
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Murray Bowyer
+|party = Julie Matheson for WA
+|votes = 305
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = Evazelia Colyvas
+|party = Micro Business
+|votes = 234
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,373
+|percentage = 96.1
+|change = +1.0
+}}
+{{Election box informal
+|votes = 939
+|percentage = 3.9
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 24,312
+|percentage = 90.4
+|change = −1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Matthew Hughes (politician)|Matthew Hughes]]
+|party = Labor WA
+|votes = 12,268
+|percentage = 52.5
+|change = +12.7
+}}
+{{Election box candidate AU party|
+|candidate = [[John Day (Australian politician)|John Day]]
+|party = Liberal WA
+|votes = 11,100
+|percentage = 47.5
+|change = −12.7
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +12.7
+}}
+{{Election box end}}
+
+===Kalgoorlie===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Kalgoorlie|Kalgoorlie]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/KAL/results Kalgoorlie District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Kyran O'Donnell]]
+|party = Liberal WA
+|votes = 4,256
+|percentage = 28.0
+|change = −10.6
+}}
+{{Election box candidate AU party|
+|candidate = Darren Forster
+|party = Labor WA
+|votes = 3,965
+|percentage = 26.1
+|change = +6.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Crook (politician)|Tony Crook]]
+|party = WA Nationals
+|votes = 3,713
+|percentage = 24.4
+|change = −10.3
+}}
+{{Election box candidate AU party|
+|candidate = Richard Bolton
+|party = One Nation
+|votes = 1,846
+|percentage = 12.1
+|change = +12.1
+}}
+{{Election box candidate AU party|
+|candidate = Jacqueline Spurling
+|party = Greens WA
+|votes = 646
+|percentage = 4.3
+|change = −1.0
+}}
+{{Election box candidate AU party|
+|candidate = Mike Lucas
+|party = Shooters, Fishers and Farmers
+|votes = 622
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box candidate AU party|
+|candidate = James Erwin
+|party = Flux the System
+|votes = 149
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 15,197
+|percentage = 95.9
+|change = +1.9
+}}
+{{Election box informal
+|votes = 649
+|percentage = 4.1
+|change = −1.9
+}}
+{{Election box turnout
+|votes = 15,846
+|percentage = 79.1
+|change = −0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Kyran O'Donnell]]
+|party = Liberal WA
+|votes = 8,533
+|percentage = 56.2
+|change = −10.3
+}}
+{{Election box candidate AU party|
+|candidate = Darren Forster
+|party = Labor WA
+|votes = 6,656
+|percentage = 43.8
+|change = +10.3
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −10.3
+}}
+{{Election box end}}
+
+===Kimberley===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Kimberley|Kimberley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/KIM/results Kimberley District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Josie Farrer]]
+|party = Labor WA
+|votes = 5,250
+|percentage = 44.8
+|change = +18.1
+}}
+{{Election box candidate AU party|
+|candidate = Warren Greatorex
+|party = Liberal WA
+|votes = 2,038
+|percentage = 17.4
+|change = −8.3
+}}
+{{Election box candidate AU party|
+|candidate = Rob Houston
+|party = WA Nationals
+|votes = 1,915
+|percentage = 16.3
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Liz Vaughan
+|party = Greens WA
+|votes = 1,085
+|percentage = 9.3
+|change = −14.2
+}}
+{{Election box candidate AU party|
+|candidate = Keith Wright
+|party = One Nation
+|votes = 952
+|percentage = 8.1
+|change = +8.1
+}}
+{{Election box candidate AU party|
+|candidate = Kai Jones
+|party = Independent
+|votes = 222
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Graham Chapman
+|party = Independent
+|votes = 165
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Ryan Albrey
+|party = Flux the System
+|votes = 92
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 11,719
+|percentage = 95.9
+|change = +0.9
+}}
+{{Election box informal
+|votes = 498
+|percentage = 4.1
+|change = −0.9
+}}
+{{Election box turnout
+|votes = 12,217
+|percentage = 72.5
+|change = +1.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Josie Farrer]]
+|party = Labor WA
+|votes = 7,381
+|percentage = 63.0
+|change = +7.9
+}}
+{{Election box candidate AU party|
+|candidate = Warren Greatorex
+|party = Liberal WA
+|votes = 4,333
+|percentage = 37.0
+|change = −7.9
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +7.9
+}}
+{{Election box end}}
+
+===Kingsley===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Kingsley|Kingsley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/KNG/results Kingsley District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Andrea Mitchell (politician)|Andrea Mitchell]]
+|party = Liberal WA
+|votes = 9,814
+|percentage = 43.1
+|change = −16.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Jessica Stojkovski]]
+|party = Labor WA
+|votes = 9,305
+|percentage = 40.9
+|change = +11.1
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Ward
+|party = Greens WA
+|votes = 2,208
+|percentage = 9.7
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Gilbert Burnside
+|party = Christians
+|votes = 655
+|percentage = 2.9
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = John McNair
+|party = Julie Matheson for WA
+|votes = 473
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Dominic Staltari
+|party = Micro Business
+|votes = 323
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 22,778
+|percentage = 95.9
+|change = +1.4
+}}
+{{Election box informal
+|votes = 963
+|percentage = 4.1
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 23,741
+|percentage = 91.0
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jessica Stojkovski]]
+|party = Labor WA
+|votes = 11,541
+|percentage = 50.7
+|change = +14.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Andrea Mitchell (politician)|Andrea Mitchell]]
+|party = Liberal WA
+|votes = 11,234
+|percentage = 49.3
+|change = −14.7
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +14.7
+}}
+{{Election box end}}
+
+===Kwinana===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Kwinana|Kwinana]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/KWI/results Kwinana District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|party = Labor WA
+|votes = 11,592
+|percentage = 55.4
+|change = +14.4
+}}
+{{Election box candidate AU party|
+|candidate = Bianca Talbot
+|party = Liberal WA
+|votes = 4,824
+|percentage = 23.0
+|change = −13.1
+}}
+{{Election box candidate AU party|
+|candidate = Tim Taylor
+|party = One Nation
+|votes = 1,968
+|percentage = 9.4
+|change = +9.4
+}}
+{{Election box candidate AU party|
+|candidate = Jody Freeman
+|party = Greens WA
+|votes = 1,742
+|percentage = 8.3
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Eleanor Morel
+|party = Christians
+|votes = 516
+|percentage = 2.5
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Joshua Hyde
+|party = Micro Business
+|votes = 298
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 20,940
+|percentage = 95.1
+|change = +1.6
+}}
+{{Election box informal
+|votes = 1,078
+|percentage = 4.9
+|change = −1.6
+}}
+{{Election box turnout
+|votes = 22,018
+|percentage = 85.6
+|change = −1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|party = Labor WA
+|votes = 14,251
+|percentage = 68.1
+|change = +13.7
+}}
+{{Election box candidate AU party|
+|candidate = Bianca Talbot
+|party = Liberal WA
+|votes = 6,683
+|percentage = 31.9
+|change = −13.7
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +13.7
+}}
+{{Election box end}}
+
+===Mandurah===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Mandurah|Mandurah]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MAN/results Mandurah District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[David Templeman]]
+|party = Labor WA
+|votes = 13,273
+|percentage = 57.0
+|change = +4.5
+}}
+{{Election box candidate AU party|
+|candidate = Lynne Rowlands
+|party = Liberal WA
+|votes = 5,015
+|percentage = 21.5
+|change = −16.1
+}}
+{{Election box candidate AU party|
+|candidate = Doug Shaw
+|party = One Nation
+|votes = 3,008
+|percentage = 12.9
+|change = +12.9
+}}
+{{Election box candidate AU party|
+|candidate = Jodie Moffat
+|party = Greens WA
+|votes = 1,072
+|percentage = 4.6
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Jason Turner
+|party = WA Nationals
+|votes = 487
+|percentage = 2.1
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Seb Carrie-Wilson
+|party = Flux the System
+|votes = 285
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Paul Batsioudis
+|party = Micro Business
+|votes = 155
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 23,295
+|percentage = 94.9
+|change = −0.6
+}}
+{{Election box informal
+|votes = 1,262
+|percentage = 5.1
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 24,557
+|percentage = 84.7
+|change = +1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Templeman]]
+|party = Labor WA
+|votes = 15,836
+|percentage = 68.0
+|change = +10.3
+}}
+{{Election box candidate AU party|
+|candidate = Lynne Rowlands
+|party = Liberal WA
+|votes = 7,451
+|percentage = 32.0
+|change = −10.3
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +10.3
+}}
+{{Election box end}}
+
+===Maylands===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Maylands|Maylands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MAY/results Maylands District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|party = Labor WA
+|votes = 11,378
+|percentage = 49.8
+|change = +7.8
+}}
+{{Election box candidate AU party|
+|candidate = Amanda Madden
+|party = Liberal WA
+|votes = 6,255
+|percentage = 27.4
+|change = −15.8
+}}
+{{Election box candidate AU party|
+|candidate = Caroline Perks
+|party = Greens WA
+|votes = 3,920
+|percentage = 17.1
+|change = +4.8
+}}
+{{Election box candidate AU party|
+|candidate = Greg Smith
+|party = Julie Matheson for WA
+|votes = 539
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Matt Kleyn
+|party = Christians
+|votes = 453
+|percentage = 2.0
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Benny Fensome
+|party = Micro Business
+|votes = 316
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 22,861
+|percentage = 95.1
+|change = +1.6
+}}
+{{Election box informal
+|votes = 1,171
+|percentage = 4.9
+|change = −1.6
+}}
+{{Election box turnout
+|votes = 24,032
+|percentage = 86.8
+|change = +0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|party = Labor WA
+|votes = 15,509
+|percentage = 67.9
+|change = +15.2
+}}
+{{Election box candidate AU party|
+|candidate = Amanda Madden
+|party = Liberal WA
+|votes = 7,345
+|percentage = 32.1
+|change = −15.2
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +15.2
+}}
+{{Election box end}}
+
+===Midland===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Midland|Midland]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MID/results Midland District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Michelle Roberts]]
+|party = Labor WA
+|votes = 12,060
+|percentage = 49.6
+|change = +7.3
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Parasiliti
+|party = Liberal WA
+|votes = 7,032
+|percentage = 28.9
+|change = −16.7
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Biggs
+|party = Greens WA
+|votes = 2,127
+|percentage = 8.8
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Tony D'Angelo
+|party = One Nation
+|votes = 1,915
+|percentage = 7.9
+|change = +7.9
+}}
+{{Election box candidate AU party|
+|candidate = Trent Passmore
+|party = Shooters, Fishers and Farmers
+|votes = 690
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party|
+|candidate = John Biltoft
+|party = Micro Business
+|votes = 249
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Greg Ross
+|party = Julie Matheson for WA
+|votes = 230
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 24,303
+|percentage = 95.3
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,195
+|percentage = 4.7
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 25,498
+|percentage = 86.1
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michelle Roberts]]
+|party = Labor WA
+|votes = 15,315
+|percentage = 63.0
+|change = +12.6
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Parasiliti
+|party = Liberal WA
+|votes = 8,976
+|percentage = 37.0
+|change = −12.6
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +12.6
+}}
+{{Election box end}}
+
+===Mirrabooka===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Mirrabooka|Mirrabooka]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MIR/results Mirrabooka District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Janine Freeman]]
+|party = Labor WA
+|votes = 12,698
+|percentage = 59.0
+|change = +11.3
+}}
+{{Election box candidate AU party|
+|candidate = Lily Chen
+|party = Liberal WA
+|votes = 5,336
+|percentage = 24.8
+|change = −14.1
+}}
+{{Election box candidate AU party|
+|candidate = Rafeif Ismail
+|party = Greens WA
+|votes = 1,575
+|percentage = 7.3
+|change = −1.4
+}}
+{{Election box candidate AU party|
+|candidate = Chukwudumebi Igbokwe
+|party = Christians
+|votes = 671
+|percentage = 3.1
+|change = −1.6
+}}
+{{Election box candidate AU party|
+|candidate = Kim Mubarak
+|party = Independent
+|votes = 546
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Sareeta Doobree
+|party = Micro Business
+|votes = 386
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = Matueny Luke
+|party = Independent
+|votes = 309
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 21,521
+|percentage = 91.5
+|change = +1.4
+}}
+{{Election box informal
+|votes = 2,009
+|percentage = 8.5
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 23,530
+|percentage = 84.6
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Janine Freeman]]
+|party = Labor WA
+|votes = 14,879
+|percentage = 69.2
+|change = +14.6
+}}
+{{Election box candidate AU party|
+|candidate = Lily Chen
+|party = Liberal WA
+|votes = 6,629
+|percentage = 30.8
+|change = −14.6
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +14.6
+}}
+{{Election box end}}
+
+===Moore===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Moore|Moore]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MOO/results Moore District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Shane Love]]
+|party = WA Nationals
+|votes = 7,406
+|percentage = 34.9
+|change = −2.2
+}}
+{{Election box candidate AU party|
+|candidate = Barni Norton
+|party = Labor WA
+|votes = 4,424
+|percentage = 20.9
+|change = +4.5
+}}
+{{Election box candidate AU party|
+|candidate = Darren Slyns
+|party = Liberal WA
+|votes = 4,079
+|percentage = 19.2
+|change = −19.8
+}}
+{{Election box candidate AU party|
+|candidate = Jim Kelly
+|party = One Nation
+|votes = 2,762
+|percentage = 13.0
+|change = +13.0
+}}
+{{Election box candidate AU party|
+|candidate = Ross Williamson
+|party = Shooters, Fishers and Farmers
+|votes = 1,238
+|percentage = 5.8
+|change = +5.8
+}}
+{{Election box candidate AU party|
+|candidate = Peter Leam
+|party = Greens WA
+|votes = 864
+|percentage = 4.1
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Wes Porter
+|party = Christians
+|votes = 422
+|percentage = 2.0
+|change = +0.1
+}}
+{{Election box formal
+|votes = 21,195
+|percentage = 96.0
+|change = +1.0
+}}
+{{Election box informal
+|votes = 876
+|percentage = 4.0
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 22,071
+|percentage = 89.8
+|change = +0.7
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Chris Wilkins
+|votes = 14,810
+|percentage = 73.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Peter Johnson
+|votes = 5,415
+|percentage = 26.8
+|change = –1.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Shane Love]]
+|party = WA Nationals
+|votes = 13,534
+|percentage = 63.9
+|change = +8.0
+}}
+{{Election box candidate AU party|
+|candidate = Darren Slyns
+|party = Liberal WA
+|votes = 7,638
+|percentage = 36.1
+|change = −8.0
+}}
+{{Election box hold AU party|
+|winner = WA Nationals
+|swing = +8.0
+}}
+{{Election box end}}
+
+===Morley===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Morley|Morley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MOR/results Morley District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Amber-Jade Sanderson]]
+|party = Labor WA
+|votes = 10,946
+|percentage = 51.4
+|change = +11.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Britza]]
+|party = Liberal WA
+|votes = 6,860
+|percentage = 32.2
+|change = −17.7
+}}
+{{Election box candidate AU party|
+|candidate = Anne-Marie Ricciardi
+|party = Greens WA
+|votes = 2,017
+|percentage = 9.5
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Lois Host
+|party = Christians
+|votes = 580
+|percentage = 2.7
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Paul Longo
+|party = Shooters, Fishers and Farmers
+|votes = 523
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Nasim Boksmati
+|party = Micro Business
+|votes = 351
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box formal
+|votes = 21,277
+|percentage = 94.1
+|change = +2.6
+}}
+{{Election box informal
+|votes = 1,340
+|percentage = 5.9
+|change = −2.6
+}}
+{{Election box turnout
+|votes = 22,617
+|percentage = 88.0
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Amber-Jade Sanderson]]
+|party = Labor WA
+|votes = 13,064
+|percentage = 61.4
+|change = +16.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Britza]]
+|party = Liberal WA
+|votes = 8,203
+|percentage = 38.6
+|change = −16.2
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +16.2
+}}
+{{Election box end}}
+
+===Mount Lawley===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Mount Lawley|Mount Lawley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MTL/results Mount Lawley District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Simon Millman]]
+|party = Labor WA
+|votes = 9,642
+|percentage = 40.8
+|change = +7.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Sutherland]]
+|party = Liberal WA
+|votes = 9,621
+|percentage = 40.7
+|change = −13.3
+}}
+{{Election box candidate AU party|
+|candidate = Matt Roberts
+|party = Greens WA
+|votes = 2,938
+|percentage = 12.4
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Janelle van Burgel
+|party = Christians
+|votes = 583
+|percentage = 2.5
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Kandi Revian
+|party = Animal Justice
+|votes = 497
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Alexandra Farsalas
+|party = Micro Business
+|votes = 352
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 23,633
+|percentage = 95.6
+|change = +2.0
+}}
+{{Election box informal
+|votes = 1,099
+|percentage = 4.4
+|change = −2.0
+}}
+{{Election box turnout
+|votes = 24,732
+|percentage = 88.1
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Simon Millman]]
+|party = Labor WA
+|votes = 12,767
+|percentage = 54.0
+|change = +12.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Sutherland]]
+|party = Liberal WA
+|votes = 10,858
+|percentage = 46.0
+|change = −12.9
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +12.9
+}}
+{{Election box end}}
+
+===Murray-Wellington===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Murray-Wellington|Murray-Wellington]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/MUR/results Murray-Wellington District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Robyn Clarke]]
+|party = Labor WA
+|votes = 8,484
+|percentage = 36.1
+|change = +7.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Murray Cowper]]
+|party = Liberal WA
+|votes = 6,910
+|percentage = 29.4
+|change = −20.5
+}}
+{{Election box candidate AU party|
+|candidate = Ross Slater
+|party = One Nation
+|votes = 2,652
+|percentage = 11.3
+|change = +11.3
+}}
+{{Election box candidate AU party|
+|candidate = Paul Gillett
+|party = WA Nationals
+|votes = 2,628
+|percentage = 11.2
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Mark McCall
+|party = Shooters, Fishers and Farmers
+|votes = 1,516
+|percentage = 6.4
+|change = +6.4
+}}
+{{Election box candidate AU party|
+|candidate = Callum Burwood
+|party = Greens WA
+|votes = 1,061
+|percentage = 4.5
+|change = −1.1
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Radley
+|party = Flux the System
+|votes = 274
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 23,525
+|percentage = 94.9
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,275
+|percentage = 5.1
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 24,800
+|percentage = 88.5
+|change = +3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Robyn Clarke]]
+|party = Labor WA
+|votes = 12,082
+|percentage = 51.4
+|change = +13.4
+}}
+{{Election box candidate AU party|
+|candidate = [[Murray Cowper]]
+|party = Liberal WA
+|votes = 11,430
+|percentage = 48.6
+|change = −13.4
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +13.4
+}}
+{{Election box end}}
+
+===Nedlands===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Nedlands|Nedlands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/NED/results Nedlands District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Marmion]]
+|party = Liberal WA
+|votes = 12,093
+|percentage = 51.9
+|change = −6.5
+}}
+{{Election box candidate AU party|
+|candidate = Penny Taylor
+|party = Labor WA
+|votes = 6,125
+|percentage = 26.3
+|change = +12.2
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Grosso
+|party = Greens WA
+|votes = 3,641
+|percentage = 15.6
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Mangano
+|party = Julie Matheson for WA
+|votes = 608
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Christopher Shaw
+|party = Christians
+|votes = 525
+|percentage = 2.3
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Keith Ginbey
+|party = Micro Business
+|votes = 329
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 23,321
+|percentage = 96.8
+|change = +0.5
+}}
+{{Election box informal
+|votes = 780
+|percentage = 3.2
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 24,101
+|percentage = 88.1
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Bill Marmion]]
+|party = Liberal WA
+|votes = 13,588
+|percentage = 58.3
+|change = −10.9
+}}
+{{Election box candidate AU party|
+|candidate = Penny Taylor
+|party = Labor WA
+|votes = 9,728
+|percentage = 41.7
+|change = +10.9
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −10.9
+}}
+{{Election box end}}
+
+===North West Central===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of North West Central|North West Central]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/NWL/results North West Central District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Vince Catania]]
+|party = WA Nationals
+|votes = 2,571
+|percentage = 35.3
+|change = −7.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Shane Hill]]
+|party = Labor WA
+|votes = 1,979
+|percentage = 27.1
+|change = +4.4
+}}
+{{Election box candidate AU party|
+|candidate = Julee Westcott
+|party = Liberal WA
+|votes = 1,179
+|percentage = 16.2
+|change = −11.8
+}}
+{{Election box candidate AU party|
+|candidate = Dane Sorensen
+|party = One Nation
+|votes = 818
+|percentage = 11.2
+|change = +11.2
+}}
+{{Election box candidate AU party|
+|candidate = Carol Green
+|party = Greens WA
+|votes = 426
+|percentage = 5.8
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Sandy Davies
+|party = Independent
+|votes = 221
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party|
+|candidate = Adrian D'Cunha
+|party = Flux the System
+|votes = 73
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Angela Hooper
+|party = Micro Business
+|votes = 24
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 7,291
+|percentage = 95.4
+|change = +1.6
+}}
+{{Election box informal
+|votes = 349
+|percentage = 4.6
+|change = −1.6
+}}
+{{Election box turnout
+|votes = 7,640
+|percentage = 73.2
+|change = −6.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Vince Catania]]
+|party = WA Nationals
+|votes = 4,337
+|percentage = 59.5
+|change = −1.0
+}}
+{{Election box candidate AU party|
+|candidate = [[Shane Hill]]
+|party = Labor WA
+|votes = 2,947
+|percentage = 40.5
+|change = +40.5
+}}
+{{Election box hold AU party|
+|winner = WA Nationals
+|swing = −1.0
+}}
+{{Election box end}}
+
+===Perth===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Perth|Perth]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/PER/results Perth District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[John Carey (Australian politician)|John Carey]]
+|party = Labor WA
+|votes = 11,137
+|percentage = 46.5
+|change = +10.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Eleni Evangel]]
+|party = Liberal WA
+|votes = 8,100
+|percentage = 33.8
+|change = −15.1
+}}
+{{Election box candidate AU party|
+|candidate = Hannah Milligan
+|party = Greens WA
+|votes = 3,449
+|percentage = 14.4
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Ken Lim
+|party = Christians
+|votes = 341
+|percentage = 1.4
+|change = −0.0
+}}
+{{Election box candidate AU party|
+|candidate = Matt Hanson
+|party = Animal Justice
+|votes = 325
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Ben Ballingall
+|party = Flux the System
+|votes = 266
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Archie Hyde
+|party = Micro Business
+|votes = 205
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = Ian Molyneux
+|party = Julie Matheson for WA
+|votes = 148
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 23,971
+|percentage = 96.4
+|change = +2.1
+}}
+{{Election box informal
+|votes = 907
+|percentage = 3.6
+|change = −2.1
+}}
+{{Election box turnout
+|votes = 24,878
+|percentage = 83.4
+|change = +1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John Carey (Australian politician)|John Carey]]
+|party = Labor WA
+|votes = 14,815
+|percentage = 61.8
+|change = +14.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Eleni Evangel]]
+|party = Liberal WA
+|votes = 9,148
+|percentage = 38.2
+|change = −14.6
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +14.6
+}}
+{{Election box end}}
+
+===Pilbara===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Pilbara|Pilbara]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/PIL/results Pilbara District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Kevin Michel]]
+|party = Labor WA
+|votes = 4,386
+|percentage = 31.0
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Brendon Grylls]]
+|party = WA Nationals
+|votes = 3,860
+|percentage = 27.3
+|change = −11.3
+}}
+{{Election box candidate AU party|
+|candidate = Mark Alchin
+|party = Liberal WA
+|votes = 2,158
+|percentage = 15.3
+|change = −7.8
+}}
+{{Election box candidate AU party|
+|candidate = David Archibald
+|party = One Nation
+|votes = 1,606
+|percentage = 11.4
+|change = +11.4
+}}
+{{Election box candidate AU party|
+|candidate = Fiona White-Hartig
+|party = Shooters, Fishers and Farmers
+|votes = 1,352
+|percentage = 9.6
+|change = +9.6
+}}
+{{Election box candidate AU party|
+|candidate = Brent McKenna
+|party = Greens WA
+|votes = 584
+|percentage = 4.1
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Mark Dunn
+|party = Flux the System
+|votes = 133
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = Davyd Hooper
+|party = Micro Business
+|votes = 65
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 14,144
+|percentage = 95.4
+|change = +0.4
+}}
+{{Election box informal
+|votes = 677
+|percentage = 4.6
+|change = −0.4
+}}
+{{Election box turnout
+|votes = 14,821
+|percentage = 70.0
+|change = −4.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Kevin Michel]]
+|party = Labor WA
+|votes = 7,393
+|percentage = 52.3
+|change = +13.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Brendon Grylls]]
+|party = WA Nationals
+|votes = 6,748
+|percentage = 47.7
+|change = −13.8
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = WA Nationals
+|swing = +13.8
+}}
+{{Election box end}}
+
+===Riverton===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Riverton|Riverton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/RIV/results Riverton District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mike Nahan]]
+|party = Liberal WA
+|votes = 10,047
+|percentage = 45.2
+|change = −14.6
+}}
+{{Election box candidate AU party|
+|candidate = Marion Boswell
+|party = Labor WA
+|votes = 7,492
+|percentage = 33.7
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = Thor Kerr
+|party = Greens WA
+|votes = 2,090
+|percentage = 9.4
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Tshung-Hui Chang
+|party = One Nation
+|votes = 1,086
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box candidate AU party|
+|candidate = Susan Regnard
+|party = Christians
+|votes = 1,058
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party|
+|candidate = Gavin Waugh
+|party = Julie Matheson for WA
+|votes = 274
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Zeeshan Pasha
+|party = Micro Business
+|votes = 204
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 22,251
+|percentage = 96.3
+|change = +2.0
+}}
+{{Election box informal
+|votes = 850
+|percentage = 3.7
+|change = −2.0
+}}
+{{Election box turnout
+|votes = 23,101
+|percentage = 91.0
+|change = −3.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mike Nahan]]
+|party = Liberal WA
+|votes = 12,092
+|percentage = 54.4
+|change = −8.3
+}}
+{{Election box candidate AU party|
+|candidate = Marion Boswell
+|party = Labor WA
+|votes = 10,153
+|percentage = 45.6
+|change = +8.3
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −8.3
+}}
+{{Election box end}}
+
+===Rockingham===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Rockingham|Rockingham]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/ROC/results Rockingham District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark McGowan]]
+|party = Labor WA
+|votes = 13,576
+|percentage = 61.6
+|change = +5.2
+}}
+{{Election box candidate AU party|
+|candidate = Wendy Baumann
+|party = Liberal WA
+|votes = 3,965
+|percentage = 18.0
+|change = −14.5
+}}
+{{Election box candidate AU party|
+|candidate = James Omalley
+|party = One Nation
+|votes = 1,915
+|percentage = 8.7
+|change = +8.7
+}}
+{{Election box candidate AU party|
+|candidate = James Mumme
+|party = Greens WA
+|votes = 1,605
+|percentage = 7.3
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Craig Buchanan
+|party = Independent
+|votes = 433
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = Sylvia Stonehouse
+|party = Christians
+|votes = 413
+|percentage = 1.9
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Mark Charles
+|party = Micro Business
+|votes = 147
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 22,054
+|percentage = 95.7
+|change = +1.7
+}}
+{{Election box informal
+|votes = 998
+|percentage = 4.3
+|change = −1.7
+}}
+{{Election box turnout
+|votes = 23,052
+|percentage = 85.6
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark McGowan]]
+|party = Labor WA
+|votes = 16,174
+|percentage = 73.4
+|change = +10.2
+}}
+{{Election box candidate AU party|
+|candidate = Wendy Baumann
+|party = Liberal WA
+|votes = 5,869
+|percentage = 26.6
+|change = −10.2
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +10.2
+}}
+{{Election box end}}
+
+===Roe===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Roe|Roe]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/ROE/results Roe District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Rundle]]
+|party = WA Nationals
+|votes = 9,553
+|percentage = 42.5
+|change = −13.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Graham Jacobs]]
+|party = Liberal WA
+|votes = 5,383
+|percentage = 23.9
+|change = −2.8
+}}
+{{Election box candidate AU party|
+|candidate = Bradley Willis
+|party = Labor WA
+|votes = 3,203
+|percentage = 14.2
+|change = +3.4
+}}
+{{Election box candidate AU party|
+|candidate = Eketerina Zacklova
+|party = One Nation
+|votes = 1,792
+|percentage = 8.0
+|change = +8.0
+}}
+{{Election box candidate AU party|
+|candidate = Peter Stacey
+|party = Shooters, Fishers and Farmers
+|votes = 1,182
+|percentage = 5.3
+|change = +5.3
+}}
+{{Election box candidate AU party|
+|candidate = Simone McInnes
+|party = Greens WA
+|votes = 759
+|percentage = 3.4
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Cathie Kelly
+|party = Christians
+|votes = 536
+|percentage = 2.4
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Tony Fels
+|party = 
+|votes = 76
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 22,484
+|percentage = 96.2
+|change = +0.6
+}}
+{{Election box informal
+|votes = 883
+|percentage = 3.8
+|change = −0.6
+}}
+{{Election box turnout
+|votes = 23,367
+|percentage = 89.2
+|change = −4.0
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Peter Rundle]]
+|votes = 17,148
+|percentage = 76.3
+|change = −1.3
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Bradley Willis
+|votes = 5,328
+|percentage = 23.7
+|change = +1.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Rundle]]
+|party = WA Nationals
+|votes = 14,474
+|percentage = 64.4
+|change = −2.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Graham Jacobs]]
+|party = Liberal WA
+|votes = 7,997
+|percentage = 35.6
+|change = +2.3
+}}
+{{Election box hold AU party|
+|winner = WA Nationals
+|swing = −2.3
+}}
+{{Election box end}}
+
+===Scarborough===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Scarborough|Scarborough]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/SCA/results Scarborough District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Liza Harvey]]
+|party = Liberal WA
+|votes = 10,829
+|percentage = 47.6
+|change = −14.2
+}}
+{{Election box candidate AU party|
+|candidate = Tony Walker
+|party = Labor WA
+|votes = 6,668
+|percentage = 29.3
+|change = +4.8
+}}
+{{Election box candidate AU party|
+|candidate = Judith Cullity
+|party = Greens WA
+|votes = 3,311
+|percentage = 14.6
+|change = +3.4
+}}
+{{Election box candidate AU party|
+|candidate = Margaret Dodd
+|party = One Nation
+|votes = 910
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party|
+|candidate = Kevin Host
+|party = Christians
+|votes = 430
+|percentage = 1.9
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Dan Bailey
+|party = Micro Business
+|votes = 307
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Steven Pynt
+|party = Julie Matheson for WA
+|votes = 278
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 22,733
+|percentage = 96.1
+|change = +1.4
+}}
+{{Election box informal
+|votes = 930
+|percentage = 3.9
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 23,663
+|percentage = 84.8
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Liza Harvey]]
+|party = Liberal WA
+|votes = 12,629
+|percentage = 55.6
+|change = −11.7
+}}
+{{Election box candidate AU party|
+|candidate = Tony Walker
+|party = Labor WA
+|votes = 10,100
+|percentage = 44.4
+|change = +11.7
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −11.7
+}}
+{{Election box end}}
+
+===South Perth===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of South Perth|South Perth]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/SPH/results South Perth District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[John McGrath (Western Australian politician)|John McGrath]]
+|party = Liberal WA
+|votes = 11,899
+|percentage = 50.0
+|change = −15.9
+}}
+{{Election box candidate AU party|
+|candidate = Michael Voros
+|party = Labor WA
+|votes = 7,062
+|percentage = 29.7
+|change = +7.0
+}}
+{{Election box candidate AU party|
+|candidate = Mark Brogan
+|party = Greens WA
+|votes = 2,806
+|percentage = 11.8
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = Fiona Reid
+|party = Independent
+|votes = 884
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Jason St Martin
+|party = Micro Business
+|votes = 443
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Rosemary Steineck
+|party = Christians
+|votes = 441
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = M. Francis
+|party = Independent
+|votes = 244
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,779
+|percentage = 96.4
+|change = +1.5
+}}
+{{Election box informal
+|votes = 897
+|percentage = 3.6
+|change = −1.5
+}}
+{{Election box turnout
+|votes = 24,676
+|percentage = 86.7
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John McGrath (Western Australian politician)|John McGrath]]
+|party = Liberal WA
+|votes = 13,585
+|percentage = 57.1
+|change = −12.9
+}}
+{{Election box candidate AU party|
+|candidate = Michael Voros
+|party = Labor WA
+|votes = 10,187
+|percentage = 42.9
+|change = +12.9
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −12.9
+}}
+{{Election box end}}
+
+===Southern River===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Southern River|Southern River]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/SRV/results Southern River District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Terry Healy (politician)|Terry Healy]]
+|party = Labor WA
+|votes = 11,311
+|percentage = 49.7
+|change = +15.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Abetz]]
+|party = Liberal WA
+|votes = 8,853
+|percentage = 38.9
+|change = −17.1
+}}
+{{Election box candidate AU party|
+|candidate = Toni Pikos-Sallie
+|party = Greens WA
+|votes = 1,443
+|percentage = 6.3
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = Steven Secker
+|party = Independent
+|votes = 311
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Craig Harley
+|party = Independent
+|votes = 252
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Aman Singh
+|party = Micro Business
+|votes = 227
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Ash Srivastava
+|party = Julie Matheson for WA
+|votes = 222
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = David Fishlock
+|party = Liberal Democrats
+|votes = 146
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 22,765
+|percentage = 95.2
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,145
+|percentage = 4.8
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 23,910
+|percentage = 88.0
+|change = +1.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Terry Healy (politician)|Terry Healy]]
+|party = Labor WA
+|votes = 13,170
+|percentage = 57.9
+|change = +18.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Abetz]]
+|party = Liberal WA
+|votes = 9,591
+|percentage = 42.1
+|change = −18.8
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +18.8
+}}
+{{Election box end}}
+
+===Swan Hills===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Swan Hills|Swan Hills]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/SWN/results Swan Hills District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jessica Shaw]]
+|party = Labor WA
+|votes = 14,335
+|percentage = 52.2
+|change = +11.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Frank Alban]]
+|party = Liberal WA
+|votes = 7,388
+|percentage = 26.9
+|change = −22.2
+}}
+{{Election box candidate AU party|
+|candidate = Sandra Old
+|party = One Nation
+|votes = 3,011
+|percentage = 11.0
+|change = +11.0
+}}
+{{Election box candidate AU party|
+|candidate = Evan Webb
+|party = Greens WA
+|votes = 1,921
+|percentage = 7.0
+|change = +0.2
+}}
+{{Election box candidate AU party|
+|candidate = Lucky Singh
+|party = Micro Business
+|votes = 512
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Danusha Bhowaniah
+|party = Julie Matheson for WA
+|votes = 275
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 27,442
+|percentage = 95.7
+|change = +1.3
+}}
+{{Election box informal
+|votes = 1,231
+|percentage = 4.3
+|change = −1.3
+}}
+{{Election box turnout
+|votes = 28,673
+|percentage = 88.0
+|change = +8.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jessica Shaw]]
+|party = Labor WA
+|votes = 17,703
+|percentage = 64.5
+|change = +18.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Frank Alban]]
+|party = Liberal WA
+|votes = 9,734
+|percentage = 35.5
+|change = −18.3
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +18.3
+}}
+{{Election box end}}
+
+===Thornlie===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Thornlie|Thornlie]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/THN/results Thornlie District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Chris Tallentire]]
+|party = Labor WA
+|votes = 11,983
+|percentage = 52.6
+|change = +9.1
+}}
+{{Election box candidate AU party|
+|candidate = Rob Coales
+|party = Liberal WA
+|votes = 5,682
+|percentage = 25.0
+|change = −14.2
+}}
+{{Election box candidate AU party|
+|candidate = Sandy Baraiolo
+|party = One Nation
+|votes = 1,747
+|percentage = 7.7
+|change = +7.7
+}}
+{{Election box candidate AU party|
+|candidate = Donna McAleese
+|party = Greens WA
+|votes = 1,563
+|percentage = 6.9
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Madeleine Goiran
+|party = Christians
+|votes = 798
+|percentage = 3.5
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Gary Hammond
+|party = Shooters, Fishers and Farmers
+|votes = 526
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Sibel Bennett
+|party = Micro Business
+|votes = 309
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Andrew van Dam
+|party = Flux the System
+|votes = 160
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 22,768
+|percentage = 94.0
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,451
+|percentage = 6.0
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 24,219
+|percentage = 85.7
+|change = −2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Chris Tallentire]]
+|party = Labor WA
+|votes = 14,965
+|percentage = 65.8
+|change = +14.0
+}}
+{{Election box candidate AU party|
+|candidate = Rob Coales
+|party = Liberal WA
+|votes = 7,781
+|percentage = 34.2
+|change = −14.0
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +14.0
+}}
+{{Election box end}}
+
+===Vasse===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Vasse|Vasse]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/VAS/results Vasse District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Libby Mettam]]
+|party = Liberal WA
+|votes = 11,032
+|percentage = 46.2
+|change = −11.0
+}}
+{{Election box candidate AU party|
+|candidate = Wes Hartley
+|party = Labor WA
+|votes = 4,918
+|percentage = 20.6
+|change = +8.3
+}}
+{{Election box candidate AU party|
+|candidate = Peter Gordon
+|party = WA Nationals
+|votes = 4,606
+|percentage = 19.3
+|change = +12.0
+}}
+{{Election box candidate AU party|
+|candidate = Luke O'Connell
+|party = Greens WA
+|votes = 3,297
+|percentage = 13.8
+|change = +3.8
+}}
+{{Election box formal
+|votes = 23,853
+|percentage = 96.0
+|change = +0.0
+}}
+{{Election box informal
+|votes = 992
+|percentage = 4.0
+|change = −0.0
+}}
+{{Election box turnout
+|votes = 24,845
+|percentage = 88.9
+|change = +4.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Libby Mettam]]
+|party = Liberal WA
+|votes = 15,429
+|percentage = 64.7
+|change = −6.5
+}}
+{{Election box candidate AU party|
+|candidate = Wes Hartley
+|party = Labor WA
+|votes = 8,421
+|percentage = 35.3
+|change = +6.5
+}}
+{{Election box hold AU party|
+|winner = Liberal WA
+|swing = −6.5
+}}
+{{Election box end}}
+
+===Victoria Park===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Victoria Park|Victoria Park]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/VIC/results Victoria Park District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ben Wyatt (politician)|Ben Wyatt]]
+|party = Labor WA
+|votes = 11,574
+|percentage = 51.0
+|change = +6.4
+}}
+{{Election box candidate AU party|
+|candidate = Julian Jacobs
+|party = Liberal WA
+|votes = 6,396
+|percentage = 28.2
+|change = −14.5
+}}
+{{Election box candidate AU party|
+|candidate = Ryan Quinn
+|party = Greens WA
+|votes = 3,272
+|percentage = 14.4
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = Mark Staer
+|party = Christians
+|votes = 915
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party|
+|candidate = Jennifer Noye
+|party = Micro Business
+|votes = 520
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box formal
+|votes = 22,677
+|percentage = 95.7
+|change = +2.3
+}}
+{{Election box informal
+|votes = 1,025
+|percentage = 4.3
+|change = −2.3
+}}
+{{Election box turnout
+|votes = 23,702
+|percentage = 84.1
+|change = +0.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ben Wyatt (politician)|Ben Wyatt]]
+|party = Labor WA
+|votes = 15,064
+|percentage = 66.5
+|change = +12.5
+}}
+{{Election box candidate AU party|
+|candidate = Julian Jacobs
+|party = Liberal WA
+|votes = 7,595
+|percentage = 33.5
+|change = −12.5
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +12.5
+}}
+{{Election box end}}
+
+===Wanneroo===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Wanneroo|Wanneroo]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/WAN/results Wanneroo District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Sabine Winton]]
+|party = Labor WA
+|votes = 10,930
+|percentage = 46.8
+|change = +14.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|party = Liberal WA
+|votes = 7,017
+|percentage = 30.1
+|change = −25.5
+}}
+{{Election box candidate AU party|
+|candidate = Joseph Darcy
+|party = One Nation
+|votes = 2,288
+|percentage = 9.8
+|change = +9.8
+}}
+{{Election box candidate AU party|
+|candidate = Robyn Treacy
+|party = Greens WA
+|votes = 1,552
+|percentage = 6.6
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Linley Pass
+|party = Christians
+|votes = 629
+|percentage = 2.7
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Max Wilson
+|party = Independent
+|votes = 595
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Peter Rosengrave
+|party = Micro Business
+|votes = 173
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Greg Macpherson
+|party = Julie Matheson for WA
+|votes = 160
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 23,344
+|percentage = 95.9
+|change = +2.5
+}}
+{{Election box informal
+|votes = 996
+|percentage = 4.1
+|change = −2.5
+}}
+{{Election box turnout
+|votes = 24,340
+|percentage = 88.1
+|change = +3.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Sabine Winton]]
+|party = Labor WA
+|votes = 13,361
+|percentage = 57.3
+|change = +18.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|party = Liberal WA
+|votes = 9,975
+|percentage = 42.7
+|change = −18.2
+}}
+{{Election box gain AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +18.2
+}}
+{{Election box end}}
+
+===Warnbro===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Warnbro|Warnbro]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/WBR/results Warnbro District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Papalia]]
+|party = Labor WA
+|votes = 13,821
+|percentage = 60.6
+|change = +6.2
+}}
+{{Election box candidate AU party|
+|candidate = Luke Muscedere
+|party = Liberal WA
+|votes = 3,631
+|percentage = 15.9
+|change = −20.7
+}}
+{{Election box candidate AU party|
+|candidate = Alexander Scholz
+|party = One Nation
+|votes = 2,721
+|percentage = 11.9
+|change = +11.9
+}}
+{{Election box candidate AU party|
+|candidate = Jillian Cain
+|party = Greens WA
+|votes = 1,582
+|percentage = 6.9
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Deonne Kingsford
+|party = Christians
+|votes = 540
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Thomas Hunter
+|party = Julie Matheson for WA
+|votes = 286
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = Samantha Figgins
+|party = Micro Business
+|votes = 218
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 22,799
+|percentage = 95.7
+|change = +3.1
+}}
+{{Election box informal
+|votes = 1,022
+|percentage = 4.3
+|change = −3.1
+}}
+{{Election box turnout
+|votes = 23,821
+|percentage = 84.9
+|change = +3.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Paul Papalia]]
+|party = Labor WA
+|votes = 16,800
+|percentage = 73.7
+|change = +13.1
+}}
+{{Election box candidate AU party|
+|candidate = Luke Muscedere
+|party = Liberal WA
+|votes = 5,988
+|percentage = 26.3
+|change = −13.1
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +13.1
+}}
+{{Election box end}}
+
+===Warren-Blackwood===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Warren-Blackwood|Warren-Blackwood]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/WBW/results Warren-Blackwood District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Terry Redman]]
+|party = WA Nationals
+|votes = 8,639
+|percentage = 36.6
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Hugh Litson
+|party = Labor WA
+|votes = 4,854
+|percentage = 20.6
+|change = +5.9
+}}
+{{Election box candidate AU party|
+|candidate = Ross Woodhouse
+|party = Liberal WA
+|votes = 3,703
+|percentage = 15.7
+|change = −11.7
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Huntley
+|party = Greens WA
+|votes = 3,391
+|percentage = 14.4
+|change = −1.3
+}}
+{{Election box candidate AU party|
+|candidate = Greg Moroney
+|party = One Nation
+|votes = 1,641
+|percentage = 7.0
+|change = +7.0
+}}
+{{Election box candidate AU party|
+|candidate = Marc Deas
+|party = Shooters, Fishers and Farmers
+|votes = 1,344
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box formal
+|votes = 23,572
+|percentage = 95.6
+|change = +1.1
+}}
+{{Election box informal
+|votes = 1,080
+|percentage = 4.4
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 24,652
+|percentage = 89.1
+|change = +0.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Terry Redman]]
+|party = WA Nationals
+|votes = 14,942
+|percentage = 63.4
+|change = +6.3
+}}
+{{Election box candidate AU party|
+|candidate = Hugh Litson
+|party = Labor WA
+|votes = 8,622
+|percentage = 36.6
+|change = +36.6
+}}
+{{Election box hold AU party|
+|winner = WA Nationals
+|swing = +6.3
+}}
+{{Election box end}}
+
+===West Swan===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of West Swan|West Swan]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/WES/results West Swan District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Rita Saffioti]]
+|party = Labor WA
+|votes = 13,456
+|percentage = 57.1
+|change = +12.9
+}}
+{{Election box candidate AU party|
+|candidate = Rod Henderson
+|party = Liberal WA
+|votes = 6,141
+|percentage = 26.1
+|change = −21.2
+}}
+{{Election box candidate AU party|
+|candidate = Beth McMullan
+|party = Greens WA
+|votes = 1,721
+|percentage = 7.3
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Trevor Ruwoldt
+|party = Shooters, Fishers and Farmers
+|votes = 985
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party|
+|candidate = Isaac Moran
+|party = Christians
+|votes = 696
+|percentage = 3.0
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = James Lawrence
+|party = Julie Matheson for WA
+|votes = 569
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box formal
+|votes = 23,568
+|percentage = 94.1
+|change = +1.2
+}}
+{{Election box informal
+|votes = 1,473
+|percentage = 5.9
+|change = −1.2
+}}
+{{Election box turnout
+|votes = 25,041
+|percentage = 88.4
+|change = +7.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Rita Saffioti]]
+|party = Labor WA
+|votes = 15,812
+|percentage = 67.1
+|change = +18.0
+}}
+{{Election box candidate AU party|
+|candidate = Rod Henderson
+|party = Liberal WA
+|votes = 7,744
+|percentage = 32.9
+|change = −18.0
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +18.0
+}}
+{{Election box end}}
+
+===Willagee===
+{{Election box begin
+|title=[[2017 Western Australian state election]]: [[Electoral district of Willagee|Willagee]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2017/electorate/WIL/results Willagee District Profile and Results], 2017 State General Election, WAEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Tinley]]
+|party = Labor WA
+|votes = 11,229
+|percentage = 52.7
+|change = +9.8
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Aubrey
+|party = Liberal WA
+|votes = 6,547
+|percentage = 30.7
+|change = −13.2
+}}
+{{Election box candidate AU party|
+|candidate = Felicity McGeorge
+|party = Greens WA
+|votes = 2,470
+|percentage = 11.6
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Robin Hosking
+|party = Christians
+|votes = 514
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Paul Potter
+|party = Micro Business
+|votes = 334
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Corina Abraham
+|party = Socialist Alliance
+|votes = 212
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 21,306
+|percentage = 95.7
+|change = +2.1
+}}
+{{Election box informal
+|votes = 957
+|percentage = 4.3
+|change = −2.1
+}}
+{{Election box turnout
+|votes = 22,263
+|percentage = 88.5
+|change = −2.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Tinley]]
+|party = Labor WA
+|votes = 13,948
+|percentage = 65.5
+|change = +13.0
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Aubrey
+|party = Liberal WA
+|votes = 7,351
+|percentage = 34.5
+|change = −13.0
+}}
+{{Election box hold AU party|
+|winner = Labor WA
+|swing = +13.0
+}}
+{{Election box end}}
+
+==References==
+{{reflist}}
+
+[[Category:Results of Western Australian elections]]
+[[Category:2017 elections in Australia]]

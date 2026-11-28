@@ -1,0 +1,4087 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title = South Australian state election, 17 March 2018<ref name=ecsaresults>{{cite web|title=House of Assembly State Summary|url=https://results.ecsa.sa.gov.au/hoa|work=[[Electoral Commission of South Australia]]|publisher=Government of South Australia|date=March 2018|accessdate=17 March 2018|archive-date=24 March 2018|archive-url=https://web.archive.org/web/20180324173056/https://results.ecsa.sa.gov.au/hoa|url-status=dead}}</ref><ref name=abcresults>[https://www.abc.net.au/news/elections/sa-election-2018/results/ 2018 SA election results: Antony Green ABC]</ref><ref name="2PPsummary">{{cite web|title=Notional two-party preferred results|url=https://ecsa.sa.gov.au/elections/notional-two-party-preferred-results|publisher=ECSA|accessdate=4 April 2018}}</ref>
+| house = [[South Australian House of Assembly|House of Assembly]]
+| series = South Australian state election
+| back = 2014
+| forward = 2022
+| enrolled = 1,201,775
+| total_votes = 1,093,584
+| turnout % = 91.00
+| turnout chg = −0.94
+| informal = 44,871
+| informal % = 4.10
+| informal chg = +1.01
+}}
+{{Australian elections/Party summary|
+  |government = yes
+  |party_id = Liberal SA
+  |votes = 398,182
+  |votes % = 37.97
+  |votes chg = −6.81
+  |seats = 25
+  |seats chg = +3
+}}
+{{Australian elections/Party summary|
+  |party_id = Labor SA
+  |votes = 343,896
+  |votes % = 32.79
+  |votes chg = −3.01
+  |seats = 19
+  |seats chg = −4
+}}
+{{Australian elections/Party summary|
+  |party_id = SA-BEST
+  |votes = 148,360
+  |votes % = 14.15
+  |votes chg = +14.15
+  |seats = 0
+  |seats chg = 0
+}}
+{{Australian elections/Party summary|
+  |party_id = SA Greens
+  |votes = 69,826
+  |votes % = 6.66
+  |votes chg = −2.05
+  |seats = 0
+  |seats chg = 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Australian Conservatives (SA)
+  |votes = 31,826
+  |votes % = 3.03
+  |votes chg = −3.21
+  |seats = 0
+  |seats chg = 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Dignity
+  |votes = 15,565
+  |votes % = 1.48
+  |votes chg = +0.90
+  |seats = 0
+  |seats chg = 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Animal Justice
+  |votes = 3,262
+  |votes % = 0.31
+  |votes chg = +0.31
+  |seats = 0
+  |seats chg = 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Danig
+  |votes = 732
+  |votes % = 0.07
+  |votes chg = +0.07
+  |seats = 0
+  |seats chg =  0
+}}
+{{Australian elections/Party summary|
+  |party_id = Stop Population Growth Now
+  |votes = 284
+  |votes % = 0.03
+  |votes chg = +0.03
+  |seats = 0
+  |seats chg =  0
+}}
+{{Australian elections/Party summary|
+  |party_id = Independent
+  |votes = 36,780
+  |votes % = 3.51
+  |votes chg = −0.22
+  |seats = 3
+  |seats chg = +1
+}}
+{{Australian elections/Total row |
+  |total_votes = 1,048,713
+  |total_seats = 47
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Liberal SA
+  |2pp votes 1 = 544,654
+  |2pp % 1     = 51.94
+  |2pp chg 1   = –1.07
+  |party id 2  = Labor SA
+  |2pp votes 2 = 504,059
+  |2pp % 2     = 48.06
+  |2pp chg 2   = +1.07
+}}
+|}
+
+This is a list of [[South Australian House of Assembly|House of Assembly]] results for the [[2018 South Australian state election]].
+
+== Results by district ==
+
+===Adelaide===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Adelaide|Adelaide]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Adelaide.html State Election Results – District Results for Adelaide], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rachel Sanderson]]
+|party = Liberal SA
+|votes = 10,226
+|percentage = 47.2
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Jo Chapley
+|party = Labor SA
+|votes = 7,750
+|percentage = 35.8
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = [[Robert Simms (politician)|Robert Simms]]
+|party = SA Greens
+|votes = 2,739
+|percentage = 12.6
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Betty-Jean Price
+|party = Dignity
+|votes = 946
+|percentage = 4.4
+|change = +1.1
+}}
+{{Election box formal
+|votes = 21,661
+|percentage = 97.8
+|change = −0.3
+}}
+{{Election box informal
+|votes = 487
+|percentage = 2.2
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 22,148
+|percentage = 88.8
+|change = +2.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Rachel Sanderson]]
+|party = Liberal SA
+|votes = 11,043
+|percentage = 51.0
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Jo Chapley
+|party = Labor SA
+|votes = 10,618
+|percentage = 49.0
+|change = +2.0
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −2.0
+}}
+{{Election box end}}
+
+===Badcoe===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Badcoe|Badcoe]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Badcoe.html State Election Results – District Results for Badcoe], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jayne Stinson]]
+|party = Labor SA
+|votes = 8,286
+|percentage = 38.7
+|change = −2.8
+}}
+{{Election box candidate AU party
+|candidate = Lachlan Clyne
+|party = Liberal SA
+|votes = 6,845
+|percentage = 32.0
+|change = −8.6
+}}
+{{Election box candidate AU party
+|candidate = Kate Bickford
+|party = SA-BEST
+|votes = 3,261
+|percentage = 15.2
+|change = +15.2
+}}
+{{Election box candidate AU party
+|candidate = Stef Rozitis
+|party = SA Greens
+|votes = 1,680
+|percentage = 7.9
+|change = −3.9
+}}
+{{Election box candidate AU party
+|candidate = Robyn Munro
+|party = Australian Conservatives (SA)
+|votes = 533
+|percentage = 2.5
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = John Woodward
+|party = Independent
+|votes = 397
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Lily Durkin
+|party = Dignity
+|votes = 384
+|percentage = 1.8
+|change = +0.7
+}}
+{{Election box formal
+|votes = 21,386
+|percentage = 96.0
+|change = −0.7
+}}
+{{Election box informal
+|votes = 901
+|percentage = 4.0
+|change = +0.7
+}}
+{{Election box turnout
+|votes = 22,287
+|percentage = 90.5
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jayne Stinson]]
+|party = Labor SA
+|votes = 11,867
+|percentage = 55.5
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Lachlan Clyne
+|party = Liberal SA
+|votes = 9,519
+|percentage = 44.5
+|change = −1.4
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +1.4
+}}
+{{Election box end}}
+
+===Black===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Black|Black]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Black.html State Election Results – District Results for Black], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Speirs]]
+|party = Liberal SA
+|votes = 12,538
+|percentage = 50.6
+|change = +8.2
+}}
+{{Election box candidate AU party
+|candidate = Randall Wilson
+|party = Labor SA
+|votes = 7,870
+|percentage = 31.7
+|change = −3.7
+}}
+{{Election box candidate AU party
+|candidate = Dami Barnes
+|party = SA Greens
+|votes = 1,702
+|percentage = 6.9
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Rob De Jonge
+|party = Independent
+|votes = 1,422
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box candidate AU party
+|candidate = Lionel Zschech
+|party = Australian Conservatives (SA)
+|votes = 698
+|percentage = 2.8
+|change = −1.6
+}}
+{{Election box candidate AU party
+|candidate = Anastasia Svetlichny
+|party = Dignity
+|votes = 561
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box formal
+|votes = 24,791
+|percentage = 96.1
+|change = −1.3
+}}
+{{Election box informal
+|votes = 1,001
+|percentage = 3.9
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 25,792
+|percentage = 92.5
+|change = +0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Speirs]]
+|party = Liberal SA
+|votes = 14,546
+|percentage = 58.7
+|change = +6.4
+}}
+{{Election box candidate AU party|
+|candidate = Randall Wilson
+|party = Labor SA
+|votes = 10,245
+|percentage = 41.3
+|change = −6.4
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +6.4
+}}
+{{Election box end}}
+
+===Bragg===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Bragg|Bragg]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Bragg.html State Election Results – District Results for Bragg], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Vickie Chapman]]
+|party = Liberal SA
+|votes = 14,567
+|percentage = 63.1
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = [[Rick Sarre]]
+|party = Labor SA
+|votes = 5,513
+|percentage = 23.9
+|change = −0.4
+}}
+{{Election box candidate AU party
+|candidate = Neil Zwaans
+|party = SA Greens
+|votes = 2,072
+|percentage = 9.0
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Taylah Neagle
+|party = Dignity
+|votes = 927
+|percentage = 4.0
+|change = +3.8
+}}
+{{Election box formal
+|votes = 23,079
+|percentage = 97.7
+|change = −0.5
+}}
+{{Election box informal
+|votes = 541
+|percentage = 2.3
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 23,620
+|percentage = 91.8
+|change = +0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Vickie Chapman]]
+|party = Liberal SA
+|votes = 15,566
+|percentage = 67.4
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Rick Sarre
+|party = Labor SA
+|votes = 7,513
+|percentage = 32.6
+|change = −0.3
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +0.3
+}}
+{{Election box end}}
+
+===Chaffey===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Chaffey|Chaffey]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Chaffey.html State Election Results – District Results for Chaffey], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 9,489
+|percentage = 46.1
+|change = −17.6
+}}
+{{Election box candidate AU party
+|candidate = Michelle Campbell
+|party = SA-BEST
+|votes = 5,136
+|percentage = 24.9
+|change = +24.9
+}}
+{{Election box candidate AU party
+|candidate = Sim Singh-Malhi
+|party = Labor SA
+|votes = 3,972
+|percentage = 19.3
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Trevor Scott
+|party = Australian Conservatives (SA)
+|votes = 1,366
+|percentage = 6.6
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Philip Pointer
+|party = SA Greens
+|votes = 404
+|percentage = 2.0
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = Richard Challis
+|party = Dignity
+|votes = 229
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 20,596
+|percentage = 95.7
+|change = −0.9
+}}
+{{Election box informal
+|votes = 935
+|percentage = 4.3
+|change = +0.9
+}}
+{{Election box turnout
+|votes = 21,531
+|percentage = 91.6
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 13,857
+|percentage = 67.3
+|change = −6.7
+}}
+{{Election box candidate AU party
+|candidate = Sim Singh-Malhi
+|party = Labor SA
+|votes = 6,739
+|percentage = 32.7
+|change = +6.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 12,059
+|percentage = 58.6
+|change = −15.4
+}}
+{{Election box candidate AU party|
+|candidate = Michelle Campbell
+|party = SA-BEST
+|votes = 8,537
+|percentage = 41.5
+|change = +41.5
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===Cheltenham===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Cheltenham|Cheltenham]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Cheltenham.html State Election Results – District Results for Cheltenham], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jay Weatherill]]
+|party = Labor SA
+|votes = 11,661
+|percentage = 52.4
+|change = −2.9
+}}
+{{Election box candidate AU party
+|candidate = [[Penny Pratt]]
+|party = Liberal SA
+|votes = 4,954
+|percentage = 22.3
+|change = −7.2
+}}
+{{Election box candidate AU party
+|candidate = John Noonan
+|party = SA-BEST
+|votes = 3,369
+|percentage = 15.1
+|change = +15.1
+}}
+{{Election box candidate AU party
+|candidate = Steffi Medrow
+|party = SA Greens
+|votes = 1,403
+|percentage = 6.3
+|change = −2.5
+}}
+{{Election box candidate AU party
+|candidate = Madeline McCaul
+|party = Dignity
+|votes = 537
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Vincent Scali
+|party = Independent
+|votes = 337
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 22,261
+|percentage = 94.9
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,195
+|percentage = 5.1
+|change = +1.7
+}}
+{{Election box turnout|votes=23,456|percentage=90.0|change=+5.0}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jay Weatherill]]
+|party = Labor SA
+|votes = 14,662
+|percentage = 65.9
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Penny Pratt]]
+|party = Liberal SA
+|votes = 7,599
+|percentage = 34.1
+|change = −1.5
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +1.5
+}}
+{{Election box end}}
+
+===Colton===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Colton|Colton]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Colton.html State Election Results – District Results for Colton], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Matt Cowdrey]]
+|party = Liberal SA
+|votes = 11,685
+|percentage = 47.6
+|change = −2.4
+}}
+{{Election box candidate AU party
+|candidate = Angela Vaughan
+|party = Labor SA
+|votes = 7,733
+|percentage = 31.5
+|change = −7.7
+}}
+{{Election box candidate AU party
+|candidate = Jassmine Wood
+|party = SA-BEST
+|votes = 3,459
+|percentage = 14.1
+|change = +14.1
+}}
+{{Election box candidate AU party
+|candidate = Paul Petherick
+|party = SA Greens
+|votes = 1,404
+|percentage = 5.7
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Ted Evans
+|party = Dignity
+|votes = 271
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 24,552
+|percentage = 96.8
+|change = −0.6
+}}
+{{Election box informal
+|votes = 808
+|percentage = 3.2
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 25,360
+|percentage = 91.9
+|change = +3.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Matt Cowdrey]]
+|party = Liberal SA
+|votes = 14,211
+|percentage = 57.9
+|change = +4.0
+}}
+{{Election box candidate AU party|
+|candidate = Angela Vaughan
+|party = Labor SA
+|votes = 10,341
+|percentage = 42.1
+|change = −4.0
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +4.0
+}}
+{{Election box end}}
+
+===Croydon===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Croydon (South Australia)|Croydon]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Croydon.html State Election Results – District Results for Croydon], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Malinauskas]]
+|party = Labor SA
+|votes = 11,739
+|percentage = 58.0
+|change = −2.3
+}}
+{{Election box candidate AU party
+|candidate = Daria Hextell
+|party = Liberal SA
+|votes = 3,185
+|percentage = 15.7
+|change = −7.8
+}}
+{{Election box candidate AU party
+|candidate = Julia Karpathakis
+|party = SA-BEST
+|votes = 2,125
+|percentage = 10.5
+|change = +10.5
+}}
+{{Election box candidate AU party
+|candidate = Nathan Lange
+|party = SA Greens
+|votes = 1,424
+|percentage = 7.0
+|change = −3.3
+}}
+{{Election box candidate AU party
+|candidate = Millie Hammerstein
+|party = Animal Justice
+|votes = 803
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Rachael Runner
+|party = Australian Conservatives (SA)
+|votes = 365
+|percentage = 1.8
+|change = −3.0
+}}
+{{Election box candidate AU party
+|candidate = Lucy McGinley
+|party = Dignity
+|votes = 241
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Michael Lesiw
+|party = Independent
+|votes = 176
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Gabor Gesti
+|party = Danig
+|votes = 172
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 20,230
+|percentage = 93.0
+|change = −3.4
+}}
+{{Election box informal
+|votes = 1,511
+|percentage = 7.0
+|change = +3.4
+}}
+{{Election box turnout
+|votes = 21,741
+|percentage = 88.3
+|change = +5.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Malinauskas]]
+|party = Labor SA
+|votes = 15,044
+|percentage = 74.4
+|change = +3.2
+}}
+{{Election box candidate AU party|
+|candidate = Daria Hextell
+|party = Liberal SA
+|votes = 5,186
+|percentage = 25.6
+|change = −3.2
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +3.2
+}}
+{{Election box end}}
+
+===Davenport===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Davenport|Davenport]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Davenport.html State Election Results – District Results for Davenport], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Murray (politician)|Steve Murray]]
+|party = Liberal SA
+|votes = 9,306
+|percentage = 42.1
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Jonette Thorsteinsen
+|party = Labor SA
+|votes = 5,275
+|percentage = 23.9
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = Karen Hockley
+|party = SA-BEST
+|votes = 4,604
+|percentage = 20.8
+|change = +20.8
+}}
+{{Election box candidate AU party
+|candidate = John Photakis
+|party = SA Greens
+|votes = 1,600
+|percentage = 7.2
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Dan Golding
+|party = Independent
+|votes = 1,317
+|percentage = 6.0
+|change = +6.0
+}}
+{{Election box formal
+|votes = 22,102
+|percentage = 96.5
+|change = −1.3
+}}
+{{Election box informal
+|votes = 792
+|percentage = 3.5
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 22,894
+|percentage = 92.3
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steve Murray (politician)|Steve Murray]]
+|party = Liberal SA
+|votes = 12,992
+|percentage = 58.8
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Jonette Thorsteinsen
+|party = Labor SA
+|votes = 9,110
+|percentage = 41.2
+|change = +0.7
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −0.7
+}}
+{{Election box end}}
+
+===Dunstan===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Dunstan|Dunstan]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Dunstan.html State Election Results – District Results for Dunstan], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steven Marshall]]
+|party = Liberal SA
+|votes = 10,517
+|percentage = 47.0
+|change = −3.4
+}}
+{{Election box candidate AU party
+|candidate = Matt Loader
+|party = Labor SA
+|votes = 6,514
+|percentage = 29.1
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Jack Noonan
+|party = SA-BEST
+|votes = 2,901
+|percentage = 13.0
+|change = +13.0
+}}
+{{Election box candidate AU party
+|candidate = Harriet De Kok
+|party = SA Greens
+|votes = 1,892
+|percentage = 8.4
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = [[Ben Wilson (Australian footballer)|Ben Wilson]]
+|party = Dignity
+|votes = 571
+|percentage = 2.5
+|change = +0.4
+}}
+{{Election box formal
+|votes = 22,395
+|percentage = 97.4
+|change = −0.4
+}}
+{{Election box informal
+|votes = 599
+|percentage = 2.6
+|change = +0.4
+}}
+{{Election box turnout
+|votes = 22,994
+|percentage = 90.5
+|change = +1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steven Marshall]]
+|party = Liberal SA
+|votes = 12,566
+|percentage = 56.1
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Matt Loader
+|party = Labor SA
+|votes = 9,829
+|percentage = 43.9
+|change = −2.5
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +2.5
+}}
+{{Election box end}}
+
+===Elder===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Elder|Elder]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Elder.html State Election Results – District Results for Elder], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Carolyn Habib]]
+|party = Liberal SA
+|votes = 9,812
+|percentage = 42.3
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = [[Annabel Digance]]
+|party = Labor SA
+|votes = 7,347
+|percentage = 31.7
+|change = −2.3
+}}
+{{Election box candidate AU party
+|candidate = Michael Slattery
+|party = SA-BEST
+|votes = 3,257
+|percentage = 14.0
+|change = +14.0
+}}
+{{Election box candidate AU party
+|candidate = Jody Moate
+|party = SA Greens
+|votes = 1,679
+|percentage = 7.2
+|change = −3.5
+}}
+{{Election box candidate AU party
+|candidate = Shawn Van Groesen
+|party = Australian Conservatives (SA)
+|votes = 669
+|percentage = 2.9
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Nick Schumi
+|party = Dignity
+|votes = 433
+|percentage = 1.9
+|change = −1.3
+}}
+{{Election box formal
+|votes = 23,197
+|percentage = 96.7
+|change = −0.2
+}}
+{{Election box informal
+|votes = 794
+|percentage = 3.3
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 23,991
+|percentage = 91.9
+|change = +2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Carolyn Habib]]
+|party = Liberal SA
+|votes = 12,609
+|percentage = 54.4
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Annabel Digance]]
+|party = Labor SA
+|votes = 10,588
+|percentage = 45.6
+|change = −0.3
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +0.3
+}}
+{{Election box end}}
+
+===Elizabeth===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Elizabeth (South Australia)|Elizabeth]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Elizabeth.html State Election Results – District Results for Elizabeth], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 11,828
+|percentage = 51.0
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Phil Gallasch
+|party = SA-BEST
+|votes = 4,351
+|percentage = 18.8
+|change = +18.8
+}}
+{{Election box candidate AU party
+|candidate = Sharka Byrne
+|party = Liberal SA
+|votes = 4,083
+|percentage = 17.6
+|change = −11.3
+}}
+{{Election box candidate AU party
+|candidate = Wendy Morgan
+|party = SA Greens
+|votes = 1,570
+|percentage = 6.8
+|change = −0.7
+}}
+{{Election box candidate AU party
+|candidate = John Mathiesen
+|party = Australian Conservatives (SA)
+|votes = 1,353
+|percentage = 5.8
+|change = −5.2
+}}
+{{Election box formal
+|votes = 23,185
+|percentage = 94.3
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,401
+|percentage = 5.7
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 24,586
+|percentage = 86.6
+|change = +2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 15,686
+|percentage = 67.7
+|change = +6.6
+}}
+{{Election box candidate AU party
+|candidate = Sharka Byrne
+|party = Liberal SA
+|votes = 7,499
+|percentage = 32.3
+|change = −6.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 14,808
+|percentage = 63.9
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Phil Gallasch
+|party = SA-BEST
+|votes = 8,377
+|percentage = 36.1
+|change = +36.1
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = No
+}}
+{{Election box end}}
+
+===Enfield===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Enfield|Enfield]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Enfield.html State Election Results – District Results for Enfield], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John Rau]]
+|party = Labor SA
+|votes = 8,882
+|percentage = 40.9
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = Deepa Mathew
+|party = Liberal SA
+|votes = 5,761
+|percentage = 26.6
+|change = −10.5
+}}
+{{Election box candidate AU party
+|candidate = Carol Martin
+|party = SA-BEST
+|votes = 4,004
+|percentage = 18.5
+|change = +18.5
+}}
+{{Election box candidate AU party
+|candidate = Cassie Alvey
+|party = SA Greens
+|votes = 1,802
+|percentage = 8.3
+|change = −0.0
+}}
+{{Election box candidate AU party
+|candidate = Steve Edmonds
+|party = Australian Conservatives (SA)
+|votes = 718
+|percentage = 3.3
+|change = −2.9
+}}
+{{Election box candidate AU party
+|candidate = Emma Cresdee
+|party = Dignity
+|votes = 526
+|percentage = 2.4
+|change = +2.1
+}}
+{{Election box formal
+|votes = 21,693
+|percentage = 95.5
+|change = −0.7
+}}
+{{Election box informal
+|votes = 1,017
+|percentage = 4.5
+|change = +0.7
+}}
+{{Election box turnout
+|votes = 22,710
+|percentage = 88.6
+|change = +6.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John Rau]]
+|party = Labor SA
+|votes = 12,554
+|percentage = 57.9
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Deepa Mathew
+|party = Liberal SA
+|votes = 9,139
+|percentage = 42.1
+|change = −2.3
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +2.3
+}}
+{{Election box end}}
+
+===Finniss===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Finniss|Finniss]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Finniss.html State Election Results – District Results for Finniss], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Basham]]
+|party = Liberal SA
+|votes = 9,319
+|percentage = 43.6
+|change = −8.6
+}}
+{{Election box candidate AU party
+|candidate = Joe Hill
+|party = SA-BEST
+|votes = 5,515
+|percentage = 25.8
+|change = +25.8
+}}
+{{Election box candidate AU party
+|candidate = Russell Skinner
+|party = Labor SA
+|votes = 3,648
+|percentage = 17.1
+|change = −7.5
+}}
+{{Election box candidate AU party
+|candidate = Marc Mullette
+|party = SA Greens
+|votes = 1,670
+|percentage = 7.8
+|change = −4.3
+}}
+{{Election box candidate AU party
+|candidate = Bruce Hicks
+|party = Australian Conservatives (SA)
+|votes = 1,207
+|percentage = 5.7
+|change = −4.9
+}}
+{{Election box formal
+|votes = 21,359
+|percentage = 97.2
+|change = +0.1
+}}
+{{Election box informal
+|votes = 626
+|percentage = 2.8
+|change = −0.1
+}}
+{{Election box turnout
+|votes = 21,985
+|percentage = 92.3
+|change = +2.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Basham]]
+|party = Liberal SA
+|votes = 13,718
+|percentage = 64.2
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Russell Skinner
+|party = Labor SA
+|votes = 7,641
+|percentage = 35.8
+|change = −1.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[David Basham]]
+|party = Liberal SA
+|votes = 11,669
+|percentage = 54.6
+|change = −8.5
+}}
+{{Election box candidate AU party|
+|candidate = Joe Hill
+|party = SA-BEST
+|votes = 9,690
+|percentage = 45.4
+|change = +45.4
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===Flinders===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Flinders|Flinders]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Flinders.html State Election Results – District Results for Flinders], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Treloar]]
+|party = Liberal SA
+|votes = 13,565
+|percentage = 68.2
+|change = −3.5
+}}
+{{Election box candidate AU party
+|candidate = Julie Watson
+|party = Labor SA
+|votes = 3,598
+|percentage = 18.1
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Ian Dudley
+|party = SA Greens
+|votes = 1,429
+|percentage = 7.2
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Tony Parker
+|party = Australian Conservatives (SA)
+|votes = 1,300
+|percentage = 6.5
+|change = +0.2
+}}
+{{Election box formal
+|votes = 19,892
+|percentage = 97.0
+|change = −0.6
+}}
+{{Election box informal
+|votes = 606
+|percentage = 3.0
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 20,498
+|percentage = 90.1
+|change = +0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Treloar]]
+|party = Liberal SA
+|votes = 15,176
+|percentage = 76.3
+|change = −2.6
+}}
+{{Election box candidate AU party|
+|candidate = Julie Watson
+|party = Labor SA
+|votes = 4,716
+|percentage = 23.7
+|change = +2.6
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −2.6
+}}
+{{Election box end}}
+
+===Florey===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Florey|Florey]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Florey.html State Election Results – District Results for Florey], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Rik Morris
+|party = Labor SA
+|votes = 7,451
+|percentage = 32.8
+|change = −17.1
+}}
+{{Election box candidate AU party
+|candidate = [[Frances Bedford]]
+|party = Independent
+|votes = 6,962
+|percentage = 30.6
+|change = +30.6
+}}
+{{Election box candidate AU party
+|candidate = Gagan Sharma
+|party = Liberal SA
+|votes = 4,768
+|percentage = 21.0
+|change = −13.4
+}}
+{{Election box candidate AU party
+|candidate = John Peake
+|party = Australian Conservatives (SA)
+|votes = 1,132
+|percentage = 5.0
+|change = −4.1
+}}
+{{Election box candidate AU party
+|candidate = Adam Gatt
+|party = SA Greens
+|votes = 1,101
+|percentage = 4.8
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = Geoff Russell
+|party = Animal Justice
+|votes = 885
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box candidate AU party
+|candidate = Suzi Waechter
+|party = Dignity
+|votes = 418
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 22,717
+|percentage = 93.3
+|change = −2.8
+}}
+{{Election box informal
+|votes = 1,621
+|percentage = 6.7
+|change = +2.8
+}}
+{{Election box turnout
+|votes = 24,338
+|percentage = 91.0
+|change = −0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Rik Morris
+|party = Labor SA
+|votes = 13,852
+|percentage = 61.0
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Gagan Sharma
+|party = Liberal SA
+|votes = 8,865
+|percentage = 39.0
+|change = −1.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Frances Bedford]]
+|party = Independent
+|votes = 12,746
+|percentage = 56.1
+|change = +56.1
+}}
+{{Election box candidate AU party|
+|candidate = Rik Morris
+|party = Labor SA
+|votes = 9,971
+|percentage = 43.9
+|change = −15.2
+}}
+{{Election box gain AU party|
+|winner = Independent
+|loser = Labor SA
+|swing = No
+}}
+{{Election box end}}
+
+===Frome===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Frome|Frome]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Frome.html State Election Results – District Results for Frome], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Geoff Brock]]
+|party = Independent
+|votes = 9,516
+|percentage = 46.0
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Kendall Jackson
+|party = Liberal SA
+|votes = 7,929
+|percentage = 38.3
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Annette Elliot
+|party = Labor SA
+|votes = 2,077
+|percentage = 10.0
+|change = −2.4
+}}
+{{Election box candidate AU party
+|candidate = Paul Birkwood
+|party = SA Greens
+|votes = 622
+|percentage = 3.0
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Cat Connor
+|party = Dignity
+|votes = 556
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box formal
+|votes = 20,700
+|percentage = 96.7
+|change = −0.9
+}}
+{{Election box informal
+|votes = 717
+|percentage = 3.3
+|change = +0.9
+}}
+{{Election box turnout
+|votes = 21,417
+|percentage = 91.8
+|change = −1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Kendall Jackson
+|party = Liberal SA
+|votes = 12,648
+|percentage = 61.1
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Annette Elliot
+|party = Labor SA
+|votes = 8,052
+|percentage = 38.9
+|change = −1.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Geoff Brock]]
+|party = Independent
+|votes = 12,043
+|percentage = 58.2
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Kendall Jackson
+|party = Liberal SA
+|votes = 8,657
+|percentage = 41.8
+|change = +1.2
+}}
+{{Election box hold AU party|
+|winner = Independent
+|swing = −1.2
+}}
+{{Election box end}}
+
+===Gibson===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Gibson|Gibson]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Gibson.html State Election Results – District Results for Gibson], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Corey Wingard]]
+|party = Liberal SA
+|votes = 10,965
+|percentage = 48.1
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Matthew Carey
+|party = Labor SA
+|votes = 5,843
+|percentage = 25.6
+|change = −9.1
+}}
+{{Election box candidate AU party
+|candidate = [[Kris Hanna]]
+|party = SA-BEST
+|votes = 4,107
+|percentage = 18.0
+|change = +18.0
+}}
+{{Election box candidate AU party
+|candidate = Gwydion Rozitisolds
+|party = SA Greens
+|votes = 1,326
+|percentage = 5.8
+|change = −3.0
+}}
+{{Election box candidate AU party
+|candidate = Garry Connor
+|party = Dignity
+|votes = 570
+|percentage = 2.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 22,811
+|percentage = 96.8
+|change = −0.6
+}}
+{{Election box informal
+|votes = 762
+|percentage = 3.2
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 23,573
+|percentage = 91.3
+|change = +3.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Corey Wingard]]
+|party = Liberal SA
+|votes = 13,537
+|percentage = 59.3
+|change = +5.6
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Carey
+|party = Labor SA
+|votes = 9,274
+|percentage = 40.7
+|change = −5.6
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +5.6
+}}
+{{Election box end}}
+
+===Giles===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Giles|Giles]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Giles.html State Election Results – District Results for Giles], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|party = Labor SA
+|votes = 9,176
+|percentage = 47.0
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Tom Antonio
+|party = SA-BEST
+|votes = 5,070
+|percentage = 25.9
+|change = +25.9
+}}
+{{Election box candidate AU party
+|candidate = Mark Walsh
+|party = Liberal SA
+|votes = 3,611
+|percentage = 18.5
+|change = −20.8
+}}
+{{Election box candidate AU party
+|candidate = Anna Taylor
+|party = SA Greens
+|votes = 713
+|percentage = 3.6
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Cheryl Kaminski
+|party = Australian Conservatives (SA)
+|votes = 502
+|percentage = 2.6
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = Cyanne Westerman
+|party = Dignity
+|votes = 470
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box formal
+|votes = 19,542
+|percentage = 96.7
+|change = −0.3
+}}
+{{Election box informal
+|votes = 662
+|percentage = 3.3
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 20,204
+|percentage = 86.0
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|party = Labor SA
+|votes = 12,732
+|percentage = 65.2
+|change = +10.0
+}}
+{{Election box candidate AU party
+|candidate = Mark Walsh
+|party = Liberal SA
+|votes = 6,810
+|percentage = 34.8
+|change = −10.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|party = Labor SA
+|votes = 11,222
+|percentage = 57.4
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = Tom Antonio
+|party = SA-BEST
+|votes = 8,320
+|percentage = 42.6
+|change = +42.6
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +2.2
+}}
+{{Election box end}}
+
+===Hammond===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Hammond|Hammond]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Hammond.html State Election Results – District Results for Hammond], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 11,475
+|percentage = 52.0
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = Kelly Gladigau
+|party = SA-BEST
+|votes = 5,010
+|percentage = 22.7
+|change = +22.7
+}}
+{{Election box candidate AU party
+|candidate = Mat O'Brien
+|party = Labor SA
+|votes = 3,560
+|percentage = 16.1
+|change = −7.7
+}}
+{{Election box candidate AU party
+|candidate = Simon Hope
+|party = SA Greens
+|votes = 1,062
+|percentage = 4.8
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Declan Paton
+|party = Australian Conservatives (SA)
+|votes = 954
+|percentage = 4.3
+|change = −4.6
+}}
+{{Election box formal
+|votes = 22,061
+|percentage = 96.3
+|change = −0.5
+}}
+{{Election box informal
+|votes = 843
+|percentage = 3.7
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 22,904
+|percentage = 91.5
+|change = +5.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 15,325
+|percentage = 69.5
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Mat O'Brien
+|party = Labor SA
+|votes = 6,736
+|percentage = 30.5
+|change = −2.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 13,697
+|percentage = 62.1
+|change = −4.7
+}}
+{{Election box candidate AU party|
+|candidate = Kelly Gladigau
+|party = SA-BEST
+|votes = 8,364
+|percentage = 37.9
+|change = +37.9
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===Hartley===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Hartley|Hartley]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Hartley.html State Election Results – District Results for Hartley], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Vincent Tarzia]]
+|party = Liberal SA
+|votes = 8,619
+|percentage = 40.4
+|change = −7.3
+}}
+{{Election box candidate AU party
+|candidate = [[Nick Xenophon]]
+|party = SA-BEST
+|votes = 5,319
+|percentage = 24.9
+|change = +24.9
+}}
+{{Election box candidate AU party
+|candidate = [[Grace Portolesi]]
+|party = Labor SA
+|votes = 5,117
+|percentage = 24.0
+|change = −15.4
+}}
+{{Election box candidate AU party
+|candidate = Lauren Zwaans
+|party = SA Greens
+|votes = 1,028
+|percentage = 4.8
+|change = −3.1
+}}
+{{Election box candidate AU party
+|candidate = Marijka Ryan
+|party = Independent
+|votes = 526
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Bob Jackson
+|party = Australian Conservatives (SA)
+|votes = 475
+|percentage = 2.2
+|change = −2.8
+}}
+{{Election box candidate AU party
+|candidate = Rick Neagle
+|party = Dignity
+|votes = 239
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 21,323
+|percentage = 95.3
+|change = −1.6
+}}
+{{Election box informal
+|votes = 1,061
+|percentage = 4.7
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 22,384
+|percentage = 91.4
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Vincent Tarzia]]
+|party = Liberal SA
+|votes = 12,316
+|percentage = 57.8
+|change = +4.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Grace Portolesi]]
+|party = Labor SA
+|votes = 9,007
+|percentage = 42.2
+|change = −4.7
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +4.7
+}}
+{{Election box end}}
+
+===Heysen===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Heysen|Heysen]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Heysen.html State Election Results – District Results for Heysen], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Josh Teague]]
+|party = Liberal SA
+|votes = 9,227
+|percentage = 40.7
+|change = −13.4
+}}
+{{Election box candidate AU party
+|candidate = John Illingworth
+|party = SA-BEST
+|votes = 5,514
+|percentage = 24.3
+|change = +24.3
+}}
+{{Election box candidate AU party
+|candidate = Tony Webb
+|party = Labor SA
+|votes = 4,123
+|percentage = 18.2
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Lynton Vonow
+|party = SA Greens
+|votes = 2,557
+|percentage = 11.3
+|change = −8.3
+}}
+{{Election box candidate AU party
+|candidate = Lynette Stevenson
+|party = Australian Conservatives (SA)
+|votes = 785
+|percentage = 3.5
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Andrew Ey
+|party = Dignity
+|votes = 467
+|percentage = 2.1
+|change = −2.7
+}}
+{{Election box formal
+|votes = 22,673
+|percentage = 96.7
+|change = −0.6
+}}
+{{Election box informal
+|votes = 767
+|percentage = 3.3
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 23,440
+|percentage = 93.7
+|change = +2.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Josh Teague]]
+|party = Liberal SA
+|votes = 13,259
+|percentage = 58.5
+|change = −3.8
+}}
+{{Election box candidate AU party
+|candidate = Tony Webb
+|party = Labor SA
+|votes = 9,414
+|percentage = 41.5
+|change = +3.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Josh Teague]]
+|party = Liberal SA
+|votes = 11,749
+|percentage = 51.8
+|change = −10.4
+}}
+{{Election box candidate AU party|
+|candidate = John Illingworth
+|party = SA-BEST
+|votes = 10,924
+|percentage = 48.2
+|change = +48.2
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===Hurtle Vale===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Hurtle Vale|Hurtle Vale]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Hurtle_Vale.html State Election Results – District Results for Hurtle Vale], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nat Cook]]
+|party = Labor SA
+|votes = 9,668
+|percentage = 42.0
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = Aaron Duff
+|party = Liberal SA
+|votes = 7,239
+|percentage = 31.5
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = Michael O'Brien
+|party = SA-BEST
+|votes = 3,648
+|percentage = 15.9
+|change = +15.9
+}}
+{{Election box candidate AU party
+|candidate = Nikki Mortier
+|party = SA Greens
+|votes = 1,123
+|percentage = 4.9
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = Bruce Malcolm
+|party = Australian Conservatives (SA)
+|votes = 885
+|percentage = 3.8
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Donovan Cresdee
+|party = Dignity
+|votes = 446
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box formal
+|votes = 23,009
+|percentage = 95.3
+|change = −1.2
+}}
+{{Election box informal
+|votes = 1,137
+|percentage = 4.7
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 24,146
+|percentage = 92.5
+|change = +3.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Nat Cook]]
+|party = Labor SA
+|votes = 12,726
+|percentage = 55.3
+|change = +4.0
+}}
+{{Election box candidate AU party|
+|candidate = Aaron Duff
+|party = Liberal SA
+|votes = 10,283
+|percentage = 44.7
+|change = −4.0
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +4.0
+}}
+{{Election box end}}
+
+===Kaurna===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Kaurna|Kaurna]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Kaurna.html State Election Results – District Results for Kaurna], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Chris Picton]]
+|party = Labor SA
+|votes = 13,162
+|percentage = 57.6
+|change = +10.9
+}}
+{{Election box candidate AU party
+|candidate = Simon McMahon
+|party = Liberal SA
+|votes = 7,342
+|percentage = 32.1
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Sean Cullen-MacAskill
+|party = SA Greens
+|votes = 2,358
+|percentage = 10.3
+|change = +1.7
+}}
+{{Election box formal
+|votes = 22,862
+|percentage = 95.7
+|change = −0.9
+}}
+{{Election box informal
+|votes = 1,025
+|percentage = 4.3
+|change = +0.9
+}}
+{{Election box turnout
+|votes = 23,887
+|percentage = 91.0
+|change = +7.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Chris Picton]]
+|party = Labor SA
+|votes = 14,843
+|percentage = 64.9
+|change = +5.7
+}}
+{{Election box candidate AU party|
+|candidate = Simon McMahon
+|party = Liberal SA
+|votes = 8,019
+|percentage = 35.1
+|change = −5.7
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +5.7
+}}
+{{Election box end}}
+
+===Kavel===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Kavel|Kavel]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Kavel.html State Election Results – District Results for Kavel], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dan Cregan]]
+|party = Liberal SA
+|votes = 10,374
+|percentage = 48.1
+|change = −6.3
+}}
+{{Election box candidate AU party
+|candidate = Andrew Stratford
+|party = SA-BEST
+|votes = 4,217
+|percentage = 19.6
+|change = +19.6
+}}
+{{Election box candidate AU party
+|candidate = Glen Dallimore
+|party = Labor SA
+|votes = 3,436
+|percentage = 15.9
+|change = −6.0
+}}
+{{Election box candidate AU party
+|candidate = Ian Grosser
+|party = SA Greens
+|votes = 1,963
+|percentage = 9.1
+|change = −7.2
+}}
+{{Election box candidate AU party
+|candidate = Louise Pfeiffer
+|party = Animal Justice
+|votes = 644
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Howard Hollow
+|party = Australian Conservatives (SA)
+|votes = 615
+|percentage = 2.9
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Cristina Rodert
+|party = Dignity
+|votes = 313
+|percentage = 1.5
+|change = +0.9
+}}
+{{Election box formal
+|votes = 21,562
+|percentage = 96.4
+|change = −0.8
+}}
+{{Election box informal
+|votes = 816
+|percentage = 3.6
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 22,378
+|percentage = 92.7
+|change = +4.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dan Cregan]]
+|party = Liberal SA
+|votes = 13,965
+|percentage = 64.8
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Glen Dallimore
+|party = Labor SA
+|votes = 7,597
+|percentage = 35.2
+|change = −1.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Dan Cregan]]
+|party = Liberal SA
+|votes = 12,878
+|percentage = 59.7
+|change = −4.1
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Stratford
+|party = SA-BEST
+|votes = 8,684
+|percentage = 40.3
+|change = +40.3
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===King===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of King (South Australia)|King]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/King.html State Election Results – District Results for King], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Paula Luethen]]
+|party = Liberal SA
+|votes = 8,932
+|percentage = 36.8
+|change = −4.7
+}}
+{{Election box candidate AU party
+|candidate = Julie Duncan
+|party = Labor SA
+|votes = 8,298
+|percentage = 34.1
+|change = −7.0
+}}
+{{Election box candidate AU party
+|candidate = Giles Rositano
+|party = SA-BEST
+|votes = 4,519
+|percentage = 18.6
+|change = +18.6
+}}
+{{Election box candidate AU party
+|candidate = Damon Adams
+|party = SA Greens
+|votes = 1,412
+|percentage = 5.8
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Gary Balfort
+|party = Australian Conservatives (SA)
+|votes = 1,138
+|percentage = 4.7
+|change = −3.7
+}}
+{{Election box formal
+|votes = 24,299
+|percentage = 96.0
+|change = −0.3
+}}
+{{Election box informal
+|votes = 1,016
+|percentage = 4.0
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 25,315
+|percentage = 93.1
+|change = +4.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Paula Luethen]]
+|party = Liberal SA
+|votes = 12,328
+|percentage = 50.7
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Julie Duncan
+|party = Labor SA
+|votes = 11,971
+|percentage = 49.3
+|change = −0.7
+}}
+{{Election box gain AU party|
+|winner = Liberal SA
+|loser = Labor SA
+|swing = +0.7
+}}
+{{Election box end}}
+
+===Lee===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Lee|Lee]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Lee.html State Election Results – District Results for Lee], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Mullighan]]
+|party = Labor SA
+|votes = 9,845
+|percentage = 42.5
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Steven Rypp
+|party = Liberal SA
+|votes = 8,203
+|percentage = 35.4
+|change = −5.5
+}}
+{{Election box candidate AU party
+|candidate = Andy Legrand
+|party = SA-BEST
+|votes = 2,953
+|percentage = 12.7
+|change = +12.7
+}}
+{{Election box candidate AU party
+|candidate = Patrick O'Sullivan
+|party = SA Greens
+|votes = 1,023
+|percentage = 4.4
+|change = −1.6
+}}
+{{Election box candidate AU party
+|candidate = Vicki Jessop
+|party = Australian Conservatives (SA)
+|votes = 731
+|percentage = 3.2
+|change = −0.7
+}}
+{{Election box candidate AU party
+|candidate = Tiffany Littler
+|party = Dignity
+|votes = 304
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Aristidis Kerpelis
+|party = Danig
+|votes = 127
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 23,186
+|percentage = 95.6
+|change = −1.0
+}}
+{{Election box informal
+|votes = 1,065
+|percentage = 4.4
+|change = +1.0
+}}
+{{Election box turnout
+|votes = 24,251
+|percentage = 91.5
+|change = +2.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Mullighan]]
+|party = Labor SA
+|votes = 12,485
+|percentage = 53.8
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Steven Rypp
+|party = Liberal SA
+|votes = 10,701
+|percentage = 46.2
+|change = −2.3
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +2.3
+}}
+{{Election box end}}
+
+===Light===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Light|Light]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Light.html State Election Results – District Results for Light], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Piccolo]]
+|party = Labor SA
+|votes = 11,906
+|percentage = 52.8
+|change = +6.0
+}}
+{{Election box candidate AU party
+|candidate = Karen McColl
+|party = Liberal SA
+|votes = 7,527
+|percentage = 33.4
+|change = −7.0
+}}
+{{Election box candidate AU party
+|candidate = Felicity Green
+|party = SA Greens
+|votes = 1,606
+|percentage = 7.1
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Carl Teusner
+|party = Australian Conservatives (SA)
+|votes = 1,525
+|percentage = 6.8
+|change = −0.3
+}}
+{{Election box formal
+|votes = 22,564
+|percentage = 95.9
+|change = −1.2
+}}
+{{Election box informal
+|votes = 953
+|percentage = 4.1
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 23,517
+|percentage = 90.5
+|change = +8.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tony Piccolo]]
+|party = Labor SA
+|votes = 13,516
+|percentage = 59.9
+|change = +5.9
+}}
+{{Election box candidate AU party|
+|candidate = Karen McColl
+|party = Liberal SA
+|votes = 9,048
+|percentage = 40.1
+|change = −5.9
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +5.9
+}}
+{{Election box end}}
+
+===MacKillop===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of MacKillop|MacKillop]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/MacKillop.html State Election Results – District Results for MacKillop], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nick McBride]]
+|party = Liberal SA
+|votes = 11,346
+|percentage = 54.8
+|change = −10.2
+}}
+{{Election box candidate AU party
+|candidate = Tracy Hill
+|party = SA-BEST
+|votes = 3,902
+|percentage = 18.8
+|change = +18.8
+}}
+{{Election box candidate AU party
+|candidate = Hilary Wigg
+|party = Labor SA
+|votes = 2,022
+|percentage = 9.8
+|change = −4.9
+}}
+{{Election box candidate AU party
+|candidate = Richard Bateman
+|party = Australian Conservatives (SA)
+|votes = 1,799
+|percentage = 8.7
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Jon Ey
+|party = Independent
+|votes = 1,142
+|percentage = 5.5
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Donella Peters
+|party = SA Greens
+|votes = 492
+|percentage = 2.4
+|change = −3.3
+}}
+{{Election box formal
+|votes = 20,703
+|percentage = 95.9
+|change = −1.2
+}}
+{{Election box informal
+|votes = 882
+|percentage = 4.1
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 21,585
+|percentage = 92.4
+|change = −0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nick McBride]]
+|party = Liberal SA
+|votes = 15,519
+|percentage = 75.0
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Hilary Wigg
+|party = Labor SA
+|votes = 5,184
+|percentage = 25.0
+|change = +1.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Nick McBride]]
+|party = Liberal SA
+|votes = 13,995
+|percentage = 67.6
+|change = −9.1
+}}
+{{Election box candidate AU party|
+|candidate = Tracy Hill
+|party = SA-BEST
+|votes = 6,708
+|percentage = 32.4
+|change = +32.4
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===Mawson===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Mawson|Mawson]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Mawson.html State Election Results – District Results for Mawson], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Andy Gilfillan
+|party = Liberal SA
+|votes = 7,697
+|percentage = 34.7
+|change = −9.7
+}}
+{{Election box candidate AU party
+|candidate = [[Leon Bignell]]
+|party = Labor SA
+|votes = 7,688
+|percentage = 34.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Hazel Wainwright
+|party = SA-BEST
+|votes = 4,142
+|percentage = 18.7
+|change = +18.7
+}}
+{{Election box candidate AU party
+|candidate = Ami-Louise Harrison
+|party = SA Greens
+|votes = 1,789
+|percentage = 8.1
+|change = −3.4
+}}
+{{Election box candidate AU party
+|candidate = Heidi Greaves
+|party = Australian Conservatives (SA)
+|votes = 867
+|percentage = 3.9
+|change = −4.7
+}}
+{{Election box formal
+|votes = 22,183
+|percentage = 96.7
+|change = −0.4
+}}
+{{Election box informal
+|votes = 760
+|percentage = 3.3
+|change = +0.4
+}}
+{{Election box turnout
+|votes = 22,943
+|percentage = 91.6
+|change = +3.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leon Bignell]]
+|party = Labor SA
+|votes = 11,149
+|percentage = 50.3
+|change = +4.5
+}}
+{{Election box candidate AU party|
+|candidate = Andy Gilfillan
+|party = Liberal SA
+|votes = 11,034
+|percentage = 49.7
+|change = −4.5
+}}
+{{Election box gain AU party|
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +4.5
+}}
+{{Election box end}}
+
+===Morialta===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Morialta|Morialta]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Morialta.html State Election Results – District Results for Morialta], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|party = Liberal SA
+|votes = 10,332
+|percentage = 44.3
+|change = −11.2
+}}
+{{Election box candidate AU party
+|candidate = Peter Field
+|party = Labor SA
+|votes = 5,146
+|percentage = 22.1
+|change = −5.6
+}}
+{{Election box candidate AU party
+|candidate = James Sadler
+|party = SA-BEST
+|votes = 4,645
+|percentage = 19.9
+|change = +19.9
+}}
+{{Election box candidate AU party
+|candidate = Simon Roberts-Thomson
+|party = SA Greens
+|votes = 1,525
+|percentage = 6.5
+|change = −4.3
+}}
+{{Election box candidate AU party
+|candidate = Matt Smith
+|party = Australian Conservatives (SA)
+|votes = 854
+|percentage = 3.7
+|change = −2.3
+}}
+{{Election box candidate AU party
+|candidate = Tim Farrow
+|party = Dignity
+|votes = 560
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Peter Smythe
+|party = Independent
+|votes = 240
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,302
+|percentage = 95.9
+|change = −1.3
+}}
+{{Election box informal
+|votes = 1,007
+|percentage = 4.1
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 24,309
+|percentage = 93.5
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|party = Liberal SA
+|votes = 14,151
+|percentage = 60.7
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Peter Field
+|party = Labor SA
+|votes = 9,151
+|percentage = 39.3
+|change = +1.5
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −1.5
+}}
+{{Election box end}}
+
+===Morphett===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Morphett|Morphett]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Morphett.html State Election Results – District Results for Morphett], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Patterson]]
+|party = Liberal SA
+|votes = 9,576
+|percentage = 41.4
+|change = −11.1
+}}
+{{Election box candidate AU party
+|candidate = Mark Siebentritt
+|party = Labor SA
+|votes = 5,929
+|percentage = 25.6
+|change = −7.1
+}}
+{{Election box candidate AU party
+|candidate = [[Duncan McFetridge]]
+|party = Independent
+|votes = 3,288
+|percentage = 14.2
+|change = +14.2
+}}
+{{Election box candidate AU party
+|candidate = Simon Jones
+|party = SA-BEST
+|votes = 2,790
+|percentage = 12.1
+|change = +12.1
+}}
+{{Election box candidate AU party
+|candidate = Chris Crabbe
+|party = SA Greens
+|votes = 1,187
+|percentage = 5.1
+|change = −4.9
+}}
+{{Election box candidate AU party
+|candidate = Monica Kwan
+|party = Dignity
+|votes = 379
+|percentage = 1.6
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,149
+|percentage = 96.7
+|change = −0.2
+}}
+{{Election box informal
+|votes = 785
+|percentage = 3.3
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 23,934
+|percentage = 90.7
+|change = +2.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Patterson]]
+|party = Liberal SA
+|votes = 13,998
+|percentage = 60.5
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Mark Siebentritt
+|party = Labor SA
+|votes = 9,151
+|percentage = 39.5
+|change = −2.6
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +2.6
+}}
+{{Election box end}}
+
+===Mount Gambier===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Mount Gambier|Mount Gambier]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Mount_Gambier.html State Election Results – District Results for Mount Gambier], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Troy Bell (politician)|Troy Bell]]
+|party = Independent
+|votes = 8,314
+|percentage = 38.7
+|change = +38.7
+}}
+{{Election box candidate AU party
+|candidate = Craig Marsh
+|party = Liberal SA
+|votes = 5,163
+|percentage = 24.0
+|change = −27.7
+}}
+{{Election box candidate AU party
+|candidate = Kate Amoroso
+|party = SA-BEST
+|votes = 3,385
+|percentage = 15.8
+|change = +15.8
+}}
+{{Election box candidate AU party
+|candidate = Isabel Scriven
+|party = Labor SA
+|votes = 2,118
+|percentage = 9.9
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Richard Sage
+|party = Independent
+|votes = 1,250
+|percentage = 5.8
+|change = +5.8
+}}
+{{Election box candidate AU party
+|candidate = Gavin Clarke
+|party = SA Greens
+|votes = 665
+|percentage = 3.1
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Gregg Bisset
+|party = Australian Conservatives (SA)
+|votes = 464
+|percentage = 2.2
+|change = −2.9
+}}
+{{Election box candidate AU party
+|candidate = Lance Jones
+|party = Dignity
+|votes = 121
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 21,480
+|percentage = 94.4
+|change = −2.8
+}}
+{{Election box informal
+|votes = 1,266
+|percentage = 5.6
+|change = +2.8
+}}
+{{Election box turnout
+|votes = 22,746
+|percentage = 91.8
+|change = +2.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Craig Marsh
+|party = Liberal SA
+|votes = 14,705
+|percentage = 68.5
+|change = −2.9
+}}
+{{Election box candidate AU party
+|candidate = Isabel Scriven
+|party = Labor SA
+|votes = 6,775
+|percentage = 31.5
+|change = +2.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Troy Bell (politician)|Troy Bell]]
+|party = Independent
+|votes = 12,946
+|percentage = 60.3
+|change = +60.3
+}}
+{{Election box candidate AU party|
+|candidate = Craig Marsh
+|party = Liberal SA
+|votes = 8,534
+|percentage = 39.7
+|change = −31.7
+}}
+{{Election box gain AU party|
+|winner = Independent
+|loser = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===Narungga===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Narungga|Narungga]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Narungga.html State Election Results – District Results for Narungga], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Fraser Ellis]]
+|party = Liberal SA
+|votes = 10,269
+|percentage = 46.5
+|change = −7.0
+}}
+{{Election box candidate AU party
+|candidate = Sam Davies
+|party = SA-BEST
+|votes = 5,378
+|percentage = 24.3
+|change = +24.3
+}}
+{{Election box candidate AU party
+|candidate = Douglas Milera
+|party = Labor SA
+|votes = 3,734
+|percentage = 16.9
+|change = −9.6
+}}
+{{Election box candidate AU party
+|candidate = [[Rebecca Hewett]]
+|party = Australian Conservatives (SA)
+|votes = 2,012
+|percentage = 9.1
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Jason Swales
+|party = SA Greens
+|votes = 700
+|percentage = 3.2
+|change = +0.3
+}}
+{{Election box formal
+|votes = 22,093
+|percentage = 95.9
+|change = −0.5
+}}
+{{Election box informal
+|votes = 937
+|percentage = 4.1
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 23,030
+|percentage = 93.6
+|change = +0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Fraser Ellis]]
+|party = Liberal SA
+|votes = 14,883
+|percentage = 67.4
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Douglas Milera
+|party = Labor SA
+|votes = 7,210
+|percentage = 32.6
+|change = −3.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Fraser Ellis]]
+|party = Liberal SA
+|votes = 13,136
+|percentage = 59.5
+|change = −4.6
+}}
+{{Election box candidate AU party|
+|candidate = Sam Davies
+|party = SA-BEST
+|votes = 8,957
+|percentage = 40.5
+|change = +40.5
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+===Newland===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Newland|Newland]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Newland.html State Election Results – District Results for Newland], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Richard Harvey (politician)|Richard Harvey]]
+|party = Liberal SA
+|votes = 8,376
+|percentage = 36.6
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = [[Tom Kenyon]]
+|party = Labor SA
+|votes = 7,770
+|percentage = 34.0
+|change = −7.1
+}}
+{{Election box candidate AU party
+|candidate = Rajini Vasan
+|party = SA-BEST
+|votes = 3,730
+|percentage = 16.3
+|change = +16.3
+}}
+{{Election box candidate AU party
+|candidate = Stephanie Stewart
+|party = SA Greens
+|votes = 1,274
+|percentage = 5.6
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Martin Leedham
+|party = Australian Conservatives (SA)
+|votes = 1,011
+|percentage = 4.4
+|change = −3.8
+}}
+{{Election box candidate AU party
+|candidate = Sandra Williams
+|party = Dignity
+|votes = 366
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Shane Bailey
+|party = Independent
+|votes = 354
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 22,881
+|percentage = 95.6
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,050
+|percentage = 4.4
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 23,931
+|percentage = 92.4
+|change = +1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Richard Harvey (politician)|Richard Harvey]]
+|party = Liberal SA
+|votes = 11,888
+|percentage = 52.0
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Tom Kenyon]]
+|party = Labor SA
+|votes = 10,993
+|percentage = 48.0
+|change = −1.8
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +1.8
+}}
+{{Election box end}}
+
+===Playford===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Playford|Playford]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Playford.html State Election Results – District Results for Playford], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Brown (Australian politician)|Michael Brown]]
+|party = Labor SA
+|votes = 10,551
+|percentage = 47.2
+|change = −4.9
+}}
+{{Election box candidate AU party
+|candidate = Hemant Dave
+|party = Liberal SA
+|votes = 4,679
+|percentage = 20.9
+|change = −10.4
+}}
+{{Election box candidate AU party
+|candidate = [[Helen Szuty]]
+|party = SA-BEST
+|votes = 4,455
+|percentage = 19.9
+|change = +19.9
+}}
+{{Election box candidate AU party
+|candidate = Brock Le Cerf
+|party = SA Greens
+|votes = 1,346
+|percentage = 6.0
+|change = −1.1
+}}
+{{Election box candidate AU party
+|candidate = Shane Sheoran
+|party = Australian Conservatives (SA)
+|votes = 1,325
+|percentage = 5.9
+|change = −3.5
+}}
+{{Election box formal
+|votes = 22,356
+|percentage = 95.0
+|change = −1.0
+}}
+{{Election box informal
+|votes = 1,175
+|percentage = 5.0
+|change = +1.0
+}}
+{{Election box turnout
+|votes = 23,531
+|percentage = 89.2
+|change = +2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Brown (Australian politician)|Michael Brown]]
+|party = Labor SA
+|votes = 14,827
+|percentage = 66.3
+|change = +4.6
+}}
+{{Election box candidate AU party|
+|candidate = Hemant Dave
+|party = Liberal SA
+|votes = 7,529
+|percentage = 33.7
+|change = −4.6
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +4.6
+}}
+{{Election box end}}
+
+===Port Adelaide===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Port Adelaide|Port Adelaide]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Port_Adelaide.html State Election Results – District Results for Port Adelaide], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Susan Close]]
+|party = Labor SA
+|votes = 11,396
+|percentage = 47.9
+|change = −3.1
+}}
+{{Election box candidate AU party
+|candidate = Chad McLaren
+|party = Liberal SA
+|votes = 4,432
+|percentage = 18.6
+|change = −9.2
+}}
+{{Election box candidate AU party
+|candidate = Gary Johanson
+|party = SA-BEST
+|votes = 4,419
+|percentage = 18.6
+|change = +18.6
+}}
+{{Election box candidate AU party
+|candidate = Danica Moors
+|party = SA Greens
+|votes = 1,400
+|percentage = 5.9
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Nicholas Hancock
+|party = Animal Justice
+|votes = 930
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box candidate AU party
+|candidate = Bryan Tingey
+|party = Dignity
+|votes = 568
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Bruce Hambour
+|party = Australian Conservatives (SA)
+|votes = 495
+|percentage = 2.1
+|change = −3.7
+}}
+{{Election box candidate AU party
+|candidate = Peter Matthews
+|party = Danig
+|votes = 163
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 23,803
+|percentage = 94.2
+|change = −2.2
+}}
+{{Election box informal
+|votes = 1,462
+|percentage = 5.8
+|change = +2.2
+}}
+{{Election box turnout
+|votes = 25,265
+|percentage = 90.6
+|change = +5.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Susan Close]]
+|party = Labor SA
+|votes = 15,895
+|percentage = 66.8
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Chad McLaren
+|party = Liberal SA
+|votes = 7,908
+|percentage = 33.2
+|change = −2.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Susan Close]]
+|party = Labor SA
+|votes = 14,550
+|percentage = 61.1
+|change = −2.9
+}}
+{{Election box candidate AU party|
+|candidate = Gary Johanson
+|party = SA-BEST
+|votes = 9,253
+|percentage = 38.9
+|change = +38.9
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = No
+}}
+{{Election box end}}
+
+===Ramsay===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Ramsay|Ramsay]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Ramsay.html State Election Results – District Results for Ramsay], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Zoe Bettison]]
+|party = Labor SA
+|votes = 11,055
+|percentage = 49.6
+|change = −6.0
+}}
+{{Election box candidate AU party
+|candidate = Tarnia George
+|party = SA-BEST
+|votes = 4,090
+|percentage = 18.3
+|change = +18.3
+}}
+{{Election box candidate AU party
+|candidate = Nick Charles
+|party = Liberal SA
+|votes = 3,605
+|percentage = 16.2
+|change = −9.3
+}}
+{{Election box candidate AU party
+|candidate = Mark Aldridge
+|party = Independent
+|votes = 1,539
+|percentage = 6.9
+|change = +6.9
+}}
+{{Election box candidate AU party
+|candidate = Brett Ferris
+|party = SA Greens
+|votes = 1,082
+|percentage = 4.9
+|change = −2.6
+}}
+{{Election box candidate AU party
+|candidate = Domenico Ialeggio
+|party = Australian Conservatives (SA)
+|votes = 936
+|percentage = 4.2
+|change = −7.3
+}}
+{{Election box formal
+|votes = 22,307
+|percentage = 93.6
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,528
+|percentage = 6.4
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 23,835
+|percentage = 88.9
+|change = +3.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Zoe Bettison]]
+|party = Labor SA
+|votes = 15,374
+|percentage = 68.9
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Nick Charles
+|party = Liberal SA
+|votes = 6,933
+|percentage = 31.1
+|change = −1.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Zoe Bettison]]
+|party = Labor SA
+|votes = 14,600
+|percentage = 65.5
+|change = −2.3
+}}
+{{Election box candidate AU party|
+|candidate = Tarnia George
+|party = SA-BEST
+|votes = 7,707
+|percentage = 34.5
+|change = +34.5
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = No
+}}
+{{Election box end}}
+
+===Reynell===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Reynell|Reynell]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Reynell.html State Election Results – District Results for Reynell], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Katrine Hildyard]]
+|party = Labor SA
+|votes = 9,784
+|percentage = 47.0
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = [[Laura Curran (Australian politician)|Laura Curran]]
+|party = Liberal SA
+|votes = 4,452
+|percentage = 21.4
+|change = −8.1
+}}
+{{Election box candidate AU party
+|candidate = Joanne Mausolf
+|party = SA-BEST
+|votes = 3,679
+|percentage = 17.7
+|change = +17.7
+}}
+{{Election box candidate AU party
+|candidate = Daniel Jury
+|party = SA Greens
+|votes = 1,357
+|percentage = 6.5
+|change = −2.3
+}}
+{{Election box candidate AU party
+|candidate = David Sires
+|party = Australian Conservatives (SA)
+|votes = 860
+|percentage = 4.1
+|change = −5.0
+}}
+{{Election box candidate AU party
+|candidate = Anna Tree
+|party = Dignity
+|votes = 682
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box formal
+|votes = 20,814
+|percentage = 94.2
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,281
+|percentage = 5.8
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 22,095
+|percentage = 89.0
+|change = +2.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Katrine Hildyard]]
+|party = Labor SA
+|votes = 13,427
+|percentage = 64.5
+|change = +3.4
+}}
+{{Election box candidate AU party|
+|candidate = [[Laura Curran (Australian politician)|Laura Curran]]
+|party = Liberal SA
+|votes = 7,387
+|percentage = 35.5
+|change = −3.4
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +3.4
+}}
+{{Election box end}}
+
+===Schubert===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Schubert|Schubert]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Schubert.html State Election Results – District Results for Schubert], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephan Knoll]]
+|party = Liberal SA
+|votes = 11,203
+|percentage = 47.9
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = David Haebich
+|party = Labor SA
+|votes = 5,199
+|percentage = 22.2
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Paul Brown
+|party = SA-BEST
+|votes = 4,577
+|percentage = 19.6
+|change = +19.6
+}}
+{{Election box candidate AU party
+|candidate = Dave Irving
+|party = SA Greens
+|votes = 1,222
+|percentage = 5.2
+|change = −4.2
+}}
+{{Election box candidate AU party
+|candidate = Rikki Lambert
+|party = Australian Conservatives (SA)
+|votes = 1,183
+|percentage = 5.1
+|change = −6.5
+}}
+{{Election box formal
+|votes = 23,384
+|percentage = 96.4
+|change = −0.7
+}}
+{{Election box informal
+|votes = 879
+|percentage = 3.6
+|change = +0.7
+}}
+{{Election box turnout
+|votes = 24,263
+|percentage = 94.3
+|change = +3.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephan Knoll]]
+|party = Liberal SA
+|votes = 15,042
+|percentage = 64.3
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = David Haebich
+|party = Labor SA
+|votes = 8,342
+|percentage = 35.7
+|change = −2.0
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +2.0
+}}
+{{Election box end}}
+
+===Stuart===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Stuart|Stuart]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Stuart.html State Election Results – District Results for Stuart], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 14,157
+|percentage = 69.7
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Khatija Thomas
+|party = Labor SA
+|votes = 4,698
+|percentage = 23.1
+|change = +0.0
+}}
+{{Election box candidate AU party
+|candidate = Brendan Fitzgerald
+|party = SA Greens
+|votes = 1,460
+|percentage = 7.2
+|change = +2.4
+}}
+{{Election box formal
+|votes = 20,315
+|percentage = 96.9
+|change = −0.6
+}}
+{{Election box informal
+|votes = 646
+|percentage = 3.1
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 20,961
+|percentage = 89.5
+|change = −2.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 14,847
+|percentage = 73.1
+|change = +3.0
+}}
+{{Election box candidate AU party|
+|candidate = Khatija Thomas
+|party = Labor SA
+|votes = 5,468
+|percentage = 26.9
+|change = −3.0
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +3.0
+}}
+{{Election box end}}
+
+===Taylor===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Taylor|Taylor]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Taylor.html State Election Results – District Results for Taylor], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jon Gee]]
+|party = Labor SA
+|votes = 9,786
+|percentage = 43.6
+|change = −4.3
+}}
+{{Election box candidate AU party
+|candidate = Sonja Taylor
+|party = SA-BEST
+|votes = 5,644
+|percentage = 25.1
+|change = +25.1
+}}
+{{Election box candidate AU party
+|candidate = Sarika Sharma
+|party = Liberal SA
+|votes = 4,308
+|percentage = 19.2
+|change = −13.0
+}}
+{{Election box candidate AU party
+|candidate = Kate Randell
+|party = SA Greens
+|votes = 1,491
+|percentage = 6.6
+|change = −0.5
+}}
+{{Election box candidate AU party
+|candidate = Danny Bradley
+|party = Australian Conservatives (SA)
+|votes = 1,239
+|percentage = 5.5
+|change = −6.4
+}}
+{{Election box formal
+|votes = 22,468
+|percentage = 94.3
+|change = −1.4
+}}
+{{Election box informal
+|votes = 1,358
+|percentage = 5.7
+|change = +1.4
+}}
+{{Election box turnout
+|votes = 23,826
+|percentage = 86.7
+|change = +4.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jon Gee]]
+|party = Labor SA
+|votes = 13,660
+|percentage = 60.8
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Sarika Sharma
+|party = Liberal SA
+|votes = 8,808
+|percentage = 39.2
+|change = −2.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Jon Gee]]
+|party = Labor SA
+|votes = 12,516
+|percentage = 55.7
+|change = −2.8
+}}
+{{Election box candidate AU party|
+|candidate = Sonja Taylor
+|party = SA-BEST
+|votes = 9,952
+|percentage = 44.3
+|change = +44.3
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = No
+}}
+{{Election box end}}
+
+===Torrens===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Torrens|Torrens]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Torrens.html State Election Results – District Results for Torrens], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dana Wortley]]
+|party = Labor SA
+|votes = 9,981
+|percentage = 45.9
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Therese Kenny
+|party = Liberal SA
+|votes = 8,817
+|percentage = 40.5
+|change = −0.4
+}}
+{{Election box candidate AU party
+|candidate = Alex Dinovitser
+|party = SA Greens
+|votes = 1,668
+|percentage = 7.7
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = John Duthie
+|party = Dignity
+|votes = 1,289
+|percentage = 5.9
+|change = +5.5
+}}
+{{Election box formal
+|votes = 21,755
+|percentage = 95.8
+|change = −0.8
+}}
+{{Election box informal
+|votes = 946
+|percentage = 4.2
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 22,701
+|percentage = 90.4
+|change = +2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dana Wortley]]
+|party = Labor SA
+|votes = 11,872
+|percentage = 54.6
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Therese Kenny
+|party = Liberal SA
+|votes = 9,883
+|percentage = 45.4
+|change = −2.1
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +2.1
+}}
+{{Election box end}}
+
+===Unley===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Unley|Unley]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Unley.html State Election Results – District Results for Unley], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Pisoni]]
+|party = Liberal SA
+|votes = 12,103
+|percentage = 51.7
+|change = −3.3
+}}
+{{Election box candidate AU party
+|candidate = Geoff Phillips
+|party = Labor SA
+|votes = 5,382
+|percentage = 23.0
+|change = −6.7
+}}
+{{Election box candidate AU party
+|candidate = Anthony Olivier
+|party = SA-BEST
+|votes = 2,878
+|percentage = 12.3
+|change = +12.3
+}}
+{{Election box candidate AU party
+|candidate = John Wishart
+|party = SA Greens
+|votes = 2,222
+|percentage = 9.5
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Anne Watkins
+|party = Dignity
+|votes = 558
+|percentage = 2.4
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Dario Centrella
+|party = Stop Population Growth Now
+|votes = 284
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 23,427
+|percentage = 97.5
+|change = −0.6
+}}
+{{Election box informal
+|votes = 593
+|percentage = 2.5
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 24,020
+|percentage = 91.6
+|change = +2.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Pisoni]]
+|party = Liberal SA
+|votes = 14,355
+|percentage = 61.3
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Geoff Phillips
+|party = Labor SA
+|votes = 9,072
+|percentage = 38.7
+|change = −2.4
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +2.4
+}}
+{{Election box end}}
+
+===Waite===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Waite|Waite]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Waite.html State Election Results – District Results for Waite], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sam Duluk]]
+|party = Liberal SA
+|votes = 11,115
+|percentage = 45.2
+|change = −8.0
+}}
+{{Election box candidate AU party
+|candidate = [[Catherine Hutchesson]]
+|party = Labor SA
+|votes = 5,783
+|percentage = 23.5
+|change = −2.6
+}}
+{{Election box candidate AU party
+|candidate = Graham Davies
+|party = SA-BEST
+|votes = 3,870
+|percentage = 15.7
+|change = +15.7
+}}
+{{Election box candidate AU party
+|candidate = Brendan White
+|party = SA Greens
+|votes = 2,607
+|percentage = 10.6
+|change = −5.0
+}}
+{{Election box candidate AU party
+|candidate = John Duncan
+|party = Australian Conservatives (SA)
+|votes = 677
+|percentage = 2.8
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Cathi Tucker
+|party = Dignity
+|votes = 533
+|percentage = 2.2
+|change = +0.9
+}}
+{{Election box formal
+|votes = 24,585
+|percentage = 97.6
+|change = −0.3
+}}
+{{Election box informal
+|votes = 596
+|percentage = 2.4
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 25,181
+|percentage = 92.7
+|change = +2.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Sam Duluk]]
+|party = Liberal SA
+|votes = 14,211
+|percentage = 57.8
+|change = −2.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Catherine Hutchesson]]
+|party = Labor SA
+|votes = 10,374
+|percentage = 42.2
+|change = +2.3
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −2.3
+}}
+{{Election box end}}
+
+===West Torrens===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of West Torrens|West Torrens]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/West_Torrens.html State Election Results – District Results for West Torrens], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tom Koutsantonis]]
+|party = Labor SA
+|votes = 11,147
+|percentage = 50.3
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Helika Cruz
+|party = Liberal SA
+|votes = 7,082
+|percentage = 32.0
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Livio Forza
+|party = SA Greens
+|votes = 2,563
+|percentage = 11.6
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Phillip Beddall
+|party = Dignity
+|votes = 1,100
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Josh Dimas
+|party = Danig
+|votes = 270
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 22,162
+|percentage = 95.5
+|change = −1.2
+}}
+{{Election box informal
+|votes = 1,037
+|percentage = 4.5
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 23,199
+|percentage = 90.0
+|change = +3.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tom Koutsantonis]]
+|party = Labor SA
+|votes = 14,010
+|percentage = 63.2
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = Helika Cruz
+|party = Liberal SA
+|votes = 8,152
+|percentage = 36.8
+|change = −0.9
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +0.9
+}}
+{{Election box end}}
+
+===Wright===
+{{Election box begin
+|title=[[2018 South Australian state election]]: [[Electoral district of Wright|Wright]]<ref>[https://www.ecsa.sa.gov.au/html/results/2018/Wright.html State Election Results – District Results for Wright], ECSA.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Blair Boyer]]
+|party = Labor SA
+|votes = 9,449
+|percentage = 39.6
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = Luigi Mesisca
+|party = Liberal SA
+|votes = 7,407
+|percentage = 31.0
+|change = −7.1|swing = No
+}}
+{{Election box candidate AU party
+|candidate = Natasha Henningsen
+|party = SA-BEST
+|votes = 4,437
+|percentage = 18.6
+|change = +18.6
+}}
+{{Election box candidate AU party
+|candidate = Jennifer Harness
+|party = SA Greens
+|votes = 1,412
+|percentage = 5.9
+|change = −1.2
+}}
+{{Election box candidate AU party
+|candidate = Eric Dennis
+|party = Australian Conservatives (SA)
+|votes = 1,153
+|percentage = 4.8
+|change = −3.6
+}}
+{{Election box formal
+|votes = 23,858
+|percentage = 95.9
+|change = −0.3
+}}
+{{Election box informal
+|votes = 1,024
+|percentage = 4.1
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 24,882
+|percentage = 92.2
+|change = +4.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Blair Boyer]]
+|party = Labor SA
+|votes = 12,767
+|percentage = 53.5
+|change = −0.8
+}}
+{{Election box candidate AU party|
+|candidate = Luigi Mesisca
+|party = Liberal SA
+|votes = 11,091
+|percentage = 46.5
+|change = +0.8
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −0.8
+}}
+{{Election box end}}
+
+==Gallery==
+<gallery>
+File:2018 South Australian state election - SA-Best.svg|Vote strength of SA-Best party at the 2018 state election. Darker shades indicate stronger performances in the House of Assembly.
+File:2018 South Australian state election - Australian Conservatives.svg|Vote strength of the Australian Conservatives (SA) party at the 2018 state election. Darker shades of light blue indicate stronger performances in the House of Assembly.
+</gallery>
+
+==See also==
+* [[Candidates of the 2018 South Australian state election]]
+* [[Members of the South Australian House of Assembly, 2018–2022]]
+
+==References==
+{{reflist}}
+
+[[Category:Results of South Australian elections|2018]]
+[[Category:2018 elections in Australia]]
+[[Category:2018 in South Australia]]

@@ -1,0 +1,1708 @@
+{{Use dmy dates|date=April 2022}}
+{{short description|none}}
+This is a list of '''[[Electoral divisions of the Northern Territory|electoral division]] results for the [[2012 Northern Territory general election|Northern Territory 2012 General Election]]'''.
+
+==Overall results==
+
+{| class="wikitable"
+|+ NT Legislative Assembly ([[Instant-runoff voting|IRV]]) — Turnout 76.9% ([[Compulsory voting|CV]]) — [[Spoiled vote|Informal]] 3.2%<ref>{{cite web |url=http://www.ntec.nt.gov.au/ElectionLAgeneral/Results/Pages/default.aspx |title=Legislative Assembly results 2012 |publisher=NT Electoral Commission |date= |accessdate=3 September 2012 |archive-date=30 August 2012 |archive-url=https://web.archive.org/web/20120830160905/http://www.ntec.nt.gov.au/ElectionLAgeneral/Results/Pages/default.aspx |url-status=dead }}</ref><ref>[https://www.abc.net.au/elections/nt/2012/guide/preview.htm 2012 NT election guide: Antony Green ABC]</ref>
+! colspan=2 style="width:190px" | Party
+! style="width:70px;"| Votes
+! style="width:40px;"| %
+! style="width:40px;"| Swing
+! style="width:40px;"| Seats
+! style="width:40px;"| Change
+|-
+| {{Australian party style|CLP}}| &nbsp;
+| [[Country Liberal Party]]
+| align=right| 46,653
+| align=right| 50.6
+| align=right| +5.2
+| align=right| 16
+| align=right| +4
+|-
+| {{Australian party style|Labor}}| &nbsp;
+| [[Australian Labor Party (Northern Territory Branch)|Labor Party]]
+| align=right| 33,594
+| align=right| 36.5
+| align=right| −6.7
+| align=right| 8
+| align=right| −4
+|-
+| {{Australian party style|Greens}}| &nbsp;
+| [[Northern Territory Greens|NT Greens]]
+| align=right| 3,039
+| align=right| 3.3
+| align=right| −1.0
+| align=right| 0
+| align=right| 0
+|-
+| {{Australian party style|First Nations}}| &nbsp;
+| [[The First Nations Political Party]]
+| align=right| 2,048
+| align=right| 2.2
+| align=right| +2.2
+| align=right| 0
+| align=right| 0
+|-
+| {{Australian party style|Sex Party}}| &nbsp;
+| [[Australian Sex Party]]
+| align=right| 717
+| align=right| 0.8
+| align=right| +0.8
+| align=right| 0
+| align=right| 0
+|-
+| {{Australian party style|Independent}}| &nbsp;
+| Independents
+| align=right| 5,566
+| align=right| 6.0
+| align=right| −1.1
+| align=right| [[Electoral division of Nelson (Northern Territory)|1]]
+| align=right| 0
+|-
+| {{Australian party style|Other}}| &nbsp;
+| Other
+| align=right| 526
+| align=right| 0.6
+| align=right| +0.6
+| align=right| 0
+| align=right| 0
+|-
+| &nbsp;
+| Total
+| align=right| 92,143
+| align=right| &nbsp;
+| align=right| &nbsp;
+| align=right| '''25'''
+| align=right| 
+|-
+| {{Australian party style|CLP}}| &nbsp;
+| '''[[Country Liberal Party]]'''
+| align=right| 51,435
+| align=right| 55.8
+| align=right| +5.1
+| align=right| '''16'''
+| align=right| +4
+|-
+| {{Australian party style|Labor}}| &nbsp;
+| [[Australian Labor Party (Northern Territory Branch)|Labor Party]]
+| align=right| 40,709
+| align=right| 44.2
+| align=right| −5.1
+| align=right| 8
+| align=right| −4
+|}
+
+== Results by Electoral Division ==
+
+=== Arafura ===
+{{Election box begin|float=right
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Arafura|Arafura]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Francis Xavier Kurrupuwu|Francis Maralampuwi Xavier]]
+|votes = 1,308
+|percentage = 43.1
+|change = +6.6
+}}
+
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Dean Rioli]]
+|votes = 1,104
+|percentage = 36.4
+|change = −9.7
+}}
+
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = George Pascoe
+|votes = 426
+|percentage = 14.1
+|change = +14.1
+}}
+
+{{Election box candidate AU party
+|party = First Nations
+|candidate = Jeannie Gadambua
+|votes = 194
+|percentage = 6.4
+|change = +6.4
+}}
+
+{{Election box formal
+|votes = 3,032
+|percentage = 95.3
+|change = +1.3
+}}
+
+{{Election box informal
+|votes = 148
+|percentage = 4.7
+|change = −1.3
+}}
+
+{{Election box turnout
+|votes = 3,180
+|percentage = 58.1
+|change = −2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Francis Xavier Kurrupuwu|Francis Maralampuwi Xavier]]
+|votes = 1,547
+|percentage = 51.0
+|change = +15.0
+}}
+
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Dean Rioli]]
+|votes = 1,485
+|percentage = 49.0
+|change = −15.0
+}}
+
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +15.0
+}}
+
+{{Election box end}}
+The Labor member for Arafura, [[Marion Scrymgour]], announced her retirement from politics in March 2012, citing a desire to focus on community work.<ref>{{cite web|last=Hind|first=Rick|title=Scrymgour to pull the plug on politics|url=https://www.abc.net.au/news/2012-03-19/scrymgour-to-call-time-on-political-career/3898274|publisher=[[Australian Broadcasting Corporation]]|date=19 March 2012|accessdate=22 September 2012}}</ref> Having represented the seat since 2001, Scrymgour had been Deputy Chief Minister from 2007 to February 2009, when she resigned from the Labor Party after difficulties in her Education portfolio. Having rejoined the ALP in August following [[Alison Anderson]]'s move to the crossbenches, Scrymgour's battle with [[thyroid cancer]] and the death of her father had contributed to a decreased public presence and she did not return to the ministry.<ref>{{cite web|last=Green|first=Antony|authorlink=Antony Green|title=Retiring MPs|work=Northern Territory Votes 2012|publisher=[[Australian Broadcasting Corporation]]|url=https://www.abc.net.au/elections/nt/2012/guide/departingmps.htm|date=2012|accessdate=22 September 2012}}</ref>
+
+To replace Scrymgour, Labor nominated former [[Australian rules football]]er [[Dean Rioli]], whose uncle [[Maurice Rioli]] had been Scrymgour's predecessor in the seat.<ref>{{cite news|last=Byrne|first=Conor|title=Labor recruits footy player for Arafura|newspaper=[[NT News]]|date=8 April 2012|accessdate=22 September 2012|url=http://www.ntnews.com.au/article/2012/04/08/297991_ntnews.html}}</ref> The Country Liberals endorsed the deputy chair of the [[Tiwi Land Council]], [[Francis Xavier Kurrupuwu|Francis Maralampuwi Xavier]], a fellow [[Tiwi Islands|Tiwi Islander]] who was also related to Rioli; Xavier had been a former Labor preselection candidate who had defected to the conservative side of politics.<ref>{{cite news|last=Aikman|first=Amos|title=Northern Territory cry over loss of faith in progressives|newspaper=[[The Australian]]|url=https://www.theaustralian.com.au/nation/politics/northern-territory-cry-over-loss-of-faith-in-progressives/news-story/d04da396f3571cfd560d5c6f5fde16e0|access-date=22 September 2012|url-access=subscription|date=27 August 2012}}</ref> The Greens nominated George Pascoe, who had previously contested the seat in 2005, while the new First Nations Party nominated Jeannie Gadambua.
+
+Arafura was one of the seats that was too close to call on election night, and together with [[Electoral division of Stuart|Stuart]] it remained in doubt for some days after the election. The CLP's sizeable primary vote lead was narrowed by a strong flow of Greens preferences to Labor,<ref>{{cite web|url=http://www.nt.gov.au/ntec/Arafura.htm?ts=1348305499|title=Division of Arafura|publisher=NT Electoral Commission|work=NT General Election 2012|accessdate=22 September 2012}}</ref> although the First Nations Party, in common with most other seats it contested, directed preferences to the CLP.<ref>{{cite news|last=Skelton|first=Russell|title=NT Libs slammed for vicious tactics|url=https://www.brisbanetimes.com.au/opinion/political-news/nt-libs-slammed-for-vicious-tactics-20120824-24s2g.html#|date=25 August 2012|newspaper=[[Brisbane Times]]|accessdate=22 September 2012}}</ref> Xavier led Rioli by 148 votes when election night counting finished, but this was narrowed to 47 during counting the following week.<ref>{{cite news|last=Aikman|first=Amos|title=It's down to the wire in the islands, desert|url=https://www.theaustralian.com.au/nation/politics/its-down-to-the-wire-in-the-islands-desert/news-story/a7171c9021d05865b83824cf199c3cf8|newspaper=[[The Australian]]|date=29 August 2012|url-access=subscription|access-date=22 September 2012}}</ref> Xavier's final margin over Rioli was 62 votes, which amounted to a 15 per cent swing to the Country Liberals.<ref>{{cite news|last=Aikman|first=Amos|title=Indigenous MPs want local control of schools, councils|url=https://www.theaustralian.com.au/nation/indigenous-mps-want-local-control-of-schools-councils/news-story/0021969d1459671bc55392e85c4d4b1d|newspaper=[[The Australian]]|date=3 September 2012|url-access=subscription|access-date=22 September 2012}}</ref> This was the first time Labor had lost Arafura since its creation in 1983.
+{{clear right}}
+
+=== Araluen ===
+{{Election box begin|float=right
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Araluen|Araluen]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Robyn Lambley]]
+|votes = 2,487
+|percentage = 68.7
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Adam Findlay
+|votes = 848
+|percentage = 23.4
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = First Nations
+|candidate = Edan Baxter
+|votes = 285
+|percentage = 7.9
+|change = +7.9
+}}
+{{Election box formal
+|votes = 3,620
+|percentage = 96.4
+|change = −1.2
+}}
+{{Election box informal
+|votes = 137
+|percentage = 3.6
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 3,757
+|percentage = 78.0
+|change = −0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Robyn Lambley]]
+|votes = 2,612
+|percentage = 72.2
+|change = −2.5
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Adam Findlay
+|votes = 1,008
+|percentage = 27.8
+|change = +2.5
+}}
+{{Election box hold AU party
+|winner = CLP
+|loser = 
+|swing = −2.5
+}}
+{{Election box end}}
+The sitting member for [[Alice Springs]]-based Araluen, [[Robyn Lambley]], had won the seat for the CLP at a [[2010 Araluen by-election|2010 by-election]], triggered by the resignation of former opposition leader [[Jodeen Carney]]. The Labor candidate was local chef Adam Findlay, who had also contested the by-election.<ref>{{cite news|url=http://www.ntnews.com.au/article/2010/09/14/179201_ntnews.html|title=Labor names Araluen candidate|date=14 September 2010|newspaper=[[NT News]]|accessdate=22 September 2012}}</ref> Araluen was the CLP's safest seat,<ref>{{cite web|url=https://www.abc.net.au/elections/nt/2010/araluen/|title=2010 Araluen By-election|last=Green|first=Antony|authorlink=Antony Green|work=[[Australian Broadcasting Corporation|ABC Elections]]|accessdate=22 September 2012}}</ref> although Findlay made opposition to the Angela Pamela [[uranium mine]] a central plank of his campaign.<ref>{{cite news|last=Finnane|first=Kieran|url=http://www.alicespringsnews.com.au/2012/06/14/local-labor-always-opposed-u-mine-at-angela-pamela-araluen-alp-candidate-adam-findlay/|title=Local Labor always opposed u-mine|newspaper=Alice Springs News Online|accessdate=22 September 2012}}</ref> The First Nations Party nominated Edan Baxter, a musician, entrepreneur and former candidate for local council,<ref>{{cite news|last=Sleath|first=Emma|title=Meet the candidate: Edan Baxter|newspaper=[[ABC News (Australia)|ABC News]]|url=http://www.abc.net.au/local/stories/2012/03/04/3445261.htm|date=4 March 2012|accessdate=22 September 2012}}</ref> who was one of the party's two non-indigenous candidates.<ref>{{cite news|last=Finnane|first=Kieran|title=Black power: voices from the bush have made themselves heard|newspaper=Alice Springs News Online|url=https://www.alicespringsnews.com.au/2012/08/30/black-power-voices-from-the-bush-have-made-themselves-heard/|date=30 August 2012|accessdate=22 September 2012}}</ref>
+
+The absence of a Greens candidate saw all candidates increase their share of the primary vote. Araluen was one of four seats that saw a two-party-preferred swing towards Labor, together with [[Electoral division of Fannie Bay|Fannie Bay]], [[Electoral division of Greatorex|Greatorex]] and [[Electoral division of Sanderson|Sanderson]], although the result was an improvement on Lambley's by-election margin. Following the election, Lambley surprised observers by defeating existing deputy leader [[Kezia Purick]] in a party room ballot and becoming Deputy Chief Minister, a decision that was attributed to the desire to have a rural MP as the deputy.<ref>{{cite news|url=http://blogs.crikey.com.au/northern/2012/08/29/nt-poll-fallout-mills-rolled-over-deputy-henderson-falls-on-sword/|title=NT election fallout: Mills gets "technical", CLP rolls deputy into ditch|last=Gosford|first=Bob|newspaper=[[Crikey]]|date=29 August 2012|accessdate=22 September 2012}}</ref>
+{{clear right}}
+
+=== Arnhem ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Arnhem|Arnhem]] 
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Larisa Lee]]
+|votes = 1,366
+|percentage = 55.3
+|change = n/a
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Malarndirri McCarthy]]
+|votes = 1,102
+|percentage = 44.7
+|change = n/a
+}}
+{{Election box formal
+|votes = 2,468
+|percentage = 97.0
+|change = n/a
+}}
+{{Election box informal
+|votes = 76
+|percentage = 3.0
+|change = n/a
+}}
+{{Election box turnout
+|votes = 2,544
+|percentage = 51.9
+|change = n/a
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = n/a
+}}
+{{Election box end}}
+
+=== Barkly ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Barkly|Barkly]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Gerry McCarthy]]
+|votes = 1,450
+|percentage = 45.2
+|change = −15.8
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rebecca Healy
+|votes = 1,162
+|percentage = 36.2
+|change = +8.7
+}}
+{{Election box candidate AU party
+|party = First Nations
+|candidate = Valda Shannon
+|votes = 467
+|percentage = 14.5
+|change = +14.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Stewart Wiley
+|votes = 131
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box formal
+|votes = 3,210
+|percentage = 96.3
+|change = +1.0
+}}
+{{Election box informal
+|votes = 122
+|percentage = 3.7
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 3,332
+|percentage = 64.9
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Gerry McCarthy]]
+|votes = 1,849
+|percentage = 57.6
+|change = −8.0
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rebecca Healy
+|votes = 1,485
+|percentage = 42.4
+|change = +8.0
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −8.0
+}}
+{{Election box end}}
+
+=== Blain ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Blain|Blain]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Terry Mills (Australian politician)|Terry Mills]]
+|votes = 2,462
+|percentage = 61.6
+|change = 0.0
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Geoff Bahnert
+|votes = 1,343
+|percentage = 33.6
+|change = −4.9
+}}
+{{Election box candidate AU party
+|party = First Nations
+|candidate = Daniel Fejo
+|votes = 194
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box formal
+|votes = 3,999
+|percentage = 96.6
+|change = +1.7
+}}
+{{Election box informal
+|votes = 142
+|percentage = 3.4
+|change = −1.7
+}}
+{{Election box turnout
+|votes = 4,141
+|percentage = 83.2
+|change = +3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Terry Mills (Australian politician)|Terry Mills]]
+|votes = 2,529
+|percentage = 63.2
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Geoff Bahnert
+|votes = 1,470
+|percentage = 36.8
+|change = −1.7
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +1.7
+}}
+{{Election box end}}
+
+=== Braitling ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Braitling|Braitling]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Adam Giles]]
+|votes = 2,372
+|percentage = 67.6
+|change = +9.3
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Deborah Rock
+|votes = 613
+|percentage = 17.5
+|change = +4.7
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Barbara Shaw
+|votes = 321
+|percentage = 9.1
+|change = −5.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Colin Furphy
+|votes = 204
+|percentage = 5.8
+|change = +5.8
+}}
+{{Election box formal
+|votes = 3,510
+|percentage = 97.6
+|change = +0.4
+}}
+{{Election box informal
+|votes = 88
+|percentage = 2.4
+|change = −0.4
+}}
+{{Election box turnout
+|votes = 3,598
+|percentage = 76.8
+|change = +3.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Adam Giles]]
+|votes = 2,585
+|percentage = 73.6
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Deborah Rock
+|votes = 925
+|percentage = 26.4
+|change = −0.2
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +0.2
+}}
+{{Election box end}}
+
+=== Brennan ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Brennan|Brennan]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Chandler (politician)|Peter Chandler]]
+|votes = 2,683
+|percentage = 64.2
+|change = +11.6
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Russell Jeffrey]]
+|votes = 1,493
+|percentage = 35.8
+|change = −11.6
+}}
+{{Election box formal
+|votes = 4,176
+|percentage = 97.7
+|change = +1.9
+}}
+{{Election box informal
+|votes = 99
+|percentage = 2.3
+|change = −1.9
+}}
+{{Election box turnout
+|votes = 4,275
+|percentage = 84.5
+|change = +4.2
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +11.6
+}}
+{{Election box end}}
+
+=== Casuarina ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Casuarina|Casuarina]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Kon Vatskalis]]
+|votes = 2,512
+|percentage = 59.3
+|change = −4.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Jane Jackson
+|votes = 1,724
+|percentage = 40.7
+|change = +4.9
+}}
+{{Election box formal
+|votes = 4,236
+|percentage = 97.9
+|change = +3.0
+}}
+{{Election box informal
+|votes = 89
+|percentage = 2.1
+|change = −3.0
+}}
+{{Election box turnout
+|votes = 4,325
+|percentage = 86.0
+|change = +1.9
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −4.9
+}}
+{{Election box end}}
+
+=== Daly ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Daly|Daly]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Gary Higgins]]
+|votes = 1,892
+|percentage = 51.1
+|change = +14.2
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Rob Knight (politician)|Rob Knight]]
+|votes = 1,445
+|percentage = 39.0
+|change = −7.9
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = David Pollock
+|votes = 187
+|percentage = 5.1
+|change = −3.8
+}}
+{{Election box candidate AU party
+|party = First Nations
+|candidate = Bill Risk
+|votes = 109
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Trevor Jenkins
+|votes = 68
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 3,701
+|percentage = 94.5
+|change = −0.8
+}}
+{{Election box informal
+|votes = 214
+|percentage = 5.5
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 3,915
+|percentage = 73.5
+|change = −0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Gary Higgins]]
+|votes = 2,025
+|percentage = 54.7
+|change = +10.5
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Rob Knight (politician)|Rob Knight]]
+|votes = 1,676
+|percentage = 45.3
+|change = −10.5
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = −4.9
+}}
+{{Election box end}}
+
+=== Drysdale ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Drysdale|Drysdale]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Lia Finocchiaro]]
+|votes = 2,336
+|percentage = 56.5
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[James Burke (Australian politician)|James Burke]]
+|votes = 1,142
+|percentage = 27.6
+|change = −6.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Ross Bohlin]]
+|votes = 657
+|percentage = 15.9
+|change = +15.9
+}}
+{{Election box formal
+|votes = 4,135
+|percentage = 96.8
+|change = +0.4
+}}
+{{Election box informal
+|votes = 137
+|percentage = 3.2
+|change = −0.4
+}}
+{{Election box turnout
+|votes = 4,272
+|percentage = 82.5
+|change = +2.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Lia Finocchiaro]]
+|votes = 2,699
+|percentage = 65.3
+|change = +5.1
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[James Burke (Australian politician)|James Burke]]
+|votes = 1,436
+|percentage = 34.7
+|change = −5.1
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +5.1
+}}
+{{Election box end}}
+
+=== Fannie Bay ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Fannie Bay|Fannie Bay]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Michael Gunner]]
+|votes = 1,945
+|percentage = 48.8
+|change = −2.3
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Tony Clementson
+|votes = 1,639
+|percentage = 41.1
+|change = −7.8
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Ken Bird
+|votes = 403
+|percentage = 10.1
+|change = +10.1
+}}
+{{Election box formal
+|votes = 3,987
+|percentage = 97.3
+|change = +2.6
+}}
+{{Election box informal
+|votes = 109
+|percentage = 2.7
+|change = −2.6
+}}
+{{Election box turnout
+|votes = 4,096
+|percentage = 84.0
+|change = +5.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Michael Gunner]]
+|votes = 2,263
+|percentage = 56.8
+|change = +5.7
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Tony Clementson
+|votes = 1,724
+|percentage = 43.2
+|change = −5.7
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = +5.7
+}}
+{{Election box end}}
+
+=== Fong Lim ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Fong Lim|Fong Lim]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Dave Tollner]]
+|votes = 2,050
+|percentage = 54.5
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Ashley Marsh
+|votes = 1,348
+|percentage = 35.8
+|change = −12.1
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Matt Haubrick
+|votes = 250
+|percentage = 6.6
+|change = +6.6
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Peter Burnheim
+|votes = 113
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 3,761
+|percentage = 97.0
+|change = +2.2
+}}
+{{Election box informal
+|votes = 116
+|percentage = 3.0
+|change = −2.2
+}}
+{{Election box turnout
+|votes = 3,877
+|percentage = 79.4
+|change = +3.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Dave Tollner]]
+|votes = 2,154
+|percentage = 57.3
+|change = +5.2
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Ashley Marsh
+|votes = 1,607
+|percentage = 42.7
+|change = −5.2
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +5.2
+}}
+{{Election box end}}
+
+=== Goyder ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Goyder|Goyder]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Kezia Purick]]
+|votes = 2,731
+|percentage = 62.2
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Damian Smith
+|votes = 1,291
+|percentage = 29.4
+|change = −12.2
+}}
+{{Election box candidate AU party
+|party = One Nation
+|candidate = John Kearney
+|votes = 368
+|percentage = 8.4
+|change = +8.4
+}}
+{{Election box formal
+|votes = 4,391
+|percentage = 96.9
+|change = +1.2
+}}
+{{Election box informal
+|votes = 142
+|percentage = 3.1
+|change = −1.2
+}}
+{{Election box turnout
+|votes = 4,533
+|percentage = 85.2
+|change = +2.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Kezia Purick]]
+|votes = 2,929
+|percentage = 66.7
+|change = +8.3
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Damian Smith
+|votes = 1,462
+|percentage = 33.3
+|change = −8.3
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +8.3
+}}
+{{Election box end}}
+
+=== Greatorex ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Greatorex|Greatorex]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Matt Conlan]]
+|votes = 1,991
+|percentage = 56.7
+|change = −4.5
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Rowan Foley
+|votes = 673
+|percentage = 19.2
+|change = −1.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Phil Walcott
+|votes = 512
+|percentage = 14.6
+|change = +14.6
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Evelyne Roullet
+|votes = 338
+|percentage = 9.6
+|change = −8.8
+}}
+{{Election box formal
+|votes = 3,514
+|percentage = 97.3
+|change = −0.3
+}}
+{{Election box informal
+|votes = 99
+|percentage = 2.7
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 3,613
+|percentage = 78.4
+|change = +1.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Matt Conlan]]
+|votes = 2,278
+|percentage = 64.8
+|change = −1.7
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Rowan Foley
+|votes = 1,236
+|percentage = 35.2
+|change = +1.7
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = −1.7
+}}
+{{Election box end}}
+
+=== Johnston ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Johnston|Johnston]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ken Vowles]]
+|votes = 1,799
+|percentage = 45.0
+|change = −13.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Jo Sangster
+|votes = 1,552
+|percentage = 38.8
+|change = −3.1
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Alana Parrott-Jolly
+|votes = 389
+|percentage = 9.7
+|change = +9.7
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Krystal Metcalf
+|votes = 169
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|party = One Nation
+|candidate = Peter Bussa
+|votes = 89
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box formal
+|votes = 3,998
+|percentage = 96.2
+|change = +1.2
+}}
+{{Election box informal
+|votes = 160
+|percentage = 2.5
+|change = −1.2
+}}
+{{Election box turnout
+|votes = 4,158
+|percentage = 85.2
+|change = +2.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ken Vowles]]
+|votes = 2,225
+|percentage = 55.7
+|change = −2.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Jo Sangster
+|votes = 1,773
+|percentage = 44.3
+|change = +2.5
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −2.5
+}}
+{{Election box end}}
+
+=== Karama ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Karama|Karama]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Delia Lawrie]]
+|votes = 2,072
+|percentage = 52.7
+|change = −3.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rohan Kelly
+|votes = 1,634
+|percentage = 41.5
+|change = +6.6
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Frances Elcoate
+|votes = 229
+|percentage = 5.8
+|change = +5.8
+}}
+{{Election box formal
+|votes = 3,935
+|percentage = 96.4
+|change = +0.5
+}}
+{{Election box informal
+|votes = 145
+|percentage = 3.6
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 4,080
+|percentage = 86.6
+|change = +2.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Delia Lawrie]]
+|votes = 2,219
+|percentage = 56.4
+|change = −4.4
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rohan Kelly
+|votes = 1,716
+|percentage = 43.6
+|change = +4.4
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −4.4
+}}
+{{Election box end}}
+
+=== Katherine ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Katherine|Katherine]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Willem Westra van Holthe]]
+|votes = 2,729
+|percentage = 66.1
+|change = +15.1
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Cerise King
+|votes = 864
+|percentage = 20.9
+|change = −10.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Teresa Cummings
+|votes = 537
+|percentage = 13.0
+|change = +13.0
+}}
+{{Election box formal
+|votes = 4,130
+|percentage = 98.2
+|change = +1.5
+}}
+{{Election box informal
+|votes = 77
+|percentage = 1.8
+|change = −1.5
+}}
+{{Election box turnout
+|votes = 4,207
+|percentage = 81.3
+|change = +5.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Willem Westra van Holthe]]
+|votes = 2,984
+|percentage = 72.3
+|change = +13.8
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Cerise King
+|votes = 1,146
+|percentage = 27.7
+|change = −13.8
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +13.8
+}}
+{{Election box end}}
+
+=== Namatjira ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Namatjira|Namatjira]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Alison Anderson]]
+|votes = 1,847
+|percentage = 63.2
+|change = n/a
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Des Rogers
+|votes = 824
+|percentage = 28.2
+|change = n/a
+}}
+{{Election box candidate AU party
+|party = First Nations
+|candidate = [[Warren H Williams]]
+|votes = 253
+|percentage = 8.7
+|change = n/a
+}}
+{{Election box formal
+|votes = 2,924
+|percentage = 95.3
+|change = n/a
+}}
+{{Election box informal
+|votes = 143
+|percentage = 4.7
+|change = n/a
+}}
+{{Election box turnout
+|votes = 3,067
+|percentage = 59.8
+|change = n/a
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Alison Anderson]]
+|votes = 2,006
+|percentage = 68.6
+|change = n/a
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Des Rogers
+|votes = 918
+|percentage = 31.4
+|change = n/a
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = n/a
+}}
+{{Election box end}}
+
+=== Nelson ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Nelson (Northern Territory)|Nelson]]
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Gerry Wood]]
+|votes = 1,988
+|percentage = 54.0
+|change = −18.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Judy Cole
+|votes = 1,436
+|percentage = 39.0
+|change = +19.9
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Sharon McAlear
+|votes = 255
+|percentage = 6.9
+|change = −1.7
+}}
+{{Election box formal
+|votes = 3,679
+|percentage = 98.1
+|change = +0.5
+}}
+{{Election box informal
+|votes = 72
+|percentage = 1.9
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 3,751
+|percentage = 79.6
+|change = +5.0
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = Judy Cole
+|party = CLP
+|votes = 2,477
+|percentage = 67.3
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Sharon McAlear
+|party = Labor NT
+|votes = 1,203
+|percentage = 32.7
+|change = +1.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Gerry Wood]]
+|votes = 2,177
+|percentage = 59.2
+|change = −19.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Judy Cole
+|votes = 1,502
+|percentage = 40.8
+|change = +19.5
+}}
+{{Election box hold AU party
+|winner = Independent
+|swing = −19.5
+}}
+{{Election box end}}
+
+=== Nhulunbuy ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Nhulunbuy|Nhulunbuy]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Lynne Walker (politician)|Lynne Walker]]
+|votes = 1,554
+|percentage = 55.0
+|change = −19.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Allen Fanning
+|votes = 641
+|percentage = 22.7
+|change = −3.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kendall Trudgen
+|votes = 629
+|percentage = 22.3
+|change = +22.3
+}}
+{{Election box formal
+|votes = 2,824
+|percentage = 95.4
+|change = −0.8
+}}
+{{Election box informal
+|votes =136
+|percentage = 4.6
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 2,960
+|percentage = 62.7
+|change = +2.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Lynne Walker (politician)|Lynne Walker]]
+|votes = 1,948
+|percentage = 69.0
+|change = −5.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Allen Fanning
+|votes = 876
+|percentage = 31.0
+|change = +5.2
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −5.2
+}}
+{{Election box end}}
+
+=== Nightcliff ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Nightcliff|Nightcliff]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Natasha Fyles]]
+|votes = 1,389
+|percentage = 35.7
+|change = −7.3
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Kim Loveday
+|votes = 1,260
+|percentage = 32.4
+|change = −0.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Stuart Blanch
+|votes = 722
+|percentage = 18.5
+|change = +18.5
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Owen Gale
+|votes = 263
+|percentage = 6.8
+|change = −17.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Rudge
+|votes = 170
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Felicity Wardle
+|votes = 74
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Andrew Arthur
+|votes = 16
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 3,894
+|percentage = 96.6
+|change = −0.3
+}}
+{{Election box informal
+|votes =136
+|percentage = 3.4
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 4,030
+|percentage = 84.0
+|change = +5.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Natasha Fyles]]
+|votes = 2,304
+|percentage = 59.2
+|change = −1.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Kim Loveday
+|votes = 1,590
+|percentage = 40.8
+|change = +1.5
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −1.5
+}}
+{{Election box end}}
+
+=== Port Darwin ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Port Darwin|Port Darwin]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[John Elferink]]
+|votes = 2,023
+|percentage = 55.5
+|change = +8.7
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Alan James
+|votes = 1,205
+|percentage = 33.0
+|change = −4.0
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = David Andrews
+|votes = 233
+|percentage = 18.5
+|change = −9.8
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Rowena Leunig
+|votes = 185
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box formal
+|votes = 3,646
+|percentage = 97.4
+|change = +0.5
+}}
+{{Election box informal
+|votes = 96
+|percentage = 2.6
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 3,742
+|percentage = 79.1
+|change = +6.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[John Elferink]]
+|votes = 2,173
+|percentage = 59.6
+|change = +6.8
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Alan James
+|votes = 1,473
+|percentage = 40.4
+|change = −6.8
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +6.8
+}}
+{{Election box end}}
+
+=== Sanderson ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Sanderson|Sanderson]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Styles (politician)|Peter Styles]]
+|votes = 2,214
+|percentage = 50.9
+|change = −5.6
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Jodie Green
+|votes = 1,872
+|percentage = 43.0
+|change = −0.6
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Jillian Briggs
+|votes = 176
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|party = First Nations
+|candidate = Dimitrious Magriplis
+|votes = 90
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box formal
+|votes = 4,352
+|percentage = 97.1
+|change = +2.9
+}}
+{{Election box informal
+|votes = 132
+|percentage = 2.9
+|change = −2.9
+}}
+{{Election box turnout
+|votes = 4,484
+|percentage = 87.7
+|change = +1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Styles (politician)|Peter Styles]]
+|votes = 2,312
+|percentage = 53.1
+|change = −3.3
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Jodie Green
+|votes = 2,040
+|percentage = 46.9
+|change = +3.3
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = −3.3
+}}
+{{Election box end}}
+
+=== Stuart ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Stuart|Stuart]]
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Bess Price]]
+|votes = 1,291
+|percentage = 46.4
+|change = +11.5
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Karl Hampton]]
+|votes = 1,035
+|percentage = 37.2
+|change = −27.9
+}}
+{{Election box candidate AU party
+|party = First Nations
+|candidate = Maurie Ryan
+|votes = 456
+|percentage = 16.4
+|change = +16.4
+}}
+{{Election box formal
+|votes = 2,782
+|percentage = 94.1
+|change = −1.5
+}}
+{{Election box informal
+|votes = 176
+|percentage = 5.9
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 2,958
+|percentage = 62.9
+|change = +10.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Bess Price]]
+|votes = 1,489
+|percentage = 53.5
+|change = +18.6
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Karl Hampton]]
+|votes = 1,293
+|percentage = 46.5
+|change = −18.6
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +18.6
+}}
+{{Election box end}}
+
+=== Wanguri ===
+
+{{Election box begin
+|title = [[2012 Northern Territory general election]]: [[Electoral division of Wanguri|Wanguri]]
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Paul Henderson (politician)|Paul Henderson]]
+|votes = 2,416
+|percentage = 57.0
+|change = −3.7
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rhianna Harker
+|votes = 1,823
+|percentage = 43.0
+|change = +12.9
+}}
+{{Election box formal
+|votes = 4,239
+|percentage = 98.0
+|change = +1.0
+}}
+{{Election box informal
+|votes = 86
+|percentage = 2.0
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 4,325
+|percentage = 89.1
+|change = +5.1
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −3.7
+}}
+{{Election box end}}
+
+== References ==
+
+{{reflist|30em}}
+
+[[Category:Elections in the Northern Territory]]
+[[Category:Results of Northern Territory elections]]

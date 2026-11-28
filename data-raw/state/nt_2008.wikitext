@@ -1,0 +1,1380 @@
+{{Use dmy dates|date=April 2022}}
+{{one source|date=August 2020}}
+
+<div style="float: right;">
+{{Australian elections/Title row
+| title = Northern Territory general election, 9 August 2008<ref>{{cite web|title=Details of NT 2008 Election|url=http://www.abc.net.au/elections/archive/nt/NT2008_Results.pdf|publisher=ABC}}</ref><ref>{{cite web|title=2008 Legislative Assembly Election Results|url=https://ntec.nt.gov.au/__data/assets/pdf_file/0008/587798/2008_LA_general_election.pdf|publisher=NTEC|access-date=27 August 2020|archive-date=10 May 2019|archive-url=https://web.archive.org/web/20190510014055/https://ntec.nt.gov.au/__data/assets/pdf_file/0008/587798/2008_LA_general_election.pdf|url-status=dead}}</ref> 
+| house = [[Northern Territory Legislative Assembly|Legislative Assembly]]
+| series = Northern Territory general election
+| back = 2005
+| forward = 2012
+| enrolled = 110,289
+| total_votes = 83,436
+| turnout % = 75.65%
+| turnout chg = –5.70%
+| informal = 3,407
+| informal % = 4.08%
+| informal chg = +0.34%
+}}
+{{Australian elections/Party summary|
+  |government = yes
+  |party_id = Labor NT
+  |votes = 34,557
+  |votes % = 43.18%
+  |votes chg = –8.76%
+  |seats = 13
+  |seats chg = – 6
+}}
+{{Australian elections/Party summary|
+  |party_id = CLP
+  |votes = 36,334
+  |votes % = 45.40%
+  |votes chg = +9.67%
+  |seats = 11
+  |seats chg = + 7
+}}
+{{Australian elections/Party summary|
+  |party_id = Independent
+  |votes = 5,696
+  |votes % = 7.12%
+  |votes chg = –0.32%
+  |seats = 1
+  |seats chg = – 1
+}}
+{{Australian elections/Party summary|
+  |party_id = Greens NT
+  |votes = 3,442
+  |votes % = 4.30%
+  |votes chg = +0.13%
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Total row |
+  |total_votes = 80,029
+  |total_seats = 25
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor NT
+  |2pp votes 1 = 39,415
+  |2pp % 1     = 49.3%
+  |2pp chg 1   = –9.2%
+  |party id 2  = CLP
+  |2pp votes 2 = 40,614
+  |2pp % 2     = 50.7%
+  |2pp chg 2   = +9.2%
+}}
+|}
+</div>
+
+This is a list of '''[[Electoral divisions of the Northern Territory|electoral division]] results for the [[2008 Northern Territory general election|Northern Territory 2008 General Election]]'''.
+
+== Results by Electoral Division ==
+
+=== Arafura ===
+
+{{Election box begin|title = [[2008 Northern Territory general election]]: [[Electoral division of Arafura|Arafura]]}}
+{{Election box candidate AU party
+|party      = Labor NT
+|candidate  = [[Marion Scrymgour]]
+|votes      = 1,300
+|percentage = 46.1
+|change     = −18.0
+}}
+{{Election box candidate AU party
+|party      = CLP
+|candidate  = Tristan Mungatopi
+|votes      = 544
+|percentage = 19.3
+|change     = −3.0
+}}
+{{Election box candidate AU party
+|party      = Independent
+|candidate  = Jone Lotu
+|votes      = 487
+|percentage = 17.3
+|change     = ''N/A''
+}}
+{{Election box candidate AU party
+|party      = CLP
+|candidate  = Angie Siebert
+|votes      = 486
+|percentage = 17.3
+|change     = ''N/A''
+}}
+{{Election box formal
+|votes      = 2,817
+|percentage = 94.0
+|change     = −1.1
+}}
+{{Election box informal
+|votes      = 179
+|percentage = 6.0
+|change     = +1.1
+}}
+{{Election box turnout
+|votes      = 2,996
+|percentage = 60.8
+|change     = -5.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party      = Labor NT
+|candidate  = [[Marion Scrymgour]]
+|votes      = 1,802
+|percentage = 64.0
+|change     = −9.6
+}}
+{{Election box candidate AU party
+|party      = CLP
+|candidate  = Tristan Mungatopi
+|votes      = 1,015
+|percentage = 36.0
+|change     = +9.6
+}}
+{{Election box hold AU party
+|winner     = Labor NT
+|swing      = −9.6
+}}
+{{Election box end}}
+
+=== Araluen ===
+
+{{Election box begin|title = [[2008 Northern Territory general election]]: [[Electoral division of Araluen|Araluen]]}}
+{{Election box candidate AU party
+|party      = CLP
+|candidate  = [[Jodeen Carney]]
+|votes      = 2,470
+|percentage = 68.3
+|change     = +14.4
+}}
+{{Election box candidate AU party
+|party      = Labor NT
+|candidate  = John Gaynor
+|votes      = 618
+|percentage = 17.1
+|change     = −19.4
+}}
+{{Election box candidate AU party
+|party      = Greens NT
+|candidate  = Linda Chellew
+|votes      = 526
+|percentage = 14.6
+|change     = +5.4
+}}
+{{Election box formal
+|votes      = 3,614
+|percentage = 97.6
+|change     = +0.6
+}}
+{{Election box informal
+|votes      = 90
+|percentage = 2.4
+|change     = −0.6
+}}
+{{Election box turnout
+|votes      = 3,704
+|percentage = 74.6
+|change     = -7.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party      = CLP
+|candidate  = [[Jodeen Carney]]
+|votes      = 2,699
+|percentage = 74.7
+|change     = +17.2
+}}
+{{Election box candidate AU party
+|party      = Labor NT
+|candidate  = John Gaynor
+|votes      = 915
+|percentage = 25.3
+|change     = −17.2
+}}
+{{Election box hold AU party
+|winner     = CLP
+|swing      = +17.2
+}}
+{{Election box end}}
+
+=== Arnhem ===
+
+The 2008 election in Arnhem was uncontested with one candidate nominating.
+{{Election box begin|title = [[2008 Northern Territory general election]]: [[Electoral division of Arnhem|Arnhem]]}}
+{{Election box candidate AU party
+|party      = Labor NT
+|candidate  = [[Malarndirri McCarthy]]
+|votes      = 0
+|percentage = ''N/A''
+|change     = ''N/A''
+}}
+{{Election box formal
+|votes      = 0
+|percentage = ''N/A''
+|change     = ''N/A''
+}}
+{{Election box informal
+|votes      = 0
+|percentage = ''N/A''
+|change     = ''N/A''
+}}
+{{Election box turnout
+|votes      = 0
+|percentage = ''N/A''
+|change     = ''N/A''
+}}
+{{Election box hold AU party
+|winner     = Labor NT
+|swing      = ''N/A''
+}}
+{{Election box end}}
+
+=== Barkly ===
+
+{{Election box begin|title = [[2008 Northern Territory general election]]: [[Electoral division of Barkly|Barkly]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Gerry McCarthy]]
+|votes = 1,777
+|percentage = 60.9
+|change = −10.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Mick Adams
+|votes = 801
+|percentage = 27.5
+|change = +3.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Randall Gould
+|votes = 265
+|percentage = 9.1
+|change = +9.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Barry Nattrass
+|votes = 73
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box formal
+|votes = 2,916
+|percentage = 95.3
+|change = −0.8
+}}
+{{Election box informal
+|votes = 144
+|percentage = 4.7
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 3,060
+|percentage = 65.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Gerry McCarthy]]
+|votes = 1,914
+|percentage = 65.6
+|change = −8.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Mick Adams
+|votes = 1,002
+|percentage = 34.4
+|change = +8.6
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −8.6
+}}
+{{Election box end}}
+
+=== Blain ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Blain|Blain]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Terry Mills (Australian politician)|Terry Mills]]
+|votes = 2,258
+|percentage = 61.6
+|change = +5.8
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ken Vowles]]
+|votes = 1,410
+|percentage = 38.4
+|change = −5.8
+}}
+{{Election box formal
+|votes = 3,668
+|percentage = 94.9
+|change = −1.4
+}}
+{{Election box informal
+|votes = 198
+|percentage = 5.1
+|change = +1.4
+}}
+{{Election box turnout
+|votes = 3,866
+|percentage = 80.1
+|change =
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +5.8
+}}
+{{Election box end}}
+
+=== Braitling ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Braitling|Braitling]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Adam Giles]]
+|votes = 2,052
+|percentage = 58.2
+|change = +12.8
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Jane Clark
+|votes = 526
+|percentage = 14.9
+|change = +14.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Eli Melky
+|votes = 496
+|percentage = 14.1
+|change = +14.1
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Aaron Dick
+|votes = 449
+|percentage = 12.7
+|change = −10.0
+}}
+{{Election box formal
+|votes = 3,523
+|percentage = 97.2
+|change = −0.1
+}}
+{{Election box informal
+|votes = 103
+|percentage = 2.8
+|change = +0.1
+}}
+{{Election box turnout
+|votes = 3,626
+|percentage = 73.3
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Adam Giles]]
+|party = CLP
+|votes = 2,588
+|percentage = 73.5
+|change = +15.4
+}}
+{{Election box candidate AU party
+|candidate = Aaron Dick
+|party = Labor NT
+|votes = 935
+|percentage = 26.5
+|change = −15.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Adam Giles]]
+|votes = 2,475
+|percentage = 70.3
+|change = +12.2
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Jane Clark
+|votes = 1,048
+|percentage = 29.7
+|change = +29.7
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Independent
+|swing = +12.2
+}}
+{{Election box end}}
+
+=== Brennan ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Brennan|Brennan]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Chandler (politician)|Peter Chandler]]
+|votes = 2,009
+|percentage = 52.6
+|change = +3.3
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[James Burke (Australian politician)|James Burke]]
+|votes = 1,807
+|percentage = 47.4
+|change = −3.3
+}}
+{{Election box formal
+|votes = 3,816
+|percentage = 95.7
+|change = +1.0
+}}
+{{Election box informal
+|votes = 170
+|percentage = 4.3
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 3,986
+|percentage = 80.3
+|change =
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +3.3
+}}
+{{Election box end}}
+
+=== Casuarina ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Casuarina|Casuarina]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Kon Vatskalis]]
+|votes = 2,397
+|percentage = 64.2
+|change = −4.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Gary Haslett
+|votes = 1,339
+|percentage = 35.8
+|change = +4.2
+}}
+{{Election box formal
+|votes = 3,736
+|percentage = 94.9
+|change = −2.4
+}}
+{{Election box informal
+|votes = 199
+|percentage = 5.1
+|change = +2.4
+}}
+{{Election box turnout
+|votes = 3,935
+|percentage = 84.1
+|change =
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −4.2
+}}
+{{Election box end}}
+
+=== Daly ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Daly|Daly]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Rob Knight (politician)|Rob Knight]]
+|votes = 1,541
+|percentage = 46.9
+|change = −6.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Wayne Connop
+|votes = 1,212
+|percentage = 36.9
+|change = +10.5
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = David Pollock
+|votes = 292
+|percentage = 8.9
+|change = +3.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = August Stevens
+|votes = 240
+|percentage = 7.3
+|change = +7.3
+}}
+{{Election box formal
+|votes = 3,285
+|percentage = 95.3
+|change = 
+}}
+{{Election box informal
+|votes = 162
+|percentage = 4.7
+|change =
+}}
+{{Election box turnout
+|votes = 3,447
+|percentage = 73.9
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Rob Knight (politician)|Rob Knight]]
+|votes = 1,827
+|percentage = 55.6
+|change = −10.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Wayne Connop
+|votes = 1,458
+|percentage = 44.4
+|change = +10.2
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = -10.2
+}}
+{{Election box end}}
+
+=== Drysdale ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Drysdale|Drysdale]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Ross Bohlin]] 
+|votes = 2,020
+|percentage = 55.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Chris Natt]] 
+|votes = 1,262
+|percentage = 34.5
+|change = -12.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Justin Tutty
+|votes = 374
+|percentage = 10.2
+|change = +10.2
+}}
+{{Election box formal
+|votes = 3,656
+|percentage = 96.4
+|change = +0.5
+}}
+{{Election box informal
+|votes = 135
+|percentage = 3.6
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 3,791
+|percentage = 79.9
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Ross Bohlin]] 
+|votes = 2,199
+|percentage = 60.1
+|change = +9.7
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Chris Natt]] 
+|votes = 1,457
+|percentage = 39.9
+|change = −9.7
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +9.7
+}}
+{{Election box end}}
+
+=== Fannie Bay ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Fannie Bay|Fannie Bay]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Michael Gunner]] 
+|votes = 1,878
+|percentage = 51.1
+|change = −14.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Garry Lambert
+|votes = 1,800
+|percentage = 48.9
+|change = +14.6
+}}
+{{Election box formal
+|votes = 3,678
+|percentage = 94.8
+|change = −2.1
+}}
+{{Election box informal
+|votes = 203
+|percentage = 5.2
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 3,881
+|percentage = 78.5
+|change =
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −14.6
+}}
+{{Election box end}}
+
+=== Fong Lim ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Fong Lim|Fong Lim]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Dave Tollner]]
+|votes = 1,831
+|percentage = 52.1
+|change = +13.6
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Matthew Bonson]]
+|votes = 1,685
+|percentage = 47.9
+|change = −13.6
+}}
+{{Election box formal
+|votes = 3,516
+|percentage = 94.8
+|change = −1.7
+}}
+{{Election box informal
+|votes = 191
+|percentage = 5.2
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 3,707
+|percentage = 75.9
+|change =
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +13.6
+}}
+{{Election box end}}
+
+=== Goyder ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Goyder|Goyder]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Kezia Purick]]
+|votes = 2,183
+|percentage = 58.4
+|change = +7.9
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ted Warren]]
+|votes = 1,556
+|percentage = 41.6
+|change = −7.9
+}}
+{{Election box formal
+|votes = 3,739
+|percentage = 95.7
+|change = −1.0
+}}
+{{Election box informal
+|votes = 169
+|percentage = 4.3
+|change = +1.0
+}}
+{{Election box turnout
+|votes = 3,908
+|percentage = 83.2
+|change =
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +7.9
+}}
+{{Election box end}}
+
+=== Greatorex ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Greatorex|Greatorex]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Matt Conlan]]
+|votes = 2,205
+|percentage = 61.2
+|change = +13.6
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Jo Nixon
+|votes = 735
+|percentage = 20.4
+|change = −21.7
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Lenny Aronsten
+|votes = 664
+|percentage = 18.4
+|change = +8.1
+}}
+{{Election box formal
+|votes = 3,604
+|percentage = 97.6
+|change = +0.1
+}}
+{{Election box informal
+|votes = 89
+|percentage = 2.4
+|change = −0.1
+}}
+{{Election box turnout
+|votes = 3,693
+|percentage = 76.6
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Matt Conlan]]
+|votes = 2,396
+|percentage = 66.5
+|change = +16.1
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Jo Nixon
+|votes = 1,208
+|percentage = 33.5
+|change = −16.1
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +16.1
+}}
+{{Election box end}}
+
+=== Johnston ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Johnston|Johnston]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Chris Burns (politician)|Chris Burns]] 
+|votes = 2,246
+|percentage = 58.1
+|change = −8.7
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Jo Sangster
+|votes = 1,618
+|percentage = 41.9
+|change = +8.7
+}}
+{{Election box formal
+|votes = 3,864
+|percentage = 95.0
+|change = −2.3
+}}
+{{Election box informal
+|votes = 205
+|percentage = 5.0
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 4,069
+|percentage = 82.5
+|change =
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −8.7
+}}
+{{Election box end}}
+
+=== Karama ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Karama|Karama]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Delia Lawrie]]
+|votes = 2,234
+|percentage = 56.1
+|change = −9.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Tony Bacus
+|votes = 1,398
+|percentage = 35.1
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Natalie Hunter
+|votes = 192
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Dorothy Fox
+|votes = 156
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box formal
+|votes = 3,980
+|percentage = 96.0
+|change = +1.0
+}}
+{{Election box informal
+|votes = 167
+|percentage = 4.0
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 4,147
+|percentage = 84.0
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Delia Lawrie]]
+|votes = 2,420
+|percentage = 60.8
+|change = −5.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Tony Bacus
+|votes = 1,560
+|percentage = 39.2
+|change = +5.2
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −5.2
+}}
+{{Election box end}}
+
+=== Katherine ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Katherine|Katherine]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Willem Westra van Holthe]]
+|votes = 1,836
+|percentage = 50.9
+|change = −1.7
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Sharon Hillen
+|votes = 1,131
+|percentage = 31.4
+|change = −15.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Toni Tapp Coutts]]
+|votes = 638
+|percentage = 17.7
+|change = +17.7
+}}
+{{Election box formal
+|votes = 3,605
+|percentage = 96.6
+|change = +0.2
+}}
+{{Election box informal
+|votes = 126
+|percentage = 3.4
+|change = −0.2
+}}
+{{Election box turnout|votes=3,731|percentage=75.8|change=}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Willem Westra van Holthe]]
+|votes = 2,106
+|percentage = 58.4
+|change = +5.7
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Sharon Hillen
+|votes = 1,499
+|percentage = 41.6
+|change = −5.7
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = +5.7
+}}
+{{Election box end}}
+
+=== Macdonnell ===
+
+The 2008 election in Macdonnell was uncontested with one candidate nominating.
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Macdonnell|Macdonnell]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Alison Anderson]]
+|votes = Unopposed
+|percentage =
+|change = 
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing =
+}}
+{{Election box end}}
+
+=== Nelson ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Nelson (Northern Territory)|Nelson]]}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Gerry Wood]]
+|votes = 2,436
+|percentage = 72.2
+|change = +15.0
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Maureen Kohlman
+|votes = 646
+|percentage = 19.1
+|change = −11.5
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Justine Luders-Searle
+|votes = 292
+|percentage = 8.7
+|change = −3.5
+}}
+{{Election box formal
+|votes = 3,374
+|percentage = 97.6
+|change = −0.2
+}}
+{{Election box informal
+|votes = 82
+|percentage = 2.4
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 3,456
+|percentage = 74.6
+|change = 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Maureen Kohlman
+|party = CLP
+|votes = 2,313
+|percentage = 68.6
+|change = +8.7
+}}
+{{Election box candidate AU party
+|candidate = Justine Luders-Searle
+|party = Labor NT
+|votes = 1,061
+|percentage = 31.4
+|change = −8.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Gerry Wood]]
+|votes = 2,654
+|percentage = 78.7
+|change = +12.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Maureen Kohlman
+|votes = 720
+|percentage = 21.3
+|change = −12.1
+}}
+{{Election box hold AU party
+|winner = Independent
+|swing = +12.1
+}}
+{{Election box end}}
+
+=== Nhulunbuy ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Nhulunbuy|Nhulunbuy]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Lynne Walker (politician)|Lynne Walker]] 
+|votes = 1,936
+|percentage = 74.2
+|change = −1.3
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Djuwalpi Marika
+|votes = 674
+|percentage = 25.8
+|change = +1.3
+}}
+{{Election box formal
+|votes = 2,610
+|percentage = 96.2
+|change = +0.3
+}}
+{{Election box informal
+|votes = 103
+|percentage = 3.8
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 2,713
+|percentage = 59.9
+|change =
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −1.3
+}}
+{{Election box end}}
+
+=== Nightcliff ===
+
+{{Election box begin |
+|title=[[2008 Northern Territory general election|Northern Territory General Election, 2008]]: [[Electoral division of Nightcliff|Nightcliff]]}}
+{{Election box candidate AU party|
+|candidate = [[Jane Aagaard]]
+|party = Labor NT
+|votes = 1,625
+|percentage = 43.01
+|change = −6.80
+}}
+{{Election box candidate AU party|
+|candidate = Peter Manning
+|party = CLP
+|votes = 1,257
+|percentage = 33.27
+|change = +4.10
+}}
+{{Election box candidate AU party|
+|candidate = Emma Young
+|party = Greens NT
+|votes = 896
+|percentage = 23.72
+|change = +8.05
+}}
+{{Election box formal|
+|votes = 3,778
+|percentage = 96.95
+|change = −0.59
+}}
+{{Election box informal|
+|votes = 119
+|percentage = 3.05
+|change = +0.59
+}}
+{{Election box turnout|
+|votes      = 3,897
+|percentage = 78.79
+|change     = −5.43
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor NT
+|candidate = [[Jane Aagaard]]
+|votes = 2,293
+|percentage = 60.69
+|change = −4.73
+}}
+{{Election box candidate AU party|
+|party = CLP
+|candidate = Peter Manning
+|votes = 1,485
+|percentage = 39.31
+|change = +4.73
+}}
+{{Election box hold AU party|
+|winner     = Labor NT
+|swing      = −4.73
+}}
+{{Election box end}}
+
+=== Port Darwin ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Port Darwin|Port Darwin]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[John Elferink]]
+|votes = 1,557
+|percentage = 46.8
+|change = −0.9
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Kerry Sacilotto]]
+|votes = 1,231
+|percentage = 37.0
+|change = −14.6
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Gary Abbott
+|votes = 538
+|percentage = 16.2
+|change = +16.2
+}}
+{{Election box formal
+|votes = 3,326
+|percentage = 96.9
+|change = +1.1
+}}
+{{Election box informal
+|votes = 105
+|percentage = 3.1
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 3,431
+|percentage = 72.4
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[John Elferink]]
+|votes = 1,757
+|percentage = 52.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Kerry Sacilotto]]
+|votes = 1,569
+|percentage = 47.2
+|change = −4.8
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +4.8
+}}
+{{Election box end}}
+
+=== Sanderson ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Sanderson|Sanderson]]}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Styles (politician)|Peter Styles]]
+|votes = 2,231
+|percentage = 56.4
+|change = +16.4
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Len Kiely]]
+|votes = 1,723
+|percentage = 43.6
+|change = −16.4
+}}
+{{Election box formal
+|votes = 3,954
+|percentage = 94.1
+|change = −2.2
+}}
+{{Election box informal
+|votes = 247
+|percentage = 5.9
+|change = +2.2
+}}
+{{Election box turnout
+|votes = 4,201
+|percentage = 86.6
+|change =
+}}
+{{Election box gain AU party
+|winner = CLP
+|loser = Labor NT
+|swing = +16.4
+}}
+{{Election box end}}
+
+=== Stuart ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Stuart|Stuart]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Karl Hampton]]
+|votes = 1,470
+|percentage = 65.1
+|change = −3.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rex Japanangka
+|votes = 789
+|percentage = 34.9
+|change = +3.9
+}}
+{{Election box formal
+|votes = 2,259
+|percentage = 95.5
+|change = +0.3
+}}
+{{Election box informal
+|votes = 106
+|percentage = 4.5
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 2,365
+|percentage = 52.8
+|change =
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −3.9
+}}
+
+{{Election box end}}
+
+=== Wanguri ===
+
+{{Election box begin
+|title = [[2008 Northern Territory general election]]: [[Electoral division of Wanguri|Wanguri]]}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Paul Henderson (politician)|Paul Henderson]] 
+|votes = 2,254
+|percentage = 60.7
+|change = −10.0
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Kerry Kyriacou
+|votes = 1,118
+|percentage = 30.1
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Duncan Dean
+|votes = 339
+|percentage = 9.1
+|change = +9.1
+}}
+{{Election box formal
+|votes = 3,711
+|percentage = 97.0
+|change = +0.3
+}}
+{{Election box informal
+|votes = 115
+|percentage = 3.0
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 3,826
+|percentage = 83.9
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Paul Henderson (politician)|Paul Henderson]] 
+|votes = 2,407
+|percentage = 64.9
+|change = −5.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Kerry Kyriacou
+|votes = 1,304
+|percentage = 35.1
+|change = +5.9
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = −5.9
+}}
+{{Election box end}}
+
+== See also ==
+
+* [[2008 Northern Territory general election]]
+
+== References ==
+
+{{reflist}}
+
+[[Category:Results of Northern Territory elections]]

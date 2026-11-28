@@ -1,0 +1,7532 @@
+{{Short description|none}}
+{{Use dmy dates|date=January 2018}}
+{{Use Australian English|date=January 2018}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+|title=Parliament of Queensland, Assembly election, 21 March 2009<ref>{{cite web|title= Queensland state election, 21 March 2009|url= http://www.ecq.qld.gov.au/elections/state/State2009/results/summary.html|url-status= dead|archiveurl= https://web.archive.org/web/20110226114323/http://www.ecq.qld.gov.au/elections/state/state2009/results/summary.html|archivedate= 26 February 2011|df= dmy-all}}</ref><ref>{{Cite web|url=http://www.abc.net.au/elections/archive/qld/results/2009/ElectionTotals2009.htm|title=Totals for 2009 Election - Election Archive - ABC News (Australian Broadcasting Corporation)|website=www.abc.net.au|access-date=2 February 2018|archive-url=https://web.archive.org/web/20160105100316/http://www.abc.net.au/elections/archive/qld/results/2009/ElectionTotals2009.htm|archive-date=5 January 2016|url-status=live}}</ref>
+| house        = [[Legislative Assembly of Queensland|Legislative Assembly]]
+| series       = Queensland state election
+| back         = 2006
+| forward      = 2012
+| enrolled     = 2,660,940
+| total_votes  = 2,419,559
+| turnout %    = 90.93
+| turnout chg  = +0.46
+| informal     = 46,908
+| informal %   = 1.94
+| informal chg = –0.14
+}}
+{{Australian elections/Party summary|
+  |party_id    = Labor QLD
+  |government  = yes
+  |votes       = 1,002,415
+  |votes %     = 42.25
+  |votes chg   = –4.67
+  |seats       = 51
+  |seats chg   = –8
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal National
+  |votes       = 987,018
+  |votes %     = 41.60
+  |votes chg   = +3.68
+  |seats       = 34
+  |seats chg   = +9
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens QLD
+  |party       = [[Queensland Greens|Greens]]
+  |votes       = 198,475
+  |votes %     = 8.37
+  |votes chg   = +0.38
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = DS4SEQ
+  |party       = [[Daylight Saving for South East Queensland]]
+  |votes       = 22,170
+  |votes %     = 0.93
+  |votes chg   = +0.93
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Family First
+  |votes       = 19,379
+  |votes %     = 0.82
+  |votes chg   = –1.07
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = One Nation
+  |votes       = 9,038
+  |votes %     = 0.38
+  |votes chg   = –0.22
+  |seats       = 0
+  |seats chg   = –1
+}}
+{{Australian elections/Party summary|
+  |party_id    = Socialist Alliance
+  |votes       = 705
+  |votes %     = 0.03
+  |votes chg   = +0.03
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 133,451
+  |votes %     = 5.62
+  |votes chg   = +0.97
+  |seats       = 4
+  |seats chg   = ±0
+}}
+{{Australian elections/Total row |
+  |total_votes = 2,372,651
+  |total_seats = 89
+}}
+{{end}}
+This is a list of '''[[Electoral districts of Queensland|electoral district]] results for the [[2009 Queensland state election|Queensland 2009 election]]'''.
+
+== Results by electoral district ==
+
+=== Albert ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Albert
+}}
+{{Election box candidate AU party|
+|candidate = [[Margaret Keech]]
+|party = Labor QLD
+|votes = 12,649
+|percentage = 49.98
+|change = -7.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrea Johanson
+|party = Liberal National
+|votes = 9,841
+|percentage = 38.89
+|change = +7.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Marlee Bruinsma
+|party = Greens QLD
+|votes = 1,792
+|percentage = 7.08
+|change = -0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Geoff Flannery
+|party = Independent
+|votes = 1,024
+|percentage = 4.05
+|change = +4.0
+}}
+
+{{Election box formal|
+|votes = 25,306
+|percentage = 97.50
+|change = +0.4
+}}
+
+{{Election box informal|
+|votes = 648
+|percentage = 2.50
+|change = –0.4
+}}
+
+{{Election box turnout|
+  |votes      = 25,954
+  |percentage = 90.30
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Margaret Keech]]
+|votes = 13,409
+|percentage = 56.47
+|change = -7.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Andrea Johanson
+|votes = 10,335
+|percentage = 43.53
+|change = +7.3
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -7.3
+}}
+
+{{Election box end}}
+
+=== Algester ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Algester
+}}
+{{Election box candidate AU party|
+|candidate = [[Karen Struthers]]
+|party = Labor QLD
+|votes = 13,600
+|percentage = 52.6
+|change = -8.2
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Anthony Shorten]]
+|party = Liberal National
+|votes = 9,174
+|percentage = 35.5
+|change = +7.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Stan Cajdler
+|party = Greens QLD
+|votes = 1,920
+|percentage = 7.4
+|change = -1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Christian
+|party = Family First
+|votes = 1,147
+|percentage = 4.4
+|change = +2.7
+}}
+
+{{Election box formal|
+|votes = 25,841
+|percentage = 97.7
+|change = -0.1
+}}
+
+{{Election box informal|
+|votes = 606
+|percentage = 2.3
+|change = +0.1
+}}
+
+{{Election box turnout|
+  |votes      = 26,447
+  |percentage = 91.8
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Karen Struthers]]
+|votes = 14,451
+|percentage = 59.2
+|change = -8.6
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Anthony Shorten]]
+|votes = 9,956
+|percentage = 40.8
+|change = +8.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -8.6
+}}
+
+{{Election box end}}
+
+=== Ashgrove ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Ashgrove
+}}
+{{Election box candidate AU party|
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|party = Labor QLD
+|votes = 12,629
+|percentage = 45.7
+|change = -1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Scott McConnel
+|party = Liberal National
+|votes = 10,293
+|percentage = 37.3
+|change = +1.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Robert Hogg
+|party = Greens QLD
+|votes = 3,425
+|percentage = 12.4
+|change = -3.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Ian Saunders
+|party = Independent
+|votes = 799
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Bill Grieve
+|party = DS4SEQ
+|votes = 355
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Ruth Spencer
+|party = Independent
+|votes = 127
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box formal|
+|votes = 27,628
+|percentage = 98.7
+|change = +0.3
+}}
+
+{{Election box informal|
+|votes = 339
+|percentage = 1.3
+|change = -0.3
+}}
+
+{{Election box turnout|
+  |votes      = 27,967
+  |percentage = 91.6
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|votes = 14,842
+|percentage = 57.1
+|change = -1.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Scott McConnel
+|votes = 11,153
+|percentage = 42.9
+|change = +1.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -1.4
+}}
+
+{{Election box end}}
+
+=== Aspley ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Aspley
+}}
+{{Election box candidate AU party|
+|candidate = [[Tracy Davis]]
+|party = Liberal National
+|votes = 13,400
+|percentage = 50.0
+|change = +7.1
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Bonny Barry]]
+|party = Labor QLD
+|votes = 10,940
+|percentage = 40.8
+|change = -7.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Jeremijenko
+|party = Greens QLD
+|votes = 1,836
+|percentage = 6.8
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Allan Vincent
+|party = Family First
+|votes = 633
+|percentage = 2.4
+|change = +1.6
+}}
+
+{{Election box formal|
+|votes = 26,809
+|percentage = 98.4
+|change =
+}}
+
+{{Election box informal|
+|votes = 407
+|percentage = 1.6
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 27,216
+  |percentage = 93.1
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Tracy Davis]]
+|votes = 14,083
+|percentage = 54.5
+|change = +7.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Bonny Barry]]
+|votes = 11,775
+|percentage = 45.5
+|change = -7.5
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal National
+  |loser      = Labor QLD
+  |swing      = +7.5
+}}
+
+{{Election box end}}
+
+=== Barron River ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Barron River
+}}
+{{Election box candidate AU party|
+|candidate = Wendy Richardson
+|party = Liberal National
+|votes = 12,025
+|percentage = 43.8
+|change = +8.6
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Steve Wettenhall]]
+|party = Labor QLD
+|votes = 11,864
+|percentage = 43.2
+|change = +1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Sarah Isaacs
+|party = Greens QLD
+|votes = 3,545
+|percentage = 12.9
+|change = −0.8
+}}
+
+{{Election box formal|
+|votes = 27,434
+|percentage = 97.1
+|change =
+}}
+
+{{Election box informal|
+|votes = 689
+|percentage = 2.9
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 28,123
+  |percentage = 89.6
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Steve Wettenhall]]
+|votes = 13,742
+|percentage = 52.3
+|change = −2.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Wendy Richardson
+|votes = 12,522
+|percentage = 47.7
+|change = +2.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = −2.4
+}}
+
+{{Election box end}}
+
+=== Beaudesert ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Beaudesert
+}}
+{{Election box candidate AU party|
+|candidate = [[Aidan McLindon]]
+|party = Liberal National
+|votes = 10,700
+|percentage = 37.9
+|change = -12.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Brett McCreadie
+|party = Labor QLD
+|votes = 7,012
+|percentage = 24.8
+|change = -13.3
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Pauline Hanson]]
+|party = Independent
+|votes = 5,998
+|percentage = 21.2
+|change = +21.2
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Keith Gee]]
+|party = Independent
+|votes = 2,191
+|percentage = 7.8
+|change = +7.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Andy Grodecki
+|party = Greens QLD
+|votes = 1,970
+|percentage = 7.0
+|change = -4.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Russell Pata
+|party = DS4SEQ
+|votes = 193
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Richard Somers
+|party = Independent
+|votes = 166
+|percentage = 0.6
+|change = +0.6
+}}
+
+{{Election box formal|
+|votes = 28,230
+|percentage = 98.1
+|change =
+}}
+
+{{Election box informal|
+|votes = 498
+|percentage = 1.9
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 28,728
+  |percentage = 92.2
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Aidan McLindon]]
+|votes = 12,418
+|percentage = 58.3
+|change = +2.4
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Brett McCreadie
+|votes = 8,879
+|percentage = 41.7
+|change = -2.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal National
+  |swing      = +2.4
+}}
+
+{{Election box end}}
+
+=== Brisbane Central ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Brisbane Central
+}}
+{{Election box candidate AU party|
+|candidate = [[Grace Grace]]
+|party = Labor QLD
+|votes = 10,238
+|percentage = 42.2
+|change = -7.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Mark Wood
+|party = Liberal National
+|votes = 9,042
+|percentage = 37.2
+|change = +8.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Anne Boccabella
+|party = Greens QLD
+|votes = 4,129
+|percentage = 17.0
+|change = -1.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Adrian Miller
+|party = DS4SEQ
+|votes = 873
+|percentage = 3.6
+|change = +3.6
+}}
+
+{{Election box formal|
+|votes = 24,282
+|percentage = 98.3
+|change =
+}}
+
+{{Election box informal|
+|votes = 371
+|percentage = 1.7
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 24,653
+  |percentage = 86.4
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Grace Grace]]
+|votes = 12,548
+|percentage = 56.0
+|change = -8.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Mark Wood
+|votes = 9,870
+|percentage = 44.0
+|change = +8.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -8.4
+}}
+
+{{Election box end}}
+
+=== Broadwater ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Broadwater
+}}
+{{Election box candidate AU party|
+|candidate = [[Peta-Kaye Croft]]
+|party = Labor QLD
+|votes = 12,090
+|percentage = 46.8
+|change = -5.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Richard Towson
+|party = Liberal National
+|votes = 11,345
+|percentage = 43.9
+|change = +3.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Graeme Maizey
+|party = Greens QLD
+|votes = 1,289
+|percentage = 5.0
+|change = -0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Ben Monaghan
+|party = DS4SEQ
+|votes = 646
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Rohan Turnley
+|party = Independent
+|votes = 458
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal|
+|votes = 25,828
+|percentage = 97.7
+|change =
+}}
+
+{{Election box informal|
+|votes = 562
+|percentage = 2.3
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 26,390
+  |percentage = 88.7
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Peta-Kaye Croft]]
+|votes = 12,829
+|percentage = 52.0
+|change = -4.6
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Richard Towson
+|votes = 11,829
+|percentage = 48.0
+|change = +4.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -4.6
+}}
+
+{{Election box end}}
+
+=== Buderim ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Buderim
+}}
+{{Election box candidate AU party|
+|candidate = [[Steve Dickson]]
+|party = Liberal National
+|votes = 14,349
+|percentage = 57.0
+|change = +5.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Laura Hawkins
+|party = Labor QLD
+|votes = 7,410
+|percentage = 29.4
+|change = -4.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Danny Stevens
+|party = Greens QLD
+|votes = 2,075
+|percentage = 8.2
+|change = -3.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Neil Heyme
+|party = DS4SEQ
+|votes = 719
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Cathy Turner
+|party = Family First
+|votes = 611
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal|
+|votes = 25,164
+|percentage = 98.1
+|change =
+}}
+
+{{Election box informal|
+|votes = 425
+|percentage = 1.9
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 25,589
+  |percentage = 90.9
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Steve Dickson]]
+|votes = 15,120
+|percentage = 64.3
+|change = +4.9
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Laura Hawkins
+|votes = 8,402
+|percentage = 35.7
+|change = -4.9
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal National
+  |swing      = +4.9
+}}
+
+{{Election box end}}
+
+=== Bulimba ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Bulimba
+}}
+{{Election box candidate AU party|
+|candidate = [[Di Farmer]]
+|party = Labor QLD
+|votes = 13,131
+|percentage = 47.7
+|change = -9.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Walker
+|party = Liberal National
+|votes = 10,197
+|percentage = 37.1
+|change = +7.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Angela Dean
+|party = Greens QLD
+|votes = 3,202
+|percentage = 11.6
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Angela Wright
+|party = DS4SEQ
+|votes = 976
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box formal|
+|votes = 27,506
+|percentage = 98.2
+|change =
+}}
+
+{{Election box informal|
+|votes = 436
+|percentage = 11.6
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 27,942
+  |percentage = 90.0
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Di Farmer]]
+|votes = 14,968
+|percentage = 57.8
+|change = -8.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Paul Walker
+|votes = 10,940
+|percentage = 42.2
+|change = +8.3
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -8.3
+}}
+
+{{Election box end}}
+
+=== Bundaberg ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Bundaberg
+}}
+{{Election box candidate AU party|
+|candidate = [[Jack Dempsey (politician)|Jack Dempsey]]
+|party = Liberal National
+|votes = 14,594
+|percentage = 53.7
+|change = +9.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Phil Freeman
+|party = Labor QLD
+|votes = 11,297
+|percentage = 41.6
+|change = -3.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Erin Hall
+|party = Greens QLD
+|votes = 1,281
+|percentage = 4.7
+|change = +0.8
+}}
+
+{{Election box formal|
+|votes = 27,172
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal|
+|votes = 527
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 27,699
+  |percentage = 91.80
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Jack Dempsey (politician)|Jack Dempsey]]
+|votes = 14,851
+|percentage = 56.0
+|change = +5.0
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Phil Freeman
+|votes = 11,660
+|percentage = 44.0
+|change = -5.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal National
+  |swing      = +5.0
+}}
+
+{{Election box end}}
+
+=== Bundamba ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Bundamba
+}}
+{{Election box candidate AU party|
+|candidate = [[Jo-Ann Miller]]
+|party = Labor QLD
+|votes = 15,470
+|percentage = 61.3
+|change = -7.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Simon Ingram
+|party = Liberal National
+|votes = 5,846
+|percentage = 23.2
+|change = +1.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Ric Nattrass
+|party = Greens QLD
+|votes = 1,808
+|percentage = 7.2
+|change = -0.7
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Patricia Petersen]]
+|party = Independent
+|votes = 1,026
+|percentage = 4.1
+|change = +4.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Bevan Smith
+|party = Family First
+|votes = 666
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Cameron Hodges
+|party = DS4SEQ
+|votes = 411
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box formal|
+|votes = 25,227
+|percentage = 97.1
+|change =
+}}
+
+{{Election box informal|
+|votes = 621
+|percentage = 2.9
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 25,848
+  |percentage = 90.5
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Jo-Ann Miller]]
+|votes = 16,559
+|percentage = 71.2
+|change = -4.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Simon Ingram
+|votes = 6,687
+|percentage = 28.8
+|change = +4.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -4.0
+}}
+
+{{Election box end}}
+
+=== Burdekin ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Burdekin
+}}
+{{Election box candidate AU party|
+|candidate = [[Rosemary Menkens]]
+|party = Liberal National
+|votes = 13,438
+|percentage = 50.5
+|change = +5.2
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Les Walker (politician)|Les Walker]]
+|party = Labor QLD
+|votes = 11,648
+|percentage = 43.8
+|change = -3.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Maria Macdonald
+|party = Greens QLD
+|votes = 1,532
+|percentage = 5.8
+|change = +1.8
+}}
+
+{{Election box formal|
+|votes = 26,618
+|percentage = 98.1
+|change =
+}}
+
+{{Election box informal|
+|votes = 489
+|percentage = 1.9
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 27,107
+  |percentage = 91.4
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Rosemary Menkens]]
+|votes = 13,705
+|percentage = 53.1
+|change = +4.0
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Les Walker (politician)|Les Walker]]
+|votes = 12,082
+|percentage = 46.9
+|change = -4.0
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal National
+  |loser      = Labor QLD
+  |swing      = +4.0
+}}
+
+{{Election box end}}
+
+=== Burleigh ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Burleigh
+}}
+{{Election box candidate AU party|
+|candidate = [[Christine Smith (politician)|Christine Smith]]
+|party = Labor QLD
+|votes = 12,637
+|percentage = 46.8
+|change = -6.1
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|party = Liberal National
+|votes = 10,498
+|percentage = 38.9
+|change = +1.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Anja Light
+|party = Greens QLD
+|votes = 2,065
+|percentage = 7.6
+|change = -2.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Bryden Elssmann
+|party = DS4SEQ
+|votes = 807
+|percentage = 3.0
+|change = +2.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Jeremy Fredericks
+|party = Family First
+|votes = 516
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Ray Sperring
+|party = Independent
+|votes = 476
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal|
+|votes = 26,999
+|percentage = 97.6
+|change =
+}}
+
+{{Election box informal|
+|votes = 603
+|percentage = 2.4
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 27,602
+  |percentage = 88.9
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Christine Smith (politician)|Christine Smith]]
+|votes = 13,733
+|percentage = 54.9
+|change = -3.9
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|votes = 11,281
+|percentage = 45.1
+|change = +3.9
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -3.9
+}}
+
+{{Election box end}}
+
+=== Burnett ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Burnett
+}}
+{{Election box candidate AU party|
+|candidate = [[Rob Messenger]]
+|party = Liberal National
+|votes = 15,055
+|percentage = 56.6
+|change = -0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Chris Pianta
+|party = Labor QLD
+|votes = 9,206
+|percentage = 34.6
+|change = -7.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Bernie Williams
+|party = Greens QLD
+|votes = 1,324
+|percentage = 5.0
+|change = +5.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Wyatt
+|party = Independent
+|votes = 760
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Robert Bromwich
+|party = Independent
+|votes = 232
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal|
+|votes = 26,577
+|percentage = 97.9
+|change =
+}}
+
+{{Election box informal|
+|votes = 524
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 27,101
+  |percentage = 92.1
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Rob Messenger]]
+|votes = 15,432
+|percentage = 61.1
+|change = +3.7
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Chris Pianta
+|votes = 9,824
+|percentage = 38.9
+|change = -3.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal National
+  |swing      = +3.7
+}}
+
+{{Election box end}}
+
+=== Cairns ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Cairns
+}}
+{{Election box candidate AU party|
+|candidate = [[Desley Boyle]]
+|party = Labor QLD
+|votes = 12,309
+|percentage = 45.8
+|change = -3.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Joel Harrop
+|party = Liberal National
+|votes = 10,689
+|percentage = 39.8
+|change = +5.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Brech
+|party = Greens QLD
+|votes = 2,947
+|percentage = 11.0
+|change = +2.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Janice Skipp
+|party = Family First
+|votes = 943
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box formal|
+|votes = 26,888
+|percentage = 97.4
+|change =
+}}
+
+{{Election box informal|
+|votes = 663
+|percentage = 2.6
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 27,551
+  |percentage = 86.8
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Desley Boyle]]
+|votes = 13,641
+|percentage = 54.2
+|change = -3.8
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Joel Harrop
+|votes = 11,548
+|percentage = 45.8
+|change = +3.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -3.8
+}}
+
+{{Election box end}}
+
+=== Callide ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Callide
+}}
+{{Election box candidate AU party|
+|candidate = [[Jeff Seeney]]
+|party = Liberal National
+|votes = 16,365
+|percentage = 59.0
+|change = -11.2
+}}
+
+{{Election box candidate AU party|
+|candidate = David Pullen
+|party = Labor QLD
+|votes = 6,636
+|percentage = 23.9
+|change = -5.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Clare Mildren
+|party = Independent
+|votes = 3,680
+|percentage = 13.3
+|change = +13.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Camilla Percy
+|party = Greens QLD
+|votes = 1,064
+|percentage = 3.8
+|change = +3.8
+}}
+
+{{Election box formal|
+|votes = 27,745
+|percentage = 98.5
+|change =
+}}
+
+{{Election box informal|
+|votes = 397
+|percentage = 1.5
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 28,142
+  |percentage = 92.9
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Jeff Seeney]]
+|votes = 17,537
+|percentage = 69.4
+|change = -1.0
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = David Pullen
+|votes = 7,746
+|percentage = 30.6
+|change = +1.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal National
+  |swing      = -1.0
+}}
+
+{{Election box end}}
+
+=== Caloundra ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Caloundra
+
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Mark McArdle]]
+|votes = 12,697
+|percentage = 50.1
+|change = +4.0
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Jody Tunnicliffe
+|votes = 9,348
+|percentage = 36.9
+|change = -4.8
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Roger Callen
+|votes = 2,444
+|percentage = 9.6
+|change = -0.9
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = John Fogarty
+|votes = 519
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Mike Jessop
+|votes = 358
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box formal|
+|votes = 25,366
+|percentage = 97.9
+|change =
+}}
+
+{{Election box informal|
+|votes = 295
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout|
+|votes = 25,861
+|percentage = 91.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Mark McArdle]]
+|votes = 13,277
+|percentage = 56.2
+|change = +4.3
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Jody Tunnicliffe
+|votes = 10,348
+|percentage = 43.8
+|change = -4.3
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +4.3
+}}
+
+{{Election box end}}
+
+=== Capalaba ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Capalaba
+
+}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Michael Choi (politician)|Michael Choi]]
+|votes = 15,286
+|percentage = 53.3
+|change = -4.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Paul Gleeson
+|votes = 10,591
+|percentage = 36.9
+|change = +6.5
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Chad Kirby
+|votes = 2,817
+|percentage = 9.8
+|change = -1.3
+}}
+
+{{Election box formal|
+|votes = 28,694
+|percentage = 97.8
+|change =
+}}
+
+{{Election box informal|
+|votes = 605
+|percentage = 2.2
+|change =
+}}
+
+{{Election box turnout|
+|votes = 29,299
+|percentage = 92.69
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Michael Choi (politician)|Michael Choi]]
+|votes = 16,354
+|percentage = 59.7
+|change = -5.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Paul Gleeson
+|votes = 11,055
+|percentage = 40.3
+|change = +5.1
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -5.1
+}}
+
+{{Election box end}}
+
+=== Chatsworth ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Chatsworth
+}}
+{{Election box candidate AU party|
+|candidate = Andrea Caltabiano
+|party = Liberal National
+|votes = 12,760 
+|percentage = 45.0
+|change = -1.7
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Steve Kilburn]]   
+|party = Labor QLD
+|votes = 12,431 
+|percentage = 43.9  
+|change = -1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Jason Cooney    
+|party = Greens QLD
+|votes = 1,996 
+|percentage = 7.0  
+|change = -1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Jason Furze     
+|party = DS4SEQ
+|votes = 799 
+|percentage = 2.8  
+|change = +2.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Tony Zegenhagen    
+|party = Independent
+|votes = 347 
+|percentage = 1.2   
+|change = +1.2
+}}
+
+{{Election box formal|
+|votes = 28,333
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal|
+|votes = 507
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 28,840
+  |percentage = 92.9
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Steve Kilburn]]
+|votes = 13,561   
+|percentage = 50.1  
+|change = +0.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Andrea Caltabiano
+|votes = 13,487  
+|percentage = 49.9  
+|change = -0.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = +0.0
+}}
+
+{{Election box end}}
+
+=== Clayfield ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Clayfield
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Tim Nicholls]]
+|votes = 13,784
+|percentage = 49.2
+|change = +5.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Joff Lelliott
+|votes = 10,230
+|percentage = 36.5
+|change = -4.7
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Andrew Jeremijenko
+|votes = 2,988
+|percentage = 10.7
+|change = -0.1
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Randle Thomas
+|votes = 560
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Brendan Wong
+|votes = 433
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal|
+|votes = 27,995
+|percentage = 98.5
+|change =
+}}
+
+{{Election box informal|
+|votes = 384
+|percentage = 1.5
+|change =
+}}
+
+{{Election box turnout|
+|votes = 28,379
+|percentage = 91.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Tim Nicholls]]
+|votes = 14,738
+|percentage = 55.8
+|change = +6.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Joff Lelliott
+|votes = 11,656
+|percentage = 44.2
+|change = -6.1
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +6.1
+}}
+
+{{Election box end}}
+
+=== Cleveland ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Cleveland
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|votes = 13,199
+|percentage = 46.0
+|change = +5.3
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Weightman]]
+|votes = 12,502
+|percentage = 43.6
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Carissa Patchett
+|votes = 2,016
+|percentage = 7.0
+|change = -1.3
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Richard Jemison
+|votes = 968
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box formal|
+|votes = 28,685
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal|
+|votes = 517
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout|
+|votes = 29,202
+|percentage = 92.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|votes = 13,846
+|percentage = 50.3
+|change = +1.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Weightman]]
+|votes = 13,691
+|percentage = 49.7
+|change = -1.5
+}}
+
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +1.5
+}}
+
+{{Election box end}}
+
+=== Condamine ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Condamine
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ray Hopper]]
+|votes = 14,360
+|percentage = 47.7
+|change = -11.6
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Stuart Copeland]]
+|votes = 7,664
+|percentage = 25.4
+|change = +25.4
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Tracey Harris
+|votes = 5,917
+|percentage = 19.6
+|change = -7.1
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Craig Sheehan
+|votes = 1,009
+|percentage = 3.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party|
+|party = One Nation
+|candidate = Rod Watson
+|votes = 860
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Stephanie Bugg
+|votes = 323
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box formal|
+|votes = 30,133
+|percentage = 98.3
+|change =
+}}
+
+{{Election box informal|
+|votes = 490
+|percentage = 1.7
+|change =
+}}
+
+{{Election box turnout|
+|votes = 30,623
+|percentage = 93.73
+|change =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ray Hopper]]
+|votes = 15,200
+|percentage = 61.6
+|change = -7.1
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Stuart Copeland]]
+|votes = 9,491
+|percentage = 38.4
+|change = +38.4
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = -7.1
+}}
+
+{{Election box end}}
+
+=== Cook ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Cook
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Jason O'Brien]]
+|votes = 10,456
+|percentage = 46.0
+|change = -4.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Craig Batchelor
+|votes = 9,629
+|percentage = 42.4
+|change = +12.7
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Neville St John-Wood
+|votes = 1,510
+|percentage = 6.7
+|change = -0.3
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Michaelangelo Newie
+|votes = 1,111
+|percentage = 4.9
+|change = +4.9
+}}
+
+{{Election box formal|
+|votes = 22,706
+|percentage = 98.1
+|change =
+}}
+
+{{Election box informal|
+|votes = 417
+|percentage = 1.9
+|change =
+}}
+
+{{Election box turnout|
+|votes = 23,123
+|percentage = 85.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Jason O'Brien]]
+|votes = 11,217
+|percentage = 52.2
+|change = -9.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Craig Batchelor
+|votes = 10,253
+|percentage = 47.8
+|change = +9.2
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -9.2
+}}
+
+{{Election box end}}
+
+=== Coomera ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Coomera
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Michael Crandon]]
+|votes = 11,840
+|percentage = 47.1
+|change = +9.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Leeanne Enoch]]
+|votes = 10,761
+|percentage = 42.8
+|change = -10.3
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Petrina Maizey
+|votes = 1,545
+|percentage = 6.1
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Russell Anderson
+|votes = 977
+|percentage = 3.9
+|change = +3.9
+}}
+
+{{Election box formal|
+|votes = 25,123
+|percentage = 96.9
+|change =
+}}
+
+{{Election box informal|
+|votes = 650
+|percentage = 3.1
+|change =
+}}
+
+{{Election box turnout|
+|votes = 25,773
+|percentage = 89.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Michael Crandon]]
+|votes = 12,404
+|percentage = 51.9
+|change = +10.2
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Leeanne Enoch]]
+|votes = 11,489
+|percentage = 48.1
+|change = -10.2
+}}
+
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +10.2
+}}
+
+{{Election box end}}
+
+=== Currumbin ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Currumbin
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Jann Stuckey]]
+|votes = 13,790
+|percentage = 51.1
+|change = +3.2
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Michael Riordan
+|votes = 9,876
+|percentage = 36.6
+|change = -6.1
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Inge Light
+|votes = 2,484
+|percentage = 9.2
+|change = -0.2
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Jason Hockings
+|votes = 850
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box formal
+|votes = 27,000
+|percentage = 98.1
+|change =
+}}
+
+{{Election box informal
+|votes = 504
+|percentage = 1.9
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,504
+|percentage = 89.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Jann Stuckey]]
+|votes = 14,551
+|percentage = 56.9
+|change = +4.7
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Michael Riordan
+|votes = 11,025
+|percentage = 43.1
+|change = -4.7
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +4.7
+}}
+
+{{Election box end}}
+
+=== Dalrymple ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Dalrymple
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Shane Knuth]]
+|party = Liberal National
+|votes = 10,597
+|percentage = 41.4
+|change = +6.5
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Rosa Lee Long]]
+|party = One Nation
+|votes = 8,178
+|percentage = 32.0
+|change = -0.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Jason Briskey
+|party = Labor QLD
+|votes = 5,668
+|percentage = 22.2
+|change = -6.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Glenn Martin
+|party = Greens QLD
+|votes = 809
+|percentage = 3.2
+|change = +0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Adrienne Freeman
+|party = Independent
+|votes = 248
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Harrison Duncan
+|party = Independent
+|votes = 87
+|percentage = 0.3
+|change = +0.3
+}}
+
+{{Election box formal|
+|votes = 25.587
+|percentage = 98.7
+|change =
+}}
+
+{{Election box informal|
+|votes = 314
+|percentage = 1.3
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 25,901
+  |percentage = 91.4
+  |change     =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Shane Knuth]]
+|votes = 11,517
+|percentage = 55.2
+|change = -2.5
+}}
+
+{{Election box candidate AU party|
+|party = One Nation
+|candidate = [[Rosa Lee Long]]
+|votes = 9,355
+|percentage = 44.8
+|change = +44.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal National
+  |swing      = -2.5
+}}
+
+{{Election box end}}
+
+=== Everton ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Everton
+}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Murray Watt]]
+|votes = 12,304
+|percentage = 44.4
+|change = -8.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Troy Knox
+|votes = 12,229
+|percentage = 44.1
+|change = +11.0
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Bruce Hallett
+|votes = 2,513
+|percentage = 9.1
+|change = +1.1
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Anthony Vella
+|votes = 674
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal|
+|votes = 27,720
+|percentage = 98.3
+|change =
+}}
+
+{{Election box informal|
+|votes = 460
+|percentage = 1.7
+|change =
+}}
+
+{{Election box turnout|
+|votes = 28,180
+|percentage = 93.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Murray Watt]]
+|votes = 13,605
+|percentage = 51.4
+|change = -9.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Troy Knox
+|votes = 12,870
+|percentage = 48.6
+|change = +9.2
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -9.2
+}}
+
+{{Election box end}}
+
+=== Ferny Grove ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Ferny Grove
+}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Geoff Wilson (Australian politician)|Geoff Wilson]]
+|votes = 12,325
+|percentage = 44.3
+|change = -7.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Dale Shuttleworth]]
+|votes = 10,941
+|percentage = 39.3
+|change = +9.4
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Howard Nielsen
+|votes = 3,884
+|percentage = 13.9
+|change = +2.3
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Mark White
+|votes = 698
+|percentage = 2.5
+|change = -4.6
+}}
+
+{{Election box formal|
+|votes = 27,848
+|percentage = 98.4
+|change =
+}}
+
+{{Election box informal|
+|votes = 401
+|percentage = 1.6
+|change =
+}}
+
+{{Election box turnout|
+|votes = 28,249
+|percentage = 93.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Geoff Wilson (Australian politician)|Geoff Wilson]]
+|votes = 14,309
+|percentage = 54.5
+|change = -7.6
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Dale Shuttleworth]]
+|votes = 11,950
+|percentage = 45.5
+|change = +7.6
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -7.6
+}}
+
+{{Election box end}}
+
+=== Gaven ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Gaven
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Alex Douglas (politician)|Alex Douglas]]
+|votes = 11,184
+|percentage = 41.9
+|change = -0.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Gray (politician)|Phil Gray]]
+|votes = 10,617
+|percentage = 39.8
+|change = -7.3
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Sally Spain
+|votes = 1,870
+|percentage = 7.0
+|change = -1.5
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = David Montgomery
+|votes = 1,656
+|percentage = 6.2
+|change = +6.2
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Derek Radke
+|votes = 700
+|percentage = 2.6
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Ramiah Selwood
+|votes = 646
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal
+|votes = 26,673
+|percentage = 96.8
+|change =
+}}
+
+{{Election box informal
+|votes = 754
+|percentage = 3.2
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,427
+|percentage = 90.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Alex Douglas (politician)|Alex Douglas]]
+|votes = 12,003
+|percentage = 50.7
+|change = +3.9
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Gray (politician)|Phil Gray]]
+|votes = 11,661
+|percentage = 49.3
+|change = -3.9
+}}
+
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +3.9
+}}
+
+{{Election box end}}
+
+=== Gladstone ===
+
+{{Election box begin|
+title = [[2009 Queensland state election]]: Gladstone
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Liz Cunningham]]
+|votes = 15,255
+|percentage = 54.6
+|change = +7.2
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Peter O'Sullivan
+|votes = 11,903
+|percentage = 42.6
+|change = -3.8
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Kirsten Neilson
+|votes = 760
+|percentage = 2.7
+|change = +2.7
+}}
+
+{{Election box formal|
+|votes = 27,918
+|percentage = 98.5
+|change =
+}}
+
+{{Election box informal|
+|votes = 377
+|percentage = 1.5
+|change =
+}}
+
+{{Election box turnout|
+|votes = 28,295
+|percentage = 92.1
+|change =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Liz Cunningham]]
+|votes = 15,458
+|percentage = 56.1
+|change = +4.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Peter O'Sullivan
+|votes = 12,084
+|percentage = 43.9
+|change = -4.1
+}}
+
+{{Election box hold AU party|
+|winner = Independent
+|swing = +4.1
+}}
+
+{{Election box end}}
+
+=== Glass House ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Glass House
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|votes = 13,009
+|percentage = 48.6
+|change = +15.0
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Jenny Hansen Read
+|votes = 9,035
+|percentage = 33.8
+|change = -2.3
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Jenny Fitzgibbon
+|votes = 4,713
+|percentage = 17.6
+|change = +8.0
+}}
+
+{{Election box formal
+|votes = 26,757
+|percentage = 97.7
+|change =
+}}
+
+{{Election box informal
+|votes = 545
+|percentage = 2.3
+|change =
+}}
+
+{{Election box turnout|
+|votes = 27,302
+|percentage = 92.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|votes = 13,860
+|percentage = 55.8
+|change = +5.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Jenny Hansen Read
+|votes = 10,975
+|percentage = 44.2
+|change = -5.8
+}}
+
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +5.8
+}}
+
+{{Election box end}}
+
+=== Greenslopes ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Greenslopes
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Cameron Dick]]
+|votes = 12,450
+|percentage = 46.3
+|change = -5.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ian Kaye]]
+|votes = 10,172
+|percentage = 37.8
+|change = +4.5
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Darryl Rosin
+|votes = 3,382
+|percentage = 12.6
+|change = +0.5
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Brad Armstrong
+|votes = 455
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Doug Russell
+|votes = 444
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 26,903
+|percentage = 98.3
+|change =
+}}
+
+{{Election box informal
+|votes = 442
+|percentage = 1.7
+|change =
+}}
+
+{{Election box turnout|
+|votes = 27,345
+|percentage = 91.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Cameron Dick]]
+|votes = 14,368
+|percentage = 56.9
+|change = -4.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ian Kaye]]
+|votes = 10,864
+|percentage = 43.1
+|change = +4.3
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -4.3
+}}
+
+{{Election box end}}
+
+=== Gregory ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Gregory
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Vaughan Johnson (politician)|Vaughan Johnson]]
+|votes = 14,054
+|percentage = 61.8
+|change = +5.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Fabian Webber
+|votes = 7,619
+|percentage = 33.5
+|change = -1.2
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Carla Dalton
+|votes = 1,063
+|percentage = 4.7
+|change = +4.7
+}}
+
+{{Election box formal|
+|votes = 22,736
+|percentage = 98.6
+|change =
+}}
+
+{{Election box informal|
+|votes = 306
+|percentage = 1.4
+|change =
+}}
+
+{{Election box turnout|
+|votes = 23,042
+|percentage = 91.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Vaughan Johnson (politician)|Vaughan Johnson]]
+|votes = 14,260
+|percentage = 64.3
+|change = +2.3
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Fabian Webber
+|votes = 7,932
+|percentage = 35.7
+|change = -2.3
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +2.3
+}}
+
+{{Election box end}}
+
+=== Gympie ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Gympie
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[David Gibson (Australian politician)|David Gibson]]
+|votes = 16,612
+|percentage = 60.6
+|change = +14.7
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Daniel Tabone
+|votes = 4,013
+|percentage = 14.6
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Elisa Roberts]]
+|votes = 3,928
+|percentage = 14.3
+|change = +5.3
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Kent Hutton
+|votes = 2,847
+|percentage = 10.4
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 27,400
+|percentage = 97.6
+|change =
+}}
+
+{{Election box informal
+|votes = 599
+|percentage = 2.4
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,999
+|percentage = 92.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[David Gibson (Australian politician)|David Gibson]]
+|votes = 18,057
+|percentage = 77.2
+|change = +5.2
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Daniel Tabone
+|votes = 5,331
+|percentage = 22.8
+|change = -5.2
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +5.2
+}}
+
+{{Election box end}}
+
+=== Hervey Bay ===
+
+{{Election box begin|
+|title = [[2009 Queensland state election]]: Hervey Bay
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|votes = 14,396
+|percentage = 50.4
+|change = +13.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Andrew McNamara (politician)|Andrew McNamara]]
+|votes = 11,047
+|percentage = 38.6
+|change = -3.0
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Peter Schuback
+|votes = 1,353
+|percentage = 4.7
+|change = -1.1
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Paul Brown
+|votes = 1,278
+|percentage = 4.5
+|change = -2.5
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Jason Powning
+|votes = 510
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 28,584
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal
+|votes = 524
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout
+|votes = 29,108
+|percentage = 91.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|votes = 15,251
+|percentage = 56.5
+|change = +8.6
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Andrew McNamara (politician)|Andrew McNamara]]
+|votes = 11,741
+|percentage = 43.5
+|change = -8.6
+}}
+
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +8.6
+}}
+
+{{Election box end}}
+
+=== Hinchinbrook ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Hinchinbrook
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Andrew Cripps]]
+|votes = 14,551
+|percentage = 58.0
+|change = +10.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Mark Platt
+|votes = 7,433
+|percentage = 29.6
+|change = -14.5
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Raymond Thompson
+|votes = 1,712
+|percentage = 6.8
+|change = +6.8
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Michelle Macklin
+|votes = 1,409
+|percentage = 5.6
+|change = -0.6
+}}
+
+{{Election box formal
+|votes = 25,105
+|percentage = 97.5
+|change =
+}}
+
+{{Election box informal
+|votes = 570
+|percentage = 2.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,675
+|percentage = 91.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Andrew Cripps]]
+|votes = 15,044
+|percentage = 64.7
+|change = +12.7
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Mark Platt
+|votes = 8,212
+|percentage = 35.3
+|change = -12.7
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +12.7
+}}
+
+{{Election box end}}
+
+=== Inala ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Inala
+}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Annastacia Palaszczuk]]
+|votes = 16,746
+|percentage = 64.0
+|change = -5.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Leo Perkins
+|votes = 6,212
+|percentage = 23.7
+|change = +2.8
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Alan Maizey
+|votes = 2,104
+|percentage = 8.0
+|change = -1.7
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Felicity Ryan
+|votes = 1,124
+|percentage = 4.3
+|change = +4.3
+}}
+
+{{Election box formal
+|votes = 26,186
+|percentage = 97.5
+|change =
+}}
+
+{{Election box informal
+|votes = 633
+|percentage = 2.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,819
+|percentage = 91.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Annastacia Palaszczuk]]
+|votes = 17,779
+|percentage = 71.5
+|change = -4.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Leo Perkins
+|votes = 7,077
+|percentage = 28.5
+|change = +4.5
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -4.5
+}}
+
+{{Election box end}}
+
+=== Indooroopilly ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Indooroopilly
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|votes = 11,570
+|percentage = 44.5
+|change = +2.3
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Sarah Warner
+|votes = 6,907
+|percentage = 26.5
+|change = -14.4
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = [[Ronan Lee]]
+|votes = 6,749
+|percentage = 25.9
+|change = +9.0
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = John Burkett
+|votes = 802
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box formal
+|votes = 26,028
+|percentage = 98.9
+|change =
+}}
+
+{{Election box informal
+|votes = 274
+|percentage = 1.1
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,302
+|percentage = 90.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|votes = 12,891
+|percentage = 55.9
+|change = +8.6
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Sarah Warner
+|votes = 10,184
+|percentage = 44.1
+|change = -8.6
+}}
+
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Greens QLD
+|swing = +8.6
+}}
+
+{{Election box end}}
+
+=== Ipswich ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Ipswich
+}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Rachel Nolan]]
+|votes = 16,598
+|percentage = 60.2
+|change = -5.8
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Suzie Holmes
+|votes = 8,018
+|percentage = 29.1
+|change = +3.2
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Peter Luxton
+|votes = 1,848
+|percentage = 6.7
+|change = -1.3
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Elwyn Denman
+|votes = 1,125
+|percentage = 4.1
+|change = +4.1
+}}
+
+{{Election box formal
+|votes = 27,589
+|percentage = 97.9
+|change =
+}}
+
+{{Election box informal
+|votes = 545
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout
+|votes = 28,134
+|percentage = 92.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Rachel Nolan]]
+|votes = 17,581
+|percentage = 66.7
+|change = -4.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Suzie Holmes
+|votes = 8,774
+|percentage = 33.3
+|change = +4.7
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -4.7
+}}
+
+{{Election box end}}
+
+=== Ipswich West ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Ipswich West
+}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Wayne Wendt]]
+|votes = 14,518
+|percentage = 54.0
+|change = -0.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Sean Choat]]
+|votes = 10,047
+|percentage = 37.4
+|change = +6.1
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Di Clark
+|votes = 2,327
+|percentage = 8.7
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 26,892
+|percentage = 97.9
+|change =
+}}
+
+{{Election box informal
+|votes = 516
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,408
+|percentage = 93.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Wayne Wendt]]
+|votes = 15,370
+|percentage = 59.5
+|change = -3.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Sean Choat]]
+|votes = 10,442
+|percentage = 40.5
+|change = +3.2
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -3.2
+}}
+
+{{Election box end}}
+
+=== Kallangur ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Kallangur
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mary-Anne O'Neill]]
+|votes = 11,871
+|percentage = 47.0
+|change = -6.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Trevor Ruthenberg]]
+|votes = 10,717
+|percentage = 39.4
+|change = +6.0
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Craig Graham
+|votes = 2,193
+|percentage = 8.7
+|change = -1.5
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Alan Revie
+|votes = 801
+|percentage = 3.2
+|change = +3.2
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Mark McDowell
+|votes = 434
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 25,254
+|percentage = 97.5
+|change =
+}}
+
+{{Election box informal
+|votes = 602
+|percentage = 2.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,856
+|percentage = 92.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Mary-Anne O'Neill]]
+|votes = 12,904
+|percentage = 54.6
+|change = -6.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Trevor Ruthenberg]]
+|votes = 10,717
+|percentage = 45.4
+|change = +6.4
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -6.4
+}}
+
+{{Election box end}}
+
+=== Kawana ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Kawana
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Jarrod Bleijie]]
+|votes = 14,027
+|percentage = 52.3
+|change = +4.7
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Jenny Goodwin
+|votes = 10,127
+|percentage = 37.7
+|change = -4.5
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Lindsay Holt
+|votes = 2,680
+|percentage = 10.0
+|change = -0.2
+}}
+
+{{Election box formal
+|votes = 26,834
+|percentage = 97.5
+|change =
+}}
+
+{{Election box informal
+|votes = 584
+|percentage = 2.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,418
+|percentage = 91.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Jarrod Bleijie]]
+|votes = 14,524
+|percentage = 56.9
+|change = +4.3
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Jenny Goodwin
+|votes = 10,989
+|percentage = 43.1
+|change = -4.3
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +4.3
+}}
+
+{{election box end}}
+
+=== Keppel ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Keppel
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Paul Hoolihan]]
+|votes = 14,841
+|percentage = 52.6
+|change = +1.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Steve McKenna
+|votes = 11,118
+|percentage = 39.4
+|change = +3.5
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Paul Bambrick
+|votes = 2,267
+|percentage = 8.0
+|change = +5.1
+}}
+
+{{Election box formal
+|votes = 28,226
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal
+|votes = 533
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout
+|votes = 28,759
+|percentage = 92.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Paul Hoolihan]]
+|votes = 15,674
+|percentage = 57.6
+|change = -0.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Steve McKenna
+|votes = 11,527
+|percentage = 42.4
+|change = +0.5
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -0.5
+}}
+
+{{Election box end}}
+
+=== Lockyer ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Lockyer
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ian Rickuss]]
+|votes = 13,761
+|percentage = 53.6
+|change = +7.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = John Kelly
+|votes = 9,667
+|percentage = 37.6
+|change = -2.4
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Emma Hine
+|votes = 2,267
+|percentage = 8.8
+|change = +2.9
+}}
+
+{{Election box formal
+|votes = 25,695
+|percentage = 97.5
+|change =
+}}
+
+{{Election box informal
+|votes = 598
+|percentage = 2.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,293
+|percentage = 92.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ian Rickuss]]
+|votes = 14,193
+|percentage = 57.6
+|change = +4.2
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = John Kelly
+|votes = 10,444
+|percentage = 42.4
+|change = -4.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +4.2
+}}
+
+{{Election box end}}
+
+=== Logan ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Logan
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[John Mickel (politician)|John Mickel]]
+|votes = 14,184
+|percentage = 56.7
+|change = -4.8
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Tristan McLindon
+|votes = 7,917
+|percentage = 31.7
+|change = +8.1
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = James Brown
+|votes = 2,124
+|percentage = 8.5
+|change = -0.8
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Jenny Gear
+|votes = 777
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box formal
+|votes = 25,002
+|percentage = 96.5
+|change =
+}}
+
+{{Election box informal
+|votes = 790
+|percentage = 3.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,792
+|percentage = 91.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[John Mickel (politician)|John Mickel]]
+|votes = 14,982
+|percentage = 63.9
+|change = -7.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Tristan McLindon
+|votes = 8,453
+|percentage = 36.1
+|change = +7.2
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -7.2
+}}
+
+{{Election box end}}
+
+=== Lytton ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Lytton
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Paul Lucas (politician)|Paul Lucas]]
+|votes = 14,594
+|percentage = 52.5
+|change = -4.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Ryan Murphy
+|votes = 8,960
+|percentage = 32.2
+|change = +3.1
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Daniel Crute
+|votes = 1,982
+|percentage = 7.1
+|change = -5.0
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Trish Kelly
+|votes = 1,526
+|percentage = 5.5
+|change = +5.5
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Neil Plevey
+|votes = 739
+|percentage = 2.7
+|change = +2.7
+}}
+
+{{Election box formal
+|votes = 27,801
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal
+|votes = 528
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout
+|votes = 28,329
+|percentage = 92.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Paul Lucas (politician)|Paul Lucas]]
+|votes = 15,968
+|percentage = 62.2
+|change = -4.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Ryan Murphy
+|votes = 9,699
+|percentage = 37.8
+|change = +4.0
+}}
+
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = -4.0
+}}
+
+{{Election box end}}
+
+=== Mackay ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mackay
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Tim Mulherin]]
+|votes = 16,273
+|percentage = 61.4
+|change = -0.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Bob Oakes
+|votes = 8,003
+|percentage = 30.2
+|change = +1.4
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Jonathon Dykyj
+|votes = 2,244
+|percentage = 8.5
+|change = +2.4
+}}
+
+{{Election box formal
+|votes = 26,520
+|percentage = 97.5
+|change =
+}}
+
+{{Election box informal
+|votes = 617
+|percentage = 2.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,137
+|percentage = 90.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Tim Mulherin]]
+|votes = 16,892
+|percentage = 66.7
+|change = -0.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Bob Oakes
+|votes = 8,426
+|percentage = 33.3
+|change = +0.5
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -0.5
+}}
+
+{{Election box end}}
+
+=== Mansfield ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mansfield
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Reeves (Australian politician)|Phil Reeves]]
+|votes = 12,354
+|percentage = 47.3
+|change = -3.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Adrian Hart
+|votes = 10,353
+|percentage = 39.6
+|change = +4.2
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Dean Love
+|votes = 1,768
+|percentage = 6.8
+|change = -1.0
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Jesse Webb
+|votes = 903
+|percentage = 3.5
+|change = -2.4
+}}
+
+{{Election box candidate AU party|
+|party = DS4SEQ
+|candidate = Wendy Fitz-Gerald
+|votes = 751
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box formal
+|votes = 26,129
+|percentage = 98.2
+|change =
+}}
+
+{{Election box informal
+|votes = 450
+|percentage = 1.8
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,579
+|percentage = 92.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Reeves (Australian politician)|Phil Reeves]]
+|votes = 13,555
+|percentage = 54.4
+|change = -4.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Adrian Hart
+|votes = 11,368
+|percentage = 45.6
+|change = +4.0
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -4.0
+}}
+
+{{Election box end}}
+
+=== Maroochydore ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Maroochydore
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Fiona Simpson]]
+|votes = 15,398
+|percentage = 56.3
+|change = +5.9
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Sue Carlos
+|votes = 8,475
+|percentage = 31.0
+|change = -2.9
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Brenton Clutterbuck
+|votes = 3,487
+|percentage = 12.7
+|change = +2.7
+}}
+
+{{Election box formal
+|votes = 27,360
+|percentage = 97.9
+|change =
+}}
+
+{{Election box informal
+|votes = 518
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,878
+|percentage = 87.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Fiona Simpson]]
+|votes = 16,131
+|percentage = 62.8
+|change = +4.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Sue Carlos
+|votes = 9,554
+|percentage = 37.2
+|change = -4.5
+}}
+
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +4.5
+}}
+
+{{Election box end}}
+
+=== Maryborough ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Maryborough
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Chris Foley (Australian politician)|Chris Foley]]
+|votes = 14,119
+|percentage = 47.7
+|change = -17.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Anne Maddern]]
+|votes = 7,633
+|percentage = 25.8
+|change = +13.6
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Brad Hansen
+|votes = 6,744
+|percentage = 22.8
+|change = +6.3
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = David Arthur
+|votes = 1,120
+|percentage = 3.8
+|change = -1.7
+}}
+
+{{Election box formal
+|votes = 29,616
+|percentage = 97.9
+|change = 
+}}
+
+{{Election box informal
+|votes = 590
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout
+|votes = 30,206
+|percentage = 93.0
+|change =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Chris Foley (Australian politician)|Chris Foley]]
+|votes = 16,586
+|percentage = 66.8
+|change = -13.6
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Anne Maddern]]
+|votes = 8,232
+|percentage = 33.2
+|change = +33.2
+}}
+
+{{Election box hold AU party|
+|winner = Independent
+|swing = -13.6
+}}
+
+{{Election box end}}
+
+=== Mermaid Beach ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mermaid Beach
+}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|votes = 14,628
+|percentage = 54.4
+|change = +5.9
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Christina Landis
+|votes = 8,999
+|percentage = 33.5
+|change = -9.3
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Marella Pettinato
+|votes = 1,798
+|percentage = 6.7
+|change = -2.1
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Ibolya Monai
+|votes = 744
+|percentage = 2.8
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Shannon Crane
+|votes = 700
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box formal
+|votes = 26,869
+|percentage = 97.6
+|change =
+}}
+
+{{Election box informal
+|votes = 594
+|percentage = 2.4
+|change = 
+}}
+
+{{Election box turnout
+|votes = 27,463
+|percentage = 88.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|votes = 15,304
+|percentage = 60.8
+|change = +8.1
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Christina Landis
+|votes = 9,863
+|percentage = 39.2
+|change = -8.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +8.1
+}}
+
+{{Election box end}}
+
+=== Mirani ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mirani
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ted Malone (Australian politician)|Ted Malone]]
+|votes = 13,618
+|percentage = 48.0
+|change = +2.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Scott Murphy
+|votes = 13,215
+|percentage = 46.5
+|change = -1.5
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Christine Carlisle
+|votes = 1,566
+|percentage = 5.5
+|change = +5.5
+}}
+
+{{Election box formal
+|votes = 28,399
+|percentage = 98.2
+|change =
+}}
+
+{{Election box informal
+|votes = 489
+|percentage = 1.8
+|change =
+}}
+
+{{Election box turnout
+|votes = 28,888
+|percentage = 92.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ted Malone (Australian politician)|Ted Malone]]
+|votes = 13,965
+|percentage = 50.6
+|change = +1.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Scott Murphy
+|votes = 13,640
+|percentage = 49.4
+|change = -1.8
+}}
+
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +1.8
+}}
+
+{{Election box end}}
+
+=== Moggill ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Moggill
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Bruce Flegg]]
+|votes = 13,826
+|percentage = 49.2
+|change = -1.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = Robert Colvin
+|votes = 6,918
+|percentage = 24.6
+|change = -7.4
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Philip Machanick
+|votes = 3,921
+|percentage = 13.9
+|change = -3.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Barry Searle
+|votes = 2,346
+|percentage = 8.3
+|change = +8.3
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Andrew Bradbury
+|votes = 1,102
+|percentage = 3.9
+|change = +3.9
+}}
+
+{{Election box formal
+|votes = 28,113
+|percentage = 98.7
+|change =
+}}
+
+{{Election box informal
+|votes = 328
+|percentage = 1.3
+|change =
+}}
+
+{{Election box turnout
+|votes = 28,441
+|percentage = 92.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Bruce Flegg]]
+|votes = 15,586
+|percentage = 61.3
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Robert Colvin
+|votes = 9,847
+|percentage = 38.7
+|change = -3.3
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +3.3
+}}
+
+{{Election box end}}
+
+=== Morayfield ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Morayfield
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|votes = 12,570
+|percentage = 48.4
+|change = -6.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Fiona Brydon
+|votes = 8,581
+|percentage = 33.1
+|change = -1.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lynette Devereaux
+|votes = 2,898
+|percentage = 11.2
+|change = +11.2
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Therese O'Brien
+|votes = 1,900
+|percentage = 7.3
+|change = -4.1
+}}
+
+{{Election box formal
+|votes = 25,949
+|percentage = 97.1
+|change = 
+}}
+
+{{Election box informal
+|votes = 681
+|percentage = 2.9
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,630
+|percentage = 92.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|votes = 13,839
+|percentage = 59.1
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Fiona Brydon
+|votes = 9,565
+|percentage = 40.9
+|change = +1.6
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -1.6
+}}
+
+{{Election box end}}
+
+=== Mount Coot-tha ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mount Coot-tha
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Andrew Fraser (Queensland politician)|Andrew Fraser]]
+|votes = 9,544
+|percentage = 37.9
+|change = -6.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = John Pollard
+|votes = 9,135
+|percentage = 36.3
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = [[Larissa Waters]]
+|votes = 5,815
+|percentage = 23.1
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Suzanne Karamujic
+|votes = 335
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Dave Zwolenski
+|votes = 202
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = James Sinnamon
+|votes = 163
+|percentage = 0.6
+|change = +0.6
+}}
+
+{{Election box formal
+|votes = 25,194
+|percentage = 98.7
+|change =
+}}
+
+{{Election box informal
+|votes = 312
+|percentage = 1.3
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,506
+|percentage = 87.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Andrew Fraser (Queensland politician)|Andrew Fraser]]
+|votes = 12,493
+|percentage = 55.2
+|change = -5.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = John Pollard
+|votes = 10,120
+|percentage = 44.8
+|change = +5.1
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -5.1
+}}
+
+{{Election box end}}
+
+=== Mount Isa ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mount Isa
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Betty Kiernan]]
+|votes = 7,186
+|percentage = 44.5
+|change = -9.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Ted Randall
+|votes = 4,768
+|percentage = 29.5
+|change = -6.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Keith Douglas
+|votes = 3,590
+|percentage = 22.2
+|change = +22.2
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Paul Costin
+|votes = 406
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Roy Collins
+|votes = 216
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box formal
+|votes = 16,166
+|percentage = 98.2
+|change =
+}}
+
+{{Election box informal
+|votes = 275
+|percentage = 1.8
+|change =
+}}
+
+{{Election box turnout
+|votes = 16,441
+|percentage = 85.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Betty Kiernan]]
+|votes = 8,092
+|percentage = 55.7
+|change = -2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Ted Randall
+|votes = 6,430
+|percentage = 44.3
+|change = +2.8
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -2.8
+}}
+
+{{Election box end}}
+
+=== Mount Ommaney ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mount Ommaney
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Julie Attwood]]
+|votes = 13,074
+|percentage = 47.2
+|change = -6.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Tamara Foong
+|votes = 11,161
+|percentage = 40.3
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Rob Huston
+|votes = 2,763
+|percentage = 10.0
+|change = -1.1
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Evan O'Brien
+|votes = 680
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box formal
+|votes = 27,678
+|percentage = 98.4
+|change =
+}}
+
+{{Election box informal
+|votes = 415
+|percentage = 1.6
+|change = 
+}}
+
+{{Election box turnout
+|votes = 28,093
+|percentage = 92.1
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Julie Attwood]]
+|votes = 14,476
+|percentage = 54.8
+|change = -6.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Tamara Foong
+|votes = 11,944
+|percentage = 45.2
+|change = +6.5
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -6.5
+}}
+
+{{election box end}}
+
+=== Mudgeeraba ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mudgeeraba
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ros Bates]]
+|votes = 11,724
+|percentage = 46.2
+|change = +4.6
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD 
+|candidate = [[Dianne Reilly]]
+|votes = 9,850
+|percentage = 38.8
+|change = -6.6
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Julian Woolford
+|votes = 1,786
+|percentage = 7.0
+|change = -0.6
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Tom Hardin
+|votes = 1,037
+|percentage = 4.1
+|change = +4.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = James Tayler
+|votes = 969
+|percentage = 3.8
+|change = -1.5
+}}
+
+{{Election box formal
+|votes = 25,366
+|percentage = 97.4
+|change = 
+}}
+
+{{Election box informal
+|votes = 581
+|percentage = 2.6
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,947
+|percentage = 90.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ros Bates]]
+|votes = 12,717
+|percentage = 53.9
+|change = +6.6
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Dianne Reilly]]
+|votes = 10,868
+|percentage = 46.1
+|change = -6.6
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +6.6
+}}
+
+{{Election box end}}
+
+=== Mulgrave ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mulgrave
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Curtis Pitt]]
+|votes = 11,754
+|percentage = 48.0
+|change = -11.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Vic Black
+|votes = 8,186
+|percentage = 33.4
+|change = -6.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Damian Byrnes
+|votes = 3,168
+|percentage = 12.9
+|change = +12.9
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Hugh Whitehouse
+|votes = 1,373
+|percentage = 5.6
+|change = +5.6
+}}
+
+{{Election box formal
+|votes = 24,481
+|percentage = 97.3
+|change =
+}}
+
+{{Election box informal
+|votes = 594
+|percentage = 2.7
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,075
+|percentage = 90.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Curtis Pitt]]
+|votes = 12,876
+|percentage = 58.1
+|change = -1.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Vic Black
+|votes = 9,293
+|percentage = 41.9
+|change = +1.7
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -1.7
+}}
+
+{{Election box end}}
+
+=== Mundingburra ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Mundingburra
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Lindy Nelson-Carr]]
+|votes = 12,625
+|percentage = 48.4
+|change = -6.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Colin Dwyer
+|votes = 9,859
+|percentage = 37.8
+|change = +2.7
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jenny Brown
+|votes = 2,259
+|percentage = 8.7
+|change = -0.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Amanda Nickson
+|votes = 925
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Francis Pauler
+|votes = 415
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box formal
+|votes = 26,083
+|percentage = 97.4
+|change = 
+}}
+
+{{Election box informal
+|votes = 652
+|percentage = 2.6
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,735
+|percentage = 89.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Lindy Nelson-Carr]]
+|votes = 13,636
+|percentage = 56.6
+|change = -4.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Colin Dwyer
+|votes = 10,460
+|percentage = 43.4
+|change = +4.5
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -4.5
+}}
+
+{{Election box end}}
+
+=== Murrumba ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Murrumba
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Dean Wells (politician)|Dean Wells]]
+|votes = 12,921
+|percentage = 50.8
+|change = -4.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Peter Flannery
+|votes = 9,428
+|percentage = 37.1
+|change = +4.5
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Rodney Blair
+|votes = 1,914
+|percentage = 7.5
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Sally Vincent
+|votes = 1,171
+|percentage = 4.6
+|change = +4.6
+}}
+
+{{Election box formal
+|votes = 25,434
+|percentage = 97.3
+|change =
+}}
+
+{{Election box informal
+|votes = 591
+|percentage = 2.7
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,025
+|percentage = 91.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Dean Wells (politician)|Dean Wells]]
+|votes = 13,745
+|percentage = 57.2
+|change = -4.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Peter Flannery
+|votes = 10,280
+|percentage = 42.8
+|change = +4.9
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -4.9
+}}
+
+{{Election box end}}
+
+=== Nanango ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Nanango
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = John Bjelke-Petersen
+|votes = 11,644
+|percentage = 40.6
+|change = -3.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Dorothy Pratt]]
+|votes = 11,492
+|percentage = 40.1
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Danielle Randall
+|votes = 4,398
+|percentage = 15.3
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Frida Forsberg
+|votes = 1,124
+|percentage = 3.9
+|change = +3.7
+}}
+
+{{Election box formal
+|votes = 28,658
+|percentage = 98.4
+|change =
+}}
+
+{{Election box informal
+|votes = 412
+|percentage = 1.6
+|change =
+}}
+
+{{Election box turnout
+|votes = 29,070
+|percentage = 92.6
+|change =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Dorothy Pratt]]
+|votes = 13,599
+|percentage = 52.9
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = John Bjelke-Petersen
+|votes = 12,108
+|percentage = 47.1
+|change = -0.1
+}}
+
+{{Election box hold AU party
+|winner = Independent
+|swing = +0.1
+}}
+
+{{Election box end}}
+
+=== Nicklin ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Nicklin
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Peter Wellington]]
+|votes = 13,243
+|percentage = 49.9
+|change = -1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Steve Morrison
+|votes = 7,503
+|percentage = 28.3
+|change = +3.9
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Peter Baulch
+|votes = 4,046
+|percentage = 15.2
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Garry Claridge
+|votes = 1,740
+|percentage = 6.6
+|change = -1.4
+}}
+
+{{Election box formal
+|votes = 26,532
+|percentage = 98.4
+|change =
+}}
+
+{{Election box informal
+|votes = 405
+|percentage = 1.6
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,937
+|percentage = 90.9
+|change =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Peter Wellington]]
+|votes = 15,588
+|percentage = 66.3
+|change = -8.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Steve Morrison
+|votes = 7,921
+|percentage = 33.7
+|change = +8.2
+}}
+
+{{Election box hold AU party
+|winner = Independent
+|swing = -8.2
+}}
+
+{{Election box end}}
+
+=== Noosa ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Noosa
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Glen Elmes]]
+|votes = 15,129
+|percentage = 56.1
+|change = +16.5
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Brian Stockwell
+|votes = 5,543
+|percentage = 20.6
+|change = -2.1
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Steve Haines
+|votes = 3,573
+|percentage = 13.3
+|change = +4.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Cate Molloy]]
+|votes = 2,192
+|percentage = 8.1
+|change = -15.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = John Chapman
+|votes = 513
+|percentage = 1.9
+|change = -2.1
+}}
+
+{{Election box formal
+|votes = 26,950
+|percentage = 98.2
+|change =
+}}
+
+{{Election box informal
+|votes = 432
+|percentage = 1.8
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,382
+|percentage = 89.8
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Glen Elmes]]
+|votes = 16,618
+|percentage = 69.8
+|change = +12.4
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Brian Stockwell
+|votes = 7,174
+|percentage = 30.2
+|change = -12.4
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +12.4
+}}
+
+{{Election box end}}
+
+=== Nudgee ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Nudgee
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Neil Roberts (politician)|Neil Roberts]]
+|votes = 16,034
+|percentage = 56.0
+|change = -5.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Michael Palmer
+|votes = 8,864
+|percentage = 30.9
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Noel Clothier
+|votes = 2,517
+|percentage = 8.8
+|change = -1.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Centaine Francis
+|votes = 700
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Douglas Crowhurst
+|votes = 534
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box formal
+|votes = 28,649
+|percentage = 98.1
+|change =
+}}
+
+{{Election box informal
+|votes = 517
+|percentage = 1.9
+|change =
+}}
+
+{{Election box turnout
+|votes = 29,166
+|percentage = 91.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Neil Roberts (politician)|Neil Roberts]]
+|votes = 17,318
+|percentage = 64.3
+|change = -3.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Michael Palmer
+|votes = 9,633
+|percentage = 35.7
+|change = +3.9
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -3.9
+}}
+
+{{Election box end}}
+
+=== Pine Rivers ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Pine Rivers
+}}
+{{Election box candidate AU party|
+|candidate = [[Carolyn Male]]
+|party = Labor QLD
+|votes = 12,321
+|percentage = 47.4
+|change = -10.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Luke Mellers
+|party = Liberal National
+|votes = 10,280
+|percentage = 39.5
+|change = +6.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Tony Cole
+|party = Greens QLD
+|votes = 2,249
+|percentage = 8.6
+|change = -0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Tim Wallace
+|party = Family First
+|votes = 1,163
+|percentage = 4.5
+|change = +4.5
+}}
+
+{{Election box formal|
+|votes = 26,013
+|percentage = 90.75
+|change =
+}}
+
+{{Election box informal|
+|votes = 570
+|percentage = 2.14
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 26,583
+  |percentage = 92.89
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Carolyn Male]]
+|votes = 13,433
+|percentage = 54.6
+|change = -8.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Luke Mellers
+|votes = 11,163
+|percentage = 45.4
+|change = +8.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = -8.7
+}}
+
+{{Election box end}}
+
+=== Pumicestone ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Pumicestone
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Carryn Sullivan]]
+|votes = 13,811
+|percentage = 47.9
+|change = -1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Shane Moon
+|votes = 11,558
+|percentage = 40.1
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Ian Bell
+|votes = 2,381
+|percentage = 8.3
+|change = -0.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Colin Bishop
+|votes = 592
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Bert Bowden
+|votes = 247
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Paul McGrane
+|votes = 233
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 28,822
+|percentage = 97.6
+|change =
+}}
+
+{{Election box informal
+|votes = 643
+|percentage = 2.4
+|change =
+}}
+
+{{Election box turnout
+|votes = 29,465
+|percentage = 91.7
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Carryn Sullivan]]
+|votes = 14,939
+|percentage = 55.0
+|change = -0.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Shane Moon
+|votes = 12,229
+|percentage = 45.0
+|change = +0.5
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -0.5
+}}
+
+{{Election box end}}
+
+=== Redcliffe ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Redcliffe
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Lillian van Litsenburg]]
+|votes = 12,202
+|percentage = 43.0
+|change = -6.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Bill Gollan
+|votes = 9,727
+|percentage = 34.3
+|change = -4.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Houston
+|votes = 3,953
+|percentage = 13.9
+|change = +13.9
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Pete Johnson
+|votes = 1,737
+|percentage = 6.1
+|change = -4.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Philip Cramer
+|votes = 743
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box formal
+|votes = 28,362
+|percentage = 97.9
+|change =
+}}
+
+{{Election box informal
+|votes = 569
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout
+|votes = 28,931
+|percentage = 90.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Lillian van Litsenburg]]
+|votes = 13,943
+|percentage = 55.6
+|change = -0.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Bill Gollan
+|votes = 11,146
+|percentage = 44.4
+|change = +0.5
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -0.5
+}}
+
+{{Election box end}}
+
+=== Redlands ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Redlands
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Peter Dowling]]
+|votes = 11,356
+|percentage = 44.7
+|change = +9.9
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[John English (Australian politician)|John English]]
+|votes = 10,923
+|percentage = 43.0
+|change = -6.7
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Colin Nightingale
+|votes = 1,330
+|percentage = 5.2
+|change = -1.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mark Edwards
+|votes = 1,066
+|percentage = 4.2
+|change = +4.2
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Cameron Crook
+|votes = 435
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Heather Steinberg
+|votes = 283
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box formal
+|votes = 25,393
+|percentage = 97.6
+|change =
+}}
+
+{{Election box informal
+|votes = 523
+|percentage = 2.4
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,916
+|percentage = 92.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Peter Dowling]]
+|votes = 11,984
+|percentage = 50.1
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[John English (Australian politician)|John English]]
+|votes = 11,950
+|percentage = 49.9
+|change = -6.8
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +6.8
+}}
+
+{{Election box end}}
+
+=== Rockhampton ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Rockhampton
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Robert Schwarten]]
+|votes = 16,922
+|percentage = 61.6
+|change = -7.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Don Kane
+|votes = 7,482
+|percentage = 27.2
+|change = -2.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Gavin Finch
+|votes = 1,962
+|percentage = 7.1
+|change = +7.1
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Sam Clifford
+|votes = 1,118
+|percentage = 4.1
+|change = +4.1
+}}
+
+{{Election box formal
+|votes = 27,484
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal
+|votes = 537
+|percentage = 2.0
+|change = 
+}}
+
+{{Election box turnout
+|votes = 28,021
+|percentage = 91.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Robert Schwarten]]
+|votes = 17,672
+|percentage = 67.9
+|change = -1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Don Kane
+|votes = 8,348
+|percentage = 32.1
+|change = +1.9
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -1.9
+}}
+
+{{Election box end}}
+
+=== Sandgate ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Sandgate
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Vicky Darling]]
+|votes = 14,708
+|percentage = 54.0
+|change = -2.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Lenard Gaffel
+|votes = 8,800
+|percentage = 32.3
+|change = +4.1
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Keith Skelton
+|votes = 2,231
+|percentage = 8.2
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Mark Grundy
+|votes = 597
+|percentage = 2.2
+|change = -4.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kevin Stiller
+|votes = 516
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mike Crook
+|votes = 361
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box formal
+|votes = 27,213
+|percentage = 98.0
+|change = 
+}}
+
+{{Election box informal
+|votes = 515
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,728
+|percentage = 92.9
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Vicky Darling]]
+|votes = 15,880
+|percentage = 62.4
+|change = -2.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Lenard Gaffel
+|votes = 9,581
+|percentage = 37.6
+|change = +2.9
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -2.9
+|change =
+}}
+
+{{Election box end}}
+
+=== South Brisbane ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: South Brisbane
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Anna Bligh]]
+|votes = 12,243
+|percentage = 48.4
+|change = -3.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Mary Carroll
+|votes = 7,058
+|percentage = 27.9
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Gary Kane
+|votes = 4,402
+|percentage = 17.4
+|change = -4.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Merilyn Haines
+|votes = 409
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Sam Watson (activist)|Sam Watson]]
+|votes = 344
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Greg Martin
+|votes = 330
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = David Rendell
+|votes = 304
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Derek Rosborough
+|votes = 148
+|percentage = 0.6
+|change = -1.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Matt Coates
+|votes = 46
+|percentage = 0.2
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 25,284
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal
+|votes = 467
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,751
+|percentage = 86.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Anna Bligh]]
+|votes = 14,697
+|percentage = 65.0
+|change = -3.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Mary Carroll
+|votes = 7,911
+|percentage = 35.0
+|change = +3.4
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -3.4
+}}
+
+{{Election box end}}
+
+=== Southern Downs ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Southern Downs
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Lawrence Springborg]]
+|votes = 20,041
+|percentage = 68.3
+|change = -1.5
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Geoffrey Keating
+|votes = 7,590
+|percentage = 25.9
+|change = -3.5
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Bob East
+|votes = 1,724
+|percentage = 5.9
+|change = +5.6
+}}
+
+{{Election box formal
+|votes = 29,355
+|percentage = 98.5
+|change =
+}}
+
+{{Election box informal
+|votes = 417
+|percentage = 1.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 29,772
+|percentage = 93.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Lawrence Springborg]]
+|votes = 20,315
+|percentage = 71.1
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Geoffrey Keating
+|votes = 8,266
+|percentage = 28.9
+|change = -0.7
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +0.7
+}}
+
+{{Election box end}}
+
+=== Southport ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Southport
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Peter Lawlor]]
+|votes = 11,945
+|percentage = 45.3
+|change = -7.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Tania Wright
+|votes = 10,646
+|percentage = 40.4
+|change = +2.3
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Stephen Dalton
+|votes = 1,931
+|percentage = 7.3
+|change = -2.2
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Brian Morris
+|votes = 856
+|percentage = 3.2
+|change = +3.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mark Tull
+|votes = 622
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Graeme Hill
+|votes = 354
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box formal
+|votes = 26,354
+|percentage = 97.2
+|change =
+}}
+
+{{Election box informal
+|votes = 687
+|percentage = 2.8
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,041
+|percentage = 87.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Peter Lawlor]]
+|votes = 13,013
+|percentage = 53.5
+|change = -4.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Tania Wright
+|votes = 11,319
+|percentage = 46.5
+|change = +4.6
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -4.6
+}}
+
+{{Election box end}}
+
+=== Springwood ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Springwood
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Barbara Stone]]
+|votes = 13,536
+|percentage = 46.9
+|change = -2.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Dave Beard
+|votes = 11,594
+|percentage = 40.2
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Neil Cotter
+|votes = 2,088
+|percentage = 7.2
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Allan de Brenni
+|votes = 1,081
+|percentage = 3.7
+|change = +3.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lesley Noah
+|votes = 334
+|percentage = 1.2
+|change = -3.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kim Limburg
+|votes = 199
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box formal
+|votes = 28,832
+|percentage = 97.8
+|change = 
+}}
+
+{{Election box informal
+|votes = 605
+|percentage = 2.2
+|change = 
+}}
+
+{{Election box turnout
+|votes = 29,437
+|percentage = 91.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Barbara Stone]]
+|votes = 14,518
+|percentage = 54.1
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Dave Beard
+|votes = 12,326
+|percentage = 45.9
+|change = +1.6
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -1.6
+}}
+
+{{Election box end}}
+
+=== Stafford ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Stafford
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Stirling Hinchliffe]]
+|votes = 12,870
+|percentage = 48.4
+|change = -5.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Brad Carswell
+|votes = 10,062
+|percentage = 37.9
+|change = +7.3
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Tristan Peach
+|votes = 3,133
+|percentage = 11.8
+|change = -0.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Paul Fomiatti
+|votes = 499
+|percentage = 1.9
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 26,564
+|percentage = 98.1
+|change = 
+}}
+
+{{Election box informal
+|votes = 484
+|percentage = 1.9
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,048
+|percentage = 91.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Stirling Hinchliffe]]
+|votes = 14,460
+|percentage = 57.3
+|change = -6.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Brad Carswell
+|votes = 10,778
+|percentage = 42.7
+|change = +6.9
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -6.9
+}}
+
+{{Election box end}}
+
+=== Stretton ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Stretton
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Stephen Robertson (politician)|Stephen Robertson]]
+|votes = 14,404
+|percentage = 53.6
+|change = -5.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Kerrie Frizzell
+|votes = 9,974
+|percentage = 37.1
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jane Cajdler
+|votes = 2,505
+|percentage = 9.3
+|change = +0.5
+}}
+
+{{Election box formal
+|votes = 26,883
+|percentage = 97.9
+|change =
+}}
+
+{{Election box informal
+|votes = 509
+|percentage = 2.1
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,392
+|percentage = 90.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Stephen Robertson (politician)|Stephen Robertson]]
+|votes = 15,293
+|percentage = 59.5
+|change = -5.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Kerrie Frizzell
+|votes = 10,418
+|percentage = 40.5
+|change = +5.0
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -5.0
+}}
+
+{{Election box end}}
+
+=== Sunnybank ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Sunnybank
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Judy Spence]]
+|votes = 14,398
+|percentage = 54.5
+|change = -3.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Marie Jackson
+|votes = 9,358
+|percentage = 35.4
+|change = +4.7
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Matthew Ryan-Sykes
+|votes = 2,101
+|percentage = 8.0
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Bruce Spiers
+|votes = 355
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Flaws
+|votes = 204
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 26,416
+|percentage = 97.5
+|change =
+}}
+
+{{Election box informal
+|votes = 638
+|percentage = 2.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,054
+|percentage = 90.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Judy Spence]]
+|votes = 15,261
+|percentage = 60.8
+|change = -4.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Marie Jackson
+|votes = 9,845
+|percentage = 39.2
+|change = +4.4
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -4.4
+}}
+
+{{Election box end}}
+
+=== Surfers Paradise ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Surfers Paradise
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John-Paul Langbroek]]
+|votes = 15,075
+|percentage = 59.0
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Caleb Rook
+|votes = 7,017
+|percentage = 27.5
+|change = -6.2
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Bridget Maizey
+|votes = 1,671
+|percentage = 6.5
+|change = -2.3
+}}
+
+{{Election box candidate AU party
+|party = DS4SEQ
+|candidate = Wendy Coe
+|votes = 1,166
+|percentage = 4.6
+|change = +4.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Don Magin
+|votes = 613
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal
+|votes = 25,542
+|percentage = 97.7
+|change =
+}}
+
+{{Election box informal
+|votes = 556
+|percentage = 2.3
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,098
+|percentage = 85.8
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John-Paul Langbroek]]
+|votes = 15,808
+|percentage = 66.5
+|change = +4.4
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Caleb Rook
+|votes = 7,958
+|percentage = 33.5
+|change = -4.4
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +4.4
+}}
+
+{{Election box end}}
+
+=== Thuringowa ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Thuringowa
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Craig Wallace (politician)|Craig Wallace]]
+|votes = 12,830
+|percentage = 49.1
+|change = -11.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Tony Elms
+|votes = 8,841
+|percentage = 33.9
+|change = +5.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Ken Turner (Australian politician)|Ken Turner]]
+|votes = 2,793
+|percentage = 10.7
+|change = +10.7
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Frank Reilly
+|votes = 1,113
+|percentage = 4.3
+|change = -2.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Paul Lynam
+|votes = 534
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box formal
+|votes = 26,111
+|percentage = 96.5
+|change =
+}}
+
+{{Election box informal
+|votes = 807
+|percentage = 3.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 26,918
+|percentage = 89.9
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Craig Wallace (politician)|Craig Wallace]]
+|votes = 13,574
+|percentage = 58.5
+|change = -8.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Tony Elms
+|votes = 9,641
+|percentage = 41.5
+|change = +8.4
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -8.4
+}}
+
+{{Election box end}}
+
+=== Toowoomba North ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Toowoomba North
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Kerry Shine]]
+|votes = 13,911
+|percentage = 47.7
+|change = -2.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|votes = 12,289
+|percentage = 42.1
+|change = +6.0
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Brett Robinson
+|votes = 1,515
+|percentage = 5.2
+|change = -0.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Archie Franz
+|votes = 654
+|percentage = 2.2
+|change = -2.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Perry Jewell
+|votes = 494
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Neil Riethmuller
+|votes = 303
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box formal
+|votes = 29,166
+|percentage = 98.1
+|change =
+}}
+
+{{Election box informal
+|votes = 544
+|percentage = 1.9
+|change = 
+}}
+
+{{Election box turnout
+|votes = 29,710
+|percentage = 91.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Kerry Shine]]
+|votes = 14,651
+|percentage = 53.2
+|change = -4.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|votes = 12,876
+|percentage = 46.8
+|change = +4.4
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -4.4
+}}
+
+{{Election box end}}
+
+=== Toowoomba South ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Toowoomba South
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mike Horan (politician)|Mike Horan]]
+|votes = 15,708
+|percentage = 53.5
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Dan Toombs
+|votes = 10,992
+|percentage = 37.4
+|change = +4.9
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Barnaby Heaton
+|votes = 1,357
+|percentage = 4.6
+|change = -1.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Peter Pyke]]
+|votes = 1,308
+|percentage = 4.5
+|change = +4.5
+}}
+
+{{Election box formal
+|votes = 29,365
+|percentage = 98.2
+|change =
+}}
+
+{{Election box informal
+|votes = 519
+|percentage = 1.8
+|change = 
+}}
+
+{{Election box turnout
+|votes = 29,884
+|percentage = 91.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mike Horan (politician)|Mike Horan]]
+|votes = 16,300
+|percentage = 58.2
+|change = -3.0
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Dan Toombs
+|votes = 11,699
+|percentage = 41.8
+|change = +3.0
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = -3.0
+}}
+
+{{Election box end}}
+
+=== Townsville ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Townsville
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mandy Johnstone]]
+|votes = 11,109
+|percentage = 44.4
+|change = -7.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Murray Hurst]]
+|votes = 9,844
+|percentage = 39.3
+|change = +4.0
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jenny Stirling
+|votes = 2,630
+|percentage = 10.5
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Delena Oui-Foster
+|votes = 855
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Michael Punshon
+|votes = 597
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal
+|votes = 25,035
+|percentage = 97.4
+|change =
+}}
+
+{{Election box informal
+|votes = 625
+|percentage = 2.6
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,660
+|percentage = 86.8
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mandy Johnstone]]
+|votes = 12,405
+|percentage = 54.0
+|change = -5.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Murray Hurst]]
+|votes = 10,560
+|percentage = 46.0
+|change = +5.4
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -5.4
+}}
+
+{{Election box end}}
+
+=== Warrego ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Warrego
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Howard Hobbs]]
+|votes = 13,805
+|percentage = 59.8
+|change = -5.4
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Elliott Thornton
+|votes = 4,378
+|percentage = 19.0
+|change = -5.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Wally Gleeson
+|votes = 3,831
+|percentage = 16.6
+|change = +16.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Tony Kusters
+|votes = 548
+|percentage = 2.4
+|change = -3.8
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Kathryn Wildermuth
+|votes = 411
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Allen Hassall
+|votes = 126
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box formal
+|votes = 23,099
+|percentage = 98.6
+|change =
+}}
+
+{{Election box informal
+|votes = 311
+|percentage = 1.4
+|change =
+}}
+
+{{Election box turnout
+|votes = 23,410
+|percentage = 90.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Howard Hobbs]]
+|votes = 14,884
+|percentage = 74.3
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Elliott Thornton
+|votes = 5,138
+|percentage = 25.7
+|change = -1.7
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +1.7
+}}
+
+{{Election box end}}
+
+=== Waterford ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Waterford
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Evan Moorhead]]
+|votes = 16,273
+|percentage = 59.2
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Freya Ostapovitch]]
+|votes = 8,148
+|percentage = 29.6
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Dale Taylor
+|votes = 2,286
+|percentage = 8.3
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Howse
+|votes = 787
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box formal
+|votes = 27,494
+|percentage = 96.4
+|change =
+}}
+
+{{Election box informal
+|votes = 920
+|percentage = 3.6
+|change =
+}}
+
+{{Election box turnout
+|votes = 28,414
+|percentage = 89.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Evan Moorhead]]
+|votes = 17,223
+|percentage = 66.5
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Freya Ostapovitch]]
+|votes = 8,693
+|percentage = 33.5
+|change = -0.2
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = +0.2
+}}
+
+{{Election box end}}
+
+=== Whitsunday ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Whitsunday
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jan Jarratt]]
+|votes = 13,323
+|percentage = 49.7
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Paul Joice
+|votes = 11,913
+|percentage = 44.4
+|change = -1.4
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Austin Lund
+|votes = 1,567
+|percentage = 5.8
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 26,803
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal
+|votes = 486
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout
+|votes = 27,289
+|percentage = 90.9
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jan Jarratt]]
+|votes = 13,881
+|percentage = 53.2
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Paul Joice
+|votes = 12,192
+|percentage = 46.8
+|change = -2.8
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = +2.8
+}}
+
+{{Election box end}}
+
+=== Woodridge ===
+
+{{Election box begin
+|title = [[2009 Queensland state election]]: Woodridge
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Desley Scott]]
+|votes = 17,300
+|percentage = 68.8
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Sarina Patane
+|votes = 5,421
+|percentage = 21.6
+|change = +3.5
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = John Reddington
+|votes = 2,408
+|percentage = 9.6
+|change = +2.5
+}}
+
+{{Election box formal
+|votes = 25,129
+|percentage = 96.8
+|change =
+}}
+
+{{Election box informal
+|votes = 767
+|percentage = 3.2
+|change =
+}}
+
+{{Election box turnout
+|votes = 25,896
+|percentage = 88.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Desley Scott]]
+|votes = 18,047
+|percentage = 75.4
+|change = -1.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Sarina Patane
+|votes = 5,896
+|percentage = 24.6
+|change = +1.8
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD 
+|swing = -1.8
+}}
+
+{{Election box end}}
+
+=== Yeerongpilly ===
+
+{{Election box begin |
+|title=[[2009 Queensland state election]]: Yeerongpilly
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Simon Finn (politician)|Simon Finn]]
+|party = Labor QLD
+|votes = 12,846
+|percentage = 46.3
+|change = –4.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Julianna Kneebone
+|party = Liberal National
+|votes = 9,766
+|percentage = 35.2
+|change = +4.0
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Libby Connors]]
+|party = Greens QLD
+|votes = 4,431
+|percentage = 16.0
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Tom McCosker
+|party = DS4SEQ
+|votes = 716
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box formal|
+|votes = 27,759
+|percentage = 98.4
+|change = +0.2
+}}
+
+{{Election box informal|
+|votes = 473
+|percentage = 1.6
+|change = -0.2
+}}
+
+{{Election box turnout|
+  |votes      = 28,219
+  |percentage = 91.1
+  |change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Simon Finn (politician)|Simon Finn]]
+|votes = 15,236
+|percentage = 58.7
+|change = –4.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = Julianna Kneebone
+|votes = 10,705
+|percentage = 41.3
+|change = +4.1
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor QLD
+  |swing      = –4.1
+}}
+
+{{Election box end}}
+
+== See also ==
+* [[2009 Queensland state election]]
+* [[Candidates of the Queensland state election, 2009]]
+
+== References ==
+
+{{reflist}}
+
+[[Category:Results of Queensland elections]]

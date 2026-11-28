@@ -1,0 +1,8095 @@
+{{short description|Australian state election results}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title        = Victorian state election, 25 November 2006<ref name=vecstate>{{cite web|url=http://www.vec.vic.gov.au/Results/state2006resultsummary.html|title=State Election 2006 results|publisher=Victorian Electoral Commission|accessdate=2 January 2011|archive-date=1 December 2010|archive-url=https://web.archive.org/web/20101201191249/http://www.vec.vic.gov.au/results/state2006resultsummary.html|url-status=dead}}</ref><ref>{{cite web|url=http://www.abc.net.au/elections/archive/vic/VIC2006_Results.pdf#page=26|title=2006 Victorian State Election - Summary of Results|author=Antony Green|date=July 2007|accessdate=5 July 2013}}</ref>
+| house        = [[Victorian Legislative Assembly|Legislative Assembly]]
+| series       = Victorian state election
+| back         = 2002
+| forward      = 2010
+| enrolled     = 3,353,845
+| total_votes  = 3,109,907
+| turnout %    = 92.73
+| turnout chg  = –0.43
+| informal     = 141,914
+| informal %   = 4.56
+| informal chg = +1.14
+}}
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = Labor VIC
+  |votes       = 1,278,046
+  |votes %     = 43.06
+  |votes chg   = –4.89
+  |seats       = 55
+  |seats chg   = –7
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal VIC
+  |votes       = 1,022,110
+  |votes %     = 34.44
+  |votes chg   = +0.53
+  |seats       = 23
+  |seats chg   = +6
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens VIC
+  |votes       = 297,931
+  |votes %     = 10.04 
+  |votes chg   = +0.31
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Nationals VIC
+  |votes       = 153,299
+  |votes %     = 5.17
+  |votes chg   = +0.87
+  |seats       = 9
+  |seats chg   = +2
+}}
+{{Australian elections/Party summary|
+  |party_id    = Family First
+  |votes       = 127,266
+  |votes %     = 4.29
+  |votes chg   = +4.29
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = People Power
+  |votes       = 15,226
+  |votes %     = 0.51
+  |votes chg   = +0.51
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = CEC
+  |votes       = 5,187
+  |votes %     = 0.17
+  |votes chg   = –0.16
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Socialist Alliance
+  |votes       = 1,102
+  |votes %     = 0.04
+  |votes chg   = –0.07
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 67,826
+  |votes %     = 2.29
+  |votes chg   = –1.11
+  |seats       = 1
+  |seats chg   = –1
+}}
+{{Australian elections/Total row |
+  |total_votes = 2,967,993
+  |total_seats = 88
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor VIC      
+  |2pp votes 1 = 1,613,971
+  |2pp % 1     = 54.39
+  |2pp chg 1   = –3.38
+  |party id 2  = Liberal VIC
+  |party 2     = [[Liberal Party of Australia (Victorian Division)|Liberal]]/[[National Party of Australia – Victoria|National]]
+  |2pp votes 2 = 1,353,319
+  |2pp % 2     = 45.61
+  |2pp chg 2   = +3.38
+}}
+|}
+
+This is a list of [[Victorian Legislative Assembly electoral districts|electoral district]] results for the [[2006 Victorian state election]].
+
+== Results by electoral district ==
+
+=== Albert Park ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Albert Park|Albert Park]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Thwaites (Australian politician)|John Thwaites]]
+|party = Labor VIC
+|votes = 14,787
+|percentage = 41.05
+|change = −7.11
+}}
+
+{{Election box candidate AU party|
+|candidate = Clive Smith
+|party = Liberal VIC
+|votes = 12,479
+|percentage = 34.64
+|change = +1.83
+}}
+
+{{Election box candidate AU party|
+|candidate = John Middleton
+|party = Greens VIC
+|votes = 6,871
+|percentage = 19.07
+|change = +1.75
+}}
+
+{{Election box candidate AU party|
+|candidate = Stratos Pavlis
+|party = People Power
+|votes = 771
+|percentage = 2.14
+|change = +2.14
+}}
+
+{{Election box candidate AU party|
+|candidate = Adrian Jackson
+|party = Independent
+|votes = 458
+|percentage = 1.27
+|change = +1.27
+}}
+
+{{Election box candidate AU party|
+|candidate = Sam Robertson
+|party = Family First
+|votes = 390
+|percentage = 1.08
+|change = +1.08
+}}
+
+{{Election box candidate AU party|
+|candidate = David Reece
+|party = CEC
+|votes = 269
+|percentage = 0.75
+|change = +0.75
+}}
+
+{{Election box formal|
+|votes = 36,025
+|percentage = 95.67
+|change = −1.62
+}}
+
+{{Election box informal|
+|votes = 1,630
+|percentage = 4.33
+|change = +1.62
+}}
+
+{{Election box turnout|
+  |votes      = 37,655
+  |percentage = 85.72
+  |change     = −2.75
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[John Thwaites (Australian politician)|John Thwaites]]
+|votes = 21,145
+|percentage = 59.22
+|change = -3.28
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Clive Smith
+|votes = 14,560
+|percentage = 40.78
+|change = +3.28
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = -3.28
+}}
+
+{{Election box end}}
+
+=== Altona ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Altona|Altona]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Lynne Kosky]]
+|party = Labor VIC
+|votes = 22,332
+|percentage = 60.61
+|change = −7.52
+}}
+
+{{Election box candidate AU party|
+|candidate = Ian Soylemez
+|party = Liberal VIC
+|votes = 8,804
+|percentage = 23.89
+|change = +1.01
+}}
+
+{{Election box candidate AU party|
+|candidate = Andreas Bischof
+|party = Greens VIC
+|votes = 3,101
+|percentage = 8.42
+|change = −0.57
+}}
+
+{{Election box candidate AU party|
+|candidate = David Bernard
+|party = Family First
+|votes = 2,609
+|percentage = 7.08
+|change = +7.08
+}}
+
+{{Election box formal|
+|votes = 36,846
+|percentage = 93.89
+|change = −1.99
+}}
+
+{{Election box informal|
+|votes = 2,398
+|percentage = 6.11
+|change = +1.99
+}}
+
+{{Election box turnout|
+  |votes      = 39,244
+  |percentage = 93.69
+  |change     = +0.03
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Lynne Kosky]]
+|votes = 25,869
+|percentage = 70.21
+|change = −4.48
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Ian Soylemez
+|votes = 10,974
+|percentage = 29.79
+|change = +4.48
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = −4.48
+}}
+
+{{Election box end}}
+
+=== Ballarat East ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Ballarat East|Ballarat East]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Geoff Howard]]
+|party = Labor VIC
+|votes = 14,292
+|percentage = 42.95
+|change = -5.87
+}}
+
+{{Election box candidate AU party|
+|candidate = Geoff Hayes
+|party = Liberal VIC
+|votes = 11,183
+|percentage = 33.60
+|change = -2.44
+}}
+
+{{Election box candidate AU party|
+|candidate = Michele Harvie
+|party = Greens VIC
+|votes = 3,915
+|percentage = 11.76
+|change = -1.36
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Dianne Hadden]]
+|party = Independent
+|votes = 2,199
+|percentage = 6.61
+|change = +6.61
+}}
+
+{{Election box candidate AU party|
+|candidate = Grace Bailey
+|party = Family First
+|votes = 1,690
+|percentage = 5.08
+|change = +5.08
+}}
+
+{{Election box formal|
+|votes = 33,279
+|percentage = 96.16
+|change = -0.82
+}}
+
+{{Election box informal|
+|votes = 1,328
+|percentage = 3.84
+|change = +0.82
+}}
+
+{{Election box turnout|
+  |votes      = 34,607
+  |percentage = 91.92
+  |change     = -2.27
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Geoff Howard]]
+|votes = 18,850
+|percentage = 56.64
+|change = -0.97
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Geoff Hayes
+|votes = 14,429
+|percentage = 43.36
+|change = +0.97
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = -0.97
+}}
+
+{{Election box end}}
+
+=== Ballarat West ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Ballarat West|Ballarat West]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Karen Overington]]
+|party = Labor VIC
+|votes = 17,292
+|percentage = 47.11
+|change = -5.33
+}}
+
+{{Election box candidate AU party|
+|candidate = Shane Brennan
+|party = Liberal VIC
+|votes = 13,934
+|percentage = 37.96
+|change = +1.23
+}}
+
+{{Election box candidate AU party|
+|candidate = Belinda Coates
+|party = Greens VIC
+|votes = 3,631
+|percentage = 9.89
+|change = +2.93
+}}
+
+{{Election box candidate AU party|
+|candidate = Dale Butterfield
+|party = Family First
+|votes = 1,847
+|percentage = 5.03
+|change = +5.03
+}}
+
+{{Election box formal|
+|votes = 36,704
+|percentage = 96.34
+|change = -1.19
+}}
+
+{{Election box informal|
+|votes = 1,395
+|percentage = 3.66
+|change = +1.19
+}}
+
+{{Election box turnout|
+  |votes      = 38,099
+  |percentage = 92.29
+  |change     = -2.34
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Karen Overington]]
+|votes = 20,761
+|percentage = 56.56
+|change = -2.44
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Shane Brennan
+|votes = 15,948
+|percentage = 43.44
+|change = +2.44
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = -2.44
+}}
+
+{{Election box end}}
+
+=== Bass ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Bass|Bass]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Ken Smith (Australian politician)|Ken Smith]]
+|party = Liberal VIC
+|votes = 16,584
+|percentage = 46.36
+|change = +5.89
+}}
+
+{{Election box candidate AU party|
+|candidate = John Anderson
+|party = Labor VIC
+|votes = 12,517
+|percentage = 34.99
+|change = +6.98
+}}
+
+{{Election box candidate AU party|
+|candidate = Tully Fletcher
+|party = Greens VIC
+|votes = 3,169
+|percentage = 8.86
+|change = +3.48
+}}
+
+{{Election box candidate AU party|
+|candidate = Cameron Begg
+|party = Family First
+|votes = 1,613
+|percentage = 4.51
+|change = +4.51
+}}
+
+{{Election box candidate AU party|
+|candidate = Jacky Abbott
+|party = Nationals VIC
+|votes = 1,275
+|percentage = 3.56
+|change = +3.56
+}}
+
+{{Election box candidate AU party|
+|candidate = Cheryl Billing-Smith
+|party = Independent
+|votes = 611
+|percentage = 1.71
+|change = +1.71
+}}
+
+{{Election box formal|
+|votes = 35,769
+|percentage = 95.45
+|change = −1.65
+}}
+
+{{Election box informal|
+|votes = 1,705
+|percentage = 4.55
+|change = +1.65
+}}
+
+{{Election box turnout|
+  |votes      = 37,474
+  |percentage = 94.04
+  |change     = +0.05
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Ken Smith (Australian politician)|Ken Smith]]
+|votes = 19,882
+|percentage = 55.52
+|change = +4.88
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John Anderson
+|votes = 15,926
+|percentage = 44.48
+|change = −4.88
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal VIC
+  |swing      = +4.88
+}}
+
+{{Election box end}}
+
+=== Bayswater ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Bayswater|Bayswater]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Heidi Victoria]]
+|party = Liberal VIC
+|votes = 13,162
+|percentage = 41.09
+|change = −3.04
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Peter Lockwood]]
+|party = Labor VIC
+|votes = 11,563
+|percentage = 36.10
+|change = −9.61
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Gordon Ashley]]
+|party = Independent
+|votes = 2,935
+|percentage = 9.16
+|change = +9.16
+}}
+
+{{Election box candidate AU party|
+|candidate = James Tennant
+|party = Greens VIC
+|votes = 2,526
+|percentage = 7.89
+|change = −2.27
+}}
+
+{{Election box candidate AU party|
+|candidate = Warwick Murphy
+|party = Family First
+|votes = 1,285
+|percentage = 4.01
+|change = +4.01
+}}
+
+{{Election box candidate AU party|
+|candidate = Stephanie Mortimer
+|party = People Power
+|votes = 334
+|percentage = 1.04
+|change = +1.04
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Raskovy
+|party = Independent
+|votes = 157
+|percentage = 0.49
+|change = +0.49
+}}
+
+{{Election box candidate AU party|
+|candidate = Kurt Beilharz
+|party = CEC
+|votes = 67
+|percentage = 0.21
+|change = +0.21
+}}
+
+{{Election box formal|
+|votes = 32,029
+|percentage = 94.25
+|change = −3.12
+}}
+
+{{Election box informal|
+|votes = 1,955
+|percentage = 5.75
+|change = +3.12
+}}
+
+{{Election box turnout|
+  |votes      = 33,984
+  |percentage = 93.57
+  |change     = −0.55
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Heidi Victoria]]
+|votes = 16,982
+|percentage = 52.83
+|change = +5.58
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Peter Lockwood]]
+|votes = 15,164
+|percentage = 47.17
+|change = −5.58
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal VIC
+  |loser      = Labor VIC
+  |swing      = +5.58
+}}
+
+{{Election box end}}
+
+=== Bellarine ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Bellarine|Bellarine]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Lisa Neville]]
+|party = Labor VIC
+|votes = 18,014
+|percentage = 48.49
+|change = −1.26
+}}
+
+{{Election box candidate AU party|
+|candidate = Don Gibson
+|party = Liberal VIC
+|votes = 13,821
+|percentage = 37.20
+|change = −2.45
+}}
+
+{{Election box candidate AU party|
+|candidate = Justin Teague
+|party = Greens VIC
+|votes = 3,564
+|percentage = 9.59
+|change = −1.01
+}}
+
+{{Election box candidate AU party|
+|candidate = Len Lengyel
+|party = Family First
+|votes = 1,751
+|percentage = 4.71
+|change = +4.71
+}}
+
+{{Election box formal|
+|votes = 37,150
+|percentage = 96.48
+|change = −1.24
+}}
+
+{{Election box informal|
+|votes = 1,354
+|percentage = 3.52
+|change = +1.24
+}}
+
+{{Election box turnout|
+  |votes      = 38,504
+  |percentage = 94.17
+  |change     = −1.04
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Lisa Neville]]
+|votes = 21,513
+|percentage = 57.96
+|change = −0.25
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Don Gibson
+|votes = 15,604
+|percentage = 42.04
+|change = +0.25
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = −0.25
+}}
+
+{{Election box end}}
+
+=== Benalla ===
+
+{{Election box begin|
+|title=[[2006 Victorian state election]]: [[Electoral district of Benalla|Benalla]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Sykes (politician)|Bill Sykes]]
+|party = Nationals VIC
+|votes = 13,533
+|percentage = 42.1
+|change = +15.6
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Rob Mitchell (Victorian politician)|Rob Mitchell]]
+|party = Labor VIC
+|votes = 8,094
+|percentage = 25.2
+|change = -16.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Hamish McMillan
+|party = Liberal VIC
+|votes = 7,396
+|percentage = 23.0
+|change = -3.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Kammy Cordner Hunt
+|party = Greens VIC
+|votes = 2,756
+|percentage = 7.1
+|change = +0.9
+}}
+
+{{Election box candidate AU party|
+|candidate = James A. Rainey
+|party = Family First
+|votes = 819
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box formal|
+|votes = 32,124
+|percentage = 96.4
+|change = -1.2
+}}
+
+{{Election box informal|
+|votes = 1,211
+|percentage = 3.6
+|change = +1.2
+}}
+
+{{Election box turnout|
+|votes = 33,335
+|percentage = 93.1
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Bill Sykes (politician)|Bill Sykes]]
+|votes = 21,687
+|percentage = 67.5
+|change = +15.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Rob Mitchell (Victorian politician)|Rob Mitchell]]
+|votes = 10,437
+|percentage = 32.5
+|change = -15.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Nationals VIC
+  |swing      = +15.5
+}}
+
+{{Election box end}}
+
+=== Benambra ===
+
+{{Election box begin |
+|title=[[2006 Victorian state election]]: [[Electoral district of Benambra|Benambra]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Tilley]]
+|party = Liberal VIC
+|votes = 12,135
+|percentage = 38.6
+|change = -1.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Lisa Mahood
+|party = Labor VIC
+|votes = 10,358
+|percentage = 33.0
+|change = -5.1
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Bill Baxter (Victorian politician)|Bill Baxter]]
+|party = Nationals VIC
+|votes = 5,680
+|percentage = 18.1
+|change = +5.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Helen Judith Robinson
+|party = Greens VIC
+|votes = 2,109
+|percentage = 6.7
+|change = -0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Martin Corboy
+|party = Family First
+|votes = 842
+|percentage = 2.7
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Shane Pearce
+|party = Independent
+|votes = 296
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal|
+|votes = 31,420
+|percentage = 96.7
+|change = +0.2
+}}
+
+{{Election box informal|
+|votes = 1,083
+|percentage = 3.3
+|change = -0.2
+}}
+
+{{Election box turnout|
+  |votes      = 32,503
+  |percentage = 92.3
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Bill Tilley]]
+|votes = 18,132
+|percentage = 57.7
+|change = +3.7
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Lisa Mahood
+|votes = 13,288
+|percentage = 42.3
+|change = -3.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal VIC
+  |swing      = +3.7
+}}
+
+{{Election box end}}
+
+=== Bendigo East ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Bendigo East|Bendigo East]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jacinta Allan]]
+|votes = 16,038
+|percentage = 46.88
+|change = -9.55
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Kevin Gibbins
+|votes = 11,809
+|percentage = 34.52
+|change = +6.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = John Bardsley
+|votes = 2,464
+|percentage = 7.20
+|change = +0.54
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = John Manning
+|votes = 2,193
+|percentage = 6.41
+|change = -2.57
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Gail Hardy
+|votes = 1,486
+|percentage = 4.34
+|change = +4.34
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Colin James
+|votes = 224
+|percentage = 0.65
+|change = +0.65
+}}
+
+{{Election box formal
+|votes = 34,214
+|percentage = 96.03
+|change = -2.10
+}}
+
+{{Election box informal
+|votes = 1,413
+|percentage = 3.97
+|change = +2.10
+}}
+
+{{Election box turnout
+|votes = 35,627
+|percentage = 93.76
+|change = -1.00
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jacinta Allan]]
+|votes = 19,008
+|percentage = 55.35
+|change = -7.61
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Kevin Gibbins
+|votes = 15,332
+|percentage = 44.65
+|change = +7.61
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -7.61
+}}
+
+{{Election box end}}
+
+=== Bendigo West ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Bendigo West|Bendigo West]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Bob Cameron (Victorian politician)|Bob Cameron]]
+|votes = 17,120
+|percentage = 48.46
+|change = -7.97
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Bruce McClure
+|votes = 10,310
+|percentage = 29.18
+|change = +6.14
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Sue-Ellen Radford
+|votes = 3,877
+|percentage = 10.97
+|change = +0.79
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Glenn Murrells
+|votes = 2,227
+|percentage = 6.30
+|change = -3.88
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Rachel Harrison
+|votes = 1,796
+|percentage = 5.08
+|change = +5.08
+}}
+
+{{Election box formal
+|votes = 35,330
+|percentage = 96.15
+|change = -1.39
+}}
+
+{{Election box informal
+|votes = 1,413
+|percentage = 3.85
+|change = +1.39
+}}
+
+{{Election box turnout
+|votes = 36,743
+|percentage = 92.89
+|change = -1.05
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Bob Cameron (Victorian politician)|Bob Cameron]]
+|votes = 21,447
+|percentage = 60.56
+|change = -5.38
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Bruce McClure
+|votes = 13,965
+|percentage = 39.44
+|change = +5.38
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -5.38
+}}
+
+{{Election box end}}
+
+=== Bentleigh ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Bentleigh|Bentleigh]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Rob Hudson]]
+|votes = 15,811
+|percentage = 46.99
+|change = -0.64
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = James Gobbo
+|votes = 13,347
+|percentage = 39.67
+|change = -2.37
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Peter D'Arcy
+|votes = 3,428
+|percentage = 10.19
+|change = +0.67
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Michael Portelli
+|votes = 916
+|percentage = 2.72
+|change = +2.72
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Colin Horne
+|votes = 144
+|percentage = 0.43
+|change = -0.38
+}}
+
+{{Election box formal
+|votes = 33,646
+|percentage = 96.10
+|change = -0.90
+}}
+
+{{Election box informal
+|votes = 1,365
+|percentage = 3.90
+|change = +0.90
+}}
+
+{{Election box turnout
+|votes = 35,011
+|percentage = 93.99
+|change = -0.01
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Rob Hudson]]
+|votes = 18,950
+|percentage = 56.32
+|change = +1.58
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = James Gobbo
+|votes = 14,696
+|percentage = 43.68
+|change = -1.58
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.58
+}}
+
+{{Election box end}}
+
+=== Box Hill ===
+
+{{Election box begin|
+|title=[[2006 Victorian state election]]: [[Electoral district of Box Hill|Box Hill]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|party = Liberal VIC
+|votes = 16,872
+|percentage = 49.49
+|change = +2.70
+}}
+
+{{Election box candidate AU party|
+|candidate = Robert Chong
+|party = Labor VIC
+|votes = 11,165
+|percentage = 32.75
+|change = -4.76
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Campbell
+|party = Greens VIC
+|votes = 4,809
+|percentage = 14.11
+|change = -1.59
+}}
+
+{{Election box candidate AU party|
+|candidate = Gary Ong
+|party = Family First
+|votes = 908
+|percentage = 2.66
+|change = +2.66
+}}
+
+{{Election box candidate AU party|
+|candidate = Christine Cummins
+|party = People Power
+|votes = 339
+|percentage = 0.99
+|change = +0.99
+}}
+
+{{Election box formal|
+|votes = 34,093
+|percentage = 96.68
+|change = -0.63
+}}
+
+{{Election box informal|
+|votes = 1,171
+|percentage = 3.32
+|change = +0.63
+}}
+
+{{Election box turnout|
+  |votes      = 35,264
+  |percentage = 92.87
+  |change     = -0.53
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|votes = 18,827
+|percentage = 55.22
+|change = +4.13
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Robert Chong
+|votes = 15,267
+|percentage = 44.78
+|change = -4.13
+}}
+
+{{Election box hold AU party|
+   |winner = Liberal VIC
+   |swing = +4.13
+}}
+
+{{Election box end}}
+
+=== Brighton ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Brighton|Brighton]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Louise Asher]]
+|votes = 18,067
+|percentage = 54.91
+|change = +1.72
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Jane Shelton
+|votes = 8,473
+|percentage = 25.75
+|change = -5.14
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jonathan Walters
+|votes = 4,372
+|percentage = 13.29
+|change = -2.63
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Clifford Hayes]]
+|votes = 1,398
+|percentage = 4.25
+|change = +4.25
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Mark Freeman
+|votes = 592
+|percentage = 1.80
+|change = +1.80
+}}
+
+{{Election box formal
+|votes = 32,902
+|percentage = 97.14
+|change = -0.53
+}}
+
+{{Election box informal
+|votes = 968
+|percentage = 2.86
+|change = +0.53
+}}
+
+{{Election box turnout
+|votes = 33,870
+|percentage = 91.71
+|change = +1.58
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Louise Asher]]
+|votes = 20,041
+|percentage = 60.93
+|change = +3.52
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Jane Shelton
+|votes = 12,853
+|percentage = 39.07
+|change = -3.52
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +3.52
+}}
+
+{{Election box end}}
+
+=== Broadmeadows ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Broadmeadows|Broadmeadows]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Brumby]]
+|votes = 20,600
+|percentage = 67.64
+|change = -7.86
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Daniel Parsons
+|votes = 3,928
+|percentage = 12.90
+|change = -2.90
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Emily Taylor
+|votes = 2,010
+|percentage = 6.60
+|change = +2.10
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Gerard Hines
+|votes = 1,444
+|percentage = 4.74
+|change = +4.74
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Sleirman Yohanna
+|votes = 1,381
+|percentage = 4.53
+|change = +1.74
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Marlene Ebejer
+|votes = 632
+|percentage = 2.08
+|change = +2.08
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Will Marshall
+|votes = 459
+|percentage = 1.51
+|change = +1.51
+}}
+
+{{Election box formal
+|votes = 30,454
+|percentage = 91.74
+|change = -2.66
+}}
+
+{{Election box informal
+|votes = 2,743
+|percentage = 8.26
+|change = +2.66
+}}
+
+{{Election box turnout
+|votes = 33,197
+|percentage = 90.42
+|change = +0.21
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Brumby]]
+|votes = 24,878
+|percentage = 81.89
+|change = +1.11
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Daniel Parsons
+|votes = 5,500
+|percentage = 18.11
+|change = -1.11
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.11
+}}
+
+{{Election box end}}
+
+=== Brunswick ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Brunswick|Brunswick]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Carlo Carli (Australian politician)|Carlo Carli]]
+|votes = 15,891
+|percentage = 47.74
+|change = -4.38
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Cyndi Dawes
+|votes = 9,890
+|percentage = 29.71
+|change = +5.37
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Vince Arborea
+|votes = 5,800
+|percentage = 17.42
+|change = +1.01
+}}
+
+{{Election box candidate AU party
+|party = Socialist Alliance
+|candidate = Vanessa Hearman
+|votes = 645
+|percentage = 1.94
+|change = +0.19
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = James McDonald
+|votes = 557
+|percentage = 1.67
+|change = +1.67
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Christian Astourian
+|votes = 505
+|percentage = 1.52
+|change = +1.52
+}}
+
+{{Election box formal
+|votes = 33,288
+|percentage = 93.84
+|change = -0.66
+}}
+
+{{Election box informal
+|votes = 2,186
+|percentage = 6.16
+|change = +0.66
+}}
+
+{{Election box turnout
+|votes = 35,474
+|percentage = 89.28
+|change = -2.01
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Carlo Carli (Australian politician)|Carlo Carli]]
+|party = Labor VIC
+|votes = 25,915
+|percentage = 77.9
+|change = -0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Vince Arborea
+|party = Liberal VIC
+|votes = 7,372
+|percentage = 22.1
+|change = +0.2
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Carlo Carli (Australian politician)|Carlo Carli]]
+|votes = 17,940
+|percentage = 53.65
+|change = -5.65
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Cyndi Dawes
+|votes = 15,498
+|percentage = 46.35
+|change = +5.65
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -5.65
+}}
+
+{{Election box end}}
+
+=== Bulleen ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Bulleen|Bulleen]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Nicholas Kotsiras]]
+|votes = 16,518
+|percentage = 52.70
+|change = +3.07
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Neill Campbell
+|votes = 10,526
+|percentage = 33.58
+|change = -6.21
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Fiona MacKenzie
+|votes = 2,719
+|percentage = 8.68
+|change = -1.91
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Carmen Tong
+|votes = 1,579
+|percentage = 5.04
+|change = +5.04
+}}
+
+{{Election box formal
+|votes = 31,342
+|percentage = 95.94
+|change = -0.64
+}}
+
+{{Election box informal
+|votes = 1,325
+|percentage = 4.06
+|change = +0.64
+}}
+
+{{Election box turnout
+|votes = 32,667
+|percentage = 94.16
+|change = +0.66
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Nicholas Kotsiras]]
+|votes = 18,182
+|percentage = 58.43
+|change = +5.79
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Neill Campbell
+|votes = 12,935
+|percentage = 41.57
+|change = -5.79
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +5.79
+}}
+
+{{Election box end}}
+
+=== Bundoora ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Bundoora|Bundoora]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|votes = 16,868
+|percentage = 53.05
+|change = -6.46
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Kane Afford
+|votes = 9,544
+|percentage = 30.02
+|change = +0.42
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Sarah Jefford
+|votes = 3,529
+|percentage = 11.10
+|change = +1.47
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Dean Cronkwright
+|votes = 1,550
+|percentage = 4.88
+|change = +4.88
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Rod McLennan
+|votes = 303
+|percentage = 0.95
+|change = -0.31
+}}
+
+{{Election box formal
+|votes = 31,794
+|percentage = 95.41
+|change = -0.83
+}}
+
+{{Election box informal
+|votes = 1,531
+|percentage = 4.59
+|change = +0.83
+}}
+
+{{Election box turnout
+|votes = 33,325
+|percentage = 94.26
+|change = +0.26
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|votes = 20,701
+|percentage = 65.12
+|change = -2.45
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Kane Afford
+|votes = 11,086
+|percentage = 34.88
+|change = +2.45
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -2.45
+}}
+
+{{Election box end}}
+
+=== Burwood ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Burwood|Burwood]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Bob Stensholt]]
+|votes = 14,565
+|percentage = 42.09
+|change = -3.01
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Graham Bailey
+|votes = 14,272
+|percentage = 41.24
+|change = +1.19
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = John Presley
+|votes = 4,358
+|percentage = 12.59
+|change = +1.06
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = John Canavan
+|votes = 1,408
+|percentage = 4.07
+|change = +4.07
+}}
+
+{{Election box formal
+|votes = 34,603
+|percentage = 97.22
+|change = -0.27
+}}
+
+{{Election box informal
+|votes = 989
+|percentage = 2.78
+|change = +0.27
+}}
+
+{{Election box turnout
+|votes = 35,592
+|percentage = 92.97
+|change = -0.58
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Bob Stensholt]]
+|votes = 18,581
+|percentage = 53.73
+|change = -1.35
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Graham Bailey
+|votes = 16,003
+|percentage = 46.27
+|change = +1.35
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.35
+}}
+
+{{Election box end}}
+
+=== Carrum ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Carrum|Carrum]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jenny Lindell]]
+|votes = 16,846
+|percentage = 47.92
+|change = -5.07
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Jeff Shelley
+|votes = 13,392
+|percentage = 38.10
+|change = +3.09
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Carlos Lopez
+|votes = 3,128
+|percentage = 8.90
+|change = -1.61
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Michael McLean
+|votes = 1,259
+|percentage = 3.58
+|change = +3.58
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Ronnie Musster
+|votes = 270
+|percentage = 0.77
+|change = +0.77
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Alan Thompson
+|votes = 259
+|percentage = 0.74
+|change = +0.74
+}}
+
+{{Election box formal
+|votes = 35,154
+|percentage = 95.28
+|change = -1.68
+}}
+
+{{Election box informal
+|votes = 1,741
+|percentage = 4.72
+|change = +1.68
+}}
+
+{{Election box turnout
+|votes = 36,895
+|percentage = 93.37
+|change = -0.04
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jenny Lindell]]
+|votes = 19,968
+|percentage = 56.69
+|change = -5.47
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Jeff Shelley
+|votes = 15,256
+|percentage = 43.31
+|change = +5.47
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -5.47
+}}
+
+{{Election box end}}
+
+=== Caulfield ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Caulfield|Caulfield]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Helen Shardey]]
+|votes = 17,253
+|percentage = 53.98
+|change = +4.91
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Steve Cusworth
+|votes = 9,343
+|percentage = 29.23
+|change = -5.79
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Peter Job
+|votes = 4,878
+|percentage = 15.26
+|change = -0.65
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Eric Labonne
+|votes = 485
+|percentage = 1.52
+|change = +1.52
+}}
+
+{{Election box formal
+|votes = 31,959
+|percentage = 96.34
+|change = -0.37
+}}
+
+{{Election box informal
+|votes = 1,215
+|percentage = 3.66
+|change = +0.37
+}}
+
+{{Election box turnout
+|votes = 33,174
+|percentage = 90.91
+|change = +0.34
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Helen Shardey]]
+|votes = 18,400
+|percentage = 57.63
+|change = +5.30
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Steve Cusworth
+|votes = 13,526
+|percentage = 42.37
+|change = -5.30
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +5.30
+}}
+
+{{Election box end}}
+
+=== Clayton ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Clayton|Clayton]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Hong Lim]]
+|votes = 18,496
+|percentage = 62.19
+|change = -4.23
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael Carty
+|votes = 7,064
+|percentage = 23.75
+|change = +0.70
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Siobhan Isherwood
+|votes = 2,798
+|percentage = 9.41
+|change = +1.60
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Emyr Aditya
+|votes = 1,006
+|percentage = 3.38
+|change = +3.38
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Simon Hall
+|votes = 377
+|percentage = 1.27
+|change = +1.27
+}}
+
+{{Election box formal
+|votes = 29,741
+|percentage = 94.24
+|change = -1.44
+}}
+
+{{Election box informal
+|votes = 1,818
+|percentage = 5.76
+|change = +1.44
+}}
+
+{{Election box turnout
+|votes = 31,559
+|percentage = 94.49
+|change = +2.72
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Hong Lim]]
+|votes = 20,884
+|percentage = 70.27
+|change = -3.57
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael Carty
+|votes = 8,836
+|percentage = 29.73
+|change = +3.57
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -3.57
+}}
+
+{{Election box end}}
+
+=== Cranbourne ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Cranbourne|Cranbourne]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jude Perera]]
+|votes = 19,719
+|percentage = 55.10
+|change = +0.86
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Luke Martin
+|votes = 11,818
+|percentage = 33.03
+|change = -3.47
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Mark Hermans
+|votes = 2,206
+|percentage = 6.16
+|change = +6.16
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Hilary Bray
+|votes = 2,042
+|percentage = 5.71
+|change = -2.13
+}}
+
+{{Election box formal
+|votes = 35,785
+|percentage = 94.35
+|change = -1.88
+}}
+
+{{Election box informal
+|votes = 2,144
+|percentage = 5.65
+|change = +1.88
+}}
+
+{{Election box turnout
+|votes = 37,929
+|percentage = 93.56
+|change = -0.07
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jude Perera]]
+|votes = 21,927
+|percentage = 61.29
+|change = +0.50
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Luke Martin
+|votes = 13,851
+|percentage = 38.71
+|change = -0.50
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +0.50
+}}
+
+{{Election box end}}
+
+=== Dandenong ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Dandenong|Dandenong]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Pandazopoulos]]
+|votes = 17,126
+|percentage = 58.53
+|change = -6.85
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Cameron Nicholls
+|votes = 7,287
+|percentage = 24.91
+|change = -1.38
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Peter Dorian
+|votes = 2,426
+|percentage = 8.29
+|change = +8.29
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Peter Blair
+|votes = 2,420
+|percentage = 8.27
+|change = +1.97
+}}
+
+{{Election box formal
+|votes = 29,259
+|percentage = 93.07
+|change = -1.19
+}}
+
+{{Election box informal
+|votes = 2,178
+|percentage = 6.93
+|change = +1.19
+}}
+
+{{Election box turnout
+|votes = 31,437
+|percentage = 91.15
+|change = -0.43
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Pandazopoulos]]
+|votes = 20,077
+|percentage = 68.67
+|change = -1.64
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Cameron Nicholls
+|votes = 9,162
+|percentage = 31.33
+|change = +1.64
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.64
+}}
+
+{{Election box end}}
+
+=== Derrimut ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Derrimut|Derrimut]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Telmo Languiller]]
+|votes = 19,103
+|percentage = 63.44
+|change = -10.50
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Charles Tran
+|votes = 5,697
+|percentage = 18.92
+|change = +1.59
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Marc Purcell
+|votes = 2,407
+|percentage = 7.99
+|change = +7.99
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Margaret Forster
+|votes = 2,240
+|percentage = 7.44
+|change = +7.44
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Rod Doel
+|votes = 368
+|percentage = 1.22
+|change = -7.52
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jorge Jorquera
+|votes = 295
+|percentage = 0.98
+|change = +0.98
+}}
+
+{{Election box formal
+|votes = 30,110
+|percentage = 91.49
+|change = -1.50
+}}
+
+{{Election box informal
+|votes = 2,799
+|percentage = 8.51
+|change = +1.50
+}}
+
+{{Election box turnout
+|votes = 32,909
+|percentage = 91.65
+|change = +2.23
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Telmo Languiller]]
+|votes = 22,365
+|percentage = 74.30
+|change = -3.00
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Charles Tran
+|votes = 7,735
+|percentage = 25.70
+|change = +3.00
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -3.00
+}}
+
+{{Election box end}}
+
+=== Doncaster ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Doncaster|Doncaster]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Mary Wooldridge]]
+|votes = 16,127
+|percentage = 50.55
+|change = +2.57
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Lidia Argondizzo]]
+|votes = 10,423
+|percentage = 32.67
+|change = -10.08
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Chris Gymer
+|votes = 2,360
+|percentage = 7.40
+|change = -1.87
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Irene Goonan
+|votes = 1,628
+|percentage = 5.10
+|change = +5.10
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Dot Peak
+|votes = 1,367
+|percentage = 4.28
+|change = +4.28
+}}
+
+{{Election box formal
+|votes = 31,905
+|percentage = 96.01
+|change = -0.86
+}}
+
+{{Election box informal
+|votes = 1,325
+|percentage = 3.99
+|change = +0.86
+}}
+
+{{Election box turnout
+|votes = 33,230
+|percentage = 93.54
+|change = +0.48
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Mary Wooldridge]]
+|votes = 18,541
+|percentage = 58.12
+|change = +7.35
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Lidia Argondizzo]]
+|votes = 13,359
+|percentage = 41.88
+|change = -7.35
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +7.35
+}}
+
+{{Election box end}}
+
+=== Eltham ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Eltham|Eltham]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Steve Herbert]]
+|votes = 15,541
+|percentage = 44.42
+|change = -0.24
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Craig Ondarchie]]
+|votes = 13,712
+|percentage = 39.19
+|change = -2.83
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Damian Magner
+|votes = 4,689
+|percentage = 13.40
+|change = +0.08
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Shane Porter
+|votes = 1,048
+|percentage = 3.00
+|change = +3.00
+}}
+
+{{Election box formal
+|votes = 34,990
+|percentage = 96.71
+|change = -1.27
+}}
+
+{{Election box informal
+|votes = 1,189
+|percentage = 3.29
+|change = +1.27
+}}
+
+{{Election box turnout
+|votes = 36,179
+|percentage = 94.61
+|change = -0.36
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Steve Herbert]]
+|votes = 19,788
+|percentage = 56.41
+|change = +1.71
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Craig Ondarchie]]
+|votes = 15,289
+|percentage = 43.59
+|change = -1.71
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.71
+}}
+
+{{Election box end}}
+
+=== Essendon ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Essendon|Essendon]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Judy Maddigan]]
+|votes = 16,383
+|percentage = 49.87
+|change = -4.67
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Conrad D'Souza
+|votes = 10,939
+|percentage = 33.30
+|change = +1.84
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Bob Muntz
+|votes = 3,995
+|percentage = 12.16
+|change = -0.29
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Arthur Tsiglopoulos
+|votes = 997
+|percentage = 3.03
+|change = +3.03
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Philip Cutler
+|votes = 414
+|percentage = 1.26
+|change = +1.26
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Jeremy Beck
+|votes = 125
+|percentage = 0.38
+|change = -1.17
+}}
+
+{{Election box formal
+|votes = 32,853
+|percentage = 95.25
+|change = -1.62
+}}
+
+{{Election box informal
+|votes = 1,639
+|percentage = 4.75
+|change = +1.62
+}}
+
+{{Election box turnout
+|votes = 34,492
+|percentage = 91.73
+|change = -0.73
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Judy Maddigan]]
+|votes = 20,276
+|percentage = 61.70
+|change = -4.22
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Conrad D'Souza
+|votes = 12,586
+|percentage = 38.30
+|change = +4.22
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -4.22
+}}
+
+{{Election box end}}
+
+=== Evelyn ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Evelyn|Evelyn]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Christine Fyffe]]
+|votes = 15,586
+|percentage = 45.85
+|change = -0.26
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Heather McTaggart]]
+|votes = 13,032
+|percentage = 38.33
+|change = -3.77
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Roger Williamson
+|votes = 2,513
+|percentage = 7.39
+|change = +7.39
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Justine Indigo-Rose
+|votes = 2,382
+|percentage = 7.01
+|change = -1.39
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Peter Byrne
+|votes = 483
+|percentage = 1.42
+|change = +1.42
+}}
+
+{{Election box formal
+|votes = 33,996
+|percentage = 95.63
+|change = -0.92
+}}
+
+{{Election box informal
+|votes = 1,553
+|percentage = 4.37
+|change = +0.92
+}}
+
+{{Election box turnout
+|votes = 35,549
+|percentage = 94.31
+|change = +0.84
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Christine Fyffe]]
+|votes = 17,970
+|percentage = 52.80
+|change = +3.13
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Heather McTaggart]]
+|votes = 16,061
+|percentage = 47.20
+|change = -3.13
+}}
+
+{{Election box gain AU party
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +3.13
+}}
+
+{{Election box end}}
+
+=== Ferntree Gully ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Ferntree Gully|Ferntree Gully]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Nick Wakeling]]
+|votes = 16,187
+|percentage = 44.16
+|change = -1.04
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Anne Eckstein]]
+|votes = 15,420
+|percentage = 42.07
+|change = -5.00
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Steve Bullock
+|votes = 2,608
+|percentage = 7.11
+|change = -0.61
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Allister Rouse
+|votes = 1,673
+|percentage = 4.56
+|change = +4.56
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Adrian Dowell
+|votes = 635
+|percentage = 1.73
+|change = +1.73
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Ross Russell
+|votes = 134
+|percentage = 0.37
+|change = +0.37
+}}
+
+{{Election box formal
+|votes = 36,657
+|percentage = 94.67
+|change = -2.45
+}}
+
+{{Election box informal
+|votes = 2,064
+|percentage = 5.33
+|change = +2.45
+}}
+
+{{Election box turnout
+|votes = 38,721
+|percentage = 94.46
+|change = -0.11
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Nick Wakeling]]
+|votes = 18,342
+|percentage = 50.04
+|change = +2.35
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Anne Eckstein]]
+|votes = 18,315
+|percentage = 49.96
+|change = -2.35
+}}
+
+{{Election box gain AU party
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +2.35
+}}
+
+{{Election box end}}
+
+=== Footscray ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Footscray|Footscray]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Marsha Thomson]]
+|votes = 16,471
+|percentage = 52.49
+|change = -6.82
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Cam Nation
+|votes = 5,244
+|percentage = 16.71
+|change = +1.74
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Catherine Cumming]]
+|votes = 4,675
+|percentage = 14.90
+|change = +4.51
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Greg Ferrington
+|votes = 3,799
+|percentage = 12.11
+|change = +1.96
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Ron Berchy
+|votes = 734
+|percentage = 2.34
+|change = +2.34
+}}
+
+{{Election box candidate AU party
+|party = Socialist Alliance
+|candidate = Margarita Windisch
+|votes = 457
+|percentage = 1.46
+|change = -1.25
+}}
+
+{{Election box formal
+|votes = 31,380
+|percentage = 93.15
+|change = -0.20
+}}
+
+{{Election box informal
+|votes = 2,306
+|percentage = 6.85
+|change = +0.20
+}}
+
+{{Election box turnout
+|votes = 33,686
+|percentage = 90.33
+|change = +0.58
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Marsha Thomson]]
+|votes = 23,428
+|percentage = 74.67
+|change = -0.23
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Cam Nation
+|votes = 7,948
+|percentage = 25.33
+|change = +0.23
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -0.23
+}}
+
+{{Election box end}}
+
+=== Forest Hill ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Forest Hill|Forest Hill]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neil Angus]]
+|votes = 14,757
+|percentage = 44.34
+|change = +5.68
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Kirstie Marshall]]
+|votes = 14,002
+|percentage = 42.07
+|change = -5.05
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Mick Kir
+|votes = 2,874
+|percentage = 8.64
+|change = -0.27
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Stella Collins
+|votes = 1,648
+|percentage = 4.95
+|change = +4.95
+}}
+
+{{Election box formal
+|votes = 33,281
+|percentage = 96.38
+|change = -0.45
+}}
+
+{{Election box informal
+|votes = 1,250
+|percentage = 3.62
+|change = +0.45
+}}
+
+{{Election box turnout
+|votes = 34,531
+|percentage = 94.17
+|change = +0.03
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Kirstie Marshall]]
+|votes = 16,920
+|percentage = 50.82
+|change = -4.96
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neil Angus]]
+|votes = 16,375
+|percentage = 49.18
+|change = +4.96
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -4.96
+}}
+
+{{Election box end}}
+
+=== Frankston ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Frankston|Frankston]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Alistair Harkness]]
+|votes = 13,703
+|percentage = 43.47
+|change = -4.40
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Rochelle McArthur
+|votes = 12,849
+|percentage = 40.76
+|change = +0.29
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Wendy Smith
+|votes = 3,146
+|percentage = 9.98
+|change = -0.52
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Michael Pleiter
+|votes = 1,249
+|percentage = 3.96
+|change = +3.96
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Fletcher Davis
+|votes = 576
+|percentage = 1.83
+|change = +1.83
+}}
+
+{{Election box formal
+|votes = 31,523
+|percentage = 95.77
+|change = -1.16
+}}
+
+{{Election box informal
+|votes = 1,391
+|percentage = 4.23
+|change = +1.16
+}}
+
+{{Election box turnout
+|votes = 32,914
+|percentage = 92.81
+|change = -0.61
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Alistair Harkness]]
+|votes = 16,621
+|percentage = 52.71
+|change = -3.35
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Rochelle McArthur
+|votes = 14,910
+|percentage = 47.29
+|change = +3.35
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -3.35
+}}
+
+{{Election box end}}
+
+=== Geelong ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Geelong|Geelong]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ian Trezise]]
+|votes = 17,069
+|percentage = 48.99
+|change = -1.61
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Scott Dixon
+|votes = 12,317
+|percentage = 35.35
+|change = -2.62
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Bruce Lindsay
+|votes = 3,169
+|percentage = 9.10
+|change = +1.75
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Gary Plumridge
+|votes = 1,684
+|percentage = 4.83
+|change = +4.83
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Elsie Teer
+|votes = 603
+|percentage = 1.73
+|change = +1.73
+}}
+
+{{Election box formal
+|votes = 34,842
+|percentage = 96.30
+|change = -0.53
+}}
+
+{{Election box informal
+|votes = 1,339
+|percentage = 3.70
+|change = +0.53
+}}
+
+{{Election box turnout
+|votes = 36,181
+|percentage = 92.05
+|change = -1.73
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ian Trezise]]
+|votes = 20,213
+|percentage = 58.33
+|change = +0.23
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Scott Dixon
+|votes = 14,441
+|percentage = 41.67
+|change = -0.23
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +0.23
+}}
+
+{{Election box end}}
+
+=== Gembrook ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Gembrook|Gembrook]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Simon Wildes
+|votes = 13,994
+|percentage = 40.2
+|change = -3.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tammy Lobato]]
+|votes = 13,666
+|percentage = 39.2
+|change = -2.3
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Gordon Watson
+|votes = 3,838
+|percentage = 11.0
+|change = -1.8
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Peter McConachy
+|votes = 1,375
+|percentage = 3.9
+|change = +3.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Peter Gebbing
+|votes = 1,309
+|percentage = 3.8
+|change = +3.8
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Robyn Allcock
+|votes = 388
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Frank Dean
+|votes = 272
+|percentage = 0.8
+|change = -1.0
+}}
+
+{{Election box formal
+|votes = 34,842
+|percentage = 95.7
+|change = -1.0
+}}
+
+{{Election box informal
+|votes = 1,551
+|percentage = 4.3
+|change = +1.0
+}}
+
+{{Election box turnout
+|votes = 36,393
+|percentage = 94.0
+|change = +0.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tammy Lobato]]
+|votes = 17,670
+|percentage = 50.7
+|change = -0.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Simon Wildes
+|votes = 17,172
+|percentage = 49.3
+|change = +0.9
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -0.9
+}}
+
+{{Election box end}}
+
+=== Gippsland East ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Gippsland East|Gippsland East]]
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Craig Ingram]] 
+|votes = 13,344
+|percentage = 38.4
+|change = -2.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Peter Bommer
+|votes = 7,566
+|percentage = 21.8
+|change = +9.1
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Chris Nixon
+|votes = 6,530
+|percentage = 18.8
+|change = -5.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Zach Smith
+|votes = 4,047
+|percentage = 11.7
+|change = -3.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Geoffrey De Jonge
+|votes = 1,709
+|percentage = 4.9
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Dean Beveridge
+|votes = 1,137
+|percentage = 3.3
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Clint Eastwood
+|votes = 395
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box formal
+|votes = 34,728
+|percentage = 95.9
+|change = -0.2
+}}
+
+{{Election box informal
+|votes = 1,496
+|percentage = 4.1
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 36,224
+|percentage = 92.8
+|change = -0.7
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = Peter Bommer
+|party = Liberal VIC
+|votes = 22,064
+|percentage = 63.5
+|change = +3.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Zach Smith
+|party = Labor VIC
+|votes = 12,662
+|percentage = 36.5
+|change = -3.4
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Craig Ingram]]
+|votes = 20,526
+|percentage = 59.1
+|change = -2.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Peter Bommer
+|votes = 14,202
+|percentage = 40.9
+|change = +40.9
+}}
+
+{{Election box hold AU party
+|winner = Independent
+|swing = -2.6
+}}
+
+{{Election box end}}
+
+=== Gippsland South ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Gippsland South|Gippsland South]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Ryan (politician)|Peter Ryan]]
+|votes = 13,818
+|percentage = 41.5
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Steve Boyce
+|votes = 7,413
+|percentage = 22.2
+|change = -6.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Simon Wilson
+|votes = 6,100
+|percentage = 18.3
+|change = -2.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jo McCubbin
+|votes = 2,281
+|percentage = 6.8
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jackie Dargaville
+|votes = 2,221
+|percentage = 6.7
+|change = -5.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Clare Heath
+|votes = 1,357
+|percentage = 4.1
+|change = +4.1
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Theo Alblas
+|votes = 135
+|percentage = 0.4
+|change = +0.4
+}}
+
+{{Election box formal
+|votes = 33,325
+|percentage = 95.4
+|change = -1.6
+}}
+
+{{Election box informal
+|votes = 1,615
+|percentage = 4.6
+|change = +1.6
+}}
+
+{{Election box turnout
+|votes = 34,940
+|percentage = 93.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Ryan (politician)|Peter Ryan]]
+|votes = 21,932
+|percentage = 65.8
+|change = +4.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Steve Boyce
+|votes = 11,393
+|percentage = 34.2
+|change = -4.9
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +4.9
+}}
+
+{{Election box end}}
+
+=== Hastings ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Hastings|Hastings]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neale Burgess]]
+|votes = 16,111
+|percentage = 44.5
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Rosy Buchanan]]
+|votes = 14,625
+|percentage = 40.4
+|change = -3.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Francine Buckley
+|votes = 2,540
+|percentage = 7.0
+|change = -2.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Melanie Marcin
+|votes = 1,748
+|percentage = 4.8
+|change = +4.8
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Jim King
+|votes = 816
+|percentage = 2.3
+|change = +2.3
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Stuart Holm
+|votes = 351
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box formal
+|votes = 36,191
+|percentage = 96.1
+|change = -0.7
+}}
+
+{{Election box informal
+|votes = 1,475
+|percentage = 3.9
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 37,666
+|percentage = 94.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neale Burgess]]
+|votes = 18,454
+|percentage = 51.0
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Rosy Buchanan]]
+|votes=  17,737
+|percentage = 49.0
+|change = -1.9
+}}
+
+{{Election box gain AU party
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +1.9
+}}
+
+{{Election box end}}
+
+=== Hawthorn ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Hawthorn|Hawthorn]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Ted Baillieu]]
+|votes = 18,860
+|percentage = 56.1
+|change = +6.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = John McNally
+|votes = 8,647
+|percentage = 25.7
+|change = -4.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Lynda Birch
+|votes = 5,467
+|percentage = 16.3
+|change = -3.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Veronica Sidhu
+|votes = 667
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box formal
+|votes = 33,641
+|percentage = 97.4
+|change = +0.1
+}}
+
+{{Election box informal
+|votes = 890
+|percentage = 2.6
+|change = -0.1
+}}
+
+{{Election box turnout
+|votes = 34,531
+|percentage = 90.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Ted Baillieu]]
+|votes = 20,941
+|percentage = 62.3
+|change = +6.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = John McNally
+|votes = 12,694
+|percentage = 37.7
+|change = -6.4
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +6.4
+}}
+
+{{Election box end}}
+
+=== Ivanhoe ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Ivanhoe|Ivanhoe]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Craig Langdon]]
+|votes = 13,772
+|percentage = 41.8
+|change = -10.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Maxwell Gratton
+|votes = 10,481
+|percentage = 31.8
+|change = -2.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Marisa Palmer
+|votes = 4,776
+|percentage = 14.5
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jenny Mulholland
+|votes = 3,186
+|percentage = 9.7
+|change = +9.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Kevin Tan
+|votes = 737
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box formal
+|votes = 32,952
+|percentage = 95.5
+|change = -1.1
+}}
+
+{{Election box informal
+|votes = 1,567
+|percentage = 4.5
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 34,519
+|percentage = 92.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Craig Langdon]]
+|votes = 19,918
+|percentage = 60.4
+|change = -2.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Maxwell Gratton
+|votes = 13,034
+|percentage = 39.6
+|change = +2.1
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -2.1
+}}
+
+{{Election box end}}
+
+=== Keilor ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Keilor|Keilor]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[George Seitz (politician)|George Seitz]]
+|votes = 23,674
+|percentage = 58.5
+|change = -5.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = John Clifford
+|votes = 10,081
+|percentage = 24.9
+|change = -4.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Lisa Asbury
+|votes = 3,427
+|percentage = 8.5
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Scott Amberley
+|votes = 3,321
+|percentage = 8.2
+|change = +8.2
+}}
+
+{{Election box formal
+|votes = 40,503
+|percentage = 93.7
+|change = -1.8
+}}
+
+{{Election box informal
+|votes = 2,718
+|percentage = 6.3
+|change = +1.8
+}}
+
+{{Election box turnout
+|votes = 43,221
+|percentage = 93.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[George Seitz (politician)|George Seitz]]
+|votes = 28,107
+|percentage = 69.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = John Clifford
+|votes = 12,385
+|percentage = 30.6
+|change = -1.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.4
+}}
+
+{{Election box end}}
+
+=== Kew ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Kew|Kew]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Andrew McIntosh (Australian politician)|Andrew McIntosh]]
+|votes = 17,269
+|percentage = 53.7
+|change = +4.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Maree Williams
+|votes = 8,801
+|percentage = 27.4
+|change = -3.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Emma Henley
+|votes = 5,170
+|percentage = 16.1
+|change = -1.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Wallis Pattinsonn
+|votes = 628
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Dobinson
+|votes = 267
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 32,135
+|percentage = 97.3
+|change = +0.1
+}}
+
+{{Election box informal
+|votes = 896
+|percentage = 2.7
+|change = -0.1
+}}
+
+{{Election box turnout
+|votes = 33,031
+|percentage = 91.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Andrew McIntosh (Australian politician)|Andrew McIntosh]]
+|votes = 19,131
+|percentage = 59.6
+|change = +3.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Maree Williams
+|votes = 12,990
+|percentage = 40.4
+|change = -3.6
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +3.6
+}}
+
+{{Election box end}}
+
+=== Kilsyth ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Kilsyth|Kilsyth]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Hodgett]]
+|votes = 15,097
+|percentage = 43.6
+|change = -1.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Dympna Beard]]
+|votes = 13,458
+|percentage = 38.9
+|change = -5.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Salore Craig
+|votes = 2,982
+|percentage = 8.6
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Gillian Schwab
+|votes = 2,332
+|percentage = 6.7
+|change = +6.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Patsy Hill
+|votes = 742
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box formal
+|votes = 34,611
+|percentage = 96.1
+|change = -1.0
+}}
+
+{{Election box informal
+|votes = 1,412
+|percentage = 3.9
+|change = +1.0
+}}
+
+{{Election box turnout
+|votes = 36,023
+|percentage = 93.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Hodgett]]
+|votes = 17,428
+|percentage = 50.4
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Dympna Beard]]
+|votes = 17,183
+|percentage = 49.6
+|change = -2.5
+}}
+
+{{Election box gain AU party
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +2.5
+}}
+
+{{Election box end}}
+
+=== Kororoit ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Kororoit|Kororoit]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Andre Haermeyer]]
+|votes = 19,978
+|percentage = 61.6
+|change = -7.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mick Alexander
+|votes = 5,177
+|percentage = 16.0
+|change = -1.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Tania Walters
+|votes = 4,218
+|percentage = 13.0
+|change = +13.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Marcus Power
+|votes = 2,346
+|percentage = 7.2
+|change = +7.2
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Andre Kozlowski
+|votes = 702
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box formal
+|votes = 32,421
+|percentage = 92.2
+|change = -1.9
+}}
+
+{{Election box informal
+|votes = 2,745
+|percentage = 7.8
+|change = +1.9
+}}
+
+{{Election box turnout
+|votes = 35,166
+|percentage = 92.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Andre Haermeyer]]
+|votes = 24,482
+|percentage = 75.6
+|change = -1.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mick Alexander
+|votes = 7,920
+|percentage = 24.4
+|change = +1.5
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.5
+}}
+
+{{Election box end}}
+
+=== Lara ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Lara|Lara]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Eren]]
+|votes = 20,860
+|percentage = 59.2
+|change = -5.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Angelo Kakouros
+|votes = 9,139
+|percentage = 25.9
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Peter Haines
+|votes = 2,894
+|percentage = 8.2
+|change = +8.2
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Catherine Jones
+|votes = 2,344
+|percentage = 6.7
+|change = +0.0
+}}
+
+{{Election box formal
+|votes = 35,237
+|percentage = 94.0
+|change = -2.2
+}}
+
+{{Election box informal
+|votes = 2,258
+|percentage = 6.0
+|change = +2.2
+}}
+
+{{Election box turnout
+|votes = 37,495
+|percentage = 92.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Eren]]
+|votes = 23,872
+|percentage = 67.7
+|change = -4.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Angelo Kakouros
+|votes = 11,365
+|percentage = 32.3
+|change = +4.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -4.6
+}}
+
+{{Election box end}}
+
+=== Lowan ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Lowan|Lowan]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Hugh Delahunty]]
+|votes = 16,624
+|percentage = 47.7
+|change = +7.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Paul Battista
+|votes = 7,803
+|percentage = 22.4
+|change = -4.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Katrina Rainsford
+|votes = 7,798
+|percentage = 22.4
+|change = -5.2
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Rob Daly
+|votes = 1,483
+|percentage = 4.3
+|change = -0.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Graeme Presser
+|votes = 1,168
+|percentage = 3.3
+|change = +3.3
+}}
+
+{{Election box formal
+|votes = 34,876
+|percentage = 96.4
+|change = -1.1
+}}
+
+{{Election box informal
+|votes = 1,295
+|percentage = 3.6
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 36,171
+|percentage = 94.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Hugh Delahunty]]
+|votes = 25,169
+|percentage = 72.1
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Paul Battista
+|votes = 9,748
+|percentage = 27.9
+|change = -5.0
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +5.0
+}}
+
+{{Election box end}}
+
+=== Lyndhurst ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Lyndhurst|Lyndhurst]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tim Holding]]
+|votes = 20,681
+|percentage = 65.3
+|change = -3.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Gary Anderton
+|votes = 7,189
+|percentage = 22.7
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jenny Walsh
+|votes = 2,035
+|percentage = 6.4
+|change = +6.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Andrew Henley
+|votes = 1,397
+|percentage = 4.4
+|change = -3.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Gordon Ford
+|votes = 375
+|percentage = 1.2
+|change = -0.5
+}}
+
+{{Election box formal
+|votes = 31,677
+|percentage = 93.4
+|change = -1.8
+}}
+
+{{Election box informal
+|votes = 2,249
+|percentage = 6.6
+|change = +1.8
+}}
+
+{{Election box turnout
+|votes = 33,926
+|percentage = 92.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tim Holding]]
+|votes = 22,642
+|percentage = 71.5
+|change = -3.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Gary Anderton
+|votes = 9,034
+|percentage = 28.5
+|change = +3.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -3.6
+}}
+
+{{Election box end}}
+
+=== Macedon ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Macedon|Macedon]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Joanne Duncan (politician)|Joanne Duncan]]
+|votes = 17,667
+|percentage = 45.4
+|change = -7.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Robyne Head
+|votes = 12,190
+|percentage = 31.3
+|change = -4.3
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Leigh Johnson
+|votes = 3,139
+|percentage = 8.1
+|change = -2.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Steve Medcraft
+|votes = 2,623
+|percentage = 6.7
+|change = +6.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Dave Barry
+|votes = 1,651
+|percentage = 4.2
+|change = +4.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Frank O'Connor
+|votes = 1,014
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Rob Guthrie
+|votes = 655
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 38,939
+|percentage = 96.2
+|change = -1.4
+}}
+
+{{Election box informal
+|votes = 1,534
+|percentage = 3.8
+|change = +1.4
+}}
+
+{{Election box turnout
+|votes = 40,473
+|percentage = 94.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Joanne Duncan (politician)|Joanne Duncan]]
+|votes = 22,649
+|percentage = 58.2
+|change = -1.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Robyne Head
+|votes = 16,290
+|percentage = 41.8
+|change = +1.0
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.0
+}}
+
+{{Election box end}}
+
+=== Malvern ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Malvern|Malvern]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|votes = 17,927
+|percentage = 56.9
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Paul Vout
+|votes = 8,555
+|percentage = 27.1
+|change = -2.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Tania Giles
+|votes = 3,959
+|percentage = 12.6
+|change = -0.8
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Deborah Holmes
+|votes = 590
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Ann Grauer
+|votes = 484
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal
+|votes = 31,515
+|percentage = 97.0
+|change = -0.4
+}}
+
+{{Election box informal
+|votes = 964
+|percentage = 3.0
+|change = +0.4
+}}
+
+{{Election box turnout
+|votes = 32,479
+|percentage = 86.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|votes = 19,313
+|percentage = 61.3
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Paul Vout
+|votes = 12,180
+|percentage = 38.7
+|change = -1.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +1.1
+}}
+
+{{Election box end}}
+
+=== Melbourne ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Melbourne|Melbourne]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Bronwyn Pike]]
+|votes = 14,149
+|percentage = 44.6
+|change = -0.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = [[Richard Di Natale]]
+|votes = 8,704
+|percentage = 27.4
+|change = +3.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Steve Papas
+|votes = 7,009
+|percentage = 22.1
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kevin Chamberlin
+|votes = 866
+|percentage = 2.7
+|change = -3.2
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Isabell Collins
+|votes = 526
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Rebecca Gebbing
+|votes = 496
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box formal
+|votes = 31,750
+|percentage = 96.3
+|change = +0.4
+}}
+
+{{Election box informal
+|votes = 1,214
+|percentage = 3.7
+|change = -0.4
+}}
+
+{{Election box turnout
+|votes = 32,964
+|percentage = 84.8
+|change =
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Bronwyn Pike]]
+|votes = 22,677
+|percentage = 71.4
+|change = -0.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Steve Papas
+|votes = 9,070
+|percentage = 28.6
+|change = +0.7
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Bronwyn Pike]]
+|votes = 16,512
+|percentage = 52.0
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = [[Richard Di Natale]]
+|votes = 15,238
+|percentage = 48.0
+|change = -0.1
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +0.1
+}}
+
+{{Election box end}}
+
+=== Melton ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Melton|Melton]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Don Nardella]]
+|votes = 18,442
+|percentage = 54.4
+|change = -0.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Graham Hooper
+|votes = 9,430
+|percentage = 27.8
+|change = +2.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Pamela Lee
+|votes = 2,242
+|percentage = 6.6
+|change = +6.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jeremy Sanders
+|votes = 2,177
+|percentage = 6.4
+|change = -1.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Southall
+|votes = 856
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Goodman
+|votes = 729
+|percentage = 2.2
+|change = -1.0
+}}
+
+{{Election box formal
+|votes = 33,876
+|percentage = 94.1
+|change = -1.4
+}}
+
+{{Election box informal
+|votes = 2,123
+|percentage = 5.9
+|change = +1.4
+}}
+
+{{Election box turnout
+|votes = 35,999
+|percentage = 93.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Don Nardella]]
+|votes = 21,513
+|percentage = 63.5
+|change = -1.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Graham Hooper
+|votes = 12,345
+|percentage = 36.5
+|change = +1.8
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.8
+}}
+
+{{Election box end}}
+
+=== Mildura ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Mildura|Mildura]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Crisp]]
+|votes = 12,808
+|percentage = 40.2
+|change = +15.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Russell Savage]]
+|votes = 10,822
+|percentage = 34.0
+|change = -17.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Gavin Sedgmen
+|votes = 3,686
+|percentage = 11.6
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Alison Smith
+|votes = 2,120
+|percentage = 6.7
+|change = -2.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Tim Middleton
+|votes = 1,140
+|percentage = 3.6
+|change = +3.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Bruce Rivendell
+|votes = 678
+|percentage = 2.1
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Chris Katis
+|votes = 585
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 31,839
+|percentage = 95.1
+|change = -1.8
+}}
+
+{{Election box informal
+|votes = 1,632
+|percentage = 4.9
+|change = +1.8
+}}
+
+{{Election box turnout
+|votes = 33,471
+|percentage = 92.2
+|change =
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Crisp]]
+|party = Nationals VIC
+|votes = 22,507
+|percentage = 70.7
+|change = +14.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Alison Smith
+|party = Labor VIC
+|votes = 9,330
+|percentage = 29.3
+|change = -14.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Crisp]]
+|votes = 17,854
+|percentage = 56.1
+|change = +24.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Russell Savage]]
+|votes = 13,985
+|percentage = 43.9
+|change = -24.5
+}}
+
+{{Election box gain AU party
+|winner = Nationals VIC
+|loser = Independent
+|swing = +24.5
+}}
+
+{{Election box end}}
+
+=== Mill Park ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Mill Park|Mill Park]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Lily D'Ambrosio]]
+|votes = 21,288
+|percentage = 62.0
+|change = -8.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Adam Papaevangelou
+|votes = 7,637
+|percentage = 22.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Carmel McLeod
+|votes = 2,571
+|percentage = 7.5
+|change = +7.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Benedict Hughes
+|votes = 2,071
+|percentage = 6.0
+|change = -0.2
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Christine Stow
+|votes = 741
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box formal
+|votes = 34,308
+|percentage = 94.4
+|change = -1.2
+}}
+
+{{Election box informal
+|votes = 2,036
+|percentage = 5.6
+|change = +1.2
+}}
+
+{{Election box turnout
+|votes = 36,344
+|percentage = 94.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Lily D'Ambrosio]]
+|votes = 24,276
+|percentage = 70.8
+|change = -6.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Adam Papaevangelou
+|votes = 10,018
+|percentage = 29.2
+|change = +6.0
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -6.0
+}}
+
+{{Election box end}}
+
+=== Mitcham ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Mitcham (Victoria)|Mitcham]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tony Robinson (politician)|Tony Robinson]]
+|votes = 13,305
+|percentage = 40.1
+|change = -7.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Philip Daw
+|votes = 13,085
+|percentage = 39.5
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Rob Redman
+|votes = 3,843
+|percentage = 11.6
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Miriam Rawson
+|votes = 1,501
+|percentage = 4.5
+|change = +4.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Allan
+|votes = 936
+|percentage = 2.8
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Sharon Partridge
+|votes = 490
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal
+|votes = 33,160
+|percentage = 96.5
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,205
+|percentage = 3.5
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 34,365
+|percentage = 94.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tony Robinson (politician)|Tony Robinson]]
+|votes = 17,234
+|percentage=  52.0
+|change = -5.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Philip Daw
+|votes = 15,926
+|percentage = 48.0
+|change = +5.7
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -5.7
+}}
+
+{{Election box end}}
+
+=== Monbulk ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Monbulk|Monbulk]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[James Merlino]]
+|votes = 13,263
+|percentage = 40.6
+|change = -3.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Clive Larkman
+|votes = 12,212
+|percentage = 37.4
+|change = -0.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Robert Stephen
+|votes = 5,278
+|percentage = 16.2
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Carl Huybers
+|votes = 1,359
+|percentage = 4.2
+|change = +4.2
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Joanne Stride
+|votes = 547
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 32,659
+|percentage = 95.8
+|change = -1.3
+}}
+
+{{Election box informal
+|votes = 1,415
+|percentage = 4.2
+|change = +1.3
+}}
+
+{{Election box turnout
+|votes = 34,074
+|percentage = 94.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[James Merlino]]
+|votes = 18,511
+|percentage = 56.7
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Clive Larkman
+|votes = 14,148
+|percentage = 43.3
+|change = +1.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.6
+}}
+
+{{Election box end}}
+
+=== Mordialloc ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Mordialloc|Mordialloc]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Janice Munt]]
+|votes = 16,026
+|percentage = 45.3
+|change = -0.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Stephen Hartney
+|votes = 14,405
+|percentage = 40.8
+|change = -2.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Shana Nerenberg
+|votes = 3,544
+|percentage = 10.0
+|change = -0.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jadah Milroy
+|votes = 1,371
+|percentage = 3.9
+|change = +3.9
+}}
+
+{{Election box formal
+|votes = 35,346
+|percentage = 96.0
+|change = -1.1
+}}
+
+{{Election box informal
+|votes = 1,480
+|percentage = 4.0
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 36,826
+|percentage = 93.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Janice Munt]]
+|votes = 18,926
+|percentage = 53.5
+|change = -1.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Stephen Hartney
+|votes = 16,420
+|percentage = 46.5
+|change = +1.0
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.0
+}}
+
+{{Election box end}}
+
+=== Mornington ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Mornington|Mornington]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|votes = 18,561
+|percentage = 55.8
+|change = +6.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = William Puls
+|votes = 9,379
+|percentage = 28.2
+|change = -11.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Malcolm Jones
+|votes = 3,370
+|percentage = 10.1
+|change = -1.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Thea Clarke
+|votes = 1,083
+|percentage = 3.3
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Mark Fleming
+|votes = 890
+|percentage = 2.7
+|change = +2.7
+}}
+
+{{Election box formal
+|votes = 33,283
+|percentage = 96.5
+|change = -1.2
+}}
+
+{{Election box informal
+|votes = 1,203
+|percentage = 3.5
+|change = +1.2
+}}
+
+{{Election box turnout
+|votes = 34,486
+|percentage = 93.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|votes = 20,582
+|percentage = 61.9
+|change = +10.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = William Puls
+|votes = 12,695
+|percentage = 38.1
+|change = -10.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +10.1
+}}
+
+{{Election box end}}
+
+=== Morwell ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Morwell|Morwell]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Brendan Jenkins]]
+|votes = 13,347
+|percentage = 40.6
+|change = -2.6
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Russell Northe]]
+|votes = 9,077
+|percentage = 27.6
+|change = +15.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Stephen Parker
+|votes = 4,608
+|percentage = 14.0
+|change = -5.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lisa Proctor
+|votes = 2,938
+|percentage = 8.9
+|change = +8.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jeffrey Wrathall
+|votes = 1,668
+|percentage = 5.1
+|change = -0.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Katy Koo
+|votes = 1,264
+|percentage = 3.8
+|change = +3.8
+}}
+
+{{Election box formal
+|votes = 32,902
+|percentage = 95.8
+|change = -0.5
+}}
+
+{{Election box informal
+|votes = 1,455
+|percentage = 4.2
+|change = +0.5
+}}
+
+{{Election box turnout
+|votes = 34,357
+|percentage = 93.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Russell Northe]]
+|votes = 17,173
+|percentage = 52.2
+|change = +52.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Brendan Jenkins]]
+|votes = 15,729
+|percentage = 47.8
+|change = -7.1
+}}
+
+{{Election box gain AU party
+|winner = Nationals VIC
+|loser = Labor VIC
+|swing = N/A
+}}
+
+{{Election box end}}
+
+=== Mount Waverley ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Mount Waverley|Mount Waverley]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Michael Gidley]]
+|votes = 14,711
+|percentage = 44.4
+|change = -0.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Maxine Morand]]
+|votes = 13,858
+|percentage = 41.8
+|change = -2.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = John Poppins
+|votes = 2,657
+|percentage = 8.0
+|change = -0.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = John Boland
+|votes = 1,147
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Kali Paxinos
+|votes = 574
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = N H Smith
+|votes = 198
+|percentage = 0.6
+|change = +0.6
+}}
+
+{{Election box formal
+|votes = 33,145
+|percentage = 96.1
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,347
+|percentage = 3.9
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 34,492
+|percentage = 94.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Maxine Morand]]
+|votes = 16,675
+|percentage = 50.3
+|change = -2.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Michael Gidley]]
+|votes = 16,470
+|percentage = 49.7
+|change = +2.0
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -2.0
+}}
+
+{{Election box end}}
+
+=== Mulgrave ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Mulgrave (Victoria)|Mulgrave]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Daniel Andrews]]
+|votes = 17,491
+|percentage = 58.8
+|change = -2.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Ashton Ashokkumar
+|votes = 8,502
+|percentage = 28.6
+|change = -2.3
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jon Owen
+|votes = 1,909
+|percentage = 6.4
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Penny Badwal
+|votes = 1,839
+|percentage = 6.2
+|change = +6.2
+}}
+
+{{Election box formal
+|votes = 29,741
+|percentage = 94.1
+|change = -1.8
+}}
+
+{{Election box informal
+|votes = 1,880
+|percentage = 5.9
+|change = +1.8
+}}
+
+{{Election box turnout
+|votes = 31,621
+|percentage = 93.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Daniel Andrews]]
+|votes = 19,515
+|percentage = 65.6
+|change = -0.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Ashton Ashokkumar
+|votes = 10,226
+|percentage = 34.4
+|change = +0.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -0.6
+}}
+
+{{Election box end}}
+
+=== Murray Valley ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Murray Valley|Murray Valley]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Ken Jasper]]
+|votes = 16,781
+|percentage = 50.9
+|change = +7.8
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Lauren O'Neill
+|votes = 7,224
+|percentage = 21.9
+|change = -8.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Nick McHugh
+|votes = 5,795
+|percentage = 17.6
+|change = -2.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Carol Kunert
+|votes = 1,794
+|percentage = 5.4
+|change = -0.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Garry Duke
+|votes = 1,368
+|percentage = 4.2
+|change = +4.2
+}}
+
+{{Election box formal
+|votes = 32,962
+|percentage = 96.3
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,265
+|percentage = 3.7
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 34,227
+|percentage = 93.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Ken Jasper]]
+|votes = 23,637
+|percentage = 71.8
+|change = +7.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Lauren O'Neill
+|votes = 9,302
+|percentage = 28.2
+|change = -7.9
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +7.9
+}}
+
+{{Election box end}}
+
+=== Narracan ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Narracan|Narracan]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|votes = 14,720
+|percentage = 42.0
+|change = +8.5
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ian Maxfield]]
+|votes = 13,956
+|percentage = 39.8
+|change = -6.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Kate Jackson
+|votes = 2,506
+|percentage = 7.2
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = John Verhoeven
+|votes = 2,065
+|percentage = 5.9
+|change = -2.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Terry McKenna
+|votes = 1,366
+|percentage = 3.9
+|change = +3.9
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Roger Marks
+|votes = 271
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Steven Bird
+|votes = 138
+|percentage = 0.4
+|change = +0.4
+}}
+
+{{Election box formal
+|votes = 35,022
+|percentage = 96.1
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,410
+|percentage = 3.9
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 36,432
+|percentage = 93.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|votes = 18,440
+|percentage = 52.7
+|change = +9.5
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ian Maxfield]]
+|votes = 16,582
+|percentage = 47.3
+|change = -9.5
+}}
+
+{{Election box gain AU party
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +9.5
+}}
+
+{{Election box end}}
+
+=== Narre Warren North ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Narre Warren North|Narre Warren North]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Luke Donnellan]]
+|votes = 17,412
+|percentage = 52.3
+|change = -2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mick Morland
+|votes = 11,197
+|percentage = 33.6
+|change = -3.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Bree Taylor
+|votes = 2,312
+|percentage = 6.9
+|change = -0.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Peterine Smulders
+|votes = 1,990
+|percentage = 6.0
+|change = +6.0
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Ian Murphy
+|votes = 374
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box formal
+|votes = 33,285
+|percentage = 95.5
+|change = -1.1
+}}
+
+{{Election box informal
+|votes = 1,575
+|percentage = 4.5
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 34,860
+|percentage = 93.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Luke Donnellan]]
+|votes = 19,716
+|percentage = 59.2
+|change = -0.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mick Morland
+|votes = 13,569
+|percentage = 40.8
+|change = +0.5
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -0.5
+}}
+
+{{Election box end}}
+
+=== Narre Warren South ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Narre Warren South|Narre Warren South]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Judith Graley]]
+|votes = 21,853
+|percentage = 52.8
+|change = -5.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael Shepherdson
+|votes = 13,993
+|percentage = 33.8
+|change = -1.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Bronwyn Rawlins
+|votes = 2,870
+|percentage = 6.9
+|change = +6.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Meg Tanti
+|votes = 2,659
+|percentage = 6.4
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 41,375
+|percentage = 95.7
+|change = -0.7
+}}
+
+{{Election box informal
+|votes = 1,838
+|percentage = 4.3
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 43,213
+|percentage = 94.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Judith Graley]]
+|votes = 25,257
+|percentage = 61.1
+|change = -1.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael Shepherdson
+|votes = 16,114
+|percentage = 38.9
+|change = +1.5
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.5
+}}
+
+{{Election box end}}
+
+=== Nepean ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Nepean|Nepean]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Martin Dixon (politician)|Martin Dixon]]
+|votes = 17,658
+|percentage = 54.6
+|change = +7.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Anne Marshall
+|votes = 10,315
+|percentage = 31.9
+|change = -9.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Henry Kelsall
+|votes = 3,502
+|percentage = 10.8
+|change = -0.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Craig Nelson
+|votes = 872
+|percentage = 2.7
+|change = +2.7
+}}
+
+{{Election box formal
+|votes = 32,347
+|percentage = 95.6
+|change = -1.5
+}}
+
+{{Election box informal
+|votes = 1,506
+|percentage = 4.4
+|change = +1.5
+}}
+
+{{Election box turnout
+|votes = 33,853
+|percentage = 92.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Martin Dixon (politician)|Martin Dixon]]
+|votes = 19,203
+|percentage = 59.4
+|change = +9.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Anne Marshall
+|votes = 13,138
+|percentage = 40.6
+|change = -9.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +9.2
+}}
+
+{{Election box end}}
+
+=== Niddrie ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Niddrie|Niddrie]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Rob Hulls]]
+|votes = 17,034
+|percentage = 53.8
+|change = -6.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = James Buonopane
+|votes = 9,972
+|percentage = 31.5
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Gwen Lee
+|votes = 2,893
+|percentage = 9.1
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Mark Markovic
+|votes = 1,789
+|percentage = 5.6
+|change = +5.6
+}}
+
+{{Election box formal
+|votes = 31,688
+|percentage = 93.7
+|change = -1.9
+}}
+
+{{Election box informal
+|votes = 2,113
+|percentage = 6.3
+|change = +1.9
+}}
+
+{{Election box turnout
+|votes = 33,801
+|percentage = 93.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Rob Hulls]]
+|votes = 19,396
+|percentage = 61.2
+|change = -5.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = James Buonopane
+|votes = 12,288
+|percentage = 38.8
+|change = +5.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -5.4
+}}
+
+{{Election box end}}
+
+=== Northcote ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Northcote|Northcote]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Fiona Richardson]]
+|votes = 17,508
+|percentage = 52.6
+|change = -2.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Alex Bhathal
+|votes = 9,131
+|percentage = 27.4
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Graham Watt]]
+|votes = 5,092
+|percentage = 15.3
+|change = -1.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Daniel Willis
+|votes = 1,065
+|percentage = 3.2
+|change = +3.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Darren Lewin-Hill
+|votes = 511
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal
+|votes = 33,307
+|percentage = 95.3
+|change = -0.5
+}}
+
+{{Election box informal
+|votes = 1,625
+|percentage = 4.7
+|change = +0.5
+}}
+
+{{Election box turnout
+|votes = 34,932
+|percentage = 90.5
+|change =
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Fiona Richardson]]
+|party = Labor VIC
+|votes = 26,737
+|percentage = 80.3
+|change = +2.0
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Graham Watt]]
+|party = Liberal VIC
+|votes = 6,562
+|percentage = 19.7
+|change = −2.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Fiona Richardson]]
+|votes = 19,484
+|percentage = 58.5
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Alex Bhathal
+|votes = 13,813
+|percentage = 41.5
+|change = -0.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +0.6
+}}
+
+{{Election box end}}
+
+=== Oakleigh ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Oakleigh|Oakleigh]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ann Barker]]
+|votes = 15,232
+|percentage = 49.8
+|change = -4.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Colin Dixon
+|votes = 10,238
+|percentage = 33.5
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Matthew Billman
+|votes = 4,142
+|percentage = 13.6
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Joyce Khoo
+|votes = 947
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box formal
+|votes = 30,559
+|percentage = 96.1
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,230
+|percentage = 3.9
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 31,789
+|percentage = 92.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ann Barker]]
+|votes = 19,031
+|percentage = 62.4
+|change = -2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Colin Dixon
+|votes = 11,481
+|percentage = 37.6
+|change = +2.8
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -2.8
+}}
+
+{{Election box end}}
+
+=== Pascoe Vale ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Pascoe Vale|Pascoe Vale]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Christine Campbell (politician)|Christine Campbell]]
+|votes = 19,733
+|percentage = 60.3
+|change = -6.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Claude Tomisich
+|votes = 7,679
+|percentage = 23.4
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = David Collis
+|votes = 4,003
+|percentage = 12.2
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Stefan Pittari 
+|votes = 1,104
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Noelene Isherwood
+|votes = 229
+|percentage = 0.7
+|change = -0.9
+}}
+
+{{Election box formal
+|votes = 32,748
+|percentage = 93.5
+|change = -1.7
+}}
+
+{{Election box informal
+|votes = 2,272
+|percentage = 6.5
+|change = +1.7
+}}
+
+{{Election box turnout
+|votes = 35,020
+|percentage = 90.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Christine Campbell (politician)|Christine Campbell]]
+|votes = 23,828
+|percentage = 72.8
+|change = -1.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Claude Tomisich
+|votes = 8,912
+|percentage = 27.2
+|change = +1.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.4
+}}
+
+{{Election box end}}
+
+=== Polwarth ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Polwarth|Polwarth]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Terry Mulder]]
+|votes = 19,598
+|percentage = 53.5
+|change = +5.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Darren Cheeseman]]
+|votes = 10,665
+|percentage = 29.1
+|change = -1.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Natalie Atherden
+|votes = 3,520
+|percentage = 9.6
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Trevor Pearce
+|votes = 1,561
+|percentage = 4.3
+|change = +4.3
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Charles Neal
+|votes = 1,276
+|percentage = 3.5
+|change = -6.8
+}}
+
+{{Election box formal
+|votes = 36,620
+|percentage = 96.5
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 1,334
+|percentage = 3.5
+|change = -0.3
+}}
+
+{{Election box turnout
+|votes = 37,954
+|percentage = 93.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Terry Mulder]]
+|votes = 22,220
+|percentage = 60.7
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Darren Cheeseman]]
+|votes = 14,394
+|percentage = 39.3
+|change = -1.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +1.2
+}}
+
+{{Election box end}}
+
+=== Prahran ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Prahran|Prahran]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Clem Newton-Brown]]
+|votes = 13,136
+|percentage = 41.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tony Lupton]]
+|votes = 11,518
+|percentage = 36.7
+|change = -1.3
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Justin Walker
+|votes = 6,315
+|percentage = 20.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Gary Pinto
+|votes = 402
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box formal
+|votes = 31,371
+|percentage = 96.3
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,201
+|percentage = 3.7
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 32,572
+|percentage = 85.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tony Lupton]]
+|votes = 16,800
+|percentage = 53.6
+|change = -0.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Clem Newton-Brown]]
+|votes = 14,571
+|percentage = 46.4
+|change = +0.8
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -0.8
+}}
+
+{{Election box end}}
+
+=== Preston ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Preston|Preston]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|votes = 19,809
+|percentage = 61.6
+|change = -5.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Peter Hammond
+|votes = 6,539
+|percentage = 20.3
+|change = +1.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Chris Chaplin
+|votes = 4,400
+|percentage = 13.7
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Christopher Field
+|votes = 1,141
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Robert Barwick
+|votes = 281
+|percentage = 0.9
+|change = -0.3
+}}
+
+{{Election box formal
+|votes = 32,170
+|percentage = 93.2
+|change = -2.3
+}}
+
+{{Election box informal
+|votes = 2,339
+|percentage = 6.8
+|change = +2.3
+}}
+
+{{Election box turnout
+|votes = 34,509
+|percentage = 91.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|votes = 24,222
+|percentage = 75.3
+|change = -1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Peter Hammond
+|votes = 7,944
+|percentage = 24.7
+|change = +1.9
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.9
+}}
+
+{{Election box end}}
+
+=== Richmond ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Richmond (Victoria)|Richmond]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Richard Wynne]]
+|votes = 14,855
+|percentage = 46.4
+|change = -1.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Gurm Sekhon
+|votes = 7,900
+|percentage = 24.7
+|change = -3.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Maina Walkley
+|votes = 6,365
+|percentage = 19.9
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Stephen Jolly
+|votes = 1,805
+|percentage = 5.6
+|change = +3.6
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Richard Grummet
+|votes = 497
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Ann Bown Seeley
+|votes = 443
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Luke Watts
+|votes = 146
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box formal
+|votes = 32,011
+|percentage = 95.6
+|change = -1.2
+}}
+
+{{Election box informal
+|votes = 1,485
+|percentage = 4.4
+|change = +1.2
+}}
+
+{{Election box turnout
+|votes = 33,496
+|percentage = 86.0
+|change =
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Richard Wynne]]
+|party = Labor VIC
+|votes = 24,060
+|percentage = 75.2
+|change = -0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Maina Walkley
+|party = Liberal VIC
+|votes = 7,948
+|percentage = 24.8
+|change = +0.4
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Richard Wynne]]
+|votes = 17,170
+|percentage = 53.6
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Gurm Sekhon
+|votes = 14,841
+|percentage = 46.4
+|change = -0.5
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +0.5
+}}
+
+{{Election box end}}
+
+=== Ripon ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Ripon|Ripon]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Joe Helper]]
+|votes = 15,461
+|percentage = 46.8
+|change = -5.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Vic Dunn
+|votes = 11,650
+|percentage = 35.3
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Robyn Smith
+|votes = 2,811
+|percentage = 8.5
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Steven Morse
+|votes = 1,970
+|percentage = 6.0
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Leanne Rawson
+|votes = 1,149
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box formal
+|votes = 33,041
+|percentage = 96.3
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,268
+|percentage = 3.7
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 34,309
+|percentage = 94.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Joe Helper]]
+|votes = 17,964
+|percentage = 54.3
+|change = -3.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Vic Dunn
+|votes = 15,090
+|percentage = 45.7
+|change = +3.1
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -3.1
+}}
+
+{{Election box end}}
+
+=== Rodney ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Rodney|Rodney]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Paul Weller (politician)|Paul Weller]]
+|votes = 12,799
+|percentage = 40.2
+|change = +5.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Neil Repacholi
+|votes = 10,135
+|percentage = 31.8
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Nicola Castleman
+|votes = 5,778
+|percentage = 18.1
+|change = -7.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Paul Edward
+|votes = 1,079
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Beck Lowe
+|votes = 1,019
+|percentage = 3.2
+|change = -1.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Tony Murphy
+|votes = 681
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jeff Simmons
+|votes = 377
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal
+|votes = 31,868
+|percentage = 94.8
+|change = -2.0
+}}
+
+{{Election box informal
+|votes = 1,757
+|percentage = 5.2
+|change = +2.0
+}}
+
+{{Election box turnout
+|votes = 33,625
+|percentage = 94.3
+|change =
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Paul Weller (politician)|Paul Weller]]
+|party = Nationals VIC
+|votes = 23,841
+|percentage = 74.8
+|change = +8.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Nicola Castleman
+|party = Labor VIC
+|votes = 8,026
+|percentage = 25.2
+|change = -8.4
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Paul Weller (politician)|Paul Weller]]
+|votes = 17,334
+|percentage = 54.4
+|change = -5.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate=  Neil Repacholi
+|votes = 14,534
+|percentage = 45.6
+|change = +5.6
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = -5.6
+}}
+
+{{Election box end}}
+
+=== Sandringham ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Sandringham|Sandringham]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Murray Thompson]]
+|votes = 17,342
+|percentage = 52.6
+|change = +3.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Noel Pullen]]
+|votes = 9,676
+|percentage = 29.4
+|change = -4.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Bruce McPhate
+|votes = 4,197
+|percentage = 12.7
+|change = -0.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Sonia Castelli
+|votes = 1,037
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Stuart Campbell
+|votes = 700
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box formal
+|votes = 32,952
+|percentage = 97.0
+|change = -0.6
+}}
+
+{{Election box informal
+|votes = 1,032
+|percentage = 3.0
+|change = +0.6
+}}
+
+{{Election box turnout
+|votes = 33,984
+|percentage = 93.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Murray Thompson]]
+|votes = 19,332
+|percentage = 58.7
+|change = +5.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Noel Pullen]]
+|votes = 13,615
+|percentage = 41.3
+|change = -5.7
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +5.7
+}}
+
+{{Election box end}}
+
+=== Scoresby ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Scoresby|Scoresby]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|votes = 18,333
+|percentage = 53.1
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Gerry Raleigh
+|votes = 11,181
+|percentage = 32.4
+|change = -8.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Peter Lake
+|votes = 2,338
+|percentage = 6.8
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Rex Thompson
+|votes = 2,246
+|percentage = 6.5
+|change = -1.0
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = John Tibble
+|votes = 417
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal
+|votes = 34,515
+|percentage = 95.9
+|change = -1.2
+}}
+
+{{Election box informal
+|votes = 1,464
+|percentage = 4.1
+|change = +1.2
+}}
+
+{{Election box turnout
+|votes = 35,979
+|percentage = 94.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|votes = 21,110
+|percentage = 61.2
+|change = +7.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Gerry Raleigh
+|votes = 13,400
+|percentage = 38.8
+|change = -7.9
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +7.9
+}}
+
+{{Election box end}}
+
+=== Seymour ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Seymour|Seymour]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ben Hardman]]
+|votes = 15,987
+|percentage = 46.4
+|change = -6.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mike Dalmau
+|votes = 13,237
+|percentage = 38.4
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Sean O'Sullivan
+|votes = 3,213
+|percentage = 9.3
+|change = -0.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Josh Dolan
+|votes = 1,148
+|percentage = 3.3
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Robert Gordon
+|votes = 858
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box formal
+|votes = 34,443
+|percentage = 96.1
+|change = -1.4
+}}
+
+{{Election box informal
+|votes = 1,390
+|percentage = 3.9
+|change = +1.4
+}}
+
+{{Election box turnout
+|votes = 35,833
+|percentage = 94.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Ben Hardman]]
+|votes = 19,517
+|percentage = 56.7
+|change = -2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mike Dalmau
+|votes = 14,926
+|percentage = 43.3
+|change = +2.8
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -2.8
+}}
+
+{{Election box end}}
+
+=== Shepparton ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Shepparton|Shepparton]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Jeanette Powell]]
+|votes = 15,743
+|percentage = 48.4
+|change = +19.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Stephen Merrylees
+|votes = 8,427
+|percentage = 25.9
+|change = -4.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = James Taylor
+|votes = 6,174
+|percentage = 19.0
+|change = -2.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Doug Ralph
+|votes = 1,519
+|percentage = 4.7
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Neil Meyer
+|votes = 640
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box formal
+|votes = 32,503
+|percentage = 96.0
+|change = -0.4
+}}
+
+{{Election box informal
+|votes = 1,346
+|percentage = 4.0
+|change = +0.4
+}}
+
+{{Election box turnout
+|votes = 33,849
+|percentage = 93.5
+|change =
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jeanette Powell]]
+|party = Nationals VIC
+|votes = 24,264
+|percentage = 74.7
+|change = +9.5
+}}
+
+{{Election box candidate AU party|
+|candidate = James Taylor
+|party = Labor VIC
+|votes = 8,239
+|percentage = 25.3
+|change = -9.5
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Jeanette Powell]]
+|votes = 21,677
+|percentage = 66.7
+|change = +12.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Stephen Merrylees
+|votes = 10,838
+|percentage = 33.3
+|change = -12.4
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +12.4
+}}
+
+{{Election box end}}
+
+=== South Barwon ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of South Barwon|South Barwon]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Michael Crutchfield]]
+|votes = 17,187
+|percentage = 43.9
+|change = -3.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael King
+|votes = 16,103
+|percentage = 41.2
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Matthew Walters
+|votes = 3,537
+|percentage = 9.0
+|change = -0.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jonathan Tinney
+|votes = 1,821
+|percentage = 4.7
+|change = +4.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Lambert
+|votes = 464
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal
+|votes = 39,112
+|percentage = 96.9
+|change = -0.2
+}}
+
+{{Election box informal
+|votes = 1,239
+|percentage = 3.1
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 40,351
+|percentage = 93.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Michael Crutchfield]]
+|votes = 20,446
+|percentage = 52.3
+|change = -2.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael King
+|votes = 18,666
+|percentage = 47.7
+|change = +2.7
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -2.7
+}}
+
+{{Election box end}}
+
+=== South-West Coast ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of South-West Coast|South-West Coast]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Denis Napthine]]
+|votes = 16,754
+|percentage = 45.3
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Roy Reekie
+|votes = 14,162
+|percentage = 38.3
+|change = -3.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Phoebe Adams
+|votes = 1,991
+|percentage = 5.4
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[David O'Brien (politician)|David O'Brien]]
+|votes = 1,566
+|percentage = 4.2
+|change = -7.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Barry Wilson
+|votes = 1,257
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Mike Noske
+|votes = 1,241
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box formal
+|votes = 36,981
+|percentage = 95.8
+|change = -1.1
+}}
+
+{{Election box informal
+|votes = 1,618
+|percentage = 4.2
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 38,599
+|percentage = 93.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Denis Napthine]]
+|votes = 19,982
+|percentage = 54.0
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Roy Reekie
+|votes = 17,018
+|percentage = 46.0
+|change = -3.3
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +3.3
+}}
+
+{{Election box end}}
+
+=== Swan Hill ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Swan Hill|Swan Hill]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|votes = 14,302
+|percentage = 47.4
+|change = +12.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Suellen Tomamichel
+|votes = 7,541
+|percentage = 25.0
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Glenn Morrison
+|votes = 5,582
+|percentage = 18.5
+|change = -7.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Simon Roberts
+|votes = 1,189
+|percentage = 3.9
+|change = -1.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Martin Jones
+|votes = 1,004
+|percentage = 3.3
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Trudy Campbell
+|votes = 534
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 30,152
+|percentage = 95.3
+|change = -1.5
+}}
+
+{{Election box informal
+|votes = 1,476
+|percentage = 4.7
+|change = +1.5
+}}
+
+{{Election box turnout
+|votes = 31,628
+|percentage = 93.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|votes = 22,152
+|percentage = 73.4
+|change = +9.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Glenn Morrison
+|votes = 8,029
+|percentage = 26.6
+|change = -9.2
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +9.2
+}}
+
+{{Election box end}}
+
+=== Tarneit ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Tarneit|Tarneit]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tim Pallas]]
+|votes = 19,565
+|percentage = 53.4
+|change = -10.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mark Rose
+|votes = 10,094
+|percentage = 27.6
+|change = -0.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Chris Harrison
+|votes = 2,339
+|percentage = 6.4
+|change = +6.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Pamela Boyd
+|votes = 2,336
+|percentage = 6.4
+|change = +6.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Gibbons
+|votes = 1,726
+|percentage = 4.7
+|change = +4.7
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Michael Goldsworthy
+|votes = 576
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box formal
+|votes = 36,636
+|percentage = 94.7
+|change = -1.6
+}}
+
+{{Election box informal
+|votes = 2,053
+|percentage = 5.3
+|change = +1.6
+}}
+
+{{Election box turnout
+|votes = 38,689
+|percentage = 93.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Tim Pallas]]
+|votes = 22,879
+|percentage = 62.5
+|change = -4.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Mark Rose
+|votes = 13,747
+|percentage = 37.5
+|change = +4.9
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -4.9
+}}
+
+{{Election box end}}
+
+=== Thomastown ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Thomastown|Thomastown]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Peter Batchelor]]
+|votes = 23,058
+|percentage = 74.0
+|change = -1.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Simon Coles
+|votes = 4,605
+|percentage = 14.8
+|change = -1.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jen Hargrave
+|votes = 2,044
+|percentage = 6.6
+|change = -1.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Tim Rebbechi
+|votes = 1,444
+|percentage = 4.6
+|change = +4.6
+}}
+
+{{Election box formal
+|votes = 31,151
+|percentage = 91.9
+|change = -2.5
+}}
+
+{{Election box informal
+|votes = 2,753
+|percentage = 8.1
+|change = +2.5
+}}
+
+{{Election box turnout
+|votes = 33,904
+|percentage = 93.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Peter Batchelor]]
+|votes = 25,152
+|percentage = 81.1
+|change = -0.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Simon Coles
+|votes = 5,872
+|percentage = 18.9
+|change = +0.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -0.6
+}}
+
+{{Election box end}}
+
+=== Warrandyte ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Warrandyte|Warrandyte]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|votes = 18,309
+|percentage = 50.8
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Jarrod Panther
+|votes = 10,519
+|percentage = 29.2
+|change = -5.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = David Ellis
+|votes = 5,169
+|percentage = 14.3
+|change = +4.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Paul Bronte
+|votes = 2,042
+|percentage = 5.7
+|change = +5.7
+}}
+
+{{Election box formal
+|votes = 36,039
+|percentage = 96.7
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,228
+|percentage = 3.3
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 37,267
+|percentage = 94.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|votes = 21,244
+|percentage = 59.0
+|change = +2.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Jarrod Panther
+|votes = 14,767
+|percentage = 41.0
+|change = -2.7
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +2.7
+}}
+
+{{Election box end}}
+
+=== Williamstown ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Williamstown|Williamstown]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Steve Bracks]]
+|votes = 20,010
+|percentage = 61.7
+|change = -2.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Alan Evers-Buckland
+|votes = 6,706
+|percentage = 20.7
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Michael Faltermaier
+|votes = 4,008
+|percentage = 12.4
+|change = +2.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Veronica Hayes
+|votes = 1,443
+|percentage = 4.4
+|change = +4.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Wajde Assaf
+|votes = 264
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 32,431
+|percentage = 94.4
+|change = -2.2
+}}
+
+{{Election box informal
+|votes = 1,933
+|percentage = 5.6
+|change = +2.2
+}}
+
+{{Election box turnout
+|votes = 34,364
+|percentage = 91.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Steve Bracks]]
+|votes = 24,066
+|percentage = 74.3
+|change = -1.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Alan Evers-Buckland
+|votes = 8,346
+|percentage = 25.7
+|change = +1.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.4
+}}
+
+{{Election box end}}
+
+=== Yan Yean ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Yan Yean|Yan Yean]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Danielle Green]]
+|votes = 17,751
+|percentage = 47.4
+|change = -2.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Aneta Ivanovski
+|votes = 12,963
+|percentage = 34.6
+|change = -3.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Karin Geradts
+|votes = 3,586
+|percentage = 9.6
+|change = -1.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Matthew Field
+|votes = 1,295
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Belinda Clarkson
+|votes = 1,119
+|percentage = 3.0
+|change = +3.0
+}}
+
+{{Election box candidate AU party
+|party = People Power
+|candidate = Brian Mawhinney
+|votes = 714
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box formal
+|votes = 37,428
+|percentage = 96.2
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,479
+|percentage = 3.8
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 38,907
+|percentage = 94.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Danielle Green]]
+|votes = 21,675
+|percentage = 57.9
+|change = -1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Aneta Ivanovski
+|votes = 15,753
+|percentage = 42.1
+|change = +1.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -1.6
+}}
+
+{{Election box end}}
+
+=== Yuroke ===
+
+{{Election box begin
+|title = [[2006 Victorian state election]]: [[Electoral district of Yuroke|Yuroke]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Liz Beattie]]
+|votes = 23,531
+|percentage = 63.2
+|change = -8.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Cathy Finn
+|votes = 8,909
+|percentage = 23.9
+|change = -2.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Belinda Connell
+|votes = 2,814
+|percentage = 7.6
+|change = +7.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = George Barrett
+|votes = 1,970
+|percentage = 5.3
+|change = +5.3
+}}
+
+{{Election box formal
+|votes = 37,224
+|percentage = 95.1
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,916
+|percentage = 4.9
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 39,140
+|percentage = 94.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Liz Beattie]]
+|votes = 26,126
+|percentage = 70.2
+|change = -2.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Cathy Finn
+|votes = 11,095
+|percentage = 29.8
+|change = +2.7
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = -2.7
+}}
+
+{{Election box end}}
+
+== See also ==
+
+* [[2006 Victorian state election]]
+* [[Candidates of the 2006 Victorian state election]]
+* [[Members of the Victorian Legislative Assembly, 2006–2010]]
+
+== References ==
+
+{{reflist}}
+
+[[Category:Results of Victorian state elections]]
+[[Category:2006 in Victoria (state)]]

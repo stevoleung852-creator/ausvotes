@@ -1,0 +1,262 @@
+import Foundation
+import MapKit
+import Observation
+import os
+
+private let liveLog = Logger(subsystem: "au.votemap.app", category: "live")
+
+/// One electorate's shape on the map, made of one or more polygons (islands etc.).
+struct SeatShape: Identifiable {
+    let name: String
+    let polygons: [MKPolygon]
+    /// Where to put the electorate's name: centre of its biggest polygon.
+    let labelPoint: MKMapPoint
+    /// Size of the biggest polygon, used to decide if the label fits at the current zoom.
+    let labelRect: MKMapRect
+    var id: String { name }
+
+    init(name: String, polygons: [MKPolygon]) {
+        self.name = name
+        self.polygons = polygons
+        let biggest = polygons.max {
+            $0.boundingMapRect.size.width * $0.boundingMapRect.size.height <
+            $1.boundingMapRect.size.width * $1.boundingMapRect.size.height
+        }
+        labelRect = biggest?.boundingMapRect ?? .null
+        labelPoint = biggest.map(Self.centroid) ?? MKMapPoint(x: labelRect.midX, y: labelRect.midY)
+    }
+
+    /// Area-weighted centroid; falls back to the bounding-box centre if that lands outside the shape.
+    private static func centroid(_ poly: MKPolygon) -> MKMapPoint {
+        let pts = poly.points()
+        let n = poly.pointCount
+        var a = 0.0, cx = 0.0, cy = 0.0
+        for i in 0..<n {
+            let p = pts[i], q = pts[(i + 1) % n]
+            let cross = p.x * q.y - q.x * p.y
+            a += cross; cx += (p.x + q.x) * cross; cy += (p.y + q.y) * cross
+        }
+        let box = poly.boundingMapRect
+        guard abs(a) > 0 else { return MKMapPoint(x: box.midX, y: box.midY) }
+        let c = MKMapPoint(x: cx / (3 * a), y: cy / (3 * a))
+        return ringContains(poly, c) ? c : MKMapPoint(x: box.midX, y: box.midY)
+    }
+
+    func contains(_ point: MKMapPoint) -> Bool {
+        polygons.contains { poly in
+            guard poly.boundingMapRect.contains(point), Self.ringContains(poly, point) else { return false }
+            let inHole = (poly.interiorPolygons ?? []).contains { Self.ringContains($0, point) }
+            return !inHole
+        }
+    }
+
+    fileprivate static func ringContains(_ poly: MKPolygon, _ p: MKMapPoint) -> Bool {
+        let pts = poly.points()
+        let n = poly.pointCount
+        var inside = false
+        var j = n - 1
+        for i in 0..<n {
+            let a = pts[i], b = pts[j]
+            if (a.y > p.y) != (b.y > p.y),
+               p.x < (b.x - a.x) * (p.y - a.y) / (b.y - a.y) + a.x {
+                inside.toggle()
+            }
+            j = i
+        }
+        return inside
+    }
+}
+
+@MainActor
+@Observable
+final class DataStore {
+    private(set) var elections: [ElectionInfo] = []
+    private var electionCache: [String: Election] = [:]
+    private var shapeCache: [String: [SeatShape]] = [:]
+    var loadError: String?
+
+    init() {
+        do {
+            elections = try Self.decode([ElectionInfo].self, file: "elections")
+        } catch {
+            loadError = "Couldn't load election list: \(error.localizedDescription)"
+        }
+        // Start from the newest live count this device has fetched before, if any.
+        for id in LiveSource.byElectionID.keys {
+            let candidates = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
+            guard let newest = candidates.max(by: { (Self.vecDate($0.updated) ?? .distantPast) < (Self.vecDate($1.updated) ?? .distantPast) })
+            else { continue }
+            if let s = Self.vecDate(newest.updated), let b = Self.vecDate(election(id)?.updated), s <= b { continue }
+            apply(newest)
+        }
+        policyData = Self.loadPolicies()
+    }
+
+    private static func loadRemote(_ id: String) -> Election? {
+        guard let url = RemoteData.cachedFile("\(id).json"), let data = try? Data(contentsOf: url) else { return nil }
+        return try? JSONDecoder().decode(Election.self, from: data)
+    }
+
+    // MARK: Voting records
+
+    /// They Vote For You data: the site's copy if downloaded, else the bundled one.
+    private(set) var policyData: PolicyData?
+
+    private static func loadPolicies() -> PolicyData? {
+        // Use whichever copy is newer: one downloaded from the data site, or the one shipped in the app.
+        let candidates = [RemoteData.cachedFile("policies.json"),
+                          Bundle.main.url(forResource: "policies", withExtension: "json", subdirectory: "Data")]
+            .compactMap { $0 }
+        func modified(_ u: URL) -> Date {
+            (try? u.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast
+        }
+        guard let url = candidates.max(by: { modified($0) < modified($1) }),
+              let data = try? Data(contentsOf: url) else { return nil }
+        return try? JSONDecoder().decode(PolicyData.self, from: data)
+    }
+
+    /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
+    func refreshPolicies() async {
+        if (try? await RemoteData.sync(["policies.json"]))?.isEmpty == false {
+            policyData = Self.loadPolicies()
+        }
+    }
+
+    /// Parses the electoral commission's "Saturday, 28 November 2026 23:20:16" timestamps.
+    static func vecDate(_ raw: String?) -> Date? {
+        guard let raw else { return nil }
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_AU")
+        f.timeZone = TimeZone(identifier: "Australia/Melbourne")
+        f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+        return f.date(from: raw)
+    }
+
+    private static func savedLiveURL(_ id: String) -> URL {
+        URL.cachesDirectory.appending(path: "live-\(id).json")
+    }
+
+    private static func loadSavedLive(_ id: String) -> Election? {
+        guard let data = try? Data(contentsOf: savedLiveURL(id)) else { return nil }
+        return try? JSONDecoder().decode(Election.self, from: data)
+    }
+
+    /// Use these results for an election everywhere in the app (map, lists, year strip).
+    private func apply(_ e: Election) {
+        electionCache[e.id] = e
+        if let i = elections.firstIndex(where: { $0.id == e.id }) {
+            let old = elections[i]
+            elections[i] = ElectionInfo(
+                id: old.id, jurisdiction: old.jurisdiction, title: old.title, year: old.year, date: old.date,
+                boundarySet: old.boundarySet, seatCount: e.seatCount,
+                provisional: e.provisional, updated: e.updated, counted: e.counted)
+        }
+    }
+
+    // MARK: Live counts
+
+    enum LiveStatus: Equatable { case idle, updating, failed(String) }
+    private(set) var liveStatus: [String: LiveStatus] = [:]
+    /// When the app last fetched a live count successfully (device time).
+    private(set) var lastLiveFetch: [String: Date] = [:]
+    /// Consecutive failed refreshes, for backing off.
+    private(set) var liveFailures: [String: Int] = [:]
+
+    /// True for an election that's still being counted and has a live source the app can fetch.
+    func isLive(_ id: String) -> Bool {
+        LiveSource.byElectionID[id] != nil && (elections.first { $0.id == id }?.isProvisional ?? false)
+    }
+
+    /// Fetch the latest count. On failure the previous results stay on screen and the status says why.
+    func refreshLive(_ id: String) async {
+        guard let source = LiveSource.byElectionID[id], let base = election(id),
+              liveStatus[id] != .updating else { return }
+        liveStatus[id] = .updating
+        liveLog.info("refresh start \(id, privacy: .public)")
+        defer { liveLog.info("refresh end \(id, privacy: .public) status=\(String(describing: self.liveStatus[id]), privacy: .public)") }
+        do {
+            let fresh: Election
+            if RemoteData.isConfigured {
+                // One server fetch from the VEC serves every user; the app just downloads the result.
+                try await RemoteData.sync(["\(id).json"])
+                guard let url = RemoteData.cachedFile("\(id).json") else { throw LiveResultsError.unavailable }
+                fresh = try JSONDecoder().decode(Election.self, from: Data(contentsOf: url))
+            } else {
+                fresh = try await LiveResults.fetch(source, base: base, previous: election(source.previousElectionID))
+            }
+            apply(fresh)
+            try? JSONEncoder().encode(fresh).write(to: Self.savedLiveURL(id), options: .atomic)
+            lastLiveFetch[id] = .now
+            liveFailures[id] = 0
+            liveStatus[id] = .idle
+        } catch is CancellationError {
+            liveStatus[id] = .idle
+        } catch {
+            liveFailures[id, default: 0] += 1
+            liveStatus[id] = .failed(error.localizedDescription)
+        }
+    }
+
+    /// Jurisdictions that have at least one election bundled, in display order.
+    var availableJurisdictions: [Jurisdiction] {
+        let have = Set(elections.map(\.jurisdiction))
+        return Jurisdiction.allCases.filter(have.contains)
+    }
+
+    func elections(for j: Jurisdiction) -> [ElectionInfo] {
+        elections.filter { $0.jurisdiction == j }.sorted { $0.year < $1.year }
+    }
+
+    func election(_ id: String) -> Election? {
+        if let e = electionCache[id] { return e }
+        do {
+            let e = try Self.decode(Election.self, file: id)
+            electionCache[id] = e
+            return e
+        } catch {
+            loadError = "Couldn't load \(id): \(error.localizedDescription)"
+            return nil
+        }
+    }
+
+    func shapes(_ boundarySet: String) -> [SeatShape] {
+        if let s = shapeCache[boundarySet] { return s }
+        guard let url = Bundle.main.url(forResource: "geo-\(boundarySet)", withExtension: "json", subdirectory: "Data"),
+              let data = try? Data(contentsOf: url),
+              let objects = try? MKGeoJSONDecoder().decode(data) else { return [] }
+        // Group polygons by electorate name so each electorate is exactly one shape (unique map IDs).
+        var byName: [String: [MKPolygon]] = [:]
+        var order: [String] = []
+        for case let feature as MKGeoJSONFeature in objects {
+            guard let props = feature.properties,
+                  let dict = try? JSONSerialization.jsonObject(with: props) as? [String: Any],
+                  let name = dict["name"] as? String else { continue }
+            var polys: [MKPolygon] = []
+            for g in feature.geometry {
+                if let p = g as? MKPolygon { polys.append(p) }
+                if let mp = g as? MKMultiPolygon { polys.append(contentsOf: mp.polygons) }
+            }
+            if byName[name] == nil { order.append(name) }
+            byName[name, default: []].append(contentsOf: polys)
+        }
+        let shapes = order.map { SeatShape(name: $0, polygons: byName[$0] ?? []) }
+        shapeCache[boundarySet] = shapes
+        return shapes
+    }
+
+    /// Every result for a seat name across all elections in a jurisdiction (oldest first).
+    func history(of seatKey: String, in j: Jurisdiction) -> [(ElectionInfo, Seat)] {
+        elections(for: j).compactMap { info in
+            guard let e = election(info.id),
+                  let s = e.seats.first(where: { $0.key == seatKey }) else { return nil }
+            return (info, s)
+        }
+    }
+
+    private static func decode<T: Decodable>(_ type: T.Type, file: String) throws -> T {
+        guard let url = Bundle.main.url(forResource: file, withExtension: "json", subdirectory: "Data") else {
+            throw CocoaError(.fileNoSuchFile)
+        }
+        return try JSONDecoder().decode(T.self, from: Data(contentsOf: url))
+    }
+}

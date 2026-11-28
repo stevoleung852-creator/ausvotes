@@ -1,0 +1,7437 @@
+{{short description|Australian state election results}}
+{{Use dmy dates|date=April 2022}}
+{{Use Australian English|date=October 2025}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title        = Victorian state election, 24 November 2018<ref name="VEC-Results">{{cite web|url=https://www.vec.vic.gov.au/Results/State2018/Summary.html|work=[[Victorian Electoral Commission]]|title=State Election 2018 results|access-date=11 December 2018}}</ref><ref name=abc>{{cite web|url=https://www.abc.net.au/news/elections/vic-election-2018/results/|title=Results: Victoria Votes 2018|date=24 November 2018 |publisher=[[ABC News (Australia)|ABC News]] |access-date=11 December 2018}}</ref>
+| house        = [[Victorian Legislative Assembly|Legislative Assembly]]
+| series       = Victorian state election
+| back         = 2014
+| forward      = 2022
+| enrolled     = 4,139,326
+| total_votes  = 3,732,066
+| turnout %    = 90.16
+| turnout chg  = −2.86
+| informal     = 217,592
+| informal %   = 5.83
+| informal chg = +0.61
+}}
+{{Australian elections/Party summary|
+  |government = yes
+  |party_id    = Labor VIC
+  |votes       = 1,506,460
+  |votes %     = 42.86
+  |votes chg   = +4.77
+  |seats       = 55
+  |seats chg   = +8
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal VIC
+  |votes       = 1,069,287
+  |votes %     = 30.43
+  |votes chg   = −6.04
+  |seats       = 21
+  |seats chg   = −9
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens VIC
+  |votes       = 376,470
+  |votes %     = 10.71
+  |votes chg   = −0.77
+  |seats       = 3
+  |seats chg   = +1*
+}}
+{{Australian elections/Party summary|
+  |party_id    = Nationals VIC
+  |votes       = 167,625
+  |votes %     = 4.77
+  |votes chg   = −0.76
+  |seats       = 6
+  |seats chg   = −2
+}}
+{{Australian elections/Party summary|
+  |party_id    = Animal Justice
+  |votes       = 63,970
+  |votes %     = 1.82
+  |votes chg   = +1.59
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Shooters, Fishers and Farmers
+  |votes       = 24,257
+  |votes %     = 0.69
+  |votes chg   = +0.61
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Democratic Labour
+  |votes       = 24,097
+  |votes %     = 0.69
+  |votes chg   = +0.60
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Victorian Socialists
+  |votes       = 15,442
+  |votes %     = 0.44
+  |votes chg   = +0.44
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Reason
+  |votes       = 12,695
+  |votes %     = 0.36
+  |votes chg   = +0.10
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Transport Matters
+  |votes       = 10,313
+  |votes %     = 0.29
+  |votes chg   = +0.29
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Derryn Hinch's Justice Party
+  |votes       = 9,277
+  |votes %     = 0.26
+  |votes chg   = +0.26
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Sustainable Australia
+  |votes       = 8,183
+  |votes %     = 0.23
+  |votes chg   = +0.23
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Australian Country
+  |votes       = 6,566
+  |votes %     = 0.19
+  |votes chg   = −1.10
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal Democrats
+  |votes       = 4,030
+  |votes %     = 0.12
+  |votes chg   = +0.12
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Aussie Battler
+  |votes       = 1,281
+  |votes %     = 0.04
+  |votes chg   = +0.04
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberty Alliance
+  |votes       = 1,232
+  |votes %     = 0.04
+  |votes chg   = +0.04
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 213,289
+  |votes %     = 6.07
+  |votes chg   = +3.47
+  |seats       = 3
+  |seats chg   = +2**
+}}
+{{Australian elections/Total row |
+  |total_votes = 3,514,474
+  |total_seats = 88
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor VIC
+  |2pp votes 1 = 1,988,534
+  |2pp % 1     = 57.30
+  |2pp chg 1   = +5.31
+  |party id 2  = Liberal VIC
+  |party 2     = [[Liberal Party of Australia (Victorian Division)|Liberal]]/[[National Party of Australia – Victoria|National]]
+  |2pp votes 2 = 1,481,975
+  |2pp % 2     = 42.70
+  |2pp chg 2   = −5.31
+}}
+|}
+This is a list of [[Electoral districts of Victoria|electoral district]] results for the [[2018 Victorian state election]] for the [[Victorian Legislative Assembly|Legislative Assembly]].
+
+==Results by electoral district==
+===Albert Park===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Albert Park|Albert Park]]<ref>[https://www.vec.vic.gov.au/Results/State2018/AlbertParkDistrict.html State Election 2018: Albert Park District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Martin Foley (politician)|Martin Foley]]
+|party = Labor VIC
+|votes = 17,287
+|percentage = 43.37
+|change = +11.04
+}}
+{{Election box candidate AU party
+|candidate = Andrew Bond
+|party = Liberal VIC
+|votes = 12,457
+|percentage = 31.25
+|change = −10.24
+}}
+{{Election box candidate AU party
+|candidate = Ogy Simic
+|party = Greens VIC
+|votes = 6,601
+|percentage = 16.56
+|change = −0.21
+}}
+{{Election box candidate AU party
+|candidate = Tamasin Ramsay
+|party = Animal Justice
+|votes = 1,555
+|percentage = 3.90
+|change = +3.90
+}}
+{{Election box candidate AU party
+|candidate = Jarryd Bartle
+|party = Reason
+|votes = 1,079
+|percentage = 2.71
+|change = −0.75
+}}
+{{Election box candidate AU party
+|candidate = Steven Armstrong
+|party = Sustainable Australia
+|votes = 597
+|percentage = 1.50
+|change = +1.50
+}}
+{{Election box candidate AU party
+|candidate = [[Joseph Toscano]]
+|party = Independent
+|votes = 282
+|percentage = 0.71
+|change = +0.71
+}}
+{{Election box formal
+|votes = 39,858
+|percentage = 95.23
+|change = −0.64
+}}
+{{Election box informal
+|votes = 1,997
+|percentage = 4.77
+|change = +0.64
+}}
+{{Election box turnout
+|votes = 41,855
+|percentage = 85.51
+|change = −2.94
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Martin Foley (politician)|Martin Foley]]
+|party = Labor VIC
+|votes = 25,161
+|percentage = 63.13
+|change = +10.17
+}}
+{{Election box candidate AU party
+|candidate = Andrew Bond
+|party = Liberal VIC
+|votes = 14,697
+|percentage = 36.87
+|change = −10.17
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +10.17
+}}
+{{Election box end}}
+
+===Altona===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Altona|Altona]]<ref>[https://www.vec.vic.gov.au/Results/State2018/AltonaDistrict.html State Election 2018: Altona District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jill Hennessy (politician)|Jill Hennessy]]
+|party = Labor VIC
+|votes = 24,112
+|percentage = 51.40
+|change = −0.54
+}}
+{{Election box candidate AU party
+|candidate = Christian Martinu
+|party = Liberal VIC
+|votes = 11,194
+|percentage = 23.86
+|change = −7.58
+}}
+{{Election box candidate AU party
+|candidate = Tony Hooper
+|party = Independent
+|votes = 5,861
+|percentage = 12.50
+|change = +12.50
+}}
+{{Election box candidate AU party
+|candidate = Emma-Jane Byrne
+|party = Greens VIC
+|votes = 4,217
+|percentage = 8.99
+|change = −1.04
+}}
+{{Election box candidate AU party
+|candidate = Maria Aylward
+|party = Independent
+|votes = 1,522
+|percentage = 3.24
+|change = +3.24
+}}
+{{Election box formal
+|votes = 46,906
+|percentage = 94.56
+|change = +0.01
+}}
+{{Election box informal
+|votes = 2,699
+|percentage = 5.44
+|change = −0.01
+}}
+{{Election box turnout
+|votes = 49,605
+|percentage = 89.51
+|change = −3.13
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jill Hennessy (politician)|Jill Hennessy]]
+|party = Labor VIC
+|votes = 30,264
+|percentage = 64.57
+|change = +2.01
+}}
+{{Election box candidate AU party
+|candidate = Christian Martinu
+|party = Liberal VIC
+|votes = 16,607
+|percentage = 35.43
+|change = −2.01
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +2.01
+}}
+{{Election box end}}
+
+===Bass===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bass|Bass]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BassDistrict.html State Election 2018: Bass District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Brian Paynter]]
+|party = Liberal VIC
+|votes = 20,315
+|percentage = 40.97
+|change = −4.38
+}}
+{{Election box candidate AU party
+|candidate = [[Jordan Crugnale]]
+|party = Labor VIC
+|votes = 19,954
+|percentage = 40.24
+|change = +10.88
+}}
+{{Election box candidate AU party
+|candidate = David Arnault
+|party = Greens VIC
+|votes = 2,821
+|percentage = 5.69
+|change = −3.41
+}}
+{{Election box candidate AU party
+|candidate = Clare Le Serve
+|party = Independent
+|votes = 2,212
+|percentage = 4.46
+|change = −6.34
+}}
+{{Election box candidate AU party
+|candidate = Frank Ripa
+|party = Shooters, Fishers and Farmers
+|votes = 2,011
+|percentage = 4.06
+|change = +4.06
+}}
+{{Election box candidate AU party
+|candidate = Ross McPhee
+|party = Democratic Labour
+|votes = 1,288
+|percentage = 2.60
+|change = +2.60
+}}
+{{Election box candidate AU party
+|candidate = Ron Bauer
+|party = Independent
+|votes = 603
+|percentage = 1.22
+|change = +1.22
+}}
+{{Election box candidate AU party
+|candidate = Kate Lempriere
+|party = Independent
+|votes = 385
+|percentage = 0.78
+|change = +0.78
+}}
+{{Election box formal
+|votes = 49,589
+|percentage = 93.37
+|change = −1.22
+}}
+{{Election box informal
+|votes = 3,522
+|percentage = 6.63
+|change = +1.22
+}}
+{{Election box turnout
+|votes = 53,111
+|percentage = 91.06
+|change = −3.30
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jordan Crugnale]]
+|party = Labor VIC
+|votes = 25,982
+|percentage = 52.39
+|change = +6.94
+}}
+{{Election box candidate AU party
+|candidate = [[Brian Paynter]]
+|party = Liberal VIC
+|votes = 23,607
+|percentage = 47.61
+|change = −6.94
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +6.94
+}}
+{{Election box end}}
+
+===Bayswater===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bayswater|Bayswater]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BayswaterDistrict.html State Election 2018: Bayswater District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Heidi Victoria]]
+|party = Liberal VIC
+|votes = 17,650
+|percentage = 46.29
+|change = −3.00
+}}
+{{Election box candidate AU party
+|candidate = [[Jackson Taylor]]
+|party = Labor VIC
+|votes = 15,548
+|percentage = 40.78
+|change = +6.90
+}}
+{{Election box candidate AU party
+|candidate = Asher Cookson
+|party = Greens VIC
+|votes = 3,228
+|percentage = 8.47
+|change = −0.33
+}}
+{{Election box candidate AU party
+|candidate = Nathan Schram
+|party = Animal Justice
+|votes = 1,700
+|percentage = 4.46
+|change = +1.02
+}}
+{{Election box formal
+|votes = 38,126
+|percentage = 94.70
+|change = −0.23
+}}
+{{Election box informal
+|votes = 2,135
+|percentage = 5.30
+|change = +0.23
+}}
+{{Election box turnout
+|votes = 40,261
+|percentage = 91.40
+|change = −2.70
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jackson Taylor]]
+|party = Labor VIC
+|votes = 19,211
+|percentage = 50.39
+|change = +5.01
+}}
+{{Election box candidate AU party
+|candidate = [[Heidi Victoria]]
+|party = Liberal VIC
+|votes = 18,915
+|percentage = 49.61
+|change = −5.01
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +5.01
+}}
+{{Election box end}}
+
+===Bellarine===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bellarine|Bellarine]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BellarineDistrict.html State Election 2018: Bellarine District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lisa Neville]]
+|party = Labor VIC
+|votes = 21,948
+|percentage = 49.87
+|change = +6.31
+}}
+{{Election box candidate AU party
+|candidate = Brian McKiterick
+|party = Liberal VIC
+|votes = 15,619
+|percentage = 35.49
+|change = −5.12
+}}
+{{Election box candidate AU party
+|candidate = Rachel Semmens
+|party = Greens VIC
+|votes = 3,957
+|percentage = 8.99
+|change = −0.43
+}}
+{{Election box candidate AU party
+|candidate = Naomi Adams
+|party = Animal Justice
+|votes = 1,968
+|percentage = 4.47
+|change = +4.47
+}}
+{{Election box candidate AU party
+|candidate = Jackie Kriz
+|party = Victorian Socialists
+|votes = 521
+|percentage = 1.18
+|change = +1.18
+}}
+{{Election box formal
+|votes = 44,013
+|percentage = 96.06
+|change = +0.90
+}}
+{{Election box informal
+|votes = 1,804
+|percentage = 3.94
+|change = −0.90
+}}
+{{Election box turnout
+|votes = 45,817
+|percentage = 92.72
+|change = −2.66
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lisa Neville]]
+|party = Labor VIC
+|votes = 27,049
+|percentage = 61.45
+|change = +6.61
+}}
+{{Election box candidate AU party
+|candidate = Brian McKiterick
+|party = Liberal VIC
+|votes = 16,966
+|percentage = 38.55
+|change = −6.61
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +6.61
+}}
+{{Election box end}}
+
+===Benambra===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Benambra|Benambra]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BenambraDistrict.html State Election 2018: Benambra District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bill Tilley]]
+|party = Liberal VIC
+|votes = 16,515
+|percentage = 39.86
+|change = −14.75
+}}
+{{Election box candidate AU party
+|candidate = Mark Tait
+|party = Labor VIC
+|votes = 7,467
+|percentage = 18.02
+|change = −13.25
+}}
+{{Election box candidate AU party
+|candidate = Jacqui Hawkins
+|party = Independent
+|votes = 6,687
+|percentage = 16.14
+|change = +16.14
+}}
+{{Election box candidate AU party
+|candidate = Jenny O'Connor
+|party = Independent
+|votes = 5,427
+|percentage = 13.10
+|change = +13.10
+}}
+{{Election box candidate AU party
+|candidate = Josh Knight
+|party = Shooters, Fishers and Farmers
+|votes = 3,774
+|percentage = 9.11
+|change = +9.11
+}}
+{{Election box candidate AU party
+|candidate = John Bardsley
+|party = Greens VIC
+|votes = 1,565
+|percentage = 3.78
+|change = −5.31
+}}
+{{Election box formal
+|votes = 41,435
+|percentage = 94.66
+|change = −0.80
+}}
+{{Election box informal
+|votes = 2,336
+|percentage = 5.34
+|change = +0.80
+}}
+{{Election box turnout
+|votes = 43,771
+|percentage = 89.70
+|change = −3.17
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bill Tilley]]
+|party = Liberal VIC
+|votes = 24,393
+|percentage = 58.91
+|change = −0.76
+}}
+{{Election box candidate AU party
+|candidate = Mark Tait
+|party = Labor VIC
+|votes = 17,013
+|percentage = 41.09
+|change = +0.76
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Bill Tilley]]
+|party = Liberal VIC
+|votes = 21,732
+|percentage = 52.45
+|change = −7.23
+}}
+{{Election box candidate AU party
+|candidate = Jacqui Hawkins
+|party = Independent
+|votes = 19,703
+|percentage = 47.55
+|change = +47.55
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = N/A
+}}
+{{Election box end}}
+
+===Bendigo East===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bendigo East|Bendigo East]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BendigoEastDistrict.html State Election 2018: Bendigo East District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jacinta Allan]]
+|party = Labor VIC
+|votes = 21,693
+|percentage = 50.35
+|change = +4.07
+}}
+{{Election box candidate AU party
+|candidate = Ian Ellis
+|party = Liberal VIC
+|votes = 8,987
+|percentage = 20.86
+|change = −20.06
+}}
+{{Election box candidate AU party
+|candidate = [[Gaelle Broad]]
+|party = Nationals VIC
+|votes = 6,864
+|percentage = 15.93
+|change = +15.93
+}}
+{{Election box candidate AU party
+|candidate = Nakita Thomson
+|party = Greens VIC
+|votes = 3,465
+|percentage = 8.04
+|change = +0.76
+}}
+{{Election box candidate AU party
+|candidate = Helen Leach
+|party = Democratic Labour
+|votes = 1,080
+|percentage = 2.51
+|change = +2.51
+}}
+{{Election box candidate AU party
+|candidate = Michael Belardinelli
+|party = Independent
+|votes = 999
+|percentage = 2.32
+|change = +2.32
+}}
+{{Election box formal
+|votes = 43,088
+|percentage = 95.62
+|change = −0.90
+}}
+{{Election box informal
+|votes = 1,976
+|percentage = 4.38
+|change = +0.90
+}}
+{{Election box turnout
+|votes = 45,064
+|percentage = 92.16
+|change = −2.79
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jacinta Allan]]
+|party = Labor VIC
+|votes = 26,776
+|percentage = 62.11
+|change = +7.12
+}}
+{{Election box candidate AU party
+|candidate = Ian Ellis
+|party = Liberal VIC
+|votes = 16,332
+|percentage = 37.89
+|change = −7.12
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +7.12
+}}
+{{Election box end}}
+
+===Bendigo West===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bendigo West|Bendigo West]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BendigoWestDistrict.html State Election 2018: Bendigo West District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Maree Edwards]]
+|party = Labor VIC
+|votes = 21,004
+|percentage = 53.48
+|change = +5.62
+}}
+{{Election box candidate AU party
+|candidate = Kevin Finn
+|party = Liberal VIC
+|votes = 10,641
+|percentage = 27.09
+|change = −5.24
+}}
+{{Election box candidate AU party
+|candidate = Laurie Whelan
+|party = Greens VIC
+|votes = 5,127
+|percentage = 13.05
+|change = +1.30
+}}
+{{Election box candidate AU party
+|candidate = Marilyn Nuske
+|party = Animal Justice
+|votes = 2,504
+|percentage = 6.38
+|change = +6.38
+}}
+{{Election box formal
+|votes = 39,276
+|percentage = 95.06
+|change = −0.55
+}}
+{{Election box informal
+|votes = 2,042
+|percentage = 4.94
+|change = +0.55
+}}
+{{Election box turnout
+|votes = 41,318
+|percentage = 91.16
+|change = −2.67
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Maree Edwards]]
+|party = Labor VIC
+|votes = 26,917
+|percentage = 68.55
+|change = +6.37
+}}
+{{Election box candidate AU party
+|candidate = Kevin Finn
+|party = Liberal VIC
+|votes = 12,349
+|percentage = 31.45
+|change = −6.37
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +6.37
+}}
+{{Election box end}}
+
+===Bentleigh===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bentleigh|Bentleigh]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BentleighDistrict.html State Election 2018: Bentleigh District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nick Staikos]]
+|party = Labor VIC
+|votes = 18,443
+|percentage = 50.20
+|change = +11.60
+}}
+{{Election box candidate AU party
+|candidate = Asher Judah
+|party = Liberal VIC
+|votes = 12,232
+|percentage = 33.29
+|change = −12.59
+}}
+{{Election box candidate AU party
+|candidate = Sarah Dekiere
+|party = Greens VIC
+|votes = 2,763
+|percentage = 7.52
+|change = −3.05
+}}
+{{Election box candidate AU party
+|candidate = Oscar Lobo
+|party = Independent
+|votes = 752
+|percentage = 2.05
+|change = +2.05
+}}
+{{Election box candidate AU party
+|candidate = Naren Chellappah
+|party = Animal Justice
+|votes = 709
+|percentage = 1.93
+|change = +1.93
+}}
+{{Election box candidate AU party
+|candidate = Ellie Jean Sullivan
+|party = Derryn Hinch's Justice Party
+|votes = 572
+|percentage = 1.56
+|change = +1.56
+}}
+{{Election box candidate AU party
+|candidate = Dave Stott
+|party = Reason
+|votes = 452
+|percentage = 1.23
+|change = −0.66
+}}
+{{Election box candidate AU party
+|candidate = Fi Fraser
+|party = Democratic Labour
+|votes = 412
+|percentage = 1.12
+|change = +1.12
+}}
+{{Election box candidate AU party
+|candidate = Hans Verzijl
+|party = Sustainable Australia
+|votes = 312
+|percentage = 0.85
+|change = +0.85
+}}
+{{Election box candidate AU party
+|candidate = George Mavroyeni
+|party = Independent
+|votes = 92
+|percentage = 0.25
+|change = +0.25
+}}
+{{Election box formal
+|votes = 36,739
+|percentage = 93.85
+|change = −0.91
+}}
+{{Election box informal
+|votes = 2,408
+|percentage = 6.15
+|change = +0.91
+}}
+{{Election box turnout
+|votes = 39,147
+|percentage = 91.52
+|change = −2.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nick Staikos]]
+|party = Labor VIC
+|votes = 22,811
+|percentage = 61.92
+|change = +11.27
+}}
+{{Election box candidate AU party
+|candidate = Asher Judah
+|party = Liberal VIC
+|votes = 14,031
+|percentage = 38.08
+|change = −11.27
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +11.27
+}}
+{{Election box end}}
+
+===Box Hill===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Box Hill|Box Hill]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BoxHillDistrict.html State Election 2018: Box Hill District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|party = Liberal VIC
+|votes = 17,352
+|percentage = 45.25
+|change = −5.89
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Hamer]]
+|party = Labor VIC
+|votes = 15,360
+|percentage = 40.05
+|change = +9.38
+}}
+{{Election box candidate AU party
+|candidate = Sophia Sun
+|party = Greens VIC
+|votes = 5,639
+|percentage = 14.70
+|change = +0.22
+}}
+{{Election box formal
+|votes = 38,351
+|percentage = 95.40
+|change = −0.85
+}}
+{{Election box informal
+|votes = 1,850
+|percentage = 4.60
+|change = +0.85
+}}
+{{Election box turnout
+|votes = 40,201
+|percentage = 91.40
+|change = −2.00
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Paul Hamer]]
+|party = Labor VIC
+|votes = 19,982
+|percentage = 52.10
+|change = +7.80
+}}
+{{Election box candidate AU party
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|party = Liberal VIC
+|votes = 18,369
+|percentage = 47.90
+|change = −7.80
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +7.80
+}}
+{{Election box end}}
+
+===Brighton===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Brighton|Brighton]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BrightonDistrict.html State Election 2018: Brighton District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[James Newbury]]
+|party = Liberal VIC
+|votes = 17,597
+|percentage = 45.40
+|change = −10.12
+}}
+{{Election box candidate AU party
+|candidate = Declan Martin
+|party = Labor VIC
+|votes = 12,193
+|percentage = 31.46
+|change = +7.90
+}}
+{{Election box candidate AU party
+|candidate = Katherine Copsey
+|party = Greens VIC
+|votes = 5,854
+|percentage = 15.10
+|change = −2.28
+}}
+{{Election box candidate AU party
+|candidate = Cathy Taylor
+|party = Animal Justice
+|votes = 1,961
+|percentage = 5.06
+|change = +5.06
+}}
+{{Election box candidate AU party
+|candidate = Alison Pridham
+|party = Sustainable Australia
+|votes = 881
+|percentage = 2.27
+|change = +2.27
+}}
+{{Election box candidate AU party
+|candidate = John Tiger Casley
+|party = Independent
+|votes = 273
+|percentage = 0.70
+|change = +0.70
+}}
+{{Election box formal
+|votes = 38,759
+|percentage = 95.81
+|change = −0.59
+}}
+{{Election box informal
+|votes = 1,697
+|percentage = 4.19
+|change = +0.59
+}}
+{{Election box turnout
+|votes = 40,456
+|percentage = 89.46
+|change = −2.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[James Newbury]]
+|party = Liberal VIC
+|votes = 19,812
+|percentage = 51.12
+|change = −8.66
+}}
+{{Election box candidate AU party
+|candidate = Declan Martin
+|party = Labor VIC
+|votes = 18,947
+|percentage = 48.88
+|change = +8.66
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −8.66
+}}
+{{Election box end}}
+
+===Broadmeadows===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Broadmeadows|Broadmeadows]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BroadmeadowsDistrict.html State Election 2018: Broadmeadows District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Frank McGuire (politician)|Frank McGuire]]
+|party = Labor VIC
+|votes = 22,047
+|percentage = 68.28
+|change = +4.12
+}}
+{{Election box candidate AU party
+|candidate = Jenny Dow
+|party = Liberal VIC
+|votes = 5,321
+|percentage = 16.48
+|change = −0.75
+}}
+{{Election box candidate AU party
+|candidate = Sheriden Tate
+|party = Greens VIC
+|votes = 2,612
+|percentage = 8.09
+|change = +2.49
+}}
+{{Election box candidate AU party
+|candidate = Jerome Small
+|party = Victorian Socialists
+|votes = 2,307
+|percentage = 7.15
+|change = +7.15
+}}
+{{Election box formal
+|votes = 32,287
+|percentage = 89.90
+|change = −1.58
+}}
+{{Election box informal
+|votes = 3,629
+|percentage = 10.10
+|change = +1.58
+}}
+{{Election box turnout
+|votes = 35,916
+|percentage = 82.27
+|change = −5.87
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Frank McGuire (politician)|Frank McGuire]]
+|party = Labor VIC
+|votes = 25,957
+|percentage = 80.28
+|change = +2.45
+}}
+{{Election box candidate AU party
+|candidate = Jenny Dow
+|party = Liberal VIC
+|votes = 6,375
+|percentage = 19.72
+|change = −2.45
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +2.45
+}}
+{{Election box end}}
+
+===Brunswick===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Brunswick|Brunswick]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BrunswickDistrict.html State Election 2018: Brunswick District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Read]]
+|party = Greens VIC
+|votes = 17,599
+|percentage = 40.06
+|change = +0.42
+}}
+{{Election box candidate AU party
+|candidate = Cindy O'Connor
+|party = Labor VIC
+|votes = 16,701
+|percentage = 38.02
+|change = +0.06
+}}
+{{Election box candidate AU party
+|candidate = Adam Wojtonis
+|party = Liberal VIC
+|votes = 4,450
+|percentage = 10.13
+|change = −6.11
+}}
+{{Election box candidate AU party
+|candidate = [[Catherine Deveny]]
+|party = Reason
+|votes = 1,969
+|percentage = 4.48
+|change = +4.48
+}}
+{{Election box candidate AU party
+|candidate = George Georgiou
+|party = Independent
+|votes = 1,240
+|percentage = 2.82
+|change = +2.82
+}}
+{{Election box candidate AU party
+|candidate = Christopher Miles
+|party = Animal Justice
+|votes = 829
+|percentage = 1.89
+|change = +0.12
+}}
+{{Election box candidate AU party
+|candidate = Noel Collins
+|party = Liberal Democrats
+|votes = 613
+|percentage = 1.40
+|change = +1.40
+}}
+{{Election box candidate AU party
+|candidate = Kerry Sourasis
+|party = Independent
+|votes = 276
+|percentage = 0.63
+|change = +0.63
+}}
+{{Election box candidate AU party
+|candidate = Christopher Anderson
+|party = Independent
+|votes = 250
+|percentage = 0.57
+|change = +0.57
+}}
+{{Election box formal
+|votes = 43,927
+|percentage = 93.75
+|change = −1.33
+}}
+{{Election box informal
+|votes = 2,927
+|percentage = 6.25
+|change = +1.33
+}}
+{{Election box turnout
+|votes = 46,854
+|percentage = 87.84
+|change = −2.56
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Cindy O'Connor
+|party = Labor VIC
+|votes = 37,066
+|percentage = 84.38
+|change = +4.98
+}}
+{{Election box candidate AU party
+|candidate = Adam Wojtonis
+|party = Liberal VIC
+|votes = 6,861
+|percentage = 15.62
+|change = −4.98
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Tim Read]]
+|party = Greens VIC
+|votes = 22,215
+|percentage = 50.57
+|change = +2.53
+}}
+{{Election box candidate AU party
+|candidate = Cindy O'Connor
+|party = Labor VIC
+|votes = 21,712
+|percentage = 49.43
+|change = −2.53
+}}
+{{Election box gain AU party
+|winner = Greens VIC
+|loser = Labor VIC
+|swing = +2.53
+}}
+{{Election box end}}
+
+===Bulleen===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bulleen|Bulleen]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BulleenDistrict.html State Election 2018: Bulleen District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Matthew Guy]]
+|party = Liberal VIC
+|votes = 19,441
+|percentage = 52.18
+|change = −4.02
+}}
+{{Election box candidate AU party
+|candidate = Fiona Mackenzie
+|party = Labor VIC
+|votes = 13,597
+|percentage = 36.50
+|change = +6.18
+}}
+{{Election box candidate AU party
+|candidate = Chris Kearney
+|party = Greens VIC
+|votes = 4,219
+|percentage = 11.32
+|change = +1.55
+}}
+{{Election box formal
+|votes = 37,257
+|percentage = 93.37
+|change = −1.73
+}}
+{{Election box informal
+|votes = 2,646
+|percentage = 6.63
+|change = +1.73
+}}
+{{Election box turnout
+|votes = 39,903
+|percentage = 90.46
+|change = −2.88
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Matthew Guy]]
+|party = Liberal VIC
+|votes = 20,826
+|percentage = 55.77
+|change = −4.79
+}}
+{{Election box candidate AU party
+|candidate = Fiona Mackenzie
+|party = Labor VIC
+|votes = 16,518
+|percentage = 44.23
+|change = +4.79
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −4.79
+}}
+{{Election box end}}
+
+===Bundoora===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Bundoora|Bundoora]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BundooraDistrict.html State Election 2018: Bundoora District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|party = Labor VIC
+|votes = 19,716
+|percentage = 56.17
+|change = +3.52
+}}
+{{Election box candidate AU party
+|candidate = Jenny Mulholland
+|party = Liberal VIC
+|votes = 9,958
+|percentage = 28.37
+|change = −5.04
+}}
+{{Election box candidate AU party
+|candidate = Clement Stanyon
+|party = Greens VIC
+|votes = 2,790
+|percentage = 7.95
+|change = −2.20
+}}
+{{Election box candidate AU party
+|candidate = Rodney Whitfield
+|party = Animal Justice
+|votes = 1,011
+|percentage = 2.88
+|change = +2.88
+}}
+{{Election box candidate AU party
+|candidate = Bryce Baker
+|party = Reason
+|votes = 818
+|percentage = 2.33
+|change = +2.33
+}}
+{{Election box candidate AU party
+|candidate = Jacob Andrewartha
+|party = Victorian Socialists
+|votes = 805
+|percentage = 2.29
+|change = +2.29
+}}
+{{Election box formal
+|votes = 35,098
+|percentage = 94.04
+|change = −1.43
+}}
+{{Election box informal
+|votes = 2,226
+|percentage = 5.96
+|change = +1.43
+}}
+{{Election box turnout
+|votes = 37,324
+|percentage = 91.27
+|change = −2.71
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|party = Labor VIC
+|votes = 23,722
+|percentage = 67.42
+|change = +5.20
+}}
+{{Election box candidate AU party
+|candidate = Jenny Mulholland
+|party = Liberal VIC
+|votes = 11,462
+|percentage = 32.58
+|change = −5.20
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +5.20
+}}
+{{Election box end}}
+
+===Buninyong===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Buninyong|Buninyong]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BuninyongDistrict.html State Election 2018: Buninyong District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michaela Settle]]
+|party = Labor VIC
+|votes = 18,965
+|percentage = 49.14
+|change = +5.59
+}}
+{{Election box candidate AU party
+|candidate = Andrew Kilmartin
+|party = Liberal VIC
+|votes = 11,921
+|percentage = 30.89
+|change = −4.07
+}}
+{{Election box candidate AU party
+|candidate = Linda Zibell
+|party = Greens VIC
+|votes = 3,542
+|percentage = 9.18
+|change = −1.77
+}}
+{{Election box candidate AU party
+|candidate = Wendy Morrison
+|party = Animal Justice
+|votes = 1,581
+|percentage = 4.10
+|change = +4.10
+}}
+{{Election box candidate AU party
+|candidate = Dianne Colbert
+|party = Independent
+|votes = 1,285
+|percentage = 3.33
+|change = +3.33
+}}
+{{Election box candidate AU party
+|candidate = Brendan Eckel
+|party = Independent
+|votes = 467
+|percentage = 1.21
+|change = +1.21
+}}
+{{Election box candidate AU party
+|candidate = Lindsay Watters
+|party = Independent
+|votes = 436
+|percentage = 1.13
+|change = +1.13
+}}
+{{Election box candidate AU party
+|candidate = Jane McKendrick
+|party = Victorian Socialists
+|votes = 397
+|percentage = 1.03
+|change = +1.03
+}}
+{{Election box formal
+|votes = 38,594
+|percentage = 92.43
+|change = −2.76
+}}
+{{Election box informal
+|votes = 3,160
+|percentage = 7.57
+|change = +2.76
+}}
+{{Election box turnout
+|votes = 41,754
+|percentage = 91.65
+|change = −2.64
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Michaela Settle]]
+|party = Labor VIC
+|votes = 24,108
+|percentage = 62.24
+|change = +5.88
+}}
+{{Election box candidate AU party
+|candidate = Andrew Kilmartin
+|party = Liberal VIC
+|votes = 14,627
+|percentage = 37.76
+|change = −5.88
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +5.88
+}}
+{{Election box end}}
+
+===Burwood===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Burwood|Burwood]]<ref>[https://www.vec.vic.gov.au/Results/State2018/BurwoodDistrict.html State Election 2018: Burwood District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Graham Watt]]
+|party = Liberal VIC
+|votes = 16,138
+|percentage = 42.73
+|change = −7.33
+}}
+{{Election box candidate AU party
+|candidate = [[Will Fowles]]
+|party = Labor VIC
+|votes = 14,924
+|percentage = 39.52
+|change = +5.10
+}}
+{{Election box candidate AU party
+|candidate = Graham Ross
+|party = Greens VIC
+|votes = 4,604
+|percentage = 12.19
+|change = −0.80
+}}
+{{Election box candidate AU party
+|candidate = Andrew Williams
+|party = Sustainable Australia
+|votes = 1,101
+|percentage = 2.92
+|change = +2.92
+}}
+{{Election box candidate AU party
+|candidate = Amanda Beattie
+|party = Animal Justice
+|votes = 1,000
+|percentage = 2.65
+|change = +2.65
+}}
+{{Election box formal
+|votes = 37,767
+|percentage = 96.55
+|change = +0.02
+}}
+{{Election box informal
+|votes = 1,348
+|percentage = 3.45
+|change = −0.02
+}}
+{{Election box turnout
+|votes = 39,115
+|percentage = 90.61
+|change = −2.80
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Will Fowles]]
+|party = Labor VIC
+|votes = 20,132
+|percentage = 53.31
+|change = +6.47
+}}
+{{Election box candidate AU party
+|candidate = [[Graham Watt]]
+|party = Liberal VIC
+|votes = 17,635
+|percentage = 46.69
+|change = −6.47
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +6.47
+}}
+{{Election box end}}
+
+===Carrum===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Carrum|Carrum]]<ref>[https://www.vec.vic.gov.au/Results/State2018/CarrumDistrict.html State Election 2018: Carrum District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sonya Kilkenny]]
+|party = Labor VIC
+|votes = 21,844
+|percentage = 52.74
+|change = +10.52
+}}
+{{Election box candidate AU party
+|candidate = [[Donna Bauer]]
+|party = Liberal VIC
+|votes = 13,608
+|percentage = 32.85
+|change = −12.30
+}}
+{{Election box candidate AU party
+|candidate = Braeden Thompson
+|party = Greens VIC
+|votes = 2,432
+|percentage = 5.87
+|change = −1.71
+}}
+{{Election box candidate AU party
+|candidate = Simone Philpott-Smart
+|party = Derryn Hinch's Justice Party
+|votes = 1,822
+|percentage = 4.40
+|change = +4.40
+}}
+{{Election box candidate AU party
+|candidate = Jennifer Bowden
+|party = Democratic Labour
+|votes = 696
+|percentage = 1.68
+|change = +1.68
+}}
+{{Election box candidate AU party
+|candidate = Santosh Kumar Yadav
+|party = Transport Matters
+|votes = 585
+|percentage = 1.41
+|change = +1.41
+}}
+{{Election box candidate AU party
+|candidate = Michael Tellesson
+|party = Independent
+|votes = 433
+|percentage = 1.05
+|change = +1.05
+}}
+{{Election box formal
+|votes = 41,420
+|percentage = 94.06
+|change = −0.83
+}}
+{{Election box informal
+|votes = 2,618
+|percentage = 5.94
+|change = +0.83
+}}
+{{Election box turnout
+|votes = 44,038
+|percentage = 90.38
+|change = −2.83
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Sonya Kilkenny]]
+|party = Labor VIC
+|votes = 25,660
+|percentage = 61.95
+|change = +11.23
+}}
+{{Election box candidate AU party
+|candidate = [[Donna Bauer]]
+|party = Liberal VIC
+|votes = 15,761
+|percentage = 38.05
+|change = −11.23
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +11.23
+}}
+{{Election box end}}
+
+===Caulfield===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Caulfield|Caulfield]]<ref>[https://www.vec.vic.gov.au/Results/State2018/CaulfieldDistrict.html State Election 2018: Caulfield District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Southwick]]
+|party = Liberal VIC
+|votes = 17,861
+|percentage = 46.85
+|change = −4.84
+}}
+{{Election box candidate AU party
+|candidate = Sorina Grasso
+|party = Labor VIC
+|votes = 13,054
+|percentage = 34.24
+|change = +4.51
+}}
+{{Election box candidate AU party
+|candidate = Dinesh Mathew
+|party = Greens VIC
+|votes = 5,387
+|percentage = 14.13
+|change = −2.15
+}}
+{{Election box candidate AU party
+|candidate = Troy Evans
+|party = Animal Justice
+|votes = 1,153
+|percentage = 3.02
+|change = +3.02
+}}
+{{Election box candidate AU party
+|candidate = Aviya Bavati
+|party = Sustainable Australia
+|votes = 665
+|percentage = 1.74
+|change = +1.74
+}}
+{{Election box formal
+|votes = 38,120
+|percentage = 95.65
+|change = −0.18
+}}
+{{Election box informal
+|votes = 1,735
+|percentage = 4.35
+|change = +0.18
+}}
+{{Election box turnout
+|votes = 39,855
+|percentage = 88.13
+|change = −2.53
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Southwick]]
+|party = Liberal VIC
+|votes = 19,162
+|percentage = 50.27
+|change = −4.61
+}}
+{{Election box candidate AU party
+|candidate = Sorina Grasso
+|party = Labor VIC
+|votes = 18,958
+|percentage = 49.73
+|change = +4.61
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −4.61
+}}
+{{Election box end}}
+
+===Clarinda===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Clarinda|Clarinda]]<ref>[https://www.vec.vic.gov.au/Results/State2018/ClarindaDistrict.html State Election 2018: Clarinda District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Meng Heang Tak]]
+|party = Labor VIC
+|votes = 20,421
+|percentage = 55.55
+|change = +2.28
+}}
+{{Election box candidate AU party
+|candidate = Gandhi Bevinakoppa
+|party = Liberal VIC
+|votes = 9,083
+|percentage = 24.71
+|change = −4.43
+}}
+{{Election box candidate AU party
+|candidate = Josh Fergeus
+|party = Greens VIC
+|votes = 3,870
+|percentage = 10.53
+|change = −0.76
+}}
+{{Election box candidate AU party
+|candidate = Michael Gardner
+|party = Independent
+|votes = 1,829
+|percentage = 4.98
+|change = +4.98
+}}
+{{Election box candidate AU party
+|candidate = Zhi Gang Zhuang
+|party = Transport Matters
+|votes = 1,558
+|percentage = 4.24
+|change = +4.24
+}}
+{{Election box formal
+|votes = 36,761
+|percentage = 93.29
+|change = −0.57
+}}
+{{Election box informal
+|votes = 2,644
+|percentage = 6.71
+|change = +0.57
+}}
+{{Election box turnout
+|votes = 39,405
+|percentage = 88.63
+|change = −3.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Meng Heang Tak]]
+|party = Labor VIC
+|votes = 24,788
+|percentage = 67.43
+|change = +1.58
+}}
+{{Election box candidate AU party
+|candidate = Gandhi Bevinakoppa
+|party = Liberal VIC
+|votes = 11,976
+|percentage = 32.58
+|change = −1.58
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.58
+}}
+{{Election box end}}
+
+===Cranbourne===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Cranbourne|Cranbourne]]<ref>[https://www.vec.vic.gov.au/Results/State2018/CranbourneDistrict.html State Election 2018: Cranbourne District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Pauline Richards]]
+|party = Labor VIC
+|votes = 25,725
+|percentage = 50.29
+|change = +6.91
+}}
+{{Election box candidate AU party
+|candidate = Ann-Marie Hermans
+|party = Liberal VIC
+|votes = 16,483
+|percentage = 32.22
+|change = −9.08
+}}
+{{Election box candidate AU party
+|candidate = Jason Soultanidis
+|party = Derryn Hinch's Justice Party
+|votes = 2,288
+|percentage = 4.47
+|change = +4.47
+}}
+{{Election box candidate AU party
+|candidate = Jake Tilton
+|party = Greens VIC
+|votes = 2,008
+|percentage = 3.93
+|change = −0.24
+}}
+{{Election box candidate AU party
+|candidate = Tarlochan Singh
+|party = Transport Matters
+|votes = 1,827
+|percentage = 3.57
+|change = +3.57
+}}
+{{Election box candidate AU party
+|candidate = Susan Jakobi
+|party = Australia First
+|votes = 1,265
+|percentage = 2.47
+|change = +2.47
+}}
+{{Election box candidate AU party
+|candidate = Edward Sok
+|party = Democratic Labour
+|votes = 933
+|percentage = 1.82
+|change = +1.82
+}}
+{{Election box candidate AU party
+|candidate = Norman Fosberry
+|party = Independent
+|votes = 465
+|percentage = 0.91
+|change = +0.91
+}}
+{{Election box candidate AU party
+|candidate = Ravi Ragupathy
+|party = Independent
+|votes = 164
+|percentage = 0.32
+|change = +0.32
+}}
+{{Election box formal
+|votes = 51,158
+|percentage = 92.37
+|change = −1.07
+}}
+{{Election box informal
+|votes = 4,227
+|percentage = 7.63
+|change = +1.07
+}}
+{{Election box turnout
+|votes = 55,385
+|percentage = 89.60
+|change = −3.82
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Pauline Richards]]
+|party = Labor VIC
+|votes = 31,291
+|percentage = 60.98
+|change = +8.65
+}}
+{{Election box candidate AU party
+|candidate = Ann-Marie Hermans
+|party = Liberal VIC
+|votes = 20,021
+|percentage = 39.02
+|change = −8.65
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +8.65
+}}
+{{Election box end}}
+
+===Croydon===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Croydon (Victoria)|Croydon]]<ref>[https://www.vec.vic.gov.au/Results/State2018/CroydonDistrict State Election 2018: Croydon District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Hodgett]]
+|party = Liberal VIC
+|votes = 18,108
+|percentage = 47.97
+|change = −5.73
+}}
+{{Election box candidate AU party
+|candidate = Josh Cusack
+|party = Labor VIC
+|votes = 14,307
+|percentage = 37.90
+|change = +7.11
+}}
+{{Election box candidate AU party
+|candidate = Caleb O'Flynn
+|party = Greens VIC
+|votes = 3,468
+|percentage = 9.19
+|change = +0.31
+}}
+{{Election box candidate AU party
+|candidate = Vinita Costantino
+|party = Animal Justice
+|votes = 1,863
+|percentage = 4.94
+|change = +4.94
+}}
+{{Election box formal
+|votes = 37,746
+|percentage = 95.03
+|change = −0.57
+}}
+{{Election box informal
+|votes = 1,975
+|percentage = 4.97
+|change = +0.57
+}}
+{{Election box turnout
+|votes = 39,721
+|percentage = 92.39
+|change = −2.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Hodgett]]
+|party = Liberal VIC
+|votes = 19,671
+|percentage = 52.11
+|change = −7.18
+}}
+{{Election box candidate AU party
+|candidate = Josh Cusack
+|party = Labor VIC
+|votes = 18,075
+|percentage = 47.89
+|change = +7.18
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −7.18
+}}
+{{Election box end}}
+
+===Dandenong===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Dandenong|Dandenong]]<ref>[https://www.vec.vic.gov.au/Results/State2018/DandenongDistrict.html State Election 2018: Dandenong District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Gabrielle Williams]]
+|party = Labor VIC
+|votes = 21,823
+|percentage = 66.00
+|change = +13.16
+}}
+{{Election box candidate AU party
+|candidate = Virosh Perera
+|party = Liberal VIC
+|votes = 7,608
+|percentage = 23.01
+|change = −5.96
+}}
+{{Election box candidate AU party
+|candidate = Rhonda Garad
+|party = Greens VIC
+|votes = 2,483
+|percentage = 7.51
+|change = −0.20
+}}
+{{Election box candidate AU party
+|candidate = Afroz Ahmed
+|party = Transport Matters
+|votes = 1,150
+|percentage = 3.48
+|change = +3.48
+}}
+{{Election box formal
+|votes = 33,064
+|percentage = 90.98
+|change = −0.72
+}}
+{{Election box informal
+|votes = 3,278
+|percentage = 9.02
+|change = +0.72
+}}
+{{Election box turnout
+|votes = 36,342
+|percentage = 85.79
+|change = −3.83
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Gabrielle Williams]]
+|party = Labor VIC
+|votes = 24,476
+|percentage = 73.93
+|change = +11.05
+}}
+{{Election box candidate AU party
+|candidate = Virosh Perera
+|party = Liberal VIC
+|votes = 8,632
+|percentage = 26.07
+|change = −11.05
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +11.05
+}}
+{{Election box end}}
+
+===Eildon===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Eildon|Eildon]]<ref>[https://www.vec.vic.gov.au/Results/State2018/EildonDistrict.html State Election 2018: Eildon District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Cindy McLeish]]
+|party = Liberal VIC
+|votes = 18,717
+|percentage = 48.35
+|change = +4.92
+}}
+{{Election box candidate AU party
+|candidate = Sally Brennan
+|party = Labor VIC
+|votes = 13,850
+|percentage = 35.77
+|change = +7.74
+}}
+{{Election box candidate AU party
+|candidate = Ken Deacon
+|party = Greens VIC
+|votes = 4,035
+|percentage = 10.42
+|change = −1.26
+}}
+{{Election box candidate AU party
+|candidate = Michelle Dunscombe
+|party = Independent
+|votes = 2,113
+|percentage = 5.46
+|change = +5.46
+}}
+{{Election box formal
+|votes = 38,715
+|percentage = 94.67
+|change = −0.10
+}}
+{{Election box informal
+|votes = 2,178
+|percentage = 5.33
+|change = +0.10
+}}
+{{Election box turnout
+|votes = 40,893
+|percentage = 91.11
+|change = −3.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Cindy McLeish]]
+|party = Liberal VIC
+|votes = 20,296
+|percentage = 52.44
+|change = −1.32
+}}
+{{Election box candidate AU party
+|candidate = Sally Brennan
+|party = Labor VIC
+|votes = 18,410
+|percentage = 47.56
+|change = +1.32
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −1.32
+}}
+{{Election box end}}
+
+===Eltham===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Eltham|Eltham]]<ref>[https://www.vec.vic.gov.au/Results/State2018/ElthamDistrict.html State Election 2018: Eltham District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Vicki Ward]]
+|party = Labor VIC
+|votes = 19,831
+|percentage = 49.22
+|change = +8.63
+}}
+{{Election box candidate AU party
+|candidate = [[Nick McGowan]]
+|party = Liberal VIC
+|votes = 15,639
+|percentage = 38.81
+|change = −5.13
+}}
+{{Election box candidate AU party
+|candidate = Matthew Goodman
+|party = Greens VIC
+|votes = 4,208
+|percentage = 10.44
+|change = −0.96
+}}
+{{Election box candidate AU party
+|candidate = Peter O'Brien
+|party = Democratic Labour
+|votes = 614
+|percentage = 1.52
+|change = +1.52
+}}
+{{Election box formal
+|votes = 40,292
+|percentage = 96.16
+|change = +0.45
+}}
+{{Election box informal
+|votes = 1,610
+|percentage = 3.84
+|change = −0.45
+}}
+{{Election box turnout
+|votes = 41,902
+|percentage = 93.49
+|change = −1.42
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Vicki Ward]]
+|party = Labor VIC
+|votes = 23,802
+|percentage = 59.07
+|change = +6.38
+}}
+{{Election box candidate AU party
+|candidate = [[Nick McGowan]]
+|party = Liberal VIC
+|votes = 16,490
+|percentage = 40.93
+|change = −6.38
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +6.38
+}}
+{{Election box end}}
+
+===Essendon===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Essendon|Essendon]]<ref>[https://www.vec.vic.gov.au/Results/State2018/EssendonDistrict.html State Election 2018: Essendon District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Danny Pearson (politician)|Danny Pearson]]
+|party = Labor VIC
+|votes = 19,173
+|percentage = 46.23
+|change = +5.33
+}}
+{{Election box candidate AU party
+|candidate = Gino Potenza
+|party = Liberal VIC
+|votes = 11,414
+|percentage = 27.52
+|change = −8.34
+}}
+{{Election box candidate AU party
+|candidate = James Williams
+|party = Greens VIC
+|votes = 6,971
+|percentage = 16.81
+|change = −1.22
+}}
+{{Election box candidate AU party
+|candidate = Richard Lawrence
+|party = Independent
+|votes = 1,702
+|percentage = 4.10
+|change = +0.72
+}}
+{{Election box candidate AU party
+|candidate = Kate Baker
+|party = Independent
+|votes = 1,356
+|percentage = 3.27
+|change = +3.27
+}}
+{{Election box candidate AU party
+|candidate = Dermot Connors
+|party = Democratic Labour
+|votes = 856
+|percentage = 2.06
+|change = +2.06
+}}
+{{Election box formal
+|votes = 41,472
+|percentage = 95.25
+|change = −0.81
+}}
+{{Election box informal
+|votes = 2,067
+|percentage = 4.75
+|change = +0.81
+}}
+{{Election box turnout
+|votes = 43,539
+|percentage = 89.91
+|change = −2.52
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Danny Pearson (politician)|Danny Pearson]]
+|party = Labor VIC
+|votes = 27,315
+|percentage = 65.86
+|change = +7.20
+}}
+{{Election box candidate AU party
+|candidate = Gino Potenza
+|party = Liberal VIC
+|votes = 14,157
+|percentage = 34.14
+|change = −7.20
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +7.20
+}}
+{{Election box end}}
+
+===Euroa===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Euroa|Euroa]]<ref>[https://www.vec.vic.gov.au/Results/State2018/EuroaDistrict.html State Election 2018: Euroa District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steph Ryan]]
+|party = Nationals VIC
+|votes = 24,749
+|percentage = 58.95
+|change = +23.62
+}}
+{{Election box candidate AU party
+|candidate = Fionna Deppeler-Morton
+|party = Labor VIC
+|votes = 12,003
+|percentage = 28.59
+|change = +0.74
+}}
+{{Election box candidate AU party
+|candidate = Don Firth
+|party = Independent
+|votes = 3,035
+|percentage = 7.23
+|change = +7.23
+}}
+{{Election box candidate AU party
+|candidate = Keppel Cassidy
+|party = Greens VIC
+|votes = 2,198
+|percentage = 5.24
+|change = +0.09
+}}
+{{Election box formal
+|votes = 41,985
+|percentage = 94.58
+|change = −0.73
+}}
+{{Election box informal
+|votes = 2,405
+|percentage = 5.42
+|change = +0.73
+}}
+{{Election box turnout
+|votes = 44,390
+|percentage = 90.13
+|change = −3.76
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Steph Ryan]]
+|party = Nationals VIC
+|votes = 27,544
+|percentage = 65.44
+|change = +0.97
+}}
+{{Election box candidate AU party
+|candidate = Fionna Deppeler-Morton
+|party = Labor VIC
+|votes = 14,547
+|percentage = 34.56
+|change = −0.97
+}}
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +0.97
+}}
+{{Election box end}}
+
+===Evelyn===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Evelyn|Evelyn]]<ref>[https://www.vec.vic.gov.au/Results/State2018/EvelynDistrict.html State Election 2018: Evelyn District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bridget Vallence]]
+|party = Liberal VIC
+|votes = 18,566
+|percentage = 49.49
+|change = −4.04
+}}
+{{Election box candidate AU party
+|candidate = Gail Ritchie
+|party = Labor VIC
+|votes = 15,166
+|percentage = 40.42
+|change = +8.21
+}}
+{{Election box candidate AU party
+|candidate = Brodie Everist
+|party = Greens VIC
+|votes = 3,786
+|percentage = 10.09
+|change = +3.44
+}}
+{{Election box formal
+|votes = 37,518
+|percentage = 94.20
+|change = −0.08
+}}
+{{Election box informal
+|votes = 2,311
+|percentage = 5.80
+|change = +0.08
+}}
+{{Election box turnout
+|votes = 39,829
+|percentage = 92.28
+|change = −2.70
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bridget Vallence]]
+|party = Liberal VIC
+|votes = 19,753
+|percentage = 52.65
+|change = −6.94
+}}
+{{Election box candidate AU party
+|candidate = Gail Ritchie
+|party = Labor VIC
+|votes = 17,765
+|percentage = 47.35
+|change = +6.94
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −6.94
+}}
+{{Election box end}}
+
+===Ferntree Gully===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Ferntree Gully|Ferntree Gully]]<ref>[https://www.vec.vic.gov.au/Results/State2018/FerntreeGullyDistrict.html State Election 2018: Ferntree Gully District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nick Wakeling]]
+|party = Liberal VIC
+|votes = 17,614
+|percentage = 49.41
+|change = −4.49
+}}
+{{Election box candidate AU party
+|candidate = Julie Buxton
+|party = Labor VIC
+|votes = 14,618
+|percentage = 41.01
+|change = +7.85
+}}
+{{Election box candidate AU party
+|candidate = Steve Raymond
+|party = Greens VIC
+|votes = 3,414
+|percentage = 9.58
+|change = +0.49
+}}
+{{Election box formal
+|votes = 35,646
+|percentage = 94.28
+|change = −1.02
+}}
+{{Election box informal
+|votes = 2,162
+|percentage = 5.72
+|change = +1.02
+}}
+{{Election box turnout
+|votes = 37,808
+|percentage = 91.90
+|change = −0.97
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nick Wakeling]]
+|party = Liberal VIC
+|votes = 18,407
+|percentage = 51.64
+|change = −6.10
+}}
+{{Election box candidate AU party
+|candidate = Julie Buxton
+|party = Labor VIC
+|votes = 17,239
+|percentage = 48.36
+|change = +6.10
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −6.10
+}}
+{{Election box end}}
+
+===Footscray===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Footscray|Footscray]]<ref>[https://www.vec.vic.gov.au/Results/State2018/FootscrayDistrict.html State Election 2018: Footscray District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Katie Hall (Australian politician)|Katie Hall]]
+|party = Labor VIC
+|votes = 23,877
+|percentage = 57.12
+|change = +11.98
+}}
+{{Election box candidate AU party
+|candidate = Emete Joesika
+|party = Liberal VIC
+|votes = 7,753
+|percentage = 18.55
+|change = −8.18
+}}
+{{Election box candidate AU party
+|candidate = Angus McAlpine
+|party = Greens VIC
+|votes = 6,996
+|percentage = 16.74
+|change = −0.46
+}}
+{{Election box candidate AU party
+|candidate = Shan Sun
+|party = Animal Justice
+|votes = 3,177
+|percentage = 7.60
+|change = +7.60
+}}
+{{Election box formal
+|votes = 41,803
+|percentage = 93.96
+|change = −0.17
+}}
+{{Election box informal
+|votes = 2,686
+|percentage = 6.04
+|change = +0.17
+}}
+{{Election box turnout
+|votes = 44,489
+|percentage = 86.22
+|change = −3.32
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Katie Hall (Australian politician)|Katie Hall]]
+|party = Labor VIC
+|votes = 32,642
+|percentage = 78.11
+|change = +13.62
+}}
+{{Election box candidate AU party
+|candidate = Emete Joesika
+|party = Liberal VIC
+|votes = 9,147
+|percentage = 21.89
+|change = −13.62
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +13.62
+}}
+{{Election box end}}
+
+===Forest Hill===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Forest Hill|Forest Hill]]<ref>[https://www.vec.vic.gov.au/Results/State2018/ForestHillDistrict.html State Election 2018: Forest Hill District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Neil Angus]]
+|party = Liberal VIC
+|votes = 16,970
+|percentage = 48.61
+|change = −1.11
+}}
+{{Election box candidate AU party
+|candidate = Manoj Kumar
+|party = Labor VIC
+|votes = 14,164
+|percentage = 40.57
+|change = +5.37
+}}
+{{Election box candidate AU party
+|candidate = Naresh Bhalla
+|party = Greens VIC
+|votes = 3,083
+|percentage = 8.83
+|change = −0.08
+}}
+{{Election box candidate AU party
+|candidate = Claude Bai
+|party = Independent
+|votes = 696
+|percentage = 1.99
+|change = +1.99
+}}
+{{Election box formal
+|votes = 34,913
+|percentage = 95.44
+|change = −0.29
+}}
+{{Election box informal
+|votes = 1,670
+|percentage = 4.57
+|change = +0.29
+}}
+{{Election box turnout
+|votes = 36,583
+|percentage = 91.85
+|change = −2.17
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Neil Angus]]
+|party = Liberal VIC
+|votes = 17,858
+|percentage = 51.15
+|change = −3.67
+}}
+{{Election box candidate AU party
+|candidate = Manoj Kumar
+|party = Labor VIC
+|votes = 17,055
+|percentage = 48.85
+|change = +3.67
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −3.67
+}}
+{{Election box end}}
+
+===Frankston===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Frankston|Frankston]]<ref>[https://www.vec.vic.gov.au/Results/State2018/FrankstonDistrict.html State Election 2018: Frankston District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Edbrooke]]
+|party = Labor VIC
+|votes = 16,844
+|percentage = 45.85
+|change = +10.87
+}}
+{{Election box candidate AU party
+|candidate = Michael Lamb
+|party = Liberal VIC
+|votes = 12,005
+|percentage = 32.68
+|change = −3.16
+}}
+{{Election box candidate AU party
+|candidate = Colin Lane
+|party = Greens VIC
+|votes = 2,781
+|percentage = 7.57
+|change = −0.40
+}}
+{{Election box candidate AU party
+|candidate = Lachlan O'Connell
+|party = Derryn Hinch's Justice Party
+|votes = 1,564
+|percentage = 4.26
+|change = +4.26
+}}
+{{Election box candidate AU party
+|candidate = Michael Long
+|party = Democratic Labour
+|votes = 1,366
+|percentage = 3.72
+|change = +3.72
+}}
+{{Election box candidate AU party
+|candidate = James Persson
+|party = Animal Justice
+|votes = 1,142
+|percentage = 3.11
+|change = +3.11
+}}
+{{Election box candidate AU party
+|candidate = Henry Kelsall
+|party = Independent
+|votes = 790
+|percentage = 2.15
+|change = +2.15
+}}
+{{Election box candidate AU party
+|candidate = Jyothi Rudra
+|party = Transport Matters
+|votes = 242
+|percentage = 0.66
+|change = +0.66
+}}
+{{Election box formal
+|votes = 36,734
+|percentage = 93.86
+|change = +2.74
+}}
+{{Election box informal
+|votes = 2,403
+|percentage = 6.14
+|change = −2.74
+}}
+{{Election box turnout
+|votes = 39,137
+|percentage = 88.03
+|change = −3.96
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Paul Edbrooke]]
+|party = Labor VIC
+|votes = 21,972
+|percentage = 59.74
+|change = +9.26
+}}
+{{Election box candidate AU party
+|candidate = Michael Lamb
+|party = Liberal VIC
+|votes = 14,805
+|percentage = 40.26
+|change = −9.26
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +9.26
+}}
+{{Election box end}}
+
+===Geelong===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Geelong|Geelong]]<ref>[https://www.vec.vic.gov.au/Results/State2018/GeelongDistrict.html State Election 2018: Geelong District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Christine Couzens]]
+|party = Labor VIC
+|votes = 16,680
+|percentage = 40.37
+|change = −0.66
+}}
+{{Election box candidate AU party
+|candidate = [[Darryn Lyons]]
+|party = Independent
+|votes = 10,194
+|percentage = 24.67
+|change = +24.67
+}}
+{{Election box candidate AU party
+|candidate = Freya Fidge
+|party = Liberal VIC
+|votes = 8,327
+|percentage = 20.15
+|change = −17.68
+}}
+{{Election box candidate AU party
+|candidate = Lois Newman
+|party = Greens VIC
+|votes = 3,922
+|percentage = 9.49
+|change = −2.51
+}}
+{{Election box candidate AU party
+|candidate = Jacki Jacka
+|party = Animal Justice
+|votes = 1,173
+|percentage = 2.84
+|change = +2.84
+}}
+{{Election box candidate AU party
+|candidate = Sarah Hathway
+|party = Victorian Socialists
+|votes = 464
+|percentage = 1.12
+|change = −0.04
+}}
+{{Election box candidate AU party
+|candidate = Gottfried Wolf
+|party = Independent
+|votes = 300
+|percentage = 0.73
+|change = +0.73
+}}
+{{Election box candidate AU party
+|candidate = Stephen Juhasz
+|party = Independent
+|votes = 256
+|percentage = 0.62
+|change = +0.62
+}}
+{{Election box formal
+|votes = 41,316
+|percentage = 95.49
+|change = +0.27
+}}
+{{Election box informal
+|votes = 1,950
+|percentage = 4.51
+|change = −0.27
+}}
+{{Election box turnout
+|votes = 43,266
+|percentage = 90.94
+|change = −2.95
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Christine Couzens]]
+|party = Labor VIC
+|votes = 24,847
+|percentage = 60.14
+|change = +4.11
+}}
+{{Election box candidate AU party
+|candidate = Freya Fidge
+|party = Liberal VIC
+|votes = 16,469
+|percentage = 39.86
+|change = −4.11
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Christine Couzens]]
+|party = Labor VIC
+|votes = 23,250
+|percentage = 56.23
+|change = +0.20
+}}
+{{Election box candidate AU party
+|candidate = [[Darryn Lyons]]
+|party = Independent
+|votes = 18,098
+|percentage = 43.77
+|change = +43.77
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = N/A
+}}
+{{Election box end}}
+
+===Gembrook===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Gembrook|Gembrook]]<ref>[https://www.vec.vic.gov.au/Results/State2018/GembrookDistrict.html State Election 2018: Gembrook District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Brad Battin]]
+|party = Liberal VIC
+|votes = 21,202
+|percentage = 48.26
+|change = −6.42
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Galea (politician)|Michael Galea]]
+|party = Labor VIC
+|votes = 18,065
+|percentage = 41.12
+|change = +10.48
+}}
+{{Election box candidate AU party
+|candidate = Amy Gregorovich
+|party = Greens VIC
+|votes = 4,667
+|percentage = 10.62
+|change = +2.16
+}}
+{{Election box formal
+|votes = 43,934
+|percentage = 94.46
+|change = −0.25
+}}
+{{Election box informal
+|votes = 2,575
+|percentage = 5.54
+|change = +0.25
+}}
+{{Election box turnout
+|votes = 46,509
+|percentage = 91.07
+|change = −3.31
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Brad Battin]]
+|party = Liberal VIC
+|votes = 22,313
+|percentage = 50.79
+|change = −8.16
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Galea (politician)|Michael Galea]]
+|party = Labor VIC
+|votes = 21,621
+|percentage = 49.21
+|change = +8.16
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −8.16
+}}
+{{Election box end}}
+
+===Gippsland East===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Gippsland East|Gippsland East]]<ref>[https://www.vec.vic.gov.au/Results/State2018/GippslandEastDistrict.html State Election 2018: Gippsland East District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Bull]]
+|party = Nationals VIC
+|votes = 22,438
+|percentage = 56.73
+|change = −3.63
+}}
+{{Election box candidate AU party
+|candidate = Mark Reeves
+|party = Labor VIC
+|votes = 8,589
+|percentage = 21.72
+|change = +1.35
+}}
+{{Election box candidate AU party
+|candidate = Sonia Buckley
+|party = Liberal Democrats
+|votes = 2,507
+|percentage = 6.34
+|change = +6.34
+}}
+{{Election box candidate AU party
+|candidate = [[Deb Foskey]]
+|party = Greens VIC
+|votes = 2,455
+|percentage = 6.21
+|change = −1.76
+}}
+{{Election box candidate AU party
+|candidate = Matt Stephenson
+|party = Independent
+|votes = 1,509
+|percentage = 3.82
+|change = +3.82
+}}
+{{Election box candidate AU party
+|candidate = George Neophytou
+|party = Independent
+|votes = 1,210
+|percentage = 3.06
+|change = +3.06
+}}
+{{Election box candidate AU party
+|candidate = Benjamin Garrett
+|party = Independent
+|votes = 842
+|percentage = 2.13
+|change = +2.13
+}}
+{{Election box formal
+|votes = 39,550
+|percentage = 94.25
+|change = −0.12
+}}
+{{Election box informal
+|votes = 2,411
+|percentage = 5.75
+|change = +0.12
+}}
+{{Election box turnout
+|votes = 41,961
+|percentage = 90.56
+|change = −3.02
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim Bull]]
+|party = Nationals VIC
+|votes = 26,819
+|percentage = 67.59
+|change = −0.32
+}}
+{{Election box candidate AU party
+|candidate = Mark Reeves
+|party = Labor VIC
+|votes = 12,859
+|percentage = 32.41
+|change = +0.32
+}}
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = −0.32
+}}
+{{Election box end}}
+
+===Gippsland South===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Gippsland South|Gippsland South]]<ref>[https://www.vec.vic.gov.au/Results/State2018/GippslandSouthDistrict.html State Election 2018: Gippsland South District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Danny O'Brien (politician)|Danny O'Brien]]
+|party = Nationals VIC
+|votes = 22,813
+|percentage = 61.91
+|change = +4.65
+}}
+{{Election box candidate AU party
+|candidate = Denise Ryan
+|party = Labor VIC
+|votes = 10,464
+|percentage = 28.40
+|change = +6.52
+}}
+{{Election box candidate AU party
+|candidate = Ian Onley
+|party = Greens VIC
+|votes = 3,573
+|percentage = 9.70
+|change = +0.08
+}}
+{{Election box formal
+|votes = 36,850
+|percentage = 94.53
+|change = +0.04
+}}
+{{Election box informal
+|votes = 2,131
+|percentage = 5.47
+|change = −0.04
+}}
+{{Election box turnout
+|votes = 38,981
+|percentage = 91.58
+|change = −2.42
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Danny O'Brien (politician)|Danny O'Brien]]
+|party = Nationals VIC
+|votes = 24,110
+|percentage = 65.33
+|change = −0.34
+}}
+{{Election box candidate AU party
+|candidate = Denise Ryan
+|party = Labor VIC
+|votes = 12,797
+|percentage = 34.67
+|change = +0.34
+}}
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = −0.34
+}}
+{{Election box end}}
+
+===Hastings===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Hastings|Hastings]]<ref>[https://www.vec.vic.gov.au/Results/State2018/HastingsDistrict.html State Election 2018: Hastings District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Neale Burgess]]
+|party = Liberal VIC
+|votes = 20,361
+|percentage = 46.31
+|change = −4.89
+}}
+{{Election box candidate AU party
+|candidate = Simon Meyer
+|party = Labor VIC
+|votes = 16,916
+|percentage = 38.47
+|change = +6.99
+}}
+{{Election box candidate AU party
+|candidate = Nathan Lesslie
+|party = Greens VIC
+|votes = 3,811
+|percentage = 8.67
+|change = +1.23
+}}
+{{Election box candidate AU party
+|candidate = Georgia Knight
+|party = Animal Justice
+|votes = 2,880
+|percentage = 6.55
+|change = +6.55
+}}
+{{Election box formal
+|votes = 43,968
+|percentage = 94.23
+|change = +0.13
+}}
+{{Election box informal
+|votes = 2,691
+|percentage = 5.77
+|change = −0.13
+}}
+{{Election box turnout
+|votes = 46,659
+|percentage = 90.80
+|change = −3.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Neale Burgess]]
+|party = Liberal VIC
+|votes = 22,452
+|percentage = 51.06
+|change = −6.59
+}}
+{{Election box candidate AU party
+|candidate = Simon Meyer
+|party = Labor VIC
+|votes = 21,516
+|percentage = 48.94
+|change = +6.59
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −6.59
+}}
+{{Election box end}}
+
+===Hawthorn===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Hawthorn|Hawthorn]]<ref>[https://www.vec.vic.gov.au/Results/State2018/HawthornDistrict.html State Election 2018: Hawthorn District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John Pesutto]]
+|party = Liberal VIC
+|votes = 17,231
+|percentage = 43.89
+|change = −10.60
+}}
+{{Election box candidate AU party
+|candidate = [[John Kennedy (Australian politician)|John Kennedy]]
+|party = Labor VIC
+|votes = 12,646
+|percentage = 32.21
+|change = +8.04
+}}
+{{Election box candidate AU party
+|candidate = Nicholas Bieber
+|party = Greens VIC
+|votes = 7,167
+|percentage = 18.26
+|change = −3.07
+}}
+{{Election box candidate AU party
+|candidate = Sophie Paterson
+|party = Sustainable Australia
+|votes = 960
+|percentage = 2.45
+|change = +2.45
+}}
+{{Election box candidate AU party
+|candidate = Catherine Wright
+|party = Animal Justice
+|votes = 885
+|percentage = 2.25
+|change = +2.25
+}}
+{{Election box candidate AU party
+|candidate = Richard Grummet
+|party = Independent
+|votes = 367
+|percentage = 0.93
+|change = +0.93
+}}
+{{Election box formal
+|votes = 39,256
+|percentage = 96.41
+|change = +0.16
+}}
+{{Election box informal
+|votes = 1,462
+|percentage = 3.59
+|change = −0.16
+}}
+{{Election box turnout
+|votes = 40,718
+|percentage = 90.83
+|change = −2.12
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Kennedy (Australian politician)|John Kennedy]]
+|party = Labor VIC
+|votes = 19,793
+|percentage = 50.42
+|change = +9.01
+}}
+{{Election box candidate AU party
+|candidate = [[John Pesutto]]
+|party = Liberal VIC
+|votes = 19,463
+|percentage = 49.58
+|change = −9.01
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +9.01
+}}
+{{Election box end}}
+
+===Ivanhoe===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Ivanhoe|Ivanhoe]]<ref>[https://www.vec.vic.gov.au/Results/State2018/IvanhoeDistrict.html State Election 2018: Ivanhoe District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Anthony Carbines]]
+|party = Labor VIC
+|votes = 18,800
+|percentage = 46.45
+|change = +10.49
+}}
+{{Election box candidate AU party
+|candidate = Monica Clark
+|party = Liberal VIC
+|votes = 13,084
+|percentage = 32.33
+|change = −7.70
+}}
+{{Election box candidate AU party
+|candidate = Andrew Conley
+|party = Greens VIC
+|votes = 5,962
+|percentage = 14.73
+|change = −0.91
+}}
+{{Election box candidate AU party
+|candidate = [[Craig Langdon]]
+|party = Independent
+|votes = 1,969
+|percentage = 4.86
+|change = +0.02
+}}
+{{Election box candidate AU party
+|candidate = Philip Jenkins
+|party = Democratic Labour
+|votes = 660
+|percentage = 1.63
+|change = +1.63
+}}
+{{Election box formal
+|votes = 40,475
+|percentage = 95.22
+|change = −0.19
+}}
+{{Election box informal
+|votes = 2,030
+|percentage = 4.78
+|change = +0.19
+}}
+{{Election box turnout
+|votes = 42,505
+|percentage = 90.87
+|change = −1.98
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Anthony Carbines]]
+|party = Labor VIC
+|votes = 25,244
+|percentage = 62.37
+|change = +8.96
+}}
+{{Election box candidate AU party
+|candidate = Monica Clark
+|party = Liberal VIC
+|votes = 15,231
+|percentage = 37.63
+|change = −8.96
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +8.96
+}}
+{{Election box end}}
+
+===Kew===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Kew|Kew]]<ref>[https://www.vec.vic.gov.au/Results/State2018/KewDistrict.html State Election 2018: Kew District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Smith (Australian politician)|Tim Smith]]
+|party = Liberal VIC
+|votes = 19,098
+|percentage = 49.26
+|change = −7.93
+}}
+{{Election box candidate AU party
+|candidate = Marg D'Arcy
+|party = Labor VIC
+|votes = 11,960
+|percentage = 30.85
+|change = +4.35
+}}
+{{Election box candidate AU party
+|candidate = Alex Marks
+|party = Greens VIC
+|votes = 5,961
+|percentage = 15.38
+|change = −0.94
+}}
+{{Election box candidate AU party
+|candidate = Bronwyn Gardiner
+|party = Animal Justice
+|votes = 915
+|percentage = 2.36
+|change = +2.36
+}}
+{{Election box candidate AU party
+|candidate = Paul Scaturchio
+|party = Sustainable Australia
+|votes = 835
+|percentage = 2.15
+|change = +2.15
+}}
+{{Election box formal
+|votes = 38,769
+|percentage = 95.91
+|change = +0.02
+}}
+{{Election box informal
+|votes = 1,655
+|percentage = 4.09
+|change = −0.02
+}}
+{{Election box turnout
+|votes = 40,424
+|percentage = 91.33
+|change = −2.35
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim Smith (Australian politician)|Tim Smith]]
+|party = Liberal VIC
+|votes = 21,231
+|percentage = 54.78
+|change = −5.87
+}}
+{{Election box candidate AU party
+|candidate = Marg D'Arcy
+|party = Labor VIC
+|votes = 17,528
+|percentage = 45.22
+|change = +5.87
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −5.87
+}}
+{{Election box end}}
+
+===Keysborough===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Keysborough|Keysborough]]<ref>[https://www.vec.vic.gov.au/Results/State2018/KeysboroughDistrict.html State Election 2018: Keysborough District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Martin Pakula]]
+|party = Labor VIC
+|votes = 20,800
+|percentage = 54.61
+|change = +1.56
+}}
+{{Election box candidate AU party
+|candidate = Darrel Taylor
+|party = Liberal VIC
+|votes = 10,919
+|percentage = 28.67
+|change = −3.17
+}}
+{{Election box candidate AU party
+|candidate = Hung Vo
+|party = Independent
+|votes = 2,401
+|percentage = 6.30
+|change = +0.91
+}}
+{{Election box candidate AU party
+|candidate = Ken McAlpine
+|party = Greens VIC
+|votes = 1,882
+|percentage = 4.94
+|change = −0.79
+}}
+{{Election box candidate AU party
+|candidate = Helen Jeges
+|party = Animal Justice
+|votes = 1,407
+|percentage = 3.69
+|change = +3.69
+}}
+{{Election box candidate AU party
+|candidate = Usman Mohammed Afzal
+|party = Transport Matters
+|votes = 680
+|percentage = 1.79
+|change = +1.79
+}}
+{{Election box formal
+|votes = 38,089
+|percentage = 93.26
+|change = −0.68
+}}
+{{Election box informal
+|votes = 2,752
+|percentage = 6.74
+|change = +0.68
+}}
+{{Election box turnout
+|votes = 40,841
+|percentage = 90.10
+|change = −3.07
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Martin Pakula]]
+|party = Labor VIC
+|votes = 24,725
+|percentage = 64.85
+|change = +2.95
+}}
+{{Election box candidate AU party
+|candidate = Darrel Taylor
+|party = Liberal VIC
+|votes = 13,399
+|percentage = 35.15
+|change = −2.95
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +2.95
+}}
+{{Election box end}}
+
+===Kororoit===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Kororoit|Kororoit]]<ref>[https://www.vec.vic.gov.au/Results/State2018/KororoitDistrict.html State Election 2018: Kororoit District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Marlene Kairouz]]
+|party = Labor VIC
+|votes = 26,769
+|percentage = 63.51
+|change = +3.21
+}}
+{{Election box candidate AU party
+|candidate = Golam Haque
+|party = Liberal VIC
+|votes = 8,584
+|percentage = 20.37
+|change = −1.55
+}}
+{{Election box candidate AU party
+|candidate = Rohan Waring
+|party = Greens VIC
+|votes = 3,615
+|percentage = 8.58
+|change = +1.21
+}}
+{{Election box candidate AU party
+|candidate = Katherine Divita
+|party = Animal Justice
+|votes = 3,180
+|percentage = 7.54
+|change = +7.54
+}}
+{{Election box formal
+|votes = 42,148
+|percentage = 92.82
+|change = −0.49
+}}
+{{Election box informal
+|votes = 3,262
+|percentage = 7.18
+|change = +0.49
+}}
+{{Election box turnout
+|votes = 45,410
+|percentage = 88.76
+|change = −3.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Marlene Kairouz]]
+|party = Labor VIC
+|votes = 31,719
+|percentage = 75.65
+|change = +5.67
+}}
+{{Election box candidate AU party
+|candidate = Golam Haque
+|party = Liberal VIC
+|votes = 10,212
+|percentage = 24.35
+|change = −5.67
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +5.67
+}}
+{{Election box end}}
+
+===Lara===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Lara|Lara]]<ref>[https://www.vec.vic.gov.au/Results/State2018/LaraDistrict.html State Election 2018: Lara District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John Eren]]
+|party = Labor VIC
+|votes = 22,951
+|percentage = 57.92
+|change = +1.99
+}}
+{{Election box candidate AU party
+|candidate = Melissa Di Pasquale
+|party = Liberal VIC
+|votes = 9,559
+|percentage = 24.12
+|change = −4.78
+}}
+{{Election box candidate AU party
+|candidate = Amber Forbes
+|party = Greens VIC
+|votes = 2,966
+|percentage = 7.49
+|change = −1.41
+}}
+{{Election box candidate AU party
+|candidate = Bronwen Baker
+|party = Animal Justice
+|votes = 2,740
+|percentage = 6.92
+|change = +6.92
+}}
+{{Election box candidate AU party
+|candidate = Dean Cardigan
+|party = Victorian Socialists
+|votes = 1,408
+|percentage = 3.55
+|change = +3.55
+}}
+{{Election box formal
+|votes = 39,624
+|percentage = 94.14
+|change = −1.26
+}}
+{{Election box informal
+|votes = 2,467
+|percentage = 5.86
+|change = +1.26
+}}
+{{Election box turnout
+|votes = 42,091
+|percentage = 89.51
+|change = −4.02
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Eren]]
+|party = Labor VIC
+|votes = 27,430
+|percentage = 69.14
+|change = +2.03
+}}
+{{Election box candidate AU party
+|candidate = Melissa Di Pasquale
+|party = Liberal VIC
+|votes = 12,244
+|percentage = 30.86
+|change = −2.03
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +2.03
+}}
+{{Election box end}}
+
+===Lowan===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Lowan|Lowan]]<ref>[https://www.vec.vic.gov.au/Results/State2018/LowanDistrict.html State Election 2018: Lowan District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Emma Kealy]]
+|party = Nationals VIC
+|votes = 25,562
+|percentage = 66.94
+|change = +12.84
+}}
+{{Election box candidate AU party
+|candidate = Maurice Billi
+|party = Labor VIC
+|votes = 7,681
+|percentage = 20.11
+|change = +1.53
+}}
+{{Election box candidate AU party
+|candidate = Barry Shea
+|party = Independent
+|votes = 2,470
+|percentage = 6.47
+|change = +6.47
+}}
+{{Election box candidate AU party
+|candidate = Richard Lane
+|party = Greens VIC
+|votes = 2,040
+|percentage = 5.34
+|change = −3.18
+}}
+{{Election box candidate AU party
+|candidate = Trevor Grenfell
+|party = Victorian Socialists
+|votes = 434
+|percentage = 1.14
+|change = +1.14
+}}
+{{Election box formal
+|votes = 38,187
+|percentage = 95.02
+|change = −0.45
+}}
+{{Election box informal
+|votes = 2,002
+|percentage = 4.98
+|change = +0.45
+}}
+{{Election box turnout
+|votes = 40,189
+|percentage = 92.52
+|change = −2.48
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Emma Kealy]]
+|party = Nationals VIC
+|votes = 28,067
+|percentage = 73.48
+|change = +2.22
+}}
+{{Election box candidate AU party
+|candidate = Maurice Billi
+|party = Labor VIC
+|votes = 10,129
+|percentage = 26.52
+|change = −2.22
+}}
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +2.22
+}}
+{{Election box end}}
+
+===Macedon===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Macedon|Macedon]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MacedonDistrict.html State Election 2018: Macedon District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mary-Anne Thomas]]
+|party = Labor VIC
+|votes = 19,251
+|percentage = 47.97
+|change = +9.30
+}}
+{{Election box candidate AU party
+|candidate = [[Amanda Millar]]
+|party = Liberal VIC
+|votes = 12,836
+|percentage = 31.98
+|change = −11.16
+}}
+{{Election box candidate AU party
+|candidate = Ralf Thesing
+|party = Greens VIC
+|votes = 3,936
+|percentage = 9.81
+|change = −5.58
+}}
+{{Election box candidate AU party
+|candidate = Ruth Parramore
+|party = Animal Justice
+|votes = 1,584
+|percentage = 3.95
+|change = +3.95
+}}
+{{Election box candidate AU party
+|candidate = Tony O'Brien
+|party = Democratic Labour
+|votes = 1,296
+|percentage = 3.23
+|change = +3.23
+}}
+{{Election box candidate AU party
+|candidate = Rob Bakes
+|party = Independent
+|votes = 1,230
+|percentage = 3.06
+|change = +3.06
+}}
+{{Election box formal
+|votes = 40,133
+|percentage = 95.27
+|change = −1.06
+}}
+{{Election box informal
+|votes = 1,992
+|percentage = 4.73
+|change = +1.06
+}}
+{{Election box turnout
+|votes = 42,125
+|percentage = 92.60
+|change = −2.16
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mary-Anne Thomas]]
+|party = Labor VIC
+|votes = 25,384
+|percentage = 63.18
+|change = +9.40
+}}
+{{Election box candidate AU party
+|candidate = [[Amanda Millar]]
+|party = Liberal VIC
+|votes = 14,794
+|percentage = 36.82
+|change = −9.40
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +9.40
+}}
+{{Election box end}}
+
+===Malvern===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Malvern|Malvern]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MalvernDistrict.html State Election 2018: Malvern District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|party = Liberal VIC
+|votes = 19,003
+|percentage = 51.25
+|change = −11.38
+}}
+{{Election box candidate AU party
+|candidate = Oliver Squires
+|party = Labor VIC
+|votes = 11,141
+|percentage = 30.05
+|change = +8.66
+}}
+{{Election box candidate AU party
+|candidate = Polly Morgan
+|party = Greens VIC
+|votes = 4,659
+|percentage = 12.56
+|change = −3.42
+}}
+{{Election box candidate AU party
+|candidate = Michaela Moran
+|party = Sustainable Australia
+|votes = 1,161
+|percentage = 3.13
+|change = +3.13
+}}
+{{Election box candidate AU party
+|candidate = Candace Feild
+|party = Animal Justice
+|votes = 1,116
+|percentage = 3.01
+|change = +3.01
+}}
+{{Election box formal
+|votes = 37,080
+|percentage = 96.06
+|change = +0.08
+}}
+{{Election box informal
+|votes = 1,522
+|percentage = 3.94
+|change = −0.08
+}}
+{{Election box turnout
+|votes = 38,602
+|percentage = 89.99
+|change = −2.54
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|party = Liberal VIC
+|votes = 20,814
+|percentage = 56.10
+|change = −10.15
+}}
+{{Election box candidate AU party
+|candidate = Oliver Squires
+|party = Labor VIC
+|votes = 16,285
+|percentage = 43.90
+|change = +10.15
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −10.15
+}}
+{{Election box end}}
+
+===Melbourne===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Melbourne|Melbourne]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MelbourneDistrict.html State Election 2018: Melbourne District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ellen Sandell]]
+|party = Greens VIC
+|votes = 15,755
+|percentage = 38.85
+|change = −2.59
+}}
+{{Election box candidate AU party
+|candidate = [[Jennifer Kanis]]
+|party = Labor VIC
+|votes = 14,568
+|percentage = 35.92
+|change = +6.65
+}}
+{{Election box candidate AU party
+|candidate = Darin Schade
+|party = Liberal VIC
+|votes = 6,920
+|percentage = 17.06
+|change = −7.03
+}}
+{{Election box candidate AU party
+|candidate = Leo Close
+|party = Reason
+|votes = 1,513
+|percentage = 3.73
+|change = +3.73
+}}
+{{Election box candidate AU party
+|candidate = Lawrence Pope
+|party = Animal Justice
+|votes = 830
+|percentage = 2.05
+|change = −0.12
+}}
+{{Election box candidate AU party
+|candidate = Benjamin Rookes
+|party = Liberal Democrats
+|votes = 410
+|percentage = 1.01
+|change = +1.01
+}}
+{{Election box candidate AU party
+|candidate = Peter Hanlon
+|party = Independent
+|votes = 328
+|percentage = 0.81
+|change = +0.81
+}}
+{{Election box candidate AU party
+|candidate = Kim Fuhrmann
+|party = Aussie Battler
+|votes = 233
+|percentage = 0.57
+|change = +0.57
+}}
+{{Election box formal
+|votes = 40,557
+|percentage = 95.29
+|change = −1.21
+}}
+{{Election box informal
+|votes = 2,004
+|percentage = 4.71
+|change = +1.21
+}}
+{{Election box turnout
+|votes = 42,561
+|percentage = 84.46
+|change = −3.08
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jennifer Kanis]]
+|party = Labor VIC
+|votes = 30,521
+|percentage = 75.25
+|change = +4.79
+}}
+{{Election box candidate AU party
+|candidate = Darin Schade
+|party = Liberal VIC
+|votes = 10,036
+|percentage = 24.75
+|change = −4.79
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Ellen Sandell]]
+|party = Greens VIC
+|votes = 20,816
+|percentage = 51.33
+|change = −1.04
+}}
+{{Election box candidate AU party
+|candidate = [[Jennifer Kanis]]
+|party = Labor VIC
+|votes = 19,741
+|percentage = 48.68
+|change = +1.04
+}}
+{{Election box hold AU party
+|winner = Greens VIC
+|swing = −1.04
+}}
+{{Election box end}}
+
+===Melton===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Melton|Melton]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MeltonDistrict.html State Election 2018: Melton District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steve McGhie]]
+|party = Labor VIC
+|votes = 14,691
+|percentage = 34.93
+|change = −15.52
+}}
+{{Election box candidate AU party
+|candidate = Ryan Farrow
+|party = Liberal VIC
+|votes = 7,844
+|percentage = 18.65
+|change = −12.20
+}}
+{{Election box candidate AU party
+|candidate = Ian Birchall
+|party = Independent
+|votes = 4,402
+|percentage = 10.47
+|change = +10.47
+}}
+{{Election box candidate AU party
+|candidate = Bob Turner
+|party = Independent
+|votes = 4,108
+|percentage = 9.77
+|change = +9.77
+}}
+{{Election box candidate AU party
+|candidate = Jarrod Bingham
+|party = Independent
+|votes = 2,842
+|percentage = 6.76
+|change = +6.76
+}}
+{{Election box candidate AU party
+|candidate = Sophie Ramsey
+|party = Independent
+|votes = 2,260
+|percentage = 5.37
+|change = +5.37
+}}
+{{Election box candidate AU party
+|candidate = Harkirat Singh
+|party = Greens VIC
+|votes = 1,980
+|percentage = 4.71
+|change = −2.56
+}}
+{{Election box candidate AU party
+|candidate = Tania Milton
+|party = Animal Justice
+|votes = 1,185
+|percentage = 2.82
+|change = +2.82
+}}
+{{Election box candidate AU party
+|candidate = Victor Bennett
+|party = Democratic Labour
+|votes = 1,166
+|percentage = 2.77
+|change = +2.77
+}}
+{{Election box candidate AU party
+|candidate = Daryl Lang
+|party = Independent
+|votes = 878
+|percentage = 2.09
+|change = +2.09
+}}
+{{Election box candidate AU party
+|candidate = Grant Stirling
+|party = Independent
+|votes = 424
+|percentage = 1.01
+|change = +1.01
+}}
+{{Election box candidate AU party
+|candidate = Ron Guy
+|party = Victorian Socialists
+|votes = 275
+|percentage = 0.65
+|change = +0.65
+}}
+{{Election box formal
+|votes = 42,055
+|percentage = 89.94
+|change = −1.93
+}}
+{{Election box informal
+|votes = 4,704
+|percentage = 10.06
+|change = +1.93
+}}
+{{Election box turnout
+|votes = 46,759
+|percentage = 87.72
+|change = −4.84
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Steve McGhie]]
+|party = Labor VIC
+|votes = 22,830
+|percentage = 54.29
+|change = −6.93
+}}
+{{Election box candidate AU party
+|candidate = Ryan Farrow
+|party = Liberal VIC
+|votes = 19,225
+|percentage = 45.71
+|change = +6.93
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = −6.93
+}}
+{{Election box end}}
+
+===Mildura===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Mildura|Mildura]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MilduraDistrict.html State Election 2018: Mildura District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Crisp]]
+|party = Nationals VIC
+|votes = 14,654
+|percentage = 39.39
+|change = −6.71
+}}
+{{Election box candidate AU party
+|candidate = [[Ali Cupper]]
+|party = Independent
+|votes = 12,180
+|percentage = 32.74
+|change = +11.45
+}}
+{{Election box candidate AU party
+|candidate = Tony Alessi
+|party = Labor VIC
+|votes = 6,404
+|percentage = 17.21
+|change = +5.56
+}}
+{{Election box candidate AU party
+|candidate = Steven Timmis
+|party = Independent
+|votes = 2,555
+|percentage = 6.87
+|change = +6.87
+}}
+{{Election box candidate AU party
+|candidate = Cathryn Milne
+|party = Greens VIC
+|votes = 1,414
+|percentage = 3.80
+|change = +1.96
+}}
+{{Election box formal
+|votes = 37,207
+|percentage = 94.91
+|change = +1.96
+}}
+{{Election box informal
+|votes = 1,996
+|percentage = 5.09
+|change = −1.96
+}}
+{{Election box turnout
+|votes = 39,203
+|percentage = 88.29
+|change = −4.04
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Peter Crisp]]
+|party = Nationals VIC
+|votes = 20,692
+|percentage = 55.61
+|change = −14.61
+}}
+{{Election box candidate AU party
+|candidate = Tony Alessi
+|party = Labor VIC
+|votes = 16,515
+|percentage = 44.39
+|change = +14.61
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Ali Cupper]]
+|party = Independent
+|votes = 18,730
+|percentage = 50.34
+|change = +8.38
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Crisp]]
+|party = Nationals VIC
+|votes = 18,477
+|percentage = 49.66
+|change = −8.38
+}}
+{{Election box gain AU party
+|winner = Independent
+|loser = Nationals VIC
+|swing = +8.38
+}}
+{{Election box end}}
+
+===Mill Park===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Mill Park|Mill Park]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MillParkDistrict.html State Election 2018: Mill Park District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lily D'Ambrosio]]
+|party = Labor VIC
+|votes = 24,729
+|percentage = 62.71
+|change = +2.92
+}}
+{{Election box candidate AU party
+|candidate = Lakhwinder Singh
+|party = Liberal VIC
+|votes = 8,421
+|percentage = 21.36
+|change = −5.69
+}}
+{{Election box candidate AU party
+|candidate = Marcia Simons
+|party = Animal Justice
+|votes = 2,655
+|percentage = 6.73
+|change = +6.73
+}}
+{{Election box candidate AU party
+|candidate = Alexander Edwards
+|party = Greens VIC
+|votes = 2,088
+|percentage = 5.30
+|change = −1.63
+}}
+{{Election box candidate AU party
+|candidate = Nicholas Reich
+|party = Victorian Socialists
+|votes = 1,540
+|percentage = 3.91
+|change = +3.91
+}}
+{{Election box formal
+|votes = 39,433
+|percentage = 93.26
+|change = −1.04
+}}
+{{Election box informal
+|votes = 2,849
+|percentage = 6.74
+|change = +1.04
+}}
+{{Election box turnout
+|votes = 42,282
+|percentage = 90.98
+|change = −3.17
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lily D'Ambrosio]]
+|party = Labor VIC
+|votes = 29,588
+|percentage = 74.90
+|change = +5.04
+}}
+{{Election box candidate AU party
+|candidate = Lakhwinder Singh
+|party = Liberal VIC
+|votes = 9,918
+|percentage = 25.11
+|change = −5.04
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +5.04
+}}
+{{Election box end}}
+
+===Monbulk===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Monbulk|Monbulk]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MonbulkDistrict.html State Election 2018: Monbulk District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[James Merlino]]
+|party = Labor VIC
+|votes = 15,912
+|percentage = 41.89
+|change = +4.35
+}}
+{{Election box candidate AU party
+|candidate = John Schurink
+|party = Liberal VIC
+|votes = 13,823
+|percentage = 36.39
+|change = −3.73
+}}
+{{Election box candidate AU party
+|candidate = Liz Hicks
+|party = Greens VIC
+|votes = 5,826
+|percentage = 15.34
+|change = +1.94
+}}
+{{Election box candidate AU party
+|candidate = Joshua Norman
+|party = Democratic Labour
+|votes = 1,251
+|percentage = 3.29
+|change = +2.14
+}}
+{{Election box candidate AU party
+|candidate = Jordan Crook
+|party = Independent
+|votes = 1,176
+|percentage = 3.10
+|change = +2.18
+}}
+{{Election box formal
+|votes = 37,988
+|percentage = 95.15
+|change = +0.31
+}}
+{{Election box informal
+|votes = 1,938
+|percentage = 4.85
+|change = −0.31
+}}
+{{Election box turnout
+|votes = 39,926
+|percentage = 92.16
+|change = −2.32
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[James Merlino]]
+|party = Labor VIC
+|votes = 22,266
+|percentage = 58.61
+|change = +3.65
+}}
+{{Election box candidate AU party
+|candidate = John Schurink
+|party = Liberal VIC
+|votes = 15,722
+|percentage = 41.39
+|change = −3.65
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +3.65
+}}
+{{Election box end}}
+
+===Mordialloc===
+[[File:Geoff Gledhill, 2022.jpg|thumb|Liberal Candidate Geoff Gledhill]]
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Mordialloc|Mordialloc]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MordiallocDistrict.html State Election 2018: Mordialloc District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Richardson (Australian politician)|Tim Richardson]]
+|party = Labor VIC
+|votes = 19,991
+|percentage = 50.15
+|change = +11.46
+}}
+{{Election box candidate AU party
+|candidate = Geoff Gledhill
+|party = Liberal VIC
+|votes = 12,535
+|percentage = 31.45
+|change = −12.37
+}}
+{{Election box candidate AU party
+|candidate = Hamish Taylor
+|party = Greens VIC
+|votes = 3,135
+|percentage = 7.87
+|change = −0.04
+}}
+{{Election box candidate AU party
+|candidate = Bronwyn Currie
+|party = Animal Justice
+|votes = 1,117
+|percentage = 2.80
+|change = +2.80
+}}
+{{Election box candidate AU party
+|candidate = Peter Sullivan
+|party = Derryn Hinch's Justice Party
+|votes = 1,102
+|percentage = 2.76
+|change = +2.76
+}}
+{{Election box candidate AU party
+|candidate = Robyn Nolan
+|party = Independent
+|votes = 859
+|percentage = 2.16
+|change = +2.16
+}}
+{{Election box candidate AU party
+|candidate = Peter Phillips
+|party = Democratic Labour
+|votes = 643
+|percentage = 1.61
+|change = −0.67
+}}
+{{Election box candidate AU party
+|candidate = Amit Verma
+|party = Transport Matters
+|votes = 221
+|percentage = 0.55
+|change = +0.55
+}}
+{{Election box candidate AU party
+|candidate = Phil Reid
+|party = Independent
+|votes = 167
+|percentage = 0.42
+|change = +0.42
+}}
+{{Election box candidate AU party
+|candidate = Stephen Watson
+|party = Independent
+|votes = 89
+|percentage = 0.22
+|change = +0.22
+}}
+{{Election box formal
+|votes = 39,859
+|percentage = 93.93
+|change = +0.38
+}}
+{{Election box informal
+|votes = 2,574
+|percentage = 6.07
+|change = −0.38
+}}
+{{Election box turnout
+|votes = 42,433
+|percentage = 92.16
+|change = −1.85
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim Richardson (Australian politician)|Tim Richardson]]
+|party = Labor VIC
+|votes = 25,159
+|percentage = 62.90
+|change = +10.87
+}}
+{{Election box candidate AU party
+|candidate = Geoff Gledhill
+|party = Liberal VIC
+|votes = 14,838
+|percentage = 37.10
+|change = −10.87
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +10.87
+}}
+{{Election box end}}
+
+===Mornington===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Mornington|Mornington]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MorningtonDistrict.html State Election 2018: Mornington District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|party = Liberal VIC
+|votes = 20,963
+|percentage = 50.59
+|change = −8.20
+}}
+{{Election box candidate AU party
+|candidate = Ryan White
+|party = Labor VIC
+|votes = 14,204
+|percentage = 34.28
+|change = +6.99
+}}
+{{Election box candidate AU party
+|candidate = David Sinclair
+|party = Greens VIC
+|votes = 4,060
+|percentage = 9.80
+|change = −1.91
+}}
+{{Election box candidate AU party
+|candidate = Tyson Jack
+|party = Animal Justice
+|votes = 2,208
+|percentage = 5.33
+|change = +5.33
+}}
+{{Election box formal
+|votes = 41,435
+|percentage = 95.47
+|change = −0.49
+}}
+{{Election box informal
+|votes = 1,964
+|percentage = 4.53
+|change = +0.49
+}}
+{{Election box turnout
+|votes = 43,399
+|percentage = 91.98
+|change = −2.22
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|party = Liberal VIC
+|votes = 22,775
+|percentage = 55.00
+|change = −7.61
+}}
+{{Election box candidate AU party
+|candidate = Ryan White
+|party = Labor VIC
+|votes = 18,638
+|percentage = 45.01
+|change = +7.61
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −7.61
+}}
+{{Election box end}}
+
+===Morwell===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Morwell|Morwell]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MorwellDistrict.html State Election 2018: Morwell District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Mark Richards
+|party = Labor VIC
+|votes = 13,725
+|percentage = 34.19
+|change = −1.40
+}}
+{{Election box candidate AU party
+|candidate = [[Russell Northe]]
+|party = Independent
+|votes = 7,851
+|percentage = 19.56
+|change = +19.56
+}}
+{{Election box candidate AU party
+|candidate = Dale Harriman
+|party = Liberal VIC
+|votes = 4,955
+|percentage = 12.34
+|change = +12.34
+}}
+{{Election box candidate AU party
+|candidate = Sheridan Bond
+|party = Nationals VIC
+|votes = 4,283
+|percentage = 10.67
+|change = −33.75
+}}
+{{Election box candidate AU party
+|candidate = [[Ricky Muir]]
+|party = Shooters, Fishers and Farmers
+|votes = 2,856
+|percentage = 7.11
+|change = +7.11
+}}
+{{Election box candidate AU party
+|candidate = Ray Burgess
+|party = Independent
+|votes = 2,388
+|percentage = 5.95
+|change = +5.95
+}}
+{{Election box candidate AU party
+|candidate = Daniel Caffrey
+|party = Greens VIC
+|votes = 1,460
+|percentage = 3.64
+|change = −1.08
+}}
+{{Election box candidate AU party
+|candidate = Reece Diggins
+|party = Aussie Battler
+|votes = 892
+|percentage = 2.22
+|change = +2.22
+}}
+{{Election box candidate AU party
+|candidate = Tracie Lund
+|party = Independent
+|votes = 841
+|percentage = 2.10
+|change = −8.81
+}}
+{{Election box candidate AU party
+|candidate = Nathan Keen
+|party = Democratic Labour
+|votes = 654
+|percentage = 1.63
+|change = +1.63
+}}
+{{Election box candidate AU party
+|candidate = Christine Sindt
+|party = Independent
+|votes = 237
+|percentage = 0.59
+|change = +0.59
+}}
+{{Election box formal
+|votes = 40,142
+|percentage = 92.12
+|change = −2.50
+}}
+{{Election box informal
+|votes = 3,436
+|percentage = 7.88
+|change = +2.50
+}}
+{{Election box turnout
+|votes = 43,578
+|percentage = 90.03
+|change = −3.38
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Mark Richards
+|party = Labor VIC
+|votes = 21,037
+|percentage = 52.41
+|change = +4.21
+}}
+{{Election box candidate AU party
+|candidate = Sheridan Bond
+|party = Nationals VIC
+|votes = 19,105
+|percentage = 47.59
+|change = −4.21
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Russell Northe]]
+|party = Independent
+|votes = 20,808
+|percentage = 51.84
+|change = +51.84
+}}
+{{Election box candidate AU party
+|candidate = Mark Richards
+|party = Labor VIC
+|votes = 19,334
+|percentage = 48.16
+|change = −0.16
+}}
+{{Election box gain AU party
+|winner = Independent
+|loser = Nationals VIC
+|swing = N/A
+}}
+{{Election box end}}
+
+===Mount Waverley===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Mount Waverley|Mount Waverley]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MountWaverleyDistrict.html State Election 2018: Mount Waverley District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Gidley]]
+|party = Liberal VIC
+|votes = 15,495
+|percentage = 46.03
+|change = −5.12
+}}
+{{Election box candidate AU party
+|candidate = [[Matt Fregon]]
+|party = Labor VIC
+|votes = 14,722
+|percentage = 43.74
+|change = +7.00
+}}
+{{Election box candidate AU party
+|candidate = Justin McCarthy
+|party = Greens VIC
+|votes = 3,444
+|percentage = 10.23
+|change = +0.67
+}}
+{{Election box formal
+|votes = 33,661
+|percentage = 94.94
+|change = −1.25
+}}
+{{Election box informal
+|votes = 1,795
+|percentage = 5.06
+|change = +1.25
+}}
+{{Election box turnout
+|votes = 35,456
+|percentage = 91.06
+|change = −2.23
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Matt Fregon]]
+|party = Labor VIC
+|votes = 17,453
+|percentage = 51.85
+|change = +6.44
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Gidley]]
+|party = Liberal VIC
+|votes = 16,208
+|percentage = 48.15
+|change = −6.44
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +6.44
+}}
+{{Election box end}}
+
+===Mulgrave===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Mulgrave (Victoria)|Mulgrave]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MulgraveDistrict.html State Election 2018: Mulgrave District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Daniel Andrews]]
+|party = Labor VIC
+|votes = 19,649
+|percentage = 56.73
+|change = +8.89
+}}
+{{Election box candidate AU party
+|candidate = [[Maree Davenport]]
+|party = Liberal VIC
+|votes = 11,390
+|percentage = 32.89
+|change = −7.91
+}}
+{{Election box candidate AU party
+|candidate = Ovi Rajasinghe
+|party = Greens VIC
+|votes = 2,154
+|percentage = 6.22
+|change = −0.82
+}}
+{{Election box candidate AU party
+|candidate = Des Kelly
+|party = Democratic Labour
+|votes = 942
+|percentage = 2.72
+|change = +2.72
+}}
+{{Election box candidate AU party
+|candidate = Nadeem Malik
+|party = Transport Matters
+|votes = 499
+|percentage = 1.44
+|change = +1.44
+}}
+{{Election box formal
+|votes = 34,634
+|percentage = 94.29
+|change = −0.53
+}}
+{{Election box informal
+|votes = 2,098
+|percentage = 5.71
+|change = +0.53
+}}
+{{Election box turnout
+|votes = 36,732
+|percentage = 90.50
+|change = −2.43
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Daniel Andrews]]
+|party = Labor VIC
+|votes = 21,708
+|percentage = 62.71
+|change = +8.23
+}}
+{{Election box candidate AU party
+|candidate = [[Maree Davenport]]
+|party = Liberal VIC
+|votes = 12,911
+|percentage = 37.30
+|change = −8.23
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +8.23
+}}
+{{Election box end}}
+
+===Murray Plains===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Murray Plains|Murray Plains]]<ref>[https://www.vec.vic.gov.au/Results/State2018/MurrayPlainsDistrict.html State Election 2018: Murray Plains District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|party = Nationals VIC
+|votes = 24,234
+|percentage = 60.33
+|change = −2.94
+}}
+{{Election box candidate AU party
+|candidate = Peter Williams
+|party = Labor VIC
+|votes = 7,790
+|percentage = 19.39
+|change = −1.00
+}}
+{{Election box candidate AU party
+|candidate = Daniel Straub
+|party = Shooters, Fishers and Farmers
+|votes = 6,438
+|percentage = 16.03
+|change = +16.03
+}}
+{{Election box candidate AU party
+|candidate = Ian Christoe
+|party = Greens VIC
+|votes = 1,706
+|percentage = 4.25
+|change = +0.22
+}}
+{{Election box formal
+|votes = 40,168
+|percentage = 94.59
+|change = +0.08
+}}
+{{Election box informal
+|votes = 2,297
+|percentage = 5.41
+|change = −0.08
+}}
+{{Election box turnout
+|votes = 42,465
+|percentage = 90.50
+|change = −3.23
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|party = Nationals VIC
+|votes = 29,703
+|percentage = 73.95
+|change = +1.59
+}}
+{{Election box candidate AU party
+|candidate = Peter Williams
+|party = Labor VIC
+|votes = 10,461
+|percentage = 26.05
+|change = −1.59
+}}
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +1.59
+}}
+{{Election box end}}
+
+===Narracan===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Narracan|Narracan]]<ref>[https://www.vec.vic.gov.au/Results/State2018/NarracanDistrict.html State Election 2018: Narracan District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|party = Liberal VIC
+|votes = 23,207
+|percentage = 51.72
+|change = −3.48
+}}
+{{Election box candidate AU party
+|candidate = Christine Maxfield
+|party = Labor VIC
+|votes = 15,946
+|percentage = 35.54
+|change = +6.08
+}}
+{{Election box candidate AU party
+|candidate = William Hornstra
+|party = Greens VIC
+|votes = 2,679
+|percentage = 5.97
+|change = −2.99
+}}
+{{Election box candidate AU party
+|candidate = Carlo Ierfone
+|party = Independent
+|votes = 1,613
+|percentage = 3.59
+|change = +3.59
+}}
+{{Election box candidate AU party
+|candidate = Guss Lambden
+|party = Independent
+|votes = 1,425
+|percentage = 3.18
+|change = +3.18
+}}
+{{Election box formal
+|votes = 44,870
+|percentage = 94.60
+|change = −1.17
+}}
+{{Election box informal
+|votes = 2,559
+|percentage = 5.40
+|change = +1.17
+}}
+{{Election box turnout
+|votes = 47,429
+|percentage = 90.85
+|change = −3.22
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|party = Liberal VIC
+|votes = 25,724
+|percentage = 57.26
+|change = −4.03
+}}
+{{Election box candidate AU party
+|candidate = Christine Maxfield
+|party = Labor VIC
+|votes = 19,203
+|percentage = 42.74
+|change = +4.03
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −4.03
+}}
+{{Election box end}}
+
+===Narre Warren North===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Narre Warren North|Narre Warren North]]<ref>[https://www.vec.vic.gov.au/Results/State2018/NarreWarrenNorthDistrict.html State Election 2018: Narre Warren North District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Luke Donnellan]]
+|party = Labor VIC
+|votes = 18,790
+|percentage = 50.12
+|change = +3.51
+}}
+{{Election box candidate AU party
+|candidate = Vikki Fitzgerald
+|party = Liberal VIC
+|votes = 13,474
+|percentage = 35.94
+|change = −3.79
+}}
+{{Election box candidate AU party
+|candidate = Stefanie Bauer
+|party = Greens VIC
+|votes = 2,313
+|percentage = 6.17
+|change = +0.51
+}}
+{{Election box candidate AU party
+|candidate = Sami Greiss
+|party = Democratic Labour
+|votes = 1,680
+|percentage = 4.48
+|change = +3.07
+}}
+{{Election box candidate AU party
+|candidate = Zeeshan Mahmood
+|party = Transport Matters
+|votes = 1,234
+|percentage = 3.29
+|change = +3.29
+}}
+{{Election box formal
+|votes = 37,491
+|percentage = 93.35
+|change = +0.10
+}}
+{{Election box informal
+|votes = 2,670
+|percentage = 6.65
+|change = −0.10
+}}
+{{Election box turnout
+|votes = 40,161
+|percentage = 89.80
+|change = −2.81
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Luke Donnellan]]
+|party = Labor VIC
+|votes = 22,426
+|percentage = 59.76
+|change = +5.19
+}}
+{{Election box candidate AU party
+|candidate = Vikki Fitzgerald
+|party = Liberal VIC
+|votes = 15,103
+|percentage = 40.24
+|change = −5.19
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +5.19
+}}
+{{Election box end}}
+
+===Narre Warren South===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Narre Warren South|Narre Warren South]]<ref>[https://www.vec.vic.gov.au/Results/State2018/NarreWarrenSouthDistrict.html State Election 2018: Narre Warren South District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Gary Maas]]
+|party = Labor VIC
+|votes = 20,797
+|percentage = 49.93
+|change = +1.75
+}}
+{{Election box candidate AU party
+|candidate = Susan Serey
+|party = Liberal VIC
+|votes = 15,822
+|percentage = 37.99
+|change = −2.06
+}}
+{{Election box candidate AU party
+|candidate = Michael Butler
+|party = Greens VIC
+|votes = 2,714
+|percentage = 6.52
+|change = +0.43
+}}
+{{Election box candidate AU party
+|candidate = Gagandeep Singh
+|party = Transport Matters
+|votes = 2,317
+|percentage = 5.56
+|change = +5.56
+}}
+{{Election box formal
+|votes = 41,650
+|percentage = 93.35
+|change = −1.02
+}}
+{{Election box informal
+|votes = 2,967
+|percentage = 6.65
+|change = +1.02
+}}
+{{Election box turnout
+|votes = 44,617
+|percentage = 90.12
+|change = −3.49
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Gary Maas]]
+|party = Labor VIC
+|votes = 23,690
+|percentage = 56.90
+|change = +1.40
+}}
+{{Election box candidate AU party
+|candidate = Susan Serey
+|party = Liberal VIC
+|votes = 17,948
+|percentage = 43.11
+|change = −1.40
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.40
+}}
+{{Election box end}}
+
+===Nepean===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Nepean|Nepean]]<ref>[https://www.vec.vic.gov.au/Results/State2018/NepeanDistrict.html State Election 2018: Nepean District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Russell Joseph
+|party = Liberal VIC
+|votes = 18,570
+|percentage = 43.95
+|change = −9.38
+}}
+{{Election box candidate AU party
+|candidate = [[Chris Brayne]]
+|party = Labor VIC
+|votes = 15,835
+|percentage = 37.47
+|change = +6.33
+}}
+{{Election box candidate AU party
+|candidate = Paul Saunders
+|party = Greens VIC
+|votes = 5,080
+|percentage = 12.02
+|change = +0.18
+}}
+{{Election box candidate AU party
+|candidate = Simon Mulvany
+|party = Independent
+|votes = 1,776
+|percentage = 4.20
+|change = +4.20
+}}
+{{Election box candidate AU party
+|candidate = Rodger Gully
+|party = Independent
+|votes = 996
+|percentage = 2.36
+|change = +2.36
+}}
+{{Election box formal
+|votes = 42,257
+|percentage = 94.73
+|change = −0.31
+}}
+{{Election box informal
+|votes = 2,353
+|percentage = 5.27
+|change = +0.31
+}}
+{{Election box turnout
+|votes = 44,610
+|percentage = 89.84
+|change = −2.85
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Chris Brayne]]
+|party = Labor VIC
+|votes = 21,512
+|percentage = 50.91
+|change = +8.54
+}}
+{{Election box candidate AU party
+|candidate = Russell Joseph
+|party = Liberal VIC
+|votes = 20,745
+|percentage = 49.09
+|change = −8.54
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +8.54
+}}
+{{Election box end}}
+
+===Niddrie===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Niddrie|Niddrie]]<ref>[https://www.vec.vic.gov.au/Results/State2018/NiddrieDistrict.html State Election 2018: Niddrie District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ben Carroll]]
+|party = Labor VIC
+|votes = 21,042
+|percentage = 54.79
+|change = +8.64
+}}
+{{Election box candidate AU party
+|candidate = Ben Reeson
+|party = Liberal VIC
+|votes = 13,121
+|percentage = 34.16
+|change = −3.36
+}}
+{{Election box candidate AU party
+|candidate = Jean-Luke Desmarais
+|party = Greens VIC
+|votes = 2,629
+|percentage = 6.85
+|change = −1.26
+}}
+{{Election box candidate AU party
+|candidate = Rebbecca Primmer
+|party = Animal Justice
+|votes = 1,615
+|percentage = 4.21
+|change = +4.20
+}}
+{{Election box formal
+|votes = 38,407
+|percentage = 94.38
+|change = +0.78
+}}
+{{Election box informal
+|votes = 2,289
+|percentage = 5.62
+|change = −0.78
+}}
+{{Election box turnout
+|votes = 40,696
+|percentage = 91.01
+|change = −3.35
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ben Carroll]]
+|party = Labor VIC
+|votes = 24,021
+|percentage = 62.59
+|change = +4.88
+}}
+{{Election box candidate AU party
+|candidate = Ben Reeson
+|party = Liberal VIC
+|votes = 14,358
+|percentage = 37.41
+|change = −4.88
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +4.88
+}}
+{{Election box end}}
+
+===Northcote===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Northcote|Northcote]]<ref>[https://www.vec.vic.gov.au/Results/State2018/NorthcoteDistrict.html State Election 2018: Northcote District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kat Theophanous]]
+|party = Labor VIC
+|votes = 17,748
+|percentage = 41.71
+|change = +0.73
+}}
+{{Election box candidate AU party
+|candidate = [[Lidia Thorpe]]
+|party = Greens VIC
+|votes = 16,816
+|percentage = 39.52
+|change = +3.24
+}}
+{{Election box candidate AU party
+|candidate = John MacIsaac
+|party = Liberal VIC
+|votes = 4,570
+|percentage = 10.74
+|change = −5.74
+}}
+{{Election box candidate AU party
+|candidate = Franca Smarrelli
+|party = Reason
+|votes = 1,448
+|percentage = 3.40
+|change = +3.40
+}}
+{{Election box candidate AU party
+|candidate = David Bramante
+|party = Animal Justice
+|votes = 1,026
+|percentage = 2.41
+|change = +0.67
+}}
+{{Election box candidate AU party
+|candidate = Samuel Fink
+|party = Liberal Democrats
+|votes = 500
+|percentage = 1.18
+|change = +1.18
+}}
+{{Election box candidate AU party
+|candidate = Bryony Edwards
+|party = Independent
+|votes = 444
+|percentage = 1.04
+|change = +0.21
+}}
+{{Election box formal
+|votes = 42,552
+|percentage = 95.70
+|change = −0.08
+}}
+{{Election box informal
+|votes = 1,911
+|percentage = 4.30
+|change = +0.08
+}}
+{{Election box turnout
+|votes = 44,463
+|percentage = 91.05
+|change = −0.61
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Kat Theophanous]]
+|party = Labor VIC
+|votes = 35,417
+|percentage = 83.23
+|change = +3.41
+}}
+{{Election box candidate AU party
+|candidate = John MacIsaac
+|party = Liberal VIC
+|votes = 7,135
+|percentage = 16.77
+|change = −3.41
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Kat Theophanous]]
+|party = Labor VIC
+|votes = 22,004
+|percentage = 51.71
+|change = −4.33
+}}
+{{Election box candidate AU party
+|candidate = [[Lidia Thorpe]]
+|party = Greens VIC
+|votes = 20,548
+|percentage = 48.29
+|change = +4.33
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Greens VIC
+|swing = −4.33
+}}
+{{Election box end}}
+
+===Oakleigh===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Oakleigh|Oakleigh]]<ref>[https://www.vec.vic.gov.au/Results/State2018/OakleighDistrict.html State Election 2018: Oakleigh District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Dimopoulos]]
+|party = Labor VIC
+|votes = 19,202
+|percentage = 53.57
+|change = +7.82
+}}
+{{Election box candidate AU party
+|candidate = Andrew Edmonds
+|party = Liberal VIC
+|votes = 10,946
+|percentage = 30.54
+|change = −7.74
+}}
+{{Election box candidate AU party
+|candidate = Peter Morgan
+|party = Greens VIC
+|votes = 3,897
+|percentage = 10.87
+|change = −2.41
+}}
+{{Election box candidate AU party
+|candidate = Suzanne Parker
+|party = Animal Justice
+|votes = 835
+|percentage = 2.33
+|change = +2.33
+}}
+{{Election box candidate AU party
+|candidate = Brandon Hoult
+|party = Sustainable Australia
+|votes = 594
+|percentage = 1.66
+|change = +1.66
+}}
+{{Election box candidate AU party
+|candidate = Parashos Kioupelis
+|party = Independent
+|votes = 373
+|percentage = 1.04
+|change = +0.29
+}}
+{{Election box formal
+|votes = 35,847
+|percentage = 95.42
+|change = −0.02
+}}
+{{Election box informal
+|votes = 1,720
+|percentage = 4.58
+|change = +0.02
+}}
+{{Election box turnout
+|votes = 37,567
+|percentage = 90.32
+|change = −1.76
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Steve Dimopoulos]]
+|party = Labor VIC
+|votes = 23,587
+|percentage = 65.78
+|change = +7.60
+}}
+{{Election box candidate AU party
+|candidate = Andrew Edmonds
+|party = Liberal VIC
+|votes = 12,268
+|percentage = 34.22
+|change = −7.60
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +7.60
+}}
+{{Election box end}}
+
+===Ovens Valley===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Ovens Valley|Ovens Valley]]<ref>[https://www.vec.vic.gov.au/Results/State2018/OvensValleyDistrict.html State Election 2018: Ovens Valley District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim McCurdy]]
+|party = Nationals VIC
+|votes = 16,646
+|percentage = 44.46
+|change = −10.99
+}}
+{{Election box candidate AU party
+|candidate = Kate Doyle
+|party = Labor VIC
+|votes = 7,703
+|percentage = 20.58
+|change = −1.58
+}}
+{{Election box candidate AU party
+|candidate = Tammy Atkins
+|party = Independent
+|votes = 7,174
+|percentage = 19.16
+|change = +19.16
+}}
+{{Election box candidate AU party
+|candidate = Julian Fidge
+|party = Australian Country
+|votes = 3,214
+|percentage = 8.59
+|change = +8.59
+}}
+{{Election box candidate AU party
+|candidate = Vicki Berry
+|party = Greens VIC
+|votes = 1,687
+|percentage = 4.51
+|change = −5.54
+}}
+{{Election box formal
+|votes = 37,437
+|percentage = 94.67
+|change = −0.84
+}}
+{{Election box informal
+|votes = 2,108
+|percentage = 5.33
+|change = +0.84
+}}
+{{Election box turnout
+|votes = 39,545
+|percentage = 91.54
+|change = −2.13
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim McCurdy]]
+|party = Nationals VIC
+|votes = 23,500
+|percentage = 62.63
+|change = −3.94
+}}
+{{Election box candidate AU party
+|candidate = Kate Doyle
+|party = Labor VIC
+|votes = 14,025
+|percentage = 37.38
+|change = +3.94
+}}
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = −3.94
+}}
+{{Election box end}}
+
+===Pascoe Vale===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Pascoe Vale|Pascoe Vale]]<ref>[https://www.vec.vic.gov.au/Results/State2018/PascoeValeDistrict.html State Election 2018: Pascoe Vale District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lizzie Blandthorn]]
+|party = Labor VIC
+|votes = 15,904
+|percentage = 37.74
+|change = −9.96
+}}
+{{Election box candidate AU party
+|candidate = Oscar Yildiz
+|party = Independent
+|votes = 9,908
+|percentage = 23.51
+|change = +23.51
+}}
+{{Election box candidate AU party
+|candidate = Phil Jackson
+|party = Greens VIC
+|votes = 5,451
+|percentage = 12.94
+|change = −3.34
+}}
+{{Election box candidate AU party
+|candidate = Genevieve Hamilton
+|party = Liberal VIC
+|votes = 4,812
+|percentage = 11.42
+|change = −15.18
+}}
+{{Election box candidate AU party
+|candidate = John Kavanagh
+|party = Independent
+|votes = 3,242
+|percentage = 7.69
+|change = +7.69
+}}
+{{Election box candidate AU party
+|candidate = Gerry Beaton
+|party = Victorian Socialists
+|votes = 1,277
+|percentage = 3.03
+|change = −0.19
+}}
+{{Election box candidate AU party
+|candidate = Graeme Linsell
+|party = Animal Justice
+|votes = 839
+|percentage = 1.99
+|change = +1.99
+}}
+{{Election box candidate AU party
+|candidate = Francesco Timpano
+|party = Independent
+|votes = 707
+|percentage = 1.68
+|change = +1.68
+}}
+{{Election box formal
+|votes = 42,140
+|percentage = 92.90
+|change = −0.73
+}}
+{{Election box informal
+|votes = 3,220
+|percentage = 7.10
+|change = +0.73
+}}
+{{Election box turnout
+|votes = 45,360
+|percentage = 88.66
+|change = −2.49
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lizzie Blandthorn]]
+|party = Labor VIC
+|votes = 28,790
+|percentage = 68.32
+|change = +1.55
+}}
+{{Election box candidate AU party
+|candidate = Genevieve Hamilton
+|party = Liberal VIC
+|votes = 13,350
+|percentage = 31.68
+|change = −1.55
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Lizzie Blandthorn]]
+|party = Labor VIC
+|votes = 24,684
+|percentage = 58.58
+|change = −8.20
+}}
+{{Election box candidate AU party
+|candidate = Oscar Yildiz
+|party = Independent
+|votes = 17,456
+|percentage = 41.42
+|change = +41.42
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = N/A
+}}
+{{Election box end}}
+
+===Polwarth===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Polwarth|Polwarth]]<ref>[https://www.vec.vic.gov.au/Results/State2018/PolwarthDistrict.html State Election 2018: Polwarth District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Richard Riordan (Australian politician)|Richard Riordan]]
+|party = Liberal VIC
+|votes = 20,629
+|percentage = 51.14
+|change = −4.26
+}}
+{{Election box candidate AU party
+|candidate = Douglas Johnston
+|party = Labor VIC
+|votes = 13,338
+|percentage = 33.06
+|change = +5.08
+}}
+{{Election box candidate AU party
+|candidate = Courtney Gardner
+|party = Greens VIC
+|votes = 3,949
+|percentage = 9.79
+|change = −1.24
+}}
+{{Election box candidate AU party
+|candidate = Damien Pitts
+|party = Animal Justice
+|votes = 1,636
+|percentage = 4.06
+|change = +4.06
+}}
+{{Election box candidate AU party
+|candidate = Brendan Murphy
+|party = Victorian Socialists
+|votes = 788
+|percentage = 1.95
+|change = +1.95
+}}
+{{Election box formal
+|votes = 40,340
+|percentage = 95.00
+|change = −1.10
+}}
+{{Election box informal
+|votes = 2,122
+|percentage = 5.00
+|change = +1.10
+}}
+{{Election box turnout
+|votes = 42,462
+|percentage = 92.52
+|change = −2.36
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Richard Riordan (Australian politician)|Richard Riordan]]
+|party = Liberal VIC
+|votes = 22,360
+|percentage = 55.40
+|change = −5.24
+}}
+{{Election box candidate AU party
+|candidate = Douglas Johnston
+|party = Labor VIC
+|votes = 17,999
+|percentage = 44.60
+|change = +5.24
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −5.24
+}}
+{{Election box end}}
+
+===Prahran===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Prahran|Prahran]]<ref>[https://www.vec.vic.gov.au/Results/State2018/PrahranDistrict.html State Election 2018: Prahran District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Katie Allen (politician)|Katie Allen]]
+|party = Liberal VIC
+|votes = 13,956
+|percentage = 34.53
+|change = −10.29
+}}
+{{Election box candidate AU party
+|candidate = Neil Pharaoh
+|party = Labor VIC
+|votes = 11,702
+|percentage = 28.95
+|change = +3.04
+}}
+{{Election box candidate AU party
+|candidate = [[Sam Hibbins]]
+|party = Greens VIC
+|votes = 11,347
+|percentage = 28.07
+|change = +3.32
+}}
+{{Election box candidate AU party
+|candidate = Leon Kofmansky
+|party = Democratic Labour
+|votes = 933
+|percentage = 2.31
+|change = +2.31
+}}
+{{Election box candidate AU party
+|candidate = Jennifer Long
+|party = Animal Justice
+|votes = 900
+|percentage = 2.23
+|change = −0.04
+}}
+{{Election box candidate AU party
+|candidate = Tom Tomlin
+|party = Reason
+|votes = 830
+|percentage = 2.05
+|change = +2.05
+}}
+{{Election box candidate AU party
+|candidate = Dennis Bilic
+|party = Sustainable Australia
+|votes = 468
+|percentage = 1.16
+|change = +1.16
+}}
+{{Election box candidate AU party
+|candidate = Wendy Patterson
+|party = Aussie Battler
+|votes = 156
+|percentage = 0.39
+|change = +0.39
+}}
+{{Election box candidate AU party
+|candidate = Alan Menadue
+|party = Independent
+|votes = 130
+|percentage = 0.32
+|change = +0.10
+}}
+{{Election box formal
+|votes = 40,422
+|percentage = 94.77
+|change = −0.12
+}}
+{{Election box informal
+|votes = 2,229
+|percentage = 5.23
+|change = +0.12
+}}
+{{Election box turnout
+|votes = 42,651
+|percentage = 84.67
+|change = −3.80
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Neil Pharaoh
+|party = Labor VIC
+|votes = 23,263
+|percentage = 57.55
+|change = +7.58
+}}
+{{Election box candidate AU party
+|candidate = [[Katie Allen (politician)|Katie Allen]]
+|party = Liberal VIC
+|votes = 17,159
+|percentage = 42.45
+|change = −7.58
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Sam Hibbins]]
+|party = Greens VIC
+|votes = 23,224
+|percentage = 57.45
+|change = +7.08
+}}
+{{Election box candidate AU party
+|candidate = [[Katie Allen (politician)|Katie Allen]]
+|party = Liberal VIC
+|votes = 17,198
+|percentage = 42.55
+|change = −7.08
+}}
+{{Election box hold AU party
+|winner = Greens VIC
+|swing = +7.08
+}}
+{{Election box end}}
+
+===Preston===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Preston|Preston]]<ref>[https://www.vec.vic.gov.au/Results/State2018/PrestonDistrict.html State Election 2018: Preston District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|party = Labor VIC
+|votes = 19,409
+|percentage = 51.97
+|change = +3.55
+}}
+{{Election box candidate AU party
+|candidate = Guido Lilio
+|party = Liberal VIC
+|votes = 6,083
+|percentage = 16.29
+|change = −4.87
+}}
+{{Election box candidate AU party
+|candidate = Susanne Newton
+|party = Greens VIC
+|votes = 5,636
+|percentage = 15.09
+|change = −1.05
+}}
+{{Election box candidate AU party
+|candidate = Gaetano Greco
+|party = Independent
+|votes = 2,570
+|percentage = 6.88
+|change = +6.88
+}}
+{{Election box candidate AU party
+|candidate = Stephanie Price
+|party = Victorian Socialists
+|votes = 1,453
+|percentage = 3.89
+|change = +3.89
+}}
+{{Election box candidate AU party
+|candidate = Margee Glover
+|party = Reason
+|votes = 1,116
+|percentage = 2.99
+|change = +2.99
+}}
+{{Election box candidate AU party
+|candidate = Nadine Richings
+|party = Animal Justice
+|votes = 1,079
+|percentage = 2.89
+|change = +2.89
+}}
+{{Election box formal
+|votes = 37,346
+|percentage = 93.29
+|change = −1.39
+}}
+{{Election box informal
+|votes = 2,687
+|percentage = 6.71
+|change = +1.39
+}}
+{{Election box turnout
+|votes = 40,033
+|percentage = 88.46
+|change = −2.34
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|party = Labor VIC
+|votes = 29,318
+|percentage = 78.50
+|change = +3.85
+}}
+{{Election box candidate AU party
+|candidate = Guido Lilio
+|party = Liberal VIC
+|votes = 8,028
+|percentage = 21.50
+|change = −3.85
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|party = Labor VIC
+|votes = 26,372
+|percentage = 70.70
+|change = −3.95
+}}
+{{Election box candidate AU party
+|candidate = Susanne Newton
+|party = Greens VIC
+|votes = 10,928
+|percentage = 29.30
+|change = +3.95
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = −3.95
+}}
+{{Election box end}}
+
+===Richmond===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Richmond (Victoria)|Richmond]]<ref>[https://www.vec.vic.gov.au/Results/State2018/RichmondDistrict State Election 2018: Richmond District], VEC.</ref><ref>{{cite web |last1=Colebatch |title=Victoria considers its verdict |url=https://insidestory.org.au/victoria-considers-its-verdict/ |publisher=Inside Story |access-date=8 October 2024 |archive-url=https://web.archive.org/web/20240226175449/https://insidestory.org.au/victoria-considers-its-verdict/ |archive-date=26 February 2024 |date=16 November 2022 |quote=The overall two-party-preferred vote (including an estimate for inner-suburban Richmond, where an independent Liberal ran after the party failed to nominate) was 57.5 per cent for Labor, 42.5 per cent for the Coalition.}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Richard Wynne]]
+|party = Labor VIC
+|votes = 19,705
+|percentage = 44.39
+|change = +11.10
+}}
+{{Election box candidate AU party
+|candidate = [[Kathleen Maltzahn]]
+|party = Greens VIC
+|votes = 15,197
+|percentage = 34.23
+|change = +2.77
+}}
+{{Election box candidate AU party
+|candidate = Judy Ryan
+|party = Reason
+|votes = 2,916
+|percentage = 6.57
+|change = +3.24
+}}
+|-
+| {{Australian party style|liberal|width:1px}} | &nbsp;
+| style="text-align:left;"| [[Independent Liberal (Australia)|Independent Liberal]]
+| style="text-align:left;"| Kevin Quoc Tran
+| style="text-align:right;"| 2,698
+| style="text-align:right;"| 6.08
+| style="text-align:right;"| +6.08
+|-
+{{Election box candidate AU party
+|candidate = Herschel Landes
+|party = Independent
+|votes = 1,340
+|percentage = 3.02
+|change = +3.02
+}}
+{{Election box candidate AU party
+|candidate = Craig Kealy
+|party = Animal Justice
+|votes = 1,268
+|percentage = 2.86
+|change = +1.41
+}}
+{{Election box candidate AU party
+|candidate = Emma Manning
+|party = Independent
+|votes = 811
+|percentage = 1.83
+|change = +1.83
+}}
+{{Election box candidate AU party
+|candidate = Adrian Whitehead
+|party = Independent
+|votes = 459
+|percentage = 1.03
+|change = +1.03
+}}
+{{Election box formal
+|votes = 44,394
+|percentage = 94.10
+|change = −2.18
+}}
+{{Election box informal
+|votes = 2,783
+|percentage = 5.90
+|change = +2.18
+}}
+{{Election box turnout
+|votes = 47,177
+|percentage = 86.28
+|change = −2.93
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Richard Wynne]]
+|party = Labor VIC
+|votes = 24,620
+|percentage = 55.46
+|change = +3.60
+}}
+{{Election box candidate AU party
+|candidate = [[Kathleen Maltzahn]]
+|party = Greens VIC
+|votes = 19,774
+|percentage = 44.54
+|change = −3.60
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +3.60
+}}
+{{Election box end}}
+
+===Ringwood===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Ringwood (Victoria)|Ringwood]]<ref>[https://www.vec.vic.gov.au/Results/State2018/RingwoodDistrict.html State Election 2018: Ringwood District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dee Ryall]]
+|party = Liberal VIC
+|votes = 15,883
+|percentage = 44.21
+|change = −3.90
+}}
+{{Election box candidate AU party
+|candidate = [[Dustin Halse]]
+|party = Labor VIC
+|votes = 15,121
+|percentage = 42.08
+|change = +9.60
+}}
+{{Election box candidate AU party
+|candidate = Robert Humphreys
+|party = Greens VIC
+|votes = 4,926
+|percentage = 13.71
+|change = +2.95
+}}
+{{Election box formal
+|votes = 35,930
+|percentage = 94.83
+|change = −0.83
+}}
+{{Election box informal
+|votes = 1,958
+|percentage = 5.17
+|change = +0.83
+}}
+{{Election box turnout
+|votes = 37,888
+|percentage = 91.74
+|change = −2.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Dustin Halse]]
+|party = Labor VIC
+|votes = 18,978
+|percentage = 52.82
+|change = +7.89
+}}
+{{Election box candidate AU party
+|candidate = [[Dee Ryall]]
+|party = Liberal VIC
+|votes = 16,952
+|percentage = 47.18
+|change = −7.89
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +7.89
+}}
+{{Election box end}}
+
+===Ripon===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Ripon|Ripon]]<ref>[https://www.vec.vic.gov.au/Results/State2018/RiponDistrict.html State Election 2018: Ripon District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Louise Staley]]
+|party = Liberal VIC
+|votes = 15,594
+|percentage = 38.93
+|change = +6.18
+}}
+{{Election box candidate AU party
+|candidate = Sarah De Santis
+|party = Labor VIC
+|votes = 15,280
+|percentage = 38.15
+|change = +3.05
+}}
+{{Election box candidate AU party
+|candidate = Peter Fava
+|party = Shooters, Fishers and Farmers
+|votes = 2,622
+|percentage = 6.55
+|change = +6.55
+}}
+{{Election box candidate AU party
+|candidate = Sandra Gibbs
+|party = Derryn Hinch's Justice Party
+|votes = 1,929
+|percentage = 4.82
+|change = +4.82
+}}
+{{Election box candidate AU party
+|candidate = Serge Simic
+|party = Greens VIC
+|votes = 1,667
+|percentage = 4.16
+|change = −2.97
+}}
+{{Election box candidate AU party
+|candidate = Peter Mulcahy
+|party = Democratic Labour
+|votes = 1,315
+|percentage = 3.28
+|change = +2.06
+}}
+{{Election box candidate AU party
+|candidate = Anna Hills
+|party = Animal Justice
+|votes = 835
+|percentage = 2.08
+|change = +2.08
+}}
+{{Election box candidate AU party
+|candidate = Jeff Truscott
+|party = Independent
+|votes = 377
+|percentage = 0.94
+|change = +0.94
+}}
+{{Election box candidate AU party
+|candidate = Bronwyn Jennings
+|party = Victorian Socialists
+|votes = 219
+|percentage = 0.55
+|change = +0.55
+}}
+{{Election box candidate AU party
+|candidate = Maria Mayer
+|party = Independent
+|votes = 217
+|percentage = 0.54
+|change = +0.54
+}}
+{{Election box formal
+|votes = 40,055
+|percentage = 91.74
+|change = −1.87
+}}
+{{Election box informal
+|votes = 3,606
+|percentage = 8.26
+|change = +1.87
+}}
+{{Election box turnout
+|votes = 43,661
+|percentage = 91.39
+|change = −3.39
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Louise Staley]]
+|party = Liberal VIC
+|votes = 20,035
+|percentage = 50.02
+|change = −0.99
+}}
+{{Election box candidate AU party
+|candidate = Sarah De Santis
+|party = Labor VIC
+|votes = 20,020
+|percentage = 49.98
+|change = +0.99
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −0.99
+}}
+{{Election box end}}
+
+===Rowville===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Rowville|Rowville]]<ref>[https://www.vec.vic.gov.au/Results/State2018/RowvilleDistrict.html State Election 2018: Rowville District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|party = Liberal VIC
+|votes = 17,551
+|percentage = 50.39
+|change = −3.45
+}}
+{{Election box candidate AU party
+|candidate = Muhammad Shahbaz
+|party = Labor VIC
+|votes = 11,940
+|percentage = 34.28
+|change = −1.37
+}}
+{{Election box candidate AU party
+|candidate = Natasha Sharma
+|party = Greens VIC
+|votes = 3,483
+|percentage = 10.00
+|change = +2.63
+}}
+{{Election box candidate AU party
+|candidate = Joe Cossari
+|party = Independent
+|votes = 1,858
+|percentage = 5.33
+|change = +5.33
+}}
+{{Election box formal
+|votes = 34,832
+|percentage = 94.04
+|change = −0.42
+}}
+{{Election box informal
+|votes = 2,207
+|percentage = 5.96
+|change = +0.42
+}}
+{{Election box turnout
+|votes = 37,039
+|percentage = 92.85
+|change = −2.13
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|party = Liberal VIC
+|votes = 19,373
+|percentage = 55.69
+|change = −2.72
+}}
+{{Election box candidate AU party
+|candidate = Muhammad Shahbaz
+|party = Labor VIC
+|votes = 15,416
+|percentage = 44.31
+|change = +2.72
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −2.72
+}}
+{{Election box end}}
+
+===Sandringham===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Sandringham|Sandringham]]<ref>[https://www.vec.vic.gov.au/Results/State2018/SandringhamDistrict.html State Election 2018: Sandringham District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Brad Rowswell]]
+|party = Liberal VIC
+|votes = 16,770
+|percentage = 42.70
+|change = −8.88
+}}
+{{Election box candidate AU party
+|candidate = Anita Horvath
+|party = Labor VIC
+|votes = 12,918
+|percentage = 32.89
+|change = +8.52
+}}
+{{Election box candidate AU party
+|candidate = Clarke Martin
+|party = Independent
+|votes = 3,317
+|percentage = 8.45
+|change = +8.45
+}}
+{{Election box candidate AU party
+|candidate = Dominic Phillips
+|party = Greens VIC
+|votes = 3,201
+|percentage = 8.15
+|change = −5.62
+}}
+{{Election box candidate AU party
+|candidate = Snezana Redford
+|party = Animal Justice
+|votes = 1,310
+|percentage = 3.34
+|change = +3.34
+}}
+{{Election box candidate AU party
+|candidate = Liz Freeman
+|party = Democratic Labour
+|votes = 1,149
+|percentage = 2.93
+|change = +2.93
+}}
+{{Election box candidate AU party
+|candidate = Creighton King
+|party = Sustainable Australia
+|votes = 609
+|percentage = 1.55
+|change = +1.55
+}}
+{{Election box formal
+|votes = 39,274
+|percentage = 95.18
+|change = −1.29
+}}
+{{Election box informal
+|votes = 1,990
+|percentage = 4.82
+|change = +1.29
+}}
+{{Election box turnout
+|votes = 41,264
+|percentage = 91.66
+|change = −1.74
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Brad Rowswell]]
+|party = Liberal VIC
+|votes = 19,891
+|percentage = 50.65
+|change = −6.69
+}}
+{{Election box candidate AU party
+|candidate = Anita Horvath
+|party = Labor VIC
+|votes = 19,383
+|percentage = 49.35
+|change = +6.69
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −6.69
+}}
+{{Election box end}}
+
+===Shepparton===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Shepparton|Shepparton]]<ref>[https://www.vec.vic.gov.au/Results/State2018/SheppartonDistrict.html State Election 2018: Shepparton District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Suzanna Sheed]]
+|party = Independent
+|votes = 15,856
+|percentage = 38.40
+|change = +5.68
+}}
+{{Election box candidate AU party
+|candidate = Cheryl Hammer
+|party = Liberal VIC
+|votes = 10,967
+|percentage = 26.56
+|change = +26.56
+}}
+{{Election box candidate AU party
+|candidate = Peter Schwarz
+|party = Nationals VIC
+|votes = 5,382
+|percentage = 13.03
+|change = −22.32
+}}
+{{Election box candidate AU party
+|candidate = Bill Heath
+|party = Labor VIC
+|votes = 4,772
+|percentage = 11.56
+|change = −6.32
+}}
+{{Election box candidate AU party
+|candidate = Murray Willaton
+|party = Shooters, Fishers and Farmers
+|votes = 3,314
+|percentage = 8.03
+|change = +8.03
+}}
+{{Election box candidate AU party
+|candidate = Nickee Freeman
+|party = Greens VIC
+|votes = 999
+|percentage = 2.42
+|change = −0.96
+}}
+{{Election box formal
+|votes = 41,290
+|percentage = 94.52
+|change = +0.36
+}}
+{{Election box informal
+|votes = 2,396
+|percentage = 5.48
+|change = −0.36
+}}
+{{Election box turnout
+|votes = 43,686
+|percentage = 89.58
+|change = −3.24
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = Cheryl Hammer
+|party = Liberal VIC
+|votes = 25,484
+|percentage = 61.72
+|change = −1.56
+}}
+{{Election box candidate AU party
+|candidate = Bill Heath
+|party = Labor VIC
+|votes = 15,806
+|percentage = 38.28
+|change = +1.56
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Suzanna Sheed]]
+|party = Independent
+|votes = 22,833
+|percentage = 55.30
+|change = +2.67
+}}
+{{Election box candidate AU party
+|candidate = Cheryl Hammer
+|party = Liberal VIC
+|votes = 18,457
+|percentage = 44.70
+|change = +44.70
+}}
+{{Election box hold AU party
+|winner = Independent
+|swing = N/A
+}}
+{{Election box end}}
+
+===South Barwon===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of South Barwon|South Barwon]]<ref>[https://www.vec.vic.gov.au/Results/State2018/SouthBarwonDistrict.html State Election 2018: South Barwon District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Andrew Katos]]
+|party = Liberal VIC
+|votes = 18,180
+|percentage = 37.61
+|change = −8.64
+}}
+{{Election box candidate AU party
+|candidate = [[Darren Cheeseman]]
+|party = Labor VIC
+|votes = 18,003
+|percentage = 37.25
+|change = +3.86
+}}
+{{Election box candidate AU party
+|candidate = Marian Smedley
+|party = Greens VIC
+|votes = 4,164
+|percentage = 8.62
+|change = −3.70
+}}
+{{Election box candidate AU party
+|candidate = Damien Cole
+|party = Independent
+|votes = 3,699
+|percentage = 7.65
+|change = +7.65
+}}
+{{Election box candidate AU party
+|candidate = Peter Oseckas
+|party = Animal Justice
+|votes = 1,474
+|percentage = 3.05
+|change = +1.14
+}}
+{{Election box candidate AU party
+|candidate = Stephen Campbell
+|party = Democratic Labour
+|votes = 1,461
+|percentage = 3.02
+|change = +1.87
+}}
+{{Election box candidate AU party
+|candidate = Robert Ripa
+|party = Shooters, Fishers and Farmers
+|votes = 998
+|percentage = 2.06
+|change = +2.06
+}}
+{{Election box candidate AU party
+|candidate = David Ball
+|party = Victorian Socialists
+|votes = 355
+|percentage = 0.73
+|change = +0.73
+}}
+{{Election box formal
+|votes = 48,334
+|percentage = 95.50
+|change = −0.59
+}}
+{{Election box informal
+|votes = 2,275
+|percentage = 4.50
+|change = +0.59
+}}
+{{Election box turnout
+|votes = 50,609
+|percentage = 93.30
+|change = −1.60
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Darren Cheeseman]]
+|party = Labor VIC
+|votes = 26,389
+|percentage = 54.60
+|change = +7.46
+}}
+{{Election box candidate AU party
+|candidate = [[Andrew Katos]]
+|party = Liberal VIC
+|votes = 21,945
+|percentage = 45.40
+|change = −7.46
+}}
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +7.46
+}}
+{{Election box end}}
+
+===South-West Coast===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of South-West Coast|South-West Coast]]<ref>[https://www.vec.vic.gov.au/Results/State2018/South-WestCoastDistrict.html State Election 2018: South-West Coast District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Roma Britnell]]
+|party = Liberal VIC
+|votes = 13,297
+|percentage = 32.38
+|change = −24.59
+}}
+{{Election box candidate AU party
+|candidate = Kylie Gaston
+|party = Labor VIC
+|votes = 10,074
+|percentage = 24.53
+|change = −3.68
+}}
+{{Election box candidate AU party
+|candidate = [[James Purcell (politician)|James Purcell]]
+|party = Independent
+|votes = 6,763
+|percentage = 16.47
+|change = +16.47
+}}
+{{Election box candidate AU party
+|candidate = Michael Neoh
+|party = Independent
+|votes = 3,735
+|percentage = 9.10
+|change = +9.10
+}}
+{{Election box candidate AU party
+|candidate = Jim Doukas
+|party = Australian Country
+|votes = 3,352
+|percentage = 8.16
+|change = +8.16
+}}
+{{Election box candidate AU party
+|candidate = Thomas Campbell
+|party = Greens VIC
+|votes = 2,540
+|percentage = 6.19
+|change = −3.61
+}}
+{{Election box candidate AU party
+|candidate = Joseph Purtill
+|party = Democratic Labour
+|votes = 682
+|percentage = 1.66
+|change = +1.66
+}}
+{{Election box candidate AU party
+|candidate = Michael McCluskey
+|party = Independent
+|votes = 384
+|percentage = 0.94
+|change = −0.67
+}}
+{{Election box candidate AU party
+|candidate = Terry Riggs
+|party = Victorian Socialists
+|votes = 238
+|percentage = 0.58
+|change = +0.58
+}}
+{{Election box formal
+|votes = 41,065
+|percentage = 93.31
+|change = −2.65
+}}
+{{Election box informal
+|votes = 2,943
+|percentage = 6.69
+|change = +2.65
+}}
+{{Election box turnout
+|votes = 44,008
+|percentage = 92.65
+|change = −2.28
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Roma Britnell]]
+|party = Liberal VIC
+|votes = 21,483
+|percentage = 52.31
+|change = −8.66
+}}
+{{Election box candidate AU party
+|candidate = Kylie Gaston
+|party = Labor VIC
+|votes = 19,582
+|percentage = 47.69
+|change = +8.66
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −8.66
+}}
+{{Election box end}}
+
+===St Albans===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of St Albans|St Albans]]<ref>[https://www.vec.vic.gov.au/Results/State2018/StAlbansDistrict.html State Election 2018: St Albans District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Natalie Suleyman]]
+|party = Labor VIC
+|votes = 22,355
+|percentage = 59.67
+|change = +3.27
+}}
+{{Election box candidate AU party
+|candidate = [[Trung Luu]]
+|party = Liberal VIC
+|votes = 9,116
+|percentage = 24.33
+|change = −2.55
+}}
+{{Election box candidate AU party
+|candidate = Cylene Magri
+|party = Greens VIC
+|votes = 4,600
+|percentage = 12.28
+|change = +3.13
+}}
+{{Election box candidate AU party
+|candidate = Jenny Isa
+|party = Independent
+|votes = 1,393
+|percentage = 3.72
+|change = +3.72
+}}
+{{Election box formal
+|votes = 37,464
+|percentage = 92.75
+|change = +0.58
+}}
+{{Election box informal
+|votes = 2,927
+|percentage = 7.25
+|change = −0.58
+}}
+{{Election box turnout
+|votes = 40,391
+|percentage = 86.53
+|change = −3.02
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Natalie Suleyman]]
+|party = Labor VIC
+|votes = 26,326
+|percentage = 71.54
+|change = +4.04
+}}
+{{Election box candidate AU party
+|candidate = [[Trung Luu]]
+|party = Liberal VIC
+|votes = 10,475
+|percentage = 28.46
+|change = −4.04
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +4.04
+}}
+{{Election box end}}
+
+===Sunbury===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Sunbury|Sunbury]]<ref>[https://www.vec.vic.gov.au/Results/State2018/SunburyDistrict.html State Election 2018: Sunbury District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Josh Bull]]
+|party = Labor VIC
+|votes = 22,749
+|percentage = 58.40
+|change = +14.30
+}}
+{{Election box candidate AU party
+|candidate = Cassandra Marr
+|party = Liberal VIC
+|votes = 13,178
+|percentage = 33.83
+|change = −2.26
+}}
+{{Election box candidate AU party
+|candidate = Ryan Keable
+|party = Greens VIC
+|votes = 3,028
+|percentage = 7.77
+|change = −0.09
+}}
+{{Election box formal
+|votes = 38,955
+|percentage = 94.02
+|change = −0.28
+}}
+{{Election box informal
+|votes = 2,476
+|percentage = 5.98
+|change = +0.28
+}}
+{{Election box turnout
+|votes = 41,431
+|percentage = 90.88
+|change = −3.04
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Josh Bull]]
+|party = Labor VIC
+|votes = 25,011
+|percentage = 64.33
+|change = +10.03
+}}
+{{Election box candidate AU party
+|candidate = Cassandra Marr
+|party = Liberal VIC
+|votes = 13,868
+|percentage = 35.67
+|change = −10.03
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +10.03
+}}
+{{Election box end}}
+
+===Sydenham===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Sydenham|Sydenham]]<ref>[https://www.vec.vic.gov.au/Results/State2018/SydenhamDistrict.html State Election 2018: Sydenham District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Natalie Hutchins]]
+|party = Labor VIC
+|votes = 26,264
+|percentage = 60.94
+|change = +3.57
+}}
+{{Election box candidate AU party
+|candidate = Maria Kerr
+|party = Liberal VIC
+|votes = 12,303
+|percentage = 28.54
+|change = +0.53
+}}
+{{Election box candidate AU party
+|candidate = Clinton Hare
+|party = Greens VIC
+|votes = 2,754
+|percentage = 6.39
+|change = −0.71
+}}
+{{Election box candidate AU party
+|candidate = Ramanjit Singh
+|party = Independent
+|votes = 1,780
+|percentage = 4.13
+|change = +4.13
+}}
+{{Election box formal
+|votes = 43,101
+|percentage = 92.83
+|change = −0.55
+}}
+{{Election box informal
+|votes = 3,329
+|percentage = 7.17
+|change = +0.55
+}}
+{{Election box turnout
+|votes = 46,430
+|percentage = 91.32
+|change = −2.42
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Natalie Hutchins]]
+|party = Labor VIC
+|votes = 29,018
+|percentage = 67.86
+|change = +1.60
+}}
+{{Election box candidate AU party
+|candidate = Maria Kerr
+|party = Liberal VIC
+|votes = 13,743
+|percentage = 32.14
+|change = −1.60
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.60
+}}
+{{Election box end}}
+
+===Tarneit===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Tarneit|Tarneit]]<ref>[https://www.vec.vic.gov.au/Results/State2018/TarneitDistrict.html State Election 2018: Tarneit District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sarah Connolly (politician)|Sarah Connolly]]
+|party = Labor VIC
+|votes = 25,084
+|percentage = 56.20
+|change = +9.40
+}}
+{{Election box candidate AU party
+|candidate = Glenn Goodfellow
+|party = Liberal VIC
+|votes = 11,460
+|percentage = 25.67
+|change = −0.72
+}}
+{{Election box candidate AU party
+|candidate = Beck Sheffield-Brotherton
+|party = Greens VIC
+|votes = 3,398
+|percentage = 7.61
+|change = −1.40
+}}
+{{Election box candidate AU party
+|candidate = Arnav Sati
+|party = Independent
+|votes = 1,740
+|percentage = 3.90
+|change = +3.90
+}}
+{{Election box candidate AU party
+|candidate = Harkamal Batth
+|party = Independent
+|votes = 1,145
+|percentage = 2.57
+|change = +2.57
+}}
+{{Election box candidate AU party
+|candidate = Aaron An
+|party = Independent
+|votes = 1,006
+|percentage = 2.25
+|change = +2.25
+}}
+{{Election box candidate AU party
+|candidate = Zulfi Syed
+|party = Independent
+|votes = 802
+|percentage = 1.80
+|change = +1.80
+}}
+{{Election box formal
+|votes = 44,635
+|percentage = 92.86
+|change = +0.94
+}}
+{{Election box informal
+|votes = 3,432
+|percentage = 7.14
+|change = −0.94
+}}
+{{Election box turnout
+|votes = 48,067
+|percentage = 89.21
+|change = −3.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Sarah Connolly (politician)|Sarah Connolly]]
+|party = Labor VIC
+|votes = 30,525
+|percentage = 68.02
+|change = +3.44
+}}
+{{Election box candidate AU party
+|candidate = Glenn Goodfellow
+|party = Liberal VIC
+|votes = 14,350
+|percentage = 31.98
+|change = −3.44
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +3.44
+}}
+{{Election box end}}
+
+===Thomastown===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Thomastown|Thomastown]]<ref>[https://www.vec.vic.gov.au/Results/State2018/ThomastownDistrict.html State Election 2018: Thomastown District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bronwyn Halfpenny]]
+|party = Labor VIC
+|votes = 21,397
+|percentage = 61.69
+|change = −5.01
+}}
+{{Election box candidate AU party
+|candidate = Gurdawar Singh
+|party = Liberal VIC
+|votes = 5,420
+|percentage = 15.63
+|change = −1.35
+}}
+{{Election box candidate AU party
+|candidate = Nikola Stavreski
+|party = Independent
+|votes = 1,867
+|percentage = 5.38
+|change = +5.38
+}}
+{{Election box candidate AU party
+|candidate = Alahna Desiato
+|party = Independent
+|votes = 1,552
+|percentage = 4.47
+|change = +4.47
+}}
+{{Election box candidate AU party
+|candidate = Cynthia Smith
+|party = Greens VIC
+|votes = 1,474
+|percentage = 4.25
+|change = −0.95
+}}
+{{Election box candidate AU party
+|candidate = Kath Larkin
+|party = Victorian Socialists
+|votes = 967
+|percentage = 2.79
+|change = +2.79
+}}
+{{Election box candidate AU party
+|candidate = Tess Nagorka-Tsindos
+|party = Animal Justice
+|votes = 861
+|percentage = 2.48
+|change = +2.48
+}}
+{{Election box candidate AU party
+|candidate = Ibrahim Saba
+|party = Independent
+|votes = 593
+|percentage = 1.71
+|change = +1.71
+}}
+{{Election box candidate AU party
+|candidate = David Thirkettle-Watts
+|party = Reason
+|votes = 554
+|percentage = 1.60
+|change = +1.60
+}}
+{{Election box formal
+|votes = 34,685
+|percentage = 87.74
+|change = −5.23
+}}
+{{Election box informal
+|votes = 4,847
+|percentage = 12.26
+|change = +5.23
+}}
+{{Election box turnout
+|votes = 39,532
+|percentage = 88.60
+|change = −3.67
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bronwyn Halfpenny]]
+|party = Labor VIC
+|votes = 26,639
+|percentage = 77.19
+|change = −1.25
+}}
+{{Election box candidate AU party
+|candidate = Gurdawar Singh
+|party = Liberal VIC
+|votes = 7,873
+|percentage = 22.81
+|change = +1.25
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = −1.25
+}}
+{{Election box end}}
+
+===Warrandyte===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Warrandyte|Warrandyte]]<ref>[https://www.vec.vic.gov.au/Results/State2018/WarrandyteDistrict.html State Election 2018: Warrandyte District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|party = Liberal VIC
+|votes = 18,852
+|percentage = 49.76
+|change = −7.13
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth McGrath
+|party = Labor VIC
+|votes = 13,395
+|percentage = 35.36
+|change = +6.14
+}}
+{{Election box candidate AU party
+|candidate = Ben Ramcharan
+|party = Greens VIC
+|votes = 3,927
+|percentage = 10.37
+|change = −0.07
+}}
+{{Election box candidate AU party
+|candidate = Lachlan McGill
+|party = Animal Justice
+|votes = 1,710
+|percentage = 4.51
+|change = +4.51
+}}
+{{Election box formal
+|votes = 37,884
+|percentage = 95.20
+|change = −0.07
+}}
+{{Election box informal
+|votes = 1,909
+|percentage = 4.80
+|change = +0.07
+}}
+{{Election box turnout
+|votes = 39,793
+|percentage = 91.94
+|change = −2.35
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|party = Liberal VIC
+|votes = 20,402
+|percentage = 53.88
+|change = −7.72
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth McGrath
+|party = Labor VIC
+|votes = 17,464
+|percentage = 46.12
+|change = +7.72
+}}
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −7.72
+}}
+{{Election box end}}
+
+===Wendouree===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Wendouree|Wendouree]]<ref>[https://www.vec.vic.gov.au/Results/State2018/WendoureeDistrict.html State Election 2018: Wendouree District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Juliana Addison]]
+|party = Labor VIC
+|votes = 18,616
+|percentage = 49.39
+|change = +6.15
+}}
+{{Election box candidate AU party
+|candidate = Amy Johnson
+|party = Liberal VIC
+|votes = 13,270
+|percentage = 35.21
+|change = −4.45
+}}
+{{Election box candidate AU party
+|candidate = Alice Barnes
+|party = Greens VIC
+|votes = 3,647
+|percentage = 9.68
+|change = −0.31
+}}
+{{Election box candidate AU party
+|candidate = Bryn Hills
+|party = Animal Justice
+|votes = 1,303
+|percentage = 3.46
+|change = +3.46
+}}
+{{Election box candidate AU party
+|candidate = Alison May Smith
+|party = Independent
+|votes = 473
+|percentage = 1.25
+|change = +1.25
+}}
+{{Election box candidate AU party
+|candidate = Jeremy Smith
+|party = Victorian Socialists
+|votes = 382
+|percentage = 1.01
+|change = +1.01
+}}
+{{Election box formal
+|votes = 37,691
+|percentage = 94.38
+|change = −0.75
+}}
+{{Election box informal
+|votes = 2,246
+|percentage = 5.62
+|change = +0.75
+}}
+{{Election box turnout
+|votes = 39,937
+|percentage = 91.65
+|change = −2.54
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Juliana Addison]]
+|party = Labor VIC
+|votes = 22,751
+|percentage = 60.26
+|change = +4.47
+}}
+{{Election box candidate AU party
+|candidate = Amy Johnson
+|party = Liberal VIC
+|votes = 15,005
+|percentage = 39.74
+|change = −4.47
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +4.47
+}}
+{{Election box end}}
+
+===Werribee===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Werribee|Werribee]]<ref>[https://www.vec.vic.gov.au/Results/State2018/WerribeeDistrict.html State Election 2018: Werribee District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Pallas]]
+|party = Labor VIC
+|votes = 17,539
+|percentage = 45.41
+|change = −11.20
+}}
+{{Election box candidate AU party
+|candidate = Joe Garra
+|party = Independent
+|votes = 7,685
+|percentage = 19.90
+|change = +19.90
+}}
+{{Election box candidate AU party
+|candidate = Gayle Murphy
+|party = Liberal VIC
+|votes = 6,641
+|percentage = 17.19
+|change = −11.55
+}}
+{{Election box candidate AU party
+|candidate = Jay Dessi
+|party = Greens VIC
+|votes = 2,522
+|percentage = 6.53
+|change = −1.96
+}}
+{{Election box candidate AU party
+|candidate = [[Rachel Carling-Jenkins]]
+|party = Independent
+|votes = 2,086
+|percentage = 5.40
+|change = +5.40
+}}
+{{Election box candidate AU party
+|candidate = Kathryn Breakwell
+|party = Democratic Labour
+|votes = 1,175
+|percentage = 3.04
+|change = +3.04
+}}
+{{Election box candidate AU party
+|candidate = Pratibha Sharma
+|party = Independent
+|votes = 628
+|percentage = 1.63
+|change = +1.63
+}}
+{{Election box candidate AU party
+|candidate = Thanh Nga Ly
+|party = Independent
+|votes = 346
+|percentage = 0.90
+|change = +0.90
+}}
+{{Election box formal
+|votes = 38,622
+|percentage = 93.25
+|change = −0.38
+}}
+{{Election box informal
+|votes = 2,796
+|percentage = 6.75
+|change = +0.38
+}}
+{{Election box turnout
+|votes = 41,418
+|percentage = 89.49
+|change = −3.25
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim Pallas]]
+|party = Labor VIC
+|votes = 24,209
+|percentage = 62.55
+|change = −3.10
+}}
+{{Election box candidate AU party
+|candidate = Gayle Murphy
+|party = Liberal VIC
+|votes = 14,494
+|percentage = 37.45
+|change = +3.10
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Tim Pallas]]
+|party = Labor VIC
+|votes = 22,701
+|percentage = 58.78
+|change = -6.92
+}}
+{{Election box candidate AU party
+|candidate = Joe Garra
+|party = Independent
+|votes = 15,921
+|percentage = 41.22
+|change = +41.22
+}}
+{{Election box hold AU party
+|winner = Labor
+|swing = N/A
+}}
+{{Election box end}}
+
+===Williamstown===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Williamstown|Williamstown]]<ref>[https://www.vec.vic.gov.au/Results/State2018/WilliamstownDistrict.html State Election 2018: Williamstown District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Melissa Horne]]
+|party = Labor VIC
+|votes = 21,839
+|percentage = 50.36
+|change = +5.72
+}}
+{{Election box candidate AU party
+|candidate = Pallavee Joshi
+|party = Liberal VIC
+|votes = 7,832
+|percentage = 18.06
+|change = −9.98
+}}
+{{Election box candidate AU party
+|candidate = Sam Long
+|party = Greens VIC
+|votes = 6,960
+|percentage = 16.05
+|change = −4.67
+}}
+{{Election box candidate AU party
+|candidate = Peter Hemphill
+|party = Independent
+|votes = 4,407
+|percentage = 10.16
+|change = +10.16
+}}
+{{Election box candidate AU party
+|candidate = Virginia Saint-James
+|party = Animal Justice
+|votes = 1,251
+|percentage = 2.88
+|change = +2.88
+}}
+{{Election box candidate AU party
+|candidate = Lisa Bentley
+|party = Independent
+|votes = 1,081
+|percentage = 2.49
+|change = +2.49
+}}
+{{Election box formal
+|votes = 43,370
+|percentage = 95.23
+|change = +0.24
+}}
+{{Election box informal
+|votes = 2,173
+|percentage = 4.77
+|change = −0.24
+}}
+{{Election box turnout
+|votes = 45,543
+|percentage = 89.44
+|change = −2.65
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Melissa Horne]]
+|party = Labor VIC
+|votes = 31,273
+|percentage = 72.07
+|change = +5.53
+}}
+{{Election box candidate AU party
+|candidate = Pallavee Joshi
+|party = Liberal VIC
+|votes = 12,118
+|percentage = 27.93
+|change = −5.53
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +5.53
+}}
+{{Election box end}}
+
+===Yan Yean===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Yan Yean|Yan Yean]]<ref>[https://www.vec.vic.gov.au/Results/State2018/YanYeanDistrict.html State Election 2018: Yan Yean District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Danielle Green]]
+|party = Labor VIC
+|votes = 26,717
+|percentage = 54.30
+|change = +11.29
+}}
+{{Election box candidate AU party
+|candidate = Meralyn Klein
+|party = Liberal VIC
+|votes = 13,324
+|percentage = 27.08
+|change = −14.77
+}}
+{{Election box candidate AU party
+|candidate = Hugh McKinnon
+|party = Greens VIC
+|votes = 3,354
+|percentage = 6.82
+|change = −0.42
+}}
+{{Election box candidate AU party
+|candidate = David Snelling
+|party = Shooters, Fishers and Farmers
+|votes = 2,244
+|percentage = 4.56
+|change = +4.56
+}}
+{{Election box candidate AU party
+|candidate = Arthur Bablis
+|party = Democratic Labour
+|votes = 1,845
+|percentage = 3.75
+|change = +3.75
+}}
+{{Election box candidate AU party
+|candidate = Siobhann Brown
+|party = Liberty Alliance
+|votes = 1,232
+|percentage = 2.50
+|change = +2.50
+}}
+{{Election box candidate AU party
+|candidate = Yassin Albarri
+|party = Independent
+|votes = 254
+|percentage = 0.52
+|change = +0.52
+}}
+{{Election box candidate AU party
+|candidate = Munish Bansal
+|party = Independent
+|votes = 234
+|percentage = 0.48
+|change = +0.48
+}}
+{{Election box formal
+|votes = 49,204
+|percentage = 92.50
+|change = −2.39
+}}
+{{Election box informal
+|votes = 3,987
+|percentage = 7.50
+|change = +2.39
+}}
+{{Election box turnout
+|votes = 53,191
+|percentage = 91.46
+|change = −3.90
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Danielle Green]]
+|party = Labor VIC
+|votes = 32,999
+|percentage = 67.03
+|change = +13.37
+}}
+{{Election box candidate AU party
+|candidate = Meralyn Klein
+|party = Liberal VIC
+|votes = 16,234
+|percentage = 32.97
+|change = −13.37
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +13.37
+}}
+{{Election box end}}
+
+===Yuroke===
+{{Election box begin
+|title=[[2018 Victorian state election]]: [[Electoral district of Yuroke|Yuroke]]<ref>[https://www.vec.vic.gov.au/Results/State2018/YurokeDistrict.html State Election 2018: Yuroke District], VEC.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ros Spence]]
+|party = Labor VIC
+|votes = 28,519
+|percentage = 59.42
+|change = +5.33
+}}
+{{Election box candidate AU party
+|candidate = Jim Overend
+|party = Liberal VIC
+|votes = 12,692
+|percentage = 26.44
+|change = +2.83
+}}
+{{Election box candidate AU party
+|candidate = Louise Sampson
+|party = Greens VIC
+|votes = 3,070
+|percentage = 6.40
+|change = +0.38
+}}
+{{Election box candidate AU party
+|candidate = Golda Zogheib
+|party = Independent
+|votes = 2,102
+|percentage = 4.38
+|change = +4.38
+}}
+{{Election box candidate AU party
+|candidate = Emma Dook
+|party = Victorian Socialists
+|votes = 1,612
+|percentage = 3.36
+|change = +3.36
+}}
+{{Election box formal
+|votes = 47,995
+|percentage = 93.11
+|change = −0.39
+}}
+{{Election box informal
+|votes = 3,549
+|percentage = 6.89
+|change = +0.39
+}}
+{{Election box turnout
+|votes = 51,544
+|percentage = 88.76
+|change = −3.68
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ros Spence]]
+|party = Labor VIC
+|votes = 33,730
+|percentage = 70.26
+|change = +1.74
+}}
+{{Election box candidate AU party
+|candidate = Jim Overend
+|party = Liberal VIC
+|votes = 14,278
+|percentage = 29.74
+|change = −1.74
+}}
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.74
+}}
+{{Election box end}}
+
+==References==
+{{reflist}}
+
+[[Category:Results of Victorian state elections]]
+[[Category:2018 in Victoria (state)]]
+[[Category:2018 Victorian state election]]

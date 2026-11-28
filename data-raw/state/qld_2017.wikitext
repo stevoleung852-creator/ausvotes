@@ -1,0 +1,7302 @@
+{{Use dmy dates|date=January 2018}}
+{{Use Australian English|date=January 2018}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title = Queensland state election, 25 November 2017<ref name="ECQResults">{{cite web|url=https://results.ecq.qld.gov.au/elections/state/State2017/results/summary.html|title=2017 State General Election Results|work=Electoral Commission of Queensland|accessdate=9 December 2017}}</ref><ref name=abcresults>{{cite web|title=Qld Election 2017|url=http://www.abc.net.au/news/qld-election-2017/results/|website=ABC Elections|accessdate=9 December 2017}}</ref>
+| house = [[Legislative Assembly of Queensland|Legislative Assembly]]
+| series = Queensland state election
+| back = 2015
+| forward = 2020
+| enrolled = 3,229,536
+| total_votes = 2,826,613
+| turnout % = 87.52
+| turnout chg = −2.37
+| informal = 122,672
+| informal % = 4.34
+| informal chg = +2.23
+}}
+{{Australian elections/Party summary|
+  |party_id = Labor QLD
+  |votes = 957,890
+  |votes % = 35.43
+  |votes chg = –2.05
+  |seats = 48
+  |seats held = +4
+}}
+{{Australian elections/Party summary|
+  |party_id = Liberal National
+  |votes = 911,019
+  |votes % = 33.69
+  |votes chg = –7.63
+  |seats = 39
+  |seats held = −3
+}}
+{{Australian elections/Party summary|
+  |party_id = One Nation
+  |votes = 371,193
+  |votes % = 13.73
+  |votes chg = +12.81
+  |seats = 1
+  |seats held = +1
+}}
+{{Australian elections/Party summary|
+  |party_id = Greens QLD
+  |votes = 270,263
+  |votes % = 10.00
+  |votes chg = +1.57
+  |seats = 1
+  |seats held = +1
+}}
+{{Australian elections/Party summary|
+  |party_id = Katter's Australian Party
+  |votes = 62,613
+  |votes % = 2.32
+  |votes chg = +0.39
+  |seats = 3
+  |seats held = +1
+}}
+{{Australian elections/Party summary|
+  |party_id = Consumer Rights
+  |votes = 7,167
+  |votes % = 0.27
+  |votes chg = +0.27
+  |seats = 0
+  |seats held = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id = Independent
+  |votes = 123,796
+  |votes % = 4.58
+  |votes chg = +0.95
+  |seats = 1
+  |seats held = ±0
+}}
+{{Australian elections/Total row |
+  |total_votes = 2,703,941
+  |total_seats = 93
+}}
+{{Australian elections/End}}
+This is a list of [[Electoral districts of Queensland|electoral district]] results for the [[2017 Queensland state election|Queensland 2017 election]].
+
+Due to the redistribution of electoral boundaries for this election, swings are based on notional margins and percentages calculated by [[Antony Green]] of the [[Australian Broadcasting Corporation]].<ref name="redistribution">{{cite news|last1=Green|first1=Antony|title=2017 Queensland State Redistribution|url=http://www.abc.net.au/news/elections/qld-redistribution-2017/|accessdate=11 December 2017|publisher=ABC}}</ref>
+
+==Results by electoral district==
+
+===Algester===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Algester|Algester]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district1.html 2017 State General Election - Algester - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Leeanne Enoch]]
+|party = Labor QLD
+|votes = 14,424
+|percentage = 51.9
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Clinton Pattison
+|party = Liberal National
+|votes = 6,025
+|percentage = 21.7
+|change = −15.1
+}}
+{{Election box candidate AU party
+|candidate = Darryl Lanyon
+|party = One Nation
+|votes = 5,055
+|percentage = 18.2
+|change = +18.2
+}}
+{{Election box candidate AU party
+|candidate = Patsy O'Brien
+|party = Greens QLD
+|votes = 2,277
+|percentage = 8.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 27,781
+|percentage = 94.8
+|change = −2.8
+}}
+{{Election box informal
+|votes = 1,537
+|percentage = 5.2
+|change = +2.8
+}}
+{{Election box turnout
+|votes = 29,318
+|percentage = 87.1
+|change = −1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leeanne Enoch]]
+|party = Labor QLD
+|votes = 17,898
+|percentage = 64.4
+|change = +4.8
+}}
+{{Election box candidate AU party|
+|candidate = Clinton Pattison
+|party = Liberal National
+|votes = 9,883
+|percentage = 35.6
+|change = −4.8
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +4.8
+}}
+{{Election box end}}
+
+===Aspley===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Aspley|Aspley]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district2.html 2017 State General Election - Aspley - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tracy Davis]]
+|party = Liberal National
+|votes = 12,757
+|percentage = 39.7
+|change = −10.3
+}}
+{{Election box candidate AU party
+|candidate = [[Bart Mellish]]
+|party = Labor QLD
+|votes = 12,046
+|percentage = 37.5
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = Shaun Byrne
+|party = One Nation
+|votes = 3,081
+|percentage = 9.6
+|change = +9.6
+}}
+{{Election box candidate AU party
+|candidate = James Hansen
+|party = Greens QLD
+|votes = 3,037
+|percentage = 9.5
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Zachary King
+|party = Independent
+|votes = 494
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Neil Skilbeck
+|party = Consumer Rights
+|votes = 458
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Steve Ross
+|party = Independent
+|votes = 235
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 32,108
+|percentage = 96.2
+|change = −2.1
+}}
+{{Election box informal
+|votes = 1,278
+|percentage = 3.8
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 33,386
+|percentage = 90.5
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Bart Mellish]]
+|party = Labor QLD
+|votes = 16,430
+|percentage = 51.2
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Tracy Davis]]
+|party = Liberal National
+|votes = 15,678
+|percentage = 48.8
+|change = −4.3
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +4.3
+}}
+{{Election box end}}
+
+===Bancroft===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Bancroft|Bancroft]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district3.html 2017 State General Election - Bancroft - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Chris Whiting]]
+|party = Labor QLD
+|votes = 12,252
+|percentage = 43.0
+|change = −7.2
+}}
+{{Election box candidate AU party
+|candidate = Kara Thomas
+|party = Liberal National
+|votes = 7,631
+|percentage = 26.8
+|change = −10.7
+}}
+{{Election box candidate AU party
+|candidate = Chris Boulis
+|party = One Nation
+|votes = 5,438
+|percentage = 19.1
+|change = +19.1
+}}
+{{Election box candidate AU party
+|candidate = Simone Dejun
+|party = Greens QLD
+|votes = 1,772
+|percentage = 6.2
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Barry Grant
+|party = Independent
+|votes = 1,425
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box formal
+|votes = 28,518
+|percentage = 95.7
+|change = −2.1
+}}
+{{Election box informal
+|votes = 1,270
+|percentage = 4.3
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 29,788
+|percentage = 87.5
+|change = +6.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Chris Whiting]]
+|party = Labor QLD
+|votes = 16,029
+|percentage = 56.2
+|change = −2.1
+}}
+{{Election box candidate AU party|
+|candidate = Kara Thomas
+|party = Liberal National
+|votes = 12,489
+|percentage = 43.8
+|change = +2.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −2.1
+}}
+{{Election box end}}
+
+===Barron River===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Barron River|Barron River]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district4.html 2017 State General Election - Barron River - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Craig Crawford (politician)|Craig Crawford]]
+|party = Labor QLD
+|votes = 9,497
+|percentage = 33.5
+|change = −6.0
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Trout (Australian politician)|Michael Trout]]
+|party = Liberal National
+|votes = 8,686
+|percentage = 30.6
+|change = −10.4
+}}
+{{Election box candidate AU party
+|candidate = Andrew Schebella
+|party = One Nation
+|votes = 4,760
+|percentage = 16.8
+|change = +16.8
+}}
+{{Election box candidate AU party
+|candidate = Cameron Boyd
+|party = Greens QLD
+|votes = 3,551
+|percentage = 12.5
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Cheryl Tonkin
+|party = Independent
+|votes = 1,039
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Andrew Hodgetts
+|party = Independent
+|votes = 826
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal
+|votes = 28,359
+|percentage = 95.4
+|change = −2.5
+}}
+{{Election box informal
+|votes = 1,380
+|percentage = 4.6
+|change = +2.5
+}}
+{{Election box turnout
+|votes = 29,739
+|percentage = 84.0
+|change = −3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Craig Crawford (politician)|Craig Crawford]]
+|party = Labor QLD
+|votes = 14,707
+|percentage = 51.9
+|change = −1.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Trout (Australian politician)|Michael Trout]]
+|party = Liberal National
+|votes = 13,652
+|percentage = 48.1
+|change = +1.7
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −1.7
+}}
+{{Election box end}}
+
+===Bonney===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Bonney|Bonney]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district5.html 2017 State General Election - Bonney - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sam O'Connor]]
+|party = Liberal National
+|votes = 11,405
+|percentage = 43.9
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Rowan Holzberger
+|party = Labor QLD
+|votes = 9,279
+|percentage = 35.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Amin Javanmard
+|party = Greens QLD
+|votes = 2,540
+|percentage = 9.8
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Robert Buegge
+|party = Independent
+|votes = 1,680
+|percentage = 6.5
+|change = +6.5
+}}
+{{Election box candidate AU party
+|candidate = Ron Nightingale
+|party = Independent
+|votes = 1,095
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box formal
+|votes = 25,999
+|percentage = 94.1
+|change = −3.1
+}}
+{{Election box informal
+|votes = 1,633
+|percentage = 5.9
+|change = +3.1
+}}
+{{Election box turnout
+|votes = 27,632
+|percentage = 83.2
+|change = −1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Sam O'Connor]]
+|party = Liberal National
+|votes = 13,023
+|percentage = 52.2
+|change = −0.0
+}}
+{{Election box candidate AU party|
+|candidate = Rowan Holzberger
+|party = Labor QLD
+|votes = 11,937
+|percentage = 47.8
+|change = +0.0
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −0.0
+}}
+{{Election box end}}
+
+===Broadwater===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Broadwater|Broadwater]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district6.html 2017 State General Election - Broadwater - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Crisafulli]]
+|party = Liberal National
+|votes = 13,499
+|percentage = 48.5
+|change = −8.5
+}}
+{{Election box candidate AU party
+|candidate = Peter Flori
+|party = Labor QLD
+|votes = 6,477
+|percentage = 23.3
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Brenden Ball
+|party = One Nation
+|votes = 5,959
+|percentage = 21.4
+|change = +18.6
+}}
+{{Election box candidate AU party
+|candidate = Daniel Kwon
+|party = Greens QLD
+|votes = 1,908
+|percentage = 6.9
+|change = +1.1
+}}
+{{Election box formal
+|votes = 27,843
+|percentage = 96.2
+|change = −1.6
+}}
+{{Election box informal
+|votes = 1,100
+|percentage = 3.8
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 28,943
+|percentage = 86.4
+|change = +7.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Crisafulli]]
+|party = Liberal National
+|votes = 18,928
+|percentage = 68.0
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = Peter Flori
+|party = Labor QLD
+|votes = 8,915
+|percentage = 32.0
+|change = −1.7
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +1.7
+}}
+{{Election box end}}
+
+===Buderim===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Buderim|Buderim]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district7.html 2017 State General Election - Buderim - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Brent Mickelberg]]
+|party = Liberal National
+|votes = 10,911
+|percentage = 36.9
+|change = −15.3
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Dickson]]
+|party = One Nation
+|votes = 8,452
+|percentage = 28.6
+|change = +28.6
+}}
+{{Election box candidate AU party
+|candidate = Ken MacKenzie
+|party = Labor QLD
+|votes = 6,638
+|percentage = 22.4
+|change = −1.2
+}}
+{{Election box candidate AU party
+|candidate = Tracy Burton
+|party = Greens QLD
+|votes = 3,587
+|percentage = 12.1
+|change = +1.2
+}}
+{{Election box formal
+|votes = 29,588
+|percentage = 96.4
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,091
+|percentage = 3.6
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 30,679
+|percentage = 88.1
+|change = +4.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Brent Mickelberg]]
+|party = Liberal National
+|votes = 18,169
+|percentage = 61.4
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Ken MacKenzie
+|party = Labor QLD
+|votes = 11,419
+|percentage = 38.6
+|change = +0.4
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −0.4
+}}
+{{Election box end}}
+
+===Bulimba===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Bulimba|Bulimba]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district8.html 2017 State General Election - Bulimba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Di Farmer]]
+|party = Labor QLD
+|votes = 15,678
+|percentage = 48.9
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Fiona Ward
+|party = Liberal National
+|votes = 11,080
+|percentage = 34.5
+|change = −7.3
+}}
+{{Election box candidate AU party
+|candidate = Felicity Jodell
+|party = Greens QLD
+|votes = 4,211
+|percentage = 13.1
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Bernadette Le Goullon
+|party = Independent
+|votes = 642
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Angus Jell
+|party = [[Independent politician|Ind]]. People Decide
+|party style = people's party
+|votes = 471
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 32,082
+|percentage = 96.6
+|change = −2.0
+}}
+{{Election box informal
+|votes = 1,140
+|percentage = 3.4
+|change = +2.0
+}}
+{{Election box turnout
+|votes = 33,222
+|percentage = 87.8
+|change = +1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Di Farmer]]
+|party = Labor QLD
+|votes = 19,499
+|percentage = 60.8
+|change = +4.7
+}}
+{{Election box candidate AU party|
+|candidate = Fiona Ward
+|party = Liberal National
+|votes = 12,583
+|percentage = 39.2
+|change = −4.7
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +4.7
+}}
+{{Election box end}}
+
+===Bundaberg===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Bundaberg|Bundaberg]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district9.html 2017 State General Election - Bundaberg - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Batt (politician)|David Batt]]
+|party = Liberal National
+|votes = 10,578
+|percentage = 35.5
+|change = −6.9
+}}
+{{Election box candidate AU party
+|candidate = [[Leanne Donaldson]]
+|party = Labor QLD
+|votes = 10,232
+|percentage = 34.4
+|change = −4.2
+}}
+{{Election box candidate AU party
+|candidate = Jane Truscott
+|party = One Nation
+|votes = 6,681
+|percentage = 22.4
+|change = +22.4
+}}
+{{Election box candidate AU party
+|candidate = Marianne Buchanan
+|party = Greens QLD
+|votes = 1,050
+|percentage = 3.5
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = [[Alan Corbett]]
+|party = Independent
+|votes = 681
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Richard Glass
+|party = Independent
+|votes = 313
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Richard Smith
+|party = Independent
+|votes = 248
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 29,783
+|percentage = 95.3
+|change = −2.5
+}}
+{{Election box informal
+|votes = 1,476
+|percentage = 4.7
+|change = +2.5
+}}
+{{Election box turnout
+|votes = 31,259
+|percentage = 89.9
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Batt (politician)|David Batt]]
+|party = Liberal National
+|votes = 16,142
+|percentage = 54.2
+|change = +4.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Leanne Donaldson]]
+|party = Labor QLD
+|votes = 13,641
+|percentage = 45.8
+|change = −4.7
+}}
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +4.7
+}}
+{{Election box end}}
+
+===Bundamba===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Bundamba|Bundamba]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district10.html 2017 State General Election - Bundamba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jo-Ann Miller]]
+|party = Labor QLD
+|votes = 13,883
+|percentage = 53.3
+|change = −11.8
+}}
+{{Election box candidate AU party
+|candidate = Patrick Herbert
+|party = Liberal National
+|votes = 3,949
+|percentage = 15.2
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = Michelle Duncan
+|party = Greens QLD
+|votes = 2,842
+|percentage = 10.9
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = [[Patricia Petersen]]
+|party = Independent
+|votes = 2,599
+|percentage = 10.0
+|change = +10.0
+}}
+{{Election box candidate AU party
+|candidate = Shan-Ju Lin
+|party = Independent
+|votes = 1,413
+|percentage = 5.4
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = Trevor Judd
+|party = Independent
+|votes = 1,338
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box formal
+|votes = 26,024
+|percentage = 91.8
+|change = −5.9
+}}
+{{Election box informal
+|votes = 2,337
+|percentage = 8.2
+|change = +5.9
+}}
+{{Election box turnout
+|votes = 28,361
+|percentage = 84.3
+|change = +3.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jo-Ann Miller]]
+|party = Labor QLD
+|votes = 18,621
+|percentage = 71.6
+|change = −4.3
+}}
+{{Election box candidate AU party|
+|candidate = Patrick Herbert
+|party = Liberal National
+|votes = 7,403
+|percentage = 28.5
+|change = +4.3
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −4.3
+}}
+{{Election box end}}
+
+===Burdekin===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Burdekin|Burdekin]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district11.html 2017 State General Election - Burdekin - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Brunker (politician)|Michael Brunker]]
+|party = Labor QLD
+|votes = 10,524
+|percentage = 36.0
+|change = +4.6
+}}
+{{Election box candidate AU party
+|candidate = [[Dale Last]]
+|party = Liberal National
+|votes = 9,274
+|percentage = 31.7
+|change = −3.0
+}}
+{{Election box candidate AU party
+|candidate = [[Sam Cox (Australian politician)|Sam Cox]]
+|party = One Nation
+|votes = 8,587
+|percentage = 29.3
+|change = +26.0
+}}
+{{Election box candidate AU party
+|candidate = Mathew Bing
+|party = Greens QLD
+|votes = 880
+|percentage = 3.0
+|change = +0.6
+}}
+{{Election box formal
+|votes = 29,265
+|percentage = 96.7
+|change = −1.6
+}}
+{{Election box informal
+|votes = 997
+|percentage = 3.3
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 30,262
+|percentage = 88.2
+|change = +1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dale Last]]
+|party = Liberal National
+|votes = 14,866
+|percentage = 50.8
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Brunker (politician)|Michael Brunker]]
+|party = Labor QLD
+|votes = 14,399
+|percentage = 49.2
+|change = −2.2
+}}
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +2.2
+}}
+{{Election box end}}
+
+===Burleigh===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Burleigh|Burleigh]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district12.html 2017 State General Election - Burleigh - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|party = Liberal National
+|votes = 13,717
+|percentage = 49.7
+|change = +3.9
+}}
+{{Election box candidate AU party
+|candidate = Gail Hislop
+|party = Labor QLD
+|votes = 9,435
+|percentage = 34.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|candidate = Peter Burgoyne
+|party = Greens QLD
+|votes = 4,434
+|percentage = 16.1
+|change = +5.2
+}}
+{{Election box formal
+|votes = 27,586
+|percentage = 94.4
+|change = −2.9
+}}
+{{Election box informal
+|votes = 1,625
+|percentage = 5.6
+|change = +2.9
+}}
+{{Election box turnout
+|votes = 29,211
+|percentage = 83.9
+|change = −1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|party = Liberal National
+|votes = 15,132
+|percentage = 54.9
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Gail Hislop
+|party = Labor QLD
+|votes = 12,454
+|percentage = 45.2
+|change = +0.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −0.6
+}}
+{{Election box end}}
+
+===Burnett===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Burnett|Burnett]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district13.html 2017 State General Election - Burnett - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|party = Liberal National
+|votes = 12,570
+|percentage = 42.4
+|change = −4.1
+}}
+{{Election box candidate AU party
+|candidate = Ashley Lynch
+|party = One Nation
+|votes = 7,907
+|percentage = 26.7
+|change = +26.7
+}}
+{{Election box candidate AU party
+|candidate = Lee Harvey
+|party = Labor QLD
+|votes = 7,491
+|percentage = 25.3
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Tim Roberts
+|party = Greens QLD
+|votes = 1,646
+|percentage = 5.6
+|change = +0.7
+}}
+{{Election box formal
+|votes = 29,614
+|percentage = 96.1
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,205
+|percentage = 3.9
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 30,819
+|percentage = 90.6
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|party = Liberal National
+|votes = 17,962
+|percentage = 60.7
+|change = +4.1
+}}
+{{Election box candidate AU party|
+|candidate = Lee Harvey
+|party = Labor QLD
+|votes = 11,652
+|percentage = 39.4
+|change = −4.1
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +4.1
+}}
+{{Election box end}}
+
+===Cairns===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Cairns|Cairns]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district14.html 2017 State General Election - Cairns - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Healy (politician)|Michael Healy]]
+|party = Labor QLD
+|votes = 8,649
+|percentage = 30.4
+|change = −14.0
+}}
+{{Election box candidate AU party
+|candidate = Sam Marino
+|party = Liberal National
+|votes = 7,871
+|percentage = 27.7
+|change = −9.7
+}}
+{{Election box candidate AU party
+|candidate = [[Rob Pyne]]
+|party = Independent
+|votes = 5,440
+|percentage = 19.2
+|change = +19.2
+}}
+{{Election box candidate AU party
+|candidate = Ian Hodge
+|party = One Nation
+|votes = 4,157
+|percentage = 14.6
+|change = +14.6
+}}
+{{Election box candidate AU party
+|candidate = Aaron McDonald
+|party = Greens QLD
+|votes = 2,290
+|percentage = 8.1
+|change = +0.3
+}}
+{{Election box formal
+|votes = 28,407
+|percentage = 95.9
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,206
+|percentage = 4.1
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 29,613
+|percentage = 81.0
+|change = −0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Healy (politician)|Michael Healy]]
+|party = Labor QLD
+|votes = 15,167
+|percentage = 53.4
+|change = −4.1
+}}
+{{Election box candidate AU party|
+|candidate = Sam Marino
+|party = Liberal National
+|votes = 13,240
+|percentage = 46.6
+|change = +4.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −4.1
+}}
+{{Election box end}}
+
+===Callide===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Callide|Callide]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district15.html 2017 State General Election - Callide - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Colin Boyce]]
+|party = Liberal National
+|votes = 9,663
+|percentage = 33.4
+|change = −11.5
+}}
+{{Election box candidate AU party
+|candidate = Sharon Lohse
+|party = One Nation
+|votes = 7,408
+|percentage = 25.6
+|change = +25.6
+}}
+{{Election box candidate AU party
+|candidate = Darren Blackwood
+|party = Labor QLD
+|votes = 6,404
+|percentage = 22.2
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Robbie Radel
+|party = Katter's Australian Party
+|votes = 3,761
+|percentage = 13.0
+|change = +13.0
+}}
+{{Election box candidate AU party
+|candidate = Jaiben Baker
+|party = Greens QLD
+|votes = 987
+|percentage = 3.4
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Sandra Anderson
+|party = Independent
+|votes = 682
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box formal
+|votes = 28,905
+|percentage = 96.4
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,089
+|percentage = 3.6
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 29,994
+|percentage = 89.4
+|change = −1.8
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/call</ref><ref>https://www.abc.net.au/news/elections/qld/2017/guide/call</ref>
+{{Election box candidate AU party|
+|candidate = [[Colin Boyce]]
+|party = Liberal National
+|votes =
+|percentage = 61.6
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = Darren Blackwood
+|party = Labor QLD
+|votes =
+|percentage = 38.4
+|change = −1.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Colin Boyce]]
+|party = Liberal National
+|votes = 16,220
+|percentage = 56.1
+|change = −3.7
+}}
+{{Election box candidate AU party|
+|candidate = Sharon Lohse
+|party = One Nation
+|votes = 12,685
+|percentage = 43.9
+|change = +43.9
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −3.7
+}}
+{{Election box end}}
+
+===Caloundra===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Caloundra|Caloundra]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district16.html 2017 State General Election - Caloundra - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark McArdle]]
+|party = Liberal National
+|votes = 11,068
+|percentage = 38.0
+|change = −6.7
+}}
+{{Election box candidate AU party
+|candidate = [[Jason Hunt]]
+|party = Labor QLD
+|votes = 8,348
+|percentage = 28.7
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = Rod Jones
+|party = One Nation
+|votes = 6,576
+|percentage = 22.6
+|change = +22.6
+}}
+{{Election box candidate AU party
+|candidate = Marcus Finch
+|party = Greens QLD
+|votes = 3,098
+|percentage = 10.6
+|change = +0.9
+}}
+{{Election box formal
+|votes = 29,090
+|percentage = 95.9
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,234
+|percentage = 4.1
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 30,324
+|percentage = 88.5
+|change = +3.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark McArdle]]
+|party = Liberal National
+|votes = 15,536
+|percentage = 53.4
+|change = −1.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Jason Hunt]]
+|party = Labor QLD
+|votes = 13,554
+|percentage = 46.6
+|change = +1.3
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −1.3
+}}
+{{Election box end}}
+
+===Capalaba===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Capalaba|Capalaba]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district17.html 2017 State General Election - Capalaba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Don Brown (Australian politician)|Don Brown]]
+|party = Labor QLD
+|votes = 13,065
+|percentage = 43.0
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Cameron Leafe
+|party = Liberal National
+|votes = 7,696
+|percentage = 25.3
+|change = −14.8
+}}
+{{Election box candidate AU party
+|candidate = Paul Taylor
+|party = One Nation
+|votes = 5,922
+|percentage = 19.5
+|change = +19.5
+}}
+{{Election box candidate AU party
+|candidate = Joshua Sanderson
+|party = Greens QLD
+|votes = 2,563
+|percentage = 8.4
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Jason Lavender
+|party = Independent
+|votes = 1,166
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box formal
+|votes = 30,412
+|percentage = 95.7
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,360
+|percentage = 4.3
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 31,772
+|percentage = 88.5
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Don Brown (Australian politician)|Don Brown]]
+|party = Labor QLD
+|votes = 17,948
+|percentage = 57.9
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Cameron Leafe
+|party = Liberal National
+|votes = 13,073
+|percentage = 42.1
+|change = −1.4
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +1.4
+}}
+{{Election box end}}
+
+===Chatsworth===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Chatsworth|Chatsworth]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district18.html 2017 State General Election - Chatsworth - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Minnikin]]
+|party = Liberal National
+|votes = 14,993
+|percentage = 49.8
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Paul Keene
+|party = Labor QLD
+|votes = 11,442
+|percentage = 38.0
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Dave Nelson
+|party = Greens QLD
+|votes = 3,655
+|percentage = 12.1
+|change = +3.6
+}}
+{{Election box formal
+|votes = 30,090
+|percentage = 95.9
+|change = −2.4
+}}
+{{Election box informal
+|votes = 1,280
+|percentage = 4.1
+|change = +2.4
+}}
+{{Election box turnout
+|votes = 31,370
+|percentage = 90.1
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steve Minnikin]]
+|party = Liberal National
+|votes = 15,918
+|percentage = 52.9
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Paul Keene
+|party = Labor QLD
+|votes = 14,172
+|percentage = 47.1
+|change = +0.4
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −0.4
+}}
+{{Election box end}}
+
+===Clayfield===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Clayfield|Clayfield]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district19.html 2017 State General Election - Clayfield - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Nicholls]]
+|party = Liberal National
+|votes = 15,359
+|percentage = 47.8
+|change = −4.8
+}}
+{{Election box candidate AU party
+|candidate = Philip Anthony
+|party = Labor QLD
+|votes = 10,559
+|percentage = 32.9
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Claire Ogden
+|party = Greens QLD
+|votes = 6,190
+|percentage = 19.3
+|change = +7.3
+}}
+{{Election box formal
+|votes = 32,108
+|percentage = 96.2
+|change = −2.2
+}}
+{{Election box informal
+|votes = 1,256
+|percentage = 3.8
+|change = +2.2
+}}
+{{Election box turnout
+|votes = 33,364
+|percentage = 86.8
+|change = +1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Nicholls]]
+|party = Liberal National
+|votes = 16,829
+|percentage = 52.4
+|change = −4.2
+}}
+{{Election box candidate AU party|
+|candidate = Philip Anthony
+|party = Labor QLD
+|votes = 15,279
+|percentage = 47.6
+|change = +4.2
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −4.2
+}}
+{{Election box end}}
+
+===Condamine===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Condamine|Condamine]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district20.html 2017 State General Election - Condamine - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Pat Weir]]
+|party = Liberal National
+|votes = 13,554
+|percentage = 41.8
+|change = −10.4
+}}
+{{Election box candidate AU party
+|candidate = Frank Ashman
+|party = One Nation
+|votes = 7,709
+|percentage = 23.8
+|change = +23.8
+}}
+{{Election box candidate AU party
+|candidate = Brendon Huybregts
+|party = Labor QLD
+|votes = 5,848
+|percentage = 18.0
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = John Hill
+|party = Katter's Australian Party
+|votes = 3,694
+|percentage = 11.4
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Chris Turnbull
+|party = Greens QLD
+|votes = 1,616
+|percentage = 5.0
+|change = +1.1
+}}
+{{Election box formal
+|votes = 32,421
+|percentage = 96.7
+|change = −1.4
+}}
+{{Election box informal
+|votes = 1,117
+|percentage = 3.3
+|change = +1.4
+}}
+{{Election box turnout
+|votes = 33,538
+|percentage = 91.8
+|change = +3.7
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/cond</ref><ref>https://www.abc.net.au/news/elections/qld/2017/guide/cond</ref>
+{{Election box candidate AU party|
+|candidate = [[Pat Weir]]
+|party = Liberal National
+|votes =
+|percentage = 64.1
+|change = −2.9
+}}
+{{Election box candidate AU party|
+|candidate = Brendon Huybregts
+|party = Labor QLD
+|votes =
+|percentage = 35.9
+|change = +2.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Pat Weir]]
+|party = Liberal National
+|votes = 17,749
+|percentage = 60.7
+|change = −6.4
+}}
+{{Election box candidate AU party|
+|candidate = Frank Ashman
+|party = One Nation
+|votes = 11,489
+|percentage = 39.3
+|change = +39.3
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −6.4
+}}
+{{Election box end}}
+
+===Cook===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Cook|Cook]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district21.html 2017 State General Election - Cook - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Cynthia Lui]]
+|party = Labor QLD
+|votes = 10,105
+|percentage = 40.1
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Jen Sackley
+|party = One Nation
+|votes = 4,639
+|percentage = 18.4
+|change = +18.4
+}}
+{{Election box candidate AU party
+|candidate = Penny Johnson
+|party = Liberal National
+|votes = 4,475
+|percentage = 17.8
+|change = −15.9
+}}
+{{Election box candidate AU party
+|candidate = Gordon Rasmussen
+|party = Katter's Australian Party
+|votes = 4,278
+|percentage = 17.0
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Brynn Mathews
+|party = Greens QLD
+|votes = 1,703
+|percentage = 6.8
+|change = +1.4
+}}
+{{Election box formal
+|votes = 25,200
+|percentage = 95.7
+|change = −2.3
+}}
+{{Election box informal
+|votes = 1,124
+|percentage = 4.3
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 26,324
+|percentage = 81.3
+|change = +0.1
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/cook</ref>
+{{Election box candidate AU party|
+|candidate = [[Cynthia Lui]]
+|party = Labor QLD
+|votes = 
+|percentage = 58.2
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Penny Johnson
+|party = Liberal National
+|votes = 
+|percentage = 41.8
+|change = −1.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Cynthia Lui]]
+|party = Labor QLD
+|votes = 14,071
+|percentage = 55.8
+|change = −1.0
+}}
+{{Election box candidate AU party|
+|candidate = Jen Sackley
+|party = One Nation
+|votes = 11,129
+|percentage = 44.2
+|change = +44.2
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −1.0
+}}
+{{Election box end}}
+
+===Coomera===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Coomera|Coomera]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district22.html 2017 State General Election - Coomera - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Crandon]]
+|party = Liberal National
+|votes = 11,535
+|percentage = 39.4
+|change = −7.8
+}}
+{{Election box candidate AU party
+|candidate = Christopher Johnson
+|party = Labor QLD
+|votes = 9,158
+|percentage = 31.2
+|change = −1.1
+}}
+{{Election box candidate AU party
+|candidate = Ronald Pigdon
+|party = One Nation
+|votes = 5,998
+|percentage = 20.5
+|change = +20.5
+}}
+{{Election box candidate AU party
+|candidate = Tayla Kerwin
+|party = Greens QLD
+|votes = 2,620
+|percentage = 8.9
+|change = +3.3
+}}
+{{Election box formal
+|votes = 29,311
+|percentage = 94.2
+|change = −3.2
+}}
+{{Election box informal
+|votes = 1,806
+|percentage = 5.8
+|change = +3.2
+}}
+{{Election box turnout
+|votes = 31,117
+|percentage = 84.1
+|change = +6.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Crandon]]
+|party = Liberal National
+|votes = 15,673
+|percentage = 53.5
+|change = −2.3
+}}
+{{Election box candidate AU party|
+|candidate = Christopher Johnson
+|party = Labor QLD
+|votes = 13,638
+|percentage = 46.5
+|change = +2.3
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −2.3
+}}
+{{Election box end}}
+
+===Cooper===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Cooper|Cooper]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district23.html 2017 State General Election - Cooper - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|party = Labor QLD
+|votes = 13,205
+|percentage = 40.8
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Robert Shearman
+|party = Liberal National
+|votes = 11,510
+|percentage = 35.6
+|change = −8.1
+}}
+{{Election box candidate AU party
+|candidate = Reece Walters
+|party = Greens QLD
+|votes = 6,666
+|percentage = 20.6
+|change = +5.2
+}}
+{{Election box candidate AU party
+|candidate = Robert Wiltshire
+|party = Independent
+|votes = 960
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 32,341
+|percentage = 97.6
+|change = −1.3
+}}
+{{Election box informal
+|votes = 809
+|percentage = 2.4
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 33,150
+|percentage = 90.0
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|party = Labor QLD
+|votes = 19,614
+|percentage = 60.6
+|change = +7.3
+}}
+{{Election box candidate AU party|
+|candidate = Robert Shearman
+|party = Liberal National
+|votes = 12,727
+|percentage = 39.4
+|change = −7.3
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +7.3
+}}
+{{Election box end}}
+
+===Currumbin===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Currumbin|Currumbin]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district24.html 2017 State General Election - Currumbin - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jann Stuckey]]
+|party = Liberal National
+|votes = 13,215
+|percentage = 47.7
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Georgi Leader
+|party = Labor QLD
+|votes = 9,874
+|percentage = 35.6
+|change = +5.9
+}}
+{{Election box candidate AU party
+|candidate = David Wyatt
+|party = Greens QLD
+|votes = 3,249
+|percentage = 11.7
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Andrew Semple
+|party = Independent
+|votes = 1,375
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box formal
+|votes = 27,713
+|percentage = 95.3
+|change = −2.3
+}}
+{{Election box informal
+|votes = 1,352
+|percentage = 4.7
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 29,065
+|percentage = 84.5
+|change = +1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jann Stuckey]]
+|party = Liberal National
+|votes = 14,775
+|percentage = 53.3
+|change = −2.4
+}}
+{{Election box candidate AU party|
+|candidate = Georgi Leader
+|party = Labor QLD
+|votes = 12,938
+|percentage = 46.7
+|change = +2.4
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −2.4
+}}
+{{Election box end}}
+
+===Everton===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Everton|Everton]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district25.html 2017 State General Election - Everton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Mander]]
+|party = Liberal National
+|votes = 16,756
+|percentage = 51.8
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = David Greene
+|party = Labor QLD
+|votes = 11,616
+|percentage = 35.9
+|change = −4.2
+}}
+{{Election box candidate AU party
+|candidate = Bridget Clinch
+|party = Greens QLD
+|votes = 3,997
+|percentage = 12.3
+|change = +2.4
+}}
+{{Election box formal
+|votes = 32,369
+|percentage = 96.2
+|change = −2.1
+}}
+{{Election box informal
+|votes = 1,273
+|percentage = 3.8
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 33,642
+|percentage = 91.3
+|change = +0.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Mander]]
+|party = Liberal National
+|votes = 17,784
+|percentage = 54.9
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = David Greene
+|party = Labor QLD
+|votes = 14,585
+|percentage = 45.1
+|change = −2.9
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +2.9
+}}
+{{Election box end}}
+
+===Ferny Grove===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Ferny Grove|Ferny Grove]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district26.html 2017 State General Election - Ferny Grove - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Furner]]
+|party = Labor QLD
+|votes = 12,590
+|percentage = 40.5
+|change = −3.0
+}}
+{{Election box candidate AU party
+|candidate = Nick Elston
+|party = Liberal National
+|votes = 12,446
+|percentage = 40.1
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth World
+|party = Greens QLD
+|votes = 4,820
+|percentage = 15.5
+|change = +4.3
+}}
+{{Election box candidate AU party
+|candidate = Lisa Foo
+|party = Independent Animal Justice
+|votes = 1,208
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box formal
+|votes = 31,064
+|percentage = 96.9
+|change = −1.7
+}}
+{{Election box informal
+|votes = 978
+|percentage = 3.1
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 32,042
+|percentage = 90.4
+|change = −1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Furner]]
+|party = Labor QLD
+|votes = 16,971
+|percentage = 54.6
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Nick Elston
+|party = Liberal National
+|votes = 14,093
+|percentage = 45.4
+|change = +0.7
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −0.7
+}}
+{{Election box end}}
+
+===Gaven===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Gaven|Gaven]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district27.html 2017 State General Election - Gaven - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sid Cramp]]
+|party = Liberal National
+|votes = 12,210
+|percentage = 46.1
+|change = +6.4
+}}
+{{Election box candidate AU party
+|candidate = [[Meaghan Scanlon]]
+|party = Labor QLD
+|votes = 11,406
+|percentage = 43.1
+|change = +14.5
+}}
+{{Election box candidate AU party
+|candidate = Sally Spain
+|party = Greens QLD
+|votes = 2,866
+|percentage = 10.8
+|change = +4.7
+}}
+{{Election box formal
+|votes = 26,482
+|percentage = 93.5
+|change = −3.4
+}}
+{{Election box informal
+|votes = 1,848
+|percentage = 6.5
+|change = +3.4
+}}
+{{Election box turnout
+|votes = 28,330
+|percentage = 86.4
+|change = −2.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Meaghan Scanlon]]
+|party = Labor QLD
+|votes = 13,430
+|percentage = 50.7
+|change = +3.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Sid Cramp]]
+|party = Liberal National
+|votes = 13,052
+|percentage = 49.3
+|change = −3.5
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +3.5
+}}
+{{Election box end}}
+
+===Gladstone===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Gladstone|Gladstone]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district28.html 2017 State General Election - Gladstone - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|party = Labor QLD
+|votes = 17,307
+|percentage = 64.3
+|change = +11.1
+}}
+{{Election box candidate AU party
+|candidate = Amy Lohse
+|party = One Nation
+|votes = 5,497
+|percentage = 20.4
+|change = +20.4
+}}
+{{Election box candidate AU party
+|candidate = Chay Conaglen
+|party = Liberal National
+|votes = 3,113
+|percentage = 11.6
+|change = −3.8
+}}
+{{Election box candidate AU party
+|candidate = Peta Baker
+|party = Greens QLD
+|votes = 998
+|percentage = 3.7
+|change = −0.3
+}}
+{{Election box formal
+|votes = 26,915
+|percentage = 96.7
+|change = −1.6
+}}
+{{Election box informal
+|votes = 929
+|percentage = 3.3
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 27,844
+|percentage = 86.4
+|change = −3.8
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/glad</ref>
+{{Election box candidate AU party|
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|party = Labor QLD
+|votes = 
+|percentage = 73.3
+|change = 
+}}
+{{Election box candidate AU party|
+|candidate = Chay Conaglen
+|party = Liberal National
+|votes = 
+|percentage = 26.7
+|change = 
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|party = Labor QLD
+|votes = 19,028
+|percentage = 70.7
+|change = +7.7
+}}
+{{Election box candidate AU party|
+|candidate = Amy Lohse
+|party = One Nation
+|votes = 7,887
+|percentage = 29.3
+|change = +29.3
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +7.7
+}}
+{{Election box end}}
+
+===Glass House===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Glass House|Glass House]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district29.html 2017 State General Election - Glass House - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|party = Liberal National
+|votes = 10,221
+|percentage = 35.5
+|change = −8.1
+}}
+{{Election box candidate AU party
+|candidate = Brent Hampstead
+|party = Labor QLD
+|votes = 7,557
+|percentage = 26.3
+|change = −5.2
+}}
+{{Election box candidate AU party
+|candidate = Tracey Bell-Henselin
+|party = One Nation
+|votes = 6,525
+|percentage = 22.7
+|change = +22.7
+}}
+{{Election box candidate AU party
+|candidate = Sue Weber
+|party = Greens QLD
+|votes = 3,705
+|percentage = 12.9
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Sue Mureau
+|party = [[Independent politician|Ind]]. [[Australian Workers Party|Workers]]
+|party style = Australian Workers
+|votes = 765
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box formal
+|votes = 28,773
+|percentage = 96.4
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,068
+|percentage = 3.6
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 29,841
+|percentage = 89.4
+|change = +0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|party = Liberal National
+|votes = 15,373
+|percentage = 53.4
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Brent Hampstead
+|party = Labor QLD
+|votes = 13,400
+|percentage = 46.6
+|change = −2.5
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +2.5
+}}
+{{Election box end}}
+
+=== Greenslopes===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Greenslopes|Greenslopes]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district30.html 2017 State General Election - Greenslopes - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Joe Kelly (Queensland politician)|Joe Kelly]]
+|party = Labor QLD
+|votes = 12,930
+|percentage = 42.3
+|change = +0.0
+}}
+{{Election box candidate AU party
+|candidate = [[Ian Kaye]]
+|party = Liberal National
+|votes = 11,110
+|percentage = 36.4
+|change = −5.0
+}}
+{{Election box candidate AU party
+|candidate = Victor Huml
+|party = Greens QLD
+|votes = 6,498
+|percentage = 21.3
+|change = +7.6
+}}
+{{Election box formal
+|votes = 30,538
+|percentage = 96.5
+|change = −1.9
+}}
+{{Election box informal
+|votes = 1,114
+|percentage = 3.5
+|change = +1.9
+}}
+{{Election box turnout
+|votes = 31,652
+|percentage = 88.5
+|change = +1.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Joe Kelly (Queensland politician)|Joe Kelly]]
+|party = Labor QLD
+|votes = 18,364
+|percentage = 60.1
+|change = +5.1
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Kaye]]
+|party = Liberal National
+|votes = 12,174
+|percentage = 39.9
+|change = −5.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +5.1
+}}
+{{Election box end}}
+
+===Gregory===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Gregory|Gregory]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district31.html 2017 State General Election - Gregory - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lachlan Millar]]
+|party = Liberal National
+|votes = 9,556
+|percentage = 45.3
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Mark Higgins
+|party = One Nation
+|votes = 5,113
+|percentage = 24.2
+|change = +24.1
+}}
+{{Election box candidate AU party
+|candidate = Dave Kerrigan
+|party = Labor QLD
+|votes = 4,422
+|percentage = 20.9
+|change = −5.3
+}}
+{{Election box candidate AU party
+|candidate = Bruce Currie
+|party = Independent
+|votes = 1,376
+|percentage = 6.5
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Norman Weston
+|party = Greens QLD
+|votes = 645
+|percentage = 3.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 21,112
+|percentage = 96.8
+|change = −1.5
+}}
+{{Election box informal
+|votes = 703
+|percentage = 3.2
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 21,815
+|percentage = 87.7
+|change = −7.0
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/greg</ref>
+{{Election box candidate AU party|
+|candidate = [[Lachlan Millar]]
+|party = Liberal National
+|votes = 
+|percentage = 64.2
+|change = +3.1
+}}
+{{Election box candidate AU party|
+|candidate = Dave Kerrigan
+|party = Labor QLD
+|votes = 
+|percentage = 35.8
+|change = −3.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Lachlan Millar]]
+|party = Liberal National
+|votes = 13,499
+|percentage = 63.9
+|change = +3.0
+}}
+{{Election box candidate AU party|
+|candidate = Mark Higgins
+|party = One Nation
+|votes = 7,613
+|percentage = 36.1
+|change = +36.1
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +3.0
+}}
+{{Election box end}}
+
+===Gympie===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Gympie|Gympie]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district32.html 2017 State General Election - Gympie - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Perrett]]
+|party = Liberal National
+|votes = 11,829
+|percentage = 37.2
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = Chelle Dobson
+|party = One Nation
+|votes = 9,444
+|percentage = 29.7
+|change = +29.0
+}}
+{{Election box candidate AU party
+|candidate = Tracey McWilliam
+|party = Labor QLD
+|votes = 7,109
+|percentage = 22.4
+|change = −0.4
+}}
+{{Election box candidate AU party
+|candidate = Roxanne Kennedy-Perriman
+|party = Greens QLD
+|votes = 1,809
+|percentage = 5.7
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Donna Reardon
+|party = Independent
+|votes = 1,574
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box formal
+|votes = 31,765
+|percentage = 95.8
+|change = −2.1
+}}
+{{Election box informal
+|votes = 1,392
+|percentage = 4.2
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 33,157
+|percentage = 89.7
+|change = +2.5
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/gymp</ref>
+{{Election box candidate AU party|
+|candidate = [[Tony Perrett]]
+|party = Liberal National
+|votes = 
+|percentage = 58.7
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Tracy McWilliam
+|party = Labor QLD
+|votes = 
+|percentage = 41.3
+|change = −1.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Tony Perrett]]
+|party = Liberal National
+|votes = 18,640
+|percentage = 58.7
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = Chelle Dobson
+|party = One Nation
+|votes = 13,125
+|percentage = 41.3
+|change = +41.3
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +0.5
+}}
+{{Election box end}}
+
+===Hervey Bay===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Hervey Bay|Hervey Bay]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district33.html 2017 State General Election - Hervey Bay - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|party = Liberal National
+|votes = 12,049
+|percentage = 37.7
+|change = −10.1
+}}
+{{Election box candidate AU party
+|candidate = [[Adrian Tantari]]
+|party = Labor QLD
+|votes = 9,282
+|percentage = 29.1
+|change = −2.6
+}}
+{{Election box candidate AU party
+|candidate = Damian Huxham
+|party = One Nation
+|votes = 8,059
+|percentage = 25.2
+|change = +25.2
+}}
+{{Election box candidate AU party
+|candidate = Jenni Cameron
+|party = Greens QLD
+|votes = 1,619
+|percentage = 5.1
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Jannean Dean
+|party = Independent
+|votes = 937
+|percentage = 2.9
+|change = −0.9
+}}
+{{Election box formal
+|votes = 31,946
+|percentage = 96.0
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,345
+|percentage = 4.0
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 33,291
+|percentage = 88.5
+|change = +2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|party = Liberal National
+|votes = 18,880
+|percentage = 59.1
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Adrian Tantari]]
+|party = Labor QLD
+|votes = 13,066
+|percentage = 40.9
+|change = −2.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +2.6
+}}
+{{Election box end}}
+
+===Hill===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Hill|Hill]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district34.html 2017 State General Election - Hill - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shane Knuth]]
+|party = Katter's Australian Party
+|votes = 15,065
+|percentage = 48.2
+|change = +20.8
+}}
+{{Election box candidate AU party
+|candidate = Mario Quagliata
+|party = Liberal National
+|votes = 7,136
+|percentage = 22.8
+|change = −14.6
+}}
+{{Election box candidate AU party
+|candidate = Diana O'Brien
+|party = Labor QLD
+|votes = 5,923
+|percentage = 18.9
+|change = −6.1
+}}
+{{Election box candidate AU party
+|candidate = Johanna Kloot
+|party = Greens QLD
+|votes = 2,052
+|percentage = 6.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Stewart Worth
+|party = Independent
+|votes = 857
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Chester Tuxford
+|party = Independent
+|votes = 243
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 31,276
+|percentage = 96.4
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,153
+|percentage = 3.6
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 32,429
+|percentage = 87.9
+|change = −2.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Shane Knuth]]
+|party = Katter's Australian Party
+|votes = 21,815
+|percentage = 69.7
+|change = +14.9
+}}
+{{Election box candidate AU party|
+|candidate = Mario Quagliata
+|party = Liberal National
+|votes = 9,461
+|percentage = 30.3
+|change = −14.9
+}}
+{{Election box hold AU party|
+|winner = Katter's Australian Party
+|swing = +14.9
+}}
+{{Election box end}}
+
+===Hinchinbrook===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Hinchinbrook|Hinchinbrook]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district35.html 2017 State General Election - Hinchinbrook - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Andrew Cripps]]
+|party = Liberal National
+|votes = 8,523
+|percentage = 30.1
+|change = −7.6
+}}
+{{Election box candidate AU party
+|candidate = Margaret Bell
+|party = One Nation
+|votes = 6,232
+|percentage = 22.0
+|change = +16.2
+}}
+{{Election box candidate AU party
+|candidate = [[Nick Dametto]]
+|party = Katter's Australian Party
+|votes = 5,929
+|percentage = 20.9
+|change = +8.1
+}}
+{{Election box candidate AU party
+|candidate = Paul Jacob
+|party = Labor QLD
+|votes = 5,384
+|percentage = 19.0
+|change = −8.4
+}}
+{{Election box candidate AU party
+|candidate = Peter Raffles
+|party = [[Independent politician|Ind]]. North Queensland
+|party style = nq first
+|votes = 1,316
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = Lyle Burness
+|party = Greens QLD
+|votes = 917
+|percentage = 3.2
+|change = +0.1
+}}
+{{Election box formal
+|votes = 28,301
+|percentage = 95.9
+|change = −2.2
+}}
+{{Election box informal
+|votes = 1,208
+|percentage = 4.1
+|change = +2.2
+}}
+{{Election box turnout
+|votes = 29,509
+|percentage = 88.1
+|change = +3.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Nick Dametto]]
+|party = Katter's Australian Party
+|votes = 16,288
+|percentage = 57.6
+|change = +57.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Cripps]]
+|party = Liberal National
+|votes = 12,013
+|percentage = 42.5
+|change = −11.0
+}}
+{{Election box gain AU party|
+|winner = Katter's Australian Party
+|loser = Liberal National
+|swing = +11.0
+}}
+{{Election box end}}
+
+===Inala===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Inala|Inala]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district36.html 2017 State General Election - Inala - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Annastacia Palaszczuk]]
+|party = Labor QLD
+|votes = 18,558
+|percentage = 68.0
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Leanne McFarlane
+|party = Liberal National
+|votes = 5,651
+|percentage = 20.7
+|change = −7.0
+}}
+{{Election box candidate AU party
+|candidate = Nav Singh Sidhu
+|party = Greens QLD
+|votes = 3,097
+|percentage = 11.3
+|change = +3.9
+}}
+{{Election box formal
+|votes = 27,306
+|percentage = 92.8
+|change = −5.1
+}}
+{{Election box informal
+|votes = 2,105
+|percentage = 7.2
+|change = +5.1
+}}
+{{Election box turnout
+|votes = 29,411
+|percentage = 86.6
+|change = +0.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Annastacia Palaszczuk]]
+|party = Labor QLD
+|votes = 20,778
+|percentage = 76.1
+|change = +5.5
+}}
+{{Election box candidate AU party|
+|candidate = Leanne McFarlane
+|party = Liberal National
+|votes = 6,528
+|percentage = 23.9
+|change = −5.5
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +5.5
+}}
+{{Election box end}}
+
+===Ipswich===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Ipswich|Ipswich]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district37.html 2017 State General Election - Ipswich - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jennifer Howard (Australian politician)|Jennifer Howard]]
+|party = Labor QLD
+|votes = 12,815
+|percentage = 48.0
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = [[Malcolm Roberts (politician)|Malcolm Roberts]]
+|party = One Nation
+|votes = 7,106
+|percentage = 26.6
+|change = +25.8
+}}
+{{Election box candidate AU party
+|candidate = Andrew Caswell
+|party = Liberal National
+|votes = 3,712
+|percentage = 13.9
+|change = −14.4
+}}
+{{Election box candidate AU party
+|candidate = Brett Morrissey
+|party = Greens QLD
+|votes = 2,319
+|percentage = 8.7
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Troy Aggett
+|party = Independent
+|votes = 757
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box formal
+|votes = 26,709
+|percentage = 94.8
+|change = −3.2
+}}
+{{Election box informal
+|votes = 1,473
+|percentage = 5.2
+|change = +3.2
+}}
+{{Election box turnout
+|votes = 28,182
+|percentage = 88.7
+|change = +0.9
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/ipsw</ref>
+{{Election box candidate AU party|
+|candidate = [[Jennifer Howard (Australian politician)|Jennifer Howard]]
+|party = Labor QLD
+|votes = 
+|percentage = 64.3
+|change = −1.6
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Caswell
+|party = Liberal National
+|votes = 
+|percentage = 35.7
+|change = +1.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Jennifer Howard (Australian politician)|Jennifer Howard]]
+|party = Labor QLD
+|votes = 16,262
+|percentage = 60.9
+|change = −5.1
+}}
+{{Election box candidate AU party|
+|candidate = [[Malcolm Roberts (politician)|Malcolm Roberts]]
+|party = One Nation
+|votes = 10,447
+|percentage = 39.1
+|change = +39.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −5.1
+}}
+{{Election box end}}
+
+===Ipswich West===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Ipswich West|Ipswich West]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district38.html 2017 State General Election - Ipswich West - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jim Madden]]
+|party = Labor QLD
+|votes = 13,560
+|percentage = 47.3
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Brad Trussell
+|party = One Nation
+|votes = 8,078
+|percentage = 28.2
+|change = +19.8
+}}
+{{Election box candidate AU party
+|candidate = Anna O'Neill
+|party = Liberal National
+|votes = 4,746
+|percentage = 16.5
+|change = −18.1
+}}
+{{Election box candidate AU party
+|candidate = Keith Muller
+|party = Greens QLD
+|votes = 2,303
+|percentage = 8.0
+|change = +2.0
+}}
+{{Election box formal
+|votes = 28,687
+|percentage = 95.3
+|change = −2.7
+}}
+{{Election box informal
+|votes = 1,427
+|percentage = 4.7
+|change = +2.7
+}}
+{{Election box turnout
+|votes = 30,114
+|percentage = 88.8
+|change = +2.9
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/ipwe</ref>
+{{Election box candidate AU party|
+|candidate = [[Jim Madden]]
+|party = Labor QLD
+|votes = 
+|percentage = 61.6
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = Anna O'Neill
+|party = Liberal National
+|votes = 
+|percentage = 38.4
+|change = −0.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Jim Madden]]
+|party = Labor QLD
+|votes = 16,844
+|percentage = 58.7
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Brad Trussell
+|party = One Nation
+|votes = 11,843
+|percentage = 41.3
+|change = +41.3
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −0.4
+}}
+{{Election box end}}
+
+===Jordan===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Jordan|Jordan]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district39.html 2017 State General Election - Jordan - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Charis Mullen]]
+|party = Labor QLD
+|votes = 11,026
+|percentage = 39.6
+|change = −12.8
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Pucci]]
+|party = One Nation
+|votes = 5,255
+|percentage = 18.9
+|change = +15.8
+}}
+{{Election box candidate AU party
+|candidate = Duncan Murray
+|party = Liberal National
+|votes = 4,012
+|percentage = 14.4
+|change = −17.3
+}}
+{{Election box candidate AU party
+|candidate = Phil Cutcliffe
+|party = Independent
+|votes = 2,682
+|percentage = 9.6
+|change = +9.6
+}}
+{{Election box candidate AU party
+|candidate = Steve Hodgson
+|party = Independent
+|votes = 2,293
+|percentage = 8.2
+|change = +8.2
+}}
+{{Election box candidate AU party
+|candidate = Steven Purcell
+|party = Greens QLD
+|votes = 2,068
+|percentage = 7.4
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Peter Ervik
+|party = Consumer Rights
+|votes = 489
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 27,825
+|percentage = 93.7
+|change = −4.0
+}}
+{{Election box informal
+|votes = 1,858
+|percentage = 6.3
+|change = +4.0
+}}
+{{Election box turnout
+|votes = 29,683
+|percentage = 89.0
+|change = +2.4
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/jord</ref>
+{{Election box candidate AU party|
+|candidate = [[Charis Mullen]]
+|party = Labor QLD
+|votes = 
+|percentage = 60.0
+|change = −3.5
+}}
+{{Election box candidate AU party|
+|candidate = Duncan Murray
+|party = Liberal National
+|votes = 
+|percentage = 40.0
+|change = +3.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Charis Mullen]]
+|party = Labor QLD
+|votes = 16,669
+|percentage = 59.9
+|change = −3.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Pucci]]
+|party = One Nation
+|votes = 11,156
+|percentage = 40.1
+|change = +40.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −3.6
+}}
+{{Election box end}}
+
+===Kawana===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Kawana|Kawana]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district40.html 2017 State General Election - Kawana - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jarrod Bleijie]]
+|party = Liberal National
+|votes = 16,268
+|percentage = 55.9
+|change = +5.3
+}}
+{{Election box candidate AU party
+|candidate = Mark Moss
+|party = Labor QLD
+|votes = 7,415
+|percentage = 25.5
+|change = −1.1
+}}
+{{Election box candidate AU party
+|candidate = Annette Spendlove
+|party = Greens QLD
+|votes = 3,058
+|percentage = 10.5
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Mike Jessop
+|party = [[Independent politician|Ind]]. Whig
+|party style = Opposition (WA)
+|votes = 1,472
+|percentage = 5.1
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Jeremy Davey
+|party = Independent
+|votes = 887
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 29,100
+|percentage = 95.1
+|change = −2.5
+}}
+{{Election box informal
+|votes = 1,499
+|percentage = 4.9
+|change = +2.5
+}}
+{{Election box turnout
+|votes = 30,599
+|percentage = 87.8
+|change = +1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jarrod Bleijie]]
+|party = Liberal National
+|votes = 18,354
+|percentage = 63.1
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Mark Moss
+|party = Labor QLD
+|votes = 10,746
+|percentage = 36.9
+|change = −2.9
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +2.9
+}}
+{{Election box end}}
+
+===Keppel===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Keppel|Keppel]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district41.html 2017 State General Election - Keppel - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Brittany Lauga]]
+|party = Labor QLD
+|votes = 13,304
+|percentage = 43.1
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Matt Loth
+|party = One Nation
+|votes = 7,865
+|percentage = 25.5
+|change = +25.5
+}}
+{{Election box candidate AU party
+|candidate = Peter Blundell
+|party = Liberal National
+|votes = 7,691
+|percentage = 24.9
+|change = −15.0
+}}
+{{Election box candidate AU party
+|candidate = Clancy Mullbrick
+|party = Greens QLD
+|votes = 2,039
+|percentage = 6.6
+|change = +1.8
+}}
+{{Election box formal
+|votes = 30,899
+|percentage = 96.6
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,098
+|percentage = 3.4
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 31,997
+|percentage = 90.6
+|change = +2.5
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/kepp</ref>
+{{Election box candidate AU party|
+|candidate = [[Brittany Lauga]]
+|party = Labor QLD
+|votes = 
+|percentage = 55.7
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Peter Blundell
+|party = Liberal National
+|votes = 
+|percentage = 44.3
+|change = −1.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Brittany Lauga]]
+|party = Labor QLD
+|votes = 16,419
+|percentage = 53.1
+|change = −1.0
+}}
+{{Election box candidate AU party|
+|candidate = Matt Loth
+|party = One Nation
+|votes = 14,480
+|percentage = 46.9
+|change = +46.9
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −1.0
+}}
+{{Election box end}}
+
+===Kurwongbah===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Kurwongbah|Kurwongbah]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district42.html 2017 State General Election - Kurwongbah - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shane King (politician)|Shane King]]
+|party = Labor QLD
+|votes = 12,255
+|percentage = 41.4
+|change = −6.0
+}}
+{{Election box candidate AU party
+|candidate = Allan Cook
+|party = Liberal National
+|votes = 7,247
+|percentage = 24.5
+|change = −14.4
+}}
+{{Election box candidate AU party
+|candidate = Karen Haddock
+|party = One Nation
+|votes = 6,452
+|percentage = 21.8
+|change = +21.8
+}}
+{{Election box candidate AU party
+|candidate = Rachel Doherty
+|party = Greens QLD
+|votes = 2,519
+|percentage = 8.5
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Thor Prohaska
+|party = Independent
+|votes = 1,134
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box formal
+|votes = 29,607
+|percentage = 95.6
+|change = −2.1
+}}
+{{Election box informal
+|votes = 1,374
+|percentage = 4.4
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 30,981
+|percentage = 89.1
+|change = −0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Shane King (politician)|Shane King]]
+|party = Labor QLD
+|votes = 16,874
+|percentage = 57.0
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = Allan Cook
+|party = Liberal National
+|votes = 12,733
+|percentage = 43.0
+|change = +0.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −0.1
+}}
+{{Election box end}}
+
+===Lockyer===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Lockyer|Lockyer]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district43.html 2017 State General Election - Lockyer - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jim McDonald (Australian politician)|Jim McDonald]]
+|party = Liberal National
+|votes = 10,377
+|percentage = 35.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Jim Savage
+|party = One Nation
+|votes = 9,960
+|percentage = 34.4
+|change = +8.5
+}}
+{{Election box candidate AU party
+|candidate = Nicole Lincoln
+|party = Labor QLD
+|votes = 6,635
+|percentage = 22.9
+|change = −2.6
+}}
+{{Election box candidate AU party
+|candidate = Ian Simons
+|party = Greens QLD
+|votes = 1,317
+|percentage = 4.5
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Tony Parr
+|party = Independent
+|votes = 683
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box formal
+|votes = 28,972
+|percentage = 96.1
+|change = −2.3
+}}
+{{Election box informal
+|votes = 1,176
+|percentage = 3.9
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 30,148
+|percentage = 89.8
+|change = +1.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Jim McDonald (Australian politician)|Jim McDonald]]
+|party = Liberal National
+|votes = 15,666
+|percentage = 54.1
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Jim Savage
+|party = One Nation
+|votes = 13,306
+|percentage = 45.9
+|change = −2.5
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +2.5
+}}
+{{Election box end}}
+
+===Logan===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Logan|Logan]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district44.html 2017 State General Election - Logan - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Linus Power]]
+|party = Labor QLD
+|votes = 11,488
+|percentage = 42.3
+|change = −2.8
+}}
+{{Election box candidate AU party
+|candidate = Scott Bannan
+|party = One Nation
+|votes = 8,387
+|percentage = 30.9
+|change = +29.1
+}}
+{{Election box candidate AU party
+|candidate = Gloria Vicario
+|party = Liberal National
+|votes = 4,968
+|percentage = 18.3
+|change = −19.3
+}}
+{{Election box candidate AU party
+|candidate = Liam Jenkinson
+|party = Greens QLD
+|votes = 1,327
+|percentage = 4.9
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Danielle Cox
+|party = Independent Animal Justice
+|votes = 616
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Daniel Murphy
+|party = Independent
+|votes = 360
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 27,146
+|percentage = 94.3
+|change = −2.7
+}}
+{{Election box informal
+|votes = 1,638
+|percentage = 5.7
+|change = +2.7
+}}
+{{Election box turnout
+|votes = 28,784
+|percentage = 87.2
+|change = −2.7
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2017/guide/loga</ref>
+{{Election box candidate AU party|
+|candidate = [[Linus Power]]
+|party = Labor QLD
+|votes = 15,426
+|percentage = 56.8
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = Gloria Vicario
+|party = Liberal National
+|votes = 11,720
+|percentage = 43.2
+|change = −0.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Linus Power]]
+|party = Labor QLD
+|votes = 15,426
+|percentage = 56.8
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = Scott Bannan
+|party = One Nation
+|votes = 11,720
+|percentage = 43.2
+|change = +43.2
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +0.9
+}}
+{{Election box end}}
+
+===Lytton===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Lytton|Lytton]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district45.html 2017 State General Election - Lytton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Joan Pease]]
+|party = Labor QLD
+|votes = 15,416
+|percentage = 48.9
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Karren Strahan
+|party = Liberal National
+|votes = 7,663
+|percentage = 24.3
+|change = −11.9
+}}
+{{Election box candidate AU party
+|candidate = Suzanne Black
+|party = One Nation
+|votes = 4,854
+|percentage = 15.4
+|change = +15.4
+}}
+{{Election box candidate AU party
+|candidate = Ken Austin
+|party = Greens QLD
+|votes = 3,573
+|percentage = 11.3
+|change = +2.4
+}}
+{{Election box formal
+|votes = 31,506
+|percentage = 96.8
+|change = −1.4
+}}
+{{Election box informal
+|votes = 1,057
+|percentage = 3.2
+|change = +1.4
+}}
+{{Election box turnout
+|votes = 32,563
+|percentage = 89.9
+|change = +1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Joan Pease]]
+|party = Labor QLD
+|votes = 19,541
+|percentage = 62.0
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Karren Strahan
+|party = Liberal National
+|votes = 11,965
+|percentage = 38.0
+|change = −2.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +2.1
+}}
+{{Election box end}}
+
+===Macalister===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Macalister|Macalister]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district46.html 2017 State General Election - Macalister - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Melissa McMahon]]
+|party = Labor QLD
+|votes = 10,210
+|percentage = 36.7
+|change = −8.1
+}}
+{{Election box candidate AU party
+|candidate = Judi van Manen
+|party = Liberal National
+|votes = 7,421
+|percentage = 26.6
+|change = −10.9
+}}
+{{Election box candidate AU party
+|candidate = [[Hetty Johnston]]
+|party = Independent
+|votes = 6,448
+|percentage = 23.2
+|change = +23.2
+}}
+{{Election box candidate AU party
+|candidate = Gabi Nehring
+|party = Greens QLD
+|votes = 1,851
+|percentage = 6.6
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Ben Musgrave
+|party = Consumer Rights
+|votes = 917
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Greg Bradley
+|party = [[Australian Workers Party|Ind. Workers]]
+|party style = Australian Workers
+|votes = 522
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Janelle Clancy
+|party = Independent Animal Justice
+|votes = 480
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 27,849
+|percentage = 93.4
+|change = −3.8
+}}
+{{Election box informal
+|votes = 1,973
+|percentage = 6.6
+|change = +3.8
+}}
+{{Election box turnout
+|votes = 29,822
+|percentage = 85.5
+|change = +0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Melissa McMahon]]
+|party = Labor QLD
+|votes = 15,999
+|percentage = 57.4
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Judi van Manen
+|party = Liberal National
+|votes = 11,850
+|percentage = 42.6
+|change = −1.0
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +1.0
+}}
+{{Election box end}}
+
+===Mackay===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mackay|Mackay]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district48.html 2017 State General Election - Mackay - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Julieanne Gilbert]]
+|party = Labor QLD
+|votes = 13,281
+|percentage = 42.9
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Nicole Batzloff
+|party = Liberal National
+|votes = 7,657
+|percentage = 24.7
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Jeff Keioskie
+|party = One Nation
+|votes = 7,009
+|percentage = 22.6
+|change = +22.6
+}}
+{{Election box candidate AU party
+|candidate = Elliot Jennings
+|party = Greens QLD
+|votes = 1,542
+|percentage = 5.0
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Martin McCann
+|party = Independent
+|votes = 1,459
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box formal
+|votes = 30,948
+|percentage = 95.5
+|change = −2.1
+}}
+{{Election box informal
+|votes = 1,445
+|percentage = 4.5
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 32,393
+|percentage = 86.9
+|change = −2.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Julieanne Gilbert]]
+|party = Labor QLD
+|votes = 18,054
+|percentage = 58.3
+|change = −1.9
+}}
+{{Election box candidate AU party|
+|candidate = Nicole Batzloff
+|party = Liberal National
+|votes = 12,894
+|percentage = 41.7
+|change = +1.9
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −1.9
+}}
+{{Election box end}}
+
+===Maiwar===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Maiwar|Maiwar]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district49.html 2017 State General Election - Maiwar - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|party = Liberal National
+|votes = 13,352
+|percentage = 41.9
+|change = −5.8
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Berkman]]
+|party = Greens QLD
+|votes = 8,850
+|percentage = 27.8
+|change = +7.4
+}}
+{{Election box candidate AU party
+|candidate = [[Ali King]]
+|party = Labor QLD
+|votes = 8,772
+|percentage = 27.5
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Anita Diamond
+|party = [[Independent politician|Ind]]. People Decide
+|party style = people's party
+|votes = 888
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box formal
+|votes = 31,862
+|percentage = 97.6
+|change = −1.1
+}}
+{{Election box informal
+|votes = 785
+|percentage = 2.4
+|change = +1.1
+}}
+{{Election box turnout
+|votes = 32,647
+|percentage = 86.8
+|change = +1.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Berkman]]
+|party = Greens QLD
+|votes = 16,449
+|percentage = 51.6
+|change = +51.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|party = Liberal National
+|votes = 15,413
+|percentage = 48.4
+|change = −4.6
+}}
+{{Election box gain AU party|
+|winner = Greens QLD
+|loser = Liberal National
+|swing = +4.6
+}}
+{{Election box end}}
+
+===Mansfield===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mansfield|Mansfield]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district50.html 2017 State General Election - Mansfield - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ian Walker (politician)|Ian Walker]]
+|party = Liberal National
+|votes = 11,610
+|percentage = 40.2
+|change = −5.3
+}}
+{{Election box candidate AU party
+|candidate = [[Corrine McMillan]]
+|party = Labor QLD
+|votes = 11,375
+|percentage = 39.4
+|change = −2.3
+}}
+{{Election box candidate AU party
+|candidate = Barbara Bell
+|party = Greens QLD
+|votes = 3,263
+|percentage = 11.3
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = [[Neil Symes]]
+|party = One Nation
+|votes = 2,631
+|percentage = 9.1
+|change = +9.1
+}}
+{{Election box formal
+|votes = 28,879
+|percentage = 95.9
+|change = −2.4
+}}
+{{Election box informal
+|votes = 1,243
+|percentage = 4.1
+|change = +2.4
+}}
+{{Election box turnout
+|votes = 30,122
+|percentage = 89.0
+|change = −2.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Corrine McMillan]]
+|party = Labor QLD
+|votes = 14,908
+|percentage = 51.6
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Ian Walker (politician)|Ian Walker]]
+|party = Liberal National
+|votes = 13,971
+|percentage = 48.4
+|change = −0.8
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +0.8
+}}
+{{Election box end}}
+
+===Maroochydore===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Maroochydore|Maroochydore]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district51.html 2017 State General Election - Maroochydore - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Fiona Simpson]]
+|party = Liberal National
+|votes = 12,661
+|percentage = 44.7
+|change = −4.8
+}}
+{{Election box candidate AU party
+|candidate = Julie McGlone
+|party = Labor QLD
+|votes = 7,157
+|percentage = 25.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Cam Young
+|party = One Nation
+|votes = 4,592
+|percentage = 16.2
+|change = +16.2
+}}
+{{Election box candidate AU party
+|candidate = Daniel Bryar
+|party = Greens QLD
+|votes = 3,936
+|percentage = 13.9
+|change = +1.4
+}}
+{{Election box formal
+|votes = 28,346
+|percentage = 96.3
+|change = −1.6
+}}
+{{Election box informal
+|votes = 1,101
+|percentage = 3.7
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 29,447
+|percentage = 85.7
+|change = +2.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Fiona Simpson]]
+|party = Liberal National
+|votes = 16,587
+|percentage = 58.5
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Julie McGlone
+|party = Labor QLD
+|votes = 11,759
+|percentage = 41.5
+|change = +1.8
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −1.8
+}}
+{{Election box end}}
+
+===Maryborough===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Maryborough (Queensland)|Maryborough]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district52.html 2017 State General Election - Maryborough - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bruce Saunders]]
+|party = Labor QLD
+|votes = 14,208
+|percentage = 45.2
+|change = +19.4
+}}
+{{Election box candidate AU party
+|candidate = James Hansen
+|party = One Nation
+|votes = 9,546
+|percentage = 30.4
+|change = +23.7
+}}
+{{Election box candidate AU party
+|candidate = Richard Kingston
+|party = Liberal National
+|votes = 5,671
+|percentage = 18.0
+|change = −13.7
+}}
+{{Election box candidate AU party
+|candidate = Craig Armstrong
+|party = Greens QLD
+|votes = 1,102
+|percentage = 3.5
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Roger Currie
+|party = Independent
+|votes = 919
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal
+|votes = 31,446
+|percentage = 96.2
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,237
+|percentage = 3.8
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 32,683
+|percentage = 90.5
+|change = +2.5
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/mary</ref>
+{{Election box candidate AU party|
+|candidate = [[Bruce Saunders]]
+|party = Labor QLD
+|votes = 
+|percentage = 58.4
+|change = +7.3
+}}
+{{Election box candidate AU party|
+|candidate = Richard Kingston
+|party = Liberal National
+|votes = 
+|percentage = 41.6
+|change = −7.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Bruce Saunders]]
+|party = Labor QLD
+|votes = 16,497
+|percentage = 52.5
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = James Hansen
+|party = One Nation
+|votes = 14,949
+|percentage = 47.5
+|change = +47.5
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +1.4
+}}
+{{Election box end}}
+
+===McConnel===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of McConnel|McConnel]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district47.html 2017 State General Election - McConnel - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Jamie Forster
+|party = Liberal National
+|votes = 10,017
+|percentage = 36.5
+|change = −5.5
+}}
+{{Election box candidate AU party
+|candidate = [[Grace Grace]]
+|party = Labor QLD
+|votes = 9,238
+|percentage = 33.7
+|change = −2.5
+}}
+{{Election box candidate AU party
+|candidate = Kirsten Lovejoy
+|party = Greens QLD
+|votes = 7,436
+|percentage = 27.1
+|change = +7.8
+}}
+{{Election box candidate AU party
+|candidate = John Dobinson
+|party = Independent
+|votes = 283
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Edward Gilmour
+|party = Independent
+|votes = 242
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Kamala Emanuel
+|party = [[Independent politician|Ind]]. [[Socialist Alliance (Australia)|Socialist Alliance]]
+|party style = socialist alliance
+|votes = 217
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 27,433
+|percentage = 96.1
+|change = −2.3
+}}
+{{Election box informal
+|votes = 1,128
+|percentage = 3.9
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 28,561
+|percentage = 81.6
+|change = +3.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Grace Grace]]
+|party = Labor QLD
+|votes = 15,874
+|percentage = 57.9
+|change = +4.8
+}}
+{{Election box candidate AU party|
+|candidate = Jamie Forster
+|party = Liberal National
+|votes = 11,559
+|percentage = 42.1
+|change = −4.8
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +4.8
+}}
+{{Election box end}}
+
+===Mermaid Beach===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mermaid Beach|Mermaid Beach]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district53.html 2017 State General Election - Mermaid Beach - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|party = Liberal National
+|votes = 12,232
+|percentage = 45.5
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Joshua Blundell-Thornton
+|party = Labor QLD
+|votes = 6,646
+|percentage = 24.7
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Mona Hecke
+|party = Independent
+|votes = 3,162
+|percentage = 11.8
+|change = +11.8
+}}
+{{Election box candidate AU party
+|candidate = Helen Wainwright
+|party = Greens QLD
+|votes = 2,599
+|percentage = 9.7
+|change = +0.0
+}}
+{{Election box candidate AU party
+|candidate = Saraya Beric
+|party = Independent
+|votes = 1,286
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Ric Allport
+|party = Independent Animal Justice
+|votes = 541
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Gary Pead
+|party = Independent
+|votes = 391
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box formal
+|votes = 26,857
+|percentage = 93.4
+|change = −3.8
+}}
+{{Election box informal
+|votes = 1,910
+|percentage = 6.6
+|change = +3.8
+}}
+{{Election box turnout
+|votes = 28,767
+|percentage = 83.4
+|change = +2.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|party = Liberal National
+|votes = 15,110
+|percentage = 56.3
+|change = −4.0
+}}
+{{Election box candidate AU party|
+|candidate = Joshua Blundell-Thornton
+|party = Labor QLD
+|votes = 11,747
+|percentage = 43.7
+|change = +4.0
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −4.0
+}}
+{{Election box end}}
+
+===Miller===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Miller|Miller]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district54.html 2017 State General Election - Miller - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Bailey (politician)|Mark Bailey]]
+|party = Labor QLD
+|votes = 11,403
+|percentage = 38.0
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Belinda Kippen
+|party = Liberal National
+|votes = 10,969
+|percentage = 36.6
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Deniz Clarke
+|party = Greens QLD
+|votes = 6,567
+|percentage = 21.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = Ted Starr
+|party = Independent
+|votes = 1,033
+|percentage = 3.4
+|change = +3.4
+}}
+{{Election box formal
+|votes = 29,972
+|percentage = 97.3
+|change = −1.2
+}}
+{{Election box informal
+|votes = 816
+|percentage = 2.7
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 30,788
+|percentage = 89.1
+|change = −2.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Bailey (politician)|Mark Bailey]]
+|party = Labor QLD
+|votes = 17,439
+|percentage = 58.2
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Belinda Kippen
+|party = Liberal National
+|votes = 12,533
+|percentage = 41.8
+|change = −2.6
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +2.6
+}}
+{{Election box end}}
+
+===Mirani===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mirani|Mirani]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district55.html 2017 State General Election - Mirani - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jim Pearce (politician)|Jim Pearce]]
+|party = Labor QLD
+|votes = 10,592
+|percentage = 36.7
+|change = −4.3
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Andrew]]
+|party = One Nation
+|votes = 9,234
+|percentage = 32.0
+|change = +32.0
+}}
+{{Election box candidate AU party
+|candidate = Kerry Latter
+|party = Liberal National
+|votes = 7,753
+|percentage = 26.9
+|change = −11.4
+}}
+{{Election box candidate AU party
+|candidate = Christine Carlisle
+|party = Greens QLD
+|votes = 1,247
+|percentage = 4.3
+|change = +0.2
+}}
+{{Election box formal
+|votes = 28,826
+|percentage = 96.5
+|change = −1.4
+}}
+{{Election box informal
+|votes = 1,033
+|percentage = 3.5
+|change = +1.4
+}}
+{{Election box turnout
+|votes = 29,859
+|percentage = 91.1
+|change = −0.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Andrew]]
+|party = One Nation
+|votes = 15,801
+|percentage = 54.8
+|change = +54.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Jim Pearce (politician)|Jim Pearce]]
+|party = Labor QLD
+|votes = 13,025
+|percentage = 45.2
+|change = −8.6
+}}
+{{Election box gain AU party|
+|winner = One Nation
+|loser = Labor QLD
+|swing = +8.6
+}}
+{{Election box end}}
+
+===Moggill===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Moggill|Moggill]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district56.html 2017 State General Election - Moggill - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Christian Rowan]]
+|party = Liberal National
+|votes = 15,085
+|percentage = 48.7
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Evan Jones
+|party = Labor QLD
+|votes = 8,212
+|percentage = 26.5
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Lawson McCane
+|party = Greens QLD
+|votes = 6,479
+|percentage = 20.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = Amy Rayward
+|party = Consumer Rights
+|votes = 1,215
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box formal
+|votes = 30,991
+|percentage = 97.3
+|change = −1.2
+}}
+{{Election box informal
+|votes = 873
+|percentage = 2.7
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 31,864
+|percentage = 91.3
+|change = +0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Christian Rowan]]
+|party = Liberal National
+|votes = 17,055
+|percentage = 55.0
+|change = −3.1
+}}
+{{Election box candidate AU party|
+|candidate = Evan Jones
+|party = Labor QLD
+|votes = 13,936
+|percentage = 45.0
+|change = +3.1
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −3.1
+}}
+{{Election box end}}
+
+===Morayfield===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Morayfield|Morayfield]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district57.html 2017 State General Election - Morayfield - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|party = Labor QLD
+|votes = 13,101
+|percentage = 45.8
+|change = −4.9
+}}
+{{Election box candidate AU party
+|candidate = Rodney Hansen
+|party = One Nation
+|votes = 7,223
+|percentage = 25.2
+|change = +25.2
+}}
+{{Election box candidate AU party
+|candidate = Jason Snow
+|party = Liberal National
+|votes = 5,744
+|percentage = 20.1
+|change = −10.8
+}}
+{{Election box candidate AU party
+|candidate = Gavin Behrens
+|party = Greens QLD
+|votes = 1,727
+|percentage = 6.0
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Jamie Janulewicz
+|party = Independent
+|votes = 837
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal
+|votes = 28,632
+|percentage = 95.5
+|change = −1.9
+}}
+{{Election box informal
+|votes = 1,335
+|percentage = 4.5
+|change = +1.9
+}}
+{{Election box turnout
+|votes = 29,967
+|percentage = 86.6
+|change = +4.1
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/mora</ref>
+{{Election box candidate AU party|
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|party = Labor QLD
+|votes = 
+|percentage = 59.3
+|change = −4.2
+}}
+{{Election box candidate AU party|
+|candidate = Jason Snow
+|party = Liberal National
+|votes = 
+|percentage = 40.7
+|change = +4.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|party = Labor QLD
+|votes = 16,814
+|percentage = 58.7
+|change = −4.8
+}}
+{{Election box candidate AU party|
+|candidate = Rodney Hansen
+|party = One Nation
+|votes = 11,818
+|percentage = 41.3
+|change = +41.3
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −4.8
+}}
+{{Election box end}}
+
+===Mount Ommaney===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mount Ommaney|Mount Ommaney]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district58.html 2017 State General Election - Mount Ommaney - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jess Pugh]]
+|party = Labor QLD
+|votes = 13,215
+|percentage = 42.7
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = [[Tarnya Smith]]
+|party = Liberal National
+|votes = 11,270
+|percentage = 36.4
+|change = −8.7
+}}
+{{Election box candidate AU party
+|candidate = Jenny Mulkearns
+|party = Greens QLD
+|votes = 4,211
+|percentage = 13.6
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Ian Eugarde
+|party = One Nation
+|votes = 2,250
+|percentage = 7.3
+|change = +7.3
+}}
+{{Election box formal
+|votes = 30,946
+|percentage = 96.6
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,088
+|percentage = 3.4
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 32,034
+|percentage = 90.7
+|change = −0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jess Pugh]]
+|party = Labor QLD
+|votes = 17,255
+|percentage = 55.8
+|change = +4.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Tarnya Smith]]
+|party = Liberal National
+|votes = 13,691
+|percentage = 44.2
+|change = −4.8
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +4.8
+}}
+{{Election box end}}
+
+===Mudgeeraba===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mudgeeraba|Mudgeeraba]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district59.html 2017 State General Election - Mudgeeraba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ros Bates]]
+|party = Liberal National
+|votes = 13,695
+|percentage = 46.1
+|change = −3.9
+}}
+{{Election box candidate AU party
+|candidate = Paul Taylor
+|party = Labor QLD
+|votes = 6,977
+|percentage = 23.5
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = Andrew Liddell
+|party = One Nation
+|votes = 5,288
+|percentage = 17.8
+|change = +17.8
+}}
+{{Election box candidate AU party
+|candidate = Rod Duncan
+|party = Greens QLD
+|votes = 2,763
+|percentage = 9.3
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Bill Sherwood
+|party = Independent
+|votes = 625
+|percentage = 2.1
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Jill Pead
+|party = Independent
+|votes = 385
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 29,733
+|percentage = 94.9
+|change = −2.4
+}}
+{{Election box informal
+|votes = 1,605
+|percentage = 5.1
+|change = +2.4
+}}
+{{Election box turnout
+|votes = 31,338
+|percentage = 86.4
+|change = +2.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ros Bates]]
+|party = Liberal National
+|votes = 17,795
+|percentage = 59.8
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Paul Taylor
+|party = Labor QLD
+|votes = 11,938
+|percentage = 40.2
+|change = +0.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −0.6
+}}
+{{Election box end}}
+
+===Mulgrave===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mulgrave (Queensland)|Mulgrave]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district60.html 2017 State General Election - Mulgrave - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Curtis Pitt]]
+|party = Labor QLD
+|votes = 13,256
+|percentage = 48.1
+|change = −2.8
+}}
+{{Election box candidate AU party
+|candidate = Karina Samperi
+|party = Liberal National
+|votes = 6,287
+|percentage = 22.8
+|change = −8.6
+}}
+{{Election box candidate AU party
+|candidate = Sue Bertuch
+|party = One Nation
+|votes = 6,158
+|percentage = 22.3
+|change = +22.3
+}}
+{{Election box candidate AU party
+|candidate = Carmel Murray
+|party = Greens QLD
+|votes = 1,857
+|percentage = 6.7
+|change = +2.7
+}}
+{{Election box formal
+|votes = 27,558
+|percentage = 95.1
+|change = −2.6
+}}
+{{Election box informal
+|votes = 1,416
+|percentage = 4.9
+|change = +2.6
+}}
+{{Election box turnout
+|votes = 28,974
+|percentage = 84.7
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Curtis Pitt]]
+|party = Labor QLD
+|votes = 16,789
+|percentage = 60.9
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Karina Samperi
+|party = Liberal National
+|votes = 10,769
+|percentage = 39.1
+|change = +2.0
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −2.0
+}}
+{{Election box end}}
+
+===Mundingburra===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Mundingburra|Mundingburra]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district61.html 2017 State General Election - Mundingburra - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Coralee O'Rourke]]
+|party = Labor QLD
+|votes = 8,768
+|percentage = 31.4
+|change = −6.0
+}}
+{{Election box candidate AU party
+|candidate = Matthew Derlagen
+|party = Liberal National
+|votes = 7,290
+|percentage = 26.1
+|change = −14.5
+}}
+{{Election box candidate AU party
+|candidate = Mal Charlwood
+|party = One Nation
+|votes = 4,652
+|percentage = 16.7
+|change = +15.5
+}}
+{{Election box candidate AU party
+|candidate = Mike Abraham
+|party = Katter's Australian Party
+|votes = 3,874
+|percentage = 13.9
+|change = +10.8
+}}
+{{Election box candidate AU party
+|candidate = Jenny Brown
+|party = Greens QLD
+|votes = 2,130
+|percentage = 7.6
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Dennis Easzon
+|party = Independent
+|votes = 468
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Alan Birrell
+|party = Independent
+|votes = 365
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Geoff Virgo
+|party = Independent
+|votes = 360
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 27,907
+|percentage = 95.1
+|change = −2.6
+}}
+{{Election box informal
+|votes = 1,423
+|percentage = 4.9
+|change = +2.6
+}}
+{{Election box turnout
+|votes = 29,330
+|percentage = 86.8
+|change = −3.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Coralee O'Rourke]]
+|party = Labor QLD
+|votes = 14,268
+|percentage = 51.1
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Derlagen
+|party = Liberal National
+|votes = 13,639
+|percentage = 48.9
+|change = +0.7
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −0.7
+}}
+{{Election box end}}
+
+===Murrumba===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Murrumba|Murrumba]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district62.html 2017 State General Election - Murrumba - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steven Miles (politician)|Steven Miles]]
+|party = Labor QLD
+|votes = 14,111
+|percentage = 45.7
+|change = −3.3
+}}
+{{Election box candidate AU party
+|candidate = [[Reg Gulley]]
+|party = Liberal National
+|votes = 7,953
+|percentage = 25.7
+|change = −14.8
+}}
+{{Election box candidate AU party
+|candidate = Scott Dare
+|party = One Nation
+|votes = 6,002
+|percentage = 19.4
+|change = +19.4
+}}
+{{Election box candidate AU party
+|candidate = Jason Kennedy
+|party = Greens QLD
+|votes = 2,841
+|percentage = 9.2
+|change = +0.5
+}}
+{{Election box formal
+|votes = 30,907
+|percentage = 95.6
+|change = −2.0
+}}
+{{Election box informal
+|votes = 1,437
+|percentage = 4.4
+|change = +2.0
+}}
+{{Election box turnout
+|votes = 32,344
+|percentage = 87.3
+|change = +2.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steven Miles (politician)|Steven Miles]]
+|party = Labor QLD
+|votes = 18,396
+|percentage = 59.5
+|change = +3.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Reg Gulley]]
+|party = Liberal National
+|votes = 12,511
+|percentage = 40.5
+|change = −3.2
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +3.2
+}}
+{{Election box end}}
+
+===Nanango===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Nanango|Nanango]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district63.html 2017 State General Election - Nanango - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Deb Frecklington]]
+|party = Liberal National
+|votes = 15,053
+|percentage = 48.0
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Douglas Grant
+|party = One Nation
+|votes = 8,606
+|percentage = 27.4
+|change = +27.4
+}}
+{{Election box candidate AU party
+|candidate = Ben Rankin
+|party = Labor QLD
+|votes = 6,044
+|percentage = 19.3
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = John Harbison
+|party = Greens QLD
+|votes = 1,658
+|percentage = 5.3
+|change = +1.6
+}}
+{{Election box formal
+|votes = 31,361
+|percentage = 96.6
+|change = −1.6
+}}
+{{Election box informal
+|votes = 1,091
+|percentage = 3.4
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 32,452
+|percentage = 89.6
+|change = −1.3
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/nana</ref>
+{{Election box candidate AU party|
+|candidate = [[Deb Frecklington]]
+|party = Liberal National
+|votes = 
+|percentage = 65.9
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Ben Rankin
+|party = Labor QLD
+|votes = 
+|percentage = 34.1
+|change = −2.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Deb Frecklington]]
+|party = Liberal National
+|votes = 19,871
+|percentage = 63.4
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Douglas Grant
+|party = One Nation
+|votes = 11,490
+|percentage = 36.6
+|change = +36.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +0.1
+}}
+{{Election box end}}
+
+===Nicklin===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Nicklin|Nicklin]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district64.html 2017 State General Election - Nicklin - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Marty Hunt]]
+|party = Liberal National
+|votes = 8,732
+|percentage = 31.7
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Justin Raethel
+|party = Labor QLD
+|votes = 6,931
+|percentage = 25.2
+|change = +8.3
+}}
+{{Election box candidate AU party
+|candidate = Steven Ford
+|party = One Nation
+|votes = 5,790
+|percentage = 21.0
+|change = +21.0
+}}
+{{Election box candidate AU party
+|candidate = Mick Tyrrell
+|party = Greens QLD
+|votes = 3,413
+|percentage = 12.4
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Jeffrey Hodges
+|party = Consumer Rights
+|votes = 1,003
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Tony R. Moore
+|party = Independent
+|votes = 972
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Rachel Radic
+|party = Independent Animal Justice
+|votes = 705
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box formal
+|votes = 27,546
+|percentage = 95.6
+|change = −2.3
+}}
+{{Election box informal
+|votes = 1,278
+|percentage = 4.4
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 28,824
+|percentage = 87.8
+|change = +0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Marty Hunt]]
+|party = Liberal National
+|votes = 15,227
+|percentage = 55.3
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Justin Raethel
+|party = Labor QLD
+|votes = 12,319
+|percentage = 44.7
+|change = −1.6
+}}
+{{Election box gain AU party|
+|winner = Liberal National
+|loser = Independent
+|swing = +1.6
+}}
+{{Election box end}}
+
+===Ninderry===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Ninderry|Ninderry]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district65.html 2017 State General Election - Ninderry - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dan Purdie]]
+|party = Liberal National
+|votes = 10,703
+|percentage = 36.1
+|change = −7.3
+}}
+{{Election box candidate AU party
+|candidate = Bill Gissane
+|party = Labor QLD
+|votes = 6,744
+|percentage = 22.8
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Barry Ward
+|party = One Nation
+|votes = 5,529
+|percentage = 18.7
+|change = +18.7
+}}
+{{Election box candidate AU party
+|candidate = Sue Etheridge
+|party = Greens QLD
+|votes = 4,237
+|percentage = 14.3
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Richard Bruinsma
+|party = Independent
+|votes = 1,479
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Jamila Riley
+|party = Independent Animal Justice
+|votes = 944
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box formal
+|votes = 29,636
+|percentage = 95.0
+|change = −2.8
+}}
+{{Election box informal
+|votes = 1,546
+|percentage = 5.0
+|change = +2.8
+}}
+{{Election box turnout
+|votes = 31,182
+|percentage = 87.3
+|change = +3.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dan Purdie]]
+|party = Liberal National
+|votes = 17,301
+|percentage = 58.4
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Bill Gissane
+|party = Labor QLD
+|votes = 12,335
+|percentage = 41.6
+|change = −1.5
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +1.5
+}}
+{{Election box end}}
+
+===Noosa===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Noosa|Noosa]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district66.html 2017 State General Election - Noosa - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sandy Bolton]]
+|party = Independent
+|votes = 9,479
+|percentage = 31.4
+|change = +31.4
+}}
+{{Election box candidate AU party
+|candidate = [[Glen Elmes]]
+|party = Liberal National
+|votes = 8,892
+|percentage = 29.4
+|change = −16.5
+}}
+{{Election box candidate AU party
+|candidate = Mark Denham
+|party = Labor QLD
+|votes = 3,869
+|percentage = 12.8
+|change = −8.5
+}}
+{{Election box candidate AU party
+|candidate = Eve-Marie Whiteside
+|party = One Nation
+|votes = 3,551
+|percentage = 11.8
+|change = +11.8
+}}
+{{Election box candidate AU party
+|candidate = Phillip Jenkins
+|party = Greens QLD
+|votes = 3,492
+|percentage = 11.6
+|change = −10.2
+}}
+{{Election box candidate AU party
+|candidate = Aaron White
+|party = Independent
+|votes = 610
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Robin Bristow
+|party = [[Independent politician|Ind]]. [[Reason Party (Australia)|Reason]]
+|party style = reason
+|votes = 301
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 30,194
+|percentage = 96.3
+|change = −1.5
+}}
+{{Election box informal
+|votes = 1,171
+|percentage = 3.7
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 31,365
+|percentage = 87.7
+|change = +0.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Sandy Bolton]]
+|party = Independent
+|votes = 18,578
+|percentage = 61.5
+|change = +61.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Glen Elmes]]
+|party = Liberal National
+|votes = 11,616
+|percentage = 38.5
+|change = −18.1
+}}
+{{Election box gain AU party|
+|winner = Independent
+|loser = Liberal National
+|swing = +18.1
+}}
+{{Election box end}}
+
+===Nudgee===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Nudgee|Nudgee]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district67.html 2017 State General Election - Nudgee - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Leanne Linard]]
+|party = Labor QLD
+|votes = 16,074
+|percentage = 51.9
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Debbie Glaze
+|party = Liberal National
+|votes = 8,896
+|percentage = 28.7
+|change = −7.1
+}}
+{{Election box candidate AU party
+|candidate = Ell-Leigh Ackerman
+|party = Greens QLD
+|votes = 4,130
+|percentage = 13.3
+|change = +3.4
+}}
+{{Election box candidate AU party
+|candidate = Anthony Simpson
+|party = Independent
+|votes = 1,899
+|percentage = 6.1
+|change = +6.1
+}}
+{{Election box formal
+|votes = 30,999
+|percentage = 96.0
+|change = −2.3
+}}
+{{Election box informal
+|votes = 1,277
+|percentage = 4.0
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 32,276
+|percentage = 88.2
+|change = +1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leanne Linard]]
+|party = Labor QLD
+|votes = 19,940
+|percentage = 64.3
+|change = +5.1
+}}
+{{Election box candidate AU party|
+|candidate = Debbie Glaze
+|party = Liberal National
+|votes = 11,059
+|percentage = 35.7
+|change = −5.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +5.1
+}}
+{{Election box end}}
+
+===Oodgeroo===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Oodgeroo|Oodgeroo]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district68.html 2017 State General Election - Oodgeroo - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|party = Liberal National
+|votes = 14,549
+|percentage = 52.4
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = Tony Austin
+|party = Labor QLD
+|votes = 9,389
+|percentage = 33.8
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = Brad Scott
+|party = Greens QLD
+|votes = 3,812
+|percentage = 13.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 27,750
+|percentage = 95.6
+|change = −2.6
+}}
+{{Election box informal
+|votes = 1,282
+|percentage = 4.4
+|change = +2.6
+}}
+{{Election box turnout
+|votes = 29,032
+|percentage = 90.4
+|change = +0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|party = Liberal National
+|votes = 15,883
+|percentage = 57.2
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Tony Austin
+|party = Labor QLD
+|votes = 11,867
+|percentage = 42.8
+|change = −1.5
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +1.5
+}}
+{{Election box end}}
+
+===Pine Rivers===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Pine Rivers|Pine Rivers]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district69.html 2017 State General Election - Pine Rivers - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nikki Boyd]]
+|party = Labor QLD
+|votes = 12,002
+|percentage = 36.9
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Chris Thompson
+|party = Liberal National
+|votes = 8,727
+|percentage = 26.9
+|change = −15.1
+}}
+{{Election box candidate AU party
+|candidate = Peter Warren
+|party = One Nation
+|votes = 3,956
+|percentage = 12.2
+|change = +12.2
+}}
+{{Election box candidate AU party
+|candidate = Jack Margaritis
+|party = Greens QLD
+|votes = 2,849
+|percentage = 8.8
+|change = −1.1
+}}
+{{Election box candidate AU party
+|candidate = [[Seath Holswich]]
+|party = Independent
+|votes = 2,545
+|percentage = 7.8
+|change = +7.8
+}}
+{{Election box candidate AU party
+|candidate = Michael Kosenko
+|party = Independent
+|votes = 2,055
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|candidate = Greg French
+|party = Consumer Rights
+|votes = 355
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 32,489
+|percentage = 96.1
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,314
+|percentage = 3.9
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 33,803
+|percentage = 91.3
+|change = +1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Nikki Boyd]]
+|party = Labor QLD
+|votes = 18,255
+|percentage = 56.2
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Chris Thompson
+|party = Liberal National
+|votes = 14,234
+|percentage = 43.8
+|change = −2.1
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +2.1
+}}
+{{Election box end}}
+
+===Pumicestone===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Pumicestone|Pumicestone]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district70.html 2017 State General Election - Pumicestone - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = Michael Hoogwaerts
+|party = Labor QLD
+|votes = 10,506
+|percentage = 35.6
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = [[Simone Wilson (politician)|Simone Wilson]]
+|party = Liberal National
+|votes = 8,825
+|percentage = 29.9
+|change = −14.6
+}}
+{{Election box candidate AU party
+|candidate = Greg Fahey
+|party = One Nation
+|votes = 6,894
+|percentage = 23.3
+|change = +23.3
+}}
+{{Election box candidate AU party
+|candidate = Tony Longland
+|party = Greens QLD
+|votes = 1,464
+|percentage = 5.0
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = [[Rick Williams (Australian politician)|Rick Williams]]
+|party = Independent
+|votes = 1,347
+|percentage = 4.6
+|change = +4.6
+}}
+{{Election box candidate AU party
+|candidate = Jason Burgess
+|party = Independent
+|votes = 499
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 29,535
+|percentage = 95.8
+|change = −2.0
+}}
+{{Election box informal
+|votes = 1,287
+|percentage = 4.2
+|change = +2.0
+}}
+{{Election box turnout
+|votes = 30,822
+|percentage = 88.1
+|change = +2.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Simone Wilson (politician)|Simone Wilson]]
+|party = Liberal National
+|votes = 15,015
+|percentage = 50.8
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Michael Hoogwaerts
+|party = Labor QLD
+|votes = 14,520
+|percentage = 49.2
+|change = −0.7
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +0.7
+}}
+{{Election box end}}
+
+===Redcliffe===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Redcliffe|Redcliffe]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district71.html 2017 State General Election - Redcliffe - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Yvette D'Ath]]
+|party = Labor QLD
+|votes = 13,851
+|percentage = 45.2
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Kerri-Anne Dooley
+|party = Liberal National
+|votes = 11,414
+|percentage = 37.2
+|change = −0.5
+}}
+{{Election box candidate AU party
+|candidate = James Bovill
+|party = Greens QLD
+|votes = 2,446
+|percentage = 8.0
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Ian Philp
+|party = Independent
+|votes = 1,087
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Graham Young
+|party = Independent
+|votes = 1,078
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Shayne Jarvis
+|party = Independent
+|votes = 770
+|percentage = 2.5
+|change = +0.2
+}}
+{{Election box formal
+|votes = 30,646
+|percentage = 95.3
+|change = −2.7
+}}
+{{Election box informal
+|votes = 1,498
+|percentage = 4.7
+|change = +2.7
+}}
+{{Election box turnout
+|votes = 32,144
+|percentage = 87.6
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Yvette D'Ath]]
+|party = Labor QLD
+|votes = 16,811
+|percentage = 54.9
+|change = −2.7
+}}
+{{Election box candidate AU party|
+|candidate = Kerri-Anne Dooley
+|party = Liberal National
+|votes = 13,835
+|percentage = 45.1
+|change = +2.7
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −2.7
+}}
+{{Election box end}}
+
+===Redlands===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Redlands|Redlands]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district72.html 2017 State General Election - Redlands - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kim Richards (politician)|Kim Richards]]
+|party = Labor QLD
+|votes = 9,591
+|percentage = 32.3
+|change = −3.3
+}}
+{{Election box candidate AU party
+|candidate = [[Matt McEachan]]
+|party = Liberal National
+|votes = 9,435
+|percentage = 31.8
+|change = −11.5
+}}
+{{Election box candidate AU party
+|candidate = Jason Quick
+|party = One Nation
+|votes = 5,262
+|percentage = 17.7
+|change = +17.7
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Dowling]]
+|party = Independent
+|votes = 2,889
+|percentage = 9.7
+|change = +9.7
+}}
+{{Election box candidate AU party
+|candidate = David Keogh
+|party = Greens QLD
+|votes = 2,527
+|percentage = 8.5
+|change = +0.8
+}}
+{{Election box formal
+|votes = 29,704
+|percentage = 96.0
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,243
+|percentage = 4.0
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 30,947
+|percentage = 89.4
+|change = +3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Kim Richards (politician)|Kim Richards]]
+|party = Labor QLD
+|votes = 15,760
+|percentage = 53.1
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Matt McEachan]]
+|party = Liberal National
+|votes = 13,944
+|percentage = 46.9
+|change = −4.3
+}}
+{{Election box gain AU party|
+|winner = Labor QLD
+|loser = Liberal National
+|swing = +4.3
+}}
+{{Election box end}}
+
+===Rockhampton===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Rockhampton|Rockhampton]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district73.html 2017 State General Election - Rockhampton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Barry O'Rourke]]
+|party = Labor QLD
+|votes = 9,675
+|percentage = 31.7
+|change = −21.2
+}}
+{{Election box candidate AU party
+|candidate = [[Margaret Strelow]]
+|party = Independent
+|votes = 7,174
+|percentage = 23.5
+|change = +23.5
+}}
+{{Election box candidate AU party
+|candidate = [[Wade Rothery]]
+|party = One Nation
+|votes = 6,521
+|percentage = 21.4
+|change = +21.4
+}}
+{{Election box candidate AU party
+|candidate = Douglas Rodgers
+|party = Liberal National
+|votes = 5,442
+|percentage = 17.9
+|change = −12.4
+}}
+{{Election box candidate AU party
+|candidate = Kate Giamarelos
+|party = Greens QLD
+|votes = 1,674
+|percentage = 5.5
+|change = −0.7
+}}
+{{Election box formal
+|votes = 30,486
+|percentage = 95.7
+|change = −1.6
+}}
+{{Election box informal
+|votes = 1,362
+|percentage = 4.3
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 31,848
+|percentage = 89.0
+|change = −1.3
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/rock</ref>
+{{Election box candidate AU party|
+|candidate = [[Barry O'Rourke]]
+|party = Labor QLD
+|votes = 
+|percentage = 58.0
+|change = −6.0
+}}
+{{Election box candidate AU party|
+|candidate = Douglas Rodgers
+|party = Liberal National
+|votes = 
+|percentage = 42.0
+|change = +6.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Barry O'Rourke]]
+|party = Labor QLD
+|votes = 16,825
+|percentage = 55.2
+|change = −8.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Wade Rothery]]
+|party = One Nation
+|votes = 13,661
+|percentage = 44.8
+|change = +44.8
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −8.8
+}}
+{{Election box end}}
+
+===Sandgate===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Sandgate|Sandgate]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district74.html 2017 State General Election - Sandgate - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stirling Hinchliffe]]
+|party = Labor QLD
+|votes = 15,460
+|percentage = 49.1
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Jessie Van Der Hoek
+|party = Liberal National
+|votes = 7,308
+|percentage = 23.2
+|change = −13.5
+}}
+{{Election box candidate AU party
+|candidate = Matthew Stephen
+|party = One Nation
+|votes = 4,703
+|percentage = 15.0
+|change = +15.0
+}}
+{{Election box candidate AU party
+|candidate = Miree Le Roy
+|party = Greens QLD
+|votes = 3,985
+|percentage = 12.7
+|change = +2.4
+}}
+{{Election box formal
+|votes = 31,456
+|percentage = 96.5
+|change = −1.6
+}}
+{{Election box informal
+|votes = 1,150
+|percentage = 3.5
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 32,606
+|percentage = 90.3
+|change = +1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stirling Hinchliffe]]
+|party = Labor QLD
+|votes = 19,969
+|percentage = 63.5
+|change = +3.4
+}}
+{{Election box candidate AU party|
+|candidate = Jessie Van Der Hoek
+|party = Liberal National
+|votes = 11,487
+|percentage = 36.5
+|change = −3.4
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +3.4
+}}
+{{Election box end}}
+
+===Scenic Rim===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Scenic Rim|Scenic Rim]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district75.html 2017 State General Election - Scenic Rim - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jon Krause]]
+|party = Liberal National
+|votes = 12,878
+|percentage = 41.0
+|change = −7.5
+}}
+{{Election box candidate AU party
+|candidate = Rod Smith
+|party = One Nation
+|votes = 8,662
+|percentage = 27.6
+|change = +19.0
+}}
+{{Election box candidate AU party
+|candidate = Carolyn Buchan
+|party = Labor QLD
+|votes = 6,748
+|percentage = 21.5
+|change = −5.7
+}}
+{{Election box candidate AU party
+|candidate = Shannon Girard
+|party = Greens QLD
+|votes = 3,109
+|percentage = 9.9
+|change = +1.7
+}}
+{{Election box formal
+|votes = 31,397
+|percentage = 96.1
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,267
+|percentage = 3.9
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 32,664
+|percentage = 90.1
+|change = +7.0
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/scen</ref>
+{{Election box candidate AU party|
+|candidate = [[Jon Krause]]
+|party = Liberal National
+|votes = 
+|percentage = 59.2
+|change = ±0.0
+}}
+{{Election box candidate AU party|
+|candidate = Carolyn Buchan
+|party = Labor QLD
+|votes = 
+|percentage = 40.8
+|change = ±0.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Jon Krause]]
+|party = Liberal National
+|votes = 19,819
+|percentage = 63.1
+|change = +3.8
+}}
+{{Election box candidate AU party|
+|candidate = Rod Smith
+|party = One Nation
+|votes = 11,578
+|percentage = 36.9
+|change = +36.9
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +3.8
+}}
+{{Election box end}}
+
+===South Brisbane===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of South Brisbane|South Brisbane]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district76.html 2017 State General Election - South Brisbane - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jackie Trad]]
+|party = Labor QLD
+|votes = 10,007
+|percentage = 36.0
+|change = −6.0
+}}
+{{Election box candidate AU party
+|candidate = [[Amy MacMahon]]
+|party = Greens QLD
+|votes = 9,549
+|percentage = 34.4
+|change = +11.7
+}}
+{{Election box candidate AU party
+|candidate = Simon Quinn
+|party = Liberal National
+|votes = 6,764
+|percentage = 24.3
+|change = −8.0
+}}
+{{Election box candidate AU party
+|candidate = Cameron Murray
+|party = sustainable australia
+|votes = 516
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Karel Boele
+|party = People Decide
+|party style = people's party
+|votes = 484
+|percentage = 1.7
+|change = −1.2
+}}
+{{Election box candidate AU party
+|candidate = Karagh-Mae Kelly
+|party = Independent Animal Justice
+|votes = 249
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Frank Jordan
+|party = Independent
+|votes = 230
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 27,799
+|percentage = 96.4
+|change = −2.0
+}}
+{{Election box informal
+|votes = 1,052
+|percentage = 3.6
+|change = +2.0
+}}
+{{Election box turnout
+|votes = 28,851
+|percentage = 83.7
+|change = +3.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Jackie Trad]]
+|party = Labor QLD
+|votes = 14,887
+|percentage = 53.6
+|change = −10.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Amy MacMahon]]
+|party = Greens QLD
+|votes = 12,912
+|percentage = 46.5
+|change = +46.5
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −10.2
+}}
+{{Election box end}}
+
+===Southern Downs===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Southern Downs|Southern Downs]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district77.html 2017 State General Election - Southern Downs - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[James Lister (politician)|James Lister]]
+|party = Liberal National
+|votes = 12,797
+|percentage = 41.2
+|change = −21.6
+}}
+{{Election box candidate AU party
+|candidate = Joshua Coyne
+|party = One Nation
+|votes = 6,331
+|percentage = 20.4
+|change = +20.4
+}}
+{{Election box candidate AU party
+|candidate = Joel Richters
+|party = Labor QLD
+|votes = 5,245
+|percentage = 16.9
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Rob Mackenzie
+|party = Independent
+|votes = 5,042
+|percentage = 16.2
+|change = +16.2
+}}
+{{Election box candidate AU party
+|candidate = Antonia van Geuns
+|party = Greens QLD
+|votes = 1,340
+|percentage = 4.3
+|change = −2.9
+}}
+{{Election box candidate AU party
+|candidate = Jay Nauss
+|party = Independent
+|votes = 300
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 31,055
+|percentage = 96.3
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,181
+|percentage = 3.7
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 32,236
+|percentage = 90.5
+|change = +0.1
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/sdow</ref>
+{{Election box candidate AU party|
+|candidate = [[James Lister (politician)|James Lister]]
+|party = Liberal National
+|votes = 
+|percentage = 68.1
+|change = −1.1
+}}
+{{Election box candidate AU party|
+|candidate = Joel Ritchers
+|party = Labor QLD
+|votes = 
+|percentage = 31.9
+|change = +1.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[James Lister (politician)|James Lister]]
+|party = Liberal National
+|votes = 19,584
+|percentage = 63.1
+|change = −6.1
+}}
+{{Election box candidate AU party|
+|candidate = Joshua Coyne
+|party = One Nation
+|votes = 11,471
+|percentage = 36.9
+|change = +36.9
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −6.1
+}}
+{{Election box end}}
+
+===Southport===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Southport|Southport]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district78.html 2017 State General Election - Southport - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rob Molhoek]]
+|party = Liberal National
+|votes = 12,499
+|percentage = 47.1
+|change = −2.5
+}}
+{{Election box candidate AU party
+|candidate = Judy Searle
+|party = Labor QLD
+|votes = 7,877
+|percentage = 29.7
+|change = −1.9
+}}
+{{Election box candidate AU party
+|candidate = Michelle Le Plastrier
+|party = Greens QLD
+|votes = 2,806
+|percentage = 10.6
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Rick Flori
+|party = Independent
+|votes = 2,597
+|percentage = 9.8
+|change = +9.8
+}}
+{{Election box candidate AU party
+|candidate = Johan Joubert
+|party = Consumer Rights
+|votes = 769
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal
+|votes = 26,548
+|percentage = 94.8
+|change = −2.6
+}}
+{{Election box informal
+|votes = 1,458
+|percentage = 5.2
+|change = +2.6
+}}
+{{Election box turnout
+|votes = 28,006
+|percentage = 82.4
+|change = +1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Rob Molhoek]]
+|party = Liberal National
+|votes = 15,197
+|percentage = 57.2
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Judy Searle
+|party = Labor QLD
+|votes = 11,351
+|percentage = 42.8
+|change = +0.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −0.6
+}}
+{{Election box end}}
+
+===Springwood===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Springwood|Springwood]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district79.html 2017 State General Election - Springwood - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mick de Brenni]]
+|party = Labor QLD
+|votes = 13,289
+|percentage = 44.2
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = Julie Talty
+|party = Liberal National
+|votes = 12,117
+|percentage = 40.3
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Neil Cotter
+|party = Greens QLD
+|votes = 2,721
+|percentage = 9.0
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = John Taylor
+|party = Consumer Rights
+|votes = 1,961
+|percentage = 6.5
+|change = +6.5
+}}
+{{Election box formal
+|votes = 30,088
+|percentage = 95.3
+|change = −2.8
+}}
+{{Election box informal
+|votes = 1,490
+|percentage = 4.7
+|change = +2.8
+}}
+{{Election box turnout
+|votes = 31,578
+|percentage = 89.4
+|change = +0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mick de Brenni]]
+|party = Labor QLD
+|votes = 16,125
+|percentage = 53.6
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = Julie Talty
+|party = Liberal National
+|votes = 13,963
+|percentage = 46.4
+|change = −2.2
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +2.2
+}}
+{{Election box end}}
+
+===Stafford===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Stafford|Stafford]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district80.html 2017 State General Election - Stafford - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Anthony Lynham]]
+|party = Labor QLD
+|votes = 15,357
+|percentage = 48.1
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Ed Sangjitphun
+|party = Liberal National
+|votes = 10,739
+|percentage = 33.6
+|change = −3.9
+}}
+{{Election box candidate AU party
+|candidate = John Meyer
+|party = Greens QLD
+|votes = 5,835
+|percentage = 18.3
+|change = +4.7
+}}
+{{Election box formal
+|votes = 31,931
+|percentage = 96.1
+|change = −2.2
+}}
+{{Election box informal
+|votes = 1,296
+|percentage = 3.9
+|change = +2.2
+}}
+{{Election box turnout
+|votes = 33,227
+|percentage = 88.3
+|change = −1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Anthony Lynham]]
+|party = Labor QLD
+|votes = 19,830
+|percentage = 62.1
+|change = +2.8
+}}
+{{Election box candidate AU party|
+|candidate = Ed Sangjitphun
+|party = Liberal National
+|votes = 12,101
+|percentage = 37.9
+|change = −2.8
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +2.8
+}}
+{{Election box end}}
+
+===Stretton===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Stretton|Stretton]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district81.html 2017 State General Election - Stretton - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Duncan Pegg]]
+|party = Labor QLD
+|votes = 14,061
+|percentage = 50.6
+|change = +8.1
+}}
+{{Election box candidate AU party
+|candidate = [[Freya Ostapovitch]]
+|party = Liberal National
+|votes = 7,884
+|percentage = 28.4
+|change = −9.9
+}}
+{{Election box candidate AU party
+|candidate = Shane Holley
+|party = One Nation
+|votes = 3,298
+|percentage = 11.9
+|change = +11.9
+}}
+{{Election box candidate AU party
+|candidate = [[Anisa Nandaula]]
+|party = Greens QLD
+|votes = 2,059
+|percentage = 7.4
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Shyamal Reddy
+|party = Independent
+|votes = 484
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 27,786
+|percentage = 95.0
+|change = −2.9
+}}
+{{Election box informal
+|votes = 1,454
+|percentage = 5.0
+|change = +2.9
+}}
+{{Election box turnout
+|votes = 29,240
+|percentage = 87.2
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Duncan Pegg]]
+|party = Labor QLD
+|votes = 16,640
+|percentage = 59.9
+|change = +4.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Freya Ostapovitch]]
+|party = Liberal National
+|votes = 11,146
+|percentage = 40.1
+|change = −4.6
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +4.6
+}}
+{{Election box end}}
+
+===Surfers Paradise===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Surfers Paradise|Surfers Paradise]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district82.html 2017 State General Election - Surfers Paradise - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John-Paul Langbroek]]
+|party = Liberal National
+|votes = 16,127
+|percentage = 63.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Tony Walker
+|party = Labor QLD
+|votes = 5,715
+|percentage = 22.4
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Scott Turner
+|party = Greens QLD
+|votes = 2,323
+|percentage = 9.1
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Chris Manley
+|party = Independent
+|votes = 785
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Tylere Baker-Pearce
+|party = Independent
+|votes = 556
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box formal
+|votes = 25,506
+|percentage = 94.5
+|change = −3.3
+}}
+{{Election box informal
+|votes = 1,497
+|percentage = 5.5
+|change = +3.3
+}}
+{{Election box turnout
+|votes = 27,003
+|percentage = 81.0
+|change = −0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John-Paul Langbroek]]
+|party = Liberal National
+|votes = 17,799
+|percentage = 69.8
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = Tony Walker
+|party = Labor QLD
+|votes = 7,707
+|percentage = 30.2
+|change = +0.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −0.6
+}}
+{{Election box end}}
+
+===Theodore===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Theodore|Theodore]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district83.html 2017 State General Election - Theodore - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Boothman]]
+|party = Liberal National
+|votes = 10,678
+|percentage = 39.7
+|change = −5.4
+}}
+{{Election box candidate AU party
+|candidate = Luz Stanton
+|party = Labor QLD
+|votes = 8,462
+|percentage = 31.5
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Darrell Lane
+|party = One Nation
+|votes = 5,114
+|percentage = 19.0
+|change = +19.0
+}}
+{{Election box candidate AU party
+|candidate = Tina Meni
+|party = Greens QLD
+|votes = 2,634
+|percentage = 9.8
+|change = +3.8
+}}
+{{Election box formal
+|votes = 26,888
+|percentage = 94.6
+|change = −2.4
+}}
+{{Election box informal
+|votes = 1,525
+|percentage = 5.4
+|change = +2.4
+}}
+{{Election box turnout
+|votes = 28,413
+|percentage = 85.5
+|change = +5.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Boothman]]
+|party = Liberal National
+|votes = 14,445
+|percentage = 53.7
+|change = −1.6
+}}
+{{Election box candidate AU party|
+|candidate = Luz Stanton
+|party = Labor QLD
+|votes = 12,443
+|percentage = 46.3
+|change = +1.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −1.6
+}}
+{{Election box end}}
+
+===Thuringowa===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Thuringowa|Thuringowa]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district84.html 2017 State General Election - Thuringowa - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Aaron Harper (politician)|Aaron Harper]]
+|party = Labor QLD
+|votes = 9,394
+|percentage = 32.2
+|change = −8.9
+}}
+{{Election box candidate AU party
+|candidate = Nick Martinez
+|party = Liberal National
+|votes = 6,191
+|percentage = 21.2
+|change = −13.0
+}}
+{{Election box candidate AU party
+|candidate = Mark Thornton
+|party = One Nation
+|votes = 5,878
+|percentage = 20.2
+|change = +14.3
+}}
+{{Election box candidate AU party
+|candidate = Terry Fox
+|party = Katter's Australian Party
+|votes = 4,546
+|percentage = 15.6
+|change = +15.6
+}}
+{{Election box candidate AU party
+|candidate = Mike Rubenach
+|party = Greens QLD
+|votes = 1,633
+|percentage = 5.6
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Stephen Lane
+|party = Independent
+|votes = 1,527
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box formal
+|votes = 29,169
+|percentage = 94.9
+|change = −2.5
+}}
+{{Election box informal
+|votes = 1,572
+|percentage = 5.1
+|change = +2.5
+}}
+{{Election box turnout
+|votes = 30,741
+|percentage = 86.8
+|change = −1.0
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/thur</ref>
+{{Election box candidate AU party|
+|candidate = [[Aaron Harper (politician)|Aaron Harper]]
+|party = Labor QLD
+|votes = 
+|percentage = 51.1
+|change = −5.5
+}}
+{{Election box candidate AU party|
+|candidate = Nick Martinez
+|party = Liberal National
+|votes = 
+|percentage = 48.9
+|change = +5.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Aaron Harper (politician)|Aaron Harper]]
+|party = Labor QLD
+|votes = 15,795
+|percentage = 54.1
+|change = −2.4
+}}
+{{Election box candidate AU party|
+|candidate = Mark Thornton
+|party = One Nation
+|votes = 13,374
+|percentage = 45.9
+|change = +45.9
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −2.4
+}}
+{{Election box end}}
+
+===Toohey===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Toohey|Toohey]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district85.html 2017 State General Election - Toohey - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Russo (politician)|Peter Russo]]
+|party = Labor QLD
+|votes = 12,284
+|percentage = 44.6
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = [[Anthony Shorten]]
+|party = Liberal National
+|votes = 8,336
+|percentage = 30.3
+|change = −7.1
+}}
+{{Election box candidate AU party
+|candidate = Gordon King
+|party = Greens QLD
+|votes = 4,026
+|percentage = 14.6
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Guansheng (Victor) Zhang
+|party = One Nation
+|votes = 2,891
+|percentage = 10.5
+|change = +10.5
+}}
+{{Election box formal
+|votes = 27,537
+|percentage = 95.2
+|change = −2.7
+}}
+{{Election box informal
+|votes = 1,398
+|percentage = 4.8
+|change = +2.7
+}}
+{{Election box turnout
+|votes = 28,935
+|percentage = 86.1
+|change = −1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Russo (politician)|Peter Russo]]
+|party = Labor QLD
+|votes = 16,526
+|percentage = 60.0
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Anthony Shorten]]
+|party = Liberal National
+|votes = 11,011
+|percentage = 40.0
+|change = −1.7
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +1.7
+}}
+{{Election box end}}
+
+===Toowoomba North===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Toowoomba North|Toowoomba North]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district86.html 2017 State General Election - Toowoomba North - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|party = Liberal National
+|votes = 13,128
+|percentage = 42.2
+|change = −2.2
+}}
+{{Election box candidate AU party
+|candidate = [[Kerry Shine]]
+|party = Labor QLD
+|votes = 10,274
+|percentage = 33.0
+|change = −5.8
+}}
+{{Election box candidate AU party
+|candidate = Paul Wilson
+|party = One Nation
+|votes = 4,561
+|percentage = 14.7
+|change = +14.7
+}}
+{{Election box candidate AU party
+|candidate = Emmeline Chidley
+|party = Greens QLD
+|votes = 2,033
+|percentage = 6.5
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Josie Townsend
+|party = Independent
+|votes = 1,118
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box formal
+|votes = 31,114
+|percentage = 96.4
+|change = −1.7
+}}
+{{Election box informal
+|votes = 1,166
+|percentage = 3.6
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 32,280
+|percentage = 88.2
+|change = −1.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|party = Liberal National
+|votes = 17,337
+|percentage = 55.7
+|change = +4.1
+}}
+{{Election box candidate AU party|
+|candidate = [[Kerry Shine]]
+|party = Labor QLD
+|votes = 13,777
+|percentage = 44.3
+|change = −4.1
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +4.1
+}}
+{{Election box end}}
+
+===Toowoomba South===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Toowoomba South|Toowoomba South]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district87.html 2017 State General Election - Toowoomba South - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Janetzki]]
+|party = Liberal National
+|votes = 14,893
+|percentage = 46.5
+|change = −8.1
+}}
+{{Election box candidate AU party
+|candidate = Susan Krause
+|party = Labor QLD
+|votes = 8,626
+|percentage = 26.9
+|change = −7.9
+}}
+{{Election box candidate AU party
+|candidate = Jeremy Scamp
+|party = One Nation
+|votes = 5,273
+|percentage = 16.5
+|change = +16.5
+}}
+{{Election box candidate AU party
+|candidate = Alyce Nelligan
+|party = Greens QLD
+|votes = 2,308
+|percentage = 7.2
+|change = −2.5
+}}
+{{Election box candidate AU party
+|candidate = Rob Berry
+|party = Independent
+|votes = 923
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal
+|votes = 32,023
+|percentage = 96.3
+|change = −1.3
+}}
+{{Election box informal
+|votes = 1,243
+|percentage = 3.7
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 33,266
+|percentage = 88.9
+|change = −1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Janetzki]]
+|party = Liberal National
+|votes = 19,208
+|percentage = 60.0
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Susan Krause
+|party = Labor QLD
+|votes = 12,815
+|percentage = 40.0
+|change = −1.6
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +1.6
+}}
+{{Election box end}}
+
+===Townsville===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Townsville|Townsville]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district88.html 2017 State General Election - Townsville - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Scott Stewart (politician)|Scott Stewart]]
+|party = Labor QLD
+|votes = 9,457
+|percentage = 33.6
+|change = −6.5
+}}
+{{Election box candidate AU party
+|candidate = Casie Scott
+|party = Liberal National
+|votes = 8,709
+|percentage = 30.9
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = Allan Evans
+|party = One Nation
+|votes = 5,611
+|percentage = 19.9
+|change = +16.1
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Ryan
+|party = Greens QLD
+|votes = 3,057
+|percentage = 10.9
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Lindy Collins
+|party = Independent
+|votes = 1,330
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box formal
+|votes = 28,164
+|percentage = 96.1
+|change = −1.8
+}}
+{{Election box informal
+|votes = 1,153
+|percentage = 3.9
+|change = +1.8
+}}
+{{Election box turnout
+|votes = 29,317
+|percentage = 83.9
+|change = −1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Scott Stewart (politician)|Scott Stewart]]
+|party = Labor QLD
+|votes = 14,189
+|percentage = 50.4
+|change = −5.3
+}}
+{{Election box candidate AU party|
+|candidate = Casie Scott
+|party = Liberal National
+|votes = 13,975
+|percentage = 49.6
+|change = +5.3
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −5.3
+}}
+{{Election box end}}
+
+===Traeger===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Traeger|Traeger]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district89.html 2017 State General Election - Traeger - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Robbie Katter]]
+|party = Katter's Australian Party
+|votes = 13,638
+|percentage = 66.2
+|change = +17.9
+}}
+{{Election box candidate AU party
+|candidate = Danielle Slade
+|party = Labor QLD
+|votes = 3,416
+|percentage = 16.6
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Ron Bird
+|party = Liberal National
+|votes = 2,071
+|percentage = 10.1
+|change = −18.5
+}}
+{{Election box candidate AU party
+|candidate = Sarah Isaacs
+|party = Independent
+|votes = 683
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Peter Relph
+|party = Greens QLD
+|votes = 443
+|percentage = 2.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Craig Scriven
+|party = Independent
+|votes = 342
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 20,593
+|percentage = 96.0
+|change = −2.3
+}}
+{{Election box informal
+|votes = 847
+|percentage = 4.0
+|change = +2.3
+}}
+{{Election box turnout
+|votes = 21,440
+|percentage = 82.0
+|change = −1.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Robbie Katter]]
+|party = Katter's Australian Party
+|votes = 16,163
+|percentage = 78.5
+|change = +12.4
+}}
+{{Election box candidate AU party|
+|candidate = Danielle Slade
+|party = Labor QLD
+|votes = 4,430
+|percentage = 21.5
+|change = +21.5
+}}
+{{Election box hold AU party|
+|winner = Katter's Australian Party
+|swing = +12.4
+}}
+{{Election box end}}
+
+===Warrego===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Warrego|Warrego]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district90.html 2017 State General Election - Warrego - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ann Leahy]]
+|party = Liberal National
+|votes = 11,949
+|percentage = 47.6
+|change = −5.0
+}}
+{{Election box candidate AU party
+|candidate = Mark O'Brien
+|party = Labor QLD
+|votes = 5,441
+|percentage = 21.7
+|change = −4.7
+}}
+{{Election box candidate AU party
+|candidate = Rob Loughnan
+|party = Katter's Australian Party
+|votes = 5,329
+|percentage = 21.2
+|change = +16.5
+}}
+{{Election box candidate AU party
+|candidate = Mark Stone
+|party = Independent
+|votes = 863
+|percentage = 3.4
+|change = +3.4
+}}
+{{Election box candidate AU party
+|candidate = Ian Mazlin
+|party = Greens QLD
+|votes = 775
+|percentage = 3.1
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Sandra Bamberry
+|party = Independent
+|votes = 732
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal
+|votes = 25,089
+|percentage = 95.8
+|change = −2.1
+}}
+{{Election box informal
+|votes = 1,100
+|percentage = 4.2
+|change = +2.1
+}}
+{{Election box turnout
+|votes = 26,189
+|percentage = 88.4
+|change = −2.8
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/warr</ref>
+{{Election box candidate AU party|
+|candidate = [[Ann Leahy]]
+|party = Liberal National
+|votes = 
+|percentage = 64.3
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Mark O'Brien
+|party = Labor QLD
+|votes = 
+|percentage = 35.7
+|change = +0.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Ann Leahy]]
+|party = Liberal National
+|votes = 14,917
+|percentage = 59.5
+|change = −5.0
+}}
+{{Election box candidate AU party|
+|candidate = Rob Loughnan
+|party = Katter's Australian Party
+|votes = 10,172
+|percentage = 40.5
+|change = +40.5
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = −5.0
+}}
+{{Election box end}}
+
+===Waterford===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Waterford|Waterford]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district91.html 2017 State General Election - Waterford - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shannon Fentiman]]
+|party = Labor QLD
+|votes = 12,501
+|percentage = 47.7
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = Kim Miller
+|party = One Nation
+|votes = 5,423
+|percentage = 20.7
+|change = +20.7
+}}
+{{Election box candidate AU party
+|candidate = Felicity Westguard
+|party = Liberal National
+|votes = 5,248
+|percentage = 20.0
+|change = −11.6
+}}
+{{Election box candidate AU party
+|candidate = Kirsty Petersen
+|party = Greens QLD
+|votes = 1,918
+|percentage = 7.3
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Lee McKenzie McKinnon
+|party = Independent
+|votes = 1,113
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box formal
+|votes = 26,203
+|percentage = 94.0
+|change = −3.0
+}}
+{{Election box informal
+|votes = 1,681
+|percentage = 6.0
+|change = +3.0
+}}
+{{Election box turnout
+|votes = 27,884
+|percentage = 84.4
+|change = +3.4
+}}
+{{Election box n2pp}}<ref>https://www.abc.net.au/news/elections/qld/2020/guide/wate</ref>
+{{Election box candidate AU party|
+|candidate = [[Shannon Fentiman]]
+|party = Labor QLD
+|votes = 
+|percentage = 61.1
+|change = −1.9
+}}
+{{Election box candidate AU party|
+|candidate = Felicity Westguard
+|party = Liberal National
+|votes = 
+|percentage = 38.9
+|change = +1.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Shannon Fentiman]]
+|party = Labor QLD
+|votes = 15,918
+|percentage = 60.7
+|change = −2.4
+}}
+{{Election box candidate AU party|
+|candidate = Kim Miller
+|party = One Nation
+|votes = 10,285
+|percentage = 39.3
+|change = +39.3
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = −2.4
+}}
+{{Election box end}}
+
+===Whitsunday===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Whitsunday|Whitsunday]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district92.html 2017 State General Election - Whitsunday - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jason Costigan]]
+|party = Liberal National
+|votes = 8,774
+|percentage = 32.2
+|change = −9.5
+}}
+{{Election box candidate AU party
+|candidate = Bronwyn Taha
+|party = Labor QLD
+|votes = 8,503
+|percentage = 31.2
+|change = −4.7
+}}
+{{Election box candidate AU party
+|candidate = Noel Skippen
+|party = One Nation
+|votes = 5,471
+|percentage = 20.1
+|change = +20.1
+}}
+{{Election box candidate AU party
+|candidate = Jenny Whitney
+|party = Katter's Australian Party
+|votes = 2,499
+|percentage = 9.2
+|change = +9.2
+}}
+{{Election box candidate AU party
+|candidate = Imogen Lindenberg
+|party = Greens QLD
+|votes = 1,562
+|percentage = 5.7
+|change = −0.9
+}}
+
+|-
+| {{Australian party style|liberal democrats|width:1px}} | &nbsp;
+| style="text-align:left;"| [[Independent politician|Independent]] [[Liberal Democratic Party (Australia)|Liberal Democrat]]
+| style="text-align:left;"| Dan Van Blarcom
+| style="text-align:right;"| 477
+| style="text-align:right;"| 1.7
+| style="text-align:right;"| +1.7
+|-
+
+{{Election box formal
+|votes = 27,286
+|percentage = 96.0
+|change = −1.9
+}}
+{{Election box informal
+|votes = 1,147
+|percentage = 4.0
+|change = +1.9
+}}
+{{Election box turnout
+|votes = 28,433
+|percentage = 86.3
+|change = −0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jason Costigan]]
+|party = Liberal National
+|votes = 13,829
+|percentage = 50.7
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Bronwyn Taha
+|party = Labor QLD
+|votes = 13,457
+|percentage = 49.3
+|change = −0.1
+}}
+{{Election box hold AU party|
+|winner = Liberal National
+|swing = +0.1
+}}
+{{Election box end}}
+
+===Woodridge===
+{{Election box begin
+|title=[[2017 Queensland state election]]: [[Electoral district of Woodridge|Woodridge]]<ref>[https://results.ecq.qld.gov.au/elections/state/State2017/results/district93.html 2017 State General Election - Woodridge - District Summary], ECQ.</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Cameron Dick]]
+|party = Labor QLD
+|votes = 17,837
+|percentage = 65.1
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Michael Rooms
+|party = Liberal National
+|votes = 4,122
+|percentage = 15.0
+|change = −5.0
+}}
+{{Election box candidate AU party
+|candidate = Trevor Palmer
+|party = Independent
+|votes = 3,385
+|percentage = 12.3
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Jacob Rice
+|party = Greens QLD
+|votes = 2,072
+|percentage = 7.6
+|change = +0.7
+}}
+{{Election box formal
+|votes = 27,416
+|percentage = 92.1
+|change = −4.5
+}}
+{{Election box informal
+|votes = 2,340
+|percentage = 7.9
+|change = +4.5
+}}
+{{Election box turnout
+|votes = 29,756
+|percentage = 82.0
+|change = −2.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Cameron Dick]]
+|party = Labor QLD
+|votes = 20,937
+|percentage = 76.4
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Michael Rooms
+|party = Liberal National
+|votes = 6,479
+|percentage = 23.6
+|change = −0.6
+}}
+{{Election box hold AU party|
+|winner = Labor QLD
+|swing = +0.6
+}}
+{{Election box end}}
+
+==References==
+{{reflist}}
+
+[[Category:Results of Queensland elections]]
+[[Category:2017 elections in Australia]]

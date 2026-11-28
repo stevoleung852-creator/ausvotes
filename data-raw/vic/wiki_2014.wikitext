@@ -1,0 +1,8262 @@
+{{short description|Australian state election results}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title = Victorian state election, 29 November 2014<ref name="VEC-Results">{{cite web|url=http://www.vec.vic.gov.au/Results/State2014/Summary.html|title=State Election 2014 provisional results|work=[[Victorian Electoral Commission]]|accessdate=15 December 2014|archive-date=15 December 2014|archive-url=https://web.archive.org/web/20141215141555/http://www.vec.vic.gov.au/Results/State2014/Summary.html|url-status=dead}}</ref><ref name=abc>{{cite web|url=http://www.abc.net.au/news/vic-election-2014/results/|title=Live Results|publisher=[[ABC News (Australia)|ABC News]] |accessdate=8 Dec 2014}}</ref>
+| house = [[Victorian Legislative Assembly|Legislative Assembly]]
+| series = Victorian state election
+| back = 2010
+| forward = 2018
+| enrolled = 3,806,301
+| total_votes = 3,540,140
+| turnout % = 93.01
+| turnout chg = +0.05
+| informal = 184,815
+| informal % = 5.22
+| informal chg = +0.26
+}}
+{{Australian elections/Party summary|
+ |government = yes
+ |party_id = Labor VIC
+ |votes = 1,278,322
+ |votes % = 38.10
+ |votes chg = +1.84
+ |seats = 47
+ |seats chg = +4*
+}}
+{{Australian elections/Party summary|
+ |party_id = Liberal VIC
+ |votes = 1,223,474
+ |votes % = 36.46
+ |votes chg = −1.57
+ |seats = 30
+ |seats chg = −5
+}}
+{{Australian elections/Party summary|
+ |party_id = Greens VIC
+ |votes = 385,190
+ |votes % = 11.48
+ |votes chg = +0.27
+ |seats = 2
+ |seats chg = +2
+}}
+{{Australian elections/Party summary|
+ |party_id = Nationals VIC
+ |votes = 185,619
+ |votes % = 5.53
+ |votes chg = −1.21
+ |seats = 8
+ |seats chg = −2
+}}
+{{Australian elections/Party summary|
+ |party_id = Country Alliance
+ |votes = 43,038
+ |votes % = 1.28
+ |votes chg = −0.07
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Family First
+ |votes = 37,194
+ |votes % = 1.11
+ |votes chg = −1.18
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Australian Christians
+ |votes = 26,545
+ |votes % = 0.79
+ |votes chg = +0.79
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Rise Up Australia
+ |votes = 20,795
+ |votes % = 0.62
+ |votes chg = +0.62
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Voice for the West
+ |votes = 16,584
+ |votes % = 0.49
+ |votes chg = +0.49
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Sex Party
+ |votes = 8,930
+ |votes % = 0.27
+ |votes chg = −0.28
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Animal Justice
+ |votes = 7,778
+ |votes % = 0.23
+ |votes chg = +0.23
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Democratic Labor
+ |votes = 2,799
+ |votes % = 0.08
+ |votes chg = −0.81
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Shooters and Fishers
+ |votes = 2,622
+ |votes % = 0.08
+ |votes chg = +0.08
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Socialist Alliance
+ |votes = 1,728
+ |votes % = 0.05
+ |votes chg = −0.00
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = People Power Victoria
+ |votes = 1,375
+ |votes % = 0.04
+ |votes chg = +0.04
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = The Basics 
+ |votes = 1,043
+ |votes % = 0.03
+ |votes chg = +0.03
+ |seats = 0
+ |seats chg =±0
+}}
+{{Australian elections/Party summary|
+ |party_id = Independent
+ |votes = 112,289
+ |votes % = 3.35
+ |votes chg = +0.74
+ |seats = 1
+ |seats chg = +1
+}}
+{{Australian elections/Total row |
+ |total_votes = 3,355,325
+ |total_seats = 88
+}}
+{{Australian elections/2PP summary |
+ |party id 1 = Labor VIC
+ |2pp votes 1 = 1,745,020
+ |2pp % 1 = 51.99
+ |2pp chg 1 = +3.57
+ |party id 2 = Liberal VIC
+ |party 2 = [[Liberal Party of Australia (Victorian Division)|Liberal]]/[[National Party of Australia – Victoria|National]]
+ |2pp votes 2 = 1,611,507
+ |2pp % 2 = 48.01
+ |2pp chg 2 = −3.57
+}}
+| colspan=7 |* <sup>Labor also retained four of the five Labor seats which were made notionally Liberal by the 2013 redistribution.</sup>
+{{Australian elections/End}}
+This is a list of [[Electoral districts of Victoria|electoral district]] results for the [[2014 Victorian state election|Victorian 2014 election]] for the [[Victorian Legislative Assembly|Legislative Assembly]].
+
+==Results by electoral district==
+
+===Albert Park===
+{{Election box begin |
+ |title=[[2014 Victorian state election]]: [[Electoral district of Albert Park|Albert Park]]
+}}
+{{Election box candidate AU party|
+ |party = Liberal VIC
+ |candidate = Shannon Eeles
+ |votes = 15,177
+ |percentage = 41.5
+ |change = +1.7
+}}
+{{Election box candidate AU party|
+ |party = Labor VIC
+ |candidate = [[Martin Foley (politician)|Martin Foley]]
+ |votes = 11,826
+ |percentage = 32.3
+ |change = +1.3
+}}
+{{Election box candidate AU party|
+ |party = Greens VIC
+ |candidate = David Collis
+ |votes = 6,134
+ |percentage = 16.8
+ |change = −0.1
+}}
+{{Election box candidate AU party|
+ |party = Independent
+ |candidate = [[Tex Perkins]]
+ |votes = 1,614
+ |percentage = 4.4
+ |change = +4.4
+}}
+{{Election box candidate AU party|
+ |party = Sex Party
+ |candidate = James Hurley
+ |votes = 1,263
+ |percentage = 3.5
+ |change = −0.1
+}}
+{{Election box candidate AU party|
+ |party = Stable Population 
+ |candidate = Steven Armstrong
+ |votes = 289
+ |percentage = 0.8
+ |change = +0.8
+}}
+{{Election box candidate AU party|
+ |party = Family First
+ |candidate = Deborah Geyer
+ |votes = 273
+ |percentage = 0.7
+ |change = 0.0 
+}}
+{{Election box formal
+ |votes = 36,576
+ |percentage = 95.9
+ |change = −0.4
+}}
+{{Election box informal
+ |votes = 1,575
+ |percentage = 4.1
+ |change = +0.4
+}}
+{{Election box turnout
+ |votes = 38,151
+ |percentage = 88.4
+ |change = +0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Martin Foley (politician)|Martin Foley]]
+|votes = 19,370
+|percentage = 53.0
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Shannon Eeles
+|votes = 17,206
+|percentage = 47.0
+|change = −2.1
+}}
+{{Election box hold AU party
+ |winner = Labor VIC
+ |swing = +2.1
+}}
+
+{{Election box end}}
+
+===Altona===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Altona|Altona]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jill Hennessy (politician)|Jill Hennessy]]
+|party = Labor VIC
+|votes = 21,862
+|percentage = 52.0
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = Nihal Samara
+|party = Liberal VIC
+|votes = 13,235
+|percentage = 31.5
+|change = −1.9
+}}
+{{Election box candidate AU party|
+|candidate = Chris De Bono
+|party = Greens VIC
+|votes = 4,220
+|percentage = 10.0
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Anthony O'Neill
+|party = Australian Christians
+|votes = 1,085
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Jemal Hiabu
+|party = Voice for the West
+|votes = 996
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Brijender Nain
+|party = Independent
+|votes = 687
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box formal
+|votes = 42,085
+|percentage = 94.6
+|change = −0.1
+}}
+
+{{Election box informal
+|votes = 2,425
+|percentage = 5.4
+|change = +0.1
+}}
+
+{{Election box turnout
+|votes = 44,510
+|percentage = 92.6
+|change = +3.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jill Hennessy (politician)|Jill Hennessy]]
+|votes = 26,366
+|percentage = 62.6
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Nihal Samara
+|votes = 15,777
+|percentage = 37.4
+|change = −0.2
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +0.2
+}}
+
+{{Election box end}}
+
+===Bass===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bass|Bass]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Brian Paynter]]
+|votes = 18,008
+|percentage = 45.3
+|change = −10.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Sanjay Nathan
+|votes = 11,659
+|percentage = 29.4
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Clare Le Serve
+|votes = 4,289
+|percentage = 10.8
+|change = +10.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Ross Fairhurst
+|votes = 3,613
+|percentage = 9.1
+|change = −2.6
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = David Amor
+|votes = 969
+|percentage = 2.4
+|change = −0.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Paul Reid
+|votes = 651
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Angela Dorian
+|votes = 524
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box formal
+|votes = 39,713
+|percentage = 94.6
+|change = −0.7
+}}
+
+{{Election box informal
+|votes = 2,272
+|percentage = 5.4
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 41,985
+|percentage = 94.4
+|change = +6.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Brian Paynter]]
+|votes = 21,664
+|percentage = 54.6
+|change = −7.8
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Sanjay Nathan
+|votes = 18,049
+|percentage = 45.4
+|change = +7.8
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −7.8
+}}
+
+{{Election box end}}
+
+===Bayswater===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bayswater|Bayswater]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Heidi Victoria]]
+|votes = 18,811
+|percentage = 49.3
+|change = −0.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Tony Dib
+|votes = 12,927
+|percentage = 33.9
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = James Tennant
+|votes = 3,355
+|percentage = 8.8
+|change = −0.1
+}}
+
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Robert Smyth
+|votes = 1,313
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Tristan Conway
+|votes = 785
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Jeremy Cass
+|votes = 583
+|percentage = 1.5
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Carbonari
+|votes = 385
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box formal
+|votes = 38,159
+|percentage = 94.9
+|change = −0.4
+}}
+
+{{Election box informal
+|votes = 2,040
+|percentage = 5.1
+|change = +0.4
+}}
+
+{{Election box turnout
+|votes = 40,199
+|percentage = 94.1
+|change = +1.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Heidi Victoria]]
+|votes = 20,854
+|percentage = 54.6
+|change = −2.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Tony Dib
+|votes = 17,323
+|percentage = 45.4
+|change = +2.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −2.1
+}}
+
+{{Election box end}}
+
+===Bellarine===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bellarine|Bellarine]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Lisa Neville]]
+|votes = 16,818
+|percentage = 43.6
+|change = +6.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Ron Nelson
+|votes = 15,678
+|percentage = 40.6
+|change = −6.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Brenton Peake
+|votes = 3,639
+|percentage = 9.4
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Rhiannon Hunter
+|votes = 631
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Robert Keenan
+|votes = 572
+|percentage = 1.5
+|change = −0.5
+}}
+
+{{Election box candidate AU party
+|party = Shooters and Fishers
+|candidate = Joshua Williams
+|votes = 490
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = John Irvine
+|votes = 436
+|percentage = 1.1
+|change = −0.3
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Christopher Dawson
+|votes = 178
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Gus Kacinskas
+|votes = 169
+|percentage = 0.4
+|change = +0.4
+}}
+
+{{Election box formal
+|votes = 38,611
+|percentage = 95.2
+|change = −0.0
+}}
+
+{{Election box informal
+|votes = 1,964
+|percentage = 4.8
+|change = +0.0
+}}
+
+{{Election box turnout
+|votes = 40,575
+|percentage = 95.4
+|change = +5.8
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Lisa Neville]]
+|votes = 21,174
+|percentage = 54.8
+|change = +7.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Ron Nelson
+|votes = 17,437
+|percentage = 45.2
+|change = −7.3
+}}
+
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +7.3
+}}
+
+{{Election box end}}
+
+===Benambra===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Benambra|Benambra]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Bill Tilley]]
+|votes = 21,430
+|percentage = 54.6
+|change = +6.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Jennifer Podesta
+|votes = 12,273
+|percentage = 31.3
+|change = +7.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Richard Wellard
+|votes = 3,568
+|percentage = 9.1
+|change = −1.7
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Philip Rourke
+|votes = 1,973
+|percentage = 5.0
+|change = −1.9
+}}
+
+{{Election box formal
+|votes = 39,244
+|percentage = 95.5
+|change = −0.3
+}}
+
+{{Election box informal
+|votes = 1,863
+|percentage = 4.5
+|change = +0.3
+}}
+
+{{Election box turnout
+|votes = 41,107
+|percentage = 92.9
+|change = +0.7
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Bill Tilley]]
+|votes = 23,452
+|percentage = 59.7
+|change = −6.3
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Jennifer Podesta
+|votes = 15,848
+|percentage = 40.3
+|change = +6.3
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −6.3
+}}
+
+{{Election box end}}
+
+===Bendigo East===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bendigo East|Bendigo East]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jacinta Allan]]
+|votes = 18,651
+|percentage = 46.3
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Greg Bickley
+|votes = 16,492
+|percentage = 40.9
+|change = +6.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = [[Jennifer Alden]]
+|votes = 2,935
+|percentage = 7.3
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Glenis Bradshaw
+|votes = 963
+|percentage = 2.4
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Cameron Dowling
+|votes = 714
+|percentage = 1.8
+|change = −1.7
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Lynette Bell
+|votes = 550
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box formal
+|votes = 40,305
+|percentage = 96.5
+|change = +1.2
+}}
+
+{{Election box informal
+|votes = 1,456
+|percentage = 3.5
+|change = −1.2
+}}
+
+{{Election box turnout
+|votes = 41,761
+|percentage = 95.0
+|change = +2.3
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jacinta Allan]]
+|votes = 22,187
+|percentage = 55.0
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Greg Bickley
+|votes = 18,118
+|percentage = 45.0
+|change = −1.9
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.9
+}}
+
+{{Election box end}}
+
+===Bendigo West===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bendigo West|Bendigo West]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Maree Edwards]]
+|votes = 18,247
+|percentage = 47.9
+|change = +8.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael Langdon
+|votes = 12,328
+|percentage = 32.3
+|change = +12.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = John Brownstein
+|votes = 4,482
+|percentage = 11.8
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Amanda Moskalewicz
+|votes = 1,311
+|percentage = 3.4
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Elise Chapman
+|votes = 1,071
+|percentage = 2.8
+|change = −0.8
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Sandra Caddy
+|votes = 692
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 38,131
+|percentage = 95.6
+|change = +1.0
+}}
+
+{{Election box informal
+|votes = 1,753
+|percentage = 4.4
+|change = −1.0
+}}
+
+{{Election box turnout
+|votes = 39,884
+|percentage = 93.8
+|change = +2.0
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Maree Edwards]]
+|votes = 23,702
+|percentage = 62.2
+|change = +4.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Michael Langdon
+|votes = 14,419
+|percentage = 37.8
+|change = −4.0
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +4.0
+}}
+
+{{Election box end}}
+
+===Bentleigh===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bentleigh|Bentleigh]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Elizabeth Miller (politician)|Elizabeth Miller]]
+|votes = 16,669
+|percentage = 45.9
+|change = −1.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Nick Staikos]]
+|votes = 14,025
+|percentage = 38.6
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Sean Mulcahy
+|votes = 3,842
+|percentage = 10.6
+|change = −0.4
+}}
+
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Ross McCawley
+|votes = 688
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = David Clark
+|votes = 451
+|percentage = 1.2
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Chandra Ojha
+|votes = 271
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = People Power Victoria
+|candidate = Sofia Telemzouguer
+|votes = 260
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Kelley Moldovan
+|votes = 124
+|percentage = 0.3
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 36,330
+|percentage = 94.8
+|change = −0.9
+}}
+
+{{Election box informal
+|votes = 2,010
+|percentage = 5.2
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 38,340
+|percentage = 93.6
+|change = +2.6
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Nick Staikos]]
+|votes = 18,449
+|percentage = 50.8
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Elizabeth Miller (politician)|Elizabeth Miller]]
+|votes = 17,881
+|percentage = 49.2
+|change = −1.7
+}}
+
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +1.7
+}}
+
+{{Election box end}}
+
+===Box Hill===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Box Hill|Box Hill]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|votes = 19,944
+|percentage = 51.1
+|change = −2.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Stefanie Perri
+|votes = 11,964
+|percentage = 30.7
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Bill Pemberton
+|votes = 5,649
+|percentage = 14.5
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Frank Reale
+|votes = 978
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Geoffrey Stokie
+|votes = 470
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal
+|votes = 39,005
+|percentage = 96.2
+|change = −0.5
+}}
+
+{{Election box informal
+|votes = 1,520
+|percentage = 3.8
+|change = +0.5
+}}
+
+{{Election box turnout
+|votes = 40,525
+|percentage = 93.4
+|change = −0.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|votes = 21,744
+|percentage = 55.7
+|change = −3.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Stefanie Perri
+|votes = 17,298
+|percentage = 44.3
+|change = +3.7
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −3.7
+}}
+
+{{Election box end}}
+
+===Brighton===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Brighton|Brighton]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Louise Asher]]
+|votes = 21,145
+|percentage = 55.5
+|change = −3.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Louise Crawford]]
+|votes = 8,973
+|percentage = 23.6
+|change = +3.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Margaret Beavis
+|votes = 6,619
+|percentage = 17.4
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jane Touzeau
+|votes = 1,350
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box formal
+|votes = 38,087
+|percentage = 96.4
+|change = −0.1
+}}
+
+{{Election box informal
+|votes = 1,425
+|percentage = 3.6
+|change = +0.1
+}}
+
+{{Election box turnout
+|votes = 39,512
+|percentage = 92.1
+|change = −0.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Louise Asher]]
+|votes = 22,777
+|percentage = 59.8
+|change = −4.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Louise Crawford]]
+|votes = 15,330
+|percentage = 40.2
+|change = +4.6
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −4.6
+}}
+
+{{Election box end}}
+
+===Broadmeadows===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Broadmeadows|Broadmeadows]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Frank McGuire (politician)|Frank McGuire]]
+|votes = 21,584
+|percentage = 64.2
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Evren Onder
+|votes = 5,797
+|percentage = 17.2
+|change = −8.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Wayne Knight
+|votes = 2,221
+|percentage = 6.6
+|change = +5.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jaime De Loma-Osorio Ricon
+|votes = 1,884
+|percentage = 5.6
+|change = −2.5
+}}
+
+{{Election box candidate AU party
+|party = Voice for the West
+|candidate = Mohamed Hassan
+|votes = 1,642
+|percentage = 4.9
+|change = +4.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Rinaldi
+|votes = 508
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal
+|votes = 33,636
+|percentage = 91.5
+|change = −0.8
+}}
+
+{{Election box informal
+|votes = 3,133
+|percentage = 8.5
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 36,769
+|percentage = 88.1
+|change = −2.2
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Frank McGuire (politician)|Frank McGuire]]
+|votes = 26,126
+|percentage = 77.8
+|change = +7.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Evren Onder
+|votes = 7,442
+|percentage = 22.2
+|change = −7.8
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +7.8
+}}
+
+{{Election box end}}
+
+===Brunswick===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Brunswick|Brunswick]]
+}}
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = [[Tim Read]]
+|votes = 16,001
+|percentage = 39.6
+|change = +9.5
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jane Garrett]]
+|votes = 15,318
+|percentage = 38.0
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Giuseppe Vellotti
+|votes = 6,554
+|percentage = 16.2
+|change = −0.9
+}}
+
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Ward Young
+|votes = 714
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = People Power Victoria
+|candidate = Stella Kariofyllidis
+|votes = 670
+|percentage = 1.7
+|change = +1.7
+}}
+
+|-
+| bgcolor="#0E57BF"|&nbsp;
+| style="text-align:left;"| [[Climate Emergency Action Alliance|Save The Planet]]
+| style="text-align:left;"| Dean O'Callaghan
+| style="text-align:right;"| 491
+| style="text-align:right;"| 1.2
+| style="text-align:right;"| +1.2
+|-
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Frank Giurleo
+|votes = 396
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Babar Peters
+|votes = 214
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box formal
+|votes = 40,358
+|percentage = 95.1
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 2,089
+|percentage = 4.9
+|change = −0.3
+}}
+
+{{Election box turnout
+|votes = 42,447
+|percentage = 90.4
+|change = +2.7
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jane Garrett]]
+|party = Labor VIC
+|votes = 32,042			
+|percentage = 79.4
+|change = +4.3			
+}}
+
+{{Election box candidate AU party|
+|candidate = Giuseppe Vellotti 
+|party = Liberal VIC
+|votes = 8,315
+|percentage = 20.6
+|change = −4.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jane Garrett]]
+|votes = 21,075
+|percentage = 52.2
+|change = −1.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = [[Tim Read]]
+|votes = 19,283
+|percentage = 47.8
+|change = +1.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = −1.4
+}}
+
+{{Election box end}}
+
+===Bulleen===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bulleen|Bulleen]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Matthew Guy]]
+|votes = 21,983
+|percentage = 56.2
+|change = −3.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Adam Rundell
+|votes = 11,859
+|percentage = 30.3
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Ben Cronly
+|votes = 3,824
+|percentage = 9.8
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Eleni Arapoglou
+|votes = 1,452
+|percentage = 3.7
+|change = +3.7
+}}
+
+{{Election box formal
+|votes = 39,118
+|percentage = 95.1
+|change = −0.0
+}}
+
+{{Election box informal
+|votes = 2,018
+|percentage = 4.9
+|change = +0.0
+}}
+
+{{Election box turnout
+|votes = 41,136
+|percentage = 93.3
+|change = +0.3
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Matthew Guy]]
+|votes = 23,699
+|percentage = 60.6
+|change = −4.5
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Adam Rundell
+|votes = 15,438
+|percentage = 39.4
+|change = +4.5
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −4.5
+}}
+
+{{Election box end}}
+
+===Bundoora===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Bundoora|Bundoora]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|votes = 18,628
+|percentage = 52.7
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Amita Gill
+|votes = 11,822
+|percentage = 33.4
+|change = −0.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Clement Stanyon
+|votes = 3,592
+|percentage = 10.2
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = James Widdowson
+|votes = 1,338
+|percentage = 3.8
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 35,380
+|percentage = 95.5
+|change = +1.0
+}}
+
+{{Election box informal
+|votes = 1,682
+|percentage = 4.5
+|change = −1.0
+}}
+
+{{Election box turnout
+|votes = 37,062
+|percentage = 94.0
+|change = +1.3
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|votes = 22,035
+|percentage = 62.2
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Amita Gill
+|votes = 13,376
+|percentage = 37.8
+|change = −1.3
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.3
+}}
+
+{{Election box end}}
+
+===Buninyong===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Buninyong|Buninyong]]
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Geoff Howard]]
+|votes = 15,984
+|percentage = 43.5
+|change = +2.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Ben Taylor
+|votes = 12,829
+|percentage = 35.0
+|change = −7.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Tony Goodfellow
+|votes = 4,017
+|percentage = 10.9
+|change = −0.4
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Sonia Smith
+|votes = 2,301
+|percentage = 6.3
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Keith Geyer
+|votes = 950
+|percentage = 2.6
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = James Keays
+|votes = 622
+|percentage = 1.7
+|change = +0.6
+}}
+
+{{Election box formal
+|votes = 36,703
+|percentage = 95.2
+|change = −0.1
+}}
+
+{{Election box informal
+|votes = 1,852
+|percentage = 4.8
+|change = +0.1
+}}
+
+{{Election box turnout
+|votes = 38,555
+|percentage = 94.3
+|change = +5.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Geoff Howard]]
+|votes = 20,697
+|percentage = 56.4
+|change = +4.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Ben Taylor
+|votes = 16,006
+|percentage = 43.6
+|change = −4.8
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +4.8
+}}
+
+{{Election box end}}
+
+===Burwood===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Burwood|Burwood]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Graham Watt]]
+|votes = 18,902
+|percentage = 50.1
+|change = −0.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Gavin Ryan
+|votes = 12,995
+|percentage = 34.4
+|change = +1.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Beck Stuart
+|votes = 4,904
+|percentage = 13.0
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Campbell
+|votes = 960
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box formal
+|votes = 37,761
+|percentage = 96.5
+|change = −0.2
+}}
+
+{{Election box informal
+|votes = 1,357
+|percentage = 3.5
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 39,118
+|percentage = 93.4
+|change = +0.6
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Graham Watt]]
+|votes = 20,079
+|percentage = 53.2
+|change = −3.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Gavin Ryan
+|votes = 17,688
+|percentage = 46.8
+|change = +3.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −3.1
+}}
+
+{{Election box end}}
+
+===Carrum===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Carrum|Carrum]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Donna Bauer]]
+|votes = 17,802
+|percentage = 45.2
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Sonya Kilkenny]]
+|votes = 16,645
+|percentage = 42.2
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Henry Kelsall
+|votes = 2,989
+|percentage = 7.6
+|change = −1.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Richard Vernay
+|votes = 1,281
+|percentage = 3.2
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Margaret Quinn
+|votes = 708
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 39,425
+|percentage = 94.9
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 2,126
+|percentage = 5.1
+|change = −0.3
+}}
+
+{{Election box turnout
+|votes = 41,551
+|percentage = 93.2
+|change = +2.9
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Sonya Kilkenny]]
+|votes = 19,998
+|percentage = 50.7
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Donna Bauer]]
+|votes = 19,427
+|percentage = 49.3
+|change = −1.0
+}}
+
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +1.0
+}}
+
+{{Election box end}}
+
+===Caulfield===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Caulfield|Caulfield]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Southwick]]
+|votes = 18,860
+|percentage = 51.7
+|change = −4.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Josh Burns (politician)|Josh Burns]]
+|votes = 10,849
+|percentage = 29.7
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Tim Baxter
+|votes = 5,940
+|percentage = 16.3
+|change = −0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Myers
+|votes = 488
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Teresa Horvath
+|votes = 345
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal
+|votes = 36,482
+|percentage = 95.8
+|change = −0.6
+}}
+
+{{Election box informal
+|votes = 1,589
+|percentage = 4.2
+|change = +0.6
+}}
+
+{{Election box turnout
+|votes = 38,071
+|percentage = 90.7
+|change = −1.5
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Southwick]]
+|votes = 20,034
+|percentage = 54.9
+|change = −4.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Josh Burns (politician)|Josh Burns]]
+|votes = 16,471
+|percentage = 45.1
+|change = +4.9
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −4.9
+}}
+
+{{Election box end}}
+
+===Clarinda===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Clarinda|Clarinda]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Hong Lim]]
+|votes = 20,029
+|percentage = 53.3
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Gandhi Bevinakoppa
+|votes = 10,965
+|percentage = 29.2
+|change = −4.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = James Talbot-Kamoen
+|votes = 4,239
+|percentage = 11.3
+|change = +2.7
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Melanie Vassiliou
+|votes = 1,340
+|percentage = 3.6
+|change = +3.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = James Marinis
+|votes = 1,034
+|percentage = 2.7
+|change = +2.7
+}}
+
+{{Election box formal
+|votes = 37,700
+|percentage = 93.9
+|change = −0.0
+}}
+
+{{Election box informal
+|votes = 2,466
+|percentage = 6.1
+|change = +0.0
+}}
+
+{{Election box turnout
+|votes = 40,166
+|percentage = 91.9
+|change = +0.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Hong Lim]]
+|votes = 24,713
+|percentage = 65.8
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Gandhi Bevinakoppa
+|votes = 12,833
+|percentage = 34.2
+|change = −3.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +3.4
+}}
+
+{{Election box end}}
+
+===Cranbourne===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Cranbourne|Cranbourne]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jude Perera]]
+|votes = 17,365
+|percentage = 43.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Geoff Ablett]]
+|votes = 16,536
+|percentage = 41.3
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Nagaraj Nayak
+|votes = 1,668
+|percentage = 4.2
+|change = −2.7
+}}
+
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Laith Graham
+|votes = 1,110
+|percentage = 2.8
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Jonathan Eli
+|votes = 995
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Pamela Keenan
+|votes = 979
+|percentage = 2.4
+|change = −1.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Rosemary Blake
+|votes = 824
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Rania Michael
+|votes = 560
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box formal
+|votes = 40,037
+|percentage = 93.4
+|change = −0.0
+}}
+
+{{Election box informal
+|votes = 2,810
+|percentage = 6.6
+|change = +0.0
+}}
+
+{{Election box turnout
+|votes = 42,847
+|percentage = 93.4
+|change = +10.9
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jude Perera]]
+|votes = 20,954
+|percentage = 52.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Geoff Ablett]]
+|votes = 19,083
+|percentage = 47.7
+|change = −1.3
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.3
+}}
+
+{{Election box end}}
+
+===Croydon===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Croydon (Victoria)|Croydon]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Hodgett]]
+|votes = 19,797
+|percentage = 53.7
+|change = −1.8
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Lesley Fielding
+|votes = 11,352
+|percentage = 30.8
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jill Wild
+|votes = 3,273
+|percentage = 8.9
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Mike Brown
+|votes = 1,033
+|percentage = 2.8
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Sarah Barclay
+|votes = 869
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Joel Martin
+|votes = 539
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal
+|votes = 36,863
+|percentage = 95.6
+|change = −0.2
+}}
+
+{{Election box informal
+|votes = 1,699
+|percentage = 4.4
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 38,562
+|percentage = 94.7
+|change = +2.7
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[David Hodgett]]
+|votes = 22,005
+|percentage = 59.3
+|change = −2.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Lesley Fielding
+|votes = 15,108
+|percentage = 40.7
+|change = +2.9
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −2.9
+}}
+
+{{Election box end}}
+
+===Dandenong===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Dandenong|Dandenong]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Gabrielle Williams]]
+|votes = 17,891
+|percentage = 52.8
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Joanna Palatsides
+|votes = 9,809
+|percentage = 29.0
+|change = −0.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = John Gulzari
+|votes = 2,611
+|percentage = 7.7
+|change = −0.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Noelle Walker
+|votes = 2,097
+|percentage = 6.2
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Carlton King
+|votes = 950
+|percentage = 2.8
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Dale Key
+|votes = 500
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal
+|votes = 33,858
+|percentage = 91.7
+|change = −0.8
+}}
+
+{{Election box informal
+|votes = 3,064
+|percentage = 8.3
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 36,922
+|percentage = 89.6
+|change = −0.6
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Gabrielle Williams]]
+|votes = 21,389
+|percentage = 62.9
+|change = −1.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Joanna Palatsides
+|votes = 12,628
+|percentage = 37.1
+|change = +1.2
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = −1.2
+}}
+
+{{Election box end}}
+
+===Eildon===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Eildon|Eildon]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Cindy McLeish]]
+|votes = 16,070
+|percentage = 43.4
+|change = +12.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Sally Brennan
+|votes = 10,375
+|percentage = 28.0
+|change = −0.5
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Marie Sellstrom
+|votes = 4,323
+|percentage = 11.7
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = Jim Child
+|votes = 2,253
+|percentage = 6.1
+|change = −9.3
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Jeff Leake
+|votes = 1,208
+|percentage = 3.3
+|change = −1.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Bruce Argyle
+|votes = 1,172
+|percentage = 3.2
+|change = +3.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = David Prentice
+|votes = 883
+|percentage = 2.4
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jane Judd
+|votes = 723
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box formal
+|votes = 37,007
+|percentage = 94.8
+|change = −0.1
+}}
+
+{{Election box informal
+|votes = 2,042
+|percentage = 5.2
+|change = +0.1
+}}
+
+{{Election box turnout
+|votes = 39,049
+|percentage = 94.1
+|change = −2.3
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Cindy McLeish]]
+|votes = 19,934
+|percentage = 53.8
+|change = −3.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Sally Brennan
+|votes = 17,151
+|percentage = 46.2
+|change = +3.9
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −3.9
+}}
+
+{{Election box end}}
+
+===Eltham===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Eltham|Eltham]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Steven Briffa
+|votes = 17,727
+|percentage = 43.9
+|change = −0.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Vicki Ward]]
+|votes = 16,374
+|percentage = 40.6
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Liezl Shnookal
+|votes = 4,600
+|percentage = 11.4
+|change = −1.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Chris Byrne
+|votes = 555
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Janna Fenn
+|votes = 490
+|percentage = 1.2
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Michael Janson
+|votes = 345
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Ryan Ebert
+|votes = 251
+|percentage = 0.6
+|change = +0.6
+}}
+
+{{Election box formal
+|votes = 40,342
+|percentage = 95.7
+|change = −0.2
+}}
+
+{{Election box informal
+|votes = 1,808
+|percentage = 4.3
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 42,150
+|percentage = 94.9
+|change = +0.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Vicki Ward]]
+|votes = 21,258
+|percentage = 52.7
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Steven Briffa
+|votes = 19,084
+|percentage = 47.3
+|change = −1.9
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.9
+}}
+
+{{Election box end}}
+
+===Essendon===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Essendon|Essendon]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Danny Pearson (politician)|Danny Pearson]]
+|votes = 16,026
+|percentage = 40.9
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Fred Ackerman
+|votes = 14,052
+|percentage = 35.9
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Ashley Waite
+|votes = 7,065
+|percentage = 18.0
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Richard Lawrence
+|votes = 1,326
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Voice for the West
+|candidate = Mario Mendez
+|votes = 714
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box formal
+|votes = 39,183
+|percentage = 96.1
+|change = +0.1
+}}
+
+{{Election box informal
+|votes = 1,605
+|percentage = 3.9
+|change = −0.1
+}}
+
+{{Election box turnout
+|votes = 40,788
+|percentage = 92.4
+|change = +2.7
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Danny Pearson (politician)|Danny Pearson]]
+|votes = 22,988
+|percentage = 58.7
+|change = +4.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Fred Ackerman
+|votes = 16,195
+|percentage = 41.3
+|change = −4.3
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +4.3
+}}
+
+{{Election box end}}
+
+===Euroa===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Euroa|Euroa]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Steph Ryan]]
+|votes = 14,494
+|percentage = 35.3
+|change = −4.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Clare Malcolm
+|votes = 11,428
+|percentage = 27.9
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Tony Schneider
+|votes = 10,454
+|percentage = 25.5
+|change = +12.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Simon Roberts
+|votes = 2,110
+|percentage = 5.1
+|change = −0.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Julie-Anne Winzer
+|votes = 1,307
+|percentage = 3.2
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Lisa Adams
+|votes = 1,238
+|percentage = 3.0
+|change = −5.1
+}}
+
+{{Election box formal
+|votes = 41,031
+|percentage = 95.3
+|change = −0.0
+}}
+
+{{Election box informal
+|votes = 2,016
+|percentage = 4.7
+|change = +0.0
+}}
+
+{{Election box turnout
+|votes = 43,047
+|percentage = 93.9
+|change = +4.5
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Steph Ryan]]
+|votes = 26,451
+|percentage = 64.5
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Clare Malcolm
+|votes = 14,580
+|percentage = 35.5
+|change = −0.9
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = +0.9
+}}
+
+{{Election box end}}
+
+===Evelyn===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Evelyn|Evelyn]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Christine Fyffe]]
+|votes = 19,258
+|percentage = 53.5
+|change = −2.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Peter Harris
+|votes = 11,588
+|percentage = 32.2
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Sandra Betts
+|votes = 2,393
+|percentage = 6.7
+|change = −0.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Damien de Pyle
+|votes = 1,115
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Glenn Williams
+|votes = 905
+|percentage = 2.5
+|change = −0.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Anthony McAleer
+|votes = 447
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lawrence Mobsby
+|votes = 271
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 35,977
+|percentage = 94.3
+|change = −1.1
+}}
+
+{{Election box informal
+|votes = 2,182
+|percentage = 5.7
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 38,159
+|percentage = 95.0
+|change = +2.0
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Christine Fyffe]]
+|votes = 21,476
+|percentage = 59.6
+|change = −3.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Peter Harris
+|votes = 14,562
+|percentage = 40.4
+|change = +3.0
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −3.0
+}}
+
+{{Election box end}}
+
+===Ferntree Gully===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Ferntree Gully|Ferntree Gully]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Nick Wakeling]]
+|votes = 19,452
+|percentage = 53.9
+|change = −0.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Matt Posetti
+|votes = 11,967
+|percentage = 33.2
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Steve Raymond
+|votes = 3,279
+|percentage = 9.1
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Robert Roytel
+|votes = 940
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Russell Wulf
+|votes = 451
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal
+|votes = 36,089
+|percentage = 95.3
+|change = +0.2
+}}
+
+{{Election box informal
+|votes = 1,781
+|percentage = 4.7
+|change = −0.2
+}}
+
+{{Election box turnout
+|votes = 37,870
+|percentage = 92.9
+|change = −4.7
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Nick Wakeling]]
+|votes = 20,849
+|percentage = 57.8
+|change = −3.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Matt Posetti
+|votes = 15,238
+|percentage = 42.2
+|change = +3.7
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −3.7
+}}
+
+{{Election box end}}
+
+===Footscray===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Footscray|Footscray]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Marsha Thomson]]
+|votes = 17,542
+|percentage = 45.1
+|change = −1.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Kim Vu
+|votes = 10,386
+|percentage = 26.7
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Rod Swift
+|votes = 6,682
+|percentage = 17.2
+|change = −0.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Catherine Cumming]]
+|votes = 2,985
+|percentage = 7.7
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Voice for the West
+|candidate = Ken Betts
+|votes = 1,272
+|percentage = 3.3
+|change = +3.3
+}}
+
+{{Election box formal
+|votes = 38,867
+|percentage = 94.1
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 2,422
+|percentage = 5.9
+|change = −0.3
+}}
+
+{{Election box turnout
+|votes = 41,289
+|percentage = 89.5
+|change = +2.2
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Marsha Thomson]]
+|votes = 25,065
+|percentage = 64.5
+|change = −1.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Kim Vu
+|votes = 13,802
+|percentage = 35.5
+|change = +1.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = −1.4
+}}
+
+{{Election box end}}
+
+===Forest Hill===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Forest Hill|Forest Hill]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neil Angus]]
+|votes = 18,340
+|percentage = 49.7
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Pauline Richards]]
+|votes = 12,984
+|percentage = 35.2
+|change = −3.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Brewis Atkinson
+|votes = 3,289
+|percentage = 8.9
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Kane Rogers
+|votes = 999
+|percentage = 2.7
+|change = +2.7
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Lynne Maddison
+|votes = 561
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Wendy Ross
+|votes = 508
+|percentage = 1.4
+|change = −0.6
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Melissa Trotter
+|votes = 211
+|percentage = 0.6
+|change = +0.6
+}}
+
+{{Election box formal
+|votes = 36,892
+|percentage = 95.7
+|change = −0.6
+}}
+
+{{Election box informal
+|votes = 1,646
+|percentage = 4.3
+|change = +0.6
+}}
+
+{{Election box turnout
+|votes = 38,538
+|percentage = 94.0
+|change = −1.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neil Angus]]
+|votes = 20,286
+|percentage = 54.8
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Pauline Richards]]
+|votes = 16,717
+|percentage = 45.2
+|change = −1.3
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +1.3
+}}
+
+{{Election box end}}
+
+===Frankston===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Frankston|Frankston]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Sean Armistead
+|votes = 12,542
+|percentage = 35.8
+|change = −9.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Paul Edbrooke]]
+|votes = 12,241
+|percentage = 35.0
+|change = −2.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Geoff Shaw (politician)|Geoff Shaw]]
+|votes = 4,514
+|percentage = 12.9
+|change = +12.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Jeanette Swain
+|votes = 2,790
+|percentage = 8.0
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Jamie Miller
+|votes = 972
+|percentage = 2.8
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Paul Mason
+|votes = 415
+|percentage = 1.2
+|change = −0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jerome Breen
+|votes = 311
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Anthony Wallace
+|votes = 308
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Lin Tregenza
+|votes = 212
+|percentage = 0.6
+|change = +0.6
+}}
+
+|-
+| bgcolor="#0E57BF"|&nbsp;
+| style="text-align:left;"| [[Climate Emergency Action Alliance|Save The Planet]]
+| style="text-align:left;"| Reade Smith
+| style="text-align:right;"| 179
+| style="text-align:right;"| 0.5
+| style="text-align:right;"| +0.5
+|-
+
+{{Election box candidate AU party
+|party = People Power Victoria
+|candidate = Alan Nicholls
+|votes = 158
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Joseph Toscano
+|votes = 140
+|percentage = 0.4
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mervyn Vogt
+|votes = 125
+|percentage = 0.4
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Marianne Tootell
+|votes = 87
+|percentage = 0.2
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 34,994
+|percentage = 91.1
+|change = −4.0
+}}
+
+{{Election box informal
+|votes = 3,410
+|percentage = 8.9
+|change = +4.0
+}}
+
+{{Election box turnout
+|votes = 38,404
+|percentage = 92.0
+|change = +0.6
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Paul Edbrooke]]
+|votes = 17,665
+|percentage = 50.5
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Sean Armistead
+|votes = 17,329
+|percentage = 49.5
+|change = −0.9
+}}
+
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +0.9
+}}
+
+{{Election box end}}
+
+===Geelong===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Geelong|Geelong]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Christine Couzens]]
+|votes = 16,516
+|percentage = 41.0
+|change = −1.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Paula Kontelj
+|votes = 15,232
+|percentage = 37.8
+|change = −2.3
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Bruce Lindsay
+|votes = 4,833
+|percentage = 12.0
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Shooters and Fishers
+|candidate = Pedro Pegan
+|votes = 1,021
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Ruth Clark
+|votes = 962
+|percentage = 2.4
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Douglas Mann
+|votes = 659
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Tony Leen
+|votes = 564
+|percentage = 1.4
+|change = +0.0
+}}
+
+{{Election box candidate AU party
+|party = Socialist Alliance
+|candidate = Sarah Hathway
+|votes = 468
+|percentage = 1.2
+|change = +0.9
+}}
+
+{{Election box formal
+|votes = 40,255
+|percentage = 95.2
+|change = −0.2
+}}
+
+{{Election box informal
+|votes = 2,020
+|percentage = 4.8
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 42,275
+|percentage = 93.9
+|change = −3.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Christine Couzens]]
+|votes = 22,556
+|percentage = 56.0
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Paula Kontelj
+|votes = 17,699
+|percentage = 44.0
+|change = −2.1
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +2.1
+}}
+
+{{Election box end}}
+
+===Gembrook===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Gembrook|Gembrook]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Brad Battin]]
+|votes = 20,646
+|percentage = 54.7
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Collin Ross
+|votes = 11,568
+|percentage = 30.6
+|change = −2.3
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Michael Schilling
+|votes = 3,197
+|percentage = 8.5
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Simon Beard
+|votes = 659
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Damian Heffernan
+|votes = 519
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Alan Stoops
+|votes = 518
+|percentage = 1.4
+|change = −0.0
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Ferdie Verdan
+|votes = 406
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Frank Dean
+|votes = 248
+|percentage = 0.7
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 37,761
+|percentage = 94.7
+|change = −0.0
+}}
+
+{{Election box informal
+|votes = 2,106
+|percentage = 5.3
+|change = +0.0
+}}
+
+{{Election box turnout
+|votes = 39,867
+|percentage = 94.4
+|change = +7.9
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Brad Battin]]
+|votes = 22,324
+|percentage = 59.0
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Collin Ross
+|votes = 15,545
+|percentage = 41.0
+|change = −0.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = +0.2
+}}
+
+{{Election box end}}
+
+===Gippsland East===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Gippsland East|Gippsland East]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Tim Bull]]
+|votes = 22,984
+|percentage = 60.4
+|change = +15.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Kate Maxfield
+|votes = 7,754
+|percentage = 20.4
+|change = +12.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Scott Campbell-Smith
+|votes = 3,035
+|percentage = 8.0
+|change = +2.7
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = David Hutchison
+|votes = 1,436
+|percentage = 3.8
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Leigh McDonald
+|votes = 929
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Gardner
+|votes = 763
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter McKenzie
+|votes = 644
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Jenny Jack
+|votes = 531
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box formal
+|votes = 38,076
+|percentage = 94.4
+|change = −2.4
+}}
+
+{{Election box informal
+|votes = 2,270
+|percentage = 5.6
+|change = +2.4
+}}
+
+{{Election box turnout
+|votes = 40,346
+|percentage = 93.6
+|change = +1.0
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Tim Bull]]
+|votes = 25,954
+|percentage = 67.9
+|change = −5.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Kate Maxfield
+|votes = 12,263
+|percentage = 32.1
+|change = +5.2
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = −5.2
+}}
+
+{{Election box end}}
+
+===Gippsland South===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Gippsland South|Gippsland South]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Ryan (politician)|Peter Ryan]]
+|votes = 20,468
+|percentage = 57.3
+|change = −6.6
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Lynn Psaila
+|votes = 7,819
+|percentage = 21.9
+|change = +3.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Ian Onley
+|votes = 3,436
+|percentage = 9.6
+|change = −0.3
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Deb Meester
+|votes = 1,853
+|percentage = 5.2
+|change = −2.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Phil Piper
+|votes = 1,093
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Patrick Winterton
+|votes = 1,076
+|percentage = 3.0
+|change = +3.0
+}}
+
+{{Election box formal
+|votes = 35,745
+|percentage = 94.5
+|change = −1.1
+}}
+
+{{Election box informal
+|votes = 2,082
+|percentage = 5.5
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 37,827
+|percentage = 94.0
+|change = +1.2
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Ryan (politician)|Peter Ryan]]
+|votes = 23,503
+|percentage = 65.7
+|change = −6.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Lynn Psaila
+|votes = 12,289
+|percentage = 34.3
+|change = +6.9
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = −6.9
+}}
+
+{{Election box end}}
+
+===Hastings===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Hastings|Hastings]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neale Burgess]]
+|votes = 21,316
+|percentage = 51.2
+|change = −1.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Steven Hosking
+|votes = 13,109
+|percentage = 31.5
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Derek Fagan
+|votes = 3,096
+|percentage = 7.4
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Robert Andersson
+|votes = 2,133
+|percentage = 5.1
+|change = +5.1
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Scot Leslie
+|votes = 940
+|percentage = 2.3
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Colin Robertson
+|votes = 697
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Paul Madigan
+|votes = 343
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 41,634
+|percentage = 94.1
+|change = −0.2
+}}
+
+{{Election box informal
+|votes = 2,608
+|percentage = 5.9
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 44,242
+|percentage = 93.8
+|change = +1.9
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Neale Burgess]]
+|votes = 24,036
+|percentage = 57.6
+|change = −2.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Steven Hosking
+|votes = 17,657
+|percentage = 42.4
+|change = +2.0
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −2.0
+}}
+
+{{Election box end}}
+
+===Hawthorn===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Hawthorn|Hawthorn]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[John Pesutto]]
+|votes = 20,551
+|percentage = 54.5
+|change = −6.3
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = John McNally
+|votes = 9,117
+|percentage = 24.2
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Tim Hartnett
+|votes = 8,042
+|percentage = 21.3
+|change = +4.5
+}}
+
+{{Election box formal
+|votes = 37,710
+|percentage = 96.2
+|change = −0.8
+}}
+
+{{Election box informal
+|votes = 1,470
+|percentage = 3.8
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 39,180
+|percentage = 93.0
+|change = +1.9
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[John Pesutto]]
+|votes = 22,041
+|percentage = 58.6
+|change = −8.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = John McNally
+|votes = 15,577
+|percentage = 41.4
+|change = +8.0
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −8.0
+}}
+
+{{Election box end}}
+
+===Ivanhoe===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Ivanhoe|Ivanhoe]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Carl Ziebell
+|votes = 15,730
+|percentage = 40.0
+|change = −2.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Anthony Carbines]]
+|votes = 14,133
+|percentage = 36.0
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Paul Kennedy
+|votes = 6,147
+|percentage = 15.6
+|change = −1.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Craig Langdon]]
+|votes = 1,905
+|percentage = 4.8
+|change = +4.8
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Gurmender Grewal
+|votes = 558
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jesse Boer
+|votes = 474
+|percentage = 1.2
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Abdirizak Mohamed
+|votes = 355
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal
+|votes = 39,302
+|percentage = 95.4
+|change = −0.1
+}}
+
+{{Election box informal
+|votes = 1,890
+|percentage = 4.6
+|change = +0.1
+}}
+
+{{Election box turnout
+|votes = 41,192
+|percentage = 92.8
+|change = −1.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Anthony Carbines]]
+|votes = 20,991
+|percentage = 53.4
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Carl Ziebell
+|votes = 18,311
+|percentage = 46.6
+|change = −1.6
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.6
+}}
+
+{{Election box end}}
+
+===Kew===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Kew|Kew]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Tim Smith (Australian politician)|Tim Smith]]
+|votes = 22,552
+|percentage = 57.2
+|change = −3.4
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = James Gaffey
+|votes = 10,448
+|percentage = 26.5
+|change = +3.2
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Lynn Frankes
+|votes = 6,433
+|percentage = 16.3
+|change = +1.9
+}}
+
+{{Election box formal
+|votes = 39,433
+|percentage = 95.9
+|change = −0.8
+}}
+
+{{Election box informal
+|votes = 1,691
+|percentage = 4.1
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 41,124
+|percentage = 93.7
+|change = +1.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Tim Smith (Australian politician)|Tim Smith]]
+|votes = 23,899
+|percentage = 60.6
+|change = −5.0
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = James Gaffey
+|votes = 15,510
+|percentage = 39.4
+|change = +5.0
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −5.0
+}}
+
+{{Election box end}}
+
+===Keysborough===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Keysborough|Keysborough]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Martin Pakula]]
+|votes = 19,664
+|percentage = 53.1
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Adrianne Fleming
+|votes = 11,803
+|percentage = 31.8
+|change = −0.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Susan Fyfield
+|votes = 2,124
+|percentage = 5.7
+|change = −0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Hung Vo
+|votes = 2,000
+|percentage = 5.4
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Andrew Cunningham
+|votes = 1,088
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Michael Carty
+|votes = 386
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box formal
+|votes = 37,094
+|percentage = 93.9
+|change = +0.8
+}}
+
+{{Election box informal
+|votes = 2,393
+|percentage = 6.1
+|change = −0.8
+}}
+
+{{Election box turnout
+|votes = 39,487
+|percentage = 93.2
+|change = +1.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Martin Pakula]]
+|votes = 23,013
+|percentage = 61.9
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Adrianne Fleming
+|votes = 14,164
+|percentage = 38.1
+|change = −2.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +2.4
+}}
+
+{{Election box end}}
+
+===Kororoit===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Kororoit|Kororoit]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Marlene Kairouz]]
+|votes = 23,913
+|percentage = 60.3
+|change = +6.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Goran Kesic
+|votes = 8,690
+|percentage = 21.9
+|change = −2.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Philip Hill
+|votes = 2,921
+|percentage = 7.4
+|change = −3.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Margaret Giudice
+|votes = 2,918
+|percentage = 7.4
+|change = +7.4
+}}
+
+{{Election box candidate AU party
+|party = Voice for the West
+|candidate = Shashi Turner
+|votes = 1,215
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box formal
+|votes = 39,657
+|percentage = 93.3
+|change = +1.0
+}}
+
+{{Election box informal
+|votes = 2,843
+|percentage = 6.7
+|change = −1.0
+}}
+
+{{Election box turnout
+|votes = 42,500
+|percentage = 92.0
+|change = +3.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Marlene Kairouz]]
+|votes = 27,791
+|percentage = 70.0
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Goran Kesic
+|votes = 11,922
+|percentage = 30.0
+|change = −2.5
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +2.5
+}}
+
+{{Election box end}}
+
+===Lara===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Lara|Lara]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Eren]]
+|votes = 21,457
+|percentage = 55.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Tony McManus
+|votes = 11,090
+|percentage = 28.9
+|change = −2.3
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Gregory Lacey
+|votes = 3,413
+|percentage = 8.9
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Rami Fosberry
+|votes = 1,256
+|percentage = 3.3
+|change = −1.6
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = George Reed
+|votes = 1,148
+|percentage = 3.0
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 38,364
+|percentage = 95.4
+|change = +0.9
+}}
+
+{{Election box informal
+|votes = 1,851
+|percentage = 4.6
+|change = −0.9
+}}
+
+{{Election box turnout
+|votes = 40,215
+|percentage = 93.5
+|change = +3.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[John Eren]]
+|votes = 25,746
+|percentage = 67.1
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Tony McManus
+|votes = 12,618
+|percentage = 32.9
+|change = −3.3
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +3.3
+}}
+
+{{Election box end}}
+
+===Lowan===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Lowan|Lowan]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Emma Kealy]]
+|votes = 21,087
+|percentage = 54.1
+|change = −13.2
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Bob Scates
+|votes = 7,243
+|percentage = 18.6
+|change = −3.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Katrina Rainsford
+|votes = 5,532
+|percentage = 14.2
+|change = +14.2
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Nkandu Beltz
+|votes = 3,324
+|percentage = 8.5
+|change = +2.9
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Steve Price
+|votes = 1,796
+|percentage = 4.6
+|change = +4.5
+}}
+
+{{Election box formal
+|votes = 38,982
+|percentage = 95.5
+|change = −0.7
+}}
+
+{{Election box informal
+|votes = 1,851
+|percentage = 4.5
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 40,833
+|percentage = 95.0
+|change = −0.8
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Emma Kealy]]
+|votes = 27,773
+|percentage = 71.3
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Bob Scates
+|votes = 11,199
+|percentage = 28.7
+|change = +0.7
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = −0.7
+}}
+
+{{Election box end}}
+
+===Macedon===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Macedon|Macedon]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Donna Petrovich]]
+|votes = 16,376
+|percentage = 43.1
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Mary-Anne Thomas]]
+|votes = 14,677
+|percentage = 38.7
+|change = −0.4
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Neil Barker
+|votes = 5,841
+|percentage = 15.4
+|change = +2.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Peter Harland
+|votes = 1,061
+|percentage = 2.8
+|change = +0.9
+}}
+
+{{Election box formal
+|votes = 37,955
+|percentage = 96.3
+|change = +0.9
+}}
+
+{{Election box informal
+|votes = 1,445
+|percentage = 3.7
+|change = −0.9
+}}
+
+{{Election box turnout
+|votes = 39,400
+|percentage = 94.8
+|change = +5.7
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Mary-Anne Thomas]]
+|votes = 20,417
+|percentage = 53.8
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Donna Petrovich]]
+|votes = 17,538
+|percentage = 46.2
+|change = −1.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = +1.4
+}}
+
+{{Election box end}}
+
+===Malvern===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Malvern|Malvern]]
+}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|votes = 22,642
+|percentage = 62.6
+|change = −2.8
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Les Tarczon
+|votes = 7,730
+|percentage = 21.4
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = James Bennett
+|votes = 5,780
+|percentage = 16.0
+|change = +1.9
+}}
+
+{{Election box formal
+|votes = 36,152
+|percentage = 96.0
+|change = −0.9
+}}
+
+{{Election box informal
+|votes = 1,515
+|percentage = 4.0
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 37,667
+|percentage = 92.5
+|change = +2.2
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|votes = 23,958
+|percentage = 66.3
+|change = −4.3
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Les Tarczon
+|votes = 12,205
+|percentage = 33.7
+|change = +4.3
+}}
+
+{{Election box hold AU party
+|winner = Liberal VIC
+|swing = −4.3
+}}
+
+{{Election box end}}
+
+===Melbourne===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Melbourne|Melbourne]]
+}}
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = [[Ellen Sandell]]
+|votes = 15,333
+|percentage = 41.4
+|change = +8.9
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jennifer Kanis]]
+|votes = 10,830
+|percentage = 29.3
+|change = −5.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Ed Huntingford
+|votes = 8,913
+|percentage = 24.1
+|change = −4.7
+}}
+
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Kate Elliott
+|votes = 802
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Neville Chisholm
+|votes = 491
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Voice for the West
+|candidate = Tehiya Umer
+|votes = 325
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Kerry Sutherland
+|votes = 306
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 37,000
+|percentage = 96.5
+|change = +0.2
+}}
+
+{{Election box informal
+|votes = 1,343
+|percentage = 3.5
+|change = −0.2
+}}
+
+{{Election box turnout
+|votes = 38,343
+|percentage = 87.5
+|change = +2.3
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Jennifer Kanis]]
+|votes = 26,071
+|percentage = 70.5
+|change = +6.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Ed Huntingford
+|votes = 10,929
+|percentage = 29.5
+|change = −6.1
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = [[Ellen Sandell]]
+|votes = 19,401
+|percentage = 52.4
+|change = +7.1
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Jennifer Kanis]]
+|votes = 17,599
+|percentage = 47.6
+|change = −7.1
+}}
+
+{{Election box gain AU party
+|winner = Greens VIC
+|loser = Labor VIC
+|swing = +7.1
+}}
+
+{{Election box end}}
+
+===Melton===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Melton|Melton]]
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Don Nardella]]
+|votes = 19,272
+|percentage = 50.5
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Daryl Lang
+|votes = 11,783
+|percentage = 30.8
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Marie-Anne Cooper
+|votes = 2,777
+|percentage = 7.3
+|change = −1.5
+}}
+
+{{Election box candidate AU party
+|party = Voice for the West
+|candidate = Monika Thomas
+|votes = 1,544
+|percentage = 4.0
+|change = +4.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Matt DeLeon
+|votes = 1,392
+|percentage = 3.6
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Mabor Chadhuol
+|votes = 532
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Sav Mangion
+|votes = 443
+|percentage = 1.2
+|change = −1.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Victor Bennett
+|votes = 338
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mohamad Aljofan
+|votes = 114
+|percentage = 0.3
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 38,195
+|percentage = 91.9
+|change = −0.9
+}}
+
+{{Election box informal
+|votes = 3,379
+|percentage = 8.1
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 41,574
+|percentage = 92.6
+|change = +4.0
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Don Nardella]]
+|votes = 23,495
+|percentage = 61.2
+|change = −2.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Daryl Lang
+|votes = 14,885
+|percentage = 38.8
+|change = +2.4
+}}
+
+{{Election box hold AU party
+|winner = Labor VIC
+|swing = −2.4
+}}
+
+{{Election box end}}
+
+===Mildura===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Mildura|Mildura]]
+}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Crisp]]
+|votes = 16,794
+|percentage = 46.1
+|change = −3.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Ali Cupper]]
+|votes = 7,755
+|percentage = 21.3
+|change = +21.3
+}}
+
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Shane Roberts
+|votes = 4,244
+|percentage = 11.6
+|change = −3.5
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = Danny Lee
+|votes = 3,485
+|percentage = 9.6
+|change = +9.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jo Clutterbuck
+|votes = 1,556
+|percentage = 4.3
+|change = +4.3
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Carl Carter
+|votes = 1,012
+|percentage = 2.8
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Morgana Russell
+|votes = 671
+|percentage = 1.8
+|change = −0.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Judith Fenn
+|votes = 633
+|percentage = 1.7
+|change = −1.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mark Cory
+|votes = 286
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 36,436
+|percentage = 92.9
+|change = −1.3
+}}
+
+{{Election box informal
+|votes = 2,763
+|percentage = 7.0
+|change = +1.3
+}}
+
+{{Election box turnout
+|votes = 39,199
+|percentage = 92.3
+|change = +1.4
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Crisp]]
+|party = Nationals VIC
+|votes = 25,585
+|percentage = 70.2
+|change = +5.7
+
+}}
+{{Election box candidate AU party|
+|candidate = Shane Roberts
+|party = Labor VIC
+|votes = 10,851
+|percentage = 29.8
+|change = −5.7 
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Nationals VIC
+|candidate = [[Peter Crisp]]
+|votes = 21,271
+|percentage = 58.0
+|change = −6.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Ali Cupper]]
+|votes = 15,379
+|percentage = 42.0
+|change = +42.0
+}}
+
+{{Election box hold AU party
+|winner = Nationals VIC
+|swing = N/A
+}}
+
+{{Election box end}}
+
+===Mill Park===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Mill Park|Mill Park]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MillParkDistrict State Election 2014: Mill Park District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lily D'Ambrosio]]
+|party = Labor VIC
+|votes = 22,807
+|percentage = 59.8
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = George Varughese
+|party = Liberal VIC
+|votes = 10,317
+|percentage = 27.1
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Jeremy Graham
+|party = Greens VIC
+|votes = 2,640
+|percentage = 6.9
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = Peter Simmons
+|party = Family First
+|votes = 2,383
+|percentage = 6.3
+|change = +1.3
+}}
+{{Election box formal|
+|votes = 38,147
+|percentage = 94.3
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 2,306
+|percentage = 5.7
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 40,453
+|percentage = 94.1
+|change = +8.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lily D'Ambrosio]]
+|party = Labor VIC
+|votes = 26,314
+|percentage = 69.9
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = George Varughese
+|party = Liberal VIC
+|votes = 11,356
+|percentage = 30.1
+|change = −2.9
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +2.9
+}}
+{{Election box end}}
+
+===Monbulk===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Monbulk|Monbulk]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MonbulkDistrict State Election 2014: Monbulk District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = Mark Verschuur
+|party = Liberal VIC
+|votes = 15,063
+|percentage = 40.1
+|change = −4.6
+}}
+{{Election box candidate AU party|
+|candidate = [[James Merlino]]
+|party = Labor VIC
+|votes = 14,096
+|percentage = 37.5
+|change = +3.4
+}}
+{{Election box candidate AU party|
+|candidate = Michael Clarke
+|party = Greens VIC
+|votes = 5,029
+|percentage = 13.4
+|change = −1.6
+}}
+{{Election box candidate AU party|
+|candidate = Jennifer McAdam
+|party = Animal Justice
+|votes = 1,079
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Amelia Mason
+|party = Family First
+|votes = 786
+|percentage = 2.1
+|change = −0.0
+}}
+{{Election box candidate AU party|
+|candidate = Ron Prendergast
+|party = Democratic Labour
+|votes = 433
+|percentage = 1.2
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Ana Rojas
+|party = Rise Up Australia
+|votes = 427
+|percentage = 1.1
+|change = +1.1
+}}
+
+|-
+| bgcolor="#0E57BF"|&nbsp;
+| style="text-align:left;"| [[Climate Emergency Action Alliance|Save The Planet]]
+| style="text-align:left;"| Jordan Crook
+| style="text-align:right;"| 342
+| style="text-align:right;"| 0.9
+| style="text-align:right;"| +0.9
+|-
+
+{{Election box candidate AU party|
+|candidate = Craig Jenkin
+|party = Country Alliance
+|votes = 293
+|percentage = 0.8
+|change = −0.2
+}}
+{{Election box formal|
+|votes = 37,548
+|percentage = 94.8
+|change = −0.7
+}}
+{{Election box informal|
+|votes = 2,044
+|percentage = 5.2
+|change = +0.7
+}}
+{{Election box turnout|
+|votes = 39,592
+|percentage = 94.5
+|change = −1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[James Merlino]]
+|party = Labor VIC
+|votes = 20,643
+|percentage = 55.0
+|change = +6.1
+}}
+{{Election box candidate AU party|
+|candidate = Mark Verschuur
+|party = Liberal VIC
+|votes = 16,905
+|percentage = 45.0
+|change = −6.1
+}}
+{{Election box gain AU party|
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +6.1
+}}
+{{Election box end}}
+
+===Mordialloc===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Mordialloc|Mordialloc]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MordiallocDistrict State Election 2014: Mordialloc District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lorraine Wreford]]
+|party = Liberal VIC
+|votes = 16,807
+|percentage = 43.8
+|change = −2.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Tim Richardson (Australian politician)|Tim Richardson]]
+|party = Labor VIC
+|votes = 14,840
+|percentage = 38.7
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Alexander Breskin
+|party = Greens VIC
+|votes = 3,031
+|percentage = 7.9
+|change = −2.1
+}}
+{{Election box candidate AU party|
+|candidate = Damien Brick
+|party = Democratic Labour
+|votes = 877
+|percentage = 2.3
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = Tristram Chellew
+|party = Sex Party
+|votes = 737
+|percentage = 1.9
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Rosemary West
+|party = Independent
+|votes = 715
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Jeevaloshni Govender
+|party = Family First
+|votes = 379
+|percentage = 1.0
+|change = −0.8
+}}
+{{Election box candidate AU party|
+|candidate = Leon Pompei
+|party = Independent
+|votes = 371
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Georgina Oxley
+|party = Independent
+|votes = 301
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Rod Figueroa
+|party = Rise Up Australia
+|votes = 193
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = Victoria Oxley
+|party = Independent
+|votes = 103
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal|
+|votes = 38,354
+|percentage = 93.6
+|change = −1.3
+}}
+{{Election box informal|
+|votes = 2,641
+|percentage = 6.4
+|change = +1.3
+}}
+{{Election box turnout|
+|votes = 40,995
+|percentage = 94.0
+|change = −1.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Richardson (Australian politician)|Tim Richardson]]
+|party = Labor VIC
+|votes = 19,981
+|percentage = 52.1
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Lorraine Wreford]]
+|party = Liberal VIC
+|votes = 18,373
+|percentage = 47.9
+|change = −3.6
+}}
+{{Election box gain AU party|
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +3.6
+}}
+{{Election box end}}
+
+===Mornington===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Mornington|Mornington]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MorningtonDistrict State Election 2014: Mornington District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|party = Liberal VIC
+|votes = 23,184
+|percentage = 58.8
+|change = −2.8
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Wright
+|party = Labor VIC
+|votes = 10,762
+|percentage = 27.3
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = Matthew McLaren
+|party = Greens VIC
+|votes = 4,618
+|percentage = 11.7
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Peter Moldovan
+|party = Rise Up Australia
+|votes = 453
+|percentage = 1.2
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Marion Barnes
+|party = Country Alliance
+|votes = 416
+|percentage = 1.1
+|change = −0.1
+}}
+{{Election box formal|
+|votes = 39,433
+|percentage = 96.0
+|change = −0.2
+}}
+{{Election box informal|
+|votes = 1,660
+|percentage = 4.0
+|change = +0.2
+}}
+{{Election box turnout|
+|votes = 41,093
+|percentage = 94.2
+|change = +2.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|party = Liberal VIC
+|votes = 24,711
+|percentage = 62.6
+|change = −3.6
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Wright
+|party = Labor VIC
+|votes = 14,759
+|percentage = 37.4
+|change = +3.6
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −3.6
+}}
+{{Election box end}}
+
+===Morwell===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Morwell|Morwell]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MorwellDistrict State Election 2014: Morwell District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Russell Northe]]
+|party = Nationals VIC
+|votes = 17,824
+|percentage = 44.4
+|change = −4.9
+}}
+{{Election box candidate AU party|
+|candidate = Jadon Mintern
+|party = Labor VIC
+|votes = 14,282
+|percentage = 35.6
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = Tracie Lund
+|party = Independent
+|votes = 4,377
+|percentage = 10.9
+|change = +10.9
+}}
+{{Election box candidate AU party|
+|candidate = Dan Caffrey
+|party = Greens VIC
+|votes = 1,894
+|percentage = 4.7
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Stewart Birkett
+|party = Country Alliance
+|votes = 950
+|percentage = 2.4
+|change = −1.3
+}}
+{{Election box candidate AU party|
+|candidate = Peter Dorian
+|party = Rise Up Australia
+|votes = 423
+|percentage = 1.1
+|change = +1.1
+}}
+|-
+| {{Australian party style|amep|width:1px}} | &nbsp;
+| style="text-align:left;"| Restoration
+| style="text-align:left;"| Jacqueline Rose
+| style="text-align:right;"| 380
+| style="text-align:right;"| 0.9
+| style="text-align:right;"| +0.9
+|-
+{{Election box formal|
+|votes = 40,130
+|percentage = 94.6
+|change = −0.4
+}}
+{{Election box informal|
+|votes = 2,283
+|percentage = 5.4
+|change = +0.4
+}}
+{{Election box turnout|
+|votes = 42,413
+|percentage = 93.4
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Russell Northe]]
+|party = Nationals VIC
+|votes = 20,787
+|percentage = 51.8
+|change = −11.5
+}}
+{{Election box candidate AU party|
+|candidate = Jadon Mintern
+|party = Labor VIC
+|votes = 19,343
+|percentage = 48.2
+|change = +11.5
+}}
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = −11.5
+}}
+{{Election box end}}
+
+===Mount Waverley===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Mount Waverley|Mount Waverley]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MountWaverleyDistrict State Election 2014: Mount Waverley District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Gidley]]
+|party = Liberal VIC
+|votes = 18,357
+|percentage = 51.2
+|change = −1.4
+}}
+{{Election box candidate AU party|
+|candidate = Jennifer Yang
+|party = Labor VIC
+|votes = 13,184
+|percentage = 36.7
+|change = +3.3
+}}
+{{Election box candidate AU party|
+|candidate = Perky Raj Khangure
+|party = Greens VIC
+|votes = 3,432
+|percentage = 9.6
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Chong Zheng
+|party = Australian Christians
+|votes = 915
+|percentage = 2.6
+|change = +2.5
+}}
+{{Election box formal|
+|votes = 35,888
+|percentage = 96.2
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 1,422
+|percentage = 3.8
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 37,310
+|percentage = 93.3
+|change = −1.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Gidley]]
+|party = Liberal VIC
+|votes = 19,489
+|percentage = 54.6
+|change = −4.0
+}}
+{{Election box candidate AU party|
+|candidate = Jennifer Yang
+|party = Labor VIC
+|votes = 16,211
+|percentage = 45.4
+|change = +4.0
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −4.0
+}}
+{{Election box end}}
+
+===Mulgrave===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Mulgrave (Victoria)|Mulgrave]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MulgraveDistrict State Election 2014: Mulgrave District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Daniel Andrews]]
+|party = Labor VIC
+|votes = 17,150
+|percentage = 47.8
+|change = +2.8
+}}
+{{Election box candidate AU party|
+|candidate = Robert Davies
+|party = Liberal VIC
+|votes = 14,622
+|percentage = 40.8
+|change = −2.4
+}}
+{{Election box candidate AU party|
+|candidate = Josh Fergeus
+|party = Greens VIC
+|votes = 2,525
+|percentage = 7.0
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Norman Fenn
+|party = Family First
+|votes = 969
+|percentage = 2.7
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Maree Wood
+|party = Rise Up Australia
+|votes = 579
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box formal|
+|votes = 35,845
+|percentage = 94.8
+|change = +0.6
+}}
+{{Election box informal|
+|votes = 1,960
+|percentage = 5.2
+|change = −0.6
+}}
+{{Election box turnout|
+|votes = 37,805
+|percentage = 92.9
+|change = −0.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Daniel Andrews]]
+|party = Labor VIC
+|votes = 19,528
+|percentage = 54.5
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Robert Davies
+|party = Liberal VIC
+|votes = 16,317
+|percentage = 45.5
+|change = −2.1
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +2.1
+}}
+{{Election box end}}
+
+===Murray Plains===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Murray Plains|Murray Plains]]<ref>[https://www.vec.vic.gov.au/Results/State2014/MurrayPlainsDistrict State Election 2014: Murray Plains District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|party = Nationals VIC
+|votes = 25,406
+|percentage = 63.3
+|change = −7.3
+}}
+{{Election box candidate AU party|
+|candidate = Peter Williams
+|party = Labor VIC
+|votes = 8,190
+|percentage = 20.4
+|change = +6.6
+}}
+{{Election box candidate AU party|
+|candidate = Bryon Winn
+|party = Country Alliance
+|votes = 2,978
+|percentage = 7.4
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Ian Christoe
+|party = Greens VIC
+|votes = 1,619
+|percentage = 4.0
+|change = −0.0
+}}
+{{Election box candidate AU party|
+|candidate = Laurie J. Wintle
+|party = Rise Up Australia
+|votes = 1,037
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Nigel Anthony Hicks
+|party = Independent
+|votes = 924
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box formal|
+|votes = 40,154
+|percentage = 94.5
+|change = −1.2
+}}
+{{Election box informal|
+|votes = 2,331
+|percentage = 5.5
+|change = +1.2
+}}
+{{Election box turnout|
+|votes = 42,485
+|percentage = 93.7
+|change = +3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|party = Nationals VIC
+|votes = 29,100
+|percentage = 72.4
+|change = −7.8
+}}
+{{Election box candidate AU party|
+|candidate = Peter Williams
+|party = Labor VIC
+|votes = 11,111
+|percentage = 27.6
+|change = +7.8
+}}
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = −7.8
+}}
+{{Election box end}}
+
+===Narracan===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Narracan|Narracan]]<ref>[https://www.vec.vic.gov.au/Results/State2014/NarracanDistrict State Election 2014: Narracan District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|party = Liberal VIC
+|votes = 22,907
+|percentage = 55.2
+|change = −5.4
+}}
+{{Election box candidate AU party|
+|candidate = Kate Marten
+|party = Labor VIC
+|votes = 12,223
+|percentage = 29.5
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Malcolm McKelvie
+|party = Greens VIC
+|votes = 3,720
+|percentage = 9.0
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Dave Snelling
+|party = Country Alliance
+|votes = 1,673
+|percentage = 4.0
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = Norman Baker
+|party = Rise Up Australia
+|votes = 973
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box formal|
+|votes = 41,496
+|percentage = 95.8
+|change = −0.2
+}}
+{{Election box informal|
+|votes = 1,829
+|percentage = 4.2
+|change = +0.2
+}}
+{{Election box turnout|
+|votes = 43,325
+|percentage = 94.1
+|change = +1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|party = Liberal VIC
+|votes = 25,482
+|percentage = 61.3
+|change = −4.7
+}}
+{{Election box candidate AU party|
+|candidate = Kate Marten
+|party = Labor VIC
+|votes = 16,095
+|percentage = 38.7
+|change = +4.7
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −4.7
+}}
+{{Election box end}}
+
+===Narre Warren North===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Narre Warren North|Narre Warren North]]<ref>[https://www.vec.vic.gov.au/Results/State2014/NarreWarrenNorthDistrict State Election 2014: Narre Warren North District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Luke Donnellan]]
+|party = Labor VIC
+|votes = 17,421
+|percentage = 46.6
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Amanda Stapledon
+|party = Liberal VIC
+|votes = 14,849
+|percentage = 39.7
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Karen Jones
+|party = Greens VIC
+|votes = 2,114
+|percentage = 5.7
+|change = −1.3
+}}
+{{Election box candidate AU party|
+|candidate = Mery Mekhail
+|party = Australian Christians
+|votes = 1,012
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = Robert George White
+|party = Rise Up Australia
+|votes = 902
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Wasim Qureshi
+|party = Independent
+|votes = 550
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Chris Blackburn
+|party = Democratic Labour
+|votes = 527
+|percentage = 1.4
+|change = −1.3
+}}
+{{Election box formal|
+|votes = 37,375
+|percentage = 93.3
+|change = −0.4
+}}
+{{Election box informal|
+|votes = 2,706
+|percentage = 6.8
+|change = +0.4
+}}
+{{Election box turnout|
+|votes = 40,081
+|percentage = 92.6
+|change = −0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Luke Donnellan]]
+|party = Labor VIC
+|votes = 20,392
+|percentage = 54.6
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Amanda Stapledon
+|party = Liberal VIC
+|votes = 16,981
+|percentage = 45.4
+|change = +0.2
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = −0.2
+}}
+{{Election box end}}
+
+===Narre Warren South===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Narre Warren South|Narre Warren South]]<ref>[https://www.vec.vic.gov.au/Results/State2014/NarreWarrenSouthDistrict State Election 2014: Narre Warren South District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Judith Graley]]
+|party = Labor VIC
+|votes = 19,501
+|percentage = 48.2
+|change = −1.0
+}}
+{{Election box candidate AU party|
+|candidate = Susan Serey
+|party = Liberal VIC
+|votes = 16,212
+|percentage = 40.1
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Lynette Keleher
+|party = Greens VIC
+|votes = 2,465
+|percentage = 6.1
+|change = −0.8
+}}
+{{Election box candidate AU party|
+|candidate = Anthony Sofe
+|party = Rise Up Australia
+|votes = 1,278
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party|
+|candidate = Narmien Andrawis
+|party = Australian Christians
+|votes = 1,021
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box formal|
+|votes = 40,477
+|percentage = 94.4
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 2,414
+|percentage = 5.6
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 42,891
+|percentage = 93.6
+|change = +6.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Judith Graley]]
+|party = Labor VIC
+|votes = 22,461
+|percentage = 55.5
+|change = −1.9
+}}
+{{Election box candidate AU party|
+|candidate = Susan Serey
+|party = Liberal VIC
+|votes = 18,016
+|percentage = 44.5
+|change = +1.9
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = −1.9
+}}
+{{Election box end}}
+
+===Nepean===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Nepean|Nepean]]<ref>[https://www.vec.vic.gov.au/Results/State2014/NepeanDistrict State Election 2014: Nepean District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Martin Dixon (politician)|Martin Dixon]]
+|party = Liberal VIC
+|votes = 20,984
+|percentage = 53.3
+|change = −5.5
+}}
+{{Election box candidate AU party|
+|candidate = Carolyn Gleixner
+|party = Labor VIC
+|votes = 12,253
+|percentage = 31.1
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = Craig Thomson
+|party = Greens VIC
+|votes = 4,658
+|percentage = 11.8
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Schmidt
+|party = Country Alliance
+|votes = 655
+|percentage = 1.7
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Laura Yue
+|party = Rise Up Australia
+|votes = 460
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = David J. Stanton
+|party = Independent
+|votes = 339
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal|
+|votes = 39,349
+|percentage = 95.0
+|change = −0.8
+}}
+{{Election box informal|
+|votes = 2,056
+|percentage = 5.0
+|change = +0.8
+}}
+{{Election box turnout|
+|votes = 41,405
+|percentage = 92.7
+|change = +0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Martin Dixon (politician)|Martin Dixon]]
+|party = Liberal VIC
+|votes = 22,694
+|percentage = 57.6
+|change = −6.1
+}}
+{{Election box candidate AU party|
+|candidate = Carolyn Gleixner
+|party = Labor VIC
+|votes = 16,684
+|percentage = 42.4
+|change = +6.1
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −6.1
+}}
+{{Election box end}}
+
+===Niddrie===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Niddrie|Niddrie]]<ref>[https://www.vec.vic.gov.au/Results/State2014/NiddrieDistrict State Election 2014: Niddrie District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ben Carroll]]
+|party = Labor VIC
+|votes = 17,342
+|percentage = 46.2
+|change = +2.8
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Gauci Maurici
+|party = Liberal VIC
+|votes = 14,101
+|percentage = 37.5
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Sarah Roberts
+|party = Greens VIC
+|votes = 3,045
+|percentage = 8.1
+|change = +0.0
+}}
+{{Election box candidate AU party|
+|candidate = Andrea Surace
+|party = Independent
+|votes = 1,002
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = Paddy Dewan
+|party = Voice for the West
+|votes = 892
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Gunter
+|party = Independent
+|votes = 478
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = John Warner
+|party = Australian Christians
+|votes = 394
+|percentage = 1.1
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Appollo Yianni
+|party = Independent
+|votes = 323
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal|
+|votes = 37,577
+|percentage = 93.6
+|change = +1.3
+}}
+{{Election box informal|
+|votes = 2,572
+|percentage = 6.4
+|change = −1.3
+}}
+{{Election box turnout|
+|votes = 40,149
+|percentage = 94.4
+|change = +1.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ben Carroll]]
+|party = Labor VIC
+|votes = 21,686
+|percentage = 57.7
+|change = +3.2
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Gauci Maurici
+|party = Liberal VIC
+|votes = 15,891
+|percentage = 42.3
+|change = −3.2
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +3.2
+}}
+{{Election box end}}
+
+===Northcote===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Northcote|Northcote]]<ref>[https://www.vec.vic.gov.au/Results/State2014/NorthcoteDistrict State Election 2014: Northcote District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Fiona Richardson]]
+|party = Labor VIC
+|votes = 15,928
+|percentage = 41.0
+|change = −3.1
+}}
+{{Election box candidate AU party|
+|candidate = Trent McCarthy
+|party = Greens VIC
+|votes = 14,101
+|percentage = 36.3
+|change = +4.4
+}}
+{{Election box candidate AU party|
+|candidate = Anthony D'Angelo
+|party = Liberal VIC
+|votes = 6,407
+|percentage = 16.5
+|change = −3.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Jamie McCarney]]
+|party = The Basics
+|votes = 1,043
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = Georgina Purcell
+|party = Animal Justice
+|votes = 678
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party|
+ |party = Family First
+ |candidate = Helen Fenn
+ |votes = 390
+ |percentage = 1.0
+ |change = +1.0 
+}}
+
+|-
+| bgcolor="#0E57BF"|&nbsp;
+| style="text-align:left;"| [[Climate Emergency Action Alliance|Save The Planet]]
+| style="text-align:left;"| Bryony Edwards
+| style="text-align:right;"| 324
+| style="text-align:right;"| 0.8
+| style="text-align:right;"| +0.8
+|-
+
+{{Election box formal|
+|votes = 38,871
+|percentage = 95.8
+|change = −0.0
+}}
+{{Election box informal|
+|votes = 1,713
+|percentage = 4.2
+|change = +0.0
+}}
+{{Election box turnout|
+|votes = 40,584
+|percentage = 91.7
+|change = +2.1
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Fiona Richardson]]
+|votes = 31,027			
+|percentage = 79.8
+|change = +4.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Anthony D'Angelo 
+|votes = 7,844
+|percentage = 20.2
+|change = −4.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Fiona Richardson]]
+|votes = 21,783
+|percentage = 56.0
+|change = −4.2
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Trent McCarthy
+|votes = 17,088
+|percentage = 44.0
+|change = +4.2
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = −4.2
+}}
+
+{{Election box end}}
+
+===Oakleigh===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Oakleigh|Oakleigh]]<ref>[https://www.vec.vic.gov.au/Results/State2014/OakleighDistrict State Election 2014: Oakleigh District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Steve Dimopoulos]]
+|party = Labor VIC
+|votes = 15,903
+|percentage = 45.8
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = Theo Zographos
+|party = Liberal VIC
+|votes = 13,303
+|percentage = 38.3
+|change = −1.4
+}}
+{{Election box candidate AU party|
+|candidate = Steven Merriel
+|party = Greens VIC
+|votes = 4,617
+|percentage = 13.3
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Anna Scotto
+|party = Independent
+|votes = 677
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Parashos Kioupelis
+|party = Independent
+|votes = 260
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal|
+|votes = 34,760
+|percentage = 95.4
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 1,662
+|percentage = 4.6
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 36,422
+|percentage = 92.1
+|change = +2.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steve Dimopoulos]]
+|party = Labor VIC
+|votes = 20,224
+|percentage = 58.2
+|change = +3.1
+}}
+{{Election box candidate AU party|
+|candidate = Theo Zographos
+|party = Liberal VIC
+|votes = 14,536
+|percentage = 41.8
+|change = −3.1
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +3.1
+}}
+{{Election box end}}
+
+===Ovens Valley===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Ovens Valley|Ovens Valley]]<ref>[https://www.vec.vic.gov.au/Results/State2014/OvensValleyDistrict State Election 2014: Ovens Valley District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tim McCurdy]]
+|party = Nationals VIC
+|votes = 20,394
+|percentage = 55.5
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Gail Cholosznecki
+|party = Labor VIC
+|votes = 8,147
+|percentage = 22.2
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Jamie McCaffrey
+|party = Greens VIC
+|votes = 3,694
+|percentage = 10.0
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Julian Fidge
+|party = Country Alliance
+|votes = 3,442
+|percentage = 9.4
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = Ray Dyer
+|party = Independent
+|votes = 1,099
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal|
+|votes = 36,776
+|percentage = 95.5
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 1,730
+|percentage = 4.5
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 38,506
+|percentage = 93.7
+|change = +4.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim McCurdy]]
+|party = Nationals VIC
+|votes = 24,502
+|percentage = 66.6
+|change = −2.7
+}}
+{{Election box candidate AU party|
+|candidate = Gail Cholosznecki
+|party = Labor VIC
+|votes = 12,305
+|percentage = 33.4
+|change = +2.7
+}}
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = −2.7
+}}
+{{Election box end}}
+
+===Pascoe Vale===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Pascoe Vale|Pascoe Vale]]<ref>[https://www.vec.vic.gov.au/Results/State2014/PascoeValeDistrict State Election 2014: Pascoe Vale District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Lizzie Blandthorn]]
+|party = Labor VIC
+|votes = 18,679
+|percentage = 47.7
+|change = −6.9
+}}
+{{Election box candidate AU party|
+|candidate = Jacqueline Khoo
+|party = Liberal VIC
+|votes = 10,416
+|percentage = 26.6
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Liam Farrelly
+|party = Greens VIC
+|votes = 6,372
+|percentage = 16.3
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = Francesco Timpano
+|party = Independent
+|votes = 1,282
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party|
+|candidate = Sean Brocklehurst
+|party = Socialist Alliance
+|votes = 1,260
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party|
+|candidate = Thomas Ha
+|party = Family First
+|votes = 1,148
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal|
+|votes = 39,157
+|percentage = 93.6
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 2,663
+|percentage = 6.4
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 41,820
+|percentage = 91.2
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lizzie Blandthorn]]
+|party = Labor VIC
+|votes = 26,240
+|percentage = 66.8
+|change = −1.7
+}}
+{{Election box candidate AU party|
+|candidate = Jacqueline Khoo
+|party = Liberal VIC
+|votes = 13,060
+|percentage = 33.2
+|change = +1.7
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = −1.7
+}}
+{{Election box end}}
+
+===Polwarth===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Polwarth|Polwarth]]<ref>[https://www.vec.vic.gov.au/Results/State2014/PolwarthDistrict State Election 2014: Polwarth District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Terry Mulder]]
+|party = Liberal VIC
+|votes = 21,861
+|percentage = 55.4
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Libby Coker]]
+|party = Labor VIC
+|votes = 11,045
+|percentage = 28.0
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Simon Northeast
+|party = Greens VIC
+|votes = 4,352
+|percentage = 11.0
+|change = +2.8
+}}
+{{Election box candidate AU party|
+|candidate = Philip Edge
+|party = Country Alliance
+|votes = 2,206
+|percentage = 5.6
+|change = +1.7
+}}
+{{Election box formal|
+|votes = 39,464
+|percentage = 96.1
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 1,599
+|percentage = 3.9
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 41,063
+|percentage = 94.9
+|change = +1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Terry Mulder]]
+|party = Liberal VIC
+|votes = 23,944
+|percentage = 60.6
+|change = −3.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Libby Coker]]
+|party = Labor VIC
+|votes = 15,541
+|percentage = 39.4
+|change = +3.2
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −3.2
+}}
+{{Election box end}}
+
+===Prahran===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Prahran|Prahran]]<ref>[https://www.vec.vic.gov.au/Results/State2014/PrahranDistrict State Election 2014: Prahran District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Clem Newton-Brown]]
+|party = Liberal VIC
+|votes = 16,582
+|percentage = 44.8
+|change = −2.8
+}}
+{{Election box candidate AU party|
+|candidate = Neil Pharaoh
+|party = Labor VIC
+|votes = 9,586
+|percentage = 25.9
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Sam Hibbins]]
+|party = Greens VIC
+|votes = 9,160
+|percentage = 24.8
+|change = +5.0
+}}
+{{Election box candidate AU party|
+|candidate = Eleonora Gullone
+|party = Animal Justice
+|votes = 837
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Alan Walker
+|party = Family First
+|votes = 282
+|percentage = 0.8
+|change = +0.2
+}}
+{{Election box candidate AU party|
+|candidate = Jason Simon Goldsmith
+|party = Independent
+|votes = 247
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Steve Stefanopoulos
+|party = Independent
+|votes = 227
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Alan Maxwell Menadue
+|party = Independent
+|votes = 82
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal|
+|votes = 37,003
+|percentage = 94.9
+|change = −1.9
+}}
+{{Election box informal|
+|votes = 1,991
+|percentage = 5.1
+|change = +1.9
+}}
+{{Election box turnout|
+|votes = 38,994
+|percentage = 88.5
+|change = +4.4
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = [[Clem Newton-Brown]]
+|votes = 18,580
+|percentage = 50.03
+|change = −4.6 
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = Neil Pharaoh
+|votes = 18,555
+|percentage = 49.97
+|change = +4.6 
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Sam Hibbins]]
+|party = Greens VIC
+|votes = 18,640
+|percentage = 50.4
+|change = +50.4
+}}
+{{Election box candidate AU party|
+|candidate = [[Clem Newton-Brown]]
+|party = Liberal VIC
+|votes = 18,363
+|percentage = 49.6
+|change = −5.1
+}}
+{{Election box gain AU party|
+|winner = Greens VIC
+|loser = Liberal VIC
+|swing = +5.1
+}}
+{{Election box end}}
+
+===Preston===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Preston|Preston]]<ref>[https://www.vec.vic.gov.au/Results/State2014/PrestonDistrict State Election 2014: Preston District]{{dead link|date=April 2018 |bot=InternetArchiveBot |fix-attempted=yes }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|party = Labor VIC
+|votes = 17,607
+|percentage = 48.4
+|change = −5.5
+}}
+{{Election box candidate AU party|
+|candidate = John Forster
+|party = Liberal VIC
+|votes = 7,694
+|percentage = 21.2
+|change = −5.1
+}}
+{{Election box candidate AU party|
+|candidate = Rose Ljubicic
+|party = Greens VIC
+|votes = 5,869
+|percentage = 16.1
+|change = −3.0
+}}
+{{Election box candidate AU party|
+|candidate = Gaetano Greco
+|party = Independent
+|votes = 4,103
+|percentage = 11.3
+|change = +11.3
+}}
+{{Election box candidate AU party|
+|candidate = Rachel Ward
+|party = Family First
+|votes = 1,091
+|percentage = 3.0
+|change = +2.7
+}}
+{{Election box formal|
+|votes = 36,364
+|percentage = 94.7
+|change = +1.2
+}}
+{{Election box informal|
+|votes = 2,043
+|percentage = 5.3
+|change = −1.2
+}}
+{{Election box turnout|
+|votes = 38,407
+|percentage = 90.8
+|change = +0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|party = Labor VIC
+|votes = 27,199
+|percentage = 74.7
+|change = +4.5
+}}
+{{Election box candidate AU party|
+|candidate = John Forster
+|party = Liberal VIC
+|votes = 9,235
+|percentage = 25.3
+|change = −4.5
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +4.5
+}}
+{{Election box end}}
+
+===Richmond===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Richmond (Victoria)|Richmond]]<ref>[https://www.vec.vic.gov.au/Results/State2014/RichmondDistrict State Election 2014: Richmond District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Richard Wynne]]
+|party = Labor VIC
+|votes = 13,349
+|percentage = 33.3
+|change = −3.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Kathleen Maltzahn]]
+|party = Greens VIC
+|votes = 12,615
+|percentage = 31.5
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Weiran Lu
+|party = Liberal VIC
+|votes = 8,308
+|percentage = 20.7
+|change = −2.0
+}}
+
+|-
+| {{Australian party style|Independent Socialist|width:1px}} | &nbsp;
+| style="text-align:left;"| [[Independent politician|Independent]] [[Socialist Action (Australia)|Socialist]]
+| style="text-align:left;"| [[Stephen Jolly]]
+| style="text-align:right;"| 3,407
+| style="text-align:right;"| 8.5
+| style="text-align:right;"| −0.2
+|-
+
+{{Election box candidate AU party|
+|candidate = Nevena Spirovska
+|party = Sex Party
+|votes = 1,336
+|percentage = 3.3
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = Miranda Smith
+|party = Animal Justice
+|votes = 578
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party|
+ |party = Family First
+ |candidate = Sarah Knight
+ |votes = 317
+ |percentage = 0.8
+ |change = +0.8 
+}}{{Election box candidate AU party|
+|candidate = Tom Keel
+|party = Independent
+|votes = 192
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal|
+|votes = 40,102
+|percentage = 96.3
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 1,550
+|percentage = 3.7
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 41,652
+|percentage = 89.2
+|change = +1.4
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Richard Wynne]]
+|party = Labor VIC
+|votes = 29,303
+|percentage = 73.1
+|change = +2.7			
+}}
+
+{{Election box candidate AU party|
+|candidate = Weiran Lu
+|party = Liberal VIC
+|votes = 10,799
+|percentage = 26.9
+|change = −2.7
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Richard Wynne]]
+|votes = 20,798
+|percentage = 51.9
+|change = −4.5
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Kathleen Maltzahn]]
+|votes = 19,304
+|percentage = 48.1
+|change = +4.5
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = −4.5
+}}
+
+{{Election box end}}
+
+===Ringwood===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Ringwood (Victoria)|Ringwood]]<ref>[https://www.vec.vic.gov.au/Results/State2014/RingwoodDistrict State Election 2014: Ringwood District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Dee Ryall]]
+|party = Liberal VIC
+|votes = 17,440
+|percentage = 48.1
+|change = −1.6
+}}
+{{Election box candidate AU party|
+|candidate = Tony Clark
+|party = Labor VIC
+|votes = 11,777
+|percentage = 32.5
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = Brendan Powell
+|party = Greens VIC
+|votes = 3,903
+|percentage = 10.8
+|change = −1.1
+}}
+{{Election box candidate AU party|
+|candidate = Michael Challinger
+|party = Independent
+|votes = 1,440
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party|
+|candidate = Karen Dobby
+|party = Australian Christians
+|votes = 1,131
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party|
+|candidate = Steve Raskovy
+|party = People Power Victoria
+|votes = 287
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Brian Dungey
+|party = Country Alliance
+|votes = 279
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal|
+|votes = 36,257
+|percentage = 95.7
+|change = −0.6
+}}
+{{Election box informal|
+|votes = 1,643
+|percentage = 4.3
+|change = +0.6
+}}
+{{Election box turnout|
+|votes = 37,900
+|percentage = 93.8
+|change = −1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dee Ryall]]
+|party = Liberal VIC
+|votes = 19,919
+|percentage = 55.1
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Tony Clark
+|party = Labor VIC
+|votes = 16,250
+|percentage = 44.9
+|change = +1.2
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −1.2
+}}
+{{Election box end}}
+
+===Ripon===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Ripon|Ripon]]<ref>[https://www.vec.vic.gov.au/Results/State2014/RiponDistrict State Election 2014: Ripon District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = Daniel McGlone
+|party = Labor VIC
+|votes = 14,059
+|percentage = 35.1
+|change = −3.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Louise Staley]]
+|party = Liberal VIC
+|votes = 13,118
+|percentage = 32.8
+|change = +4.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Scott Turner (footballer)|Scott Turner]]
+|party = Nationals VIC
+|votes = 7,342
+|percentage = 18.3
+|change = −2.7
+}}
+{{Election box candidate AU party|
+|candidate = Rod May
+|party = Greens VIC
+|votes = 2,856
+|percentage = 7.1
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Danielle Fowler
+|party = Family First
+|votes = 897
+|percentage = 2.2
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Trevor Domaschenz
+|party = Country Alliance
+|votes = 495
+|percentage = 1.2
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Mitchell Lee
+|party = Democratic Labour
+|votes = 490
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Peter Mulcahy
+|party = Rise Up Australia
+|votes = 448
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Kevin Loiterton
+|party = Australian Christians
+|votes = 352
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal|
+|votes = 40,057
+|percentage = 93.6
+|change = −1.6
+}}
+{{Election box informal|
+|votes = 2,732
+|percentage = 6.4
+|change = +1.6
+}}
+{{Election box turnout|
+|votes = 42,789
+|percentage = 94.8
+|change = +1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Louise Staley]]
+|party = Liberal VIC
+|votes = 20,329
+|percentage = 50.8
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Daniel McGlone
+|party = Labor VIC
+|votes = 19,728
+|percentage = 49.2
+|change = +0.9
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −0.9
+}}
+{{Election box end}}
+
+===Rowville===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Rowville|Rowville]]<ref>[https://www.vec.vic.gov.au/Results/State2014/RowvilleDistrict State Election 2014: Rowville District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|party = Liberal VIC
+|votes = 18,758
+|percentage = 53.8
+|change = −3.5
+}}
+{{Election box candidate AU party|
+|candidate = Tamika Hicks
+|party = Labor VIC
+|votes = 12,419
+|percentage = 35.7
+|change = +5.7
+}}
+{{Election box candidate AU party|
+|candidate = Tim Wise
+|party = Greens VIC
+|votes = 2,566
+|percentage = 7.4
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Leanne Price
+|party = Rise Up Australia
+|votes = 1,096
+|percentage = 3.2
+|change = +3.1
+}}
+{{Election box formal|
+|votes = 34,839
+|percentage = 94.5
+|change = −0.3
+}}
+{{Election box informal|
+|votes = 2,042
+|percentage = 5.5
+|change = +0.3
+}}
+{{Election box turnout|
+|votes = 36,881
+|percentage = 95.0
+|change = +3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|party = Liberal VIC
+|votes = 20,363
+|percentage = 58.4
+|change = −4.7
+}}
+{{Election box candidate AU party|
+|candidate = Tamika Hicks
+|party = Labor VIC
+|votes = 14,499
+|percentage = 41.6
+|change = +4.7
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −4.7
+}}
+{{Election box end}}
+
+===Sandringham===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Sandringham|Sandringham]]<ref>[https://www.vec.vic.gov.au/Results/State2014/SandringhamDistrict State Election 2014: Sandringham District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Murray Thompson]]
+|party = Liberal VIC
+|votes = 19,264
+|percentage = 51.6
+|change = −9.0
+}}
+{{Election box candidate AU party|
+|candidate = Christina Zigouras
+|party = Labor VIC
+|votes = 9,103
+|percentage = 24.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Adam McBeth
+|party = Greens VIC
+|votes = 5,144
+|percentage = 13.8
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Clarke Martin
+|party = Independent
+|votes = 3,840
+|percentage = 10.3
+|change = +10.3
+}}
+{{Election box formal|
+|votes = 37,351
+|percentage = 96.5
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 1,369
+|percentage = 3.5
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 38,720
+|percentage = 93.4
+|change = +3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Murray Thompson]]
+|party = Liberal VIC
+|votes = 21,393
+|percentage = 57.3
+|change = −8.2
+}}
+{{Election box candidate AU party|
+|candidate = Christina Zigouras
+|party = Labor VIC
+|votes = 15,920
+|percentage = 42.7
+|change = +8.2
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −8.2
+}}
+{{Election box end}}
+
+===Shepparton===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Shepparton|Shepparton]]<ref>[https://www.vec.vic.gov.au/Results/State2014/SheppartonDistrict.html State Election 2014: Shepparton District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = Greg Barr
+|party = Nationals VIC
+|votes = 14,272
+|percentage = 35.4
+|change = −18.4
+}}
+{{Election box candidate AU party|
+|candidate = [[Suzanna Sheed]]
+|party = Independent
+|votes = 13,211
+|percentage = 32.7
+|change = +32.7
+}}
+{{Election box candidate AU party|
+|candidate = Rodney Higgins
+|party = Labor VIC
+|votes = 7,218
+|percentage = 17.9
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = Michael Bourke
+|party = Country Alliance
+|votes = 3,310
+|percentage = 8.2
+|change = −11.5
+}}
+{{Election box candidate AU party|
+|candidate = Damien Stevens
+|party = Greens VIC
+|votes = 1,365
+|percentage = 3.4
+|change = −1.3
+}}
+{{Election box candidate AU party|
+|candidate = Diane Teasdale
+|party = Independent
+|votes = 994
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box formal|
+|votes = 40,370
+|percentage = 94.2
+|change = −0.3
+}}
+{{Election box informal|
+|votes = 2,504
+|percentage = 5.8
+|change = +0.3
+}}
+{{Election box turnout|
+|votes = 42,874
+|percentage = 92.8
+|change = −1.1
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = Greg Barr
+|party = Nationals VIC
+|votes = 25,546
+|percentage = 63.3
+|change = −12.6
+}}
+{{Election box candidate AU party|
+|candidate = Rodney Higgins
+|party = Labor VIC
+|votes = 14,824
+|percentage = 36.7
+|change = +12.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|candidate = [[Suzanna Sheed]]
+|party = Independent
+|votes = 21,247
+|percentage = 52.6
+|change = +52.6
+}}
+{{Election box candidate AU party|
+|candidate = Greg Barr
+|party = Nationals VIC
+|votes = 19,123
+|percentage = 47.4
+|change = −28.5
+}}
+{{Election box gain AU party|
+|winner = Independent
+|loser = Nationals VIC
+|swing = N/A
+}}
+{{Election box end}}
+
+===South Barwon===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of South Barwon|South Barwon]]<ref>[https://www.vec.vic.gov.au/Results/State2014/SouthBarwonDistrict State Election 2014: South Barwon District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Katos]]
+|party = Liberal VIC
+|votes = 18,869
+|percentage = 46.3
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Andy Richards
+|party = Labor VIC
+|votes = 13,618
+|percentage = 33.4
+|change = −2.1
+}}
+{{Election box candidate AU party|
+|candidate = Lisa Ashdowne
+|party = Greens VIC
+|votes = 5,023
+|percentage = 12.3
+|change = +3.2
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Nick Wallis
+|votes = 806
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = Jamie Overend
+|party = Animal Justice
+|votes = 778
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Steven Thompson
+|party = Family First
+|votes = 769
+|percentage = 1.9
+|change = +0.0
+}}
+{{Election box candidate AU party|
+|candidate = Kevin Butler
+|party = Democratic Labour
+|votes = 472
+|percentage = 1.2
+|change = +0.0
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Chara
+|party = Country Alliance
+|votes = 459
+|percentage = 1.1
+|change = −0.1
+}}
+{{Election box formal|
+|votes = 40,794
+|percentage = 96.1
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 1,659
+|percentage = 3.9
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 42,453
+|percentage = 94.9
+|change = +4.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Andrew Katos]]
+|party = Liberal VIC
+|votes = 21,563
+|percentage = 52.9
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Andy Richards
+|party = Labor VIC
+|votes = 19,231
+|percentage = 47.1
+|change = +2.0
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −2.0
+}}
+{{Election box end}}
+
+===South-West Coast===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of South-West Coast|South-West Coast]]<ref>[https://www.vec.vic.gov.au/Results/State2014/South-WestCoastDistrict State Election 2014: South-West Coast District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Denis Napthine]]
+|party = Liberal VIC
+|votes = 23,234
+|percentage = 57.0
+|change = +7.7
+}}
+{{Election box candidate AU party|
+|candidate = Roy Reekie
+|party = Labor VIC
+|votes = 11,507
+|percentage = 28.2
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = Thomas Campbell
+|party = Greens VIC
+|votes = 3,993
+|percentage = 9.8
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Steven Moore
+|party = Country Alliance
+|votes = 945
+|percentage = 2.3
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Michael McCluskey
+|party = Independent
+|votes = 654
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Linda K. Smith
+|party = Independent
+|votes = 449
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal|
+|votes = 40,782
+|percentage = 96.0
+|change = −0.0
+}}
+{{Election box informal|
+|votes = 1,715
+|percentage = 4.0
+|change = +0.0
+}}
+{{Election box turnout|
+|votes = 42,497
+|percentage = 94.9
+|change = +1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Denis Napthine]]
+|party = Liberal VIC
+|votes = 24,914
+|percentage = 61.0
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Roy Reekie
+|party = Labor VIC
+|votes = 15,947
+|percentage = 39.0
+|change = +0.9
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −0.9
+}}
+{{Election box end}}
+
+===St Albans===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of St Albans|St Albans]]<ref>[https://www.vec.vic.gov.au/Results/State2014/StAlbansDistrict State Election 2014: St Albans District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Natalie Suleyman]]
+|party = Labor VIC
+|votes = 21,435
+|percentage = 56.4
+|change = +5.0
+}}
+{{Election box candidate AU party|
+|candidate = [[Moira Deeming]]
+|party = Liberal VIC
+|votes = 10,215
+|percentage = 26.9
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = Lisa Asbury
+|party = Greens VIC
+|votes = 3,475
+|percentage = 9.1
+|change = −4.1
+}}
+{{Election box candidate AU party|
+|candidate = Pat Aumua
+|party = Voice for the West
+|votes = 1,424
+|percentage = 3.8
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Marvet Boulos
+|party = Australian Christians
+|votes = 1,080
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party|
+|candidate = Irena Teresa Klajn
+|party = Independent
+|votes = 374
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal|
+|votes = 38,003
+|percentage = 92.2
+|change = +0.1
+}}
+{{Election box informal|
+|votes = 3,228
+|percentage = 7.8
+|change = −0.1
+}}
+{{Election box turnout|
+|votes = 41,231
+|percentage = 89.6
+|change = −1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Natalie Suleyman]]
+|party = Labor VIC
+|votes = 25,711
+|percentage = 67.5
+|change = +3.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Moira Deeming]]
+|party = Liberal VIC
+|votes = 12,381
+|percentage = 32.5
+|change = −3.5
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +3.5
+}}
+{{Election box end}}
+
+===Sunbury===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Sunbury|Sunbury]]<ref>[https://www.vec.vic.gov.au/Results/State2014/SunburyDistrict State Election 2014: Sunbury District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Josh Bull]]
+|party = Labor VIC
+|votes = 16,358
+|percentage = 44.1
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Jo Hagan
+|party = Liberal VIC
+|votes = 13,384
+|percentage = 36.1
+|change = −1.6
+}}
+{{Election box candidate AU party|
+|candidate = Ella Webb
+|party = Greens VIC
+|votes = 2,918
+|percentage = 7.9
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Steve Medcraft
+|party = Independent
+|votes = 2,850
+|percentage = 7.7
+|change = +7.7
+}}
+{{Election box candidate AU party|
+|candidate = Charles Williams
+|party = Australian Christians
+|votes = 802
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = Billy Lopez
+|party = Independent
+|votes = 395
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Vern Hughes
+|party = Voice for the West
+|votes = 384
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal|
+|votes = 37,091
+|percentage = 94.3
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 2,239
+|percentage = 5.7
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 39,330
+|percentage = 93.9
+|change = −3.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Josh Bull]]
+|party = Labor VIC
+|votes = 20,105
+|percentage = 54.3
+|change = −2.2
+}}
+{{Election box candidate AU party|
+|candidate = Jo Hagan
+|party = Liberal VIC
+|votes = 16,968
+|percentage = 45.7
+|change = +2.2
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = −2.2
+}}
+{{Election box end}}
+
+===Sydenham===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Sydenham|Sydenham]]<ref>[https://www.vec.vic.gov.au/Results/State2014/SydenhamDistrict.html State Election 2014: Sydenham District]{{Dead link|date=October 2025 |bot=InternetArchiveBot }}, VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Natalie Hutchins]]
+|party = Labor VIC
+|votes = 22,752
+|percentage = 57.4
+|change = +6.9
+}}
+{{Election box candidate AU party|
+|candidate = John Varano
+|party = Liberal VIC
+|votes = 11,112
+|percentage = 28.0
+|change = −1.6
+}}
+{{Election box candidate AU party|
+|candidate = Alex Schlotzer
+|party = Greens VIC
+|votes = 2,814
+|percentage = 7.1
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Shaun McKerral
+|party = Voice for the West
+|votes = 1,757
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party|
+|candidate = Nadia Christofidis
+|party = Australian Christians
+|votes = 1,225
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box formal|
+|votes = 39,660
+|percentage = 93.4
+|change = +0.4
+}}
+{{Election box informal|
+|votes = 2,810
+|percentage = 6.6
+|change = −0.4
+}}
+{{Election box turnout|
+|votes = 42,470
+|percentage = 93.8
+|change = +3.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Natalie Hutchins]]
+|party = Labor VIC
+|votes = 26,301
+|percentage = 66.3
+|change = +4.7
+}}
+{{Election box candidate AU party|
+|candidate = John Varano
+|party = Liberal VIC
+|votes = 13,394
+|percentage = 33.7
+|change = −4.7
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +4.7
+}}
+{{Election box end}}
+
+===Tarneit===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Tarneit|Tarneit]]<ref>[https://www.vec.vic.gov.au/Results/State2014/TarneitDistrict.html State Election 2014: Tarneit District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Telmo Languiller]]
+|party = Labor VIC
+|votes = 17,446
+|percentage = 46.8
+|change = −4.0
+}}
+{{Election box candidate AU party|
+|candidate = Dinesh Gourisetty
+|party = Liberal VIC
+|votes = 9,839
+|percentage = 26.4
+|change = −5.1
+}}
+{{Election box candidate AU party|
+|candidate = Rohan Waring
+|party = Greens VIC
+|votes = 3,360
+|percentage = 9.0
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Lem Baguot
+|party = Australian Christians
+|votes = 1,603
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = Abdul Mujeeb Syed
+|party = Voice for the West
+|votes = 1,106
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party|
+|candidate = Joh Bauch
+|party = Independent
+|votes = 1,083
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Seelan Govender
+|party = Family First
+|votes = 931
+|percentage = 2.5
+|change = −2.3
+}}
+{{Election box candidate AU party|
+|candidate = Safwat Ali
+|party = Independent
+|votes = 764
+|percentage = 2.1
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = Clement Francis
+|party = Rise Up Australia
+|votes = 657
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party|
+|candidate = Chin Loi
+|party = Independent
+|votes = 491
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal|
+|votes = 37,280
+|percentage = 91.9
+|change = −2.7
+}}
+{{Election box informal|
+|votes = 3,276
+|percentage = 8.1
+|change = +2.7
+}}
+{{Election box turnout|
+|votes = 40,556
+|percentage = 92.2
+|change = +13.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Telmo Languiller]]
+|party = Labor VIC
+|votes = 24,139
+|percentage = 64.6
+|change = +3.5
+}}
+{{Election box candidate AU party|
+|candidate = Dinesh Gourisetty
+|party = Liberal VIC
+|votes = 13,239
+|percentage = 35.4
+|change = −3.5
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +3.5
+}}
+{{Election box end}}
+
+===Thomastown===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Thomastown|Thomastown]]<ref>[https://www.vec.vic.gov.au/Results/State2014/ThomastownDistrict.html State Election 2014: Thomastown District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Bronwyn Halfpenny]]
+|party = Labor VIC
+|votes = 22,786
+|percentage = 66.7
+|change = +3.4
+}}
+{{Election box candidate AU party|
+|candidate = Nitin Gursahani
+|party = Liberal VIC
+|votes = 5,801
+|percentage = 17.0
+|change = −6.1
+}}
+{{Election box candidate AU party|
+|candidate = Trent Schneider-Johnson
+|party = Family First
+|votes = 2,047
+|percentage = 6.0
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = Ian Williamson
+|party = Greens VIC
+|votes = 1,775
+|percentage = 5.2
+|change = −3.2
+}}
+{{Election box candidate AU party|
+|candidate = Thomas Di Palma
+|party = Independent
+|votes = 1,753
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box formal|
+|votes = 34,162
+|percentage = 93.0
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 2,584
+|percentage = 7.0
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 36,746
+|percentage = 92.3
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Bronwyn Halfpenny]]
+|party = Labor VIC
+|votes = 26,611
+|percentage = 78.4
+|change = +6.8
+}}
+{{Election box candidate AU party|
+|candidate = Nitin Gursahani
+|party = Liberal VIC
+|votes = 7,317
+|percentage = 21.6
+|change = −6.8
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +6.8
+}}
+{{Election box end}}
+
+===Warrandyte===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Warrandyte|Warrandyte]]<ref>[https://www.vec.vic.gov.au/Results/State2014/WarrandyteDistrict.html State Election 2014: Warrandyte District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|party = Liberal VIC
+|votes = 21,982
+|percentage = 56.9
+|change = −5.4
+}}
+{{Election box candidate AU party|
+|candidate = Steven Kent
+|party = Labor VIC
+|votes = 11,289
+|percentage = 29.2
+|change = +4.7
+}}
+{{Election box candidate AU party|
+|candidate = Richard Cranston
+|party = Greens VIC
+|votes = 4,032
+|percentage = 10.4
+|change = +0.7
+}}
+{{Election box candidate AU party|
+|candidate = David Leach
+|party = Australian Christians
+|votes = 887
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party|
+|candidate = Keith Lyon
+|party = Country Alliance
+|votes = 446
+|percentage = 1.2
+|change = +1.1
+}}
+{{Election box formal|
+|votes = 38,636
+|percentage = 95.3
+|change = −0.6
+}}
+{{Election box informal|
+|votes = 1,916
+|percentage = 4.7
+|change = +0.6
+}}
+{{Election box turnout|
+|votes = 40,552
+|percentage = 94.3
+|change = −0.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|party = Liberal VIC
+|votes = 23,804
+|percentage = 61.6
+|change = −5.6
+}}
+{{Election box candidate AU party|
+|candidate = Steven Kent
+|party = Labor VIC
+|votes = 14,840
+|percentage = 38.4
+|change = +5.6
+}}
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = −5.6
+}}
+{{Election box end}}
+
+===Wendouree===
+{{Election box begin
+|title = [[2014 Victorian state election]]: [[Electoral district of Wendouree|Wendouree]]<ref>{{cite web|title=State Election 2014: Wendouree|url=https://www.vec.vic.gov.au/Results/State2014/WendoureeDistrict.html|website=Victorian Electoral Commission|accessdate=10 December 2014|archive-date=15 December 2014|archive-url=https://web.archive.org/web/20141215233015/http://www.vec.vic.gov.au/Results/State2014/WendoureeDistrict.html|url-status=dead}}</ref>
+}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Sharon Knight (politician)|Sharon Knight]]
+|votes = 15,712
+|percentage = 43.2
+|change = +3.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Craig Coltman
+|votes = 14,408
+|percentage = 39.7
+|change = −5.1
+}}
+
+{{Election box candidate AU party
+|party = Greens VIC
+|candidate = Alice Barnes
+|votes = 3,629
+|percentage = 10.0
+|change = −0.5
+}}
+
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Liam Hastie
+|votes = 1,387
+|percentage = 3.8
+|change = +3.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Cielo Fenn
+|votes = 653
+|percentage = 1.8
+|change = −1.3
+}}
+
+{{Election box candidate AU party
+|party = Country Alliance
+|candidate = John Buchholz
+|votes = 343
+|percentage = 0.9
+|change = −0.6
+}}
+
+{{Election box candidate AU party
+|party = Rise Up Australia
+|candidate = Sheila O'Shea
+|votes = 201
+|percentage = 0.6
+|change = +0.6
+}}
+
+{{Election box formal
+|votes = 36,333
+|percentage = 95.1
+|change = +0.8
+}}
+
+{{Election box informal
+|votes = 1,862
+|percentage = 4.9
+|change = −0.8
+}}
+
+{{Election box turnout
+|votes = 38,195
+|percentage = 94.2
+|change = +0.9
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor VIC
+|candidate = [[Sharon Knight (politician)|Sharon Knight]]
+|votes = 20,270
+|percentage = 55.8
+|change = +5.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal VIC
+|candidate = Craig Coltman
+|votes = 16,063
+|percentage = 44.2
+|change = −5.9
+}}
+
+{{Election box gain AU party
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +5.9
+}}
+
+{{Election box end}}
+
+===Werribee===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Werribee|Werribee]]<ref name="vec.vic.gov.au">[https://www.vec.vic.gov.au/Results/State2014/WerribeeDistrict.html State Election 2014: Werribee District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Tim Pallas]]
+|party = Labor VIC
+|votes = 20,338
+|percentage = 56.6
+|change = +8.1
+}}
+{{Election box candidate AU party|
+|candidate = Tarun Singh
+|party = Liberal VIC
+|votes = 10,327
+|percentage = 28.7
+|change = −3.7
+}}
+{{Election box candidate AU party|
+|candidate = Bro Sheffield-Brotherton
+|party = Greens VIC
+|votes = 3,049
+|percentage = 8.5
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Anne Okumu
+|party = Australian Christians
+|votes = 1,167
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party|
+|candidate = Nhan Hoang Tran
+|party = Voice for the West
+|votes = 1,045
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal|
+|votes = 35,926
+|percentage = 93.6
+|change = −0.6
+}}
+{{Election box informal|
+|votes = 2,446
+|percentage = 6.4
+|change = +0.6
+}}
+{{Election box turnout|
+|votes = 38,372
+|percentage = 92.7
+|change = −1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Pallas]]
+|party = Labor VIC
+|votes = 23,607
+|percentage = 65.7
+|change = +4.2
+}}
+{{Election box candidate AU party|
+|candidate = Tarun Singh
+|party = Liberal VIC
+|votes = 12,349
+|percentage = 34.4
+|change = −4.2
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +4.2
+}}
+{{Election box end}}
+
+===Williamstown===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Williamstown|Williamstown]]<ref>[https://www.vec.vic.gov.au/Results/State2014/WilliamstownDistrict.html State Election 2014: Williamstown District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Wade Noonan]]
+|party = Labor VIC
+|votes = 18,417
+|percentage = 44.6
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Alan Shea
+|party = Liberal VIC
+|votes = 11,569
+|percentage = 28.0
+|change = −2.7
+}}
+{{Election box candidate AU party|
+|candidate = Simon Crawford
+|party = Greens VIC
+|votes = 8,547
+|percentage = 20.7
+|change = −1.9
+}}
+{{Election box candidate AU party|
+|candidate = Libby Krepp
+|party = Voice for the West
+|votes = 2,268
+|percentage = 5.5
+|change = +5.5
+}}
+{{Election box candidate AU party|
+|candidate = Khalil Wehbe
+|party = Independent
+|votes = 457
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal|
+|votes = 41,258
+|percentage = 95.0
+|change = +0.4
+}}
+{{Election box informal|
+|votes = 2,175
+|percentage = 5.0
+|change = −0.4
+}}
+{{Election box turnout|
+|votes = 43,433
+|percentage = 92.1
+|change = +0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Wade Noonan]]
+|party = Labor VIC
+|votes = 27,441
+|percentage = 66.5
+|change = +3.3
+}}
+{{Election box candidate AU party|
+|candidate = Alan Shea
+|party = Liberal VIC
+|votes = 13,849
+|percentage = 33.5
+|change = −3.3
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +3.3
+}}
+{{Election box end}}
+
+===Yan Yean===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Yan Yean|Yan Yean]]<ref>[https://www.vec.vic.gov.au/Results/State2014/YanYeanDistrict.html State Election 2014: Yan Yean District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Danielle Green]]
+|party = Labor VIC
+|votes = 17,499
+|percentage = 43.0
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = Sam Ozturk
+|party = Liberal VIC
+|votes = 17,030
+|percentage = 41.9
+|change = −2.5
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Sacchero
+|party = Greens VIC
+|votes = 2,945
+|percentage = 7.2
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Rodney Baker
+|party = Family First
+|votes = 1,157
+|percentage = 2.8
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Rob Clark
+|party = Shooters and Fishers
+|votes = 1,111
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = Bruce Stevens
+|party = Country Alliance
+|votes = 715
+|percentage = 1.8
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Geraldine Roelink
+|party = Rise Up Australia
+|votes = 232
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal|
+|votes = 40,689
+|percentage = 94.9
+|change = −0.0
+}}
+{{Election box informal|
+|votes = 2,188
+|percentage = 5.1
+|change = +0.0
+}}
+{{Election box turnout|
+|votes = 42,877
+|percentage = 95.4
+|change = +10.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Danielle Green]]
+|party = Labor VIC
+|votes = 21,831
+|percentage = 53.7
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Sam Ozturk
+|party = Liberal VIC
+|votes = 18,858
+|percentage = 46.3
+|change = −3.7
+}}
+{{Election box gain AU party|
+|winner = Labor VIC
+|loser = Liberal VIC
+|swing = +3.7
+}}
+{{Election box end}}
+
+===Yuroke===
+{{Election box begin |
+|title=[[2014 Victorian state election]]: [[Electoral district of Yuroke|Yuroke]]<ref>[https://www.vec.vic.gov.au/Results/State2014/YurokeDistrict.html State Election 2014: Yuroke District], VEC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Ros Spence]]
+|party = Labor VIC
+|votes = 20,484
+|percentage = 54.1
+|change = −2.2
+}}
+{{Election box candidate AU party|
+|candidate = Phulvinderjit Grewal
+|party = Liberal VIC
+|votes = 8,943
+|percentage = 23.6
+|change = −6.7
+}}
+{{Election box candidate AU party|
+|candidate = Imad Hirmiz
+|party = Australian Christians
+|votes = 2,689
+|percentage = 7.1
+|change = +7.1
+}}
+{{Election box candidate AU party|
+|candidate = Natalie Abboud
+|party = Greens VIC
+|votes = 2,277
+|percentage = 6.0
+|change = −3.2
+}}
+{{Election box candidate AU party|
+|candidate = Rodney Le Nepveu
+|party = Family First
+|votes = 1,868
+|percentage = 4.9
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Mick Wilkins
+|party = Independent
+|votes = 1,606
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box formal|
+|votes = 37,867
+|percentage = 93.5
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 2,632
+|percentage = 6.5
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 40,499
+|percentage = 92.4
+|change = +7.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Ros Spence]]
+|party = Labor VIC
+|votes = 25,839
+|percentage = 68.5
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = Phulvinderjit Grewal
+|party = Liberal VIC
+|votes = 11,869
+|percentage = 31.5
+|change = −2.5
+}}
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +2.5
+}}
+{{Election box end}}
+
+== See also ==
+* [[Results of the Victorian state election, 2014 (Legislative Council)]]
+* [[2014 Victorian state election]]
+* [[Candidates of the Victorian state election, 2014]]
+* [[Members of the Victorian Legislative Assembly, 2014–2018]]
+
+== References ==
+{{reflist}}
+
+[[Category:2014 Victorian state election]]
+[[Category:Results of Victorian state elections]]
+[[Category:Victorian Legislative Assembly]]
+[[Category:2014 in Victoria (state)]]

@@ -1,0 +1,5707 @@
+{{Short description|none}}
+{{Use dmy dates|date=April 2022}}
+{{Use Australian English|date=February 2023}}
+{{Infobox election
+| election_name = 2021 Western Australian state election
+| country = Western Australia
+| type = parliamentary
+| ongoing = no
+| vote_type = [[Instant-runoff_voting#Australia|First preference]]
+| previous_election = 2017 Western Australian state election
+| previous_year = 2017
+| election_date = 13 March 2021
+| next_election = 2025 Western Australian state election
+| next_year = 2025
+| seats_for_election = All 59 seats in the [[Western Australian Legislative Assembly]]
+| majority_seats = 30
+| opinion_polls = 2021 Western Australian state election#Opinion polling
+| turnout = 1,467,159 (85.46%)
+| image_size = 130x130px
+
+| image1 = Mark McGowan headshot.jpg
+| leader1 = '''[[Mark McGowan]]'''
+| party1 = Australian Labor Party (Western Australian Branch)
+| leader_since1 = {{start date|df=yes|2012|1|23}}
+| leaders_seat1 = [[Electoral district of Rockingham|Rockingham]]
+| last_election1 = 41 seats
+| seats_before1 = 40 seats
+| seats_needed1 = {{steady}}
+| seats1 = '''53 seats'''
+| seat_change1 = {{increase}} 13
+| popular_vote1 = '''846,116'''
+| percentage1 = '''59.9%'''
+| swing1 = {{increase}} 17.7%
+
+| image2 =
+| leader2 = [[Mia Davies]]
+| leader_since2 = {{start date|df=yes|2017|03|21}}
+| party2 = National Party of Australia (WA)
+| leaders_seat2 = [[Electoral district of Central Wheatbelt|Central Wheatbelt]]
+| last_election2 = 5 seats
+| seats_before2 = 6 seats
+| seats_needed2 = {{increase}} 24
+| seats2 = 4 seats
+| seat_change2 = {{decrease}} 2
+| popular_vote2 = 56,448
+| percentage2 = 4.0%
+| swing2 = {{decrease}} 1.4%
+
+| image3 = {{Election image filler|Liberal Party of Australia|LIB}}
+| leader3 = [[Zak Kirkup]]
+| party3 = Liberal Party of Australia (Western Australian Division)
+| leader_since3 = 24 November 2020
+| leaders_seat3 = [[Electoral district of Dawesville|Dawesville]] <br />''(lost seat)''
+| last_election3 = 13 seats
+| seats_before3 = 13 seats
+| seats_needed3 = {{increase}} 17
+| seats3 = 2 seats
+| seat_change3 = {{decrease}} 11
+| popular_vote3 = 300,796
+| percentage3 = 21.3%
+| swing3 = {{decrease}} 9.9%
+
+<!-- 2PP -->| 1blank = [[Two-party-preferred vote|2PP]]
+| 1data1 = '''69.7%'''
+| 1data3 = 30.3%
+| 2blank = [[Two-party-preferred vote|2PP]] swing
+| 2data1 = {{increase}} 14.1%
+| 2data3 = {{decrease}} 14.1%
+
+<!-- Map -->| map_image = 2021 Western Australian state election - Vote Strength.svg
+| map_size = 400px
+| map_caption = Left: first preference vote by electorate. Right: two-party-preferred vote by electorate.
+| title = [[Premier of Western Australia|Premier]]
+| before_election = [[Mark McGowan]]
+| before_party = Australian Labor Party (Western Australian Branch)
+| after_election = [[Mark McGowan]]
+| after_party = Australian Labor Party (Western Australian Branch)
+| elected_members = [[Members of the Western Australian Legislative Assembly, 2021–2025|elected members]]
+| outgoing_members = [[Members of the Western Australian Legislative Assembly, 2017–2021|outgoing members]]
+}}
+This is a list of [[Electoral districts of Western Australia|electoral district]] results of the [[2021 Western Australian state election|2021 Western Australian election]].
+
+Percentages, margins and swings are calculated on notional estimates based on analysis of the redistributed electoral boundaries by the ABC's [[Antony Green]] for the Western Australian Parliamentary Library.<ref name="redist_est">{{cite web |last1=Green |first1=Antony |title=2019 Redistribution Western Australia: Analysis of New Electoral Boundaries |url=https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-2019-electoral-boundary-redistribution/$file/AntonyGreenElectoralBoundaries.report.pdf |publisher=Parliament of Western Australia |access-date=30 March 2021}}</ref>
+
+==Statewide results==
+
+{{Excerpt|2021 Western Australian state election|section=Legislative Assembly}}
+
+==Results by electoral district==
+
+===Albany===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Albany|Albany]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/ALB/results 2021 State General Election – Albany District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rebecca Stephens (politician)|Rebecca Stephens]]
+|party = Labor WA
+|votes = 11,804
+|percentage = 50.8
+|change = +6.2
+}}
+{{Election box candidate AU party
+|candidate = [[Scott Leary (politician)|Scott Leary]]
+|party = Liberal WA
+|votes = 4,236
+|percentage = 18.2
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Delma Baesjou
+|party = WA Nationals
+|votes = 2,480
+|percentage = 10.7
+|change = −9.0
+}}
+{{Election box candidate AU party
+|candidate = Nelson Gilmour
+|party = Greens WA
+|votes = 1,310
+|percentage = 5.6
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Ian 't Hart
+|party = Christians
+|votes = 1,246
+|percentage = 5.4
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Michelle Kinsella
+|party = One Nation
+|votes = 602
+|percentage = 2.6
+|change = −4.2
+}}
+{{Election box candidate AU party
+|candidate = Karrie Louden
+|party = Shooters, Fishers and Farmers
+|votes = 459
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Caroline Cull
+|party = Legalise Cannabis WA
+|votes = 417
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Sandra Madeo
+|party = No Mandatory Vaccination
+|votes = 325
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Malcolm Dodson
+|party = Liberal Democrats
+|votes = 170
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Barry Purcell
+|party = Sustainable Australia
+|votes = 143
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Emil Bacanaru
+|party = WAxit
+|votes = 47
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 23,239
+|percentage = 96.7
+|change = +0.1
+}}
+{{Election box informal
+|votes = 799
+|percentage = 3.3
+|change = −0.1
+}}
+{{Election box turnout
+|votes = 24,038
+|percentage = 87.5
+|change = −1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Rebecca Stephens (politician)|Rebecca Stephens]]
+|party = Labor WA
+|votes = 14,780
+|percentage = 63.7
+|change = +7.8
+}}
+{{Election box candidate AU party
+|candidate = [[Scott Leary (politician)|Scott Leary]]
+|party = Liberal WA
+|votes = 8,432
+|percentage = 36.3
+|change = +36.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Armadale===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Armadale|Armadale]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/ARM/results 2021 State General Election – Armadale District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Buti]]
+|party = Labor WA
+|votes = 18,434
+|percentage = 74.4
+|change = +7.7
+}}
+{{Election box candidate AU party
+|candidate = Mahesh Arumugam
+|party = Liberal WA
+|votes = 1,859
+|percentage = 7.5
+|change = −9.3
+}}
+{{Election box candidate AU party
+|candidate = Arthur Kleyn
+|party = Christians
+|votes = 1,424
+|percentage = 5.7
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Jessica Openshaw
+|party = Greens WA
+|votes = 1,135
+|percentage = 4.6
+|change = −1.9
+}}
+{{Election box candidate AU party
+|candidate = Jayden Carr
+|party = One Nation
+|votes = 682
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Blake Clarke
+|party = Western Australia Party
+|votes = 649
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = Lisa Moody
+|party = No Mandatory Vaccination
+|votes = 417
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Eby Mathew
+|party = WAxit
+|votes = 171
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 24,771
+|percentage = 95.3
+|change = +0.8
+}}
+{{Election box informal
+|votes = 1,229
+|percentage = 4.7
+|change = −0.8
+}}
+{{Election box turnout
+|votes = 26,000
+|percentage = 80.7
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tony Buti]]
+|party = Labor WA
+|votes = 21,159
+|percentage = 85.5
+|change = +10.3
+}}
+{{Election box candidate AU party
+|candidate = Mahesh Arumugam
+|party = Liberal WA
+|votes = 3,597
+|percentage = 14.5
+|change = −10.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +10.3
+}}
+{{Election box end}}
+
+===Balcatta===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Balcatta|Balcatta]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BAC/results 2021 State General Election – Balcatta District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Michael (politician)|David Michael]]
+|party = Labor WA
+|votes = 15,894
+|percentage = 66.5
+|change = +19.9
+}}
+{{Election box candidate AU party
+|candidate = Wayne Evans
+|party = Liberal WA
+|votes = 4,497
+|percentage = 18.8
+|change = −17.3
+}}
+{{Election box candidate AU party
+|candidate = Benedict Guinery
+|party = Greens WA
+|votes = 1,818
+|percentage = 7.6
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Rose Anderson
+|party = Christians
+|votes = 504
+|percentage = 2.1
+|change = −1.1
+}}
+{{Election box candidate AU party
+|candidate = Damian Coletta
+|party = Liberal Democrats
+|votes = 489
+|percentage = 2.0
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Daniel Thornton
+|party = No Mandatory Vaccination
+|votes = 453
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Domenic Staltari
+|party = WAxit
+|votes = 238
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,893
+|percentage = 95.1
+|change = +1.6
+}}
+{{Election box informal
+|votes = 1,222
+|percentage = 4.9
+|change = −1.6
+}}
+{{Election box turnout
+|votes = 25,115
+|percentage = 85.0
+|change = −1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Michael (politician)|David Michael]]
+|party = Labor WA
+|votes = 18,087
+|percentage = 75.8
+|change = +17.7
+}}
+{{Election box candidate AU party
+|candidate = Wayne Evans
+|party = Liberal WA
+|votes = 5,790
+|percentage = 24.2
+|change = −17.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +17.7
+}}
+{{Election box end}}
+
+===Baldivis===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Baldivis|Baldivis]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BAD/results 2021 State General Election – Baldivis District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Reece Whitby]]
+|party = Labor WA
+|votes = 21,130
+|percentage = 79.8
+|change = +37.0
+}}
+{{Election box candidate AU party
+|candidate = Luke Derrick
+|party = Liberal WA
+|votes = 2,122
+|percentage = 8.0
+|change = −6.4
+}}
+{{Election box candidate AU party
+|candidate = Jody Freeman
+|party = Greens WA
+|votes = 1,037
+|percentage = 3.9
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Andrea Tokaji
+|party = Independent
+|votes = 932
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Martin Suter
+|party = One Nation
+|votes = 464
+|percentage = 1.8
+|change = −5.8
+}}
+{{Election box candidate AU party
+|candidate = Chaz Rizzo
+|party = No Mandatory Vaccination
+|votes = 333
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = David Marshall
+|party = Liberal Democrats
+|votes = 321
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Brianna McLernon
+|party = WAxit
+|votes = 149
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 26,488
+|percentage = 96.6
+|change = +1.0
+}}
+{{Election box informal
+|votes = 924
+|percentage = 3.4
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 27,412
+|percentage = 84.2
+|change = +10.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Reece Whitby]]
+|party = Labor WA
+|votes = 23,013
+|percentage = 86.9
+|change = +20.3
+}}
+{{Election box candidate AU party
+|candidate = Luke Derrick
+|party = Liberal WA
+|votes = 3,469
+|percentage = 13.1
+|change = −20.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +20.3
+}}
+{{Election box end}}
+
+===Bassendean===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Bassendean|Bassendean]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BAS/results 2021 State General Election – Bassendean District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|party = Labor WA
+|votes = 17,094
+|percentage = 70.7
+|change = +11.2
+}}
+{{Election box candidate AU party
+|candidate = Felicia Adeniyi
+|party = Liberal WA
+|votes = 2,954
+|percentage = 12.2
+|change = −10.7
+}}
+{{Election box candidate AU party
+|candidate = Charles Pratt
+|party = Greens WA
+|votes = 2,005
+|percentage = 8.3
+|change = −2.6
+}}
+{{Election box candidate AU party
+|candidate = Dean Powell
+|party = Christians
+|votes = 705
+|percentage = 2.9
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Leni Erceg
+|party = No Mandatory Vaccination
+|votes = 685
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party
+|candidate = Lesley Pallister
+|party = One Nation
+|votes = 486
+|percentage = 2.0
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Peter Martin
+|party = WAxit
+|votes = 265
+|percentage = 1.1
+|change = −1.6
+}}
+{{Election box formal
+|votes = 24,194
+|percentage = 95.4
+|change = +1.5
+}}
+{{Election box informal
+|votes = 1,172
+|percentage = 4.6
+|change = −1.5
+}}
+{{Election box turnout
+|votes = 25,366
+|percentage = 86.0
+|change = −2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|party = Labor WA
+|votes = 19,727
+|percentage = 81.6
+|change = +10.0
+}}
+{{Election box candidate AU party
+|candidate = Felicia Adeniyi
+|party = Liberal WA
+|votes = 4,452
+|percentage = 18.4
+|change = −10.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +10.0
+}}
+{{Election box end}}
+
+===Bateman===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Bateman|Bateman]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BAT/results 2021 State General Election – Bateman District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kim Giddens]]
+|party = Labor WA
+|votes = 12,106
+|percentage = 45.8
+|change = +15.5
+}}
+{{Election box candidate AU party
+|candidate = Matt Woodall
+|party = Liberal WA
+|votes = 9,762
+|percentage = 37.0
+|change = −12.8
+}}
+{{Election box candidate AU party
+|candidate = Adam Abdul Razak
+|party = Greens WA
+|votes = 1,815
+|percentage = 6.9
+|change = −3.5
+}}
+{{Election box candidate AU party
+|candidate = Steve Kepert
+|party = Independent
+|votes = 856
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|candidate = Fiona McKenzie-Brown
+|party = Christians
+|votes = 774
+|percentage = 2.9
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Gregory Leech
+|party = Liberal Democrats
+|votes = 341
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Christina Tseng
+|party = No Mandatory Vaccination
+|votes = 314
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Bill Koul
+|party = Western Australia Party
+|votes = 228
+|percentage = 0.9
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = Barry Mason
+|party = One Nation
+|votes = 213
+|percentage = 0.8
+|change = −3.2
+}}
+{{Election box formal
+|votes = 26,409
+|percentage = 97.2
+|change = +0.7
+}}
+{{Election box informal
+|votes = 762
+|percentage = 2.8
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 27,171
+|percentage = 89.6
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Kim Giddens]]
+|party = Labor WA
+|votes = 14,963
+|percentage = 56.7
+|change = +14.5
+}}
+{{Election box candidate AU party
+|candidate = Matt Woodall
+|party = Liberal WA
+|votes = 11,436
+|percentage = 43.3
+|change = −14.5
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +14.5
+}}
+{{Election box end}}
+
+===Belmont===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Belmont|Belmont]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BEL/results 2021 State General Election – Belmont District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Cassie Rowe]]
+|party = Labor WA
+|votes = 16,722
+|percentage = 70.4
+|change = +21.3
+}}
+{{Election box candidate AU party
+|candidate = Charlotte Butler
+|party = Liberal WA
+|votes = 3,819
+|percentage = 16.1
+|change = −14.2
+}}
+{{Election box candidate AU party
+|candidate = Clint Uink
+|party = Greens WA
+|votes = 1,651
+|percentage = 7.0
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Nitasha Naidu
+|party = Christians
+|votes = 566
+|percentage = 2.4
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Chris Fenech
+|party = One Nation
+|votes = 433
+|percentage = 1.8
+|change = −4.7
+}}
+{{Election box candidate AU party
+|candidate = Shaun Rose
+|party = No Mandatory Vaccination
+|votes = 374
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Mohammed Boksmati
+|party = WAxit
+|votes = 174
+|percentage = 0.7
+|change = −0.6
+}}
+{{Election box formal
+|votes = 23,739
+|percentage = 95.9
+|change = +1.1
+}}
+{{Election box informal
+|votes = 1,019
+|percentage = 4.1
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 24,758
+|percentage = 82.5
+|change = +1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Cassie Rowe]]
+|party = Labor WA
+|votes = 18,795
+|percentage = 79.2
+|change = +17.8
+}}
+{{Election box candidate AU party
+|candidate = Charlotte Butler
+|party = Liberal WA
+|votes = 4,938
+|percentage = 20.8
+|change = −17.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +17.8
+}}
+{{Election box end}}
+
+===Bicton===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Bicton|Bicton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BCT/results 2021 State General Election – Bicton District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lisa O'Malley]]
+|party = Labor WA
+|votes = 13,556
+|percentage = 55.1
+|change = +15.2
+}}
+{{Election box candidate AU party
+|candidate = Nicole Robins
+|party = Liberal WA
+|votes = 7,559
+|percentage = 30.7
+|change = −11.6
+}}
+{{Election box candidate AU party
+|candidate = Annie Hill Otness
+|party = Greens WA
+|votes = 2,450
+|percentage = 10.0
+|change = −1.1
+}}
+{{Election box candidate AU party
+|candidate = Jonathon Graham
+|party = One Nation
+|votes = 297
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Silvia Hirsbrunner
+|party = No Mandatory Vaccination
+|votes = 293
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Michael Prinz
+|party = Liberal Democrats
+|votes = 267
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Deonne Kingsford
+|party = Christians
+|votes = 185
+|percentage = 0.8
+|change = −0.3
+}}
+{{Election box formal
+|votes = 24,607
+|percentage = 97.5
+|change = +0.5
+}}
+{{Election box informal
+|votes = 628
+|percentage = 2.5
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 25,235
+|percentage = 89.2
+|change = −0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lisa O'Malley]]
+|party = Labor WA
+|votes = 16,136
+|percentage = 65.6
+|change = +11.9
+}}
+{{Election box candidate AU party
+|candidate = Nicole Robins
+|party = Liberal WA
+|votes = 8,466
+|percentage = 34.4
+|change = −11.9
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +11.9
+}}
+{{Election box end}}
+
+===Bunbury===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Bunbury|Bunbury]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BUN/results 2021 State General Election – Bunbury District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Don Punch]]
+|party = Labor WA
+|votes = 14,791
+|percentage = 60.5
+|change = +16.9
+}}
+{{Election box candidate AU party
+|candidate = Matt Foreman
+|party = Liberal WA
+|votes = 4,604
+|percentage = 18.8
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = Patricia Perks
+|party = Greens WA
+|votes = 1,170
+|percentage = 4.8
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Codee-Lee Down
+|party = WA Nationals
+|votes = 1,081
+|percentage = 4.4
+|change = −9.4
+}}
+{{Election box candidate AU party
+|candidate = Gail Jones
+|party = One Nation
+|votes = 656
+|percentage = 2.7
+|change = −6.2
+}}
+{{Election box candidate AU party
+|candidate = Shane Hastie
+|party = Shooters, Fishers and Farmers
+|votes = 615
+|percentage = 2.5
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Kelly Hibbert
+|party = Legalise Cannabis WA
+|votes = 582
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Kieran Noonan
+|party = Western Australia Party
+|votes = 415
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Anthony Merrifield
+|party = No Mandatory Vaccination
+|votes = 348
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = James Minson
+|party = Sustainable Australia
+|votes = 158
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Dan Acatinca
+|party = WAxit
+|votes = 43
+|percentage = 0.2
+|change = −0.1
+}}
+{{Election box formal
+|votes = 24,463
+|percentage = 95.5
+|change = +0.2
+}}
+{{Election box informal
+|votes = 1,163
+|percentage = 4.5
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 25,626
+|percentage = 84.1
+|change = −2.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Don Punch]]
+|party = Labor WA
+|votes = 17,730
+|percentage = 72.5
+|change = +12.0
+}}
+{{Election box candidate AU party
+|candidate = Matt Foreman
+|party = Liberal WA
+|votes = 6,719
+|percentage = 27.5
+|change = −12.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +12.0
+}}
+{{Election box end}}
+
+===Burns Beach===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Burns Beach|Burns Beach]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BRN/results 2021 State General Election – Burns Beach District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Folkard]]
+|party = Labor WA
+|votes = 17,193
+|percentage = 70.1
+|change = +25.8
+}}
+{{Election box candidate AU party
+|candidate = Trish Botha
+|party = Liberal WA
+|votes = 4,545
+|percentage = 18.5
+|change = −19.0
+}}
+{{Election box candidate AU party
+|candidate = Louis Marchant
+|party = Greens WA
+|votes = 1,355
+|percentage = 5.5
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = Graeme Offereins
+|party = Christians
+|votes = 625
+|percentage = 2.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Meredith Campbell
+|party = No Mandatory Vaccination
+|votes = 585
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Peter Rosengrave
+|party = WAxit
+|votes = 223
+|percentage = 0.9
+|change = −0.3
+}}
+{{Election box formal
+|votes = 24,526
+|percentage = 96.4
+|change = +1.7
+}}
+{{Election box informal
+|votes = 916
+|percentage = 3.6
+|change = −1.7
+}}
+{{Election box turnout
+|votes = 25,442
+|percentage = 84.9
+|change = +1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mark Folkard]]
+|party = Labor WA
+|votes = 18,849
+|percentage = 76.9
+|change = +21.5
+}}
+{{Election box candidate AU party
+|candidate = Trish Botha
+|party = Liberal WA
+|votes = 5,669
+|percentage = 23.1
+|change = −21.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +21.5
+}}
+{{Election box end}}
+
+===Butler===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Butler|Butler]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/BTL/results 2021 State General Election – Butler District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John Quigley (politician)|John Quigley]]
+|party = Labor WA
+|votes = 19,806
+|percentage = 77.0
+|change = +19.4
+}}
+{{Election box candidate AU party
+|candidate = Linda Aitken
+|party = Liberal WA
+|votes = 3,565
+|percentage = 13.9
+|change = −6.3
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth Kamara
+|party = Greens WA
+|votes = 1,037
+|percentage = 4.0
+|change = −2.3
+}}
+{{Election box candidate AU party
+|candidate = P. Becker
+|party = No Mandatory Vaccination
+|votes = 609
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Katrina Hildebrandt
+|party = Christians
+|votes = 542
+|percentage = 2.1
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Raj Bawa
+|party = WAxit
+|votes = 178
+|percentage = 0.7
+|change = −0.2
+}}
+{{Election box formal
+|votes = 25,737
+|percentage = 96.2
+|change = +1.1
+}}
+{{Election box informal
+|votes = 1,014
+|percentage = 3.8
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 26,751
+|percentage = 81.8
+|change = +9.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Quigley (politician)|John Quigley]]
+|party = Labor WA
+|votes = 21,168
+|percentage = 82.2
+|change = +11.7
+}}
+{{Election box candidate AU party
+|candidate = Linda Aitken
+|party = Liberal WA
+|votes = 4,569
+|percentage = 17.8
+|change = −11.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +11.7
+}}
+{{Election box end}}
+
+===Cannington===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Cannington|Cannington]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/CAN/results 2021 State General Election – Cannington District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|party = Labor WA
+|votes = 16,884
+|percentage = 71.8
+|change = +17.3
+}}
+{{Election box candidate AU party
+|candidate = Bruce Henderson
+|party = Liberal WA
+|votes = 3,059
+|percentage = 13.0
+|change = −11.1
+}}
+{{Election box candidate AU party
+|candidate = River Clarke
+|party = Greens WA
+|votes = 1,476
+|percentage = 6.3
+|change = −2.8
+}}
+{{Election box candidate AU party
+|candidate = Mark Staer
+|party = Christians
+|votes = 1,092
+|percentage = 4.6
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Gabrielle Iriks
+|party = One Nation
+|votes = 385
+|percentage = 1.6
+|change = −4.5
+}}
+{{Election box candidate AU party
+|candidate = Eric Ondra
+|party = Liberal Democrats
+|votes = 304
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = June Cahill
+|party = No Mandatory Vaccination
+|votes = 302
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 23,502
+|percentage = 96.2
+|change = +1.1
+}}
+{{Election box informal
+|votes = 927
+|percentage = 3.8
+|change = −1.1
+}}
+{{Election box turnout|votes=24,429|percentage=83.9|change=+0.8}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|party = Labor WA
+|votes = 18,899
+|percentage = 80.4
+|change = +12.9
+}}
+{{Election box candidate AU party
+|candidate = Bruce Henderson
+|party = Liberal WA
+|votes = 4,596
+|percentage = 19.6
+|change = −12.9
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +12.9
+}}
+{{Election box end}}
+
+===Carine===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Carine|Carine]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/CAR/results 2021 State General Election – Carine District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Krsticevic]]
+|party = Liberal WA
+|votes = 12,012
+|percentage = 44.4
+|change = −5.8
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Lilburne]]
+|party = Labor WA
+|votes = 11,993
+|percentage = 44.3
+|change = +17.1
+}}
+{{Election box candidate AU party
+|candidate = Nicholas D'Alonzo
+|party = Greens WA
+|votes = 2,369
+|percentage = 8.8
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = A. Cox
+|party = No Mandatory Vaccination
+|votes = 490
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Marilyn Tringas
+|party = WAxit
+|votes = 197
+|percentage = 0.7
+|change = −0.7
+}}
+{{Election box formal
+|votes = 27,061
+|percentage = 97.2
+|change = +0.8
+}}
+{{Election box informal
+|votes = 793
+|percentage = 2.8
+|change = −0.8
+}}
+{{Election box turnout
+|votes = 27,854
+|percentage = 90.7
+|change = −3.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Paul Lilburne]]
+|party = Labor WA
+|votes = 14,195
+|percentage = 52.5
+|change = +12.7
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Krsticevic]]
+|party = Liberal WA
+|votes = 12,864
+|percentage = 47.5
+|change = −12.7
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +12.7
+}}
+{{Election box end}}
+
+===Central Wheatbelt===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Central Wheatbelt|Central Wheatbelt]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/CEW/results 2021 State General Election – Central Wheatbelt District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mia Davies]]
+|party = WA Nationals
+|votes = 10,101
+|percentage = 47.5
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Michelle Nelson
+|party = Labor WA
+|votes = 7,191
+|percentage = 33.8
+|change = +14.3
+}}
+{{Election box candidate AU party
+|candidate = Rob Forster
+|party = Liberal WA
+|votes = 1,762
+|percentage = 8.3
+|change = −3.3
+}}
+{{Election box candidate AU party
+|candidate = Stuart Singleton
+|party = Shooters, Fishers and Farmers
+|votes = 739
+|percentage = 3.5
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = Dennis Pease
+|party = Christians
+|votes = 427
+|percentage = 2.0
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Shaun Reid
+|party = One Nation
+|votes = 405
+|percentage = 1.9
+|change = −9.6
+}}
+{{Election box candidate AU party
+|candidate = Annabelle Newbury
+|party = Greens WA
+|votes = 388
+|percentage = 1.8
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Brendon Cahill
+|party = No Mandatory Vaccination
+|votes = 179
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Estelle Gom
+|party = WAxit
+|votes = 70
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 21,262
+|percentage = 95.8
+|change = −0.3
+}}
+{{Election box informal
+|votes = 938
+|percentage = 4.2
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 22,200
+|percentage = 85.8
+|change = −3.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Mia Davies]]
+|party = WA Nationals
+|votes = 12,901
+|percentage = 60.7
+|change = −11.5
+}}
+{{Election box candidate AU party
+|candidate = Michelle Nelson
+|party = Labor WA
+|votes = 8,357
+|percentage = 39.3
+|change = +11.5
+}}
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = −11.5
+}}
+{{Election box end}}
+
+===Churchlands===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Churchlands|Churchlands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/CHU/results 2021 State General Election – Churchlands District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sean L'Estrange]]
+|party = Liberal WA
+|votes = 11,087
+|percentage = 43.9
+|change = −9.2
+}}
+{{Election box candidate AU party
+|candidate = [[Christine Tonkin]]
+|party = Labor WA
+|votes = 9,938
+|percentage = 39.4
+|change = +15.8
+}}
+{{Election box candidate AU party
+|candidate = Mark Twiss
+|party = Greens WA
+|votes = 2,640
+|percentage = 10.5
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = Jim Bivoltsis
+|party = Independent
+|votes = 714
+|percentage = 2.8
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Ray Moran
+|party = Christians
+|votes = 394
+|percentage = 1.6
+|change = −0.5
+}}
+{{Election box candidate AU party
+|candidate = L. Pearce
+|party = No Mandatory Vaccination
+|votes = 320
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Alexandra Farsalas
+|party = WAxit
+|votes = 146
+|percentage = 0.6
+|change = −0.9
+}}
+{{Election box formal
+|votes = 25,239
+|percentage = 97.5
+|change = +0.7
+}}
+{{Election box informal
+|votes = 650
+|percentage = 2.5
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 25,889
+|percentage = 89.0
+|change = +0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Christine Tonkin]]
+|party = Labor WA
+|votes = 12,821
+|percentage = 50.8
+|change = +12.5
+}}
+{{Election box candidate AU party
+|candidate = [[Sean L'Estrange]]
+|party = Liberal WA
+|votes = 12,413
+|percentage = 49.2
+|change = −12.5
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +12.5
+}}
+{{Election box end}}
+
+===Cockburn===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Cockburn|Cockburn]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/COB/results 2021 State General Election – Cockburn District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Scaife]]
+|party = Labor WA
+|votes = 17,714
+|percentage = 68.4
+|change = +16.7
+}}
+{{Election box candidate AU party
+|candidate = Owen Mulder
+|party = Liberal WA
+|votes = 4,822
+|percentage = 18.6
+|change = −9.8
+}}
+{{Election box candidate AU party
+|candidate = Jesse Smith
+|party = Greens WA
+|votes = 1,655
+|percentage = 6.4
+|change = −2.5
+}}
+{{Election box candidate AU party
+|candidate = Elspeth Taimre
+|party = No Mandatory Vaccination
+|votes = 461
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Igor Mironenko
+|party = One Nation
+|votes = 456
+|percentage = 1.8
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Andrew Baker
+|party = WAxit
+|votes = 426
+|percentage = 1.6
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Brian Murray
+|party = Liberal Democrats
+|votes = 374
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 25,908
+|percentage = 96.3
+|change = +1.4
+}}
+{{Election box informal
+|votes = 995
+|percentage = 3.7
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 26,903
+|percentage = 87.4
+|change = +1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Scaife]]
+|party = Labor WA
+|votes = 19,870
+|percentage = 76.7
+|change = +12.4
+}}
+{{Election box candidate AU party
+|candidate = Owen Mulder
+|party = Liberal WA
+|votes = 6,024
+|percentage = 23.3
+|change = −12.4
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +12.4
+}}
+{{Election box end}}
+
+===Collie-Preston===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Collie-Preston|Collie-Preston]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/COP/results 2021 State General Election – Collie-Preston District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jodie Hanns]]
+|party = Labor WA
+|votes = 16,085
+|percentage = 62.2
+|change = +12.3
+}}
+{{Election box candidate AU party
+|candidate = Jane Goff
+|party = Liberal WA
+|votes = 3,778
+|percentage = 14.6
+|change = −3.3
+}}
+{{Election box candidate AU party
+|candidate = Wayne Sanford
+|party = WA Nationals
+|votes = 2,245
+|percentage = 8.7
+|change = −4.3
+}}
+{{Election box candidate AU party
+|candidate = Gordon Scantlebury
+|party = Greens WA
+|votes = 889
+|percentage = 3.4
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = Clinton Thomas
+|party = Shooters, Fishers and Farmers
+|votes = 773
+|percentage = 3.0
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = Michael Williams
+|party = One Nation
+|votes = 533
+|percentage = 2.1
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Christine Merrifield
+|party = No Mandatory Vaccination
+|votes = 487
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Emily Wilkinson
+|party = Legalise Cannabis WA
+|votes = 458
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Russell Sheridan
+|party = Independent
+|votes = 385
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Graham Butler
+|party = Sustainable Australia
+|votes = 149
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Jackie Tomic
+|party = WAxit
+|votes = 71
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 25,853
+|percentage = 96.0
+|change = +0.2
+}}
+{{Election box informal
+|votes = 1,082
+|percentage = 4.0
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 26,935
+|percentage = 87.6
+|change = +1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jodie Hanns]]
+|party = Labor WA
+|votes = 18,963
+|percentage = 73.4
+|change = +8.7
+}}
+{{Election box candidate AU party
+|candidate = Jane Goff
+|party = Liberal WA
+|votes = 6,879
+|percentage = 26.6
+|change = −8.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +8.7
+}}
+{{Election box end}}
+
+===Cottesloe===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Cottesloe|Cottesloe]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/COT/results 2021 State General Election – Cottesloe District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Honey (politician)|David Honey]]
+|party = Liberal WA
+|votes = 12,624
+|percentage = 46.8
+|change = −10.7
+}}
+{{Election box candidate AU party
+|candidate = Gemma West
+|party = Labor WA
+|votes = 7,637
+|percentage = 28.3
+|change = +6.2
+}}
+{{Election box candidate AU party
+|candidate = Theresa Moss
+|party = Greens WA
+|votes = 3,410
+|percentage = 12.7
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Tony Parker
+|party = Independent
+|votes = 2,670
+|percentage = 9.9
+|change = +9.9
+}}
+{{Election box candidate AU party
+|candidate = R. Drayton
+|party = No Mandatory Vaccination
+|votes = 329
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Paul Batsioudis
+|party = WAxit
+|votes = 276
+|percentage = 1.0
+|change = +0.2
+}}
+{{Election box formal
+|votes = 26,946
+|percentage = 97.4
+|change = +0.8
+}}
+{{Election box informal
+|votes = 715
+|percentage = 2.6
+|change = −0.8
+}}
+{{Election box turnout
+|votes = 27,661
+|percentage = 88.6
+|change = +0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Honey (politician)|David Honey]]
+|party = Liberal WA
+|votes = 15,470
+|percentage = 57.4
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Gemma West
+|party = Labor WA
+|votes = 11,470
+|percentage = 42.6
+|change = +6.6
+}}
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = −6.6
+}}
+{{Election box end}}
+
+===Darling Range===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Darling Range|Darling Range]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/DAR/results 2021 State General Election – Darling Range District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Hugh Jones (politician)|Hugh Jones]]
+|party = Labor WA
+|votes = 14,854
+|percentage = 56.0
+|change = +14.2
+}}
+{{Election box candidate AU party
+|candidate = [[Alyssa Hayden]]
+|party = Liberal WA
+|votes = 7,494
+|percentage = 28.3
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Matthew Lacey
+|party = Greens WA
+|votes = 1,254
+|percentage = 4.7
+|change = −2.9
+}}
+{{Election box candidate AU party
+|candidate = Eric Eikelboom
+|party = Christians
+|votes = 1,230
+|percentage = 4.6
+|change = 0.0
+}}
+{{Election box candidate AU party
+|candidate = Anthony Fenech
+|party = One Nation
+|votes = 524
+|percentage = 2.0
+|change = −6.8
+}}
+{{Election box candidate AU party
+|candidate = Judith Congrene
+|party = No Mandatory Vaccination
+|votes = 406
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Matthew Thompson
+|party = Liberal Democrats
+|votes = 335
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Brett Clarke
+|party = Western Australia Party
+|votes = 187
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Dean Strautins
+|party = Independent
+|votes = 157
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Alan Svilicic
+|party = WAxit
+|votes = 65
+|percentage = 0.2
+|change = −1.0
+}}
+{{Election box formal
+|votes = 26,506
+|percentage = 96.4
+|change = +1.3
+}}
+{{Election box informal
+|votes = 981
+|percentage = 3.6
+|change = −1.3
+}}
+{{Election box turnout
+|votes = 27,487
+|percentage = 88.2
+|change = +1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Hugh Jones (politician)|Hugh Jones]]
+|party = Labor WA
+|votes = 16,822
+|percentage = 63.5
+|change = +7.5
+}}
+{{Election box candidate AU party
+|candidate = [[Alyssa Hayden]]
+|party = Liberal WA
+|votes = 9,668
+|percentage = 36.5
+|change = −7.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +7.5
+}}
+{{Election box end}}
+
+===Dawesville===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Dawesville|Dawesville]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/DAW/results 2021 State General Election – Dawesville District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lisa Munday]]
+|party = Labor WA
+|votes = 15,024
+|percentage = 57.7
+|change = +24.4
+}}
+{{Election box candidate AU party
+|candidate = [[Zak Kirkup]]
+|party = Liberal WA
+|votes = 8,400
+|percentage = 32.3
+|change = −4.6
+}}
+{{Election box candidate AU party
+|candidate = Stewart Godden
+|party = Greens WA
+|votes = 820
+|percentage = 3.2
+|change = −1.2
+}}
+{{Election box candidate AU party
+|candidate = Kerry Gilmour
+|party = One Nation
+|votes = 398
+|percentage = 1.5
+|change = −7.8
+}}
+{{Election box candidate AU party
+|candidate = Mark Charles
+|party = Legalise Cannabis WA
+|votes = 363
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Peter Stacey
+|party = Shooters, Fishers and Farmers
+|votes = 337
+|percentage = 1.3
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Elijah Stonehouse
+|party = No Mandatory Vaccination
+|votes = 238
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Patricia Leake
+|party = WA Nationals
+|votes = 178
+|percentage = 0.7
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Karen Oborn
+|party = Sustainable Australia
+|votes = 125
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Melissa Oancea
+|party = WAxit
+|votes = 74
+|percentage = 0.3
+|change = −0.4
+}}
+{{Election box candidate AU party
+|candidate = Bradley Chalke
+|party = Liberal Democrats
+|votes = 62
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 26,019
+|percentage = 96.2
+|change = +1.1
+}}
+{{Election box informal
+|votes = 1,017
+|percentage = 3.8
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 27,036
+|percentage = 86.4
+|change = +3.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lisa Munday]]
+|party = Labor WA
+|votes = 16,633
+|percentage = 63.9
+|change = +14.7
+}}
+{{Election box candidate AU party
+|candidate = [[Zak Kirkup]]
+|party = Liberal WA
+|votes = 9,378
+|percentage = 36.1
+|change = −14.7
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +14.7
+}}
+{{Election box end}}
+
+===Forrestfield===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Forrestfield|Forrestfield]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/FOR/results 2021 State General Election – Forrestfield District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Price (Australian politician)|Stephen Price]]
+|party = Labor WA
+|votes = 15,770
+|percentage = 68.6
+|change = +22.3
+}}
+{{Election box candidate AU party
+|candidate = George Tilbury
+|party = Liberal WA
+|votes = 4,438
+|percentage = 19.3
+|change = −10.7
+}}
+{{Election box candidate AU party
+|candidate = Beth McMullan
+|party = Greens WA
+|votes = 1,008
+|percentage = 4.4
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Peter Lampard
+|party = Christians
+|votes = 604
+|percentage = 2.6
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Roger Barnett
+|party = One Nation
+|votes = 518
+|percentage = 2.3
+|change = −7.8
+}}
+{{Election box candidate AU party
+|candidate = Cameron Peters
+|party = No Mandatory Vaccination
+|votes = 339
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Owen Doye
+|party = Western Australia Party
+|votes = 207
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Mohammod Shahalam
+|party = WAxit
+|votes = 99
+|percentage = 0.4
+|change = −0.6
+}}
+{{Election box formal
+|votes = 22,983
+|percentage = 96.1
+|change = +1.3
+}}
+{{Election box informal
+|votes = 927
+|percentage = 3.9
+|change = −1.3
+}}
+{{Election box turnout
+|votes = 23,910
+|percentage = 85.4
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stephen Price (Australian politician)|Stephen Price]]
+|party = Labor WA
+|votes = 17,349
+|percentage = 75.5
+|change = +16.1
+}}
+{{Election box candidate AU party
+|candidate = George Tilbury
+|party = Liberal WA
+|votes = 5,629
+|percentage = 24.5
+|change = −16.1
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +16.1
+}}
+{{Election box end}}
+
+===Fremantle===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Fremantle|Fremantle]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/FRE/results 2021 State General Election – Fremantle District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Simone McGurk]]
+|party = Labor WA
+|votes = 14,646
+|percentage = 57.3
+|change = +6.0
+}}
+{{Election box candidate AU party
+|candidate = Liberty Cramer
+|party = Greens WA
+|votes = 4,769
+|percentage = 18.6
+|change = +0.0
+}}
+{{Election box candidate AU party
+|candidate = Miquela Riley
+|party = Liberal WA
+|votes = 3,837
+|percentage = 15.0
+|change = −5.5
+}}
+{{Election box candidate AU party
+|candidate = Sam Wainwright
+|party = Socialist Alliance
+|votes = 726
+|percentage = 2.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = W. Schulze
+|party = No Mandatory Vaccination
+|votes = 577
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Carl Schelling
+|party = Liberal Democrats
+|votes = 492
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Rod Grljusich
+|party = Independent
+|votes = 318
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Janetia Knapp
+|party = Western Australia Party
+|votes = 216
+|percentage = 0.8
+|change = +0.2
+}}
+{{Election box formal
+|votes = 25,581
+|percentage = 96.6
+|change = +1.2
+}}
+{{Election box informal
+|votes = 900
+|percentage = 3.4
+|change = −1.2
+}}
+{{Election box turnout
+|votes = 26,481
+|percentage = 84.5
+|change = +1.5
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Simone McGurk]]
+|party = Labor WA
+|votes = 19,957 			
+|percentage = 78.1 
+|change = +5.1			
+}}
+{{Election box candidate AU party|
+|candidate = Miquela Riley
+|party = Liberal WA
+|votes = 5,596 
+|percentage = 21.9 
+|change = −5.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Simone McGurk]]
+|party = Labor WA
+|votes = 16,800
+|percentage = 65.7
+|change = −7.3
+}}
+{{Election box candidate AU party
+|candidate = Liberty Cramer
+|party = Greens WA
+|votes = 8,753
+|percentage = 34.3
+|change = +34.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Geraldton===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Geraldton|Geraldton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/GER/results 2021 State General Election – Geraldton District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lara Dalton]]
+|party = Labor WA
+|votes = 11,676
+|percentage = 54.7
+|change = +21.0
+}}
+{{Election box candidate AU party
+|candidate = [[Ian Blayney]]
+|party = WA Nationals
+|votes = 5,222
+|percentage = 24.5
+|change = +7.0
+}}
+{{Election box candidate AU party
+|candidate = Rob Dines
+|party = Liberal WA
+|votes = 2,750
+|percentage = 12.9
+|change = −14.8
+}}
+{{Election box candidate AU party
+|candidate = Matt Roberts
+|party = Greens WA
+|votes = 536
+|percentage = 2.5
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Chris Mellon
+|party = Shooters, Fishers and Farmers
+|votes = 380
+|percentage = 1.8
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Bruce Davies
+|party = One Nation
+|votes = 336
+|percentage = 1.6
+|change = −7.9
+}}
+{{Election box candidate AU party
+|candidate = Mark Long
+|party = No Mandatory Vaccination
+|votes = 248
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Bey Bey Kung
+|party = WAxit
+|votes = 127
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Andrew Genovese
+|party = Liberal Democrats
+|votes = 77
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 21,352
+|percentage = 96.6
+|change = +0.9
+}}
+{{Election box informal
+|votes = 746
+|percentage = 3.4
+|change = −0.9
+}}
+{{Election box turnout
+|votes = 22,098
+|percentage = 82.6
+|change = −2.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Lara Dalton]]
+|party = Labor WA
+|votes = 13,170
+|percentage = 61.7
+|change = +13.0
+}}
+{{Election box candidate AU party
+|candidate = [[Ian Blayney]]
+|party = WA Nationals
+|votes = 8,173
+|percentage = 38.3
+|change = −13.0
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = WA Nationals
+|swing = +13.0
+}}
+{{Election box end}}
+
+===Hillarys===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Hillarys|Hillarys]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/HIL/results 2021 State General Election – Hillarys District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Caitlin Collins]]
+|party = Labor WA
+|votes = 15,671
+|percentage = 61.4
+|change = +28.1
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Katsambanis]]
+|party = Liberal WA
+|votes = 6,900
+|percentage = 27.0
+|change = −11.0
+}}
+{{Election box candidate AU party
+|candidate = Greg Glazov
+|party = Greens WA
+|votes = 1,366
+|percentage = 5.4
+|change = −3.9
+}}
+{{Election box candidate AU party
+|candidate = Katrina Winfield
+|party = Legalise Cannabis WA
+|votes = 582
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = W. Seeto
+|party = No Mandatory Vaccination
+|votes = 476
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Rick Tylka
+|party = Liberals for Climate
+|votes = 339
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Zoran Jankulovski
+|party = WAxit
+|votes = 184
+|percentage = 0.7
+|change = +0.5
+}}
+{{Election box formal
+|votes = 25,518
+|percentage = 97.0
+|change = +0.9
+}}
+{{Election box informal
+|votes = 802
+|percentage = 3.0
+|change = −0.9
+}}
+{{Election box turnout
+|votes = 26,320
+|percentage = 88.1
+|change = −0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Caitlin Collins]]
+|party = Labor WA
+|votes = 17,597
+|percentage = 69.0
+|change = +19.3
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Katsambanis]]
+|party = Liberal WA
+|votes = 7,919
+|percentage = 31.0
+|change = −19.3
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +19.3
+}}
+{{Election box end}}
+
+===Jandakot===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Jandakot|Jandakot]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/JAN/results 2021 State General Election – Jandakot District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Yaz Mubarakai]]
+|party = Labor WA
+|votes = 17,950
+|percentage = 64.5
+|change = +24.1
+}}
+{{Election box candidate AU party
+|candidate = Mihael McCoy
+|party = Liberal WA
+|votes = 6,460
+|percentage = 23.2
+|change = −15.2
+}}
+{{Election box candidate AU party
+|candidate = Heather Lonsdale
+|party = Greens WA
+|votes = 1,347
+|percentage = 4.8
+|change = −1.9
+}}
+{{Election box candidate AU party
+|candidate = Marianne Pretorius
+|party = Christians
+|votes = 921
+|percentage = 3.3
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Dominic Kelly
+|party = One Nation
+|votes = 388
+|percentage = 1.4
+|change = −5.4
+}}
+{{Election box candidate AU party
+|candidate = Damon Miles
+|party = Liberal Democrats
+|votes = 265
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = P. Hallifax
+|party = No Mandatory Vaccination
+|votes = 262
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Jagdip Singh
+|party = WAxit
+|votes = 251
+|percentage = 0.9
+|change = −0.9
+}}
+{{Election box formal
+|votes = 27,844
+|percentage = 96.8
+|change = +0.7
+}}
+{{Election box informal
+|votes = 914
+|percentage = 3.2
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 28,758
+|percentage = 89.5
+|change = +5.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Yaz Mubarakai]]
+|party = Labor WA
+|votes = 19,773
+|percentage = 71.0
+|change = +19.2
+}}
+{{Election box candidate AU party
+|candidate = Mihael McCoy
+|party = Liberal WA
+|votes = 8,067
+|percentage = 29.0
+|change = −19.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +19.2
+}}
+{{Election box end}}
+
+===Joondalup===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Joondalup|Joondalup]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/JOO/results 2021 State General Election – Joondalup District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Emily Hamilton (politician)|Emily Hamilton]]
+|party = Labor WA
+|votes = 15,892
+|percentage = 65.4
+|change = +25.2
+}}
+{{Election box candidate AU party
+|candidate = Sheldon Ingham
+|party = Liberal WA
+|votes = 4,756
+|percentage = 19.6
+|change = −24.2
+}}
+{{Election box candidate AU party
+|candidate = Angelo Watts
+|party = Greens WA
+|votes = 1,102
+|percentage = 4.5
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Shanthi Hildebrandt
+|party = Christians
+|votes = 537
+|percentage = 2.2
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Ziggi Murphy
+|party = Independent
+|votes = 484
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Bret Treasure
+|party = Legalise Cannabis WA
+|votes = 465
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Howard Davey
+|party = No Mandatory Vaccination
+|votes = 334
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Peter McLoughlin
+|party = Liberal Democrats
+|votes = 286
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Jules Rikkers
+|party = WAxit
+|votes = 240
+|percentage = 1.0
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Peter Westcott
+|party = Western Australia Party
+|votes = 203
+|percentage = 0.8
+|change = −0.3
+}}
+{{Election box formal
+|votes = 24,299
+|percentage = 96.2
+|change = +0.8
+}}
+{{Election box informal
+|votes = 948
+|percentage = 3.8
+|change = −0.8
+}}
+{{Election box turnout
+|votes = 25,247
+|percentage = 87.3
+|change = +1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Emily Hamilton (politician)|Emily Hamilton]]
+|party = Labor WA
+|votes = 18,150
+|percentage = 74.7
+|change = +24.7
+}}
+{{Election box candidate AU party
+|candidate = Sheldon Ingham
+|party = Liberal WA
+|votes = 6,137
+|percentage = 25.3
+|change = −24.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +24.7
+}}
+{{Election box end}}
+
+===Kalamunda===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Kalamunda|Kalamunda]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/KAA/results 2021 State General Election – Kalamunda District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Matthew Hughes (politician)|Matthew Hughes]]
+|party = Labor WA
+|votes = 13,100
+|percentage = 51.3
+|change = +14.3
+}}
+{{Election box candidate AU party
+|candidate = [[Liam Staltari]]
+|party = Liberal WA
+|votes = 8,124
+|percentage = 31.8
+|change = −5.9
+}}
+{{Election box candidate AU party
+|candidate = Lee-Anne Miles
+|party = Greens WA
+|votes = 2,164
+|percentage = 8.5
+|change = −4.3
+}}
+{{Election box candidate AU party
+|candidate = Brady Williams
+|party = Christians
+|votes = 651
+|percentage = 2.5
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Michael Fane
+|party = No Mandatory Vaccination
+|votes = 415
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Carolyn Trigwell
+|party = Liberal Democrats
+|votes = 382
+|percentage = 1.5
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Maureen Butters
+|party = One Nation
+|votes = 372
+|percentage = 1.5
+|change = −5.8
+}}
+{{Election box candidate AU party
+|candidate = Stephen Phelan
+|party = Western Australia Party
+|votes = 267
+|percentage = 1.0
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Robert Ellis
+|party = WAxit
+|votes = 74
+|percentage = 0.3
+|change = −0.7
+}}
+{{Election box formal
+|votes = 25,549
+|percentage = 96.8
+|change = +0.7
+}}
+{{Election box informal
+|votes = 836
+|percentage = 3.2
+|change = −0.7
+}}
+{{Election box turnout|votes=26,385|percentage=89.3|change=−0.1}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Matthew Hughes (politician)|Matthew Hughes]]
+|party = Labor WA
+|votes = 15,781
+|percentage = 61.8
+|change = +9.5
+}}
+{{Election box candidate AU party
+|candidate = [[Liam Staltari]]
+|party = Liberal WA
+|votes = 9,763
+|percentage = 38.2
+|change = −9.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +9.5
+}}
+{{Election box end}}
+
+===Kalgoorlie===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Kalgoorlie|Kalgoorlie]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/KAL/results 2021 State General Election – Kalgoorlie District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ali Kent]]
+|party = Labor WA
+|votes = 7,782
+|percentage = 52.7
+|change = +26.6
+}}
+{{Election box candidate AU party
+|candidate = [[Kyran O'Donnell]]
+|party = Liberal WA
+|votes = 3,695
+|percentage = 25.0
+|change = −3.0
+}}
+{{Election box candidate AU party
+|candidate = Rowena Olsen
+|party = WA Nationals
+|votes = 1,608
+|percentage = 10.9
+|change = −13.5
+}}
+{{Election box candidate AU party
+|candidate = Patrick Redreau
+|party = One Nation
+|votes = 494
+|percentage = 3.3
+|change = −8.8
+}}
+{{Election box candidate AU party
+|candidate = Jack Carmody
+|party = Shooters, Fishers and Farmers
+|votes = 465
+|percentage = 3.2
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = Alex Wallace
+|party = Greens WA
+|votes = 328
+|percentage = 2.2
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Sam Rennie
+|party = Liberal Democrats
+|votes = 217
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Enrico Piazza
+|party = No Mandatory Vaccination
+|votes = 140
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Rustu Buyukcakar
+|party = WAxit
+|votes = 31
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 14,760
+|percentage = 96.2
+|change = +0.2
+}}
+{{Election box informal
+|votes = 591
+|percentage = 3.8
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 15,351
+|percentage = 78.1
+|change = −2.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ali Kent]]
+|party = Labor WA
+|votes = 9,152
+|percentage = 62.0
+|change = +18.2
+}}
+{{Election box candidate AU party
+|candidate = [[Kyran O'Donnell]]
+|party = Liberal WA
+|votes = 5,601
+|percentage = 38.0
+|change = −18.2
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +18.2
+}}
+{{Election box end}}
+
+===Kimberley===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Kimberley|Kimberley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/KIM/results 2021 State General Election – Kimberley District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Divina D'Anna]]
+|party = Labor WA
+|votes = 5,747
+|percentage = 53.9
+|change = +9.0
+}}
+{{Election box candidate AU party
+|candidate = Geoff Haerewa
+|party = Liberal WA
+|votes = 2,187
+|percentage = 20.5
+|change = +3.2
+}}
+{{Election box candidate AU party
+|candidate = Naomi Pigram
+|party = Greens WA
+|votes = 1,601
+|percentage = 15.0
+|change = +5.8
+}}
+{{Election box candidate AU party
+|candidate = Millie Hills
+|party = WA Nationals
+|votes = 658
+|percentage = 6.2
+|change = −10.1
+}}
+{{Election box candidate AU party
+|candidate = Roger Modolo
+|party = One Nation
+|votes = 221
+|percentage = 2.1
+|change = −6.0
+}}
+{{Election box candidate AU party
+|candidate = Kai Jones
+|party = Independent
+|votes = 98
+|percentage = 0.9
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = A. Herman
+|party = No Mandatory Vaccination
+|votes = 85
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Karl Fehlauer
+|party = Western Australia Party
+|votes = 68
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 10,665
+|percentage = 96.3
+|change = +0.4
+}}
+{{Election box informal
+|votes = 410
+|percentage = 3.7
+|change = −0.4
+}}
+{{Election box turnout
+|votes = 11,075
+|percentage = 70.4
+|change = −9.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Divina D'Anna]]
+|party = Labor WA
+|votes = 7,618
+|percentage = 71.5
+|change = +8.3
+}}
+{{Election box candidate AU party
+|candidate = Geoff Haerewa
+|party = Liberal WA
+|votes = 3,044
+|percentage = 28.5
+|change = −8.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +8.3
+}}
+{{Election box end}}
+
+===Kingsley===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Kingsley|Kingsley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/KNG/results 2021 State General Election – Kingsley District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jessica Stojkovski]]
+|party = Labor WA
+|votes = 15,883
+|percentage = 60.5
+|change = +19.6
+}}
+{{Election box candidate AU party
+|candidate = Scott Edwardes
+|party = Liberal WA
+|votes = 7,925
+|percentage = 30.2
+|change = −12.4
+}}
+{{Election box candidate AU party
+|candidate = Isabella Tripp
+|party = Greens WA
+|votes = 1,461
+|percentage = 5.6
+|change = −4.4
+}}
+{{Election box candidate AU party
+|candidate = Concetta Webber
+|party = One Nation
+|votes = 436
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Lynda Crawford
+|party = No Mandatory Vaccination
+|votes = 373
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Dianne McGarry
+|party = WAxit
+|votes = 164
+|percentage = 0.6
+|change = −0.9
+}}
+{{Election box formal
+|votes = 26,242
+|percentage = 96.8
+|change = +0.9
+}}
+{{Election box informal
+|votes = 871
+|percentage = 3.2
+|change = −0.9
+}}
+{{Election box turnout
+|votes = 27,113
+|percentage = 90.2
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jessica Stojkovski]]
+|party = Labor WA
+|votes = 17,548
+|percentage = 66.9
+|change = +15.7
+}}
+{{Election box candidate AU party
+|candidate = Scott Edwardes
+|party = Liberal WA
+|votes = 8,687
+|percentage = 33.1
+|change = −15.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +15.7
+}}
+{{Election box end}}
+
+===Kwinana===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Kwinana|Kwinana]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/KWI/results 2021 State General Election – Kwinana District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|party = Labor WA
+|votes = 17,936
+|percentage = 76.9
+|change = +19.8
+}}
+{{Election box candidate AU party
+|candidate = Bianca Talbot
+|party = Liberal WA
+|votes = 2,533
+|percentage = 10.9
+|change = −8.5
+}}
+{{Election box candidate AU party
+|candidate = Lauren Rickert
+|party = Greens WA
+|votes = 1,189
+|percentage = 5.1
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Steven Summerell
+|party = One Nation
+|votes = 699
+|percentage = 3.0
+|change = −6.2
+}}
+{{Election box candidate AU party
+|candidate = Connie Portelli
+|party = No Mandatory Vaccination
+|votes = 405
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Christopher Burnet
+|party = WAxit
+|votes = 208
+|percentage = 0.9
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Christopher Vellnagel
+|party = Liberal Democrats
+|votes = 175
+|percentage = 0.8
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Venkat Devarapalli
+|party = Western Australia Party
+|votes = 165
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 23,310
+|percentage = 96.1
+|change = +1.0
+}}
+{{Election box informal
+|votes = 949
+|percentage = 3.9
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 24,259
+|percentage = 83.7
+|change = +2.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|party = Labor WA
+|votes = 19,754
+|percentage = 84.8
+|change = +14.0
+}}
+{{Election box candidate AU party
+|candidate = Bianca Talbot
+|party = Liberal WA
+|votes = 3,550
+|percentage = 15.2
+|change = −14.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +14.0
+}}
+{{Election box end}}
+
+===Landsdale===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Landsdale|Landsdale]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/LAN/results 2021 State General Election – Landsdale District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Margaret Quirk]]
+|party = Labor WA
+|votes = 18,217
+|percentage = 69.3
+|change = +19.4
+}}
+{{Election box candidate AU party
+|candidate = Brett Raponi
+|party = Liberal WA
+|votes = 5,293
+|percentage = 20.1
+|change = −11.9
+}}
+{{Election box candidate AU party
+|candidate = Katrina House
+|party = Greens WA
+|votes = 1,090
+|percentage = 4.1
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Shailee Desai
+|party = Western Australia Party
+|votes = 878
+|percentage = 3.3
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Leah Beedham
+|party = No Mandatory Vaccination
+|votes = 579
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Sareeta Doobree
+|party = WAxit
+|votes = 236
+|percentage = 0.9
+|change = −0.7
+}}
+{{Election box formal
+|votes = 26,293
+|percentage = 95.7
+|change = +0.8
+}}
+{{Election box informal
+|votes = 1,183
+|percentage = 4.3
+|change = −0.8
+}}
+{{Election box turnout
+|votes = 27,476
+|percentage = 88.5
+|change = +2.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Margaret Quirk]]
+|party = Labor WA
+|votes = 19,820
+|percentage = 75.4
+|change = +15.8
+}}
+{{Election box candidate AU party
+|candidate = Brett Raponi
+|party = Liberal WA
+|votes = 6,471
+|percentage = 24.6
+|change = −15.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +15.8
+}}
+{{Election box end}}
+
+===Mandurah===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Mandurah|Mandurah]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MAN/results 2021 State General Election – Mandurah District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Templeman]]
+|party = Labor WA
+|votes = 16,776
+|percentage = 68.7
+|change = +12.0
+}}
+{{Election box candidate AU party
+|candidate = Ryan Burns
+|party = Liberal WA
+|votes = 4,875
+|percentage = 20.0
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Xanthe Turner
+|party = Greens WA
+|votes = 726
+|percentage = 3.0
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = Ian Blevin
+|party = Shooters, Fishers and Farmers
+|votes = 531
+|percentage = 2.2
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Rodney Beaton
+|party = Legalise Cannabis WA
+|votes = 412
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Haydn Regterschot
+|party = One Nation
+|votes = 388
+|percentage = 1.6
+|change = −11.2
+}}
+{{Election box candidate AU party
+|candidate = Samy Spinola
+|party = No Mandatory Vaccination
+|votes = 214
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Gavin Farbey
+|party = Independent
+|votes = 177
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Cons Ortheil
+|party = WA Nationals
+|votes = 144
+|percentage = 0.6
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Katherine Summers
+|party = Sustainable Australia
+|votes = 117
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Marius Timis
+|party = WAxit
+|votes = 60
+|percentage = 0.2
+|change = −0.4
+}}
+{{Election box formal
+|votes = 24,420
+|percentage = 94.6
+|change = −0.2
+}}
+{{Election box informal
+|votes = 1,386
+|percentage = 5.4
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 25,806
+|percentage = 82.1
+|change = −2.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Templeman]]
+|party = Labor WA
+|votes = 18,368
+|percentage = 75.2
+|change = +7.3
+}}
+{{Election box candidate AU party
+|candidate = Ryan Burns
+|party = Liberal WA
+|votes = 6,049
+|percentage = 24.8
+|change = −7.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +7.3
+}}
+{{Election box end}}
+
+===Maylands===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Maylands|Maylands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MAY/results 2021 State General Election – Maylands District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|party = Labor WA
+|votes = 15,303
+|percentage = 62.0
+|change = +12.2
+}}
+{{Election box candidate AU party
+|candidate = Emma Pringle
+|party = Greens WA
+|votes = 3,985
+|percentage = 16.1
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Justin Iemma
+|party = Liberal WA
+|votes = 3,848
+|percentage = 15.6
+|change = −11.8
+}}
+{{Election box candidate AU party
+|candidate = Carmel Addink
+|party = No Mandatory Vaccination
+|votes = 528
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Gaye Burnett
+|party = Christians
+|votes = 449
+|percentage = 1.8
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Maria Andreeva
+|party = One Nation
+|votes = 339
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Peter Baker
+|party = WAxit
+|votes = 226
+|percentage = 0.9
+|change = −0.5
+}}
+{{Election box formal
+|votes = 24,678
+|percentage = 96.4
+|change = +1.3
+}}
+{{Election box informal
+|votes = 918
+|percentage = 3.6
+|change = −1.3
+}}
+{{Election box turnout
+|votes = 25,596
+|percentage = 86.1
+|change = +0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|party = Labor WA
+|votes = 19,566
+|percentage = 79.3
+|change = +11.5
+}}
+{{Election box candidate AU party
+|candidate = Justin Iemma
+|party = Liberal WA
+|votes = 5,103
+|percentage = 20.7
+|change = −11.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +11.5
+}}
+{{Election box end}}
+
+===Midland===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Midland|Midland]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MID/results 2021 State General Election – Midland District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michelle Roberts]]
+|party = Labor WA
+|votes = 16,684
+|percentage = 65.8
+|change = +16.6
+}}
+{{Election box candidate AU party
+|candidate = Jo Cicchini
+|party = Liberal WA
+|votes = 4,892
+|percentage = 19.3
+|change = −9.9
+}}
+{{Election box candidate AU party
+|candidate = Brendan Sturcke
+|party = Greens WA
+|votes = 1,697
+|percentage = 6.7
+|change = −2.2
+}}
+{{Election box candidate AU party
+|candidate = Ester Nabate
+|party = Christians
+|votes = 685
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Teresa Olow
+|party = One Nation
+|votes = 545
+|percentage = 2.1
+|change = −5.8
+}}
+{{Election box candidate AU party
+|candidate = Steve Kelly
+|party = No Mandatory Vaccination
+|votes = 399
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Brad Bedford
+|party = Western Australia Party
+|votes = 360
+|percentage = 1.4
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Mohit Bhasin
+|party = WAxit
+|votes = 104
+|percentage = 0.4
+|change = −0.6
+}}
+{{Election box formal
+|votes = 25,366
+|percentage = 95.6
+|change = +0.3
+}}
+{{Election box informal
+|votes = 1,169
+|percentage = 4.4
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 26,535
+|percentage = 83.9
+|change = +0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Michelle Roberts]]
+|party = Labor WA
+|votes = 19,131
+|percentage = 75.5
+|change = +12.6
+}}
+{{Election box candidate AU party
+|candidate = Jo Cicchini
+|party = Liberal WA
+|votes = 6,221
+|percentage = 24.5
+|change = −12.6
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +12.6
+}}
+{{Election box end}}
+
+===Mirrabooka===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Mirrabooka|Mirrabooka]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MIR/results 2021 State General Election – Mirrabooka District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Meredith Hammat]]
+|party = Labor WA
+|votes = 16,173
+|percentage = 71.6
+|change = +8.9
+}}
+{{Election box candidate AU party
+|candidate = Aaron Sawmadal
+|party = Liberal WA
+|votes = 2,276
+|percentage = 10.1
+|change = −11.2
+}}
+{{Election box candidate AU party
+|candidate = Mark Cooper
+|party = Greens WA
+|votes = 1,333
+|percentage = 5.9
+|change = −0.5
+}}
+{{Election box candidate AU party
+|candidate = Michael Mabood
+|party = One Nation
+|votes = 939
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Dwight Randall
+|party = Christians
+|votes = 790
+|percentage = 3.5
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = Jessica Ayre
+|party = No Mandatory Vaccination
+|votes = 477
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Peter Dunne
+|party = Independent
+|votes = 257
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Kim Mubarak
+|party = Independent
+|votes = 200
+|percentage = 0.9
+|change = −0.5
+}}
+{{Election box candidate AU party
+|candidate = Devinder Chhina
+|party = WAxit
+|votes = 140
+|percentage = 0.6
+|change = −0.8
+}}
+{{Election box formal
+|votes = 22,585
+|percentage = 92.8
+|change = +0.7
+}}
+{{Election box informal
+|votes = 1,760
+|percentage = 7.2
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 24,345
+|percentage = 81.3
+|change = −3.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Meredith Hammat]]
+|party = Labor WA
+|votes = 18,878
+|percentage = 83.7
+|change = +10.4
+}}
+{{Election box candidate AU party
+|candidate = Aaron Sawmadal
+|party = Liberal WA
+|votes = 3,676
+|percentage = 16.3
+|change = −10.4
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +10.4
+}}
+{{Election box end}}
+
+===Moore===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Moore|Moore]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MOO/results 2021 State General Election – Moore District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shane Love]]
+|party = WA Nationals
+|votes = 8,353
+|percentage = 38.0
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Barni Norton
+|party = Labor WA
+|votes = 7,432
+|percentage = 33.8
+|change = +13.9
+}}
+{{Election box candidate AU party
+|candidate = Darren Slyns
+|party = Liberal WA
+|votes = 3,701
+|percentage = 16.8
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Ross Williamson
+|party = Shooters, Fishers and Farmers
+|votes = 984
+|percentage = 4.5
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Brian Spittles
+|party = Greens WA
+|votes = 638
+|percentage = 2.9
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Ian Frizzell
+|party = One Nation
+|votes = 579
+|percentage = 2.6
+|change = −10.1
+}}
+{{Election box candidate AU party
+|candidate = T. Asmutaitis
+|party = No Mandatory Vaccination
+|votes = 233
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Richard Banka
+|party = WAxit
+|votes = 86
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 22,006
+|percentage = 96.3
+|change = +0.3
+}}
+{{Election box informal
+|votes = 855
+|percentage = 3.7
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 22,861
+|percentage = 87.9
+|change = −3.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Shane Love]]
+|party = WA Nationals
+|votes = 12,870
+|percentage = 58.5
+|change = −6.3
+}}
+{{Election box candidate AU party
+|candidate = Barni Norton
+|party = Labor WA
+|votes = 9,132
+|percentage = 41.5
+|change = +41.5
+}}
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = No
+}}
+{{Election box end}}
+
+===Morley===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Morley|Morley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MOR/results 2021 State General Election – Morley District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Amber-Jade Sanderson]]
+|party = Labor WA
+|votes = 17,447
+|percentage = 70.4
+|change = +18.0
+}}
+{{Election box candidate AU party
+|candidate = Jim Seth
+|party = Liberal WA
+|votes = 3,931
+|percentage = 15.9
+|change = −15.7
+}}
+{{Election box candidate AU party
+|candidate = Thomas Marcinkowski
+|party = Greens WA
+|votes = 1,525
+|percentage = 6.2
+|change = −3.2
+}}
+{{Election box candidate AU party
+|candidate = Alan Wells
+|party = Christians
+|votes = 815
+|percentage = 3.3
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Julian Scully
+|party = One Nation
+|votes = 452
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Rhonda Kerslake
+|party = No Mandatory Vaccination
+|votes = 396
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Aman Singh
+|party = WAxit
+|votes = 217
+|percentage = 0.9
+|change = −0.8
+}}
+{{Election box formal
+|votes = 24,783
+|percentage = 95.5
+|change = +1.4
+}}
+{{Election box informal
+|votes = 1,176
+|percentage = 4.5
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 25,959
+|percentage = 86.2
+|change = −1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Amber-Jade Sanderson]]
+|party = Labor WA
+|votes = 19,458
+|percentage = 78.6
+|change = +16.2
+}}
+{{Election box candidate AU party
+|candidate = Jim Seth
+|party = Liberal WA
+|votes = 5,311
+|percentage = 21.4
+|change = −16.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +16.2
+}}
+{{Election box end}}
+
+===Mount Lawley===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Mount Lawley|Mount Lawley]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MTL/results 2021 State General Election – Mount Lawley District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Simon Millman]]
+|party = Labor WA
+|votes = 14,653
+|percentage = 59.0
+|change = +18.2
+}}
+{{Election box candidate AU party
+|candidate = Suzanne Migdale
+|party = Liberal WA
+|votes = 5,807
+|percentage = 23.4
+|change = −17.3
+}}
+{{Election box candidate AU party
+|candidate = Lucy Nicol
+|party = Greens WA
+|votes = 2,768
+|percentage = 11.1
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = John Watt
+|party = No Mandatory Vaccination
+|votes = 549
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Ellen Joubert
+|party = Christians
+|votes = 425
+|percentage = 1.7
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Russell Goodrick
+|party = Western Australia Party
+|votes = 321
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Herbie Schaal
+|party = One Nation
+|votes = 203
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Gurjant Sangha
+|party = WAxit
+|votes = 108
+|percentage = 0.4
+|change = −1.1
+}}
+{{Election box formal
+|votes = 24,834
+|percentage = 96.6
+|change = +1.0
+}}
+{{Election box informal
+|votes = 887
+|percentage = 3.4
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 25,721
+|percentage = 86.6
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Simon Millman]]
+|party = Labor WA
+|votes = 17,768
+|percentage = 71.6
+|change = +17.5
+}}
+{{Election box candidate AU party
+|candidate = Suzanne Migdale
+|party = Liberal WA
+|votes = 7,063
+|percentage = 28.4
+|change = −17.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +17.5
+}}
+{{Election box end}}
+
+===Murray-Wellington===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Murray-Wellington|Murray-Wellington]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/MUR/results 2021 State General Election – Murray-Wellington District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Robyn Clarke]]
+|party = Labor WA
+|votes = 14,486
+|percentage = 57.9
+|change = +21.2
+}}
+{{Election box candidate AU party
+|candidate = [[Michelle Boylan]]
+|party = Liberal WA
+|votes = 6,099
+|percentage = 24.4
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = Mark McCall
+|party = Shooters, Fishers and Farmers
+|votes = 1,149
+|percentage = 4.6
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Leonie Lemmey
+|party = WA Nationals
+|votes = 728
+|percentage = 2.9
+|change = −7.6
+}}
+{{Election box candidate AU party
+|candidate = Shaun Carney
+|party = Legalise Cannabis WA
+|votes = 726
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Vince Puccio
+|party = Greens WA
+|votes = 706
+|percentage = 2.8
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Bernie Wansbrough
+|party = One Nation
+|votes = 513
+|percentage = 2.0
+|change = −9.3
+}}
+{{Election box candidate AU party
+|candidate = Aimee Herriot
+|party = No Mandatory Vaccination
+|votes = 281
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Andrew Brown
+|party = Sustainable Australia
+|votes = 164
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Jayden Staszewski
+|party = Liberal Democrats
+|votes = 110
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Dinko Golem
+|party = WAxit
+|votes = 66
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 25,028
+|percentage = 95.2
+|change = +0.3
+}}
+{{Election box informal
+|votes = 1,269
+|percentage = 4.8
+|change = −0.3
+}}
+{{Election box turnout|votes=26,297|percentage=86.5|change=−1.5}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Robyn Clarke]]
+|party = Labor WA
+|votes = 16,816
+|percentage = 67.2
+|change = +15.5
+}}
+{{Election box candidate AU party
+|candidate = [[Michelle Boylan]]
+|party = Liberal WA
+|votes = 8,193
+|percentage = 32.8
+|change = −15.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +15.5
+}}
+{{Election box end}}
+
+===Nedlands===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Nedlands|Nedlands]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/NED/results 2021 State General Election – Nedlands District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Katrina Stratton]]
+|party = Labor WA
+|votes = 9,327
+|percentage = 35.7
+|change = +9.1
+}}
+{{Election box candidate AU party
+|candidate = [[Bill Marmion]]
+|party = Liberal WA
+|votes = 9,160
+|percentage = 35.0
+|change = −16.6
+}}
+{{Election box candidate AU party
+|candidate = Tamara Alderdice
+|party = Greens WA
+|votes = 3,549
+|percentage = 13.6
+|change = −1.9
+}}
+{{Election box candidate AU party
+|candidate = [[Fiona Argyle]]
+|party = Independent
+|votes = 2,883
+|percentage = 11.0
+|change = +11.0
+}}
+{{Election box candidate AU party
+|candidate = Andrew Mangano
+|party = Independent
+|votes = 632
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Vivien Forrest
+|party = No Mandatory Vaccination
+|votes = 412
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Dennis Jennings
+|party = WAxit
+|votes = 179
+|percentage = 0.7
+|change = −0.7
+}}
+{{Election box formal
+|votes = 26,142
+|percentage = 97.6
+|change = +0.8
+}}
+{{Election box informal
+|votes = 648
+|percentage = 2.4
+|change = −0.8
+}}
+{{Election box turnout
+|votes = 26,790
+|percentage = 88.4
+|change = +1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Katrina Stratton]]
+|party = Labor WA
+|votes = 13,805
+|percentage = 52.8
+|change = +10.8
+}}
+{{Election box candidate AU party
+|candidate = [[Bill Marmion]]
+|party = Liberal WA
+|votes = 12,330
+|percentage = 47.2
+|change = −10.8
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +10.8
+}}
+{{Election box end}}
+
+===North West Central===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of North West Central|North West Central]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/NWL/results 2021 State General Election – North West Central District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = Cherie Sibosado
+|party = Labor WA
+|votes = 3,114
+|percentage = 40.2
+|change = +13.5
+}}
+{{Election box candidate AU party
+|candidate = [[Vince Catania]]
+|party = WA Nationals
+|votes = 3,075
+|percentage = 39.7
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Alys McKeough
+|party = Liberal WA
+|votes = 611
+|percentage = 7.9
+|change = −7.9
+}}
+{{Election box candidate AU party
+|candidate = Sandy Burt
+|party = Greens WA
+|votes = 318
+|percentage = 4.1
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Stefan Colagiuri
+|party = Shooters, Fishers and Farmers
+|votes = 233
+|percentage = 3.0
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = Robert Tonkin
+|party = One Nation
+|votes = 232
+|percentage = 3.0
+|change = −8.4
+}}
+{{Election box candidate AU party
+|candidate = A. Agyputri
+|party = No Mandatory Vaccination
+|votes = 81
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Henry Seddon
+|party = Independent
+|votes = 40
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Brendan McKay
+|party = WAxit
+|votes = 37
+|percentage = 0.5
+|change = +0.2
+}}
+{{Election box formal
+|votes = 7,741
+|percentage = 95.5
+|change = +0.1
+}}
+{{Election box informal
+|votes = 367
+|percentage = 4.5
+|change = −0.1
+}}
+{{Election box turnout
+|votes = 8,108
+|percentage = 73.8
+|change = −5.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Vince Catania]]
+|party = WA Nationals
+|votes = 3,997
+|percentage = 51.7
+|change = −8.4
+}}
+{{Election box candidate AU party
+|candidate = Cherie Sibosado
+|party = Labor WA
+|votes = 3,738
+|percentage = 48.3
+|change = +8.4
+}}
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = −8.4
+}}
+{{Election box end}}
+
+===Perth===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Perth|Perth]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/PER/results 2021 State General Election – Perth District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John Carey (Australian politician)|John Carey]]
+|party = Labor WA
+|votes = 16,594
+|percentage = 63.5
+|change = +16.3
+}}
+{{Election box candidate AU party
+|candidate = Kylee Veskovich
+|party = Liberal WA
+|votes = 4,666
+|percentage = 17.9
+|change = −15.2
+}}
+{{Election box candidate AU party
+|candidate = Francesca Pandolfino
+|party = Greens WA
+|votes = 4,177
+|percentage = 16.0
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Scott Beard
+|party = No Mandatory Vaccination
+|votes = 476
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Angelo Minniti
+|party = WAxit
+|votes = 225
+|percentage = 0.9
+|change = 0.0
+}}
+{{Election box formal
+|votes = 26,138
+|percentage = 96.8
+|change = +0.5
+}}
+{{Election box informal
+|votes = 858
+|percentage = 3.2
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 26,996
+|percentage = 84.1
+|change = +2.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Carey (Australian politician)|John Carey]]
+|party = Labor WA
+|votes = 20,719
+|percentage = 79.3
+|change = +16.6
+}}
+{{Election box candidate AU party
+|candidate = Kylee Veskovich
+|party = Liberal WA
+|votes = 5,418
+|percentage = 20.7
+|change = −16.6
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +16.6
+}}
+{{Election box end}}
+
+===Pilbara===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Pilbara|Pilbara]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/PIL/results 2021 State General Election – Pilbara District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kevin Michel]]
+|party = Labor WA
+|votes = 9,075
+|percentage = 61.0
+|change = +30.1
+}}
+{{Election box candidate AU party
+|candidate = Scott Bourne
+|party = WA Nationals
+|votes = 2,715
+|percentage = 18.3
+|change = −9.1
+}}
+{{Election box candidate AU party
+|candidate = Camilo Blanco
+|party = Liberal WA
+|votes = 1,241
+|percentage = 8.3
+|change = −6.9
+}}
+{{Election box candidate AU party
+|candidate = Machelle Vaughan-Cartner
+|party = Greens WA
+|votes = 504
+|percentage = 3.4
+|change = −0.7
+}}
+{{Election box candidate AU party
+|candidate = David Allison-Forrest
+|party = Shooters, Fishers and Farmers
+|votes = 453
+|percentage = 3.0
+|change = −6.5
+}}
+{{Election box candidate AU party
+|candidate = Sandi Crouch
+|party = One Nation
+|votes = 432
+|percentage = 2.9
+|change = −8.5
+}}
+{{Election box candidate AU party
+|candidate = Max Elliott
+|party = No Mandatory Vaccination
+|votes = 270
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Don Hyland
+|party = Western Australia Party
+|votes = 115
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Navneet Jawanda
+|party = WAxit
+|votes = 68
+|percentage = 0.5
+|change = 0.0
+}}
+{{Election box formal
+|votes = 14,873
+|percentage = 95.2
+|change = −0.2
+}}
+{{Election box informal
+|votes = 748
+|percentage = 4.8
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 15,621
+|percentage = 67.1
+|change = −0.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Kevin Michel]]
+|party = Labor WA
+|votes = 10,459
+|percentage = 70.4
+|change = +18.1
+}}
+{{Election box candidate AU party
+|candidate = Scott Bourne
+|party = WA Nationals
+|votes = 4,408
+|percentage = 29.6
+|change = -18.1
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = No
+}}
+{{Election box end}}
+
+===Riverton===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Riverton|Riverton]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/RIV/results 2021 State General Election – Riverton District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jags Krishnan]]
+|party = Labor WA
+|votes = 12,850
+|percentage = 50.0
+|change = +16.1
+}}
+{{Election box candidate AU party
+|candidate = [[Anthony Spagnolo]]
+|party = Liberal WA
+|votes = 8,928
+|percentage = 34.7
+|change = −10.2
+}}
+{{Election box candidate AU party
+|candidate = Simon Blackburn
+|party = Greens WA
+|votes = 1,989
+|percentage = 7.7
+|change = −1.6
+}}
+{{Election box candidate AU party
+|candidate = Dena Gower
+|party = Christians
+|votes = 955
+|percentage = 3.7
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = Chris Holman
+|party = Liberal Democrats
+|votes = 444
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Terry Lee
+|party = Western Australia Party
+|votes = 293
+|percentage = 1.1
+|change = +0.0
+}}
+{{Election box candidate AU party
+|candidate = Penelope Scull
+|party = No Mandatory Vaccination
+|votes = 242
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 25,701
+|percentage = 97.4
+|change = +1.2
+}}
+{{Election box informal
+|votes = 675
+|percentage = 2.6
+|change = −1.2
+}}
+{{Election box turnout|votes=26,376|percentage=90.8|change=−0.6}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jags Krishnan]]
+|party = Labor WA
+|votes = 15,157
+|percentage = 59.0
+|change = +13.2
+}}
+{{Election box candidate AU party
+|candidate = [[Anthony Spagnolo]]
+|party = Liberal WA
+|votes = 10,537
+|percentage = 41.0
+|change = −13.2
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +13.2
+}}
+{{Election box end}}
+
+===Rockingham===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Rockingham|Rockingham]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/ROC/results 2021 State General Election – Rockingham District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark McGowan]]
+|party = Labor WA
+|votes = 19,661
+|percentage = 82.8
+|change = +21.3
+}}
+{{Election box candidate AU party
+|candidate = Michael McClure
+|party = Liberal WA
+|votes = 2,322
+|percentage = 9.8
+|change = −7.9
+}}
+{{Election box candidate AU party
+|candidate = Breanna Morgan
+|party = Greens WA
+|votes = 753
+|percentage = 3.2
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Geoff George
+|party = One Nation
+|votes = 489
+|percentage = 2.1
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Tom Hawkins
+|party = No Mandatory Vaccination
+|votes = 383
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = William Lofts
+|party = Liberal Democrats
+|votes = 151
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 23,759
+|percentage = 96.7
+|change = +1.1
+}}
+{{Election box informal
+|votes = 801
+|percentage = 3.3
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 24,560
+|percentage = 83.9
+|change = −1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mark McGowan]]
+|party = Labor WA
+|votes = 20,836
+|percentage = 87.7
+|change = +14.2
+}}
+{{Election box candidate AU party
+|candidate = Michael McClure
+|party = Liberal WA
+|votes = 2,916
+|percentage = 12.3
+|change = −14.2
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +14.2
+}}
+{{Election box end}}
+
+===Roe===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Roe|Roe]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/ROE/results 2021 State General Election – Roe District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Rundle]]
+|party = WA Nationals
+|votes = 8,506
+|percentage = 41.6
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Bradley Willis
+|party = Labor WA
+|votes = 5,979
+|percentage = 29.2
+|change = +14.7
+}}
+{{Election box candidate AU party
+|candidate = David Dwyer
+|party = Liberal WA
+|votes = 3,004
+|percentage = 14.7
+|change = −9.9
+}}
+{{Election box candidate AU party
+|candidate = Bevan Steele
+|party = Shooters, Fishers and Farmers
+|votes = 982
+|percentage = 4.8
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Nikki Starr
+|party = Greens WA
+|votes = 809
+|percentage = 4.0
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Cathie Kelly
+|party = Christians
+|votes = 502
+|percentage = 2.5
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = Graham Bushby
+|party = One Nation
+|votes = 352
+|percentage = 1.7
+|change = −6.3
+}}
+{{Election box candidate AU party
+|candidate = Gary Jammu
+|party = WAxit
+|votes = 180
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Nita Thakrar
+|party = No Mandatory Vaccination
+|votes = 131
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 20,445
+|percentage = 96.1
+|change = 0.0
+}}
+{{Election box informal
+|votes = 833
+|percentage = 3.9
+|change = +0.0
+}}
+{{Election box turnout
+|votes = 21,278
+|percentage = 86.1
+|change = −5.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Peter Rundle]]
+|party = WA Nationals
+|votes = 12,483
+|percentage = 61.1
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Bradley Willis
+|party = Labor WA
+|votes = 7,946
+|percentage = 38.9
+|change = +38.9
+}}
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = No
+}}
+{{Election box end}}
+
+===Scarborough===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Scarborough|Scarborough]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/SCA/results 2021 State General Election – Scarborough District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stuart Aubrey]]
+|party = Labor WA
+|votes = 12,750
+|percentage = 50.3
+|change = +20.7
+}}
+{{Election box candidate AU party
+|candidate = [[Liza Harvey]]
+|party = Liberal WA
+|votes = 8,808
+|percentage = 34.7
+|change = −13.0
+}}
+{{Election box candidate AU party
+|candidate = SP Becker
+|party = Greens WA
+|votes = 2,331
+|percentage = 9.2
+|change = −4.8
+}}
+{{Election box candidate AU party
+|candidate = Vanya Markovina
+|party = No Mandatory Vaccination
+|votes = 498
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Dave Vos
+|party = Independent
+|votes = 337
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Troy Coward
+|party = Western Australia Party
+|votes = 300
+|percentage = 1.2
+|change = +0.0
+}}
+{{Election box candidate AU party
+|candidate = Daniel Bridgewater
+|party = Liberals for Climate
+|votes = 213
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Johnny Boccardi
+|party = WAxit
+|votes = 125
+|percentage = 0.5
+|change = −0.9
+}}
+{{Election box formal
+|votes = 25,362
+|percentage = 97.0
+|change = +1.0
+}}
+{{Election box informal
+|votes = 771
+|percentage = 3.0
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 26,133
+|percentage = 84.4
+|change = +7.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stuart Aubrey]]
+|party = Labor WA
+|votes = 15,315
+|percentage = 60.4
+|change = +16.1
+}}
+{{Election box candidate AU party
+|candidate = [[Liza Harvey]]
+|party = Liberal WA
+|votes = 10,039
+|percentage = 39.6
+|change = −16.1
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +16.1
+}}
+{{Election box end}}
+
+===South Perth===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of South Perth|South Perth]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/SPH/results 2021 State General Election – South Perth District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Geoff Baker (politician)|Geoff Baker]]
+|party = Labor WA
+|votes = 12,473
+|percentage = 49.9
+|change = +20.3
+}}
+{{Election box candidate AU party
+|candidate = Ryan Chorley
+|party = Liberal WA
+|votes = 8,846
+|percentage = 35.4
+|change = −14.7
+}}
+{{Election box candidate AU party
+|candidate = Mark Brogan
+|party = Greens WA
+|votes = 2,597
+|percentage = 10.4
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Jack Taylor
+|party = Liberal Democrats
+|votes = 617
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Dwain Hill
+|party = No Mandatory Vaccination
+|votes = 440
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 24,973
+|percentage = 97.0
+|change = +0.6
+}}
+{{Election box informal
+|votes = 780
+|percentage = 3.0
+|change = −0.6
+}}
+{{Election box turnout
+|votes = 25,753
+|percentage = 86.7
+|change = +0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Geoff Baker (politician)|Geoff Baker]]
+|party = Labor WA
+|votes = 15,007
+|percentage = 60.1
+|change = +17.3
+}}
+{{Election box candidate AU party
+|candidate = Ryan Chorley
+|party = Liberal WA
+|votes = 9,962
+|percentage = 39.9
+|change = −17.3
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = Liberal WA
+|swing = +17.3
+}}
+{{Election box end}}
+
+===Southern River===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Southern River|Southern River]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/SRV/results 2021 State General Election – Southern River District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Terry Healy (politician)|Terry Healy]]
+|party = Labor WA
+|votes = 18,718
+|percentage = 76.0
+|change = +26.3
+}}
+{{Election box candidate AU party
+|candidate = Ruben Zandman
+|party = Liberal WA
+|votes = 2,879
+|percentage = 11.7
+|change = −27.2
+}}
+{{Election box candidate AU party
+|candidate = Simone Collins
+|party = Greens WA
+|votes = 875
+|percentage = 3.6
+|change = −2.8
+}}
+{{Election box candidate AU party
+|candidate = Gerard Spoelstra
+|party = Christians
+|votes = 799
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|candidate = Malcolm Heffernan
+|party = One Nation
+|votes = 334
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Katie Hawkes
+|party = No Mandatory Vaccination
+|votes = 307
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Shazi Siddiqui
+|party = WAxit
+|votes = 283
+|percentage = 1.1
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Wesley Du Preez
+|party = Liberal Democrats
+|votes = 257
+|percentage = 1.0
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Julia Walsh
+|party = Independent
+|votes = 188
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 24,640
+|percentage = 96.0
+|change = +0.7
+}}
+{{Election box informal
+|votes = 1,039
+|percentage = 4.0
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 25,679
+|percentage = 86.6
+|change = +1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Terry Healy (politician)|Terry Healy]]
+|party = Labor WA
+|votes = 20,472
+|percentage = 83.1
+|change = +25.3
+}}
+{{Election box candidate AU party
+|candidate = Ruben Zandman
+|party = Liberal WA
+|votes = 4,155
+|percentage = 16.9
+|change = −25.3
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +25.3
+}}
+{{Election box end}}
+
+===Swan Hills===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Swan Hills|Swan Hills]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/SWN/results 2021 State General Election – Swan Hills District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jessica Shaw]]
+|party = Labor WA
+|votes = 17,255
+|percentage = 69.8
+|change = +20.4
+}}
+{{Election box candidate AU party
+|candidate = Rod Henderson
+|party = Liberal WA
+|votes = 4,571
+|percentage = 18.5
+|change = −9.6
+}}
+{{Election box candidate AU party
+|candidate = Melanye Wawrik
+|party = Greens WA
+|votes = 1,189
+|percentage = 4.8
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Timothy Bunton
+|party = No Mandatory Vaccination
+|votes = 782
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|candidate = Magdeleen Strauss
+|party = Christians
+|votes = 675
+|percentage = 2.7
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Asif Ali
+|party = WAxit
+|votes = 256
+|percentage = 1.0
+|change = −0.6
+}}
+{{Election box formal
+|votes = 24,728
+|percentage = 95.2
+|change = −0.5
+}}
+{{Election box informal
+|votes = 1,245
+|percentage = 4.8
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 25,973
+|percentage = 85.8
+|change = +8.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jessica Shaw]]
+|party = Labor WA
+|votes = 19,069
+|percentage = 77.1
+|change = +15.0
+}}
+{{Election box candidate AU party
+|candidate = Rod Henderson
+|party = Liberal WA
+|votes = 5,655
+|percentage = 22.9
+|change = −15.0
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +15.0
+}}
+{{Election box end}}
+
+===Thornlie===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Thornlie|Thornlie]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/THN/results 2021 State General Election – Thornlie District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Chris Tallentire]]
+|party = Labor WA
+|votes = 17,501
+|percentage = 74.2
+|change = +21.5
+}}
+{{Election box candidate AU party
+|candidate = Kevin McDonald
+|party = Liberal WA
+|votes = 3,273
+|percentage = 13.9
+|change = −11.1
+}}
+{{Election box candidate AU party
+|candidate = Rachel Wright
+|party = Greens WA
+|votes = 1,159
+|percentage = 4.9
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Madeleine Goiran
+|party = Christians
+|votes = 1,002
+|percentage = 4.2
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Rachael Hall
+|party = No Mandatory Vaccination
+|votes = 488
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = J. S. Masih
+|party = WAxit
+|votes = 177
+|percentage = 0.8
+|change = −0.6
+}}
+{{Election box formal
+|votes = 23,600
+|percentage = 95.8
+|change = +1.8
+}}
+{{Election box informal
+|votes = 1,035
+|percentage = 4.2
+|change = −1.8
+}}
+{{Election box turnout
+|votes = 24,635
+|percentage = 83.0
+|change = −2.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Chris Tallentire]]
+|party = Labor WA
+|votes = 19,081
+|percentage = 80.9
+|change = +15.1
+}}
+{{Election box candidate AU party
+|candidate = Kevin McDonald
+|party = Liberal WA
+|votes = 4,508
+|percentage = 19.1
+|change = −15.1
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +15.1
+}}
+{{Election box end}}
+
+===Vasse===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Vasse|Vasse]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/VAS/results 2021 State General Election – Vasse District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Libby Mettam]]
+|party = Liberal WA
+|votes = 11,697
+|percentage = 44.1
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Chris Hossen
+|party = Labor WA
+|votes = 8,998
+|percentage = 34.0
+|change = +13.3
+}}
+{{Election box candidate AU party
+|candidate = Mia Krasenstein
+|party = Greens WA
+|votes = 2,765
+|percentage = 10.4
+|change = −3.4
+}}
+{{Election box candidate AU party
+|candidate = Peter Gordon
+|party = WA Nationals
+|votes = 1,135
+|percentage = 4.3
+|change = −15.0
+}}
+{{Election box candidate AU party
+|candidate = Cameron Van Veen
+|party = Shooters, Fishers and Farmers
+|votes = 521
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = A. W. Judd
+|party = No Mandatory Vaccination
+|votes = 489
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Neridah Rich
+|party = Legalise Cannabis WA
+|votes = 403
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Jackson Wreford
+|party = One Nation
+|votes = 253
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Brad Satchell
+|party = Sustainable Australia
+|votes = 191
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Nicolas Oancea
+|party = WAxit
+|votes = 46
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 26,498
+|percentage = 96.5
+|change = +0.5
+}}
+{{Election box informal
+|votes = 958
+|percentage = 3.5
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 27,456
+|percentage = 87.8
+|change = +2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Libby Mettam]]
+|party = Liberal WA
+|votes = 14,387
+|percentage = 54.3
+|change = −10.3
+}}
+{{Election box candidate AU party
+|candidate = Chris Hossen
+|party = Labor WA
+|votes = 12,107
+|percentage = 45.7
+|change = +10.3
+}}
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = −10.3
+}}
+{{Election box end}}
+
+===Victoria Park===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Victoria Park|Victoria Park]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/VIC/results 2021 State General Election – Victoria Park District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Hannah Beazley]]
+|party = Labor WA
+|votes = 14,673
+|percentage = 63.7
+|change = +12.6
+}}
+{{Election box candidate AU party
+|candidate = Amanda-Sue Markham
+|party = Liberal WA
+|votes = 3,733
+|percentage = 16.2
+|change = −12.0
+}}
+{{Election box candidate AU party
+|candidate = Gerard Siero
+|party = Greens WA
+|votes = 2,912
+|percentage = 12.6
+|change = −2.0
+}}
+{{Election box candidate AU party
+|candidate = Aaron Farrell
+|party = Liberal Democrats
+|votes = 542
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Janine Vander Ven
+|party = Christians
+|votes = 522
+|percentage = 2.3
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Sue-Ann Connolly
+|party = No Mandatory Vaccination
+|votes = 350
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Darren Sandow
+|party = One Nation
+|votes = 307
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 23,039
+|percentage = 96.7
+|change = +1.1
+}}
+{{Election box informal
+|votes = 782
+|percentage = 3.3
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 23,821
+|percentage = 83.0
+|change = +0.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Hannah Beazley]]
+|party = Labor WA
+|votes = 17,932
+|percentage = 77.8
+|change = +11.1
+}}
+{{Election box candidate AU party
+|candidate = Amanda-Sue Markham
+|party = Liberal WA
+|votes = 5,105
+|percentage = 22.2
+|change = −11.1
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +11.1
+}}
+{{Election box end}}
+
+===Wanneroo===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Wanneroo|Wanneroo]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/WAN/results 2021 State General Election – Wanneroo District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sabine Winton]]
+|party = Labor WA
+|votes = 18,366
+|percentage = 71.8
+|change = +24.4
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|party = Liberal WA
+|votes = 4,686
+|percentage = 18.3
+|change = −11.3
+}}
+{{Election box candidate AU party
+|candidate = Matthew Ward
+|party = Greens WA
+|votes = 1,150
+|percentage = 4.5
+|change = −3.2
+}}
+{{Election box candidate AU party
+|candidate = J. Bullock
+|party = No Mandatory Vaccination
+|votes = 637
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Lilian Siviour
+|party = Western Australia Party
+|votes = 404
+|percentage = 1.6
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Sandy Culum-Buzak
+|party = WAxit
+|votes = 335
+|percentage = 1.3
+|change = +0.8
+}}
+{{Election box formal
+|votes = 25,578
+|percentage = 95.7
+|change = +0.2
+}}
+{{Election box informal
+|votes = 1,152
+|percentage = 4.3
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 26,730
+|percentage = 85.4
+|change = +5.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Sabine Winton]]
+|party = Labor WA
+|votes = 20,059
+|percentage = 78.4
+|change = +19.8
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|party = Liberal WA
+|votes = 5,516
+|percentage = 21.6
+|change = −19.8
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +19.8
+}}
+{{Election box end}}
+
+===Warnbro===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Warnbro|Warnbro]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/WBR/results 2021 State General Election – Warnbro District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Paul Papalia]]
+|party = Labor WA
+|votes = 19,300
+|percentage = 76.9
+|change = +16.2
+}}
+{{Election box candidate AU party
+|candidate = Mark Jones
+|party = Liberal WA
+|votes = 3,324
+|percentage = 13.2
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Robert Delves
+|party = Greens WA
+|votes = 1,016
+|percentage = 4.0
+|change = −2.9
+}}
+{{Election box candidate AU party
+|candidate = Liam Hall
+|party = One Nation
+|votes = 616
+|percentage = 2.5
+|change = −9.5
+}}
+{{Election box candidate AU party
+|candidate = Brandon Suchalla-Young
+|party = No Mandatory Vaccination
+|votes = 463
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Bob Velev
+|party = WAxit
+|votes = 218
+|percentage = 0.9
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Cameron McMaster
+|party = Liberal Democrats
+|votes = 171
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 25,108
+|percentage = 96.4
+|change = +0.7
+}}
+{{Election box informal
+|votes = 930
+|percentage = 3.6
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 26,038
+|percentage = 84.3
+|change = +3.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Paul Papalia]]
+|party = Labor WA
+|votes = 20,945
+|percentage = 83.4
+|change = +9.7
+}}
+{{Election box candidate AU party
+|candidate = Mark Jones
+|party = Liberal WA
+|votes = 4,157
+|percentage = 16.6
+|change = −9.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +9.7
+}}
+{{Election box end}}
+
+===Warren-Blackwood===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Warren-Blackwood|Warren-Blackwood]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/WBW/results 2021 State General Election – Warren-Blackwood District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Terry Redman]]
+|party = WA Nationals
+|votes = 8,219
+|percentage = 32.6
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = [[Jane Kelsbie]]
+|party = Labor WA
+|votes = 8,197
+|percentage = 32.6
+|change = +11.7
+}}
+{{Election box candidate AU party
+|candidate = Jeff Pow
+|party = Greens WA
+|votes = 3,362
+|percentage = 13.4
+|change = −1.2
+}}
+{{Election box candidate AU party
+|candidate = Marie O'Dea
+|party = Liberal WA
+|votes = 2,513
+|percentage = 10.0
+|change = −5.8
+}}
+{{Election box candidate AU party
+|candidate = Paul Da Silva
+|party = Shooters, Fishers and Farmers
+|votes = 1,048
+|percentage = 4.2
+|change = −1.5
+}}
+{{Election box candidate AU party
+|candidate = Nick Lethbridge
+|party = Legalise Cannabis WA
+|votes = 588
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Helen Allan
+|party = No Mandatory Vaccination
+|votes = 526
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Steven Regterschot
+|party = One Nation
+|votes = 419
+|percentage = 1.7
+|change = −5.3
+}}
+{{Election box candidate AU party
+|candidate = Peter Strachan
+|party = Sustainable Australia
+|votes = 309
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 25,181
+|percentage = 96.2
+|change = +0.5
+}}
+{{Election box informal
+|votes = 994
+|percentage = 3.8
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 26,175
+|percentage = 87.6
+|change = −0.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Jane Kelsbie]]
+|party = Labor WA
+|votes = 12,903
+|percentage = 51.3
+|change = +14.1
+}}
+{{Election box candidate AU party
+|candidate = [[Terry Redman]]
+|party = WA Nationals
+|votes = 12,266
+|percentage = 48.7
+|change = −14.1
+}}
+{{Election box gain AU party
+|winner = Labor WA
+|loser = WA Nationals
+|swing = +14.1
+}}
+{{Election box end}}
+
+===West Swan===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of West Swan|West Swan]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/WES/results 2021 State General Election – West Swan District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rita Saffioti]]
+|party = Labor WA
+|votes = 20,635
+|percentage = 77.9
+|change = +19.2
+}}
+{{Election box candidate AU party
+|candidate = Dave Nesbit
+|party = Liberal WA
+|votes = 3,122
+|percentage = 11.8
+|change = −13.7
+}}
+{{Election box candidate AU party
+|candidate = Manjot Singh
+|party = Greens WA
+|votes = 1,038
+|percentage = 3.9
+|change = −2.3
+}}
+{{Election box candidate AU party
+|candidate = Brian Warburton
+|party = Christians
+|votes = 823
+|percentage = 3.1
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Genevieve Cocliff
+|party = No Mandatory Vaccination
+|votes = 438
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Lucky Saini
+|party = WAxit
+|votes = 421
+|percentage = 1.6
+|change = +0.7
+}}
+{{Election box formal
+|votes = 26,477
+|percentage = 95.7
+|change = +1.0
+}}
+{{Election box informal
+|votes = 1,204
+|percentage = 4.3
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 27,681
+|percentage = 85.8
+|change = −3.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Rita Saffioti]]
+|party = Labor WA
+|votes = 22,278
+|percentage = 84.2
+|change = +15.7
+}}
+{{Election box candidate AU party
+|candidate = Dave Nesbit
+|party = Liberal WA
+|votes = 4,194
+|percentage = 15.8
+|change = −15.7
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +15.7
+}}
+{{Election box end}}
+
+===Willagee===
+{{Election box begin
+|title = [[2021 Western Australian state election]]: [[Electoral district of Willagee|Willagee]]<ref>[https://www.elections.wa.gov.au/elections/state/sgelection#/sg2021/electorate/WIL/results 2021 State General Election – Willagee District Results], WAEC</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Tinley]]
+|party = Labor WA
+|votes = 15,576
+|percentage = 66.1
+|change = +11.3
+}}
+{{Election box candidate AU party
+|candidate = Barry Jones
+|party = Liberal WA
+|votes = 4,525
+|percentage = 19.2
+|change = −9.3
+}}
+{{Election box candidate AU party
+|candidate = Felicity Townsend
+|party = Greens WA
+|votes = 2,197
+|percentage = 9.3
+|change = −1.9
+}}
+{{Election box candidate AU party
+|candidate = Susan Poole
+|party = No Mandatory Vaccination
+|votes = 507
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Mark Dalrymple
+|party = One Nation
+|votes = 434
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Michael Mitchell
+|party = Liberal Democrats
+|votes = 310
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 23,549
+|percentage = 96.3
+|change = +1.1
+}}
+{{Election box informal
+|votes = 906
+|percentage = 3.7
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 24,455
+|percentage = 86.1
+|change = −2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Peter Tinley]]
+|party = Labor WA
+|votes = 18,156
+|percentage = 77.1
+|change = +9.5
+}}
+{{Election box candidate AU party
+|candidate = Barry Jones
+|party = Liberal WA
+|votes = 5,387
+|percentage = 22.9
+|change = −9.5
+}}
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +9.5
+}}
+{{Election box end}}
+
+==References==
+{{reflist}}
+
+[[Category:Results of Western Australian elections]]
+[[Category:2021 elections in Australia]]

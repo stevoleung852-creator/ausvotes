@@ -1,0 +1,8406 @@
+{{short description|Australian state election results}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title        = Victorian state election, 27 November 2010<ref name=vecstate>{{cite web|url=http://www.vec.vic.gov.au/Results/state2010resultsummary.html|title=State Election 2010 results|publisher=Victorian Electoral Commission|accessdate=11 December 2010|archive-date=3 December 2010|archive-url=https://web.archive.org/web/20101203090802/http://www.vec.vic.gov.au/Results/state2010resultsummary.html|url-status=dead}}</ref><ref>{{cite web|url=http://www.vec.vic.gov.au/files/ER-2010-Section11.pdf#page=18|title=Statistical overview of the election|work=Report to Parliament on the 2010 Victorian State election|publisher=Victorian Electoral Commission|accessdate=1 January 2012|archive-date=2 April 2015|archive-url=https://web.archive.org/web/20150402042313/http://www.vec.vic.gov.au/files/ER-2010-Section11.pdf#page=18|url-status=dead}}</ref>
+| house        = [[Victorian Legislative Assembly|Legislative Assembly]]
+| series       = Victorian state election
+| back         = 2006
+| forward      = 2014
+| enrolled     = 3,582,232
+| total_votes  = 3,329,865
+| turnout %    = 92.96
+| turnout chg  = +0.23
+| informal     = 165,134
+| informal %   = 4.96
+| informal chg = +0.40
+}}
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = Liberal VIC
+  |votes       = 1,203,654
+  |votes %     = 38.03
+  |votes chg   = +3.59
+  |seats       = 35
+  |seats chg   = +12
+}}
+{{Australian elections/Party summary|
+  |party_id    = Labor VIC
+  |votes       = 1,147,348
+  |votes %     = 36.25
+  |votes chg   = –6.81
+  |seats       = 43
+  |seats chg   = –12
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens VIC
+  |votes       = 354,697
+  |votes %     = 11.21 
+  |votes chg   = +1.17
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = Nationals VIC
+  |votes       = 213,492
+  |votes %     = 6.75
+  |votes chg   = +1.58
+  |seats       = 10
+  |seats chg   = +1
+}}
+{{Australian elections/Party summary|
+  |party_id    = Family First
+  |votes       = 72,354
+  |votes %     = 2.29
+  |votes chg   = –2.00
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Country Alliance
+  |votes       = 42,938
+  |votes %     = 1.36
+  |votes chg   = +1.36
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Democratic Labor
+  |votes       = 28,176
+  |votes %     = 0.89
+  |votes chg   = +0.89
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Sex Party
+  |votes       = 17,252
+  |votes %     = 0.55
+  |votes chg   = +0.55
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Socialist Alliance
+  |votes       = 1,787
+  |votes %     = 0.06
+  |votes chg   = +0.02
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Christian Democrats
+  |votes       = 636
+  |votes %     = 0.02
+  |votes chg   = +0.02
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Other
+  |votes       = 82,395
+  |votes %     = 2.60
+  |votes chg   = +0.31
+  |seats       = 0
+  |seats chg   = –1
+}}
+{{Australian elections/Total row |
+  |total_votes = 3,164,729
+  |total_seats = 88
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Liberal VIC
+  |party 1     = [[Liberal Party of Australia (Victorian Division)|Liberal]]/[[National Party of Australia – Victoria|National]]
+  |2pp votes 1 = 1,633,312
+  |2pp % 1     = 51.58
+  |2pp chg 1   = +5.97
+  |party id 2  = Labor VIC
+  |2pp votes 2 = 1,533,225
+  |2pp % 2     = 48.42
+  |2pp chg 2   = –5.97
+}}
+|}
+
+This is a list of [[Electoral districts of Victoria|electoral district]] results for the [[2010 Victorian state election|Victorian 2010 election]] for the [[Victorian Legislative Assembly|Legislative Assembly]].
+
+== Results by electoral district ==
+
+[[Image:VictoriaElection2010-DistrictResults.png|right|thumb|Lower house seat outcome of the Victorian 2010 election]]
+
+=== Albert Park ===
+
+{{Election box begin |
+  |title=[[2010 Victorian state election]]: [[Electoral district of Albert Park|Albert Park]] }}
+{{Election box candidate AU party|
+  |party      = Liberal VIC
+  |candidate  = Mark Lopez
+  |votes      = 15,234
+  |percentage = 38.29
+  |change     = +3.65
+}}
+{{Election box candidate AU party|
+  |party      = Labor VIC
+  |candidate  = [[Martin Foley (politician)|Martin Foley]]
+  |votes      = 12,012
+  |percentage = 30.19
+  |change     = -10.86
+}}
+{{Election box candidate AU party|
+  |party      = Greens VIC
+  |candidate  = Ann Birrell
+  |votes      = 7,218
+  |percentage = 18.14
+  |change     = -0.93
+}}
+{{Election box candidate AU party|
+  |party      = Independent
+  |candidate  = Serge Thomann
+  |votes      = 3,619
+  |percentage = 9.10
+  |change     = +9.10
+}}
+{{Election box candidate AU party|
+  |party      = Sex Party
+  |candidate  = Katie Blakey
+  |votes      = 1,404
+  |percentage = 3.53
+  |change     = +3.53
+}}
+{{Election box candidate AU party|
+  |party      = Family First
+  |candidate  = Josie Young
+  |votes      = 303
+  |percentage = 0.76
+  |change     = -0.32 
+}}
+{{Election box formal
+ |votes = 39,790
+ |percentage = 96.21
+ |change = +0.54
+}}
+{{Election box informal
+ |votes = 1,568
+ |percentage = 3.79
+ |change = -0.54
+}}
+{{Election box turnout
+ |votes = 41,358
+ |percentage = 87.72
+ |change = +2.00
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Martin Foley (politician)|Martin Foley]]
+|votes = 20,713
+|percentage = 52.06
+|change = -7.63
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Mark Lopez
+|votes = 19,077
+|percentage = 47.94
+|change = +7.63
+}}
+{{Election box hold AU party
+ |winner = Labor VIC
+ |swing = -7.63
+}}
+
+{{Election box end}}
+
+=== Altona ===
+
+{{Election box begin |
+  |title=[[2010 Victorian state election]]: [[Electoral district of Altona|Altona]] }}
+{{Election box candidate AU party|
+  |party      = Labor VIC
+  |candidate  = [[Jill Hennessy (politician)|Jill Hennessy]]
+  |votes      = 22,954
+  |percentage = 51.02
+  |change     = –9.59
+}}
+{{Election box candidate AU party|
+  |party      = Liberal VIC
+  |candidate  = Mark Rose
+  |votes      = 14,944
+  |percentage = 33.22
+  |change     = +9.33
+}}
+{{Election box candidate AU party|
+  |party      = Greens VIC
+  |candidate  = David Strangward
+  |votes      = 4,516
+  |percentage = 10.04
+  |change     = +1.62
+}}
+{{Election box candidate AU party|
+  |party      = Family First
+  |candidate  = Elizabeth Mumby
+  |votes      = 1,582
+  |percentage = 3.52
+  |change     = –3.56
+}}
+{{Election box candidate AU party|
+  |party      = Independent
+  |candidate  = Brijender Nain
+  |votes      = 991
+  |percentage = 2.20
+  |change     = +2.20
+}}
+{{Election box formal
+ |votes = 44,987
+ |percentage = 94.68
+ |change = +0.79
+}}
+{{Election box informal
+ |votes = 2,529
+ |percentage = 5.32
+ |change = –0.79
+}}
+{{Election box turnout
+ |votes = 47,516
+ |percentage = 92.92
+ |change = –0.77
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Jill Hennessy (politician)|Jill Hennessy]]
+|votes = 27,886
+|percentage = 61.96
+|change = –8.25
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Mark Rose
+|votes = 17,117
+|percentage = 38.04
+|change = +8.25
+}}
+{{Election box hold AU party
+ |winner = Labor VIC
+ |swing = –8.25
+}}
+
+{{Election box end}}
+
+=== Ballarat East ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Ballarat East|Ballarat East]]
+}}
+{{Election box candidate AU party|
+|candidate = Ben Taylor
+|party = Liberal VIC
+|votes = 15,758
+|percentage = 43.40
+|change = +9.80
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Geoff Howard]]
+|party = Labor VIC
+|votes = 14,076
+|percentage = 38.77
+|change = -4.18
+}}
+
+{{Election box candidate AU party|
+|candidate = Linda Zibell
+|party = Greens VIC
+|votes = 5,363
+|percentage = 14.77
+|change = +3.01
+}}
+
+{{Election box candidate AU party|
+|candidate = Gary Greville
+|party = Family First
+|votes = 1,109
+|percentage = 3.05
+|change = -2.03
+}}
+
+{{Election box formal|
+|votes = 36,306
+|percentage = 95.69
+|change = -0.47
+}}
+
+{{Election box informal|
+|votes = 1,636
+|percentage = 4.31
+|change = +0.47
+}}
+
+{{Election box turnout|
+  |votes      = 37,942
+  |percentage = 93.50
+  |change     = +1.58
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Geoff Howard]]
+|votes = 18,702
+|percentage = 51.51
+|change = -5.13
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Ben Taylor
+|votes = 17,604
+|percentage = 48.49
+|change = +5.13
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = -5.13
+}}
+
+{{Election box end}}
+
+=== Ballarat West ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Ballarat West|Ballarat West]]
+}}
+{{Election box candidate AU party|
+|candidate = Craig Coltman
+|party = Liberal VIC
+|votes = 17,230
+|percentage = 43.60
+|change = +5.66
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Sharon Knight (politician)|Sharon Knight]]
+|party = Labor VIC
+|votes = 16,446
+|percentage = 41.62
+|change = −5.49
+}}
+
+{{Election box candidate AU party|
+|candidate = Leon Dwyer
+|party = Greens VIC
+|votes = 3,876
+|percentage = 9.81
+|change = −0.08
+}}
+
+{{Election box candidate AU party|
+|candidate = Dale Butterfield
+|party = Family First
+|votes = 1,284
+|percentage = 3.25
+|change = −1.78
+}}
+
+{{Election box candidate AU party|
+|candidate = Carl Wesley
+|party = Country Alliance
+|votes = 681
+|percentage = 1.72
+|change = +1.72
+}}
+
+{{Election box formal|
+|votes = 39,517
+|percentage = 95.78
+|change = −0.56
+}}
+
+{{Election box informal|
+|votes = 1,740
+|percentage = 4.22
+|change = +0.56
+}}
+
+{{Election box turnout|
+  |votes      = 41,257
+  |percentage = 93.84
+  |change     = +1.55
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Sharon Knight (politician)|Sharon Knight]]
+|votes = 20,175
+|percentage = 51.05
+|change = −5.55
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Craig Coltman
+|votes = 19,342
+|percentage = 48.95
+|change = +5.55
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = −5.55
+}}
+
+{{Election box end}}
+
+=== Bass ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Bass|Bass]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Ken Smith (Australian politician)|Ken Smith]]
+|party = Liberal VIC
+|votes = 25,098
+|percentage = 56.46
+|change = +10.10
+}}
+
+{{Election box candidate AU party|
+|candidate = Gerry Lonergan
+|party = Labor VIC
+|votes = 12,962
+|percentage = 29.16
+|change = −5.83
+}}
+
+{{Election box candidate AU party|
+|candidate = Neil Rankine
+|party = Greens VIC
+|votes = 4,845
+|percentage = 10.90
+|change = +2.04
+}}
+
+{{Election box candidate AU party|
+|candidate = Bruce Rogers
+|party = Country Alliance
+|votes = 1,546
+|percentage = 3.48
+|change = +3.48
+}}
+
+{{Election box formal|
+|votes = 44,451
+|percentage = 95.20
+|change = −0.25
+}}
+
+{{Election box informal|
+|votes = 2,243
+|percentage = 4.80
+|change = +0.25
+}}
+
+{{Election box turnout|
+  |votes      = 46,694
+  |percentage = 94.75
+  |change     = +0.71
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Ken Smith (Australian politician)|Ken Smith]]
+|votes = 27,804
+|percentage = 62.58
+|change = +7.06
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Gerry Lonergan
+|votes = 16,662
+|percentage = 37.42
+|change = −7.06
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal VIC
+  |swing      = +7.06
+}}
+
+{{Election box end}}
+
+=== Bayswater ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Bayswater|Bayswater]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Heidi Victoria]]
+|party = Liberal VIC
+|votes = 17,597
+|percentage = 52.85
+|change = +11.76
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Peter Lockwood]]
+|party = Labor VIC
+|votes = 10,138
+|percentage = 30.45
+|change = −5.65
+}}
+
+{{Election box candidate AU party|
+|candidate = James Tennant
+|party = Greens VIC
+|votes = 2,873
+|percentage = 8.63
+|change = +0.74
+}}
+
+{{Election box candidate AU party|
+|candidate = Sotiria Stratis
+|party = Sex Party
+|votes = 1,256
+|percentage = 3.77
+|change = +3.77
+}}
+
+{{Election box candidate AU party|
+|candidate = Gary Coombes
+|party = Family First
+|votes = 973
+|percentage = 2.92
+|change = −1.09
+}}
+
+{{Election box candidate AU party|
+|candidate = Ronald Prendergast
+|party = Democratic Labor
+|votes = 456
+|percentage = 1.37
+|change = +1.37
+}}
+
+{{Election box formal|
+|votes = 33,293
+|percentage = 95.47
+|change = +1.22
+}}
+
+{{Election box informal|
+|votes = 1,579
+|percentage = 4.53
+|change = −1.22
+}}
+
+{{Election box turnout|
+  |votes      = 34,872
+  |percentage = 93.99
+  |change     = +0.42
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Heidi Victoria]]
+|votes = 20,178
+|percentage = 60.57
+|change = +7.68
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Peter Lockwood]]
+|votes = 13,134
+|percentage = 39.43
+|change = −7.68
+}}
+
+{{Election box hold AU party|
+   |winner = Liberal VIC
+   |swing = +7.68
+}}
+
+{{Election box end}}
+
+=== Bellarine ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Bellarine|Bellarine]]
+}}
+{{Election box candidate AU party|
+|candidate = Kurt Reiter
+|party = Liberal VIC
+|votes = 17,140
+|percentage = 43.05
+|change = +5.85
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Lisa Neville]]
+|party = Labor VIC
+|votes = 16,324
+|percentage = 41.00
+|change = −7.49
+}}
+
+{{Election box candidate AU party|
+|candidate = Judy Baldacchino
+|party = Greens VIC
+|votes = 3,123
+|percentage = 7.84
+|change = −1.75
+}}
+
+{{Election box candidate AU party|
+|candidate = Lara Duff
+|party = Family First
+|votes = 944
+|percentage = 2.37
+|change = −2.34
+}}
+
+{{Election box candidate AU party|
+|candidate = Klaus Clapinski
+|party = Democratic Labor
+|votes = 831
+|percentage = 2.09
+|change = +2.09
+}}
+
+{{Election box candidate AU party|
+|candidate = Nick McCallum
+|party = Country Alliance
+|votes = 665
+|percentage = 1.67
+|change = +1.67
+}}
+
+{{Election box candidate AU party|
+|candidate = Stephen Juhasz
+|party = Independent
+|votes = 510
+|percentage = 1.28
+|change = +1.28
+}}
+
+{{Election box candidate AU party|
+|candidate = Mitch Cherry
+|party = Socialist Alliance
+|votes = 274
+|percentage = 0.69
+|change = +0.69
+}}
+
+{{Election box formal|
+|votes = 39,811
+|percentage = 94.69
+|change = −1.79
+}}
+
+{{Election box informal|
+|votes = 2,231
+|percentage = 5.31
+|change = +1.79
+}}
+
+{{Election box turnout|
+  |votes      = 42,042
+  |percentage = 94.76
+  |change     = +0.59
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Lisa Neville]]
+|votes = 20,449
+|percentage = 51.37
+|change = −6.59
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Kurt Reiter
+|votes = 19,362
+|percentage = 48.63
+|change = +6.59
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = −6.59
+}}
+
+{{Election box end}}
+
+=== Benalla ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Benalla|Benalla]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Sykes (politician)|Bill Sykes]]
+|party = Nationals VIC
+|votes = 21,072
+|percentage = 63.28
+|change = +21.15
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Ro Allen]]
+|party = Labor VIC
+|votes = 6,124
+|percentage = 18.39
+|change = -6.81
+}}
+
+{{Election box candidate AU party|
+|candidate = Kammy Cordner Hunt
+|party = Greens VIC
+|votes = 2,756
+|percentage = 8.28
+|change = +1.18
+}}
+
+{{Election box candidate AU party|
+|candidate = Rochelle Hunt
+|party = Country Alliance
+|votes = 2,546
+|percentage = 7.65
+|change = +7.65
+}}
+
+{{Election box candidate AU party|
+|candidate = Nicholas Williams
+|party = Independent
+|votes = 804
+|percentage = 2.41
+|change = +2.41
+}}
+
+{{Election box formal|
+|votes = 33,302
+|percentage = 95.97
+|change = -0.50
+}}
+
+{{Election box informal|
+|votes = 1,398
+|percentage = 4.03
+|change = +0.50
+}}
+
+{{Election box turnout|
+|votes = 34,700
+|percentage = 93.82
+|change = +0.67
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Bill Sykes (politician)|Bill Sykes]]
+|votes = 24,354
+|percentage = 73.06
+|change = +5.55
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Ro Allen
+|votes = 8,978
+|percentage = 26.94
+|change = -5.55
+}}
+
+{{Election box hold AU party|
+  |winner     = Nationals VIC
+  |swing      = +5.55
+}}
+
+{{Election box end}}
+
+=== Benambra ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Benambra|Benambra]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Tilley]]
+|party = Liberal VIC
+|votes = 18,424
+|percentage = 55.86
+|change = +17.24
+}}
+
+{{Election box candidate AU party|
+|candidate = John Williams
+|party = Labor VIC
+|votes = 7,537
+|percentage = 22.85
+|change = -10.12
+}}
+
+{{Election box candidate AU party|
+|candidate = Jennifer O'Connor
+|party = Greens VIC
+|votes = 3,658
+|percentage = 11.09
+|change = +4.38
+}}
+
+{{Election box candidate AU party|
+|candidate = Haden Macaulay
+|party = Country Alliance
+|votes = 2,241
+|percentage = 6.79
+|change = +6.79
+}}
+
+{{Election box candidate AU party|
+|candidate = Robert Cavedon
+|party = Family First
+|votes = 1,125
+|percentage = 3.41
+|change = +0.73
+}}
+
+{{Election box formal|
+|votes = 32,985
+|percentage = 95.80
+|change = −0.87
+}}
+
+{{Election box informal|
+|votes = 1,447
+|percentage = 4.20
+|change = +0.87
+}}
+
+{{Election box turnout|
+  |votes      = 34,432
+  |percentage = 92.45
+  |change     = +0.17
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Bill Tilley]]
+|votes = 21,909
+|percentage = 66.48
+|change = +8.77
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John Williams
+|votes = 11,045
+|percentage = 33.52
+|change = -8.77
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal VIC
+  |swing      = +8.77
+}}
+
+{{Election box end}}
+
+=== Bendigo East ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Bendigo East|Bendigo East]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jacinta Allan]]
+|party = Labor VIC
+|votes = 16,079
+|percentage = 43.85
+|change = -3.03
+}}
+
+{{Election box candidate AU party|
+|candidate = Michael Langdon
+|party = Liberal VIC
+|votes = 12,864
+|percentage = 35.08
+|change = +0.56
+}}
+
+{{Election box candidate AU party|
+|candidate = Tim Bardsley
+|party = Greens VIC
+|votes = 2,295
+|percentage = 6.26
+|change = -0.94
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Schwarz
+|party = Nationals VIC
+|votes = 2,196
+|percentage = 5.99
+|change = -0.42
+}}
+
+{{Election box candidate AU party|
+|candidate = Rod Leunig
+|party = Country Alliance
+|votes = 1,275
+|percentage = 3.48
+|change = +3.48
+}}
+
+{{Election box candidate AU party|
+|candidate = Gary Hillier
+|party = Sex Party
+|votes = 824
+|percentage = 2.25
+|change = +2.25
+}}
+
+{{Election box candidate AU party|
+|candidate = Belinda Guerra
+|party = Family First
+|votes = 447
+|percentage = 1.22
+|change = -3.12
+}}
+
+{{Election box candidate AU party|
+|candidate = James Stewart
+|party = Democratic Labor
+|votes = 412
+|percentage = 1.12
+|change = +1.12
+}}
+
+{{Election box candidate AU party|
+|candidate = Ben Veitz
+|party = Christian Democrats
+|votes = 275
+|percentage = 0.75
+|change = +0.75
+}}
+
+{{Election box formal|
+|votes = 36,667
+|percentage = 95.25
+|change = −0.78
+}}
+
+{{Election box informal|
+|votes = 1,827
+|percentage = 4.75
+|change = +0.78
+}}
+
+{{Election box turnout|
+  |votes      = 38,494
+  |percentage = 94.51
+  |change     = +0.75
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Jacinta Allan]]
+|votes = 19,797
+|percentage = 53.82
+|change = -1.53
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Michael Langdon
+|votes = 16,989
+|percentage = 46.18
+|change = +1.53
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = -1.53 
+}}
+
+{{Election box end}}
+
+=== Bendigo West ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Bendigo West|Bendigo West]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Maree Edwards]]
+|party = Labor VIC
+|votes = 14,431
+|percentage = 39.34
+|change = -9.12
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Steven Oliver (footballer)|Steven Oliver]]
+|party = Nationals VIC
+|votes = 7,965
+|percentage = 21.71
+|change = +15.41
+}}
+
+{{Election box candidate AU party|
+|candidate = Anita Donlon
+|party = Liberal VIC
+|votes = 7,343
+|percentage = 20.02
+|change = -9.16
+}}
+
+{{Election box candidate AU party|
+|candidate = Sue-Ellen Radford
+|party = Greens VIC
+|votes = 3,999
+|percentage = 10.90
+|change = -0.07
+}}
+
+{{Election box candidate AU party|
+|candidate = Trevor Phillips
+|party = Country Alliance
+|votes = 1,328
+|percentage = 3.62
+|change = +3.62
+}}
+
+{{Election box candidate AU party|
+|candidate = Frances Wintle
+|party = Family First
+|votes = 671
+|percentage = 1.83
+|change = -3.25
+}}
+
+{{Election box candidate AU party|
+|candidate = Sandra Caddy
+|party = Democratic Labor
+|votes = 584
+|percentage = 1.59
+|change = +1.59
+}}
+
+{{Election box candidate AU party|
+|candidate = Anne Foster
+|party = Christian Democrats
+|votes = 361
+|percentage = 0.98
+|change = +0.98
+}}
+
+{{Election box formal|
+|votes = 36,682
+|percentage = 94.52
+|change = −1.63
+}}
+
+{{Election box informal|
+|votes = 2,127
+|percentage = 5.48
+|change = +1.63
+}}
+
+{{Election box turnout|
+  |votes      = 38,809
+  |percentage = 93.11
+  |change     = +0.22
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Maree Edwards]]
+|votes = 19,417
+|percentage = 52.93
+|change = -7.63
+}}
+
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Steven Oliver (footballer)|Steven Oliver]]
+|votes = 17,265
+|percentage = 47.07
+|change = +47.07
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor VIC
+  |swing      = -7.63 
+}}
+
+{{Election box end}}
+
+=== Bentleigh ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Bentleigh|Bentleigh]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Elizabeth Miller (politician)|Elizabeth Miller]]
+|party = Liberal VIC
+|votes = 16,296
+|percentage = 47.00
+|change = +7.33
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Rob Hudson]]
+|party = Labor VIC
+|votes = 13,643
+|percentage = 39.35
+|change = -7.64
+}}
+
+{{Election box candidate AU party|
+|candidate = Brett Hedger
+|party = Greens VIC
+|votes = 3,545
+|percentage = 10.22
+|change = +0.03
+}}
+
+{{Election box candidate AU party|
+|candidate = Julian Coutts
+|party = Democratic Labor
+|votes = 524
+|percentage = 1.51
+|change = +1.51
+}}
+
+{{Election box candidate AU party|
+|candidate = Lex Graber
+|party = Family First
+|votes = 364
+|percentage = 1.05
+|change = -1.67
+}}
+
+{{Election box candidate AU party|
+|candidate = John Myers
+|party = Independent
+|votes = 300
+|percentage = 0.87
+|change = +0.87
+}}
+
+{{Election box formal|
+|votes = 34,672
+|percentage = 95.55
+|change = -0.55
+}}
+
+{{Election box informal|
+|votes = 1,615
+|percentage = 4.45
+|change = +0.55
+}}
+
+{{Election box turnout|
+  |votes      = 36,287
+  |percentage = 93.73
+  |change     = -0.26
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Elizabeth Miller (politician)|Elizabeth Miller]]
+|votes = 17,612
+|percentage = 50.63
+|change = +6.95
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Rob Hudson]]
+|votes = 17,171
+|percentage = 49.37
+|change = -6.95
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal VIC
+  |loser      = Labor VIC
+  |swing      = +6.95
+}}
+
+{{Election box end}}
+
+=== Box Hill ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Box Hill|Box Hill]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|party = Liberal VIC
+|votes = 20,415
+|percentage = 58.31
+|change = +8.82
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Chandler
+|party = Labor VIC
+|votes = 8,978
+|percentage = 25.64
+|change = -7.11
+}}
+
+{{Election box candidate AU party|
+|candidate = Timothy Baxter
+|party = Greens VIC
+|votes = 4,952
+|percentage = 14.14
+|change = +0.03
+}}
+
+{{Election box candidate AU party|
+|candidate = Gary Ong
+|party = Family First
+|votes = 666
+|percentage = 1.90
+|change = -0.76
+}}
+
+{{Election box formal|
+|votes = 35,011
+|percentage = 96.81
+|change = +0.13
+}}
+
+{{Election box informal|
+|votes = 1,155
+|percentage = 3.19
+|change = -0.13
+}}
+
+{{Election box turnout|
+  |votes      = 36,166
+  |percentage = 92.98
+  |change     = +0.11
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Robert Clark (Australian politician)|Robert Clark]]
+|votes = 22,346
+|percentage = 63.80
+|change = +8.58
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Peter Chandler
+|votes = 12,677
+|percentage = 36.20
+|change = -8.58
+}}
+
+{{Election box hold AU party|
+   |winner = Liberal VIC
+   |swing = +8.58
+}}
+
+{{Election box end}}
+
+=== Brighton ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Brighton|Brighton]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Louise Asher]]
+|party = Liberal VIC
+|votes = 21,375
+|percentage = 62.51
+|change = +7.60
+}}
+
+{{Election box candidate AU party|
+|candidate = Tom Daley
+|party = Labor VIC
+|votes = 6,661
+|percentage = 19.48
+|change = -6.27
+}}
+
+{{Election box candidate AU party|
+|candidate = Margaret Beavis
+|party = Greens VIC
+|votes = 5,465
+|percentage = 15.98
+|change = +2.69
+}}
+
+{{Election box candidate AU party|
+|candidate = Laurence Giddings
+|party = Family First
+|votes = 353
+|percentage = 1.03
+|change = -0.77
+}}
+
+{{Election box candidate AU party|
+|candidate = A.L. Thompson
+|party = Independent
+|votes = 343
+|percentage = 1.00
+|change = +1.00
+}}
+
+{{Election box formal|
+|votes = 34,197
+|percentage = 96.57
+|change = −0.57
+}}
+
+{{Election box informal|
+|votes = 1,215
+|percentage = 3.43
+|change = +0.57
+}}
+
+{{Election box turnout|
+  |votes      = 35,412
+  |percentage = 92.30
+  |change     = +0.59
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Louise Asher]]
+|votes = 23,091
+|percentage = 67.56
+|change = +6.63
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Tom Daley
+|votes = 11,089
+|percentage = 32.44
+|change = -6.63
+}}
+
+{{Election box hold AU party|
+   |winner = Liberal VIC
+   |swing = +6.63
+}}
+
+{{Election box end}}
+
+=== Broadmeadows ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Broadmeadows|Broadmeadows]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Brumby]]
+|party = Labor VIC
+|votes = 19,125
+|percentage = 62.29
+|change = -5.35
+}}
+
+{{Election box candidate AU party|
+|candidate = Samli Ozturk
+|party = Liberal VIC
+|votes = 7,761
+|percentage = 25.28
+|change = +12.38
+}}
+
+{{Election box candidate AU party|
+|candidate = Jaime De Loma-Osorio
+|party = Greens VIC
+|votes = 2,304
+|percentage = 7.50
+|change = +0.90
+}}
+
+{{Election box candidate AU party|
+|candidate = Kevin Butler
+|party = Democratic Labor
+|votes = 778
+|percentage = 2.53
+|change = +2.53
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Byrne
+|party = Independent
+|votes = 737
+|percentage = 2.40
+|change = +2.40
+}}
+
+{{Election box formal|
+|votes = 30,705
+|percentage = 92.42
+|change = +0.68
+}}
+
+{{Election box informal|
+|votes = 2,517
+|percentage = 7.58
+|change = -0.68
+}}
+
+{{Election box turnout|
+  |votes      = 33,222
+  |percentage = 88.77
+  |change     = -1.65
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[John Brumby]]
+|votes = 21,811
+|percentage = 70.98
+|change = -10.91
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Samli Ozturk
+|votes = 8,919
+|percentage = 29.02
+|change = +10.91
+}}
+
+{{Election box hold AU party
+ |winner = Labor VIC
+ |swing = -10.91
+}}
+
+{{Election box end}}
+
+=== Brunswick ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Brunswick|Brunswick]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jane Garrett]]
+|party = Labor VIC
+|votes = 13,129
+|percentage = 36.02
+|change = -11.74
+}}
+
+{{Election box candidate AU party|
+|candidate = Cyndi Dawes
+|party = Greens VIC
+|votes = 11,023
+|percentage = 30.24
+|change = +0.53
+}}
+
+{{Election box candidate AU party|
+|candidate = Kyle Dadleh
+|party = Liberal VIC
+|votes = 6,209
+|percentage = 17.04
+|change = -0.38
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Phil Cleary]]
+|party = Independent
+|votes = 3,914
+|percentage = 10.74
+|change = +10.74
+}}
+
+{{Election box candidate AU party|
+|candidate = Amy Mulcahy
+|party = Sex Party
+|votes = 1,418
+|percentage = 3.89
+|change = +3.89
+}}
+
+{{Election box candidate AU party|
+|candidate = Trent Hawkins
+|party = Socialist Alliance
+|votes = 405
+|percentage = 1.11
+|change = -0.93
+}}
+
+{{Election box candidate AU party|
+|candidate = Bill Cawte
+|party = Independent
+|votes = 348
+|percentage = 0.95
+|change = +0.95
+}}
+
+{{Election box formal|
+|votes = 36,446
+|percentage = 94.75
+|change = +0.91
+}}
+
+{{Election box informal|
+|votes = 2,018
+|percentage = 5.25
+|change = -0.91
+}}
+
+{{Election box turnout|
+  |votes      = 38,464
+  |percentage = 90.89
+  |change     = +1.61
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jane Garrett]]
+|party = Labor VIC
+|votes = 27,404
+|percentage = 75.2
+|change = -2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Kyle Dadleh
+|party = Liberal VIC
+|votes = 9,042
+|percentage = 24.8
+|change = +2.7
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Jane Garrett]]
+|votes = 19,545
+|percentage = 53.52
+|change = -0.13
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Cyndi Dawes
+|votes = 16,974
+|percentage = 46.48
+|change = +0.13
+}}
+
+{{Election box hold AU party|
+   |winner = Labor VIC
+   |swing = -0.13
+}}
+
+{{Election box end}}
+
+=== Bulleen ===
+
+{{Election box begin |
+|title=[[2010 Victorian state election]]: [[Electoral district of Bulleen|Bulleen]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Nicholas Kotsiras]]
+|party = Liberal VIC
+|votes = 18,849
+|percentage = 59.52
+|change = +6.82
+}}
+
+{{Election box candidate AU party|
+|candidate = Ivan Reid
+|party = Labor VIC
+|votes = 8,533
+|percentage = 26.95
+|change = -6.63
+}}
+
+{{Election box candidate AU party|
+|candidate = Fiona Mackenzie
+|party = Greens VIC
+|votes = 2,712
+|percentage = 8.56
+|change = -0.12
+}}
+
+{{Election box candidate AU party|
+|candidate = Kevin Tan
+|party = Family First
+|votes = 1,030
+|percentage = 3.25
+|change = -1.79
+}}
+
+{{Election box candidate AU party|
+|candidate = Kelvin Eldridge
+|party = Independent
+|votes = 542
+|percentage = 1.71
+|change = +1.71
+}}
+
+{{Election box formal|
+|votes = 31,666
+|percentage = 95.16
+|change = -0.76
+}}
+
+{{Election box informal|
+|votes = 1,611
+|percentage = 4.84
+|change = +0.76
+}}
+
+{{Election box turnout|
+|votes = 33,277
+|percentage = 93.77
+|change = -0.39
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Nicholas Kotsiras]]
+|votes = 20,509
+|percentage = 64.68
+|change = +6.25
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Ivan Reid
+|votes = 11,199
+|percentage = 35.32
+|change = -6.25
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +6.25
+}}
+
+{{Election box end}}
+
+=== Bundoora ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Bundoora|Bundoora]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|party = Labor VIC
+|votes = 14,967
+|percentage = 46.06
+|change = -6.99
+}}
+
+{{Election box candidate AU party|
+|candidate = Goldy Brar
+|party = Liberal VIC
+|votes = 11,859
+|percentage = 36.49
+|change = +6.47
+}}
+
+{{Election box candidate AU party|
+|candidate = Tim Roberts
+|party = Greens VIC
+|votes = 3,285
+|percentage = 10.11
+|change = -0.99
+}}
+
+{{Election box candidate AU party|
+|candidate = Luke Conlon
+|party = Family First
+|votes = 915
+|percentage = 2.82
+|change = -2.06
+}}
+
+{{Election box candidate AU party|
+|candidate = Karen-Joy McColl
+|party = Independent
+|votes = 764
+|percentage = 2.35
+|change = +2.35
+}}
+
+{{Election box candidate AU party|
+|candidate = Catherine O'Farrell
+|party = Democratic Labor
+|votes = 707
+|percentage = 2.18
+|change = +2.18
+}}
+
+{{Election box formal|
+|votes = 32,497
+|percentage = 94.83
+|change = -0.58
+}}
+
+{{Election box informal|
+|votes = 1,770
+|percentage = 5.17
+|change = +0.58
+}}
+
+{{Election box turnout|
+|votes = 34,267
+|percentage = 93.51
+|change = -0.75
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Colin Brooks (politician)|Colin Brooks]]
+|votes = 18,784
+|percentage = 57.69
+|change = -7.43
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Goldy Brar
+|votes = 13,771
+|percentage = 42.31
+|change = +7.43
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -7.43
+}}
+
+{{Election box end}}
+
+=== Burwood ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Burwood|Burwood]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Graham Watt]]
+|party = Liberal VIC
+|votes = 17,500
+|percentage = 49.70
+|change = +8.46
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Bob Stensholt]]
+|party = Labor VIC
+|votes = 11,732
+|percentage = 33.22
+|change = -8.77
+}}
+
+{{Election box candidate AU party|
+|candidate = Emily Cowan
+|party = Greens VIC
+|votes = 4,146
+|percentage = 11.78
+|change = -0.81
+}}
+
+{{Election box candidate AU party|
+|candidate = Eamon Cole-Flynn
+|party = Sex Party
+|votes = 751
+|percentage = 2.13
+|change = +2.13
+}}
+
+{{Election box candidate AU party| 
+|candidate = Lucia De Summa
+|party = Democratic Labor
+|votes = 545
+|percentage = 1.55
+|change = +1.55
+}}
+
+{{Election box candidate AU party|
+|candidate = Iming Chan
+|party = Family First
+|votes = 536
+|percentage = 1.52
+|change = -2.55
+}}
+
+{{Election box formal|
+|votes = 35,210
+|percentage = 96.66
+|change = -0.56
+}}
+
+{{Election box informal|
+|votes = 1,215
+|percentage = 3.34
+|change = +0.56
+}}
+
+{{Election box turnout|
+|votes = 36,245
+|percentage = 93.51
+|change = +0.54
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Graham Watt]]
+|votes = 19,710
+|percentage = 55.86
+|change = +9.59
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Bob Stensholt]]
+|votes = 15,574
+|percentage = 44.14
+|change = -9.59
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +9.59
+}}
+
+{{Election box end}}
+
+=== Carrum ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Carrum|Carrum]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Donna Bauer]]
+|party = Liberal VIC
+|votes = 17,539
+|percentage = 46.37
+|change = +8.27
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Jenny Lindell]]
+|party = Labor VIC
+|votes = 14,430
+|percentage = 38.15
+|change = -9.77
+}}
+
+{{Election box candidate AU party|
+|candidate = Henry Kelsall
+|party = Greens VIC
+|votes = 3,593
+|percentage = 9.50
+|change = +0.60
+}}
+
+{{Election box candidate AU party|
+|candidate = John Churchwood
+|party = Family First
+|votes = 939
+|percentage = 2.48
+|change = -1.10
+}}
+
+{{Election box candidate AU party|
+|candidate = Ewa Losinski
+|party = Democratic Labor
+|votes = 873
+|percentage = 2.31
+|change = +2.31
+}}
+
+{{Election box candidate AU party|
+|candidate = Steven Garland
+|party = Independent
+|votes = 447
+|percentage = 1.18
+|change = +1.18
+}}
+
+{{Election box formal|
+|votes = 37,821
+|percentage = 95.36
+|change = +0.08
+}}
+
+{{Election box informal|
+|votes = 1,840
+|percentage = 4.64
+|change = -0.08
+}}
+
+{{Election box turnout|
+|votes = 39,661
+|percentage = 93.51
+|change = +0.14
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Donna Bauer]]
+|votes = 19,765
+|percentage = 52.21
+|change = +8.90
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Jenny Lindell]]
+|votes = 18,093
+|percentage = 47.79
+|change = -8.90
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +8.90
+}}
+
+{{Election box end}}
+
+=== Caulfield ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Caulfield|Caulfield]]
+}}
+{{Election box candidate AU party|
+|candidate = [[David Southwick]]
+|party = Liberal VIC
+|votes = 19,018
+|percentage = 57.75
+|change = +3.77
+}}
+
+{{Election box candidate AU party|
+|candidate = Heather Abramson
+|party = Labor VIC
+|votes = 7,729
+|percentage = 23.47
+|change = -5.46
+}}
+
+{{Election box candidate AU party|
+|candidate = Phillip Walker
+|party = Greens VIC
+|votes = 5,307
+|percentage = 16.11
+|change = +0.85
+}}
+
+{{Election box candidate AU party|
+|candidate = Eric Labonne
+|party = Family First
+|votes = 490
+|percentage = 1.49
+|change = -0.03
+}}
+
+{{Election box candidate AU party|
+|candidate = Daniel Sapphire
+|party = Independent
+|votes = 227
+|percentage = 0.69
+|change = +0.69
+}}
+
+{{Election box candidate AU party| 
+|candidate = Peter Brohier
+|party = Independent
+|votes = 163
+|percentage = 0.49
+|change = +0.49
+}}
+
+{{Election box formal|
+|votes = 32,934
+|percentage = 96.42
+|change = +0.08
+}}
+
+{{Election box informal|
+|votes = 1,223
+|percentage = 3.58
+|change = -0.08
+}}
+
+{{Election box turnout|
+|votes = 34,157
+|percentage = 90.62
+|change = -0.29
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[David Southwick]]
+|votes = 20,267
+|percentage = 61.53
+|change = +3.90
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Heather Abramson
+|votes = 12,672
+|percentage = 38.47
+|change = -3.90
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +3.90
+}}
+
+{{Election box end}}
+
+=== Clayton ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Clayton|Clayton]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Hong Lim]]
+|party = Labor VIC
+|votes = 15,843
+|percentage = 54.34
+|change = -7.85
+}}
+
+{{Election box candidate AU party|
+|candidate = Justin Scott
+|party = Liberal VIC
+|votes = 8,833
+|percentage = 30.29
+|change = +6.54
+}}
+
+{{Election box candidate AU party|
+|candidate = Matthew Billman
+|party = Greens VIC
+|votes = 2,782
+|percentage = 9.54
+|change = +0.13
+}}
+
+{{Election box candidate AU party| 
+|candidate = Peter Bolling
+|party = Democratic Labor
+|votes = 976
+|percentage = 3.35
+|change = +3.35
+}}
+
+{{Election box candidate AU party|
+|candidate = Darren Reid
+|party = Family First
+|votes = 723
+|percentage = 2.48
+|change = -0.90
+}}
+
+{{Election box formal|
+|votes = 29,157
+|percentage = 94.16
+|change = -0.08
+}}
+
+{{Election box informal|
+|votes = 1,808
+|percentage = 5.84
+|change = +0.08
+}}
+
+{{Election box turnout|
+|votes = 30,965
+|percentage = 91.50
+|change = -2.99
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Hong Lim]]
+|votes = 19,071
+|percentage = 65.31
+|change = -4.96
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Justin Scott
+|votes = 10,129
+|percentage = 34.69
+|change = +4.96
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.96
+}}
+
+{{Election box end}}
+
+=== Cranbourne ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Cranbourne|Cranbourne]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jude Perera]]
+|party = Labor VIC
+|votes = 17,803
+|percentage = 42.49
+|change = -12.61
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Geoff Ablett]]
+|party = Liberal VIC
+|votes = 16,565
+|percentage = 39.53
+|change = +6.50
+}}
+
+{{Election box candidate AU party| 
+|candidate = Hilary Bray
+|party = Greens VIC
+|votes = 3,475
+|percentage = 8.29
+|change = +2.58
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Funke
+|party = Family First
+|votes = 1,410
+|percentage = 3.36
+|change = -2.80
+}}
+
+{{Election box candidate AU party|
+|candidate = Luke O'Connor
+|party = Democratic Labor
+|votes = 1,358
+|percentage = 3.24
+|change = +3.24
+}}
+
+{{Election box candidate AU party|
+|candidate = Amanda Stapledon
+|party = Independent
+|votes = 921
+|percentage = 2.20
+|change = +2.20
+}}
+
+{{Election box candidate AU party|
+|candidate = Bob Halsall
+|party = Independent
+|votes = 372
+|percentage = 0.89
+|change = +0.89
+}}
+
+{{Election box formal|
+|votes = 41,904
+|percentage = 93.83
+|change = -0.52
+}}
+
+{{Election box informal|
+|votes = 2,754
+|percentage = 6.17
+|change = +0.52
+}}
+
+{{Election box turnout|
+|votes = 44,658
+|percentage = 92.89
+|change = -0.67
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Jude Perera]]
+|votes = 21,774
+|percentage = 51.84
+|change = -9.45
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Geoff Ablett]]
+|votes = 20,229
+|percentage = 48.16
+|change = +9.45
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -9.45
+}}
+
+{{Election box end}}
+
+=== Dandenong ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Dandenong|Dandenong]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Pandazopoulos]]
+|party = Labor VIC
+|votes = 14,934
+|percentage = 50.53
+|change = -8.00
+}}
+
+{{Election box candidate AU party|
+|candidate = Dale Key
+|party = Liberal VIC
+|votes = 8,658
+|percentage = 29.29
+|change = +4.38
+}}
+
+{{Election box candidate AU party|
+|candidate = Matthew Kirwan
+|party = Greens VIC
+|votes = 2,591
+|percentage = 8.77
+|change = +0.50
+}}
+
+{{Election box candidate AU party|
+|candidate = Christopher Blackburn
+|party = Democratic Labor
+|votes = 2,037
+|percentage = 6.89
+|change = +6.89
+}}
+
+{{Election box candidate AU party|
+|candidate = Damien Latcham
+|party = Family First
+|votes = 1,337
+|percentage = 4.52
+|change = -3.77
+}}
+
+{{Election box formal|
+|votes = 29,557
+|percentage = 92.57
+|change = -0.50
+}}
+
+{{Election box informal|
+|votes = 2,373
+|percentage = 7.43
+|change = +0.50
+}}
+
+{{Election box turnout|
+|votes = 31,930
+|percentage = 89.86
+|change = -1.29
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[John Pandazopoulos]]
+|votes = 18,887
+|percentage = 63.87
+|change = -4.80
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Dale Key
+|votes = 10,686
+|percentage = 36.13
+|change = +4.80
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.80
+}}
+
+{{Election box end}}
+
+=== Derrimut ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Derrimut|Derrimut]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Telmo Languiller]]
+|party = Labor VIC
+|votes = 17,076
+|percentage = 49.83
+|change = -13.61
+}}
+
+{{Election box candidate AU party|
+|candidate = Wayne Tseng
+|party = Liberal VIC
+|votes = 7,971
+|percentage = 23.26
+|change = +4.34
+}}
+
+{{Election box candidate AU party|
+|candidate = Geraldine Brooks
+|party = Greens VIC
+|votes = 5,783
+|percentage = 16.88
+|change = +8.89
+}}
+
+{{Election box candidate AU party|
+|candidate = Colin Moyle
+|party = Family First
+|votes = 2,001
+|percentage = 5.84
+|change = -1.60
+}}
+
+{{Election box candidate AU party|
+|candidate = Michael Deverala
+|party = Democratic Labor
+|votes = 1,436
+|percentage = 4.19
+|change = +4.19
+}}
+
+{{Election box formal|
+|votes = 34,267
+|percentage = 92.18
+|change = +0.69
+}}
+
+{{Election box informal|
+|votes = 2,906
+|percentage = 7.89
+|change = -0.69
+}}
+
+{{Election box turnout|
+|votes = 37,173
+|percentage = 91.01
+|change = -0.64
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Telmo Languiller]]
+|votes = 22,123
+|percentage = 64.35
+|change = -9.95
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Wayne Tseng
+|votes = 12,254
+|percentage = 35.65
+|change = +9.95
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -9.95
+}}
+
+{{Election box end}}
+
+=== Doncaster ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Doncaster|Doncaster]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mary Wooldridge]]
+|party = Liberal VIC
+|votes = 20,417
+|percentage = 62.73
+|change = +12.18
+}}
+
+{{Election box candidate AU party|
+|candidate = Charles Pick
+|party = Labor VIC
+|votes = 8,500
+|percentage = 26.12
+|change = -6.55
+}}
+
+{{Election box candidate AU party|
+|candidate = Nick Carson
+|party = Greens VIC
+|votes = 2,616
+|percentage = 8.04
+|change = +0.64
+}}
+
+{{Election box candidate AU party|
+|candidate = Ken Smithies
+|party = Family First
+|votes = 1,015
+|percentage = 3.12
+|change = -1.16
+}}
+
+{{Election box formal|
+|votes = 32,548
+|percentage = 95.28
+|change = -0.73
+}}
+
+{{Election box informal|
+|votes = 1,614
+|percentage = 4.72
+|change = +0.73
+}}
+
+{{Election box turnout|
+|votes = 34,162
+|percentage = 93.54
+|change = +0.00
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Mary Wooldridge]]
+|votes = 22,020
+|percentage = 67.61
+|change = +9.49
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Charles Pick
+|votes = 10,549
+|percentage = 32.39
+|change = -9.49
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +9.49
+}}
+
+{{Election box end}}
+
+=== Eltham ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Eltham|Eltham]]
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Hart
+|party = Liberal VIC
+|votes = 16,047
+|percentage = 44.87
+|change = +5.68
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Steve Herbert]]
+|party = Labor VIC
+|votes = 13,792
+|percentage = 38.57
+|change = -5.85
+}}
+
+{{Election box candidate AU party|
+|candidate = James Searle
+|party = Greens VIC
+|votes = 4,747
+|percentage = 13.27
+|change = -0.13
+}}
+
+{{Election box candidate AU party|
+|candidate = Shane Porter
+|party = Family First
+|votes = 619
+|percentage = 1.73
+|change = -1.27
+}}
+
+{{Election box candidate AU party|
+|candidate = Trudi Aiashi
+|party = Democratic Labor
+|votes = 557
+|percentage = 1.56
+|change = +1.56
+}}
+
+{{Election box formal|
+|votes = 35,762
+|percentage = 95.99
+|change = -0.72
+}}
+
+{{Election box informal|
+|votes = 1,494
+|percentage = 4.01
+|change = +0.72
+}}
+
+{{Election box turnout|
+|votes = 37,256
+|percentage = 94.58
+|change = -0.03
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Steve Herbert]]
+|votes = 18,184
+|percentage = 50.80
+|change = -5.68
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Andrew Hart
+|votes = 17,612
+|percentage = 49.20
+|change = +5.68
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -5.68
+}}
+
+{{Election box end}}
+
+=== Essendon ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Essendon|Essendon]]
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Gauci
+|party = Liberal VIC
+|votes = 12,983
+|percentage = 36.83
+|change = +3.53
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Justin Madden]]
+|party = Labor VIC
+|votes = 12,867
+|percentage = 36.50
+|change = -13.37
+}}
+
+{{Election box candidate AU party|
+|candidate = Rose Iser
+|party = Greens VIC
+|votes = 5,816
+|percentage = 16.50
+|change = +4.34
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Giuliano
+|party = Independent
+|votes = 2,540
+|percentage = 7.21
+|change = +7.21
+}}
+
+{{Election box candidate AU party|
+|candidate = Sarah Notaro
+|party = Democratic Labor
+|votes = 1,047
+|percentage = 2.97
+|change = +2.97
+}}
+
+{{Election box formal|
+|votes = 35,253
+|percentage = 95.97
+|change = +0.72
+}}
+
+{{Election box informal|
+|votes = 1,480
+|percentage = 4.03
+|change = -0.72
+}}
+
+{{Election box turnout|
+|votes = 36,733
+|percentage = 92.17
+|change = +0.44
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Justin Madden]]
+|votes = 18,224
+|percentage = 51.66
+|change = -10.04
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Rebecca Gauci
+|votes = 17,051
+|percentage = 48.34
+|change = +10.04
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -10.04
+}}
+
+{{Election box end}}
+
+=== Evelyn ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Evelyn|Evelyn]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Christine Fyffe]]
+|party = Liberal VIC
+|votes = 20,612
+|percentage = 56.77
+|change = +10.92
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Harris
+|party = Labor VIC
+|votes = 10,677
+|percentage = 29.41
+|change = -8.92
+}}
+
+{{Election box candidate AU party|
+|candidate = Tania Giles
+|party = Greens VIC
+|votes = 2,799
+|percentage = 7.71
+|change = +0.70
+}}
+
+{{Election box candidate AU party|
+|candidate = David Szabo
+|party = Family First
+|votes = 1,245
+|percentage = 3.43
+|change = -3.96
+}}
+
+{{Election box candidate AU party|
+|candidate = Craig Jenkin
+|party = Country Alliance
+|votes = 972
+|percentage = 2.68
+|change = +2.68
+}}
+
+{{Election box formal|
+|votes = 36,305
+|percentage = 95.45
+|change = -0.18
+}}
+
+{{Election box informal|
+|votes = 1,729
+|percentage = 4.55
+|change = +0.18
+}}
+
+{{Election box turnout|
+|votes = 38,034
+|percentage = 94.64
+|change = +0.33
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Christine Fyffe]]
+|votes = 23,095
+|percentage = 63.48
+|change = +10.68
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Peter Harris
+|votes = 13,286
+|percentage = 36.52
+|change = -10.68
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +10.68
+}}
+
+{{Election box end}}
+
+=== Ferntree Gully ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Ferntree Gully|Ferntree Gully]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Nick Wakeling]]
+|party = Liberal VIC
+|votes = 22,020
+|percentage = 55.54
+|change = +11.38
+}}
+
+{{Election box candidate AU party|
+|candidate = Josh Cullinan
+|party = Labor VIC
+|votes = 11,768
+|percentage = 29.68
+|change = -12.39
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Bullock
+|party = Greens VIC
+|votes = 2,850
+|percentage = 7.19
+|change = +0.08
+}}
+
+{{Election box candidate AU party|
+|candidate = Martin Leahy
+|party = Sex Party
+|votes = 1,492
+|percentage = 3.76
+|change = +3.76
+}}
+
+{{Election box candidate AU party|
+|candidate = Allister Rouse
+|party = Family First
+|votes = 957
+|percentage = 2.41
+|change = -2.15
+}}
+
+{{Election box candidate AU party|
+|candidate = Tanya Murphy
+|party = Democratic Labor
+|votes = 560
+|percentage = 1.41
+|change = +1.41
+}}
+
+{{Election box formal|
+|votes = 39,467
+|percentage = 94.77
+|change = +0.10
+}}
+
+{{Election box informal|
+|votes = 2,189
+|percentage = 5.23
+|change = -0.10
+}}
+
+{{Election box turnout|
+|votes = 41,836
+|percentage = 94.62
+|change = +0.16
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Nick Wakeling]]
+|votes = 24,591
+|percentage = 62.00
+|change = +11.96
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Josh Cullinan
+|votes = 15,070
+|percentage = 38.00
+|change = -11.96
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +11.96
+}}
+
+{{Election box end}}
+
+=== Footscray ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Footscray|Footscray]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Marsha Thomson]]
+|votes = 14,611
+|percentage = 42.61
+|change = -9.88
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Ken Betts
+|votes = 8,703
+|percentage = 25.38
+|change = +8.67
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Janet Rice]]
+|votes = 7,126
+|percentage = 20.78
+|change = +8.67
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Catherine Cumming]]
+|votes = 3,240
+|percentage = 9.45
+|change = -5.45
+}}
+
+{{Election box candidate AU party|
+|party = Socialist Alliance
+|candidate = Margarita Windisch
+|votes = 614
+|percentage = 1.79
+|change = +0.33
+}}
+
+{{Election box formal|
+|votes = 34,294
+|percentage = 94.52
+|change = +1.37
+}}
+
+{{Election box informal|
+|votes = 1,989
+|percentage = 5.48
+|change = -1.37
+}}
+
+{{Election box turnout|
+|votes = 36,283
+|percentage = 90.06
+|change = -0.27
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Marsha Thomson]]
+|votes = 22,637
+|percentage = 66.26
+|change = -8.41
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Ken Betts
+|votes = 11,529
+|percentage = 33.74
+|change = +8.41
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -8.41
+}}
+
+{{Election box end}}
+
+=== Forest Hill ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Forest Hill|Forest Hill]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Neil Angus]]
+|votes = 16,043
+|percentage = 48.62
+|change = +4.28
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Kirstie Marshall]]
+|votes = 12,796
+|percentage = 38.78
+|change = -3.29
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Andrew Henley
+|votes = 2,501
+|percentage = 7.58
+|change = -1.06
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Ivan Stratov
+|votes = 632
+|percentage = 1.92
+|change = -3.03
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Daniel Irwin
+|votes = 614
+|percentage = 1.86
+|change = +1.86
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = James Fung
+|votes = 411
+|percentage = 1.25
+|change = +1.25
+}}
+
+{{Election box formal|
+|votes = 32,997
+|percentage = 96.29
+|change = -0.09
+}}
+
+{{Election box informal|
+|votes = 1,271
+|percentage = 3.71
+|change = +0.09
+}}
+
+{{Election box turnout|
+|votes = 34,268
+|percentage = 94.11
+|change = -0.06
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Neil Angus]]
+|votes = 17,550
+|percentage = 53.17
+|change = +3.94
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Kirstie Marshall]]
+|votes = 15,458
+|percentage = 46.83
+|change = -3.94
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +3.94
+}}
+
+{{Election box end}}
+
+=== Frankston ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Frankston|Frankston]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Geoff Shaw (politician)|Geoff Shaw]]
+|votes = 14,899
+|percentage = 46.79
+|change = +6.03
+}}
+
+{{Election box candidate AU party| 
+|party = Labor VIC
+|candidate = [[Alistair Harkness]]
+|votes = 11,603
+|percentage = 36.44
+|change = -7.03
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Simon Tiller
+|votes = 2,673
+|percentage = 8.39
+|change = -1.59
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Shem Bennett
+|votes = 797
+|percentage = 2.50
+|change = +2.50
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Denise De Graaff
+|votes = 753
+|percentage = 2.36
+|change = +2.36
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Quinn McCormack
+|votes = 652
+|percentage = 2.05
+|change = +2.05
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Michael Pleiter
+|votes = 467
+|percentage = 1.47
+|change = -2.49
+}}
+
+{{Election box formal|
+|votes = 31,844
+|percentage = 95.24
+|change = -0.53
+}}
+
+{{Election box informal|
+|votes = 1,591
+|percentage = 4.76
+|change = +0.53
+}}
+
+{{Election box turnout|
+|votes = 33,435
+|percentage = 92.04
+|change = -0.77
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Geoff Shaw (politician)|Geoff Shaw]]
+|votes = 16,523
+|percentage = 51.71
+|change = +4.42
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Alistair Harkness]]
+|votes = 15,433
+|percentage = 48.29
+|change = -4.42
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +4.42
+}}
+
+{{Election box end}}
+
+=== Geelong ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Geelong|Geelong]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Alastair Thomson
+|votes = 15,472
+|percentage = 43.01
+|change = +7.66
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Ian Trezise]]
+|votes = 14,809
+|percentage = 41.17
+|change = -7.82
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Bruce Lindsay
+|votes = 4,131
+|percentage = 11.48
+|change = +2.38
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Len Lengyel
+|votes = 688
+|percentage = 1.91
+|change = -2.92
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Samantha Schultz
+|votes = 444
+|percentage = 1.23
+|change = +1.23
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Matthew Schmidt
+|votes = 430
+|percentage = 1.20
+|change = +1.20
+}}
+
+{{Election box formal|
+|votes = 35,974
+|percentage = 95.93
+|change = -0.37
+}}
+
+{{Election box informal|
+|votes = 1,528
+|percentage = 4.07
+|change = +0.37
+}}
+
+{{Election box turnout|
+|votes = 37,502
+|percentage = 93.61
+|change = +1.56
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Ian Trezise]]
+|votes = 18,702
+|percentage = 51.98
+|change = -6.35
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Alastair Thomson
+|votes = 17,275
+|percentage = 48.02
+|change = +6.35
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -6.35
+}}
+
+{{Election box end}}
+
+=== Gembrook ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Gembrook|Gembrook]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Brad Battin]]
+|votes = 18,427
+|percentage = 47.93
+|change = +7.77
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tammy Lobato]]
+|votes = 12,638
+|percentage = 32.87
+|change = -6.35
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Brent Hall
+|votes = 3,689
+|percentage = 9.60
+|change = -1.42
+}}
+
+{{Election box candidate AU party| 
+|party = Family First
+|candidate = Rebecca Filliponi
+|votes = 1,032
+|percentage = 2.68
+|change = -1.08
+}}
+
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = Peter McConachy
+|votes = 904
+|percentage = 2.35
+|change = -1.60
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Alex Krstic
+|votes = 871
+|percentage = 2.27
+|change = +2.27
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Larry Norman
+|votes = 372
+|percentage = 0.97
+|change = +0.97
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Hayden Ostrom Brown
+|votes = 227
+|percentage = 0.59
+|change = +0.59
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Frank Dean
+|votes = 145
+|percentage = 0.38
+|change = -0.40
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Robert Belcher
+|votes = 142
+|percentage = 0.37
+|change = +0.37
+}}
+
+{{Election box formal|
+|votes = 38,447
+|percentage = 94.20
+|change = -1.54
+}}
+
+{{Election box informal|
+|votes = 2,366
+|percentage = 5.80
+|change = +1.54
+}}
+
+{{Election box turnout|
+|votes = 40,813
+|percentage = 94.02
+|change = +0.03
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Brad Battin]]
+|votes = 21,926
+|percentage = 56.75
+|change = +7.35
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tammy Lobato]]
+|votes = 16,707
+|percentage = 43.25
+|change = -7.35
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +7.35
+}}
+
+{{Election box end}}
+
+=== Gippsland East ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Gippsland East|Gippsland East]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Tim Bull]]
+|votes = 16,987
+|percentage = 45.12
+|change = +26.32
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Craig Ingram]]
+|votes = 9,528
+|percentage = 25.31
+|change = -13.11
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Sonia Buckley
+|votes = 5,368
+|percentage = 14.26
+|change = -7.53
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Gregg Cook
+|votes = 2,821
+|percentage = 7.49
+|change = -4.16
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Jill Redwood
+|votes = 1,976
+|percentage = 5.25
+|change = +0.33
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Deborah Meester
+|votes = 972
+|percentage = 2.58
+|change = +2.58
+}}
+
+{{Election box formal|
+|votes = 37,652
+|percentage = 96.81
+|change = +0.94
+}}
+
+{{Election box informal|
+|votes = 1,242
+|percentage = 3.19
+|change = -0.94
+}}
+
+{{Election box turnout|
+|votes = 38,894
+|percentage = 93.91
+|change = +1.09
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Bull]]
+|party = Nationals VIC
+|votes = 27,529
+|percentage = 73.1
+|change = +9.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Gregg Cook
+|party = Labor VIC
+|votes = 10,123
+|percentage = 26.9
+|change = -9.6
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Tim Bull]]
+|votes = 23,403
+|percentage = 62.06
+|change = +20.53
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Craig Ingram]]
+|votes = 14,305
+|percentage = 37.94
+|change = -20.53
+}}
+
+{{Election box gain AU party|
+|winner = Nationals VIC
+|loser = Independent
+|swing = +20.53
+}}
+
+{{Election box end}}
+
+=== Gippsland South ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Gippsland South|Gippsland South]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Peter Ryan (politician)|Peter Ryan]]
+|votes = 22,479
+|percentage = 63.82
+|change = +22.36
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Steve Boyce
+|votes = 6,647
+|percentage = 18.87
+|change = -3.37
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Kate Jackson
+|votes = 3,495
+|percentage = 9.92
+|change = +3.26
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = John Hirt
+|votes = 2,602
+|percentage = 7.39
+|change = +7.39
+}}
+
+{{Election box formal|
+|votes = 35,223
+|percentage = 95.62
+|change = +0.24
+}}
+
+{{Election box informal|
+|votes = 1,615
+|percentage = 4.38
+|change = -0.24
+}}
+
+{{Election box turnout|
+|votes = 36,838
+|percentage = 93.94
+|change = +0.30
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Peter Ryan (politician)|Peter Ryan]]
+|votes = 25,573
+|percentage = 72.59
+|change = +6.86
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Steve Boyce
+|votes = 9,655
+|percentage = 27.41
+|change = -6.86
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = +6.86
+}}
+
+{{Election box end}}
+
+=== Hastings ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Hastings|Hastings]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Neale Burgess]]
+|votes = 21,656
+|percentage = 54.10
+|change = +9.58
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Steve Hosking
+|votes = 12,262
+|percentage = 30.63
+|change = -9.78
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Catherine Manning
+|votes = 3,073
+|percentage = 7.68
+|change = +0.66
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Joe Mavrikos
+|votes = 994
+|percentage = 2.48
+|change = +2.48
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Melanie Marcin
+|votes = 775
+|percentage = 1.94
+|change = -2.89
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Dan Martin
+|votes = 670
+|percentage = 1.67
+|change = +1.67
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Rob Jones
+|votes = 381
+|percentage = 0.95
+|change = +0.95
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Aldona Martin
+|votes = 218
+|percentage = 0.54
+|change = +0.54
+}}
+
+{{Election box formal|
+|votes = 40,029
+|percentage = 94.44
+|change = -1.64
+}}
+
+{{Election box informal|
+|votes = 2,356
+|percentage = 5.56
+|change = +1.64
+}}
+
+{{Election box turnout|
+|votes = 42,385
+|percentage = 93.78
+|change = -0.59
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Neale Burgess]]
+|votes = 24,379
+|percentage = 60.78
+|change = +9.79
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Steve Hosking
+|votes = 15,278
+|percentage = 39.22
+|change = -9.79
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +9.79
+}}
+
+{{Election box end}}
+
+=== Hawthorn ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Hawthorn|Hawthorn]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Ted Baillieu]]
+|votes = 21,036
+|percentage = 60.89
+|change = +4.83
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John McNally
+|votes = 7,218
+|percentage = 20.89
+|change = -4.81
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Jenny Henty
+|votes = 5,883
+|percentage = 17.03
+|change = +0.78
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Peter Grounds
+|votes = 409
+|percentage = 1.18
+|change = -0.80
+}}
+
+{{Election box formal|
+|votes = 34,546
+|percentage = 97.06
+|change = -0.36
+}}
+
+{{Election box informal|
+|votes = 1,047
+|percentage = 2.94
+|change = +0.36
+}}
+
+{{Election box turnout|
+|votes = 35,593
+|percentage = 91.85
+|change = +1.02
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Ted Baillieu]]
+|votes = 23,060
+|percentage = 66.74
+|change = +4.48
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John McNally
+|votes = 11,493
+|percentage = 33.26
+|change = -4.48
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +4.48
+}}
+
+{{Election box end}}
+
+=== Ivanhoe ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Ivanhoe|Ivanhoe]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Carl Ziebell
+|votes = 14,413
+|percentage = 41.98
+|change = +10.17
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Anthony Carbines]]
+|votes = 12,140
+|percentage = 35.36
+|change = -6.43
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Paul Kennedy
+|votes = 6,240
+|percentage = 18.18
+|change = +3.69
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Stephen Smith
+|votes = 1,185
+|percentage = 3.45
+|change = +3.45
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Gerrit Schorel-Hlavka
+|votes = 351
+|percentage = 1.02
+|change = +1.02
+}}
+
+{{Election box formal|
+|votes = 34,329
+|percentage = 95.51
+|change = +0.05
+}}
+
+{{Election box informal|
+|votes = 1,613
+|percentage = 4.49
+|change = -0.05
+}}
+
+{{Election box turnout
+|votes = 35,942
+|percentage = 92.68
+|change = -0.21
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Anthony Carbines]]
+|votes = 17,755
+|percentage = 51.68
+|change = -7.19
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Carl Ziebell
+|votes = 16,599
+|percentage = 48.32
+|change = +7.19
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -7.19
+}}
+
+{{Election box end}}
+
+=== Keilor ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Keilor|Keilor]]
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Natalie Hutchins]]
+|votes = 22,943
+|percentage = 49.84
+|change = -8.61
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Damon Ryder
+|votes = 14,367
+|percentage = 31.21
+|change = +6.32
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Lisa Asbury
+|votes = 3,625
+|percentage = 7.88
+|change = -0.58
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Scott Amberley
+|votes = 2,627
+|percentage = 5.71
+|change = -2.49
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Harpreet Walia
+|votes = 2,468
+|percentage = 5.36
+|change = +5.36
+}}
+
+{{Election box formal|
+|votes = 46,030
+|percentage = 92.93
+|change = -0.78
+}}
+
+{{Election box informal|
+|votes = 3,502
+|percentage = 7.07
+|change = +0.78
+}}
+
+{{Election box turnout|
+|votes = 49,532
+|percentage = 93.72
+|change = -0.12
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Natalie Hutchins]]
+|votes = 27,788
+|percentage = 60.33
+|change = -9.08
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Damon Ryder
+|votes = 18,269
+|percentage = 39.67
+|change = +9.08
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -9.08
+}}
+
+{{Election box end}}
+
+=== Kew ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Kew|Kew]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Andrew McIntosh (Australian politician)|Andrew McIntosh]]
+|votes = 19,878
+|percentage = 60.09
+|change = +6.35
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Kate Jackson
+|votes = 7,750
+|percentage = 23.43
+|change = -3.96
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Emma Henley
+|votes = 4,879
+|percentage = 14.75
+|change = -1.34
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Timothy Hunter
+|votes = 576
+|percentage = 1.74
+|change = -0.21
+}}
+
+{{Election box formal|
+|votes = 33,083
+|percentage = 96.65
+|change = -0.64
+}}
+
+{{Election box informal|
+|votes = 1,145
+|percentage = 3.35
+|change = +0.64
+}}
+
+{{Election box turnout|
+|votes = 34,228
+|percentage = 92.75
+|change = +1.12
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Andrew McIntosh (Australian politician)|Andrew McIntosh]]
+|votes = 21,560
+|percentage = 65.19
+|change = +5.63
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Kate Jackson
+|votes = 11,512
+|percentage = 34.81
+|change = -5.63
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +5.63
+}}
+
+{{Election box end}}
+
+=== Kilsyth ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Kilsyth|Kilsyth]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[David Hodgett]]
+|votes = 19,348
+|percentage = 52.85
+|change = +9.23
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Vicki Setches
+|votes = 11,172
+|percentage = 30.52
+|change = -8.37
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Justin-Paul Sammons
+|votes = 2,913
+|percentage = 7.96
+|change = -0.66
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Daniel Harrison
+|votes = 1,165
+|percentage = 3.18
+|change = -3.56
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Sam Haughton-Greene
+|votes = 1,145
+|percentage = 3.13
+|change = +3.13
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Shane McKenzie
+|votes = 546
+|percentage = 1.49
+|change = +1.49
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Reinhard Dekter
+|votes = 319
+|percentage = 0.87
+|change = +0.87
+}}
+
+{{Election box formal|
+|votes = 36,608
+|percentage = 95.45
+|change = -0.63
+}}
+
+{{Election box informal|
+|votes = 1,744
+|percentage = 4.55
+|change = +0.63
+}}
+
+{{Election box turnout|
+|votes = 38,352
+|percentage = 94.40
+|change = +0.48
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[David Hodgett]]
+|votes = 19,348
+|percentage = 60.40
+|change = +10.13
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Vicki Setches
+|votes = 14,503
+|percentage = 39.60
+|change = -10.13
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +10.13
+}}
+
+{{Election box end}}
+
+=== Kororoit ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Kororoit|Kororoit]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Marlene Kairouz]]
+|votes = 19,891
+|percentage = 55.82
+|change = +7.82
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Goran Kesic
+|votes = 8,912
+|percentage = 25.01
+|change = +3.98
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Anastasia Smietanka
+|votes = 3,513
+|percentage = 9.86
+|change = +5.23
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Kathy Majdlik
+|votes = 1,888
+|percentage = 5.30
+|change = +5.30
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Glenn Rozec
+|votes = 1,432
+|percentage = 4.02
+|change = +4.02
+}}
+
+{{Election box formal|
+|votes = 35,636
+|percentage = 92.05
+|change = -1.64
+}}
+
+{{Election box informal|
+|votes = 3,076
+|percentage = 7.95
+|change = +1.64
+}}
+
+{{Election box turnout|
+|votes = 38,712
+|percentage = 91.09
+|change = +7.78
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Marlene Kairouz]]
+|votes = 24,453
+|percentage = 68.58
+|change = -6.98
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Goran Kesic
+|votes = 11,203
+|percentage = 31.42
+|change = +6.98
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -6.98
+}}
+
+{{Election box end}}
+
+=== Lara ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Lara|Lara]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[John Eren]]
+|votes = 20,778
+|percentage = 53.61
+|change = -5.59
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Robert Eyton
+|votes = 11,366
+|percentage = 29.33
+|change = +3.39
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Rob Leach
+|votes = 3,401
+|percentage = 8.77
+|change = +2.12
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Glenn Colla
+|votes = 2,324
+|percentage = 6.00
+|change = -2.21
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Keith McDermott
+|votes = 889
+|percentage = 2.29
+|change = +2.29
+}}
+
+{{Election box formal|
+|votes = 38,758
+|percentage = 94.23
+|change = +0.25
+}}
+
+{{Election box informal|
+|votes = 2,373
+|percentage = 5.77
+|change = -0.25
+}}
+
+{{Election box turnout|
+|votes = 41,131
+|percentage = 93.29
+|change = +0.68
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[John Eren]]
+|votes = 25,299
+|percentage = 65.40
+|change = -2.53
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Robert Eyton
+|votes = 13,387
+|percentage = 34.60
+|change = +2.53
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -2.53
+}}
+
+{{Election box end}}
+
+=== Lowan ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Lowan|Lowan]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Hugh Delahunty]]
+|votes = 23,702
+|percentage = 67.42
+|change = +19.75
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Mandy Kirsopp
+|votes = 7,783
+|percentage = 22.14
+|change = -0.23
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Ben Wilkie
+|votes = 1,966
+|percentage = 5.59
+|change = +1.34
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Randall Reimer
+|votes = 1,704
+|percentage = 4.85
+|change = +1.50
+}}
+
+{{Election box formal|
+|votes = 35,155
+|percentage = 96.27
+|change = -0.15
+}}
+
+{{Election box informal|
+|votes = 1,363
+|percentage = 3.73
+|change = +0.15
+}}
+
+{{Election box turnout|
+|votes = 36,518
+|percentage = 94.91
+|change = +0.17
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Hugh Delahunty]]
+|votes = 25,337
+|percentage = 72.08
+|change = 0.00
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Mandy Kirsopp
+|votes = 9,812
+|percentage = 27.92
+|change = 0.00
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = 0.00
+}}
+
+{{Election box end}}
+
+=== Lyndhurst ===
+
+{{Election box begin|
+|title=[[2010 Victorian state election]]: [[Electoral district of Lyndhurst|Lyndhurst]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tim Holding]]
+|votes = 19,820
+|percentage = 55.47
+|change = -9.82
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Tony Holland
+|votes = 9,946
+|percentage = 27.83
+|change = +5.14
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Nina Springle]]
+|votes = 2,191
+|percentage = 6.13
+|change = +1.72
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Heather Wheatley
+|votes = 1,744
+|percentage = 4.88
+|change = -1.54
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Hung Vo
+|votes = 1,277
+|percentage = 3.57
+|change = +3.57
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Yien Wang
+|votes = 444
+|percentage = 1.24
+|change = +1.24
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Gordon Ford
+|votes = 311
+|percentage = 0.87
+|change = -0.31
+}}
+
+{{Election box formal|
+|votes = 35,733
+|percentage = 92.94
+|change = -0.43
+}}
+
+{{Election box informal|
+|votes = 2,715
+|percentage = 7.06
+|change = +0.43
+}}
+
+{{Election box turnout|
+|votes = 38,448
+|percentage = 92.47
+|change = -0.21
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tim Holding]]
+|votes = 22,912
+|percentage = 63.91
+|change = -7.57
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Tony Holland
+|votes = 12,941
+|percentage = 36.09
+|change = +7.57
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -7.57
+}}
+
+{{Election box end}}
+
+=== Macedon ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Macedon|Macedon]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Tristan Weston
+|votes = 18,141
+|percentage = 42.32
+|change = +11.01
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Joanne Duncan (politician)|Joanne Duncan]]
+|votes = 17,282
+|percentage = 40.31
+|change = -5.06
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Nicky Haslinghouse
+|votes = 3,613
+|percentage = 8.43
+|change = +0.37
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Judith Hungerford
+|votes = 1,049
+|percentage = 2.45
+|change = -0.15
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Mahinda Samararatna
+|votes = 886
+|percentage = 2.07
+|change = +2.07
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Sharon Lane
+|votes = 700
+|percentage = 1.63
+|change = +1.63
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Gavin Greaves
+|votes = 683
+|percentage = 1.59
+|change = +1.59
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Lorraine Beyer
+|votes = 516
+|percentage = 1.20
+|change = +1.20
+}}
+
+{{Election box formal|
+|votes = 42,870
+|percentage = 94.81
+|change = -1.40
+}}
+
+{{Election box informal|
+|votes = 2,349
+|percentage = 5.19
+|change = +1.40
+}}
+
+{{Election box turnout|
+|votes = 45,219
+|percentage = 94.51
+|change = -0.27
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Joanne Duncan (politician)|Joanne Duncan]]
+|votes = 22,061
+|percentage = 51.27
+|change = -6.90
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Tristan Weston
+|votes = 20,970
+|percentage = 48.73
+|change = +6.90
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -6.90
+}}
+
+{{Election box end}}
+
+=== Malvern ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Malvern|Malvern]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|votes = 22,160
+|percentage = 65.29
+|change = +8.41
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Nick Voulanas
+|votes = 6,584
+|percentage = 19.40
+|change = -7.75
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Sam Hibbins]]
+|votes = 4,807
+|percentage = 14.16
+|change = +1.60
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Miranda de la Masse-Homsy
+|votes = 390
+|percentage = 1.15
+|change = -0.39
+}}
+
+{{Election box formal|
+|votes = 33,941
+|percentage = 96.84
+|change = -0.19
+}}
+
+{{Election box informal|
+|votes = 1,109
+|percentage = 3.16
+|change = +0.19
+}}
+
+{{Election box turnout|
+|votes = 35,050
+|percentage = 92.73
+|change = +6.01
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Michael O'Brien (Victorian politician)|Michael O'Brien]]
+|votes = 23,881
+|percentage = 70.44
+|change = +9.12
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Nick Voulanas
+|votes = 10,023
+|percentage = 29.56
+|change = -9.12
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +9.12
+}}
+
+{{Election box end}}
+
+=== Melbourne ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Melbourne|Melbourne]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Bronwyn Pike]]
+|votes = 13,116
+|percentage = 35.67
+|change = -8.89
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Brian Walters]]
+|votes = 11,735
+|percentage = 31.92
+|change = +4.51
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Luke Martin
+|votes = 10,281
+|percentage = 27.96
+|change = +5.88
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Rory Killen
+|votes = 1,061
+|percentage = 2.89
+|change = +2.89
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Peter Lazzari
+|votes = 231
+|percentage = 0.63
+|change = +0.63
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = John Perkins
+|votes = 201
+|percentage = 0.55
+|change = +0.55
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Maxine Fensom
+|votes = 142
+|percentage = 0.39
+|change = +0.39
+}}
+
+{{Election box formal|
+|votes = 36,767
+|percentage = 96.31
+|change = -0.01
+}}
+
+{{Election box informal|
+|votes = 1,409
+|percentage = 3.69
+|change = +0.01
+}}
+
+{{Election box turnout|
+|votes = 38,176
+|percentage = 86.93
+|change = +2.09
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Bronwyn Pike]]
+|votes = 23,683
+|percentage = 64.41
+|change = -7.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Luke Martin
+|votes = 13,084
+|percentage = 35.59
+|change = +7.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Bronwyn Pike]]
+|votes = 20,510
+|percentage = 55.76
+|change = +3.88
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Brian Walters]]
+|votes = 16,273
+|percentage = 44.24
+|change = -3.88
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +3.88
+}}
+
+{{Election box end}}
+
+=== Melton ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Melton|Melton]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Don Nardella]]
+|votes = 18,520
+|percentage = 49.44
+|change = -5.00
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Braidy Kean
+|votes = 11,615
+|percentage = 31.01
+|change = +3.17
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Katrina Bradfield
+|votes = 3,247
+|percentage = 8.67
+|change = +2.24
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Samir Sabeh
+|votes = 1,431
+|percentage = 3.82
+|change = -2.80
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Matt DeLeon
+|votes = 1,260
+|percentage = 3.36
+|change = +3.36
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance 
+|candidate = Sav Mangion
+|votes = 893
+|percentage = 2.38
+|change = +2.38
+}}
+
+{{Election box candidate AU party|
+|party = Socialist Alliance
+|candidate = Ron Guy
+|votes = 494
+|percentage = 1.32
+|change = +1.32
+}}
+
+{{Election box formal| 
+|votes = 37,460
+|percentage = 92.75
+|change = -1.35
+}}
+
+{{Election box informal|
+|votes = 2,926
+|percentage = 7.25
+|change = +1.35
+}}
+
+{{Election box turnout|
+|votes = 40,386
+|percentage = 92.55
+|change = -0.49
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Don Nardella]]
+|votes = 23,525
+|percentage = 62.78
+|change = -0.76
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Braidy Kean
+|votes = 13,947
+|percentage = 37.22
+|change = +0.76
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -0.76
+}}
+
+{{Election box end}}
+
+=== Mildura ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Mildura|Mildura]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Peter Crisp]]
+|votes = 15,170
+|percentage = 46.66
+|change = +6.43
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Glenn Milne
+|votes = 5,209
+|percentage = 16.02
+|change = +16.02
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Ali Cupper]]
+|votes = 4,943
+|percentage = 15.20
+|change = +8.54
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Doug Tonge
+|votes = 4,696
+|percentage = 14.44
+|change = +14.44
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Christopher Gray
+|votes = 999
+|percentage = 3.07
+|change = -0.51
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Gavin Rees
+|votes = 563
+|percentage = 1.73
+|change = -0.40
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Ross Douglass
+|votes = 475
+|percentage = 1.46
+|change = +1.46
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Anthony Connell
+|votes = 457
+|percentage = 1.41
+|change = +1.41
+}}
+
+{{Election box formal|
+|votes = 32,512
+|percentage = 94.17
+|change = -0.95
+}}
+
+{{Election box informal|
+|votes = 2,011
+|percentage = 5.83
+|change = +0.95
+}}
+
+{{Election box turnout|
+|votes = 34,523
+|percentage = 91.72
+|change = -0.44
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Crisp]]
+|party = Nationals VIC
+|votes = 20,417
+|percentage = 62.8
+|change = −7.9
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Ali Cupper]]
+|party = Labor VIC
+|votes = 12,095
+|percentage = 37.2
+|change = +7.9
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Peter Crisp]]
+|votes = 19,310
+|percentage = 59.19
+|change = +3.39
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Glenn Milne
+|votes = 13,312
+|percentage = 40.81
+|change = +40.81
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = +3.39
+}}
+
+{{Election box end}}
+
+=== Mill Park ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Mill Park|Mill Park]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Lily D'Ambrosio]]
+|votes = 21,861
+|percentage = 60.89
+|change = -1.16
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Peter Chugha
+|votes = 9,537
+|percentage = 26.56
+|change = +4.30
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Gurm Sekhon
+|votes = 2,605
+|percentage = 7.26
+|change = +1.22
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Phillip Cogger
+|votes = 1,901
+|percentage = 5.29
+|change = -2.20
+}}
+
+{{Election box formal|
+|votes = 35,904
+|percentage = 93.66
+|change = -0.74
+}}
+
+{{Election box informal|
+|votes = 2,430
+|percentage = 6.34
+|change = +0.74
+}}
+
+{{Election box turnout|
+|votes = 38,334
+|percentage = 93.42
+|change = -1.31
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Lily D'Ambrosio]]
+|votes = 24,966
+|percentage = 69.45
+|change = -1.34
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Peter Chugha
+|votes = 10,982
+|percentage = 30.55
+|change = +1.34
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -1.34
+}}
+
+{{Election box end}}
+
+=== Mitcham ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Mitcham (Victoria)|Mitcham]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Dee Ryall]]
+|votes = 15,717
+|percentage = 46.55
+|change = +7.09
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tony Robinson (politician)|Tony Robinson]]
+|votes = 11,669
+|percentage = 34.56
+|change = -5.56
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Sheridan Lewis
+|votes = 4,024
+|percentage = 11.92
+|change = +0.33
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Paul Elliott
+|votes = 963
+|percentage = 2.85
+|change = +2.85
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Daniel Ha
+|votes = 758
+|percentage = 2.25
+|change = -2.28
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Barry O'Shea
+|votes = 632
+|percentage = 1.87
+|change = +1.87
+}}
+
+{{Election box formal|
+|votes = 33,763
+|percentage = 96.55
+|change = +0.06
+}}
+
+{{Election box informal|
+|votes = 1,208
+|percentage = 3.45
+|change = -0.06
+}}
+
+{{Election box turnout|
+|votes = 34,971
+|percentage = 94.38
+|change = -0.10
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Dee Ryall]]
+|votes = 17,852
+|percentage = 52.90
+|change = +4.77
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tony Robinson (politician)|Tony Robinson]]
+|votes = 15,895
+|percentage = 47.10
+|change = -4.77
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +4.77
+}}
+
+{{Election box end}}
+
+=== Monbulk ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Monbulk|Monbulk]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Matt Mills
+|votes = 14,506
+|percentage = 42.55
+|change = +5.16
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[James Merlino]]
+|votes = 12,318
+|percentage = 36.14
+|change = -4.47
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Jo Tenner
+|votes = 5,244
+|percentage = 15.38
+|change = -0.78
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Elizabeth Coyne
+|votes = 618
+|percentage = 1.81
+|change = +1.81
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Rajeeva Gunasekera
+|votes = 610
+|percentage = 1.79
+|change = -2.37
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Simon Picknell
+|votes = 528
+|percentage = 1.55
+|change = +1.55
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Lawrence Mobsby
+|votes = 264
+|percentage = 0.77
+|change = +0.77
+}}
+
+{{Election box formal|
+|votes = 34,088
+|percentage = 95.56
+|change = -0.29
+}}
+
+{{Election box informal|
+|votes = 1,582
+|percentage = 4.44
+|change = +0.29
+}}
+
+{{Election box turnout|
+|votes = 35,670
+|percentage = 94.15
+|change = +0.18
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[James Merlino]]
+|votes = 17,762
+|percentage = 52.08
+|change = -4.45
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Matt Mills
+|votes = 16,345
+|percentage = 47.92
+|change = +4.45
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.45
+}}
+
+{{Election box end}}
+
+=== Mordialloc ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Mordialloc|Mordialloc]]
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Lorraine Wreford]]
+|votes = 17,223
+|percentage = 46.86
+|change = +6.11
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Janice Munt]]
+|votes = 13,778
+|percentage = 37.49
+|change = -7.85
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Camellia Feteiha
+|votes = 3,443
+|percentage = 9.37
+|change = -0.66
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Tom Killen
+|votes = 764
+|percentage = 2.08
+|change = +2.08
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Stephen Nowland
+|votes = 552
+|percentage = 1.50
+|change = -2.38
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = James Leach
+|votes = 514
+|percentage = 1.40
+|change = +1.40
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Michael Carty
+|votes = 225
+|percentage = 0.61
+|change = +0.61
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Brandon Hoult
+|votes = 152
+|percentage = 0.41
+|change = +0.41
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Frank Denvir
+|votes = 102
+|percentage = 0.28
+|change = +0.28
+}}
+
+{{Election box formal|
+|votes = 36,753
+|percentage = 93.95
+|change = -2.03
+}}
+
+{{Election box informal|
+|votes = 2,368
+|percentage = 6.05
+|change = +2.03
+}}
+
+{{Election box turnout|
+|votes = 39,121
+|percentage = 93.84
+|change = +0.01
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Lorraine Wreford]]
+|votes = 19,197
+|percentage = 51.96
+|change = +5.58
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Janice Munt]]
+|votes = 17,746
+|percentage = 48.04
+|change = -5.58
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +5.58
+}}
+
+{{Election box end}}
+
+=== Mornington ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Mornington|Mornington]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|votes = 22,238
+|percentage = 61.44
+|change = +5.67
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = James Dooley
+|votes = 9,119
+|percentage = 25.19
+|change = -2.99
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Martin Rush
+|votes = 3,823
+|percentage = 10.56
+|change = +0.43
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Matt Taylor
+|votes = 606
+|percentage = 1.67
+|change = +1.67
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Stephen Schafer
+|votes = 411
+|percentage = 1.14
+|change = +1.14
+}}
+
+{{Election box formal|
+|votes = 36,197
+|percentage = 96.11
+|change = -0.40
+}}
+
+{{Election box informal|
+|votes = 1,464
+|percentage = 3.89
+|change = +0.40
+}}
+
+{{Election box turnout|
+|votes = 37,661
+|percentage = 93.70
+|change = +0.33
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[David Morris (Australian politician)|David Morris]]
+|votes = 23,915
+|percentage = 66.03
+|change = +4.18
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = James Dooley
+|votes = 12,305
+|percentage = 33.97
+|change = -4.18
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +4.18
+}}
+
+{{Election box end}}
+
+=== Morwell ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Morwell|Morwell]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Russell Northe]]
+|votes = 19,200
+|percentage = 56.11
+|change = +28.52
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Graeme Middlemiss
+|votes = 9,752
+|percentage = 28.50
+|change = -12.07
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Dan Jordan
+|votes = 1,645
+|percentage = 4.81
+|change = -0.26
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Peter Kelly
+|votes = 1,226
+|percentage = 3.58
+|change = +3.58
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Lou Sigmund
+|votes = 968
+|percentage = 2.83
+|change = +2.83
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Glyn Baker 
+|votes = 851
+|percentage = 2.49
+|change = +2.49
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Peter Gardner
+|votes = 574
+|percentage = 1.68
+|change = +1.68
+}}
+
+{{Election box formal|
+|votes = 34,216
+|percentage = 94.90
+|change = -0.87
+}}
+
+{{Election box informal|
+|votes = 1,838
+|percentage = 5.10
+|change = +0.87
+}}
+
+{{Election box turnout|
+|votes = 36,054
+|percentage = 93.29
+|change = -0.41
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Russell Northe]]
+|votes = 22,726
+|percentage = 66.26
+|change = +14.14
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Graeme Middlemiss
+|votes = 11,572
+|percentage = 33.74
+|change = -14.14
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = +14.14
+}}
+
+{{Election box end}}
+
+=== Mount Waverley ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Mount Waverley|Mount Waverley]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Michael Gidley]]
+|votes = 17,126
+|percentage = 51.34
+|change = +6.96
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Maxine Morand]]
+|votes = 11,420
+|percentage = 34.23
+|change = -7.58
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Josh Fergeus
+|votes = 2,548
+|percentage = 7.64
+|change = -0.38
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = John Canavan
+|votes = 815
+|percentage = 2.44
+|change = -1.02
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Lisa Chevallier
+|votes = 578
+|percentage = 1.73
+|change = +1.73
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Des Kelly
+|votes = 535
+|percentage = 1.60
+|change = +1.60
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Ali Khan
+|votes = 336
+|percentage = 1.01
+|change = +1.01
+}}
+
+{{Election box formal|
+|votes = 33,358
+|percentage = 96.28
+|change = +0.19
+}}
+
+{{Election box informal|
+|votes = 1,289
+|percentage = 3.72
+|change = -0.19
+}}
+
+{{Election box turnout|
+|votes = 34,647
+|percentage = 93.85
+|change = -0.38
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Michael Gidley]]
+|votes = 19,177
+|percentage = 57.45
+|change = +7.81
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Maxine Morand]]
+|votes = 14,204
+|percentage = 42.55
+|change = -7.81
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +7.81
+}}
+
+{{Election box end}}
+
+=== Mulgrave ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Mulgrave (Victoria)|Mulgrave]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Daniel Andrews]]
+|votes = 15,392
+|percentage = 50.68
+|change = -8.13
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Courtney Mann
+|votes = 11,166
+|percentage = 36.77
+|change = +8.18
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = John Janetzki
+|votes = 2,173
+|percentage = 7.16
+|change = +0.74
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Jim Johnson
+|votes = 1,041
+|percentage = 3.43
+|change = -2.75
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Geraldine Kokoszka
+|votes = 596
+|percentage = 1.96
+|change = +1.96
+}}
+
+{{Election box formal|
+|votes = 30,368
+|percentage = 93.62
+|change = -0.43
+}}
+
+{{Election box informal|
+|votes = 2,069
+|percentage = 6.38
+|change = +0.43
+}}
+
+{{Election box turnout|
+|votes = 32,437
+|percentage = 92.69
+|change = -0.36
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Daniel Andrews]]
+|votes = 17,779
+|percentage = 58.48
+|change = -7.29
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Courtney Mann
+|votes = 12,623
+|percentage = 41.52
+|change = +7.29
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -7.29
+}}
+
+{{Election box end}}
+
+=== Murray Valley ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Murray Valley|Murray Valley]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Tim McCurdy]]
+|votes = 18,357
+|percentage = 53.83
+|change = +2.92
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Lachlan Enshaw
+|votes = 7,065
+|percentage = 20.72
+|change = -1.20
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Roberto Paino
+|votes = 3,339
+|percentage = 9.79
+|change = +9.79
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Peter Watson
+|votes = 2,668
+|percentage = 7.82
+|change = +7.82
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Doug Ralph
+|votes = 1,598
+|percentage = 4.69
+|change = -0.75
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Ray Hungerford
+|votes = 1,073
+|percentage = 3.15
+|change = -1.00
+}}
+
+{{Election box formal|
+|votes = 34,100
+|percentage = 94.87
+|change = -1.43
+}}
+
+{{Election box informal|
+|votes = 1,845
+|percentage = 5.13
+|change = +1.43
+}}
+
+{{Election box turnout|
+|votes = 35,945
+|percentage = 93.75
+|change = +0.59
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Tim McCurdy]]
+|votes = 23,604
+|percentage = 69.04
+|change = -2.72
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Lachlan Enshaw
+|votes = 10,587
+|percentage = 30.96
+|change = +2.72
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = -2.72
+}}
+
+{{Election box end}}
+
+=== Narracan ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Narracan|Narracan]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|votes = 21,636
+|percentage = 56.67
+|change = +14.64
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Tony Flynn
+|votes = 11,161
+|percentage = 29.23
+|change = -10.62
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Belinda Rogers
+|votes = 2,967
+|percentage = 7.77
+|change = +0.61
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Brian Dungey
+|votes = 1,638
+|percentage = 4.29
+|change = +4.29
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Jenny Webb
+|votes = 777
+|percentage = 2.04
+|change = +2.04
+}}
+
+{{Election box formal|
+|votes = 38,179
+|percentage = 96.14
+|change = +0.01
+}}
+
+{{Election box informal|
+|votes = 1,531
+|percentage = 3.86
+|change = -0.01
+}}
+
+{{Election box turnout
+|votes = 93.80
+|percentage = 93.80
+|change = +0.01
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Gary Blackwood (politician)|Gary Blackwood]]
+|votes = 23,814
+|percentage = 62.39
+|change = +9.74
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Tony Flynn
+|votes = 14,353
+|percentage = 37.61
+|change = -9.74
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +9.74
+}}
+
+{{Election box end}}
+
+=== Narre Warren North ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Narre Warren North|Narre Warren North]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Luke Donnellan]]
+|votes = 15,043
+|percentage = 42.52
+|change = -9.79
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Michelle Frazer
+|votes = 14,743
+|percentage = 41.67
+|change = +8.03
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Michael Schilling
+|votes = 2,443
+|percentage = 6.91
+|change = -0.04
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Lissa McKenzie
+|votes = 1,222
+|percentage = 3.45
+|change = -2.53
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Carmen Sant
+|votes = 1,041
+|percentage = 3.09
+|change = +3.09
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Paul Richardson
+|votes = 604
+|percentage = 1.71
+|change = +1.71
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Taimour Hassan
+|votes = 228
+|percentage = 0.64
+|change = +0.64
+}}
+
+{{Election box formal|
+|votes = 35,377
+|percentage = 93.83
+|change = -1.65
+}}
+
+{{Election box informal|
+|votes = 2,325
+|percentage = 6.17
+|change = +1.65
+}}
+
+{{Election box turnout|
+|votes = 37,702
+|percentage = 93.78
+|change = +0.13
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Luke Donnellan]]
+|votes = 18,828
+|percentage = 53.01
+|change = -6.22
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Michelle Frazer
+|votes = 16,692
+|percentage = 46.99
+|change = +6.22
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -6.22
+}}
+
+{{Election box end}}
+
+=== Narre Warren South ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Narre Warren South|Narre Warren South]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Judith Graley]]
+|votes = 22,007
+|percentage = 47.95
+|change = -4.87
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Gary Rowe]]
+|votes = 17,402
+|percentage = 37.92
+|change = +4.10
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Claus Endres
+|votes = 3,244
+|percentage = 7.07
+|change = +0.64
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Mark Konkel
+|votes = 1,645
+|percentage = 3.58
+|change = -3.36
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Nathan Dodd
+|votes = 685
+|percentage = 1.49
+|change = +1.49
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Ian George
+|votes = 493
+|percentage = 1.07
+|change = +1.07
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Angela Dunleavy
+|votes = 416
+|percentage = 0.91
+|change = +0.91
+}}
+
+{{Election box formal|
+|votes = 45,892
+|percentage = 93.67
+|change = -2.08
+}}
+
+{{Election box informal|
+|votes = 3,101
+|percentage = 6.33
+|change = +2.08
+}}
+
+{{Election box turnout|
+|votes = 48,993
+|percentage = 93.61
+|change = -0.60
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Judith Graley]]
+|votes = 26,109
+|percentage = 56.74
+|change = -4.20
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Gary Rowe]]
+|votes = 19,910
+|percentage = 43.26
+|change = +4.20
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.20
+}}
+
+{{Election box end}}
+
+=== Nepean ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Nepean|Nepean]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Martin Dixon (politician)|Martin Dixon]]
+|votes = 20,700
+|percentage = 59.74
+|change = +5.15
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John Lannan
+|votes = 9,333
+|percentage = 26.94
+|change = -4.95
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Anton Vigenser
+|votes = 4,176
+|percentage = 12.05
+|change = +1.22
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Keith Lyon
+|votes = 439
+|percentage = 1.27
+|change = +1.27
+}}
+
+{{Election box formal|
+|votes = 34,648
+|percentage = 95.87
+|change = +0.32
+}}
+
+{{Election box informal|
+|votes = 1,494
+|percentage = 4.13
+|change = -0.32
+}}
+
+{{Election box turnout|
+|votes = 36,142
+|percentage = 92.55
+|change = -0.32
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Martin Dixon (politician)|Martin Dixon]]
+|votes = 22,288
+|percentage = 64.31
+|change = +4.93
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John Lannan
+|votes = 12,370
+|percentage = 35.69
+|change = -4.93
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +4.93
+}}
+
+{{Election box end}}
+
+=== Niddrie ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Niddrie|Niddrie]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Rob Hulls]]
+|votes = 14,435
+|percentage = 45.68
+|change = -8.08
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Joh Bauch
+|votes = 11,000
+|percentage = 34.81
+|change = +3.34
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Leharna Black
+|votes = 2,451
+|percentage = 7.76
+|change = -1.37
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Jim Little
+|votes = 1,516
+|percentage = 4.80
+|change = +4.80
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Mark Markovic
+|votes = 1,263
+|percentage = 4.00
+|change = -1.65
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Steve Medcraft
+|votes = 499
+|percentage = 1.58
+|change = +1.58
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Brian Roberts
+|votes = 162
+|percentage = 0.51
+|change = +0.51
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = John Nott
+|votes = 140
+|percentage = 0.44
+|change = +0.44
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Robert Livesay
+|votes = 131
+|percentage = 0.41
+|change = +0.41
+}}
+
+{{Election box formal|
+|votes = 31,597
+|percentage = 91.69
+|change = -2.06
+}}
+
+{{Election box informal|
+|votes = 2,865
+|percentage = 8.31
+|change = +2.06
+}}
+
+{{Election box turnout|
+|votes = 34,462
+|percentage = 93.63
+|change = +0.12
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Rob Hulls]]
+|votes = 18,105
+|percentage = 56.95
+|change = -4.27
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Joh Bauch
+|votes = 13,687
+|percentage = 43.05
+|change = +4.27
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.27
+}}
+
+{{Election box end}}
+
+=== Northcote ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Northcote|Northcote]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Fiona Richardson]]
+|votes = 15,917
+|percentage = 44.94
+|change = -7.63
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Anne Martinelli
+|votes = 10,927
+|percentage = 30.85
+|change = +3.44
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Steve Moran
+|votes = 6,863
+|percentage = 19.37
+|change = +4.08
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Robert Bishop
+|votes = 1,098
+|percentage = 3.10
+|change = +3.10
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Darren Lewin-Hill
+|votes = 404
+|percentage = 1.14
+|change = -0.39
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Dominic Marino
+|votes = 213
+|percentage = 0.60
+|change = +0.60
+}}
+
+{{Election box formal|
+|votes = 35,422
+|percentage = 95.76
+|change = +0.41
+}}
+
+{{Election box informal|
+|votes = 1,567
+|percentage = 4.24
+|change = -0.41
+}}
+
+{{Election box turnout|
+|votes = 36,989
+|percentage = 91.50
+|change = +0.97
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Fiona Richardson]]
+|party = Labor VIC
+|votes = 26,833
+|percentage = 75.9
+|change = -4.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Moran
+|party = Liberal VIC
+|votes = 8,525
+|percentage = 24.1
+|change = +4.4
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Fiona Richardson]]
+|votes = 21,666
+|percentage = 61.23
+|change = +2.71
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Anne Martinelli
+|votes = 13,716
+|percentage = 38.77
+|change = -2.71
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +2.71
+}}
+
+{{Election box end}}
+
+=== Oakleigh ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Oakleigh|Oakleigh]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Ann Barker]]
+|votes = 12,888
+|percentage = 40.97
+|change = -8.87
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Theo Zographos
+|votes = 12,616
+|percentage = 40.11
+|change = +6.61
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Eleanor Whyte
+|votes = 4,719
+|percentage = 15.00
+|change = +1.45
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Matthew Grinter
+|votes = 488
+|percentage = 1.55
+|change = +1.55
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = George Grigas
+|votes = 423
+|percentage = 1.34
+|change = -1.76
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Alan Ide
+|votes = 323
+|percentage = 1.03
+|change = +1.03
+}}
+
+{{Election box formal|
+|votes = 31,457
+|percentage = 95.61
+|change = -0.74
+}}
+
+{{Election box informal|
+|votes = 1,444
+|percentage = 4.39
+|change = +0.74
+}}
+
+{{Election box turnout|
+|votes = 32,901
+|percentage = 92.41
+|change = +0.21
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Ann Barker]]
+|votes = 17,268
+|percentage = 54.82
+|change = -7.55
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Theo Zographos
+|votes = 14,234
+|percentage = 45.18
+|change = +7.55
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -7.55
+}}
+
+{{Election box end}}
+
+=== Pascoe Vale ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Pascoe Vale|Pascoe Vale]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Christine Campbell (politician)|Christine Campbell]]
+|votes = 18,795
+|percentage = 53.73
+|change = -6.53
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Claude Tomisich
+|votes = 9,823
+|percentage = 28.08
+|change = +4.63
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Liam Farrelly
+|votes = 5,683
+|percentage = 16.25
+|change = +4.03
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Alf Hickey
+|votes = 679
+|percentage = 1.94
+|change = +1.94
+}}
+
+{{Election box formal|
+|votes = 34,980
+|percentage = 94.01
+|change = +0.50
+}}
+
+{{Election box informal|
+|votes = 2,227
+|percentage = 5.99
+|change = -0.50
+}}
+
+{{Election box turnout|
+|votes = 37,207
+|percentage = 91.28
+|change = +0.53
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Christine Campbell (politician)|Christine Campbell]]
+|votes = 23,738
+|percentage = 67.80
+|change = -4.98
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Claude Tomisich
+|votes = 11,272
+|percentage = 32.20
+|change = +4.98
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.98
+}}
+
+{{Election box end}}
+
+=== Polwarth ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Polwarth|Polwarth]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Terry Mulder]]
+|votes = 21,245
+|percentage = 55.31
+|change = +1.79
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Brian Crook
+|votes = 10,432
+|percentage = 27.16
+|change = -1.76
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Natalie Atherden
+|votes = 3,235
+|percentage = 8.42
+|change = -1.19
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Garry Kerr
+|votes = 1,502
+|percentage = 3.91
+|change = +3.91
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = John Modra
+|votes = 1,211
+|percentage = 3.15
+|change = -1.11
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Grant Beale
+|votes = 784
+|percentage = 2.04
+|change = +2.04
+}}
+
+{{Election box formal|
+|votes = 38,409
+|percentage = 96.15
+|change = -0.34
+}}
+
+{{Election box informal|
+|votes = 1,539
+|percentage = 3.85
+|change = +0.34
+}}
+
+{{Election box turnout|
+|votes = 39,948
+|percentage = 94.94
+|change = +1.00
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Terry Mulder]]
+|votes = 24,351
+|percentage = 63.29
+|change = +2.60
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Brian Crook
+|votes = 14,127
+|percentage = 36.71
+|change = -2.60
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +2.60
+}}
+
+{{Election box end}}
+
+=== Prahran ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Prahran|Prahran]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Clem Newton-Brown]]
+|votes = 16,197
+|percentage = 47.95
+|change = +6.08
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tony Lupton]]
+|votes = 9,384
+|percentage = 27.78
+|change = -8.94
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Meni Christofakis
+|votes = 6,685
+|percentage = 19.79
+|change = -0.34
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = Christian Vega
+|votes = 1,073
+|percentage = 3.18
+|change = +3.18
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Katharine Anderson
+|votes = 239
+|percentage = 0.71
+|change = +0.71
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Simon Ronchi
+|votes = 198
+|percentage = 0.59
+|change = -0.69
+}}
+
+{{Election box formal|
+|votes = 33,776
+|percentage = 96.77
+|change = +0.46
+}}
+
+{{Election box informal|
+|votes = 1,128
+|percentage = 3.23
+|change = -0.46
+}}
+
+{{Election box turnout|
+|votes = 34,904
+|percentage = 88.91
+|change = +3.94
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Clem Newton-Brown]]
+|votes = 18,460
+|percentage = 54.80
+|change = +8.33
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tony Lupton]]
+|votes = 15,226
+|percentage = 45.20
+|change = -8.33
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +8.33
+}}
+
+{{Election box end}}
+
+=== Preston ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Preston|Preston]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|votes = 17,400
+|percentage = 52.65
+|change = -8.93
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Adin McGarvie
+|votes = 8,593
+|percentage = 26.00
+|change = +5.67
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Trent McCarthy
+|votes = 7,058
+|percentage = 21.35
+|change = +7.67
+}}
+
+{{Election box formal|
+|votes = 33,051
+|percentage = 93.71
+|change = +0.49
+}}
+
+{{Election box informal|
+|votes = 2,219
+|percentage = 6.29
+|change = -0.49
+}}
+
+{{Election box turnout|
+|votes = 35,270
+|percentage = 91.23
+|change = +0.08
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Robin Scott (Victorian politician)|Robin Scott]]
+|votes = 23,250
+|percentage = 70.38
+|change = -4.92
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Adin McGarvie
+|votes = 9,783
+|percentage = 29.62
+|change = +4.92
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.92
+}}
+
+{{Election box end}}
+
+=== Richmond ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Richmond (Victoria)|Richmond]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Richard Wynne]]
+|votes = 13,328
+|percentage = 37.26
+|change = -9.15
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Kathleen Maltzahn]]
+|votes = 10,174
+|percentage = 28.44
+|change = +3.76
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Tom McFeely
+|votes = 8,154
+|percentage = 22.79
+|change = +2.91
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Stephen Jolly
+|votes = 3,097
+|percentage = 8.66
+|change = +3.02
+}}
+
+{{Election box candidate AU party|
+|party = Sex Party
+|candidate = [[Angela White]]
+|votes = 1,020
+|percentage = 2.85
+|change = +2.85
+}}
+
+{{Election box formal|
+|votes = 35,773
+|percentage = 96.37
+|change = +0.80
+}}
+
+{{Election box informal|
+|votes = 1,348
+|percentage = 3.63
+|change = -0.80
+}}
+
+{{Election box turnout|
+|votes = 37,121
+|percentage = 88.33
+|change = +2.01
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Richard Wynne]]
+|votes = 25,130
+|percentage = 70.25
+|change = -4.92
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Tom McFeely
+|votes = 10,643
+|percentage = 29.75
+|change = +4.92
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Richard Wynne]]
+|votes = 20,212
+|percentage = 56.46
+|change = +1.58
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = [[Kathleen Maltzahn]]
+|votes = 15,589
+|percentage = 43.54
+|change = -1.58
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = +1.58
+}}
+
+{{Election box end}}
+
+=== Ripon ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Ripon|Ripon]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Joe Helper]]
+|votes = 14,169
+|percentage = 42.06
+|change = -4.73
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Vic Dunn
+|votes = 11,596
+|percentage = 34.42
+|change = -0.84
+}}
+
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = Wendy McIvor
+|votes = 3,850
+|percentage = 11.43
+|change = +2.92
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Steve Morse
+|votes = 2,084
+|percentage = 6.19
+|change = +0.23
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Scott Watts
+|votes = 1,211
+|percentage = 3.59
+|change = +3.59
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Jesse Boer
+|votes = 776
+|percentage = 2.30
+|change = -1.18
+}}
+
+{{Election box formal|
+|votes = 33,686
+|percentage = 95.36
+|change = -0.94
+}}
+
+{{Election box informal|
+|votes = 1,640
+|percentage = 4.64
+|change = +0.94
+}}
+
+{{Election box turnout|
+|votes = 35,326
+|percentage = 93.90
+|change = -0.17
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Joe Helper]]
+|votes = 17,777
+|percentage = 52.72
+|change = -1.63
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Vic Dunn
+|votes = 15,940
+|percentage = 47.28
+|change = +1.63
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -1.63
+}}
+
+{{Election box end}}
+
+=== Rodney ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Rodney|Rodney]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Paul Weller (politician)|Paul Weller]]
+|votes = 20,524
+|percentage = 62.71
+|change = +22.55
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Vanessa Langford
+|votes = 5,290
+|percentage = 16.16
+|change = -1.97
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Gino D'Angelo
+|votes = 3,697
+|percentage = 11.30
+|change = +11.30
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Serena Moore
+|votes = 1,872
+|percentage = 5.72
+|change = +2.33
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Ian Christoe
+|votes = 1,348
+|percentage = 4.12
+|change = +0.92
+}}
+
+{{Election box formal|
+|votes = 32,731
+|percentage = 95.59
+|change = +0.82
+}}
+
+{{Election box informal|
+|votes = 1,509
+|percentage = 4.41
+|change = -0.82
+}}
+
+{{Election box turnout|
+|votes = 34,240
+|percentage = 93.97
+|change = -0.34
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Paul Weller (politician)|Paul Weller]]
+|votes = 24,947
+|percentage = 76.16
+|change = +21.96
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Vanessa Langford
+|votes = 7,809
+|percentage = 23.84
+|change = +23.84
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = +21.96
+}}
+
+{{Election box end}}
+
+=== Sandringham ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Sandringham|Sandringham]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Murray Thompson]]
+|votes = 20,704
+|percentage = 60.90
+|change = +8.27
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Robbie Nyaguy
+|votes = 7,313
+|percentage = 21.51
+|change = -7.85
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Derek Wilson
+|votes = 5,430
+|percentage = 15.97
+|change = +3.23
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Malcolm Reid
+|votes = 548
+|percentage = 1.61
+|change = -0.51
+}}
+
+{{Election box formal|
+|votes = 33,995
+|percentage = 96.28
+|change = -0.68
+}}
+
+{{Election box informal|
+|votes = 1,314
+|percentage = 3.72
+|change = +0.68
+}}
+
+{{Election box turnout|
+|votes = 35,309
+|percentage = 93.34
+|change = -0.08
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Murray Thompson]]
+|votes = 22,417
+|percentage = 65.93
+|change = +7.25
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Robbie Nyaguy
+|votes = 11,584
+|percentage = 34.07
+|change = -7.25
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +7.25
+}}
+
+{{Election box end}}
+
+=== Scoresby ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Scoresby|Scoresby]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|votes = 20,745
+|percentage = 59.05
+|change = +5.93
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Garry Nightingale
+|votes = 10,388
+|percentage = 29.57
+|change = -2.82
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Salore Craig
+|votes = 2,821
+|percentage = 8.03
+|change = +1.52
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Rachel Hanna
+|votes = 1,178
+|percentage = 3.35
+|change = -3.42
+}}
+
+{{Election box formal|
+|votes = 35,132
+|percentage = 95.57
+|change = -0.36
+}}
+
+{{Election box informal|
+|votes = 1,627
+|percentage = 4.43
+|change = +0.36
+}}
+
+{{Election box turnout|
+|votes = 36,759
+|percentage = 93.96
+|change = -0.16
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Kim Wells (Victoria politician)|Kim Wells]]
+|votes = 22,259
+|percentage = 64.14
+|change = +2.97
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Garry Nightingale
+|votes = 12,598
+|percentage = 35.86
+|change = -2.97
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +2.97
+}}
+
+{{Election box end}}
+
+=== Seymour ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Seymour|Seymour]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Cindy McLeish]]
+|votes = 12,992
+|percentage = 35.63
+|change = -2.80
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Ben Hardman]]
+|votes = 12,813
+|percentage = 35.14
+|change = -11.28
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Jan Beer
+|votes = 3,738
+|percentage = 10.25
+|change = +10.25
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Huw Slater
+|votes = 3,230
+|percentage = 8.86
+|change = -0.47
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Adam Taurian
+|votes = 1,587
+|percentage = 4.35
+|change = +4.35
+}}
+
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = Anthony Rolando
+|votes = 1,391
+|percentage = 3.81
+|change = +3.81
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Robert Guerra
+|votes = 711
+|percentage = 1.95
+|change = -1.38
+}}
+
+{{Election box formal|
+|votes = 36,462
+|percentage = 94.91
+|change = -1.21
+}}
+
+{{Election box informal|
+|votes = 1,955
+|percentage = 5.09
+|change = +1.21
+}}
+
+{{Election box turnout|
+|votes = 38,417
+|percentage = 93.47
+|change = -0.55
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Cindy McLeish]]
+|votes = 18,728
+|percentage = 51.25
+|change = +8.07
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Ben Hardman]]
+|votes = 17,811
+|percentage = 48.75
+|change = -8.07
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +8.07
+}}
+
+{{Election box end}}
+
+=== Shepparton ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Shepparton|Shepparton]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Jeanette Powell]]
+|votes = 17,609
+|percentage = 52.9
+|change = +4.5
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Dennis Patterson
+|votes = 6,826
+|percentage = 20.5
+|change = +20.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Anthony Fullarton
+|votes = 5,245
+|percentage = 15.8
+|change = -3.2
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Lachlan Slade
+|votes = 1,631
+|percentage = 4.9
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Paul Wickham
+|votes = 958
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Malcolm Moore
+|votes = 769
+|percentage = 2.3
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Shannon Smith
+|votes = 232
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box formal|
+|votes = 33,270
+|percentage = 94.4
+|change = -0.6
+}}
+
+{{Election box informal|
+|votes = 1,955
+|percentage = 5.6
+|change = +0.6
+}}
+
+{{Election box turnout|
+|votes = 35,225
+|percentage = 92.4
+|change = -1.1
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jeanette Powell]]
+|party = Nationals VIC
+|votes = 25,376
+|percentage = 76.0
+|change = +1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Anthony Fullarton
+|party = Labor VIC
+|votes = 8,027
+|percentage = 24.0
+|change = -1.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Jeanette Powell]]
+|votes = 20,041
+|percentage = 60.2
+|change = -14.4
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Dennis Patterson
+|votes = 13,329
+|percentage = 39.8
+|change = +39.8
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = No
+}}
+
+{{Election box end}}
+
+=== South Barwon ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of South Barwon|South Barwon]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Andrew Katos]]
+|votes = 20,133
+|percentage = 45.93
+|change = +4.76
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Michael Crutchfield]]
+|votes = 15,759
+|percentage = 35.95
+|change = -7.99
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Simon Northeast
+|votes = 4,208
+|percentage = 9.60
+|change = +0.56
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Heather Wellington
+|votes = 1,185
+|percentage = 2.70
+|change = +2.70
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Kathleen O'Connor
+|votes = 810
+|percentage = 1.85
+|change = -2.81
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Alan Barron
+|votes = 577
+|percentage = 1.32
+|change = +1.32
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Tony Leen
+|votes = 547
+|percentage = 1.25
+|change = +1.25
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = John Dobinson
+|votes = 323
+|percentage = 0.74
+|change = +0.74
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Keith Oakley
+|votes = 295
+|percentage = 0.67
+|change = +0.67
+}}
+
+{{Election box formal|
+|votes = 43,837
+|percentage = 95.73
+|change = -1.20
+}}
+
+{{Election box informal|
+|votes = 1,955
+|percentage = 4.27
+|change = +1.20
+}}
+
+{{Election box turnout|
+|votes = 45,792
+|percentage = 94.79
+|change = +0.95
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Andrew Katos]]
+|votes = 23,675
+|percentage = 53.94
+|change = +6.34
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Michael Crutchfield]]
+|votes = 20,218
+|percentage = 46.06
+|change = -6.34
+}}
+
+{{Election box gain AU party|
+|winner = Liberal VIC
+|loser = Labor VIC
+|swing = +6.34
+}}
+
+{{Election box end}}
+
+=== South-West Coast ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of South-West Coast|South-West Coast]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Denis Napthine]]
+|votes = 19,316
+|percentage = 49.28
+|change = +3.98
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John Herbertson
+|votes = 9,658
+|percentage = 24.64
+|change = -13.68
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[James Purcell (politician)|James Purcell]]
+|votes = 4,519
+|percentage = 11.53
+|change = +11.53
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Jack Howard
+|votes = 3,228
+|percentage = 8.24
+|change = +2.86
+}}
+
+{{Election box candidate AU party|
+|party = Country Alliance
+|candidate = Tony Arscott
+|votes = 1,394
+|percentage = 3.56
+|change = +3.56
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Craig Haberfield
+|votes = 1,081
+|percentage = 2.76
+|change = -0.64
+}}
+
+{{Election box formal|
+|votes = 39,196
+|percentage = 95.97
+|change = +0.16
+}}
+
+{{Election box informal|
+|votes = 1,644
+|percentage = 4.04
+|change = -0.16
+}}
+
+{{Election box turnout|
+|votes = 40,840
+|percentage = 94.22
+|change = +0.85
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Denis Napthine]]
+|votes = 24,252
+|percentage = 61.90
+|change = +7.89
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = John Herbertson
+|votes = 14,926
+|percentage = 38.10
+|change = -7.89
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +7.89
+}}
+
+{{Election box end}}
+
+=== Swan Hill ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Swan Hill|Swan Hill]]
+}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|votes = 22,086
+|percentage = 75.04
+|change = +27.61
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Sharon Garrick
+|votes = 4,802
+|percentage = 16.32
+|change = -2.19
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Morgana Russell
+|votes = 1,326
+|percentage = 4.51
+|change = +0.57
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Garion Pearse
+|votes = 1,219
+|percentage = 4.14
+|change = +0.81
+}}
+
+{{Election box formal|
+|votes = 29,433
+|percentage = 95.33
+|change = +0.00
+}}
+
+{{Election box informal|
+|votes = 1,441
+|percentage = 4.67
+|change = +0.00
+}}
+
+{{Election box turnout|
+|votes = 30,874
+|percentage = 93.35
+|change = -0.42
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Nationals VIC
+|candidate = [[Peter Walsh (Victorian politician)|Peter Walsh]]
+|votes = 23,343
+|percentage = 79.33
+|change = +5.93
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Sharon Garrick
+|votes = 6,081
+|percentage = 20.67
+|change = -5.93
+}}
+
+{{Election box hold AU party|
+|winner = Nationals VIC
+|swing = +5.93
+}}
+
+{{Election box end}}
+
+=== Tarneit ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Tarneit|Tarneit]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tim Pallas]]
+|votes = 20,521
+|percentage = 49.08
+|change = -4.32
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Glenn Goodfellow
+|votes = 13,458
+|percentage = 32.19
+|change = +4.64
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Bro Sheffield-Brotherton
+|votes = 3,716
+|percentage = 8.89
+|change = +2.51
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Lori McLean
+|votes = 2,128
+|percentage = 5.09
+|change = -1.29
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Michael Freeman
+|votes = 1,988
+|percentage = 4.75
+|change = +4.75
+}}
+
+{{Election box formal|
+|votes = 41,811
+|percentage = 94.38
+|change = -0.31
+}}
+
+{{Election box informal|
+|votes = 2,492
+|percentage = 5.62
+|change = +0.31
+}}
+
+{{Election box turnout|
+|votes = 44,303
+|percentage = 92.72
+|change = -1.11
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Tim Pallas]]
+|votes = 25,553
+|percentage = 61.13
+|change = -1.34
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Glenn Goodfellow
+|votes = 16,248
+|percentage = 38.87
+|change = +1.34
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -1.34
+}}
+
+{{Election box end}}
+
+=== Thomastown ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Thomastown|Thomastown]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Bronwyn Halfpenny]]
+|votes = 19,190
+|percentage = 61.29
+|change = -12.73
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Michael Burge
+|votes = 7,591
+|percentage = 24.25
+|change = +9.47
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Andrew Calleja
+|votes = 2,952
+|percentage = 9.43
+|change = +2.87
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Jacquie McIntosh
+|votes = 1,576
+|percentage = 5.03
+|change = +0.39
+}}
+
+{{Election box formal|
+|votes = 31,309
+|percentage = 92.02
+|change = +0.14
+}}
+
+{{Election box informal|
+|votes = 2,716
+|percentage = 7.98
+|change = -0.14
+}}
+
+{{Election box turnout|
+|votes = 34,025
+|percentage = 92.33
+|change = -0.66
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Bronwyn Halfpenny]]
+|votes = 22,025
+|percentage = 70.19
+|change = -10.88
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Michael Burge
+|votes = 9,356
+|percentage = 29.81
+|change = +10.88
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -10.88
+}}
+
+{{Election box end}}
+
+=== Warrandyte ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Warrandyte|Warrandyte]]
+}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|votes = 22,150
+|percentage = 58.53
+|change = +7.73
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Meghan Hopper
+|votes = 9,920
+|percentage = 26.21
+|change = -2.98
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Chris Padgham
+|votes = 4,221
+|percentage = 11.15
+|change = -3.19
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Yasmin De Zilwa
+|votes = 1,106
+|percentage = 2.92
+|change = -2.75
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Paul Slattery
+|votes = 446
+|percentage = 1.18
+|change = +1.18
+}}
+
+{{Election box formal|
+|votes = 37,843
+|percentage = 96.31
+|change = -0.39
+}}
+
+{{Election box informal
+|votes = 1,448
+|percentage = 3.69
+|change = +0.39
+}}
+
+{{Election box turnout|
+|votes = 39,291
+|percentage = 94.74
+|change = +0.61
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = [[Ryan Smith (Australian politician)|Ryan Smith]]
+|votes = 24,176
+|percentage = 63.87
+|change = +4.88
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = Meghan Hopper
+|votes = 13,675
+|percentage = 36.13
+|change = -4.88
+}}
+
+{{Election box hold AU party|
+|winner = Liberal VIC
+|swing = +4.88
+}}
+
+{{Election box end}}
+
+=== Williamstown ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Williamstown|Williamstown]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Wade Noonan]]
+|votes = 15,859
+|percentage = 46.75
+|change = -14.95
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = David McConnell
+|votes = 11,023
+|percentage = 32.50
+|change = +11.82
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Paul Fogarty
+|votes = 7,040
+|percentage = 20.75
+|change = +8.39
+}}
+
+{{Election box formal|
+|votes = 33,922
+|percentage = 94.52
+|change = -0.15
+}}
+
+{{Election box informal|
+|votes = 1,965
+|percentage = 5.48
+|change = +0.15
+}}
+
+{{Election box turnout|
+|votes = 35,887
+|percentage = 92.10
+|change = +0.31
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Wade Noonan]]
+|votes = 20,973
+|percentage = 61.84
+|change = -12.41
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = David McConnell
+|votes = 12,941
+|percentage = 38.16
+|change = +12.41
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -12.41
+}}
+
+{{Election box end}}
+
+=== Yan Yean ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Yan Yean|Yan Yean]]
+}}
+
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Danielle Green]]
+|votes = 20,990
+|percentage = 42.90
+|change = -4.53
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Jack Gange
+|votes = 19,612
+|percentage = 40.08
+|change = +5.45
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Karin Geradts
+|votes = 4,916
+|percentage = 10.05
+|change = +0.47
+}}
+
+{{Election box candidate AU party|
+|party = Democratic Labor
+|candidate = Patrick Shea
+|votes = 1,728
+|percentage = 3.53
+|change = +3.53
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Andrew McPherson
+|votes = 1,684
+|percentage = 3.44
+|change = -0.02
+}}
+
+{{Election box formal|
+|votes = 48,930
+|percentage = 95.09
+|change = -1.11
+}}
+
+{{Election box informal|
+|votes = 2,527
+|percentage = 4.91
+|change = +1.11
+}}
+
+{{Election box turnout|
+|votes = 51,457
+|percentage = 95.05
+|change = +0.35
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Danielle Green]]
+|votes = 26,498
+|percentage = 54.07
+|change = -3.92
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Jack Gange
+|votes = 22,506
+|percentage = 45.93
+|change = +3.92
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -3.92
+}}
+
+{{Election box end}}
+
+=== Yuroke ===
+
+{{Election box begin|
+|title = [[2010 Victorian state election]]: [[Electoral district of Yuroke|Yuroke]]
+}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Liz Beattie]]
+|votes = 23,537
+|percentage = 55.22
+|change = -7.99
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Philip Cutler
+|votes = 13,259
+|percentage = 31.11
+|change = +7.18
+}}
+
+{{Election box candidate AU party|
+|party = Greens VIC
+|candidate = Graham Dawson
+|votes = 4,128
+|percentage = 9.68
+|change = +2.12
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Ian Cranson
+|votes = 1,702
+|percentage = 3.99
+|change = -1.30
+}}
+
+{{Election box formal|
+|votes = 42,626
+|percentage = 93.68
+|change = -1.42
+}}
+
+{{Election box informal|
+|votes = 2,876
+|percentage = 6.32
+|change = +1.42
+}}
+
+{{Election box turnout|
+|votes = 45,502
+|percentage = 93.96
+|change = -0.35
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor VIC
+|candidate = [[Liz Beattie]]
+|votes = 27,841
+|percentage = 65.29
+|change = -4.90
+}}
+
+{{Election box candidate AU party|
+|party = Liberal VIC
+|candidate = Philip Cutler
+|votes = 14,802
+|percentage = 34.71
+|change = +4.90
+}}
+
+{{Election box hold AU party|
+|winner = Labor VIC
+|swing = -4.90
+}}
+
+{{Election box end}}
+
+== See also ==
+
+* [[Results of the 2010 Victorian state election (Legislative Council)]]
+* [[2010 Victorian state election]]
+* [[Candidates of the 2010 Victorian state election]]
+* [[Members of the Victorian Legislative Assembly, 2010–2014]]
+
+== References ==
+
+{{reflist}}
+
+[[Category:Results of Victorian state elections]]
+[[Category:2010 in Victoria (state)]]

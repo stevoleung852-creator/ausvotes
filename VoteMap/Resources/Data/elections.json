@@ -1,0 +1,455 @@
+[
+ {
+  "id": "fed-2007",
+  "jurisdiction": "federal",
+  "title": "2007 Federal Election",
+  "year": 2007,
+  "date": "24 Nov 2007",
+  "boundarySet": "fed2011",
+  "seatCount": 150
+ },
+ {
+  "id": "fed-2010",
+  "jurisdiction": "federal",
+  "title": "2010 Federal Election",
+  "year": 2010,
+  "date": "21 Aug 2010",
+  "boundarySet": "fed2011",
+  "seatCount": 150
+ },
+ {
+  "id": "fed-2013",
+  "jurisdiction": "federal",
+  "title": "2013 Federal Election",
+  "year": 2013,
+  "date": "7 Sep 2013",
+  "boundarySet": "fed2011",
+  "seatCount": 150
+ },
+ {
+  "id": "fed-2016",
+  "jurisdiction": "federal",
+  "title": "2016 Federal Election",
+  "year": 2016,
+  "date": "2 Jul 2016",
+  "boundarySet": "fed2016",
+  "seatCount": 150
+ },
+ {
+  "id": "fed-2019",
+  "jurisdiction": "federal",
+  "title": "2019 Federal Election",
+  "year": 2019,
+  "date": "18 May 2019",
+  "boundarySet": "fed2018",
+  "seatCount": 151
+ },
+ {
+  "id": "fed-2022",
+  "jurisdiction": "federal",
+  "title": "2022 Federal Election",
+  "year": 2022,
+  "date": "21 May 2022",
+  "boundarySet": "fed2021",
+  "seatCount": 151
+ },
+ {
+  "id": "fed-2025",
+  "jurisdiction": "federal",
+  "title": "2025 Federal Election",
+  "year": 2025,
+  "date": "3 May 2025",
+  "boundarySet": "fed2025",
+  "seatCount": 150
+ },
+ {
+  "id": "nsw-2007",
+  "jurisdiction": "nsw",
+  "title": "2007 New South Wales State Election",
+  "year": 2007,
+  "date": "2007",
+  "boundarySet": "nsw-sed2011",
+  "seatCount": 93
+ },
+ {
+  "id": "nsw-2011",
+  "jurisdiction": "nsw",
+  "title": "2011 New South Wales State Election",
+  "year": 2011,
+  "date": "2011",
+  "boundarySet": "nsw-sed2011",
+  "seatCount": 93
+ },
+ {
+  "id": "nsw-2015",
+  "jurisdiction": "nsw",
+  "title": "2015 New South Wales State Election",
+  "year": 2015,
+  "date": "2015",
+  "boundarySet": "nsw-sed2016",
+  "seatCount": 93
+ },
+ {
+  "id": "nsw-2019",
+  "jurisdiction": "nsw",
+  "title": "2019 New South Wales State Election",
+  "year": 2019,
+  "date": "2019",
+  "boundarySet": "nsw-sed2018",
+  "seatCount": 93
+ },
+ {
+  "id": "nsw-2023",
+  "jurisdiction": "nsw",
+  "title": "2023 New South Wales State Election",
+  "year": 2023,
+  "date": "2023",
+  "boundarySet": "nsw-sed2022",
+  "seatCount": 93
+ },
+ {
+  "id": "vic-2006",
+  "jurisdiction": "vic",
+  "title": "2006 Victorian State Election",
+  "year": 2006,
+  "date": "2006",
+  "boundarySet": "vic-sed2011",
+  "seatCount": 88
+ },
+ {
+  "id": "vic-2010",
+  "jurisdiction": "vic",
+  "title": "2010 Victorian State Election",
+  "year": 2010,
+  "date": "2010",
+  "boundarySet": "vic-sed2011",
+  "seatCount": 88
+ },
+ {
+  "id": "vic-2014",
+  "jurisdiction": "vic",
+  "title": "2014 Victorian State Election",
+  "year": 2014,
+  "date": "2014",
+  "boundarySet": "vic-sed2018",
+  "seatCount": 88
+ },
+ {
+  "id": "vic-2018",
+  "jurisdiction": "vic",
+  "title": "2018 Victorian State Election",
+  "year": 2018,
+  "date": "2018",
+  "boundarySet": "vic-sed2018",
+  "seatCount": 88
+ },
+ {
+  "id": "vic-2022",
+  "jurisdiction": "vic",
+  "title": "2022 Victorian State Election",
+  "year": 2022,
+  "date": "2022",
+  "boundarySet": "vic-sed2022",
+  "seatCount": 88
+ },
+ {
+  "id": "qld-2009",
+  "jurisdiction": "qld",
+  "title": "2009 Queensland State Election",
+  "year": 2009,
+  "date": "2009",
+  "boundarySet": "qld-sed2011",
+  "seatCount": 89
+ },
+ {
+  "id": "qld-2012",
+  "jurisdiction": "qld",
+  "title": "2012 Queensland State Election",
+  "year": 2012,
+  "date": "2012",
+  "boundarySet": "qld-sed2011",
+  "seatCount": 89
+ },
+ {
+  "id": "qld-2015",
+  "jurisdiction": "qld",
+  "title": "2015 Queensland State Election",
+  "year": 2015,
+  "date": "2015",
+  "boundarySet": "qld-sed2016",
+  "seatCount": 89
+ },
+ {
+  "id": "qld-2017",
+  "jurisdiction": "qld",
+  "title": "2017 Queensland State Election",
+  "year": 2017,
+  "date": "2017",
+  "boundarySet": "qld-sed2018",
+  "seatCount": 93
+ },
+ {
+  "id": "qld-2020",
+  "jurisdiction": "qld",
+  "title": "2020 Queensland State Election",
+  "year": 2020,
+  "date": "2020",
+  "boundarySet": "qld-sed2021",
+  "seatCount": 93
+ },
+ {
+  "id": "qld-2024",
+  "jurisdiction": "qld",
+  "title": "2024 Queensland State Election",
+  "year": 2024,
+  "date": "2024",
+  "boundarySet": "qld-sed2024",
+  "seatCount": 93
+ },
+ {
+  "id": "wa-2008",
+  "jurisdiction": "wa",
+  "title": "2008 Western Australian State Election",
+  "year": 2008,
+  "date": "2008",
+  "boundarySet": "wa-sed2011",
+  "seatCount": 59
+ },
+ {
+  "id": "wa-2013",
+  "jurisdiction": "wa",
+  "title": "2013 Western Australian State Election",
+  "year": 2013,
+  "date": "2013",
+  "boundarySet": "wa-sed2011",
+  "seatCount": 59
+ },
+ {
+  "id": "wa-2017",
+  "jurisdiction": "wa",
+  "title": "2017 Western Australian State Election",
+  "year": 2017,
+  "date": "2017",
+  "boundarySet": "wa-sed2016",
+  "seatCount": 59
+ },
+ {
+  "id": "wa-2021",
+  "jurisdiction": "wa",
+  "title": "2021 Western Australian State Election",
+  "year": 2021,
+  "date": "2021",
+  "boundarySet": "wa-sed2021",
+  "seatCount": 59
+ },
+ {
+  "id": "wa-2025",
+  "jurisdiction": "wa",
+  "title": "2025 Western Australian State Election",
+  "year": 2025,
+  "date": "2025",
+  "boundarySet": "wa-sed2025",
+  "seatCount": 59
+ },
+ {
+  "id": "sa-2010",
+  "jurisdiction": "sa",
+  "title": "2010 South Australian State Election",
+  "year": 2010,
+  "date": "2010",
+  "boundarySet": "sa-sed2011",
+  "seatCount": 47
+ },
+ {
+  "id": "sa-2014",
+  "jurisdiction": "sa",
+  "title": "2014 South Australian State Election",
+  "year": 2014,
+  "date": "2014",
+  "boundarySet": "sa-sed2016",
+  "seatCount": 47
+ },
+ {
+  "id": "sa-2018",
+  "jurisdiction": "sa",
+  "title": "2018 South Australian State Election",
+  "year": 2018,
+  "date": "2018",
+  "boundarySet": "sa-sed2018",
+  "seatCount": 47
+ },
+ {
+  "id": "sa-2022",
+  "jurisdiction": "sa",
+  "title": "2022 South Australian State Election",
+  "year": 2022,
+  "date": "2022",
+  "boundarySet": "sa-sed2022",
+  "seatCount": 47
+ },
+ {
+  "id": "sa-2026",
+  "jurisdiction": "sa",
+  "title": "2026 South Australian State Election",
+  "year": 2026,
+  "date": "2026",
+  "boundarySet": "sa-sed2025",
+  "seatCount": 47
+ },
+ {
+  "id": "tas-2010",
+  "jurisdiction": "tas",
+  "title": "2010 Tasmanian State Election",
+  "year": 2010,
+  "date": "2010",
+  "boundarySet": "tas-sed2011",
+  "seatCount": 25
+ },
+ {
+  "id": "tas-2014",
+  "jurisdiction": "tas",
+  "title": "2014 Tasmanian State Election",
+  "year": 2014,
+  "date": "2014",
+  "boundarySet": "tas-sed2016",
+  "seatCount": 25
+ },
+ {
+  "id": "tas-2018",
+  "jurisdiction": "tas",
+  "title": "2018 Tasmanian State Election",
+  "year": 2018,
+  "date": "2018",
+  "boundarySet": "tas-sed2016",
+  "seatCount": 25
+ },
+ {
+  "id": "tas-2021",
+  "jurisdiction": "tas",
+  "title": "2021 Tasmanian State Election",
+  "year": 2021,
+  "date": "2021",
+  "boundarySet": "tas-sed2021",
+  "seatCount": 25
+ },
+ {
+  "id": "tas-2024",
+  "jurisdiction": "tas",
+  "title": "2024 Tasmanian State Election",
+  "year": 2024,
+  "date": "2024",
+  "boundarySet": "tas-sed2024",
+  "seatCount": 35
+ },
+ {
+  "id": "tas-2025",
+  "jurisdiction": "tas",
+  "title": "2025 Tasmanian State Election",
+  "year": 2025,
+  "date": "2025",
+  "boundarySet": "tas-sed2025",
+  "seatCount": 35
+ },
+ {
+  "id": "act-2008",
+  "jurisdiction": "act",
+  "title": "2008 ACT Territory Election",
+  "year": 2008,
+  "date": "2008",
+  "boundarySet": "act-sed2011",
+  "seatCount": 17
+ },
+ {
+  "id": "act-2012",
+  "jurisdiction": "act",
+  "title": "2012 ACT Territory Election",
+  "year": 2012,
+  "date": "2012",
+  "boundarySet": "act-sed2011",
+  "seatCount": 17
+ },
+ {
+  "id": "act-2016",
+  "jurisdiction": "act",
+  "title": "2016 ACT Territory Election",
+  "year": 2016,
+  "date": "2016",
+  "boundarySet": "act-sed2016",
+  "seatCount": 25
+ },
+ {
+  "id": "act-2020",
+  "jurisdiction": "act",
+  "title": "2020 ACT Territory Election",
+  "year": 2020,
+  "date": "2020",
+  "boundarySet": "act-sed2021",
+  "seatCount": 25
+ },
+ {
+  "id": "act-2024",
+  "jurisdiction": "act",
+  "title": "2024 ACT Territory Election",
+  "year": 2024,
+  "date": "2024",
+  "boundarySet": "act-sed2024",
+  "seatCount": 25
+ },
+ {
+  "id": "nt-2008",
+  "jurisdiction": "nt",
+  "title": "2008 Northern Territory Territory Election",
+  "year": 2008,
+  "date": "2008",
+  "boundarySet": "nt-sed2011",
+  "seatCount": 25
+ },
+ {
+  "id": "nt-2012",
+  "jurisdiction": "nt",
+  "title": "2012 Northern Territory Territory Election",
+  "year": 2012,
+  "date": "2012",
+  "boundarySet": "nt-sed2011",
+  "seatCount": 25
+ },
+ {
+  "id": "nt-2016",
+  "jurisdiction": "nt",
+  "title": "2016 Northern Territory Territory Election",
+  "year": 2016,
+  "date": "2016",
+  "boundarySet": "nt-sed2016",
+  "seatCount": 25
+ },
+ {
+  "id": "nt-2020",
+  "jurisdiction": "nt",
+  "title": "2020 Northern Territory Territory Election",
+  "year": 2020,
+  "date": "2020",
+  "boundarySet": "nt-sed2021",
+  "seatCount": 25
+ },
+ {
+  "id": "nt-2024",
+  "jurisdiction": "nt",
+  "title": "2024 Northern Territory Territory Election",
+  "year": 2024,
+  "date": "2024",
+  "boundarySet": "nt-sed2024",
+  "seatCount": 25
+ },
+ {
+  "id": "vic-2026",
+  "jurisdiction": "vic",
+  "title": "2026 Victorian State Election",
+  "year": 2026,
+  "date": "28 Nov 2026",
+  "boundarySet": "vic-sed2025",
+  "seatCount": 88,
+  "provisional": true,
+  "updated": "Saturday, 28 November 2026 23:55:16",
+  "counted": 43.0
+ }
+]

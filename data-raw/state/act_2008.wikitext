@@ -1,0 +1,994 @@
+{{short description|none}}
+{{Use Australian English|date=August 2018}}
+{{Use dmy dates|date=August 2018}}
+<div style="float: right;">
+{{Australian elections/Title row
+| title        = Australian Capital Territory election, 18&nbsp;October 2008<ref name="electionsACT">{{cite web|url=https://www.elections.act.gov.au/elections_and_voting/past_act_legislative_assembly_elections/2008_election/elections_results/results_by_electorate_and_by_party |title= 2008 Election results |publisher= Elections ACT | accessdate= 25 August 2018}}</ref>
+| house        = [[Australian Capital Territory Legislative Assembly|Legislative Assembly]]
+| series       = Australian Capital Territory election
+| back         = 2004
+| forward      = 2012
+| enrolled     = 243,471
+| total_votes  = 220,019
+| turnout %    = 90.4%
+| turnout chg  = −2.4
+| informal     = 8,370
+| informal %   = 3.8%
+| informal chg = +1.1
+}}
+{{Australian elections/Party summary| 
+  |government  = yes
+  |party_id    = Labor ACT
+  |votes       = 79,126
+  |votes %     = 37.4
+  |votes chg   = −9.4
+  |seats       = 7
+  |seats chg   = −2
+}}
+{{Australian elections/Party summary|
+
+  |party_id    = Liberal ACT
+  |votes       = 66,855
+  |votes %     = 31.6
+  |votes chg   = −3.2
+  |seats       = 6
+  |seats chg   = –1
+}}
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = ACT Greens
+  |votes       = 33,057
+  |votes %     = 15.6
+  |votes chg   = +6.3
+  |seats       = 4
+  |seats chg   = +3
+}}
+{{Australian elections/Party summary|
+  |party_id    = Motorist
+  |votes       = 10,553
+  |votes %     = 5.0
+  |votes chg   = +5.0
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Community Alliance
+  |votes       = 7,730
+  |votes %     = 3.7
+  |votes chg   = +3.7
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 6,961
+  |votes %     = 3.3
+  |votes chg   = +1.5
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Pangallo Independents
+  |votes       = 4,252
+  |votes %     = 2.0
+  |votes chg   = +2.0
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = RMCP
+  |party       = [[Richard Mulcahy (Australian politician)|Mulcahy Canberra Party]]
+  |votes       = 2,341
+  |votes %     = 1.1
+  |votes chg   = +1.1
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal Democrats
+  |votes       = 774
+  |votes %     = 0.4
+  |votes chg   = −0.9
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Total row |
+  |total_votes = 211,649
+  |total_seats = 17
+}}
+|}
+</div>
+This is a list of [[Australian Capital Territory Legislative Assembly|Legislative Assembly]] results for the [[2008 Australian Capital Territory election]].
+
+==Results by electorate==
+===Brindabella===
+
+{{Election box begin
+|title = [[2008 Australian Capital Territory election]]: [[Brindabella electorate|Brindabella]]<ref>{{cite web|title=2008 Results for Brindabella Electorate|url=https://www.elections.act.gov.au/elections_and_voting/past_act_legislative_assembly_elections/2008_election/elections_results/results_for_brindabella_electorate|publisher=ACT Electoral Commission|accessdate=25 August 2018}}</ref> 
+}}
+{{Election box quota
+|quota = 10,556
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[John Hargreaves (Australian Capital Territory politician)|John Hargreaves]] '''(elected 4)'''
+|votes = 7,038
+|percentage = 11.1
+|change = −6.7
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Joy Burch]] '''(elected 5)'''
+|votes = 4,965
+|percentage = 7.8
+|change = +7.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Mick Gentleman]]
+|votes = 4,612
+|percentage = 7.3
+|change = −0.1
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Tracy Mackey
+|votes = 4,030
+|percentage = 6.4
+|change = +6.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Wayne Sievers
+|votes = 2,478
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Brendan Smyth (politician)|Brendan Smyth]] '''(elected 1)'''
+|votes = 8,458
+|percentage = 13.4
+|change = −13.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Steve Doszpot]] '''(elected 2)'''
+|votes = 4,980
+|percentage = 7.9
+|change = +2.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Steve Pratt]]
+|votes = 3,978
+|percentage = 6.3
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = David Morgan
+|votes = 3,227
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Audrey Ray
+|votes = 1,721
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Amanda Bresnan]] '''(elected 3)'''
+|votes = 5,260
+|percentage = 8.3
+|change = +8.3
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Sue Ellerman
+|votes = 3,340
+|percentage = 5.3
+|change = +5.3
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = [[Val Jeffery]]
+|votes = 4,109
+|percentage = 6.5
+|change = +6.5
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = James Sizer
+|votes = 720
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Burl Doble
+|votes = 1,083
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Ben Doble
+|votes = 930
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Brian McLachlan
+|votes = 873
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Bruce Ritchie
+|votes = 799
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Geoff Rake
+|votes = 733
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 63,334
+|percentage = 95.8
+|change = −1.5
+}}
+{{Election box informal
+|votes = 2,782
+|percentage = 4.2
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 66,116
+|percentage = 92.6
+|change = −1.5
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = 
+|votes = 23,123
+|percentage = 36.5
+|change = −9.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = 
+|votes = 22,364
+|percentage = 35.3
+|change = −5.1
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = 
+|votes = 8,600
+|percentage = 13.6
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = 
+|votes = 4,829
+|percentage = 7.6
+|change = +7.6
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = 
+|votes = 4,418
+|percentage = 7.0
+|change = +7.0
+}}
+{{election box end}}
+
+===Ginninderra===
+
+{{Election box begin
+|title = [[2008 Australian Capital Territory election]]: [[Ginninderra electorate|Ginninderra]]<ref>{{cite web|title=2008 Results for Ginninderra Electorate|url=https://www.elections.act.gov.au/elections_and_voting/past_act_legislative_assembly_elections/2008_election/elections_results/results_for_ginninderra_electorate|publisher=ACT Electoral Commission|accessdate=25 August 2018}}</ref> 
+}}
+{{Election box quota
+|quota = 10,009
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Jon Stanhope]] '''(elected 1)'''
+|votes = 13,461
+|percentage = 22.4
+|change = −14.5
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Mary Porter (politician)|Mary Porter]] '''(elected 4)'''
+|votes = 3,719
+|percentage = 6.2
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Adina Cirson
+|votes = 2,797
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = David Peebles
+|votes = 2,711
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Chris Bourke]]
+|votes = 1,431
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Alistair Coe]] '''(elected 3)'''
+|votes = 5,886
+|percentage = 9.8
+|change = +9.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Vicki Dunne]] '''(elected 5)'''
+|votes = 4,237
+|percentage = 7.1
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Andrea Tokaji
+|votes = 2,553
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Jacqui Myers
+|votes = 2,460
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Matthew Watts
+|votes = 1,547
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Meredith Hunter (politician)|Meredith Hunter]] '''(elected 2)'''
+|votes = 6,104
+|percentage = 10.2
+|change = +5.1
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = James Higgins
+|votes = 2,246
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Mark Parton]]
+|votes = 3,785
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Denis Walford
+|votes = 1,020
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Andrew Simington
+|votes = 835
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Chris Seddon
+|votes = 694
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Wayne Whiting
+|votes = 622
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Deborah Hannigan
+|votes = 513
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Roger Nicoll
+|votes = 791
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Jane Tullis
+|votes = 782
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Mike Crowther
+|votes = 324
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Harold Hird]]
+|votes = 712
+|percentage = 1.2
+|change = −0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Cathy McIlhoney
+|votes = 247
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Darren Churchill
+|votes = 192
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Adam Verwey
+|votes = 170
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Barry Smith
+|votes = 118
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Eddie Sarkis
+|votes = 92
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 60,049
+|percentage = 96.0
+|change = −0.3
+}}
+{{Election box informal
+|votes = 2,503
+|percentage = 4.0
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 62,552
+|percentage = 91.5
+|change = −2.1
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = 
+|votes = 24,119
+|percentage = 40.2
+|change = −9.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = 
+|votes = 16,683
+|percentage = 27.8
+|change = −4.6
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = 
+|votes = 8,350
+|percentage = 13.9
+|change = +5.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Mark Parton]]
+|votes = 3,785
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = 
+|votes = 3,684
+|percentage = 6.1
+|change = +6.1
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = 
+|votes = 1,897
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Harold Hird]]
+|votes = 712
+|percentage = 1.2
+|change = −0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Cathy McIlhoney
+|votes = 247
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Darren Churchill
+|votes = 192
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Adam Verwey
+|votes = 170
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Barry Smith
+|votes = 118
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Eddie Sarkis
+|votes = 92
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box end}}
+
+===Molonglo===
+
+{{Election box begin
+|title = [[2008 Australian Capital Territory election]]: [[Molonglo electorate|Molonglo]]<ref>{{cite web|title=2008 Results for Molonglo Electorate|url=https://www.elections.act.gov.au/elections_and_voting/past_act_legislative_assembly_elections/2008_election/elections_results/results_for_molonglo_electorate|publisher=ACT Electoral Commission|accessdate=25 August 2018}}</ref> 
+}}
+{{Election box quota
+|quota = 11,034
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Katy Gallagher]] '''(elected 2)'''
+|votes = 13,931
+|percentage = 15.8
+|change = +4.2
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Andrew Barr]] '''(elected 4)'''
+|votes = 5,495
+|percentage = 6.2
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Simon Corbell]] '''(elected 6)'''
+|votes = 4,590
+|percentage = 5.2
+|change = −4.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Mike Hettinger
+|votes = 2,822
+|percentage = 3.2
+|change = −0.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = David Mathews
+|votes = 2,042
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Eleanor Bates
+|votes = 1,625
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Louise Crossman
+|votes = 1,379
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Zed Seselja]] '''(elected 1)'''
+|votes = 16,739
+|percentage = 19.0
+|change = +12.9
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Jeremy Hanson]] '''(elected 5)'''
+|votes = 3,278
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Giulia Jones]]
+|votes = 2,252
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Gary Kent
+|votes = 1,688
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Jacqui Burke]]
+|votes = 1,548
+|percentage = 1.8
+|change = −4.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Belinda Barnier
+|votes = 1,249
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Clinton White
+|votes = 1,054
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Shane Rattenbury]] '''(elected 3)'''
+|votes = 9,564
+|percentage = 10.8
+|change = +10.8
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Caroline Le Couteur]] '''(elected 7)'''
+|votes = 3,334
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Elena Kirschbaum
+|votes = 3,209
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|party = Pangallo Independents
+|candidate = Frank Pangallo
+|votes = 3,513
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|party = Pangallo Independents
+|candidate = Phil Thompson
+|votes = 396
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Pangallo Independents
+|candidate = Luciano Lombardo
+|votes = 343
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = David Cumbers
+|votes = 493
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Anthony Seddon
+|votes = 366
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Stuart Green
+|votes = 361
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Kim Evans
+|votes = 356
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Stephen Rowland
+|votes = 322
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Darren O'Neil
+|votes = 310
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = Angus Laburn
+|votes = 243
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = [[Richard Mulcahy (Australian politician)|Canberra Party]]
+|candidate = [[Richard Mulcahy (Australian politician)|Richard Mulcahy]]
+|votes = 2,057
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = [[Richard Mulcahy (Australian politician)|Canberra Party]]
+|candidate = Ben O'Neill
+|votes = 148
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = [[Richard Mulcahy (Australian politician)|Canberra Party]]
+|candidate = Joanne Allen
+|votes = 136
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Helen Cross (politician)|Helen Cross]]
+|votes = 1,120
+|percentage = 1.3
+|change = −1.6
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Norvan Vogt
+|votes = 586
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Owen Saddler
+|votes = 151
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Nancy-Louise Scherger
+|votes = 135
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Alvin Hopper
+|votes = 132
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = David McAlary
+|votes = 398
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = David Pinkerton
+|votes = 376
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Greg Tannahill
+|votes = 202
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Tony Farrell
+|votes = 172
+|percentage = 0.2
+|change = +0.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kerri Taranto
+|votes = 151
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 88,266
+|percentage = 96.6
+|change = −0.9
+}}
+{{Election box informal
+|votes = 3,085
+|percentage = 3.4
+|change = +0.9
+}}
+{{Election box turnout
+|votes = 91,351
+|percentage = 88.1
+|change = −3.2
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = 
+|votes = 31,884
+|percentage = 36.1
+|change = −9.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = 
+|votes = 27,808
+|percentage = 31.5
+|change = −1.1
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = 
+|votes = 16,107
+|percentage = 18.2
+|change = +6.7
+}}
+{{Election box candidate AU party
+|party = {{nowrap|Pangallo Independents}}
+|candidate = 
+|votes = 4,252
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = Motorist
+|candidate = 
+|votes = 2,451
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party
+|party = [[Richard Mulcahy (Australian politician)|Canberra Party]]
+|candidate = 
+|votes = 2,341
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Helen Cross (politician)|Helen Cross]]
+|votes = 1,120
+|percentage = 1.3
+|change = −1.6
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = 
+|votes = 1,004
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = 
+|votes = 774
+|percentage = 0.9
+|change = −0.9
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Greg Tannahill
+|votes = 202
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Tony Farrell
+|votes = 172
+|percentage = 0.2
+|change = +0.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kerri Taranto
+|votes = 151
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box end}}
+
+==See also==
+*[[Members of the Australian Capital Territory Legislative Assembly, 2008–2012]]
+* [[List of Australian Capital Territory elections]]
+
+==References==
+{{reflist}}
+
+[[Category:Results of Australian Capital Territory elections|2008]]

@@ -1,0 +1,660 @@
+#!/usr/bin/env python3
+"""Turn raw AEC / Wikipedia / ABS downloads (data-raw/) into compact JSON the iOS app bundles.
+
+Run:  tools/build_geo.sh && python3 -I tools/build_data.py
+Writes: VoteMap/Resources/Data/*.json
+"""
+import csv
+import html as html_lib
+import json
+import re
+import sys
+from collections import defaultdict
+from functools import lru_cache
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW = ROOT / "data-raw"
+GEO = ROOT / "data-build" / "geo"
+OUT = ROOT / "VoteMap" / "Resources" / "Data"
+
+# ---------------------------------------------------------------- parties
+# Keys must match the Party enum in VoteMap/Models.swift.
+PARTY_ALIASES = {
+    "ALP": ["ALP", "Labor", "Australian Labor Party", "Australian Labor"],
+    "LIB": ["LP", "Liberal", "LIB", "Liberal Party"],
+    "LNP": ["LNP", "LNQ", "Liberal National", "Liberal National Party"],
+    "NAT": ["NP", "National", "Nationals", "The Nationals", "National Party"],
+    "CLP": ["CLP", "Country Liberal", "Country Liberals", "Country Liberal Party"],
+    "GRN": ["GRN", "GVIC", "Greens", "The Greens", "Australian Greens"],
+    "IND": ["IND", "Independent", ""],
+    "ONP": ["ON", "One Nation", "Pauline Hanson's One Nation", "One Nation Victoria", "Pauline Hanson's One Nation Victoria"],
+    "KAP": ["KAP", "Katter's Australian", "Katter's Australian Party"],
+    "UAP": ["UAPP", "UAP", "United Australia", "United Australia Party", "Trumpet of Patriots", "TOP",
+            "Palmer United", "Palmer United Party"],
+    "CA": ["XEN", "CA", "Centre Alliance", "Nick Xenophon Team"],
+    "SFF": ["Shooters, Fishers and Farmers", "Shooters, Fishers and Farmers Party", "Shooters and Fishers", "Shooters, Fishers & Farmers", "SFF"],
+    "JLN": ["Jacqui Lambie Network", "Lambie Network", "Lambie", "JLN"],
+}
+ALIAS_TO_KEY = {a.lower(): k for k, al in PARTY_ALIASES.items() for a in al}
+STATE_CODES = "VIC|NSW|QLD|WA|SA|TAS|NT|ACT"
+
+
+def clean_party(raw):
+    raw = strip_wiki(raw or "")
+    raw = re.sub(r"\s*\((current|[A-Za-z]{2,3})\)$", "", raw.strip())
+    raw = re.sub(rf"\s+({STATE_CODES})$", "", raw, flags=re.I)
+    raw = re.sub(rf"^({STATE_CODES})\s+", "", raw, flags=re.I)
+    raw = re.sub(r"\s+Victoria$", "", raw)
+    if raw.lower().startswith("ind.") or raw.lower() == "independent" or re.fullmatch(r"(?i)group [a-z]+|ungrouped", raw):
+        raw = "Independent"
+    return raw
+
+
+def party_key(raw):
+    return ALIAS_TO_KEY.get(clean_party(raw).lower(), "OTH")
+
+
+# ---------------------------------------------------------------- helpers
+def pct(n, d):
+    return round(100.0 * n / d, 2) if d else 0.0
+
+
+def to_num(s):
+    s = (s or "").replace(",", "").replace("−", "-").replace("–", "-").strip()
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+def title_name(given, surname):
+    sur = " ".join(p.capitalize() if not p.startswith("MC") else "Mc" + p[2:].capitalize()
+                   for p in surname.split(" "))
+    sur = "-".join(w[:1].upper() + w[1:] for w in sur.split("-"))
+    sur = re.sub(r"O'(\w)", lambda m: "O'" + m.group(1).upper(), sur)
+    return f"{given} {sur}".strip()
+
+
+def strip_wiki(s):
+    s = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", s, flags=re.S)
+    s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
+    s = re.sub(r"\{\{sortname\|([^|}]*)\|([^|}]*)[^}]*\}\}", r"\1 \2", s, flags=re.I)
+    s = re.sub(r"\{\{(?:nowrap|nobr|nobreak)\|([^{}]*)\}\}", r"\1", s, flags=re.I)
+    s = re.sub(r"\{\{[^}]*\}\}", "", s)
+    s = s.replace("'''", "").replace("''", "")
+    s = re.sub(r"\(elected[^)]*\)", "", s, flags=re.I)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def strip_quotes(s):
+    return s.replace("'''", "").replace("''", "")
+
+
+def finish_seat(seat):
+    total = sum(c["votes"] for c in seat["candidates"])
+    seat["formal"] = total
+    for c in seat["candidates"]:
+        c["pct"] = pct(c["votes"], total)
+    seat["candidates"].sort(key=lambda c: -c["votes"])
+    t = sum(c["votes"] for c in seat["tcp"])
+    for c in seat["tcp"]:
+        c["pct"] = pct(c["votes"], t)
+    seat["tcp"].sort(key=lambda c: -c["votes"])
+    if len(seat["tcp"]) == 2:  # a margin needs both finalists (a few source pages list only the winner)
+        seat["margin"] = round(seat["tcp"][0]["pct"] - 50, 2)
+    return seat
+
+
+@lru_cache(None)
+def geo_names(geo):
+    d = json.loads((GEO / f"{geo}.geojson").read_text())
+    return frozenset(re.sub(r"\s*\(.*\)$", "", f["properties"]["name"]).strip().lower() for f in d["features"])
+
+
+# ---------------------------------------------------------------- federal (AEC)
+FED_EVENTS = [
+    ("fed-2007", 13745, 2007, "24 Nov 2007", "fed2011"),
+    ("fed-2010", 15508, 2010, "21 Aug 2010", "fed2011"),
+    ("fed-2013", 17496, 2013, "7 Sep 2013", "fed2011"),
+    ("fed-2016", 20499, 2016, "2 Jul 2016", "fed2016"),
+    ("fed-2019", 24310, 2019, "18 May 2019", "fed2018"),
+    ("fed-2022", 27966, 2022, "21 May 2022", "fed2021"),
+    ("fed-2025", 31496, 2025, "3 May 2025", "fed2025"),
+]
+# Renamed federal divisions (old -> new). Used to find the shape and to keep one history.
+FED_RENAMES = {"Denison": "Clark", "Batman": "Cooper", "McMillan": "Monash",
+               "Melbourne Ports": "Macnamara", "Murray": "Nicholls", "Wakefield": "Spence"}
+RENAME_PAIRS = {**FED_RENAMES, **{v: k for k, v in FED_RENAMES.items()}}
+
+
+def map_name(name, geo):
+    """Name of this seat's shape in the boundary set: itself, or its old/new name if it was renamed."""
+    names = geo_names(geo)
+    if name.lower() not in names and RENAME_PAIRS.get(name, "").lower() in names:
+        return RENAME_PAIRS[name]
+    return name
+
+
+def read_aec(path):
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        next(f)  # title line
+        yield from csv.DictReader(f)
+
+
+def build_federal(eid, ev, year, date, geo):
+    seats = {}
+    for r in read_aec(RAW / "fed" / f"HouseFirstPrefsByCandidateByVoteTypeDownload-{ev}.csv"):
+        if r["Surname"].strip().lower() == "informal" or r["CandidateID"] == "999":
+            continue
+        name = r["DivisionNm"]
+        s = seats.setdefault(name, {"name": name, "region": r["StateAb"], "candidates": [], "tcp": [],
+                                    "mapName": map_name(name, geo), "key": FED_RENAMES.get(name, name)})
+        s["candidates"].append({
+            "name": title_name(r["GivenNm"], r["Surname"]),
+            "party": party_key(r["PartyAb"]),
+            "partyName": r["PartyNm"] or "Independent",
+            "votes": int(r["TotalVotes"]),
+            "swing": to_num(r["Swing"]),
+            "elected": r["Elected"] == "Y",
+        })
+    for r in read_aec(RAW / "fed" / f"HouseTcpByCandidateByVoteTypeDownload-{ev}.csv"):
+        seats[r["DivisionNm"]]["tcp"].append({
+            "name": title_name(r["GivenNm"], r["Surname"]),
+            "party": party_key(r["PartyAb"]),
+            "partyName": r["PartyNm"] or "Independent",
+            "votes": int(r["TotalVotes"]),
+            "swing": to_num(r["Swing"]),
+        })
+    out = []
+    for s in seats.values():
+        win = next((c for c in s["candidates"] if c["elected"]), None)
+        s["winner"] = {"name": win["name"], "party": win["party"], "partyName": win["partyName"]} if win else None
+        out.append(finish_seat(s))
+    return election_doc(eid, "federal", f"{year} Federal Election", year, date, geo, out)
+
+
+# ---------------------------------------------------------------- states & territories
+# Results: Wikipedia "Results of the <year> <state> election" pages (figures cited to each electoral commission).
+# Boundaries: ABS SED editions; the best-matching edition is picked per election.
+STATE_NAMES = {"nsw": "New South Wales", "vic": "Victorian", "qld": "Queensland", "wa": "Western Australian",
+               "sa": "South Australian", "tas": "Tasmanian", "act": "ACT", "nt": "Northern Territory"}
+STATE_YEARS = {
+    "nsw": [2007, 2011, 2015, 2019, 2023],
+    "vic": [2006, 2010, 2014, 2018, 2022],
+    "qld": [2009, 2012, 2015, 2017, 2020, 2024],
+    "wa":  [2008, 2013, 2017, 2021, 2025],
+    "sa":  [2010, 2014, 2018, 2022, 2026],
+    "tas": [2010, 2014, 2018, 2021, 2024, 2025],
+    "act": [2008, 2012, 2016, 2020, 2024],
+    "nt":  [2008, 2012, 2016, 2020, 2024],
+}
+SED_EDITIONS = [2011, 2016, 2018, 2021, 2022, 2024, 2025]
+# Template body may contain one level of nested templates, e.g. {{nowrap|...}}.
+TPL_RE = re.compile(r"\{\{(Election box [^|}\n]+)((?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*)\}\}", re.S)
+
+
+def election_boxes(text):
+    """Split a page into per-electorate election boxes (tolerates a missing 'Election box end')."""
+    for chunk in text.split("{{Election box begin")[1:]:
+        yield chunk.split("{{Election box end}}")[0]
+TITLE_RE = re.compile(r"(?:Electoral (?:district|division) of|Division of) ([^|\]]+)|\[\[([^|\]]+?) electorate", re.I)
+# Actual final-count templates. "n2pp" / "estimated 2pp" are notional Labor-vs-Coalition counts that
+# Wikipedia shows when the real contest was something else (e.g. Greens v Labor), so they are skipped.
+TCP_TEMPLATES = ("Election box 2pp", "Election box 2cp")
+NOTIONAL_TEMPLATES = ("Election box n2pp", "Election box estimated 2pp")
+
+
+def tpl_fields(body):
+    fields = {}
+    for part in re.split(r"\n\s*\|", body):
+        if "=" in part:
+            k, v = part.split("=", 1)
+            fields[k.strip().lstrip("|").strip()] = v.strip()
+    return fields
+
+
+def seat_name_from_title(box):
+    head = box.split("{{Election box candidate")[0]
+    m = TITLE_RE.search(head)
+    if m:
+        name = m.group(1) or m.group(2)
+    else:  # e.g. "|title = [[2009 Queensland state election]]: Albert"
+        t = re.search(r"title\s*=\s*([^\n]*)", head)
+        if not t or ":" not in t.group(1):
+            return None
+        name = strip_wiki(t.group(1)).rsplit(":", 1)[1]
+    name = re.split(r"[:{}<]", name)[0]
+    return re.sub(r"\s*\(.*\)$", "", name.strip()) or None
+
+
+def pick_boundaries(st, year, names):
+    """ABS SED edition whose electorate names best match this election (ties -> nearest, earlier preferred)."""
+    want = {n.lower() for n in names}
+    best = None
+    for ed in SED_EDITIONS:
+        geo = f"{st}-sed{ed}"
+        score = (len(want & geo_names(geo)), -abs(ed - year) - (0.5 if ed > year else 0))
+        if best is None or score > best[0]:
+            best = (score, geo)
+    return best[1]
+
+
+def state_wikitext(st, year):
+    p = RAW / "vic" / f"wiki_{year}.wikitext" if st == "vic" else RAW / "state" / f"{st}_{year}.wikitext"
+    return p.read_text()
+
+
+def parse_state_seat(box, st):
+    name = seat_name_from_title(box)
+    if not name:
+        return None
+    seat = {"name": name, "region": st.upper(), "mapName": name, "key": name,
+            "candidates": [], "tcp": [], "winner": None}
+    bucket = seat["candidates"]
+    winner_party_raw = None
+    elected_order = {}
+    for tname, body in TPL_RE.findall(box):
+        tname = tname.strip()
+        f = tpl_fields(body)
+        if tname.startswith("Election box candidate"):
+            if bucket is None:  # rows after the formal/informal totals (e.g. repeated count tables)
+                continue
+            votes = to_num(f.get("votes"))
+            if votes is None:
+                if "unopposed" not in f.get("votes", "").lower():
+                    continue
+                votes = 0
+            raw_cand = f.get("candidate", "")
+            cname = strip_wiki(raw_cand)
+            if any(c["name"] == cname for c in bucket):
+                continue
+            m = re.search(r"\(\s*elected\s*(\d*)", strip_quotes(raw_cand), re.I)
+            if m and bucket is seat["candidates"]:
+                elected_order[cname] = int(m.group(1) or 99)
+            raw_party = f.get("party", "")
+            bucket.append({
+                "name": cname,
+                "party": party_key(raw_party),
+                "partyName": clean_party(raw_party) or "Independent",
+                "votes": int(votes),
+                "swing": to_num(f.get("change")),
+                "elected": False,
+            })
+        elif tname in TCP_TEMPLATES:
+            seat["tcp"] = []  # the real two-candidate count replaces anything read before it
+            bucket = seat["tcp"]
+        elif tname in NOTIONAL_TEMPLATES:
+            bucket = []  # read and discard
+        elif tname == "Election box formal" and bucket is seat["candidates"]:
+            bucket = None
+        elif tname.startswith(("Election box hold", "Election box gain")):
+            winner_party_raw = f.get("winner")
+    for c in seat["tcp"]:
+        c.pop("elected", None)
+    finish_seat(seat)
+
+    if len(elected_order) >= 2:  # multi-member electorate (Hare-Clark: Tasmania, ACT)
+        members = sorted((c for c in seat["candidates"] if c["name"] in elected_order),
+                         key=lambda c: elected_order[c["name"]])
+        for c in members:
+            c["elected"] = True
+        seat["members"] = [{"name": c["name"], "party": c["party"], "partyName": c["partyName"]} for c in members]
+        count, fp = defaultdict(int), defaultdict(int)
+        for c in members:
+            count[c["party"]] += 1
+        for c in seat["candidates"]:
+            fp[c["party"]] += c["votes"]
+        lead = max(count, key=lambda p: (count[p], fp[p]))
+        first = next(c for c in members if c["party"] == lead)
+        seat["winner"] = {"name": f"{count[lead]} of {len(members)} seats", "party": lead,
+                          "partyName": first["partyName"]}
+        return seat
+
+    top = seat["tcp"][0] if seat["tcp"] else (seat["candidates"][0] if seat["candidates"] else None)
+    if winner_party_raw and seat["tcp"]:
+        wk = party_key(winner_party_raw)
+        top = next((c for c in seat["tcp"] if c["party"] == wk), top)
+    if top:
+        seat["winner"] = {"name": top["name"], "party": top["party"], "partyName": top["partyName"]}
+        for c in seat["candidates"]:
+            c["elected"] = c["name"] == top["name"]
+    return seat
+
+
+def build_state(st, year):
+    seen, seats = set(), []
+    for box in election_boxes(state_wikitext(st, year)):
+        s = parse_state_seat(box, st)
+        if s and s["candidates"] and s["name"] not in seen:  # first box per electorate (skip by-election repeats)
+            seen.add(s["name"])
+            seats.append(s)
+    geo = pick_boundaries(st, year, [s["name"] for s in seats])
+    kind = "Territory" if st in ("act", "nt") else "State"
+    return election_doc(f"{st}-{year}", st, f"{year} {STATE_NAMES[st]} {kind} Election", year, str(year), geo, seats)
+
+
+# ---------------------------------------------------------------- Victoria 2026 (live VEC pages)
+# Pages saved by tools/fetch_vic2026.py. Results are provisional until each district is declared.
+VIC2026_DIR = RAW / "vic2026"
+ROW_RE = re.compile(r"<tr>(.*?)</tr>", re.S)
+CELL_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
+
+
+def _text(s):
+    return re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+def _stat(page, label):
+    m = re.search(re.escape(label) + r"\s*</p>\s*<p[^>]*>(.*?)</p>", page, re.S)
+    return _text(m.group(1)) if m else ""
+
+
+def _vec_name(raw):
+    """'PULFORD, Adam' -> 'Adam Pulford'."""
+    if "," not in raw:
+        return raw.title()
+    surname, given = [x.strip() for x in raw.split(",", 1)]
+    return title_name(given, surname.upper())
+
+
+def parse_vec_district(page, prev_shares):
+    name = re.search(r"<h1[^>]*>\s*(.*?)\s+District results", page, re.S | re.I)
+    if not name:
+        return None, None
+    name = _text(name.group(1))
+    tables = re.findall(r"<table.*?</table>", page, re.S)
+    seat = {"name": name, "region": "VIC", "mapName": name, "key": name, "candidates": [], "tcp": [], "winner": None}
+    if tables:
+        for row in ROW_RE.findall(tables[0]):
+            cells = [_text(c) for c in CELL_RE.findall(row)]
+            if len(cells) < 3 or to_num(cells[2]) is None:
+                continue
+            party = party_key(cells[1]) if cells[1] else "IND"
+            seat["candidates"].append({"name": _vec_name(cells[0]), "party": party,
+                                       "partyName": clean_party(cells[1]) or "Independent",
+                                       "votes": int(to_num(cells[2])), "swing": None, "elected": False})
+    if len(tables) > 1:
+        for row in ROW_RE.findall(tables[1]):
+            cells = [_text(c) for c in CELL_RE.findall(row)]
+            if len(cells) < 3 or to_num(cells[2]) is None:
+                continue
+            seat["tcp"].append({"name": _vec_name(cells[1]), "party": party_key(cells[0]),
+                                "partyName": clean_party(cells[0]) or "Independent",
+                                "votes": int(to_num(cells[2])), "swing": None})
+    finish_seat(seat)
+    # Swing vs this district's 2022 result for the same party (main parties only).
+    for c in seat["candidates"]:
+        if c["party"] not in ("IND", "OTH") and (name, c["party"]) in prev_shares:
+            c["swing"] = round(c["pct"] - prev_shares[(name, c["party"])], 1)
+    enrolled = to_num(_stat(page, "Total enrolled voters:")) or 0
+    total = to_num(_stat(page, "Total votes:").split("(")[0]) or 0
+    seat["counted"] = round(100 * total / enrolled, 1) if enrolled else None
+    declared_box = re.search(r"Successful candidate</h3>(.*?)</div>", page, re.S)
+    declared = declared_box and "will display here" not in declared_box.group(1)
+    seat["declared"] = bool(declared)
+    lead = seat["tcp"][0] if seat["tcp"] else (seat["candidates"][0] if seat["candidates"] else None)
+    if declared:
+        dname = _text(declared_box.group(1))
+        lead = next((c for c in seat["candidates"] if c["name"].lower() in dname.lower()
+                     or dname.lower().startswith(c["name"].split()[-1].lower())), lead)
+    if lead:
+        seat["winner"] = {"name": lead["name"], "party": lead["party"], "partyName": lead["partyName"]}
+        for c in seat["candidates"]:
+            c["elected"] = bool(declared) and c["name"] == lead["name"]
+    upd = re.search(r"Last updated:\s*([^<]+)", page)
+    return seat, (upd.group(1).strip() if upd else None)
+
+
+def build_vic2026(prev_doc, geo=None):
+    pages = sorted(VIC2026_DIR.glob("*-district-results.html"))
+    if not pages:
+        return None
+    prev = {}
+    for s in prev_doc["seats"]:
+        for c in s["candidates"]:
+            prev[(s["name"], c["party"])] = prev.get((s["name"], c["party"]), 0) + c["pct"]
+    seats, updated = [], []
+    for p in pages:
+        seat, upd = parse_vec_district(p.read_text(), prev)
+        if seat and seat["candidates"]:
+            seats.append(seat)
+            if upd:
+                updated.append(upd)
+    geo = geo or pick_boundaries("vic", 2026, [s["name"] for s in seats])
+    doc = election_doc("vic-2026", "vic", "2026 Victorian State Election", 2026, "28 Nov 2026", geo, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    doc["updated"] = max(updated, key=lambda u: u[-8:]) if updated else None  # latest hh:mm:ss today
+    enrolled_share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(enrolled_share) / len(enrolled_share), 1) if enrolled_share else None
+    return doc
+
+
+# ---------------------------------------------------------------- They Vote For You (federal voting records)
+TVFY_DIR = RAW / "tvfy"
+TVFY_PARTY = {  # TVFY's party names -> our keys (others fall back to party_key / OTH)
+    "Liberal Party": "LIB", "National Party": "NAT", "Liberal National Party": "LNP",
+    "Australian Greens": "GRN", "Pauline Hanson's One Nation Party": "ONP", "Country Liberal Party": "CLP",
+}
+PRESIDING = {"SPK", "PRES", "DPRES", "CWM"}  # Speaker / President entries: presiding officers rarely vote
+
+
+def stance(agreement):
+    """They Vote For You's wording for an agreement score (0-100)."""
+    for floor, label in ((95, "Voted consistently for"), (85, "Voted almost always for"), (60, "Voted generally for"),
+                         (40, "Voted a mixture of for and against"), (15, "Voted generally against"),
+                         (5, "Voted almost always against")):
+        if agreement >= floor:
+            return label
+    return "Voted consistently against"
+
+
+OA_DIR = RAW / "oa"
+MAX_SPEECHES, MAX_PER_PARTY = 6, 2
+
+
+def pick_speeches(policy_id):
+    """A few recent, varied Hansard excerpts for a policy (from tools/fetch_oa.py)."""
+    path = OA_DIR / f"{policy_id}.json"
+    if not path.exists():
+        return []
+    raw = json.loads(path.read_text())
+    rows = raw.get("rows", [])
+    stop = {"a", "an", "the", "of", "in", "on", "for", "to", "and", "or", "by", "with", "from", "at", "into"}
+    words = {w for w in re.findall(r"[a-z]+", (raw.get("search") or "").lower()) if w not in stop and len(w) > 2}
+    need = min(2, len(words))
+    seen_people, per_party, out = set(), defaultdict(int), []
+    for r in sorted(rows, key=lambda r: r.get("hdate", ""), reverse=True):
+        sp = r.get("speaker") or {}
+        body = r.get("body", "")
+        if not sp or sp.get("person_id") in seen_people:
+            continue
+        # The excerpt itself must be about the topic: enough distinct search words highlighted in it.
+        hits = {w for h in re.findall(r'<span class="hi">(.*?)</span>', body) for w in re.findall(r"[a-z]+", h.lower())}
+        if len({h for h in hits if any(h.startswith(w[:5]) for w in words)}) < need:
+            continue
+        if re.search(r"\bI move\b|^\W*That (the|this) (resolution|bill|house|senate)", re.sub(r"<[^>]+>", "", body)):
+            continue
+        party = TVFY_PARTY.get(sp.get("party", "")) or party_key(sp.get("party", ""))
+        if per_party[party] >= MAX_PER_PARTY:
+            continue
+        excerpt = html_lib.unescape(re.sub(r"<[^>]+>", "", body))
+        excerpt = re.sub(r"\s+", " ", excerpt).strip()
+        if len(excerpt) < 60:
+            continue
+        seen_people.add(sp.get("person_id"))
+        per_party[party] += 1
+        debate = html_lib.unescape(re.sub(r"<[^>]+>", "", (r.get("parent") or {}).get("body", ""))).strip()
+        out.append({
+            "name": f"{sp.get('first_name', '')} {sp.get('last_name', '')}".strip(),
+            "party": party, "partyName": sp.get("party", ""),
+            "role": ("Senator for " if sp.get("house") == "2" else "Member for ") + sp.get("constituency", ""),
+            "date": r.get("hdate", ""), "debate": debate[:140], "excerpt": excerpt,
+            "url": "https://www.openaustralia.org.au" + html_lib.unescape(r.get("listurl", "")),
+        })
+        if len(out) >= MAX_SPEECHES:
+            break
+    return out
+
+
+GUARDIAN_DIR = RAW / "guardian"
+MAX_NEWS = 5
+
+
+def pick_news(policy_id):
+    """Links to Guardian Australia articles whose headline mentions the topic (from tools/fetch_guardian.py)."""
+    path = GUARDIAN_DIR / f"{policy_id}.json"
+    if not path.exists():
+        return []
+    raw = json.loads(path.read_text())
+    stop = {"a", "an", "the", "of", "in", "on", "for", "to", "and", "or", "by", "with", "from", "at", "into"}
+    words = {w[:5] for w in re.findall(r"[a-z]+", (raw.get("search") or "").lower()) if w not in stop and len(w) > 2}
+    out = []
+    for a in raw.get("articles", []):  # already in relevance order
+        title_words = {w[:5] for w in re.findall(r"[a-z]+", a["webTitle"].lower())}
+        if words and not (words & title_words):
+            continue
+        out.append({"title": a["webTitle"].strip(), "url": a["webUrl"], "date": a["webPublicationDate"][:10],
+                    "section": a.get("sectionName", ""), "source": "The Guardian"})
+        if len(out) >= MAX_NEWS:
+            break
+    return sorted(out, key=lambda x: x["date"], reverse=True)
+
+
+def build_policies():
+    if not (TVFY_DIR / "people.json").exists():
+        return None
+    people_raw = json.loads((TVFY_DIR / "people.json").read_text())
+    people, index = [], {}
+    for p in people_raw:
+        m = p["latest_member"]
+        if m["party"] in PRESIDING:
+            continue
+        key = TVFY_PARTY.get(m["party"]) or party_key(m["party"])
+        index[p["id"]] = len(people)
+        people.append({"name": f"{m['name']['first']} {m['name']['last']}", "party": key, "partyName": m["party"],
+                       "electorate": m["electorate"], "house": m["house"]})
+    policies = []
+    for meta in json.loads((TVFY_DIR / "policies.json").read_text()):
+        path = TVFY_DIR / "policies" / f"{meta['id']}.json"
+        if meta.get("provisional") or not path.exists():
+            continue
+        d = json.loads(path.read_text())
+        votes = []
+        for c in d.get("people_comparisons", []):
+            i = index.get(c["person"]["id"])
+            if i is not None and c.get("voted"):
+                votes.append([i, round(float(c["agreement"]), 1)])
+        if not votes:
+            continue
+        groups = defaultdict(list)
+        for i, a in votes:
+            p = people[i]
+            # Independents and minor parties are grouped by their own name, not lumped together.
+            gname = p["partyName"] if p["party"] in ("OTH",) else p["party"]
+            groups[(p["party"], gname)].append(a)
+        parties = [{"party": k, "partyName": (n if k == "OTH" else ""), "members": len(v),
+                    "agreement": round(sum(v) / len(v), 1), "stance": stance(round(sum(v) / len(v), 1))}
+                   for (k, n), v in groups.items()]
+        parties.sort(key=lambda x: -x["members"])
+        speeches = pick_speeches(d["id"])
+        policies.append({"id": d["id"], "name": d["name"], "description": d["description"], "speeches": speeches, "news": pick_news(d["id"]),
+                         "divisions": len(d.get("policy_divisions", [])), "updated": (d.get("last_edited_at") or "")[:10],
+                         "parties": parties, "votes": votes})
+    policies.sort(key=lambda p: p["name"].lower())
+    fetched = max(f.stat().st_mtime for f in (TVFY_DIR / "policies").glob("*.json"))
+    from datetime import datetime
+    return {"source": "They Vote For You (OpenAustralia Foundation)", "sourceURL": "https://theyvoteforyou.org.au",
+            "fetched": datetime.fromtimestamp(fetched).strftime("%-d %b %Y"), "people": people, "policies": policies}
+
+
+# ---------------------------------------------------------------- assembly
+def election_doc(eid, jurisdiction, title, year, date, geo, seats):
+    fp, won = defaultdict(int), defaultdict(int)
+    for s in seats:
+        for c in s["candidates"]:
+            fp[c["party"]] += c["votes"]
+        if s.get("members"):
+            for m in s["members"]:
+                won[m["party"]] += 1
+        elif s["winner"]:
+            won[s["winner"]["party"]] += 1
+    total = sum(fp.values())
+    seats.sort(key=lambda s: s["name"])
+    return {
+        "id": eid, "jurisdiction": jurisdiction, "title": title, "year": year, "date": date,
+        "boundarySet": geo, "seatCount": sum(won.values()),
+        "summary": [{"party": p, "votes": v, "pct": pct(v, total), "seats": won.get(p, 0)}
+                    for p, v in sorted(fp.items(), key=lambda kv: -kv[1])],
+        "seats": seats,
+    }
+
+
+def build_geo(name, canonical):
+    lookup = {c.lower(): c for c in canonical}
+    d = json.loads((GEO / f"{name}.geojson").read_text())
+    # Merge features that share a name (some ABS editions split one electorate into several records).
+    merged = {}
+    for feat in d["features"]:
+        n = re.sub(r"\s*\(.*\)$", "", feat["properties"]["name"]).strip()
+        n = lookup.get(n.lower(), n)
+        g = feat["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        merged.setdefault(n, []).extend(polys)
+    d["features"] = [{"type": "Feature", "properties": {"name": n},
+                      "geometry": {"type": "MultiPolygon", "coordinates": polys}}
+                     for n, polys in merged.items()]
+    return d
+
+
+INDEX_KEYS = ("id", "jurisdiction", "title", "year", "date", "boundarySet", "seatCount",
+              "provisional", "updated", "counted")
+
+
+def write(doc, index):
+    (OUT / f"{doc['id']}.json").write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+    index.append({k: doc[k] for k in INDEX_KEYS if k in doc})
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    for old in OUT.glob("*.json"):
+        old.unlink()
+    index, canonical, docs = [], set(), []
+    for eid, ev, year, date, geo in FED_EVENTS:
+        docs.append(build_federal(eid, ev, year, date, geo))
+    for st, years in STATE_YEARS.items():
+        for year in years:
+            docs.append(build_state(st, year))
+    live = build_vic2026(next(d for d in docs if d["id"] == "vic-2022"))
+    if live:
+        docs.append(live)
+    for doc in docs:
+        canonical |= {s["mapName"] for s in doc["seats"]}
+        write(doc, index)
+    out_names = {}
+    for g in sorted({e["boundarySet"] for e in index}):
+        d = build_geo(g, canonical)
+        out_names[g] = {f["properties"]["name"] for f in d["features"]}
+        (OUT / f"geo-{g}.json").write_text(json.dumps(d, separators=(",", ":")))
+    (OUT / "elections.json").write_text(json.dumps(index, indent=1))
+    pol = build_policies()
+    if pol:
+        (OUT / "policies.json").write_text(json.dumps(pol, separators=(",", ":"), ensure_ascii=False))
+        print(f"policies: {len(pol['policies'])} policies, {len(pol['people'])} MPs and senators")
+
+    # ---- sanity report
+    ok = True
+    for doc in docs:
+        missing = sorted({s["mapName"] for s in doc["seats"]} - out_names[doc["boundarySet"]])
+        nowin = [s["name"] for s in doc["seats"] if not s["winner"]]
+        top = ", ".join(f"{x['party']} {x['seats']}" for x in sorted(doc["summary"], key=lambda x: -x["seats"])[:5]
+                        if x["seats"])
+        print(f"{doc['id']:9} [{doc['boundarySet']:12}] {len(doc['seats']):3} electorates, {doc['seatCount']:3} seats"
+              f" | {top} | not on map: {missing or '-'}" + (f" | NO WINNER: {nowin}" if nowin else ""))
+        ok &= not nowin
+    sys.exit(0 if ok else 1)
+
+
+if __name__ == "__main__":
+    main()

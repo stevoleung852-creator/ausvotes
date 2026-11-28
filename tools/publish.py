@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Build the static data site the app downloads updates from (site/v1/).
+
+Only data that changes after the app ships goes here: live counts and voting records.
+Historical results and boundaries stay bundled in the app.
+
+    python3 -I tools/publish.py [--fetch-live] [--fetch-policies]
+
+  --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
+  --fetch-policies   re-download They Vote For You, OpenAustralia and Guardian links first
+                     (needs TVFY_KEY / OA_KEY / GUARDIAN_KEY env vars, or the tools/.*_key files)
+
+Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
+Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026 and data-raw/tvfy,
+so it runs in CI without the large boundary downloads.
+"""
+import hashlib
+import json
+import os
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import build_data as bd  # noqa: E402
+
+BUNDLED = ROOT / "VoteMap" / "Resources" / "Data"
+SITE = ROOT / "site" / "v1"
+# Elections with a live count the site keeps fresh: id -> (fetch script, previous election for swings).
+LIVE = {"vic-2026": ("fetch_vic2026.py", "vic-2022")}
+
+
+def run(script):
+    print(f"running {script}…", flush=True)
+    subprocess.run([sys.executable, "-I", str(ROOT / "tools" / script)], check=True)
+
+
+def write_json(name, obj):
+    data = json.dumps(obj, separators=(",", ":"), ensure_ascii=False).encode()
+    (SITE / name).write_bytes(data)
+    return {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)}
+
+
+def main():
+    args = set(sys.argv[1:])
+    if "--fetch-policies" in args:
+        if os.environ.get("TVFY_KEY"):
+            (ROOT / "tools" / ".tvfy_key").write_text(os.environ["TVFY_KEY"])
+        run("fetch_tvfy.py")
+        run("fetch_oa.py")        # reads OA_KEY env var or tools/.oa_key
+        run("fetch_guardian.py")  # reads GUARDIAN_KEY env var or tools/.guardian_key
+    if "--fetch-live" in args:
+        for script, _ in LIVE.values():
+            run(script)
+
+    SITE.mkdir(parents=True, exist_ok=True)
+    manifest = {"version": 1, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "files": {}}
+
+    for eid, (_, prev_id) in LIVE.items():
+        bundled = json.loads((BUNDLED / f"{eid}.json").read_text())
+        prev = json.loads((BUNDLED / f"{prev_id}.json").read_text())
+        doc = bd.build_vic2026(prev, geo=bundled["boundarySet"])
+        if not doc:
+            print(f"no live pages for {eid}; skipping")
+            continue
+        entry = write_json(f"{eid}.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
+        manifest["files"][f"{eid}.json"] = entry
+        print(f"{eid}: {doc['seatCount']} seats, counted {doc.get('counted')}%, VEC update {doc.get('updated')}")
+
+    pol = bd.build_policies()
+    if pol:
+        entry = write_json("policies.json", pol)
+        entry.update(kind="policies", updated=pol["fetched"])
+        manifest["files"]["policies.json"] = entry
+        print(f"policies: {len(pol['policies'])}")
+
+    (SITE / "manifest.json").write_text(json.dumps(manifest, indent=1))
+    (SITE.parent / "index.html").write_text(
+        "<!doctype html><meta charset=utf-8><title>VoteMap data</title>"
+        "<p>Data feed for the VoteMap app. See <a href=v1/manifest.json>v1/manifest.json</a>.</p>"
+        "<p>Results: Victorian Electoral Commission. Voting records: They Vote For You (OpenAustralia Foundation).</p>")
+    print(f"wrote {SITE}")
+
+
+if __name__ == "__main__":
+    main()

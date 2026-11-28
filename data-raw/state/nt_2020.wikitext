@@ -1,0 +1,2071 @@
+{{Short description|none}}
+{{EngvarB|date=November 2021}}
+{{Use dmy dates|date=November 2021}}
+
+This is a list of [[Electoral divisions of the Northern Territory|electoral division]] results for the [[2020 Northern Territory general election|Northern Territory 2020 general election]].
+<!--==Overall results==
+{| class="wikitable" style="text-align:right;  margin-bottom:0"
+|+Legislative Assembly ([[Instant-runoff voting|IRV]]) – Turnout % ([[Compulsory voting|CV]]) – [[Spoiled vote|Informal]] %<ref>{{Cite web|title=Party Totals|url=https://abc.net.au/news/elections/nt/2020/results/party-totals|access-date=2021-11-17|website=abc.net.au|language=en-AU}}</ref></ref>
+! style="width:10px" colspan=3 | Party
+! style="width:70px;"| Votes
+! style="width:40px;"| %
+! style="width:40px;"| Swing 
+! style="width:40px;"| Seats
+! style="width:40px;"| Change 
+|-
+| {{Australian party style|Labor|width:1px}} | &nbsp;
+| style="text-align:left;" colspan="2"| '''[[Australian Labor Party (Northern Territory Branch)|Labor]]'''
+| style="width:70px;"| '''22,933'''	
+| style="width:40px;"| '''39.9'''
+| style="width:45px;"| '''–2.4'''
+| style="width:40px;"| '''12'''
+| style="width:55px;"| 
+|-
+| {{Australian party style|CLP|width:1px}} | &nbsp;
+|style="text-align:left;" colspan="2"| [[Country Liberal Party|Country Liberal]]
+| 17,877
+| 30.9
+| −0.7
+| 4
+| 
+|-
+| {{Australian party style|Territory Alliance}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Territory Alliance]]
+| 8,014
+| 12.6
+| +11	
+| 0
+| 
+|-
+| {{Australian party style|Independent}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Independent politician|Independents]]
+| 5,612
+| 10.7
+| −3.3
+| 2	
+| 
+|-
+| {{Australian party style|Greens}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Northern Territory Greens|Greens]]
+| 2,654
+| 5.0
+| +1.7	
+| 0
+| 
+|-
+| {{Australian party style|Australian Federation}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Australian Federation Party|Australian Federation]]
+| 336
+| 0.6
+| +0.6
+| 0
+| 
+|-
+| {{Australian party style|1 Territory}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Ban Fracking Fix Crime Protect Water]]
+| 134
+| 0.2
+| +0.2	
+| 0
+|
+|-
+| {{Australian party style|Animal Justice}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Animal Justice Party|Animal Justice]]
+| 24
+| 0.0	
+| +0.0
+| 0
+|
+|-
+| {{Australian party style|Other}} | &nbsp;
+| style="text-align:left;" colspan="2"| ''Seats in doubt''
+| 
+| 
+| 
+| 6
+|
+|-
+! colspan="3" rowspan="1" | &nbsp;'''Total'''
+| 
+| 
+| 
+| 25
+|
+|-
+! colspan="8" | [[Two-party-preferred vote]]
+|-
+| {{Australian party style|Labor}} | &nbsp;
+| style="text-align:left;" colspan="2"| '''[[Australian Labor Party (Northern Territory Branch)|Labor]]'''
+| 
+| 
+| 
+| 
+| 
+|-
+| {{Australian party style|CLP}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Country Liberal Party|Country Liberal]]
+| 
+| 
+| 
+| 
+|
+|}
+-->
+
+==Results summary==
+{| class="wikitable" style="text-align:right;  margin-bottom:0"
+|+Legislative Assembly ([[Instant-runoff voting|IRV]]) – Turnout 74.9% ([[Compulsory voting|CV]])<ref name="ntec1stpref">{{cite web |title=NT summary of first preference votes by division |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/nt-summary-of-first-preference-votes-by-division |publisher=NTEC |accessdate=4 September 2020 |archive-date=13 September 2020 |archive-url=https://web.archive.org/web/20200913073354/https://ntec.nt.gov.au/elections/2020-territory-election/results/nt-summary-of-first-preference-votes-by-division |url-status=dead }}</ref><ref>{{cite web|url=https://www.abc.net.au/news/elections/nt/2020/results/party-totals|title=2020 Northern Territory Election Results|work=ABC News}}</ref>
+! style="width:10px" colspan=3 | Party
+! style="width:40px;"| Candidates
+! style="width:70px;"| First<br />votes
+! style="width:50px;"| %
+! style="width:40px;"| +/- 
+! style="width:40px;"| Seats
+! +/- 
+|-
+| {{Australian party style|Labor|width:1px}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Australian Labor Party (Northern Territory Branch)|Labor]]
+| style="width:40px;"| 25
+| style="width:70px;"| 40,291
+| style="width:40px;"| 39.4
+| style="width:45px;"| –2.8
+| style="width:40px;"| 14
+| {{decrease}} 4
+|-
+| {{Australian party style|CLP|width:1px}} | &nbsp;
+|style="text-align:left;" colspan="2"| [[Country Liberal Party|Country Liberal]]
+| 24
+| 32,021
+| 31.3
+| −0.5
+| 8
+| {{increase}} 6
+|-
+| {{Australian party style|Territory Alliance}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Territory Alliance]]
+| 21
+| 13,184
+| 12.9
+| +12.9
+| 1
+| {{increase}} 1
+|-
+| {{Australian party style|Independent}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Independent politician|Independents]]
+| 25
+| 10,977
+| 10.7
+| −8.1
+| 2
+| {{decrease}} 3
+|-
+| {{Australian party style|Greens}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Northern Territory Greens|Greens]]
+| 10
+| 4,453
+| 4.4
+| +1.5
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Australian Federation}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Australian Federation Party|Australian Federation]]
+| 4
+| 942
+| 0.9
+| ''0.1''
+| 0
+| {{steady}}
+|-
+| {{Australian party style|1 Territory}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Ban Fracking Fix Crime Protect Water]]
+| 1
+| 226
+| 0.2
+| −3.4{{efn|Figure based on 2016 total for the [[1 Territory Party]], from which [[Ban Fracking Fix Crime Protect Water]] was renamed.}}	
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Animal Justice}} | &nbsp;
+| style="text-align:left;" colspan="2"| [[Animal Justice Party|Animal Justice]]
+| 1
+| 78
+| 0.1
+| +0.1
+| 0
+| {{steady}}
+|-
+! colspan="3" rowspan="1" | &nbsp;Formal votes
+|
+| 102,172
+| 96.5
+| −1.5
+| 
+|
+|-
+! colspan="3" rowspan="1" | &nbsp;Informal votes
+|
+| 3,661
+| 3.5
+| +1.5
+| 
+|
+|-
+! colspan="3" rowspan="1" | &nbsp;'''Total '''
+| 111
+| 105,833
+| 100
+| 
+| 25
+|
+|-
+! colspan="3" rowspan="1" | &nbsp;Registered voters / turnout
+|
+| 141,255
+| 74.9
+| +0.9
+| 
+|
+|-
+<!--
+! colspan="8" | [[Two-party-preferred vote]]
+|-
+| {{Australian party style|Labor}} |  
+| style="text-align:left;" colspan="2"| '''[[Australian Labor Party (Northern Territory Branch)|Labor]]'''
+| 
+| 
+| 
+| 
+| 
+|-
+| {{Australian party style|CLP}} |  
+| style="text-align:left;" colspan="2"| [[Country Liberal Party|Country Liberal]]
+| 
+| 
+| 
+| 
+|-->
+|}
+
+==Results by electoral division==
+===Arafura===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Arafura|Arafura]]<ref name="arafura">{{cite web |title=Electorate summary: Arafura |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/arafura |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083234/https://ntec.nt.gov.au/elections/2020-territory-election/results/arafura |url-status=dead }}</ref><ref name="abc-araf">{{cite web |title=Arafura |url=https://www.abc.net.au/news/elections/nt/2020/guide/araf |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Lawrence Costa]]
+  |votes      = 1,269
+  |percentage = 49.0
+  |change     = +0.6
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Gibson Illortaminni
+  |votes      = 1,041
+  |percentage = 40.2
+  |change     = +4.4
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Tristan Mungatopi
+  |votes      = 199
+  |percentage = 7.7
+  |change     = +3.5
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = George Laughton
+  |votes      = 82
+  |percentage = 3.2
+  |change     = +3.2
+}}
+{{Election box formal
+  |votes      = 2,591
+  |percentage = 94.8
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 142
+  |percentage = 5.2
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 2,733
+  |percentage = 52.7
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Lawrence Costa]]
+  |votes      = 1,388
+  |percentage = 53.6
+  |change     = −3.7
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Gibson Illortaminni
+  |votes      = 1,203
+  |percentage = 46.4
+  |change     = +3.7
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −3.7
+}}
+{{Election box end}}
+
+===Araluen===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Araluen|Araluen]]<ref name="araluen">{{cite web |title=Electorate summary: Araluen |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/araluen |publisher=NTEC |accessdate=4 September 2020 |archive-date=24 August 2020 |archive-url=https://web.archive.org/web/20200824102119/https://ntec.nt.gov.au/elections/2020-territory-election/results/araluen |url-status=dead }}</ref><ref name="abc-aral">{{cite web |title=Arafura |url=https://www.abc.net.au/news/elections/nt/2020/guide/aral |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Damien Ryan (politician)|Damien Ryan]]
+  |votes      = 1,659
+  |percentage = 38.0
+  |change     = +1.6
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = [[Robyn Lambley]]
+  |votes      = 1,276
+  |percentage = 29.2
+  |change     = −10.5
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Jackson Ankers
+  |votes      = 789
+  |percentage = 18.1
+  |change     = −5.8
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Bernard Hickey
+  |votes      = 455
+  |percentage = 10.4
+  |change     = +10.4
+}}
+{{Election box candidate AU party
+  |party      = Australian Federation
+  |candidate  = Domenico Pecorari
+  |votes      = 114
+  |percentage = 2.6
+  |change     = +2.6
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Wayne Wright
+  |votes      = 71
+  |percentage = 1.6
+  |change     = +1.6
+}}
+{{Election box formal
+  |votes      = 4,364
+  |percentage = 96.5
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 157
+  |percentage = 3.5
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,521
+  |percentage = 78.7
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}{{efn|Estimated two-party count by Antony Green.}}<ref name="ag2pp"/>
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Damien Ryan
+  |votes      = 2,732
+  |percentage = 62.6
+  |change     = +6.9
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Jackson Ankers
+  |votes      = 1,632
+  |percentage = 37.4
+  |change     = −6.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = [[Robyn Lambley]]
+  |votes      = 2,203
+  |percentage = 50.5
+  |change     = −8.1
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Damien Ryan (politician)|Damien Ryan]]
+  |votes      = 2,161
+  |percentage = 49.5
+  |change     = +8.1
+}}
+{{Election box hold AU party
+  |winner     = Territory Alliance
+  |swing      = −8.1
+}}
+{{Election box end}}
+
+===Arnhem===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Arnhem|Arnhem]]<ref name="arnhem">{{cite web |title=Electorate summary: Arnhem |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/arnhem |publisher=NTEC |accessdate=4 September 2020 }}{{Dead link|date=October 2025 |bot=InternetArchiveBot }}</ref><ref name="abc-arnh">{{cite web |title=Arnhem |url=https://www.abc.net.au/news/elections/nt/2020/guide/arnh |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Selena Uibo]]
+  |votes      = 1,207
+  |percentage = 41.3
+  |change     = −8.6
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Ian Mongunu Gumbula
+  |votes      = 987
+  |percentage = 33.8
+  |change     = +33.8
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Jerry Amato
+  |votes      = 487
+  |percentage = 16.7
+  |change     = −13.5
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Lance Lawrence
+  |votes      = 243
+  |percentage = 8.3
+  |change     = −2.6
+}}
+{{Election box formal
+  |votes      = 2,924
+  |percentage = 92.6
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 232
+  |percentage = 7.4
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 3,156
+  |percentage = 58.1
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}{{efn|Estimated two-party count by Antony Green.}}<ref name="ag2pp"/>
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Selena Uibo]]
+  |votes      = 1,977
+  |percentage = 67.6
+  |change     = +7.1
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Jerry Amato
+  |votes      = 947
+  |percentage = 32.4
+  |change     = −7.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Selena Uibo]]
+  |votes      = 1,504
+  |percentage = 51.4
+  |change     = −9.1
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Ian Mongunu Gumbula
+  |votes      = 1,420
+  |percentage = 48.6
+  |change     = +48.6
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −9.1
+}}
+{{Election box end}}
+
+===Barkly===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Barkly|Barkly]]<ref name="barkly">{{cite web |title=Electorate summary: Barkly |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/barkly |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083115/https://ntec.nt.gov.au/elections/2020-territory-election/results/barkly |url-status=dead }}</ref><ref name="abc-bark">{{cite web |title=Barkly |url=https://www.abc.net.au/news/elections/nt/2020/guide/bark |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Steve Edgington]]
+  |votes      = 1,431
+  |percentage = 41.6
+  |change     = +24.6
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Sid Vashist
+  |votes      = 1,238
+  |percentage = 36.0
+  |change     = −12.6
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Gadrian Hoosan 
+  |votes      = 663
+  |percentage = 19.3
+  |change     = +19.3
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Daniel Mulholland
+  |votes      = 109
+  |percentage = 3.2
+  |change     = +3.2
+}}
+{{Election box formal
+  |votes      = 3,441
+  |percentage = 95.7
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 156
+  |percentage = 4.3
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 3,597
+  |percentage = 63.2
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Steve Edgington]]
+  |votes      = 1,723
+  |percentage = 50.1
+  |change     = +15.9
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Sid Vashist
+  |votes      = 1,718
+  |percentage = 49.9
+  |change     = −15.9
+}}
+{{Election box gain AU party
+  |winner     = CLP
+  |loser      = Labor NT
+  |swing      = +15.9
+}}
+{{Election box end}}
+
+===Blain===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Blain|Blain]]<ref name="blain">{{cite web |title=Electorate summary: Blain |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/blain |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083204/https://ntec.nt.gov.au/elections/2020-territory-election/results/blain |url-status=dead }}</ref><ref name="abc-blai">{{cite web |title=Blain |url=https://www.abc.net.au/news/elections/nt/2020/guide/blai |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Mark Turner (politician)|Mark Turner]]
+  |votes      = 1,729
+  |percentage = 41.4
+  |change     = +4.0
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Matthew Kerle]]
+  |votes      = 1,489
+  |percentage = 35.6
+  |change     = +10.2
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = [[Terry Mills (Australian politician)|Terry Mills]]
+  |votes      = 959
+  |percentage = 23.0
+  |change     = −8.5
+}}
+{{Election box formal
+  |votes      = 4,177
+  |percentage = 96.8
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 138
+  |percentage = 3.2
+  |change     = ''N/A''
+}}
+{{Election box turnout|votes=4,315|percentage=75.8|change=''N/A''}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Mark Turner (politician)|Mark Turner]]
+  |votes      = 2,095
+  |percentage = 50.2
+  |change     = +1.5
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Matthew Kerle]]
+  |votes      = 2,082
+  |percentage = 49.8
+  |change     = −1.5
+}}
+{{Election box gain AU party
+  |winner     = Labor NT
+  |loser      = Territory Alliance
+  |swing      = +1.5
+}}
+{{Election box end}}
+
+===Braitling===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Braitling|Braitling]]<ref name="braitling">{{cite web |title=Electorate summary: Braitling |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/braitling |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083238/https://ntec.nt.gov.au/elections/2020-territory-election/results/braitling |url-status=dead }}</ref><ref name="abc-brai">{{cite web |title=Braitling |url=https://www.abc.net.au/news/elections/nt/2020/guide/brai |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Joshua Burgoyne]]
+  |votes      = 1,548
+  |percentage = 35.2
+  |change     = −4.3
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Dale Wakefield]]
+  |votes      = 993
+  |percentage = 22.6
+  |change     = −11.2
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Kim Hopper
+  |votes      = 648
+  |percentage = 14.7
+  |change     = +14.7
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Dale McIver
+  |votes      = 488
+  |percentage = 11.1
+  |change     = +11.1
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Chris Tomlins
+  |votes      = 379
+  |percentage = 8.6
+  |change     = −2.3
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = [[Scott McConnell (politician)|Scott McConnell]]
+  |votes      = 199
+  |percentage = 4.5
+  |change     = +4.5
+}}
+{{Election box candidate AU party
+  |party      = Australian Federation
+  |candidate  = Marli Banks
+  |votes      = 140
+  |percentage = 3.2
+  |change     = +3.2
+}}
+{{Election box formal
+  |votes      = 4,395
+  |percentage = 97.0
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 137
+  |percentage = 3.0
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,532
+  |percentage = 77.7
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Joshua Burgoyne]]
+  |votes      = 2,256
+  |percentage = 51.3
+  |change     = +4.3
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Dale Wakefield]]
+  |votes      = 2,139
+  |percentage = 48.7
+  |change     = −4.3
+}}
+{{Election box gain AU party
+  |winner     = CLP
+  |loser      = Labor NT
+  |swing      = +4.3
+}}
+{{Election box end}}
+
+===Brennan===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Brennan|Brennan]]<ref name="brennan">{{cite web |title=Electorate summary: Brennan |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/brennan |publisher=NTEC |accessdate=4 September 2020 |archive-date=2 September 2020 |archive-url=https://web.archive.org/web/20200902041018/https://ntec.nt.gov.au/elections/2020-territory-election/results/brennan |url-status=dead }}</ref><ref name="abc-bren">{{cite web |title=Brennan |url=https://www.abc.net.au/news/elections/nt/2020/guide/bren |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Tony Sievers]]
+  |votes      = 1,760
+  |percentage = 40.2
+  |change     = −7.2
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Marie-Clare Boothby]]
+  |votes      = 1,730
+  |percentage = 39.5
+  |change     = −3.9
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Abraham Mbemap
+  |votes      = 477
+  |percentage = 10.9
+  |change     = +10.9
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = [[Peter Chandler (politician)|Peter Chandler]]
+  |votes      = 413
+  |percentage = 9.4
+  |change     = +9.4
+}}
+{{Election box formal
+  |votes      = 4,380
+  |percentage = 96.8
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 146
+  |percentage = 3.2
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,526
+  |percentage = 78.8
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Marie-Clare Boothby]]
+  |votes      = 2,242
+  |percentage = 51.2
+  |change     = +3.8
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Tony Sievers]]
+  |votes      = 2,138
+  |percentage = 48.8
+  |change     = −3.8
+}}
+{{Election box gain AU party
+  |winner     = CLP
+  |loser      = Labor NT
+  |swing      = +3.8
+}}
+{{Election box end}}
+
+===Casuarina===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Casuarina|Casuarina]]<ref name="casuarina">{{cite web |title=Electorate summary: Casuarina |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/casuarina |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083154/https://ntec.nt.gov.au/elections/2020-territory-election/results/casuarina |url-status=dead }}</ref><ref name="abc-casu">{{cite web |title=Casuarina |url=https://www.abc.net.au/news/elections/nt/2020/guide/casu |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Lauren Moss]]
+  |votes      = 2,307
+  |percentage = 50.1
+  |change     = −11.0
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Tony Schelling
+  |votes      = 1,012
+  |percentage = 22.0
+  |change     = −16.3
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Danial Kelly
+  |votes      = 730
+  |percentage = 15.9
+  |change     = +15.9
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Kendall Trudgen
+  |votes      = 552
+  |percentage = 12.0
+  |change     = +11.6
+}}
+{{Election box formal
+  |votes      = 4,601
+  |percentage = 97.5
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 117
+  |percentage = 2.5
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,718
+  |percentage = 83.5
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Lauren Moss]]
+  |votes      = 3,033
+  |percentage = 65.9
+  |change     = +4.4
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Tony Schelling
+  |votes      = 1,568
+  |percentage = 34.1
+  |change     = −4.4
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = +4.4
+}}
+{{Election box end}}
+
+===Daly===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Daly|Daly]]<ref name="daly">{{cite web |title=Electorate summary: Daly |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/daly |publisher=NTEC |accessdate=4 September 2020 |archive-date=2 September 2020 |archive-url=https://web.archive.org/web/20200902040932/https://ntec.nt.gov.au/elections/2020-territory-election/results/daly |url-status=dead }}</ref><ref name="abc-daly">{{cite web |title=Daly |url=https://www.abc.net.au/news/elections/nt/2020/guide/araf |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Ian Sloan (politician)|Ian Sloan]]
+  |votes      = 1,386
+  |percentage = 35.8
+  |change     = −6.1
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Anthony Venes
+  |votes      = 1,321
+  |percentage = 34.1
+  |change     = −2.7
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Regina McCarthy
+  |votes      = 708
+  |percentage = 18.3
+  |change     = +18.3
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Will Kemp
+  |votes      = 324
+  |percentage = 8.4
+  |change     = +8.4
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Mick Denigan
+  |votes      = 135
+  |percentage = 3.5
+  |change     = +3.5
+}}
+{{Election box formal
+  |votes      = 3,874
+  |percentage = 93.8
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 257
+  |percentage = 6.2
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,131
+  |percentage = 73.5
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Ian Sloan (politician)|Ian Sloan]]
+  |votes      = 1,984
+  |percentage = 51.2
+  |change     = −0.5
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Anthony Venes
+  |votes      = 1,890
+  |percentage = 48.8
+  |change     = +0.5
+}}
+{{Election box hold AU party
+  |winner     = CLP
+  |swing      = −0.5
+}}
+{{Election box end}}
+
+===Drysdale===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Drysdale|Drysdale]]<ref name="drysdale">{{cite web |title=Electorate summary: Drysdale |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/drysdale |publisher=NTEC |accessdate=4 September 2020 |archive-date=2 September 2020 |archive-url=https://web.archive.org/web/20200902040917/https://ntec.nt.gov.au/elections/2020-territory-election/results/drysdale |url-status=dead }}</ref><ref name="abc-drys">{{cite web |title=Drysdale |url=https://www.abc.net.au/news/elections/nt/2020/guide/drys |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Eva Lawler]]
+  |votes      = 1,648
+  |percentage = 42.2
+  |change     = +1.2
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Leanne Butler
+  |votes      = 1,023
+  |percentage = 26.2
+  |change     = −8.3
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Fiona Lynch
+  |votes      = 533
+  |percentage = 13.6
+  |change     = +13.6
+}}
+{{Election box candidate AU party
+  |party      = Ban Fracking
+  |candidate  = Lash Lisson
+  |votes      = 226
+  |percentage = 5.8
+  |change     = +5.8
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Danielle Eveleigh
+  |votes      = 211
+  |percentage = 5.4
+  |change     = +5.4
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Raj Samson
+  |votes      = 179
+  |percentage = 4.6
+  |change     = +4.6
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Brendan Killalea
+  |votes      = 85
+  |percentage = 2.2
+  |change     = +2.2
+}}
+{{Election box formal
+  |votes      = 3,905
+  |percentage = 95.0
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 204
+  |percentage = 5.0
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,109
+  |percentage = 70.5
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Eva Lawler]]
+  |votes      = 2,263
+  |percentage = 58.0
+  |change     = +2.7
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Leanne Butler
+  |votes      = 1,642
+  |percentage = 42.0
+  |change     = −2.7
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = +2.7
+}}
+{{Election box end}}
+
+===Fannie Bay===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Fannie Bay|Fannie Bay]]<ref name="fannie-bay">{{cite web |title=Electorate summary: Fannie Bay |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/fannie-bay |publisher=NTEC |accessdate=4 September 2020 |archive-date=24 August 2020 |archive-url=https://web.archive.org/web/20200824102109/https://ntec.nt.gov.au/elections/2020-territory-election/results/fannie-bay |url-status=dead }}</ref><ref name="abc-fann">{{cite web |title=Fannie Bay |url=https://www.abc.net.au/news/elections/nt/2020/guide/fann |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Michael Gunner]]
+  |votes      = 2,095
+  |percentage = 48.2
+  |change     = −8.2
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Tracey Hayes
+  |votes      = 1,510
+  |percentage = 34.8
+  |change     = +1.0
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Peter Robertson
+  |votes      = 444
+  |percentage = 10.2
+  |change     = +10.2
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Rebecca Jennings
+  |votes      = 242
+  |percentage = 5.6
+  |change     = +5.6
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Mark Mackenzie
+  |votes      = 54
+  |percentage = 1.2
+  |change     = +1.2
+}}
+{{Election box formal
+  |votes      = 4,345
+  |percentage = 98.1
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 85
+  |percentage = 1.9
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,430
+  |percentage = 80.9
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Michael Gunner]]
+  |votes      = 2,589
+  |percentage = 59.6
+  |change     = −2.9
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Tracey Hayes
+  |votes      = 1,756
+  |percentage = 40.4
+  |change     = +2.9
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −2.9
+}}
+{{Election box end}}
+
+===Fong Lim===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Fong Lim|Fong Lim]]<ref name="fong-lim">{{cite web |title=Electorate summary: Fong Lim |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/fong-lim |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083244/https://ntec.nt.gov.au/elections/2020-territory-election/results/fong-lim |url-status=dead }}</ref><ref name="abc-fong">{{cite web |title=Fong Lim |url=https://www.abc.net.au/news/elections/nt/2020/guide/fong |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Mark Monaghan]]
+  |votes      = 1,756
+  |percentage = 42.1
+  |change     = −1.9
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Kylie Bonanni
+  |votes      = 1,488
+  |percentage = 35.6
+  |change     = −2.3
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = [[Jeff Collins (Australian politician)|Jeff Collins]]
+  |votes      = 497
+  |percentage = 11.9
+  |change     = +11.9
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Amye Un
+  |votes      = 434
+  |percentage = 10.4
+  |change     = +10.4
+}}
+{{Election box formal
+  |votes      = 4,175
+  |percentage = 97.0
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 130
+  |percentage = 3.0
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,305
+  |percentage = 77.5
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Mark Monaghan]]
+  |votes      = 2,197
+  |percentage = 52.6
+  |change     = −3.0
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Kylie Bonanni
+  |votes      = 1,978
+  |percentage = 47.4
+  |change     = +3.0
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −3.0
+}}
+{{Election box end}}
+
+===Goyder===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Goyder|Goyder]]<ref name="goyder">{{cite web |title=Electorate summary: Goyder |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/goyder |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083222/https://ntec.nt.gov.au/elections/2020-territory-election/results/goyder |url-status=dead }}</ref><ref name="abc-goyd">{{cite web |title=Goyder |url=https://www.abc.net.au/news/elections/nt/2020/guide/goyd |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = [[Kezia Purick]]
+  |votes      = 1,459
+  |percentage = 31.1
+  |change     = −23.9
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Phil Battye
+  |votes      = 1,289
+  |percentage = 27.5
+  |change     = +7.2
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Rachael Wright
+  |votes      = 614
+  |percentage = 13.1
+  |change     = +13.1
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Mick Taylor
+  |votes      = 590
+  |percentage = 12.6
+  |change     = −6.4
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Pauline Cass
+  |votes      = 283
+  |percentage = 6.0
+  |change     = +6.0
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = [[Ted Warren]]
+  |votes      = 249
+  |percentage = 5.3
+  |change     = +5.3
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Karen Fletcher
+  |votes      = 147
+  |percentage = 3.1
+  |change     = −1.0
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Trevor Jenkins
+  |votes      = 64
+  |percentage = 1.4
+  |change     = +1.4
+}}
+{{Election box formal
+  |votes      = 4,695
+  |percentage = 96.1
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 189
+  |percentage = 3.9
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,884
+  |percentage = 87.5
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}{{efn|Estimated two-party count by Antony Green.}}<ref name="ag2pp">{{cite web |last1=Green |first1=Antony |title=2020 Northern Territory Election – Analysis of Results |url=https://antonygreen.com.au/northern-territory-election-analysis-of-results/ |website=Antony Green's Election Blog |accessdate=6 September 2020}}</ref>
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Phil Battye
+  |votes      = 3,024
+  |percentage = 64.4
+  |change     = +16.4
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Mick Taylor
+  |votes      = 1,671
+  |percentage = 35.6
+  |change     = −16.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = [[Kezia Purick]]
+  |votes      = 2,665
+  |percentage = 56.8
+  |change     = −18.5
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Phil Battye
+  |votes      = 2,030
+  |percentage = 43.2
+  |change     = +18.5
+}}
+{{Election box hold AU party
+  |winner     = Independent
+  |swing      = −18.5
+}}
+{{Election box end}}
+
+===Gwoja===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Gwoja|Gwoja]]<ref name="gwoja">{{cite web |title=Electorate summary: Gwoja |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/gwoja |publisher=NTEC |accessdate=4 September 2020 |archive-date=25 August 2020 |archive-url=https://web.archive.org/web/20200825104755/https://ntec.nt.gov.au/elections/2020-territory-election/results/gwoja |url-status=dead }}</ref><ref name="abc-gwoj">{{cite web |title=Gwoja |url=https://www.abc.net.au/news/elections/nt/2020/guide/gwoj |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Chansey Paech]]
+  |votes      = 1,612
+  |percentage = 60.6
+  |change     = −2.1
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Phillip Alice
+  |votes      = 702
+  |percentage = 26.4
+  |change     = +3.9
+}}
+{{Election box candidate AU party
+  |party      = Australian Federation
+  |candidate  = Kenny Lechleitner
+  |votes      = 344
+  |percentage = 12.9
+  |change     = +12.9
+}}
+{{Election box formal
+  |votes      = 2,658
+  |percentage = 94.7
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 148
+  |percentage = 5.3
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 2,806
+  |percentage = 52.8
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Chansey Paech]]
+  |votes      = 1,729
+  |percentage = 65.0
+  |change     = −7.1
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Phillip Alice
+  |votes      = 929
+  |percentage = 35.0
+  |change     = +7.1
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −7.1
+}}
+{{Election box end}}
+
+===Johnston===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Johnston|Johnston]]<ref name="johnston">{{cite web |title=Electorate summary: Johnston |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/johnston |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083144/https://ntec.nt.gov.au/elections/2020-territory-election/results/johnston |url-status=dead }}</ref><ref name="abc-john">{{cite web |title=Johnston |url=https://www.abc.net.au/news/elections/nt/2020/guide/john |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Joel Bowden]]
+  |votes      = 1,940
+  |percentage = 45.3
+  |change     = −7.7
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Gary Haslett
+  |votes      = 843
+  |percentage = 19.7
+  |change     = −10.7
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Aiya Goodrich Carttling
+  |votes      = 736
+  |percentage = 17.2
+  |change     = +1.9
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Steven Klose
+  |votes      = 626
+  |percentage = 14.6
+  |change     = +14.6
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Joshua Thomas
+  |votes      = 139
+  |percentage = 3.2
+  |change     = +3.2
+}}
+{{Election box formal
+  |votes      = 4,284
+  |percentage = 96.6
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 150
+  |percentage = 3.4
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,434
+  |percentage = 79.8
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Joel Bowden]]
+  |votes      = 2,851
+  |percentage = 66.5
+  |change     = +0.8
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Gary Haslett
+  |votes      = 1,433
+  |percentage = 33.5
+  |change     = −0.8
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = +0.8
+}}
+{{Election box end}}
+
+===Karama===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Karama|Karama]]<ref name="karama">{{cite web |title=Electorate summary: Karama |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/karama |publisher=NTEC |accessdate=4 September 2020 |archive-date=24 August 2020 |archive-url=https://web.archive.org/web/20200824102006/https://ntec.nt.gov.au/elections/2020-territory-election/results/karama |url-status=dead }}</ref><ref name="abc-kara">{{cite web |title=Karama |url=https://www.abc.net.au/news/elections/nt/2020/guide/kara |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Ngaree Ah Kit]]
+  |votes      = 2,129
+  |percentage = 51.1
+  |change     = +17.2
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Brian O'Gallagher]]
+  |votes      = 1,166
+  |percentage = 28.0
+  |change     = +4.4
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Caleb Cardno
+  |votes      = 874
+  |percentage = 21.0
+  |change     = +21.0
+}}
+{{Election box formal
+  |votes      = 4,169
+  |percentage = 97.1
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 124
+  |percentage = 2.9
+  |change     = ''N/A''
+}}
+{{Election box turnout|votes=4,293|percentage=78.3|change=''N/A''}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Ngaree Ah Kit]]
+  |votes      = 2,491
+  |percentage = 59.8
+  |change     = −2.5
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Brian O'Gallagher]]
+  |votes      = 1,678
+  |percentage = 40.2
+  |change     = +2.5
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −2.5
+}}
+{{Election box end}}
+
+===Katherine===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Katherine|Katherine]]<ref name="katherine">{{cite web |title=Electorate summary: Katherine |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/katherine |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083104/https://ntec.nt.gov.au/elections/2020-territory-election/results/katherine |url-status=dead }}</ref><ref name="abc-kath">{{cite web |title=Katherine |url=https://www.abc.net.au/news/elections/nt/2020/guide/kath |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Kate Ganley
+  |votes      = 1,281
+  |percentage = 33.0
+  |change     = +2.1
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Jo Hersey]]
+  |votes      = 1,264
+  |percentage = 32.5
+  |change     = −1.7
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Melanie Usher
+  |votes      = 1,132
+  |percentage = 29.1
+  |change     = +29.1
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Clinton Booth
+  |votes      = 209
+  |percentage = 5.4
+  |change     = +5.4
+}}
+{{Election box formal
+  |votes      = 3,886
+  |percentage = 96.3
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 151
+  |percentage = 3.7
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,037
+  |percentage = 70.2
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Jo Hersey]]
+  |votes      = 2,041
+  |percentage = 52.5
+  |change     = +4.1
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Kate Ganley
+  |votes      = 1,845
+  |percentage = 47.5
+  |change     = −4.1
+}}
+{{Election box gain AU party
+  |winner     = CLP
+  |loser      = Labor NT
+  |swing      = +4.1
+}}
+{{Election box end}}
+
+===Mulka===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Mulka|Mulka]]<ref name="mulka">{{cite web |title=Electorate summary: Mulka |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/mulka |publisher=NTEC |accessdate=4 September 2020 |archive-date=2 September 2020 |archive-url=https://web.archive.org/web/20200902041020/https://ntec.nt.gov.au/elections/2020-territory-election/results/mulka |url-status=dead }}</ref><ref name="abc-mulk">{{cite web |title=Mulka |url=https://www.abc.net.au/news/elections/nt/2020/guide/mulk |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = [[Yingiya Mark Guyula]]
+  |votes      = 2,252
+  |percentage = 55.0
+  |change     = +13.5
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Lynne Walker (politician)|Lynne Walker]]
+  |votes      = 1,843
+  |percentage = 45.0
+  |change     = +0.6
+}}
+{{Election box formal
+  |votes      = 4,095
+  |percentage = 97.7
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 96
+  |percentage = 2.3
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,191
+  |percentage = 68.4
+  |change     = ''N/A''
+}}
+{{Election box hold AU party
+  |winner     = Independent
+  |swing      = +13.5
+}}
+{{Election box end}}
+
+===Namatjira===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Namatjira|Namatjira]]<ref name="namatjira">{{cite web |title=Electorate summary: Namatjira |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/namatjira |publisher=NTEC |accessdate=4 September 2020 |archive-date=23 August 2020 |archive-url=https://web.archive.org/web/20200823070218/https://ntec.nt.gov.au/elections/2020-territory-election/results/namatjira |url-status=dead }}</ref><ref name="abc-nama">{{cite web |title=Namatjira |url=https://www.abc.net.au/news/elections/nt/2020/guide/nama |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Bill Yan]]
+  |votes      = 1,066
+  |percentage = 29.6
+  |change     = −14.0
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Sheralee Taylor
+  |votes      = 977
+  |percentage = 27.1
+  |change     = −8.2
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Matt Paterson
+  |votes      = 809
+  |percentage = 22.4
+  |change     = +22.4
+}}
+{{Election box candidate AU party
+  |party      = Australian Federation
+  |candidate  = Catherine Satour
+  |votes      = 344
+  |percentage = 9.5
+  |change     = +9.5
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Nikki McCoy
+  |votes      = 279
+  |percentage = 7.7
+  |change     = −1.5
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Tony Willis
+  |votes      = 131
+  |percentage = 3.6
+  |change     = +3.6
+}}
+{{Election box formal
+  |votes      = 3,606
+  |percentage = 95.2
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 180
+  |percentage = 4.8
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 3,786
+  |percentage = 66.1
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Bill Yan]]
+  |votes      = 1,814
+  |percentage = 50.3
+  |change     = −1.7
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Sheralee Taylor
+  |votes      = 1,792
+  |percentage = 49.7
+  |change     = +1.7
+}}
+{{Election box hold AU party
+  |winner     = CLP
+  |swing      = −1.7
+  |notional   = yes
+}}
+{{Election box end}}
+
+===Nelson===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Nelson (Northern Territory)|Nelson]]<ref name="nelson">{{cite web |title=Electorate summary: Nelson |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/nelson |publisher=NTEC |accessdate=4 September 2020 |archive-date=2 September 2020 |archive-url=https://web.archive.org/web/20200902041025/https://ntec.nt.gov.au/elections/2020-territory-election/results/nelson |url-status=dead }}</ref><ref name="abc-nels">{{cite web |title=Nelson |url=https://www.abc.net.au/news/elections/nt/2020/guide/nels |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Gerard Maley]]
+  |votes      = 2,302
+  |percentage = 50.5
+  |change     = +28.3
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Beverley Ratahi
+  |votes      = 1,351
+  |percentage = 29.6
+  |change     = +29.6
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Steve Asher
+  |votes      = 488
+  |percentage = 10.7
+  |change     = −0.3
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Andy Harley
+  |votes      = 420
+  |percentage = 9.2
+  |change     = +9.2
+}}
+{{Election box formal
+  |votes       = 4,561
+  |percentage  = 96.9
+  |change      = ''N/A''
+}}
+{{Election box informal
+  |votes      = 146
+  |percentage = 3.1
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,707
+  |percentage = 85.5
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}{{efn|Estimated two-party count by Antony Green.}}<ref name="ag2pp"/>
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Gerard Maley]]
+  |votes      = 3,320
+  |percentage = 72.8
+  |change     = +15.8
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Steve Asher
+  |votes      = 1,241
+  |percentage = 27.2
+  |change     = −15.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Gerard Maley]]
+  |votes      = 2,657
+  |percentage = 58.3
+  |change     = +31.2
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Beverley Ratahi
+  |votes      = 1,904
+  |percentage = 41.7
+  |change     = +41.7
+}}
+{{Election box gain AU party
+  |winner     = CLP
+  |loser      = Independent
+  |swing      = +31.2
+}}
+{{Election box end}}
+
+===Nightcliff===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Nightcliff|Nightcliff]]<ref name="nightcliff">{{cite web |title=Electorate summary: Nightcliff |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/nightcliff |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083240/https://ntec.nt.gov.au/elections/2020-territory-election/results/nightcliff |url-status=dead }}</ref><ref name="abc-nigh">{{cite web |title=Nightcliff |url=https://www.abc.net.au/news/elections/nt/2020/guide/nigh |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Natasha Fyles]]
+  |votes      = 2,353
+  |percentage = 53.2
+  |change     = −8.0
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Steve Doherty
+  |votes      = 836
+  |percentage = 18.9
+  |change     = −2.4
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Billee McGinley
+  |votes      = 822
+  |percentage = 18.6
+  |change     = +1.7
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Melita McKinnon
+  |votes      = 336
+  |percentage = 7.6
+  |change     = +7.6
+}}
+{{Election box candidate AU party
+  |party      = Animal Justice
+  |candidate  = Shelley Landmark
+  |votes      = 78
+  |percentage = 1.8
+  |change     = +1.2
+}}
+{{Election box formal
+  |votes      = 4,425
+  |percentage = 98.0
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 90
+  |percentage = 2.0
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,515
+  |percentage = 80.3
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Natasha Fyles]]
+  |votes      = 3,286
+  |percentage = 74.3
+  |change     = −2.5
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Steve Doherty
+  |votes      = 1,139
+  |percentage = 25.7
+  |change     = +2.5
+}}
+{{Election box hold AU party
+  |winner     = Labor
+  |swing      = −2.5
+}}
+{{Election box end}}
+
+===Port Darwin===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Port Darwin|Port Darwin]]<ref name="port-darwin">{{cite web |title=Electorate summary: Port Darwin |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/port-darwin |publisher=NTEC |accessdate=4 September 2020 |archive-date=2 September 2020 |archive-url=https://web.archive.org/web/20200902041022/https://ntec.nt.gov.au/elections/2020-territory-election/results/port-darwin |url-status=dead }}</ref><ref name="abc-port">{{cite web |title=Port Darwin |url=https://www.abc.net.au/news/elections/nt/2020/guide/port |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Toby George
+  |votes      = 1,625
+  |percentage = 37.8
+  |change     = +1.5
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Paul Kirby]]
+  |votes      = 1,611
+  |percentage = 37.5
+  |change     = −1.0
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Gary Strachan
+  |votes      = 540
+  |percentage = 12.6
+  |change     = +12.6
+}}
+{{Election box candidate AU party
+  |party      = Greens NT
+  |candidate  = Timothy Parish
+  |votes      = 315
+  |percentage = 7.3
+  |change     = +7.3
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Leah Potter
+  |votes      = 210
+  |percentage = 4.9
+  |change     = +4.9
+}}
+{{Election box formal
+  |votes      = 4,301
+  |percentage = 97.5
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 112
+  |percentage = 2.5
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,413
+  |percentage = 77.4
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Paul Kirby]]
+  |votes      = 2,233
+  |percentage = 51.9
+  |change     = −0.9
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Toby George
+  |votes      = 2,068
+  |percentage = 48.1
+  |change     = +0.9
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −0.9
+}}
+{{Election box end}}
+
+===Sanderson===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Sanderson|Sanderson]]<ref name="sanderson">{{cite web |title=Electorate summary: Sanderson |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/sanderson |publisher=NTEC |accessdate=4 September 2020 |archive-date=4 September 2020 |archive-url=https://web.archive.org/web/20200904083114/https://ntec.nt.gov.au/elections/2020-territory-election/results/sanderson |url-status=dead }}</ref><ref name="abc-sand">{{cite web |title=Sanderson |url=https://www.abc.net.au/news/elections/nt/2020/guide/sand |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Kate Worden]]
+  |votes      = 2,632
+  |percentage = 59.9
+  |change     = +7.6
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Derek Mayger
+  |votes      = 968
+  |percentage = 22.0
+  |change     = −13.4
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Amelia Nuku
+  |votes      = 795
+  |percentage = 18.1
+  |change     = +18.1
+}}
+{{Election box formal
+  |votes      = 4,395
+  |percentage = 97.6
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 107
+  |percentage = 2.4
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 4,502
+  |percentage = 82.6
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Kate Worden]]
+  |votes      = 3,044
+  |percentage = 69.3
+  |change     = +8.7
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Derek Mayger
+  |votes      = 1,351
+  |percentage = 30.7
+  |change     = −8.7
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = +8.7
+}}
+{{Election box end}}
+
+===Spillett===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Spillett|Spillett]]<ref name="spillett">{{cite web |title=Electorate summary: Spillett |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/spillett |publisher=NTEC |accessdate=4 September 2020 |archive-date=2 September 2020 |archive-url=https://web.archive.org/web/20200902040948/https://ntec.nt.gov.au/elections/2020-territory-election/results/spillett |url-status=dead }}</ref><ref name="abc-spli">{{cite web |title=Spillett |url=https://www.abc.net.au/news/elections/nt/2020/guide/spil |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Lia Finocchiaro]]
+  |votes      = 2,921
+  |percentage = 59.0
+  |change     = −0.1
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Tristan Sloan
+  |votes      = 1,594
+  |percentage = 32.2
+  |change     = +2.9
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Vanessa Mounsey
+  |votes      = 434
+  |percentage = 8.8
+  |change     = +8.8
+}}
+{{Election box formal
+  |votes      = 4,949
+  |percentage = 97.5
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 126
+  |percentage = 2.5
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 5,075
+  |percentage = 86.6
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Lia Finocchiaro]]
+  |votes      = 3,219
+  |percentage = 65.0
+  |change     = −0.3
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Tristan Sloan
+  |votes      = 1,730
+  |percentage = 35.0
+  |change     = +0.3
+}}
+{{Election box hold AU party
+  |winner     = CLP
+  |swing      = −0.3
+}}
+{{Election box end}}
+
+===Wanguri===
+{{Election box begin|title = [[2020 Northern Territory general election]]: [[Electoral division of Wanguri|Wanguri]]<ref name="wanguri">{{cite web |title=Electorate summary: Wanguri |url=https://ntec.nt.gov.au/elections/2020-territory-election/results/wanguri |publisher=NTEC |accessdate=4 September 2020 |archive-date=24 August 2020 |archive-url=https://web.archive.org/web/20200824102053/https://ntec.nt.gov.au/elections/2020-territory-election/results/wanguri |url-status=dead }}</ref><ref name="abc-wang">{{cite web |title=Wanguri |url=https://www.abc.net.au/news/elections/nt/2020/guide/wang |website=ABC Elections |publisher=Australian Broadcasting Corporation |accessdate=7 September 2020}}</ref>}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Nicole Manison]]
+  |votes      = 3,129
+  |percentage = 62.9
+  |change     = +4.3
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Jed Hansen
+  |votes      = 1,235
+  |percentage = 24.8
+  |change     = +1.2
+}}
+{{Election box candidate AU party
+  |party      = Territory Alliance
+  |candidate  = Michael Best
+  |votes      = 612
+  |percentage = 12.3
+  |change     = +12.3
+}}
+{{Election box formal
+  |votes      = 4,976
+  |percentage = 97.2
+  |change     = ''N/A''
+}}
+{{Election box informal
+  |votes      = 141
+  |percentage = 2.8
+  |change     = ''N/A''
+}}
+{{Election box turnout
+  |votes      = 5,117
+  |percentage = 83.7
+  |change     = ''N/A''
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Nicole Manison]]
+  |votes      = 3,349
+  |percentage = 67.3
+  |change     = −2.6
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Jed Hansen
+  |votes      = 1,627
+  |percentage = 32.7
+  |change     = +2.6
+}}
+{{Election box hold AU party
+  |winner     = Labor NT
+  |swing      = −2.6
+}}
+{{Election box end}}
+
+==Results by region==
+{| class="wikitable sortable"
+! colspan="4" | [[Two-party-preferred vote]] by region{{efn|Estimated two-party count by Antony Green.}}<ref name="ag2pp"/>
+|-
+! rowspan="2" | Region
+! colspan="2" | TPP
+! rowspan="2" | Swing (to ALP)
+|-
+! [[Territory Labor Party|ALP]]
+! [[Country Liberal Party|CLP]]
+|-
+| Darwin CBD
+! style="background:#f00011" | '''54.7%'''
+| 45.3%
+| –2.5
+|-
+| Northern Darwin
+! style="background:#f00011" | '''67.2%'''
+| 32.8%
+| +1.0
+|-
+| [[Palmerston, Northern Territory|Palmerston]]
+| 47.2%
+! style="background:#ff7f00" | '''52.8%'''
+| –2.7
+|-
+| '''[[Darwin, Northern Territory|Greater Darwin]]'''
+! style="background:#f00011" | '''58.3%'''
+| 41.7%
+| –1.2
+|-
+| '''Regional/Remote NT'''
+| 46.4%
+! style="background:#ff7f00" | '''53.6%'''
+| –7.5
+|-
+| '''Total'''
+! style="background:#f00011" | '''53.3%'''
+| 46.7%
+| –3.9
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:2020 Northern Territory general election]]
+[[Category:Results of Northern Territory elections]]

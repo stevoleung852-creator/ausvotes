@@ -1,0 +1,1693 @@
+{{Short description|Results of 2016 Australian Capital territory general election}}
+{{Use Australian English|date=March 2018}}
+{{Use dmy dates|date=March 2018}}
+<div style="float: right;">
+{{Australian elections/Title row
+| title        = Australian Capital Territory election, 15 October 2016<ref>{{cite web|url=http://www.abc.net.au/news/elections/act-election-2016/results/|title=Results - ACT Election 2016|work=ABC Elections|date=15 October 2016}}</ref><ref>{{cite web|url=https://www.elections.act.gov.au/elections_and_voting/past_act_legislative_assembly_elections/2016-election/2016-election-results/results-overview|title=Election Results 2016|work=ACT Elections|date=15 October 2016|access-date=28 October 2020}}</ref>
+| house        = [[Australian Capital Territory Legislative Assembly|Legislative Assembly]]
+| series       = Australian Capital Territory election
+| back         = 2012
+| forward      = 2020
+| enrolled     = 283,162
+| total_votes  = 250,460
+| turnout %    = 88.5%
+| turnout chg  = −0.9
+| informal     = 6,332
+| informal %   = 2.5%
+| informal chg = −1.0
+}}
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = Labor ACT
+  |votes       = 93,811
+  |votes %     = 38.4
+  |votes chg   = −0.5
+  |seats       = 12
+  |seats chg   = +4
+}}
+{{Australian elections/Party summary| 
+  |party_id    = Liberal ACT
+  |votes       = 89,632
+  |votes %     = 36.7
+  |votes chg   = −2.2
+  |seats       = 11
+  |seats chg   = +3
+}}
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = ACT Greens
+  |votes       = 25,096
+  |votes %     = 10.3
+  |votes chg   = −0.5
+  |seats       = 2
+  |seats chg   = +1
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 10,835
+  |votes %     = 4.4
+  |votes chg   = +2.6
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Sex Party
+  |votes       = 7,474
+  |votes %     = 3.1
+  |votes chg   = +3.1
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal Democrats
+  |votes       = 5,028
+  |votes %     = 2.1
+  |votes chg   = +1.0
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Sustainable Australia
+  |party = [[Sustainable Australia]]
+  |votes       = 3,831
+  |votes %     = 1.6
+  |votes chg   = +1.6
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Animal Justice
+  |votes       = 3,681
+  |votes %     = 1.5
+  |votes chg   = +1.5
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Like Canberra
+  |party       = [[Like Canberra]]
+  |votes       = 2,624
+  |votes %     = 1.1
+  |votes chg   = +1.1
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Canberra Community Voters
+  |party       = [[Canberra Community Voters]]
+  |votes       = 1,703
+  |votes %     = 0.7
+  |votes chg   = +0.7
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Community Alliance
+  |party       = [[The Community Alliance Party|Community Alliance]]
+  |votes       = 413
+  |votes %     = 0.2
+  |votes chg   = +0.2
+  |seats       = 0
+  |seats chg   = 0
+}}
+{{Australian elections/Total row |
+  |total_votes = 244,128
+  |total_seats = 25
+}}
+|}
+</div>
+This is a list of [[Australian Capital Territory Legislative Assembly|Legislative Assembly]] results for the [[2016 Australian Capital Territory election]].
+
+==Results by electorate==
+
+===Brindabella===
+
+{{Election box begin
+|title = [[2016 Australian Capital Territory election]]: [[Brindabella electorate|Brindabella]]<ref name=actec>{{cite web|title=2016 results by electorate|url=https://www.electionresults.act.gov.au/Results/Electorate|publisher=ACT Electoral Commission|accessdate=29 October 2016|archive-date=29 October 2016|archive-url=https://web.archive.org/web/20161029112230/https://www.electionresults.act.gov.au/Results/Electorate|url-status=dead}}</ref> 
+}}
+{{Election box quota
+|quota = 7,806
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Andrew Wall]] '''(elected 1)'''
+|votes = 5,614
+|percentage = 12.0
+|change = +7.5
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Mark Parton]] '''(elected 4)'''
+|votes = 4,962
+|percentage = 10.6
+|change = +10.6
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Nicole Lawder]] '''(elected 5)'''
+|votes = 4,166
+|percentage = 8.9
+|change = +5.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Ed Cocks]]
+|votes = 3,195
+|percentage = 6.8
+|change = +6.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Annette Fazey-Southwell
+|votes = 1,669
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Mick Gentleman]] '''(elected 2)'''
+|votes = 3,964
+|percentage = 8.5
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Joy Burch]] '''(elected 3)'''
+|votes = 3,838
+|percentage = 8.2
+|change = −5.3
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Taimus Werner-Gibbings
+|votes = 3,131
+|percentage = 6.7
+|change = +6.7
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Angie Drake
+|votes = 2,940
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Karl Maftoum
+|votes = 1,871
+|percentage = 4.0
+|change = −1.2
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Steven Bailey
+|votes = 2,071
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Monique Shepherd
+|votes = 1,623
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Michael Mazengarb
+|votes = 1,125
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Johnathan Davis (politician)|Johnathan Davis]]
+|votes = 684
+|percentage = 1.5
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Ben Murphy
+|votes = 590
+|percentage = 1.3
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Joel McKay
+|votes = 1,200
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Matt Donnelly
+|votes = 284
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Greg Renet
+|votes = 261
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Jacob Gowor
+|votes = 256
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Vera Saragih
+|votes = 205
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Matt Straschko
+|votes = 169
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Sarah O'Brien
+|votes = 632
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Robyn Soxsmith
+|votes = 474
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Andrew Holt
+|votes = 767
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Melissa Kemp
+|votes = 446
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Claude Hastir
+|votes = 251
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Richard Tuffin
+|votes = 231
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Timothy Friel
+|votes = 211
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 46,830
+|percentage = 97.1
+|change = 
+}}
+{{Election box informal
+|votes = 1,405
+|percentage = 2.9
+|change = 
+}}
+{{Election box turnout
+|votes = 48,235
+|percentage = 90.0
+|change = 
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = 
+|votes = 19,606
+|percentage = 41.9
+|change = −4.5
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate =
+|votes = 15,744
+|percentage = 33.6
+|change = −1.8
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate =
+|votes = 3,694
+|percentage = 7.9
+|change = +7.9
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate =
+|votes = 2,399
+|percentage = 5.1
+|change = −2.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Joel McKay
+|votes = 1,200
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = 
+|votes = 1,175
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate =
+|votes = 1,106
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Andrew Holt
+|votes = 767
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = 
+|votes = 697
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate =  
+|votes = 442
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +7.5
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +10.6
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +5.4
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +0.2
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = –5.3
+}}
+{{Election box end}}
+
+===Ginninderra===
+
+{{Election box begin
+|title = [[2016 Australian Capital Territory election]]: [[Ginninderra electorate|Ginninderra]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 7,858
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Yvette Berry]] '''(elected 1)'''
+|votes = 4,770
+|percentage = 10.1
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Gordon Ramsay (politician)|Gordon Ramsay]] '''(elected 5)'''
+|votes = 3,934
+|percentage = 8.3
+|change = +8.3
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Tara Cheyne]] '''(elected 4)'''
+|votes = 3,875
+|percentage = 8.2
+|change = +8.2
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Chris Bourke]]
+|votes = 3,551
+|percentage = 7.5
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Kim Fischer
+|votes = 3,364
+|percentage = 7.1
+|change = +7.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Vicki Dunne]] '''(elected 2)'''
+|votes = 4,251
+|percentage = 9.0
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Paul Sweeney
+|votes = 3,202
+|percentage = 6.8
+|change = +6.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Elizabeth Kikkert]] '''(elected 3)'''
+|votes = 3,158
+|percentage = 6.7
+|change = +6.7
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Denise Fisher
+|votes = 2,802
+|percentage = 5.9
+|change = +5.9
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Ignatius Rozario
+|votes = 1,682
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Indra Esguerra
+|votes = 3,036
+|percentage = 6.4
+|change = +6.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Jason Chappel
+|votes = 818
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Richard Merzian
+|votes = 719
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kim Huynh
+|votes = 2,365
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Martin Tye
+|votes = 637
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Geoff Buckmaster
+|votes = 468
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Geoff Kettle
+|votes = 274
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Alan Tutt
+|votes = 262
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Beth Gooch
+|votes = 122
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Mick Kaye
+|votes = 88
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Gilbert Reilly
+|votes = 68
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Leigh Watson
+|votes = 770
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Naomi Gowor
+|votes = 309
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Guy Jakeman
+|votes = 278
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Sam Huggins
+|votes = 228
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Richard Harriss
+|votes = 222
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Bernie Brennan
+|votes = 444
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Vijay Dubey
+|votes = 386
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Emmanuel Ezekiel-Hart
+|votes = 342
+|percentage = 0.7
+|change = −0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Vanessa Jones
+|votes = 242
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Edwards
+|votes = 217
+|percentage = 0.5
+|change = +0.5 
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lea Zangl
+|votes = 136
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Ian Coombes
+|votes = 122
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 47,142
+|percentage = 97.2
+|change = 
+}}
+{{Election box informal
+|votes = 1,373
+|percentage = 2.8
+|change = 
+}}
+{{Election box turnout
+|votes = 48,515
+|percentage = 88.9
+|change = 
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = 
+|votes = 19,494
+|percentage = 41.4
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate =
+|votes = 15,095
+|percentage = 32.0
+|change = −0.5
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate =
+|votes = 4,573
+|percentage = 9.7
+|change = −0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kim Huynh
+|votes = 2,365
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = 
+|votes = 1,105
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate =
+|votes = 814
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Leigh Watson
+|votes = 770
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate =
+|votes = 587
+|percentage = 1.2
+|change = −0.6
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate =
+|votes = 450
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Bernie Brennan 
+|votes = 444
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Vijay Dubey
+|votes = 386
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Emmanuel Ezekiel-Hart
+|votes = 342
+|percentage = 0.7
+|change = −0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Vanessa Jones
+|votes = 242
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Edwards
+|votes = 217
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lea Zangl
+|votes = 136
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Ian Coombes
+|votes = 122
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +1.5
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +8.3
+}}
+{{Election box hold AU party
+|winner = Labor ACT
+|swing = +8.2
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +1.4
+}}
+{{Election box hold AU party
+|winner = Liberal ACT
+|swing = +6.7
+}}
+{{Election box end}}
+
+===Kurrajong===
+
+{{Election box begin
+|title = [[2016 Australian Capital Territory election]]: [[Kurrajong electorate|Kurrajong]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 8,142
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Andrew Barr]] '''(elected 1)'''
+|votes = 10,398
+|percentage = 21.3
+|change = +16.2
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Rachel Stephen-Smith]] '''(elected 5)'''
+|votes = 2,782
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Josh Ceramidas
+|votes = 2,249
+|percentage = 4.6
+|change = +4.6
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Leah Dwyer
+|votes = 1,472
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Richard Niven
+|votes = 1,472
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Elizabeth Lee (politician)|Elizabeth Lee]] '''(elected 3)'''
+|votes = 4,429
+|percentage = 9.1
+|change = +3.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Steve Doszpot]] '''(elected 4)'''
+|votes = 3,834
+|percentage = 7.8
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Candice Burch]]
+|votes = 2,859
+|percentage = 5.9
+|change = +5.9
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Brooke Curtin
+|votes = 2,739
+|percentage = 5.6
+|change = +5.6
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Peter McKay
+|votes = 1,279
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Shane Rattenbury]] '''(elected 2)'''
+|votes = 6,307
+|percentage = 12.9
+|change = +6.1
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Rebecca Vassarotti]]
+|votes = 1,685
+|percentage = 3.4
+|change = +3.4
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Jill Thomsen
+|votes = 1,173
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Marea Fatseas
+|votes = 1,597
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Michael O'Rourke
+|votes = 395
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Mark Ellis
+|votes = 394
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Hugh Upton
+|votes = 268
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Richard Farmer
+|votes = 373
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Mike Hettinger
+|votes = 299
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate = Lucinda Spier
+|votes = 217
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = John Haydon
+|votes = 356
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Oliver Tye
+|votes = 289
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Jeff Isaacs
+|votes = 602
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Chris Bucknell
+|votes = 210
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Maryann Mussared
+|votes = 209
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Robinson
+|votes = 388
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Graeme Strachan
+|votes = 150
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 48,848
+|percentage = 97.9
+|change = 
+}}
+{{Election box informal
+|votes = 1,051
+|percentage = 2.1
+|change = 
+}}
+{{Election box turnout
+|votes = 49,899
+|percentage = 84.6
+|change = 
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = 
+|votes = 18,796
+|percentage = 38.5
+|change = −1.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate =
+|votes = 15,140
+|percentage = 31.0
+|change = −3.6
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate =
+|votes = 9,165
+|percentage = 18.8
+|change = +3.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Marea Fatseas
+|votes = 1,597
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate =
+|votes = 1,057
+|percentage = 2.2
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Canberra Community Voters
+|candidate =
+|votes = 889
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = 
+|votes = 645
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Jeff Isaacs
+|votes = 602
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = 
+|votes = 419
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Robinson
+|votes = 388
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Graeme Strachan
+|votes = 150
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box end}}
+
+===Murrumbidgee===
+
+{{Election box begin
+|title = [[2016 Australian Capital Territory election]]: [[Murrumbidgee electorate|Murrumbidgee]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 8,343
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Jeremy Hanson]] '''(elected 1)'''
+|votes = 11,224
+|percentage = 22.4
+|change = +13.4
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Giulia Jones]] '''(elected 4)'''
+|votes = 3,594
+|percentage = 7.2
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Peter Hosking
+|votes = 3,530
+|percentage = 7.1
+|change = +7.1
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Paul House
+|votes = 1,737
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Jessica Adelan-Langford
+|votes = 1,340
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Chris Steel]] '''(elected 3)'''
+|votes = 4,574
+|percentage = 9.1
+|change = +9.1
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Bec Cody]] '''(elected 2)'''
+|votes = 4,373
+|percentage = 8.7
+|change = +6.5
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Jennifer Newman
+|votes = 3,260
+|percentage = 6.5
+|change = +6.5
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Brendan Long
+|votes = 2,680
+|percentage = 5.4
+|change = +5.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = Mark Kulasingham
+|votes = 2,378
+|percentage = 4.8
+|change = +2.9
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Caroline Le Couteur]] '''(elected 5)'''
+|votes = 3,248
+|percentage = 6.5
+|change = +4.0
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Emma Davidson]]
+|votes = 1,171
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Jennifer Faerber
+|votes = 906
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Robbie Swan
+|votes = 1,746
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Deborah Field
+|votes = 567
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Jessica Montagne
+|votes = 504
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Roman Gowor
+|votes = 215
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Tom Hamer
+|votes = 166
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Brendan Cumpston
+|votes = 153
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Fergus Brown
+|votes = 141
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Alexander Klinkon
+|votes = 138
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Rod Vickers
+|votes = 338
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Shelley Dickerson
+|votes = 320
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = [[Mark O'Connor (poet)|Mark O'Connor]]
+|votes = 368
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Jill Mail
+|votes = 284
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Michael Lindfield
+|votes = 235
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate = Nancy-Louise Scherger
+|votes = 178
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Margaret Webber
+|votes = 372
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Brendan Whyte
+|votes = 315
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 50,055
+|percentage = 97.6
+|change = 
+}}
+{{Election box informal
+|votes = 1,235
+|percentage = 2.4
+|change = 
+}}
+{{Election box turnout
+|votes = 51,290
+|percentage = 89.9
+|change = 
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = 
+|votes = 21,425
+|percentage = 42.8
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate =
+|votes = 17,265
+|percentage = 34.5
+|change = −5.2
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate =
+|votes = 5,325
+|percentage = 10.6
+|change = −0.2
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Robbie Swan
+|votes = 1,746
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = 
+|votes = 1,071
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = 
+|votes = 813
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = 
+|votes = 658
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = 
+|votes = 652
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Community Alliance
+|candidate =
+|votes = 413
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Margaret Webber
+|votes = 372
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Brendan Whyte
+|votes = 315
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box end}}
+
+===Yerrabi===
+
+{{Election box begin
+|title = [[2016 Australian Capital Territory election]]: [[Yerrabi electorate|Yerrabi]]<ref name=actec />
+}}
+{{Election box quota
+|quota = 8,543
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Meegan Fitzharris]] '''(elected 1)'''
+|votes = 7,790
+|percentage = 15.2
+|change = +11.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Michael Pettersson]] '''(elected 3)'''
+|votes = 4,817
+|percentage = 9.4
+|change = +9.4
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Suzanne Orr]] '''(elected 4)'''
+|votes = 3,726
+|percentage = 7.3
+|change = +7.3
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Jayson Hinder]]
+|votes = 3,206
+|percentage = 6.3
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = [[Deepak-Raj Gupta]]
+|votes = 2,973
+|percentage = 5.8
+|change = +5.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[Alistair Coe]] '''(elected 2)'''
+|votes = 7,259
+|percentage = 14.2
+|change = +4.5
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = [[James Milligan (politician)|James Milligan]] '''(elected 5)'''
+|votes = 3,872
+|percentage = 7.6
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Jacob Vadakkedathu
+|votes = 3,146
+|percentage = 6.1
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Amanda Lynch
+|votes = 2,658
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate = Justin States
+|votes = 1,431
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Veronica Wensing
+|votes = 2,332
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = [[Andrew Braddock (politician)|Andrew Braddock]]
+|votes = 747
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate = Tobias Holm
+|votes = 555
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Andrew Dewson
+|votes = 1,055
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate = Susie Kennett
+|votes = 979
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Dave Green
+|votes = 766
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate = Declan Keating
+|votes = 630
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Pollard
+|votes = 1,211
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Violet Sheridan
+|votes = 470
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = Paul Gabriel
+|votes = 262
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Tim Bohm
+|votes = 409
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = Casey Heffernan
+|votes = 246
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Mandy Cottingham
+|votes = 458
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Daniel Evans
+|votes = 255
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 51,253
+|percentage = 97.6
+|change = 
+}}
+{{Election box informal
+|votes = 1,244
+|percentage = 2.4
+|change = 
+}}
+{{Election box turnout
+|votes = 52,497
+|percentage = 89.1
+|change = 
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Labor ACT
+|candidate = 
+|votes = 22,512
+|percentage = 43.9
+|change = +5.2
+}}
+{{Election box candidate AU party
+|party = Liberal ACT
+|candidate =
+|votes = 18,366
+|percentage = 35.8
+|change = −3.1
+}}
+{{Election box candidate AU party
+|party = ACT Greens
+|candidate =
+|votes = 3,634
+|percentage = 7.1
+|change = −2.3
+}}
+{{Election box candidate AU party
+|party = Sex Party
+|candidate =
+|votes = 2,034
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|party = Liberal Democrats
+|candidate =
+|votes = 1,396
+|percentage = 2.7
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Pollard
+|votes = 1,211
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Sustainable Australia
+|candidate = 
+|votes = 732
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Like Canberra
+|candidate = 
+|votes = 655
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = Mandy Cottingham
+|votes = 458
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = 
+|candidate = Daniel Evans
+|votes = 255
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box end}}
+
+==See also==
+*[[Members of the Australian Capital Territory Legislative Assembly, 2016–2020]]
+* [[List of Australian Capital Territory elections]]
+
+==References==
+{{Reflist}}
+
+[[Category:Results of Australian Capital Territory elections|2020]]

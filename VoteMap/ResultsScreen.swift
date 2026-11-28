@@ -1,0 +1,123 @@
+import SwiftUI
+
+struct ResultsScreen: View {
+    @Environment(DataStore.self) private var store
+    @Environment(AppState.self) private var app
+    @State private var search = ""
+    @State private var regionFilter = "All"
+
+    var body: some View {
+        let election = app.electionID(in: store).flatMap(store.election)
+        NavigationStack {
+            List {
+                if let election {
+                    Section(election.isProvisional ? "Seats leading (count in progress)" : "Seats won") {
+                        SeatsBar(election: election)
+                        ForEach(election.summary.filter { $0.seats > 0 || $0.pct >= 1 }) { t in
+                            HStack {
+                                Circle().fill(t.party.color).frame(width: 10, height: 10)
+                                Text(t.party.name)
+                                Spacer()
+                                Text("\(t.seats) \(t.seats == 1 ? "seat" : "seats")").monospacedDigit().frame(minWidth: 70, alignment: .trailing)
+                                Text("\(t.pct, specifier: "%.1f")%").monospacedDigit()
+                                    .foregroundStyle(.secondary).frame(width: 56, alignment: .trailing)
+                            }
+                            .font(.subheadline)
+                        }
+                        Text("Percentages are first-preference vote share.").font(.caption).foregroundStyle(.secondary)
+                    }
+
+                    Section("\(app.jurisdiction.seatWord.capitalized)s") {
+                        if election.jurisdiction == .federal {
+                            Picker("State", selection: $regionFilter) {
+                                ForEach(["All"] + regions(election), id: \.self) { Text($0) }
+                            }
+                        }
+                        ForEach(filteredSeats(election)) { seat in
+                            NavigationLink {
+                                SeatDetailView(seat: seat, election: election)
+                            } label: {
+                                SeatRow(seat: seat)
+                            }
+                        }
+                    }
+                }
+            }
+            .searchable(text: $search, prompt: "Search electorate or MP")
+            .refreshable {
+                if let id = election?.id, store.isLive(id) { await store.refreshLive(id) }
+            }
+            .safeAreaInset(edge: .top) {
+                VStack(spacing: 0) {
+                    YearStrip()
+                    if let election { CountingBanner(election: election) }
+                }
+                .background(.bar)
+            }
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .topBarLeading) { JurisdictionMenu() } }
+            .onChange(of: app.jurisdiction) { regionFilter = "All" }
+        }
+    }
+
+    private func regions(_ e: Election) -> [String] {
+        Array(Set(e.seats.map(\.region))).sorted()
+    }
+
+    private func filteredSeats(_ e: Election) -> [Seat] {
+        e.seats.filter { s in
+            (regionFilter == "All" || s.region == regionFilter) &&
+            (search.isEmpty || s.name.localizedCaseInsensitiveContains(search) ||
+             (s.winner?.name.localizedCaseInsensitiveContains(search) ?? false))
+        }
+    }
+}
+
+struct SeatRow: View {
+    let seat: Seat
+    var body: some View {
+        HStack {
+            RoundedRectangle(cornerRadius: 3).fill(seat.winner?.party.color ?? .gray).frame(width: 6, height: 34)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(seat.name).font(.subheadline.weight(.semibold))
+                Text("\(seat.winner?.name ?? "—") · \(seat.winner?.partyName ?? "")\(seat.isLeadOnly ? " · leading" : "")")
+                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+            }
+            Spacer()
+            if let m = seat.margin {
+                Text("+\(m, specifier: "%.1f")").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+            }
+        }
+    }
+}
+
+/// Horizontal bar of every seat, grouped by party, with a majority marker.
+struct SeatsBar: View {
+    let election: Election
+    var body: some View {
+        let won = election.summary.filter { $0.seats > 0 }.sorted { order($0.party) < order($1.party) }
+        let total = max(election.seatCount, 1)
+        VStack(alignment: .leading, spacing: 4) {
+            GeometryReader { geo in
+                HStack(spacing: 1) {
+                    ForEach(won) { t in
+                        t.party.color.frame(width: max(geo.size.width * Double(t.seats) / Double(total) - 1, 1))
+                    }
+                }
+                .clipShape(.rect(cornerRadius: 4))
+                .overlay {
+                    Rectangle().fill(.primary).frame(width: 2, height: 30)
+                }
+            }
+            .frame(height: 22)
+            Text("\(total / 2 + 1) seats needed for a majority").font(.caption).foregroundStyle(.secondary)
+                .frame(maxWidth: .infinity)
+        }
+        .padding(.vertical, 4)
+    }
+
+    /// Left-to-right: Labor, Greens, crossbench, Coalition.
+    private func order(_ p: Party) -> Int {
+        [.ALP, .GRN, .IND, .JLN, .KAP, .CA, .SFF, .ONP, .UAP, .OTH, .CLP, .NAT, .LNP, .LIB].firstIndex(of: p) ?? 99
+    }
+}

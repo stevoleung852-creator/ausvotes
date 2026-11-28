@@ -1,0 +1,1810 @@
+{{Short description|none}} <!-- This short description is INTENTIONALLY "none" - please see WP:SDNONE before you consider changing it! -->
+{{Use Australian English|date=March 2024}}
+{{Use dmy dates|date=March 2024}}
+This is a list of [[Tasmanian House of Assembly|House of Assembly]] results for the [[2024 Tasmanian state election]].
+
+==Results summary==
+{{excerpt|2024 Tasmanian state election|section=Results}}
+
+=== New MPs ===
+The ''Expansion of House of Assembly Act 2022'' enabled the change of total seats in the lower house from 25 seats to 35 seats. This has resulted in thirteen new MPs being elected (ten to the new seats, and three replacing [[Lara Alexander]], [[John Tucker (Tasmanian politician)|John Tucker]] and [[Dean Young (Australian politician)|Dean Young]] who were defeated at the election).
+
+{| class=wikitable
+!Name !! colspan=2| Party !! Seat !! Notes
+|-
+|[[Eric Abetz]]
+|{{Australian party style|Liberal}}|
+|[[Tasmanian Liberal Party|Liberal]]
+|[[Division of Franklin (state)|Franklin]]
+|Former [[Australian Senate|Senator]] for [[Tasmania]]
+|-
+|[[Jacquie Petrusma]]
+|{{Australian party style|Liberal}}|
+|[[Tasmanian Liberal Party|Liberal]]
+|[[Division of Franklin (state)|Franklin]]
+|Former [[Tasmanian House of Assembly|MHA]] for [[Division of Franklin (state)|Franklin]]
+|-
+|[[Jane Howlett]]
+|{{Australian party style|Liberal}}|
+|[[Tasmanian Liberal Party|Liberal]]
+|[[Division of Lyons (state)|Lyons]]
+|Former [[Tasmanian Legislative Council|MLC]] for [[Electoral division of Prosser|Prosser]]
+|-
+|[[Rob Fairs]]
+|{{Australian party style|Liberal}}|
+|[[Tasmanian Liberal Party|Liberal]]
+|[[Division of Bass (state)|Bass]]
+|Radio broadcaster and non-profit executive
+|-
+|[[Meg Brown]]
+|{{Australian party style|labor}}|
+|[[Tasmanian Labor Party|Labor]]
+|[[Division of Franklin (state)|Franklin]]
+|Electorate officer
+|-
+|[[Josh Willie]]
+|{{Australian party style|labor}}|
+|[[Tasmanian Labor Party|Labor]]
+|[[Division of Clark (state)|Clark]]
+|Former [[Tasmanian Legislative Council|MLC]] for [[Electoral division of Elwick|Elwick]]
+|-
+|[[Tabatha Badger]]
+|{{Australian party style|greens}}|
+|[[Tasmanian Greens|Greens]]
+|[[Division of Lyons (state)|Lyons]]
+|Environmental activist
+|-
+|[[Cecily Rosol]]
+|{{Australian party style|greens}}|
+|[[Tasmanian Greens|Greens]]
+|[[Division of Bass (state)|Bass]]
+|Counsellor/nurse
+|-
+|[[Helen Burnet]]
+|{{Australian party style|greens}}|
+|[[Tasmanian Greens|Greens]]
+|[[Division of Clark (state)|Clark]]
+|Deputy [[Lord Mayor]] of [[Hobart City Council]]
+|-
+|[[Rebekah Pentland]]
+|{{Australian party style|jln}}|
+|[[Jacqui Lambie Network|Lambie]]
+|[[Division of Bass (state)|Bass]]
+|Pharmaceutical consultant
+|-
+|[[Andrew Jenner]]
+|{{Australian party style|jln}}|
+|[[Jacqui Lambie Network|Lambie]]
+|[[Division of Lyons (state)|Lyons]]
+|Former [[mayor]] of the [[Royal Borough of Windsor and Maidenhead|RBWM]]
+|-
+|[[Miriam Beswick]]
+|{{Australian party style|jln}}|
+|[[Jacqui Lambie Network|Lambie]]
+|[[Division of Braddon (state)|Braddon]]
+|Small business owner/carer
+|-
+|[[Craig Garland]]
+|{{Australian party style|Independent}}|
+|[[Independent politicians in Australia|Independent]]
+|[[Division of Braddon (state)|Braddon]]
+|Fisherman
+|}
+
+==Results by electoral division==
+
+===Bass===
+{{Election box begin
+|title = [[2024 Tasmanian state election]]: [[Division of Bass (state)|Bass]]<ref>{{cite web|title=2024 Results for Bass|url=https://www.tec.tas.gov.au/house-of-assembly/elections-2024/results/bass/index.html|publisher=Tasmanian Electoral Commission|accessdate=3 April 2024}}</ref>
+}}
+Vote totals given here are first round vote tallies.<ref>{{Cite web| title=2024 House of Assembly - Division of Bass | url=https://www.tec.tas.gov.au/house-of-assembly/elections-2024/results/bass/pdf/2024-ha-bass-export-count-80.pdf | archive-url=https://web.archive.org/web/20240410012746/https://www.tec.tas.gov.au/house-of-assembly/elections-2024/results/bass/pdf/2024-ha-bass-export-count-80.pdf | archive-date=2024-04-10}}</ref>
+{{Election box quota
+|quota = 8,491
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Michael Ferguson (Australian politician)|Michael Ferguson]] '''(elected 1)'''}}
+|party = Liberal TAS
+|votes = 12,294
+|percentage = 18.1
+|change = +12.4
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Rob Fairs]] '''(elected 4)'''}}
+|party = Liberal TAS
+|votes = 5,727
+|percentage = 8.4
+|change = +8.4
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Simon Wood (politician)|Simon Wood]] '''(elected 7)'''}}
+|party = Liberal TAS
+|votes = 1,949
+|percentage = 2.9
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Julie Sladden
+|party = Liberal TAS
+|votes = 1,747
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = [[Chris Gatenby]]
+|party = Liberal TAS
+|votes = 1,504
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Sarah Quaile
+|party = Liberal TAS
+|votes = 1,448
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Richard Trethewie
+|party = Liberal TAS
+|votes = 1,148
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Michelle O'Byrne]] '''(elected 2)'''}}
+|party = Labor TAS
+|votes = 8,073
+|percentage = 11.9
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Janie Finlay]] '''(elected 3)'''}}
+|party = Labor TAS
+|votes = 7,337
+|percentage = 10.8
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = [[Geoff Lyons]]
+|party = Labor TAS
+|votes = 1,698
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = William Gordon
+|party = Labor TAS
+|votes = 1,112
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Melissa Anderson
+|party = Labor TAS
+|votes = 852
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Adrian Hinds
+|party = Labor TAS
+|votes = 735
+|percentage = 1.1
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Roshan Dhingra
+|party = Labor TAS
+|votes = 443
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Cecily Rosol]] '''(elected 5)'''}}
+|party = Greens TAS
+|votes = 4,283
+|percentage = 6.3
+|change = +5.3
+}}
+{{Election box candidate AU party
+|candidate = Lauren Ball
+|party = Greens TAS
+|votes = 838
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Carol Barnett
+|party = Greens TAS
+|votes = 787
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Tom Hall
+|party = Greens TAS
+|votes = 711
+|percentage = 1.0
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Anne Layton-Bennett
+|party = Greens TAS
+|votes = 665
+|percentage = 1.0
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Jack Fittler
+|party = Greens TAS
+|votes = 441
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Calum Hendry
+|party = Greens TAS
+|votes = 431
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Rebekah Pentland]] '''(elected 6)'''}}
+|party = Lambie
+|votes = 2,409
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Angela Armstrong
+|party = Lambie
+|votes = 2,033
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Ludwig Johnson
+|party = Lambie
+|votes = 1,088
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Michal Frydrych
+|party = Shooters, Fishers and Farmers
+|votes = 1,616
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = [[Lara Alexander]]
+|party = Independent
+|votes = 1,518
+|percentage = 2.2
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Greg (Tubby) Quinn
+|party = Independent
+|votes = 1,513
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = [[George Razay]]
+|party = Independent
+|votes = 1,247
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Ivan Davis
+|party = Animal Justice
+|votes = 994
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Tim Walker
+|party = Independent
+|votes = 571
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Mark Brown
+|party = Independent
+|votes = 436
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Jack Davenport
+|party = Independent
+|votes = 278
+|percentage = 0.4
+|change = −4.0
+}}
+{{Election box formal
+|votes = 67,926
+|percentage = 93.5
+|change = −1.5
+}}
+{{Election box informal
+|votes = 4,706
+|percentage = 6.5
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 72,632
+|percentage = 90.6
+|change = −0.0
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 25,817
+|percentage = 38.0
+|change = −21.9
+}}
+{{Election box ticket AU party
+|party = Labor TAS
+|candidate = 
+|votes = 20,250
+|percentage = 29.8
+|change = +3.8
+}}
+{{Election box ticket AU party
+|party = Greens TAS
+|candidate = 
+|votes = 8,156
+|percentage = 12.0
+|change = +2.8
+}}
+{{Election box ticket AU party
+|party = JLN
+|candidate = 
+|votes = 5,530
+|percentage = 8.1
+|change = +8.1
+}}
+{{Election box ticket AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 1,616
+|percentage = 2.4
+|change = –0.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Lara Alexander]]
+|votes = 1,518
+|percentage = 2.2
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Greg (Tubby) Quinn
+|votes = 1,513
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = George Razay
+|votes = 1,247
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|candidate = 
+|votes = 994
+|percentage = 1.8
+|change = –0.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Tim Walker
+|votes = 571
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mark Brown
+|votes = 436
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jack Davenport
+|votes = 278
+|percentage = 0.4
+|change = –4.0
+}}
+{{Election box end}}
+
+===Braddon===
+{{Election box begin
+|title = [[2024 Tasmanian state election]]: [[Division of Braddon (state)|Braddon]]<ref>{{cite web|title=2024 Results for Braddon|url=https://www.tec.tas.gov.au/house-of-assembly/elections-2024/results/braddon/index.html|publisher=Tasmanian Electoral Commission|accessdate=3 April 2024}}</ref>
+}}
+{{Election box quota
+|quota = 8,875
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Jeremy Rockliff]] '''(elected 1)'''}}
+|party = Liberal TAS
+|votes = 19,573
+|percentage = 27.6
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Felix Ellis]] '''(elected 2)'''}}
+|party = Liberal TAS
+|votes = 5,163
+|percentage = 7.3
+|change = −1.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Roger Jaensch]] '''(elected 4)'''}}
+|party = Liberal TAS
+|votes = 2,704
+|percentage = 3.8
+|change = −3.1
+}}
+{{Election box candidate AU party
+|candidate = Giovanna Simpson
+|party = Liberal TAS
+|votes = 1,852
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = Vonette Mead
+|party = Liberal TAS
+|votes = 1,467
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Patrick Fabian
+|party = Liberal TAS
+|votes = 858
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Sarina Laidler
+|party = Liberal TAS
+|votes = 787
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Anita Dow]] '''(elected 3)'''}}
+|party = Labor TAS
+|votes = 5,816
+|percentage = 8.2
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Shane Broad]] '''(elected 5)'''}}
+|party = Labor TAS
+|votes = 4,589
+|percentage = 6.5
+|change = −2.2
+}}
+{{Election box candidate AU party
+|candidate = Chris Lynch
+|party = Labor TAS
+|votes = 2,319
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Amanda Diprose
+|party = Labor TAS
+|votes = 1,504
+|percentage = 2.1
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Samantha Facey
+|party = Labor TAS
+|votes = 1,319
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Adrian Luke
+|party = Labor TAS
+|votes = 1,017
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Danielle Kidd
+|party = Labor TAS
+|votes = 969
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Miriam Beswick]] '''(elected 6)'''}}
+|party = Lambie
+|votes = 2,951
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = James Redgrave
+|party = Lambie
+|votes = 2,776
+|percentage = 3.9
+|change = +3.9
+}}
+{{Election box candidate AU party
+|candidate = Craig Cutts
+|party = Lambie
+|votes = 2,352
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Darren Briggs
+|party = Greens TAS
+|votes = 2,493
+|percentage = 3.5
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Sarah Kersey
+|party = Greens TAS
+|votes = 411
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Susanne Ward
+|party = Greens TAS
+|votes = 403
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Leeya Lovell
+|party = Greens TAS
+|votes = 364
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Petra Wilden
+|party = Greens TAS
+|votes = 359
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Michael McLoughlin
+|party = Greens TAS
+|votes = 357
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Erin Morrow
+|party = Greens TAS
+|votes = 314
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Craig Garland]] '''(elected 7)'''}}
+|party = Independent
+|votes = 3,638
+|percentage = 5.1
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = Dale Marshall
+|party = Shooters, Fishers and Farmers
+|votes = 890
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Brenton Jones
+|party = Shooters, Fishers and Farmers
+|votes = 706
+|percentage = 1.0
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Kim Swanson
+|party = Shooters, Fishers and Farmers
+|votes = 452
+|percentage = 0.6
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Peter Freshney
+|party = Independent
+|votes = 1,281
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Julia M King
+|party = Animal Justice
+|votes = 866
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Andrea Courtney
+|party = Independent
+|votes = 168
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Liz Hamer
+|party = Independent
+|votes = 149
+|percentage = 0.2
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Gatty Burnett
+|party = Independent
+|votes = 127
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 70,994
+|percentage = 93.2
+|change = −1.5
+}}
+{{Election box informal
+|votes = 5,220
+|percentage = 6.8
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 76,214
+|percentage = 90.9
+|change = −0.2
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 32,404
+|percentage = 45.6
+|change = −11.6
+}}
+{{Election box ticket AU party
+|party = Labor TAS
+|candidate = 
+|votes = 17,533
+|percentage = 24.7
+|change = −1.8
+}}
+{{Election box ticket AU party
+|candidate = 
+|party = Lambie
+|votes = 8,079
+|percentage = 11.4
+|change = +11.4
+}}
+{{Election box ticket AU party
+|party = Greens TAS
+|candidate = 
+|votes = 4,701
+|percentage = 6.6
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Craig Garland]]
+|votes = 3,638
+|percentage = 5.1
+|change = –0.9
+}}
+{{Election box ticket AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 2,048
+|percentage = 2.9
+|change = –0.9
+}}
+{{Election box candidate AU party
+|candidate = Peter Freshney
+|party = Independent
+|votes = 1,281
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|candidate = 
+|votes = 866
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Andrea Courtney
+|votes = 168
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Liz Hamer
+|votes = 149
+|percentage = 0.2
+|change = –0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Gatty Burnett
+|votes = 127
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box end}}
+
+===Clark===
+{{Election box begin
+|title = [[2024 Tasmanian state election]]: [[Division of Clark (state)|Clark]]<ref>{{cite web|title=2024 Results for Clark|url=https://www.tec.tas.gov.au/house-of-assembly/elections-2024/results/clark/index.html|publisher=Tasmanian Electoral Commission|accessdate=3 April 2024}}</ref>
+}}
+{{Election box quota
+|quota = 7,951
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Ella Haddad]] '''(elected 1)'''}}
+|party = Labor TAS
+|votes = 6,944
+|percentage = 10.9
+|change = −1.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Josh Willie]] '''(elected 3)'''}}
+|party = Labor TAS
+|votes = 5,670
+|percentage = 8.9
+|change = +8.9
+}}
+{{Election box candidate AU party
+|candidate = Stuart Benson
+|party = Labor TAS
+|votes = 1,929
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = John Kamara
+|party = Labor TAS
+|votes = 1,689
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Prince
+|party = Labor TAS
+|votes = 1,441
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Simon Davis
+|party = Labor TAS
+|votes = 852
+|percentage = 1.3
+|change = −1.8
+}}
+{{Election box candidate AU party
+|candidate = Susan Wallace
+|party = Labor TAS
+|votes = 850
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Simon Behrakis]] '''(elected 6)'''}}
+|party = Liberal TAS
+|votes = 5,168
+|percentage = 8.1
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Madeleine Ogilvie]] '''(elected 7)'''}}
+|party = Liberal TAS
+|votes = 4,623
+|percentage = 7.3
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = [[Marcus Vermey]]
+|party = Liberal TAS
+|votes = 3,513
+|percentage = 5.5
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Jon Gourlay
+|party = Liberal TAS
+|votes = 1,434
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Mohammad Aldergham
+|party = Liberal TAS
+|votes = 878
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Catherine Searle
+|party = Liberal TAS
+|votes = 828
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Emma Atterbury
+|party = Liberal TAS
+|votes = 800
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Vica Bayley]] '''(elected 2)'''}}
+|party = Greens TAS
+|votes = 6,313
+|percentage = 9.9
+|change = +7.8
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Helen Burnet]] '''(elected 5)'''}}
+|party = Greens TAS
+|votes = 3,422
+|percentage = 5.4
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = Janet Shelley
+|party = Greens TAS
+|votes = 1,076
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Peter Jones
+|party = Greens TAS
+|votes = 821
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Nathan Volf
+|party = Greens TAS
+|votes = 629
+|percentage = 1.0
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Trenton Hoare
+|party = Greens TAS
+|votes = 545
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = James Zalotockyj
+|party = Greens TAS
+|votes = 459
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Kristie Johnston]] '''(elected 4)'''}}
+|party = Independent
+|votes = 4,925
+|percentage = 7.7
+|change = −3.2
+}}
+{{Election box candidate AU party
+|candidate = [[Sue Hickey]]
+|party = Independent
+|votes = 3,117
+|percentage = 4.9
+|change = −4.9
+}}
+{{Election box candidate AU party
+|candidate = Ben Lohberger
+|party = Independent
+|votes = 1,702
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Louise Elliot
+|party = Independent
+|votes = 1,160
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Casey Davies
+|party = Animal Justice
+|votes = 1,088
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Adrian Pickin
+|party = Shooters, Fishers and Farmers
+|votes = 521
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Lorraine Bennett
+|party = Shooters, Fishers and Farmers
+|votes = 408
+|percentage = 0.6
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = David Nunn
+|party = Local Network
+|votes = 147
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Frank Formby
+|party = Local Network
+|votes = 129
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Sam Campbell
+|party = Local Network
+|votes = 112
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Ranae Zollner
+|party = Local Network
+|votes = 88
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = Stefan Vogel
+|party = Independent
+|votes = 162
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Angela Triffitt
+|party = Independent
+|votes = 90
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = John Michael Forster
+|party = Independent
+|votes = 70
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box formal
+|votes = 63,603
+|percentage = 94.6
+|change = −0.4
+}}
+{{Election box informal
+|votes = 3,655
+|percentage = 5.4
+|change = +0.4
+}}
+{{Election box turnout|votes=67,258|percentage=90.6|change=−0.1}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Labor TAS
+|candidate = 
+|votes = 19,375
+|percentage = 30.5
+|change = +8.4
+}}
+{{Election box ticket AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 17,244
+|percentage = 27.1
+|change = −4.7
+}}
+{{Election box ticket AU party
+|party = Greens TAS
+|candidate = 
+|votes = 13,265
+|percentage = 20.9
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Kristie Johnston]]
+|votes = 4,925
+|percentage = 7.7
+|change = −3.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Sue Hickey]]
+|votes = 3,117
+|percentage = 4.9
+|change = −4.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Ben Lohberger
+|votes = 1,702
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Louise Elliot
+|votes = 1,160
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|candidate = 
+|votes = 1,088
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box ticket AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 929
+|percentage = 1.5
+|change = +0.1
+}}
+{{Election box ticket AU party
+|party = Local Network
+|candidate = 
+|votes = 476
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Stefan Vogel
+|votes = 162
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Angela Triffitt
+|votes = 90
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Michael Forster
+|votes = 70
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box end}}
+
+===Franklin===
+{{Election box begin
+|title = [[2024 Tasmanian state election]]: [[Division of Franklin (state)|Franklin]]<ref>{{cite web|title=2024 Results for Franklin|url=https://www.tec.tas.gov.au/house-of-assembly/elections-2024/results/franklin/index.html|publisher=Tasmanian Electoral Commission|accessdate=3 April 2024}}</ref>
+}}
+{{Election box quota
+|quota = 9,006
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Eric Abetz]] '''(elected 6)'''}}
+|party = Liberal TAS
+|votes = 6,661
+|percentage = 9.2
+|change = +9.2
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Jacquie Petrusma]] '''(elected 3)'''}}
+|party = Liberal TAS
+|votes = 6,093
+|percentage = 8.5
+|change = −12.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Nic Street]] '''(elected 7)'''}}
+|party = Liberal TAS
+|votes = 4,811
+|percentage = 6.7
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = [[Dean Young (Australian politician)|Dean Young]]
+|party = Liberal TAS
+|votes = 3,078
+|percentage = 4.3
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Jock McGregor
+|party = Liberal TAS
+|votes = 1,463
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Aldo Antolli
+|party = Liberal TAS
+|votes = 1,449
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Josh Garvin
+|party = Liberal TAS
+|votes = 972
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Dean Winter]] '''(elected 2)'''}}
+|party = Labor TAS
+|votes = 8,055
+|percentage = 11.2
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Meg Brown]] '''(elected 4)'''}}
+|party = Labor TAS
+|votes = 3,613
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Toby Thorpe
+|party = Labor TAS
+|votes = 2,908
+|percentage = 4.0
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Kaspar Deane
+|party = Labor TAS
+|votes = 1,808
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Ebony Altimira
+|party = Labor TAS
+|votes = 1,736
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Simon Bailey
+|party = Labor TAS
+|votes = 946
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Philip Pregnell
+|party = Labor TAS
+|votes = 613
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Rosalie Woodruff]] '''(elected 1)'''}}
+|party = Greens TAS
+|votes = 9,879
+|percentage = 13.7
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Jade Darko
+|party = Greens TAS
+|votes = 1,008
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Christine Campbell
+|party = Greens TAS
+|votes = 810
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Gideon Cordover
+|party = Greens TAS
+|votes = 776
+|percentage = 1.1
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Jenny Cambers-Smith
+|party = Greens TAS
+|votes = 762
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Owen Fitzgerald
+|party = Greens TAS
+|votes = 614
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Lukas Mrosek
+|party = Greens TAS
+|votes = 412
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[David O'Byrne]] '''(elected 5)'''}}
+|party = Independent
+|votes = 6,312
+|percentage = 8.8
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Chris Hannan
+|party = Lambie
+|votes = 1,418
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Marshall Callaghan
+|party = Lambie
+|votes = 1,063
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Conor Hallahan
+|party = Lambie
+|votes = 1,025
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Clare Glade-Wright
+|party = Independent
+|votes = 1,154
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Jehni Thomas-Wurth
+|party = Animal Justice
+|votes = 1,122
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Mulder]]
+|party = Independent
+|votes = 597
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = [[Martine Delaney]]
+|party = Local Network
+|votes = 552
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Bob Elliston
+|party = Independent
+|votes = 186
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Tamar Cordover
+|party = Independent
+|votes = 144
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 72,040
+|percentage = 94.6
+|change = −1.2
+}}
+{{Election box informal
+|votes = 4,115
+|percentage = 5.4
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 76,155
+|percentage = 92.4
+|change = +0.1
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 24,527
+|percentage = 34.0
+|change = −8.2
+}}
+{{Election box ticket AU party
+|party = Labor TAS
+|candidate = 
+|votes = 19,679
+|percentage = 27.3
+|change = −5.9
+}}
+{{Election box ticket AU party
+|party = Greens TAS
+|candidate = 
+|votes = 14,261
+|percentage = 19.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[David O'Byrne]]
+|votes = 6,312
+|percentage = 8.8
+|change = −2.1
+}}
+{{Election box ticket AU party
+|party = Lambie
+|candidate = 
+|votes = 3,506
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Clare Glade-Wright
+|votes = 1,154
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|candidate = 
+|votes = 1,122
+|percentage = 1.6
+|change = −0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Tony Mulder]]
+|votes = 597
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box ticket AU party
+|party = Local Network
+|candidate = 
+|votes = 552
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Bob Elliston
+|votes = 186
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Tamar Cordover
+|votes = 144
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box end}}
+
+===Lyons===
+{{Election box begin
+|title = [[2024 Tasmanian state election]]: [[Division of Lyons (state)|Lyons]]<ref>{{cite web|title=2024 Results for Lyons|url=https://www.tec.tas.gov.au/house-of-assembly/elections-2024/results/lyons/index.html|publisher=Tasmanian Electoral Commission|accessdate=3 April 2024}}</ref>
+}}
+{{Election box quota
+|quota = 9,257
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Guy Barnett (Australian politician)|Guy Barnett]] '''(elected 2)'''}}
+|party = Liberal TAS
+|votes = 8,252
+|percentage = 11.1
+|change = −9.7
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Jane Howlett]] '''(elected 3)'''}}
+|party = Liberal TAS
+|votes = 6,843
+|percentage = 9.2
+|change = +9.2
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Mark Shelton (Australian politician)|Mark Shelton]] '''(elected 5)'''}}
+|party = Liberal TAS
+|votes = 5,184
+|percentage = 7.0
+|change = −5.1
+}}
+{{Election box candidate AU party
+|candidate = Stephanie Cameron
+|party = Liberal TAS
+|votes = 2,865
+|percentage = 3.9
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Richard Hallett
+|party = Liberal TAS
+|votes = 1,867
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Justin Derksen
+|party = Liberal TAS
+|votes = 1,483
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Gregory Brown
+|party = Liberal TAS
+|votes = 1,353
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Rebecca White]] '''(elected 1)'''}}
+|party = Labor TAS
+|votes = 15,607
+|percentage = 21.1
+|change = −1.9
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Jen Butler]] '''(elected 4)'''}}
+|party = Labor TAS
+|votes = 2,363
+|percentage = 3.2
+|change = −0.5
+}}
+{{Election box candidate AU party
+|candidate = Richard Goss
+|party = Labor TAS
+|votes = 1,790
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Ben Dudman
+|party = Labor TAS
+|votes = 1,491
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = [[Casey Farrell]]
+|party = Labor TAS
+|votes = 1,182
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Edwin Batt
+|party = Labor TAS
+|votes = 1,063
+|percentage = 1.4
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Carole McQueeney
+|party = Labor TAS
+|votes = 780
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Tabatha Badger]] '''(elected 7)'''}}
+|party = Greens TAS
+|votes = 4,044
+|percentage = 5.5
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Hannah Rubenach-Quinn
+|party = Greens TAS
+|votes = 1,117
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Craig Brown
+|party = Greens TAS
+|votes = 741
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Alistair Allan
+|party = Greens TAS
+|votes = 620
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Glenn Millar
+|party = Greens TAS
+|votes = 520
+|percentage = 0.7
+|change = −0.0
+}}
+{{Election box candidate AU party
+|candidate = Mitch Houghton
+|party = Greens TAS
+|votes = 516
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Gary Whisson
+|party = Greens TAS
+|votes = 489
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Andrew Jenner]] '''(elected 6)'''}}
+|party = Lambie
+|votes = 2,177
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Troy Pfitzner
+|party = Lambie
+|votes = 2,127
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Lesley Pyecroft
+|party = Lambie
+|votes = 1,841
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Ray Williams
+|party = Shooters, Fishers and Farmers
+|votes = 953
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Shane Broadby
+|party = Shooters, Fishers and Farmers
+|votes = 755
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Phillip Bigg
+|party = Shooters, Fishers and Farmers
+|votes = 715
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = [[Carlo Di Falco]]
+|party = Shooters, Fishers and Farmers
+|votes = 599
+|percentage = 0.8
+|change = −3.7
+}}
+{{Election box candidate AU party
+|candidate = Wayne Turale
+|party = Shooters, Fishers and Farmers
+|votes = 511
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = [[John Tucker (Tasmanian politician)|John Tucker]]
+|party = Independent
+|votes = 2,309
+|percentage = 3.1
+|change = −3.4
+}}
+{{Election box candidate AU party
+|candidate = Anna Megan Gralton
+|party = Animal Justice
+|votes = 1,213
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Angela Offord
+|party = Independent
+|votes = 214
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Loueen (Lou) Triffitt
+|party = Independent
+|votes = 175
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Andrew Roberts
+|party = Independent
+|votes = 130
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Jenny Branch-Allen
+|party = Independent
+|votes = 92
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box candidate AU party
+|candidate = Fraser Miller
+|party = Independent
+|votes = 70
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box formal
+|votes = 74,051
+|percentage = 92.8
+|change = −1.2
+}}
+{{Election box informal
+|votes = 5,769
+|percentage = 7.2
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 79,820
+|percentage = 91.0
+|change = −0.1
+}}
+{{Election box party total votes}}
+{{Election box ticket AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 27,847
+|percentage = 37.6
+|change = −13.6
+}}
+{{Election box ticket AU party
+|party = Labor TAS
+|candidate = 
+|votes = 24,276
+|percentage = 32.8
+|change = +0.2
+}}
+{{Election box ticket AU party
+|party = Greens TAS
+|candidate = 
+|votes = 8,047
+|percentage = 10.9
+|change = +2.0
+}}
+{{Election box ticket AU party
+|party = Lambie
+|candidate = 
+|votes = 6,145
+|percentage = 8.3
+|change = +8.3
+}}
+{{Election box ticket AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 3,533
+|percentage = 4.8
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[John Tucker (Tasmanian politician)|John Tucker]]
+|votes = 2,309
+|percentage = 3.1
+|change = −3.4
+}}
+{{Election box ticket AU party
+|party = Animal Justice
+|candidate = 
+|votes = 1,213
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Angela Offord
+|votes = 214
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Loueen (Lou) Triffitt
+|votes = 175
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Andrew Roberts
+|votes = 130
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jenny Branch-Allen
+|votes = 92
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Fraser Miller
+|votes = 70
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box end}}
+
+==See also==
+* [[2024 Tasmanian state election]]
+* [[Candidates of the 2024 Tasmanian state election]]
+* [[Members of the Tasmanian House of Assembly, 2024–2028]]
+
+==References==
+{{Reflist}}
+
+[[Category:Results of Tasmanian elections|2024]]
+[[Category:2024 Tasmanian state election]]
+[[Category:2024 in Tasmania]]

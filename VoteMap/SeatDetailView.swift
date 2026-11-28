@@ -1,0 +1,246 @@
+import SwiftUI
+import Charts
+
+struct SeatDetailView: View {
+    @Environment(DataStore.self) private var store
+    let seat: Seat
+    let election: Election
+
+    var body: some View {
+        let history = store.history(of: seat.key, in: election.jurisdiction)
+        List {
+            Section { header(history) }
+
+            if let members = seat.members, !members.isEmpty {
+                Section("\(members.count) members elected") {
+                    MemberSplitBar(members: members)
+                    ForEach(Array(members.enumerated()), id: \.offset) { i, m in
+                        HStack {
+                            Text("\(i + 1)").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                                .frame(width: 18, alignment: .leading)
+                            Circle().fill(m.party.color).frame(width: 10, height: 10)
+                            Text(m.name).font(.subheadline)
+                            Spacer()
+                            Text(m.partyName).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                        }
+                    }
+                    Text("Elected by proportional representation (Hare-Clark), listed in order of election.")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+            }
+
+            Section("First preferences") {
+                ForEach(seat.candidates) { c in
+                    VoteRow(title: c.name, subtitle: c.partyName, party: c.party, pct: c.pct,
+                            votes: c.votes, swing: c.swing, elected: c.elected == true)
+                }
+                LabeledContent("Formal votes", value: seat.formal.formatted())
+                    .font(.footnote)
+            }
+
+            if seat.tcp.count == 2 {
+                Section("Two-candidate preferred") { TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1]) }
+            }
+
+            if history.count > 1 {
+                Section("History of \(seat.name)") {
+                    ForEach(history, id: \.0.id) { info, s in
+                        HStack {
+                            Text(String(info.year)).font(.subheadline.monospacedDigit()).frame(width: 44, alignment: .leading)
+                            Circle().fill(s.winner?.party.color ?? .gray).frame(width: 10, height: 10)
+                            VStack(alignment: .leading) {
+                                Text(s.winner?.name ?? "—").font(.subheadline)
+                                Text(s.winner?.partyName ?? "").font(.caption).foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            if let m = s.margin {
+                                Text(String(format: "%.1f%%", 50 + m)).font(.caption.monospacedDigit())
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                    SeatTrendChart(history: history)
+                        .frame(height: 200)
+                        .padding(.vertical, 6)
+                }
+            }
+        }
+        .navigationTitle(seat.name)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    @ViewBuilder
+    private func header(_ history: [(ElectionInfo, Seat)]) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("\(seat.region) · \(election.title)").font(.caption).foregroundStyle(.secondary)
+            if let w = seat.winner {
+                HStack {
+                    Text(w.name).font(.title3.bold())
+                    Spacer()
+                    PartyChip(party: w.party, label: w.partyName)
+                }
+                HStack(spacing: 12) {
+                    if let status = status(history) { Text(status).font(.subheadline.weight(.semibold)) }
+                    if let m = seat.margin {
+                        Text(seat.isLeadOnly ? "Ahead by \(m, specifier: "%.1f") pts"
+                                             : "Margin \(m, specifier: "%.1f") pts (\(marginLabel(m)))")
+                            .font(.subheadline).foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        .padding(.vertical, 4)
+    }
+
+    /// "Retained" / "Gained from Liberal" compared with the previous election for this seat.
+    private func status(_ history: [(ElectionInfo, Seat)]) -> String? {
+        if seat.members != nil { return "Largest party: \(seat.winner?.party.name ?? "—")" }
+        if seat.isLeadOnly {
+            let counted = seat.counted.map { ", \(Int($0.rounded()))% counted" } ?? ""
+            return "Leading\(counted)"
+        }
+        guard let idx = history.firstIndex(where: { $0.0.id == election.id }), idx > 0,
+              let now = seat.winner?.party, let before = history[idx - 1].1.winner?.party else { return nil }
+        return now == before ? "\(now.name) retain" : "\(now.name) gain from \(before.name)"
+    }
+
+    private func marginLabel(_ m: Double) -> String {
+        switch m {
+        case ..<6: "marginal"
+        case ..<10: "fairly safe"
+        default: "safe"
+        }
+    }
+}
+
+/// One block per elected member, grouped by party, for multi-member electorates.
+struct MemberSplitBar: View {
+    let members: [Winner]
+    var body: some View {
+        let grouped = Dictionary(grouping: members, by: \.party)
+            .sorted { $0.value.count > $1.value.count }
+        HStack(spacing: 3) {
+            ForEach(grouped, id: \.key) { party, list in
+                ForEach(0..<list.count, id: \.self) { _ in
+                    RoundedRectangle(cornerRadius: 3).fill(party.color).frame(height: 16)
+                }
+            }
+        }
+        .accessibilityElement()
+        .accessibilityLabel(grouped.map { "\($0.value.count) \($0.key.name)" }.joined(separator: ", "))
+        .padding(.vertical, 4)
+    }
+}
+
+struct PartyChip: View {
+    let party: Party
+    let label: String
+    var body: some View {
+        Text(label)
+            .font(.caption.weight(.semibold))
+            .lineLimit(1)
+            .padding(.horizontal, 8).padding(.vertical, 3)
+            .background(party.color, in: .capsule)
+            .foregroundStyle(.white)
+    }
+}
+
+struct VoteRow: View {
+    let title: String
+    let subtitle: String
+    let party: Party
+    let pct: Double
+    let votes: Int
+    let swing: Double?
+    var elected = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            HStack(alignment: .firstTextBaseline) {
+                VStack(alignment: .leading, spacing: 1) {
+                    HStack(spacing: 4) {
+                        Text(title).font(.subheadline.weight(elected ? .bold : .regular))
+                        if elected { Image(systemName: "checkmark.seal.fill").foregroundStyle(party.color).font(.caption) }
+                    }
+                    Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                }
+                Spacer()
+                VStack(alignment: .trailing, spacing: 1) {
+                    Text("\(pct, specifier: "%.1f")%").font(.subheadline.monospacedDigit().weight(.semibold))
+                    if let swing {
+                        Text("\(swing >= 0 ? "+" : "")\(swing, specifier: "%.1f")")
+                            .font(.caption2.monospacedDigit())
+                            .foregroundStyle(swing >= 0 ? .green : .red)
+                    }
+                }
+            }
+            GeometryReader { geo in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Color.gray.opacity(0.15))
+                    Capsule().fill(party.color).frame(width: geo.size.width * min(pct / 100, 1))
+                }
+            }
+            .frame(height: 6)
+        }
+        .accessibilityElement(children: .combine)
+    }
+}
+
+struct TwoCandidateBar: View {
+    let a: Candidate
+    let b: Candidate
+    var body: some View {
+        VStack(spacing: 6) {
+            HStack {
+                Text(a.name).font(.subheadline.weight(.semibold))
+                Spacer()
+                Text(b.name).font(.subheadline)
+            }
+            GeometryReader { geo in
+                HStack(spacing: 0) {
+                    a.party.color.frame(width: geo.size.width * a.pct / 100)
+                    b.party.color
+                }
+                .clipShape(.capsule)
+                .overlay { Rectangle().fill(.primary).frame(width: 1.5, height: 18) }
+            }
+            .frame(height: 14)
+            HStack {
+                Text("\(a.pct, specifier: "%.1f")% · \(a.partyName)")
+                Spacer()
+                Text("\(b.partyName) · \(b.pct, specifier: "%.1f")%")
+            }
+            .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+        }
+    }
+}
+
+/// First-preference share of the main parties in one seat over time.
+struct SeatTrendChart: View {
+    let history: [(ElectionInfo, Seat)]
+
+    private struct Point: Identifiable {
+        let year: Int, party: Party, pct: Double
+        var id: String { "\(year)\(party.rawValue)" }
+    }
+
+    var body: some View {
+        let parties = topParties
+        let points = history.flatMap { info, seat in
+            parties.map { p in Point(year: info.year, party: p, pct: seat.share(of: p)) }
+        }
+        Chart(points) { pt in
+            LineMark(x: .value("Year", String(pt.year)), y: .value("First preference %", pt.pct))
+                .foregroundStyle(by: .value("Party", pt.party.name))
+                .symbol(by: .value("Party", pt.party.name))
+        }
+        .chartForegroundStyleScale(domain: parties.map(\.name), range: parties.map(\.color))
+        .chartYAxisLabel("First preference %")
+    }
+
+    private var topParties: [Party] {
+        var totals: [Party: Double] = [:]
+        for (_, s) in history { for c in s.candidates { totals[c.party, default: 0] += c.pct } }
+        return totals.filter { $0.key != .OTH }.sorted { $0.value > $1.value }.prefix(4).map(\.key)
+    }
+}

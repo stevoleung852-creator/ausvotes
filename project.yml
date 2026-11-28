@@ -1,0 +1,45 @@
+name: VoteMap
+options:
+  bundleIdPrefix: au.votemap
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  VoteMap:
+    type: application
+    platform: iOS
+    sources:
+      - path: VoteMap
+        excludes:
+          - "Resources/Data/**"
+      # Folder reference: every JSON in Data/ is bundled, including files added by later data refreshes.
+      - path: VoteMap/Resources/Data
+        type: folder
+        buildPhase: resources
+    info:
+      path: VoteMap/Info.plist
+      properties:
+        # Data site for live counts and voting records (tools/publish.py). Empty = bundled data only.
+        VoteMapDataURL: $(DATA_BASE_URL)
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      configs:
+        Debug:
+          DATA_BASE_URL: "http://localhost:8765/v1/"
+        Release:
+          DATA_BASE_URL: ""
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: au.votemap.app
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: VoteMap
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic

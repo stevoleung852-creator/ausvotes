@@ -1,0 +1,4428 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title = South Australian state election, 20 March 2010<ref>{{cite web|title=Details of SA 2010 Election|url=http://elections.uwa.edu.au/elecdetail.lasso?keyvalue=1574|publisher=Australian Politics and Elections Database}}</ref>
+| house = [[South Australian House of Assembly|House of Assembly]]
+| series = South Australian state election
+| back = 2006
+| forward = 2014
+| enrolled = 1,093,316
+| total_votes = 1,014,431
+| turnout % = 92.78
+| turnout chg = +0.47
+| informal = 33,762
+| informal % = 3.33
+| informal chg = –0.27
+}}
+{{Australian elections/Party summary|
+  |party_id = Liberal SA
+  |votes = 408,482
+  |votes % = 41.65
+  |votes chg = +7.68
+  |seats = 18
+  |seats chg = + 3
+}}
+{{Australian elections/Party summary|
+  |government = yes
+  |party_id = Labor SA
+  |votes = 367,480
+  |votes % = 37.47
+  |votes chg = –7.75
+  |seats = 26
+  |seats chg = – 2
+}}
+{{Australian elections/Party summary|
+  |party_id = SA Greens
+  |votes = 79,535
+  |votes % = 8.11
+  |votes chg = +1.62
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Family First
+  |votes = 52,769
+  |votes % = 5.38
+  |votes chg = –0.50
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Nationals SA
+  |votes = 10,279
+  |votes % = 1.05
+  |votes chg = –1.04
+  |seats = 0
+  |seats chg = – 1
+}}
+{{Australian elections/Party summary|
+  |party_id = Democrats
+  |votes = 3,682
+  |votes % = 0.38
+  |votes chg = –2.52
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Independent
+  |votes = 46,108
+  |votes % = 4.70
+  |votes chg = +2.73
+  |seats = 3
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party = Other
+  |votes = 12,334
+  |votes % = 1.26
+  |votes chg = *
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Total row |
+  |total_votes = 980,669
+  |total_seats = 47
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor SA
+  |2pp votes 1 = 474,535	
+  |2pp % 1     = 48.39
+  |2pp chg 1   = –8.39
+  |party id 2  = Liberal SA
+  |2pp votes 2 = 506,134	
+  |2pp % 2     = 51.61
+  |2pp chg 2   = +8.39
+}}
+|}
+
+This is a list of [[South Australian House of Assembly|House of Assembly]] results for the [[2010 South Australian state election]].
+
+== Results by district ==
+
+=== Adelaide ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Adelaide|Adelaide]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Rachel Sanderson]]
+|party = Liberal SA
+|votes = 8,956
+|percentage = 44.5
+|change = +10.9
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Jane Lomax-Smith]]
+|party = Labor SA
+|votes = 6,710
+|percentage = 33.3
+|change = -14.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Brett Ferris
+|party = SA Greens
+|votes = 2,344
+|percentage = 11.7
+|change = +2.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Ruben Sebben
+|party = Save the RAH
+|votes = 704
+|percentage = 3.5
+|change = +3.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Samantha Paior
+|party = Dignity for Disability
+|votes = 374
+|percentage = 1.9
+|change = -0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Tom Birdseye
+|party = Gamers 4 Croydon
+|votes = 350
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Laury Bais
+|party = Family First
+|votes = 303
+|percentage = 1.5
+|change = -1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Nick Apostolou
+|party = Fair Land Tax
+|votes = 282
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Shaun McGrath
+|party = FREE Australia
+|votes = 97
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box formal|
+|votes = 20,120
+|percentage = 96.2
+|change = -0.1
+}}
+
+{{Election box informal|
+|votes = 787
+|percentage = 3.8
+|change = +0.1
+}}
+
+{{Election box turnout|
+  |votes      = 20,907
+  |percentage = 90.0
+  |change     = +0.8
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Rachel Sanderson]]
+|votes = 10,909
+|percentage = 54.2
+|change = +14.5
+}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Jane Lomax-Smith]]
+|votes = 9,211
+|percentage = 45.8
+|change = -14.5
+}}
+{{Election box gain AU party|
+  |winner     = Liberal SA
+  |swing      = +14.5
+  |loser      = Labor SA
+}}
+
+{{Election box end}}
+
+=== Ashford ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Ashford|Ashford]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Steph Key]]
+|party = Labor SA
+|votes = 9,218
+|percentage = 43.5
+|change = -8.9
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Penny Pratt]]
+|party = Liberal SA
+|votes = 8,220
+|percentage = 38.7
+|change = +10.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Jennifer Bonham
+|party = SA Greens
+|votes = 2,806
+|percentage = 13.2
+|change = +3.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Robyn Munro
+|party = Family First
+|votes = 969
+|percentage = 4.6
+|change = -0.2
+}}
+
+{{Election box formal|
+|votes = 21,213
+|percentage = 96.8
+|change = 
+}}
+
+{{Election box informal|
+|votes = 664
+|percentage = 3.2
+|change = 
+}}
+
+{{Election box turnout||votes=21,877|percentage=91.8|change=}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Steph Key]]
+|votes = 11,625
+|percentage = 54.8
+|change = -10.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Penny Pratt]]
+|votes = 9,588
+|percentage = 45.2
+|change = +10.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -10.4
+}}
+
+{{Election box end}}
+
+=== Bragg ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Bragg|Bragg]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Vickie Chapman]]
+|party = Liberal SA
+|votes = 13,726
+|percentage = 64.0
+|change = +9.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Ben Dineen
+|party = Labor SA
+|votes = 4,426
+|percentage = 20.6
+|change = -6.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Brendan Fitzgerald
+|party = SA Greens
+|votes = 2,679
+|percentage = 12.5
+|change = +2.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Nick Zollo
+|party = Family First
+|votes = 614
+|percentage = 2.9
+|change = -1.0
+}}
+
+{{Election box formal|
+|votes = 21,445
+|percentage = 98.0
+|change =
+}}
+
+{{Election box informal|
+|votes = 416
+|percentage = 2.0
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 21,861
+  |percentage = 92.4
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Vickie Chapman]]
+|votes = 15,257
+|percentage = 71.1
+|change = +9.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Ben Dineen
+|votes = 6,188
+|percentage = 28.9
+|change = -9.1
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +9.1
+}}
+
+{{Election box end}}
+
+=== Bright ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Bright|Bright]]
+}}
+{{Election box candidate AU party|
+|candidate = Maria Kourtesis
+|party = Liberal SA
+|votes = 9,415
+|percentage = 44.0
+|change = +6.6
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Chloë Fox]]
+|party = Labor SA
+|votes = 9,022
+|percentage = 42.2
+|change = -5.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Graham Goss
+|party = SA Greens
+|votes = 1,669
+|percentage = 7.8
+|change = +0.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Kevin Cramp
+|party = Family First
+|votes = 601
+|percentage = 2.8
+|change = -1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Meredith Stock
+|party = Save the RAH
+|votes = 298
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Nick Kalogiannis
+|party = Fair Land Tax
+|votes = 194
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Shane Roos
+|party = Independent
+|votes = 188
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal|
+|votes = 21,387
+|percentage = 96.9
+|change = 
+}}
+
+{{Election box informal|
+|votes = 641
+|percentage = 3.1
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,028
+  |percentage = 93.4
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Chloë Fox]]
+|votes = 10,777
+|percentage = 50.4
+|change = -6.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Maria Kourtesis
+|votes = 10,610
+|percentage = 49.6
+|change = +6.2
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -6.2
+}}
+
+{{Election box end}}
+
+=== Chaffey ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Chaffey|Chaffey]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 8,958
+|percentage = 44.7
+|change = +15.6
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Karlene Maywald]]
+|party = Nationals SA
+|votes = 7,310
+|percentage = 36.5
+|change = -15.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Jack Papageorgiou
+|party = Family First
+|votes = 1,535
+|percentage = 7.7
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Roly Telfer
+|party = Labor SA
+|votes = 1,439
+|percentage = 7.2
+|change = -3.1
+}}
+
+{{Election box candidate AU party|
+|candidate = David Peake
+|party = Independent
+|votes = 398
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box candidate AU party|
+|candidate = James Jordan
+|party = SA Greens
+|votes = 395
+|percentage = 2.0
+|change = -0.5
+}}
+
+{{Election box formal|
+|votes = 20,035
+|percentage = 96.8
+|change = 
+}}
+
+{{Election box informal|
+|votes = 640
+|percentage = 3.2
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,675
+  |percentage = 93.6
+  |change     = 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[Tim Whetstone]]
+|votes = 15,580
+|percentage = 77.8
+|change = +6.0
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Roly Telfer
+|votes = 4,455
+|percentage = 22.2
+|change = -6.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Tim Whetstone]]
+|votes = 10,770
+|percentage = 53.8
+|change = +20.0
+}}
+
+{{Election box candidate AU party|
+|party = Nationals SA
+|candidate =  [[Karlene Maywald]]
+|votes = 9,265
+|percentage = 46.2
+|change = -20.0
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal SA
+  |loser      = Nationals SA
+  |swing      = +20.0
+}}
+
+{{Election box end}}
+
+=== Cheltenham ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Cheltenham|Cheltenham]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jay Weatherill]]
+|party = Labor SA
+|votes = 11,326
+|percentage = 56.2
+|change = -6.9
+}}
+
+{{Election box candidate AU party|
+|candidate = James Bourke
+|party = Liberal SA
+|votes = 4,912
+|percentage = 24.4
+|change = +7.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Henrietta Child
+|party = Independent
+|votes = 1,551
+|percentage = 7.7
+|change = +7.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Downton
+|party = SA Greens
+|votes = 1,280
+|percentage = 6.3
+|change = +0.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Walter Shigrov
+|party = Family First
+|votes = 1,091
+|percentage = 5.4
+|change = -4.1
+}}
+
+{{Election box formal|
+|votes = 20,160
+|percentage = 95.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 908
+|percentage = 4.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,068
+  |percentage = 92.8
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Jay Weatherill]]
+|votes = 13,327
+|percentage = 66.1
+|change = -9.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = James Bourke
+|votes = 6,833
+|percentage = 33.9
+|change = +9.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -9.4
+}}
+
+{{Election box end}}
+
+=== Colton ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Colton|Colton]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Caica]]
+|party = Labor SA
+|votes = 9,862
+|percentage = 46.5
+|change = -11.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Morichovitis
+|party = Liberal SA
+|votes = 8,393
+|percentage = 39.6
+|change = +10.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Jim Douglas
+|party = SA Greens
+|votes = 1,735
+|percentage = 8.2
+|change = +2.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Denis Power
+|party = Family First
+|votes = 754
+|percentage = 3.6
+|change = -0.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Yiannis Stamos
+|party = Fair Land Tax
+|votes = 444
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box formal|
+|votes = 21,188
+|percentage = 95.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 956
+|percentage = 4.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,144
+  |percentage = 94.2
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Paul Caica]]
+|votes = 11,432
+|percentage = 54.0
+|change = -12.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Peter Morichovitis
+|votes = 9,756
+|percentage = 46.0
+|change = +12.1
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -12.1
+}}
+
+{{Election box end}}
+
+=== Croydon ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Croydon (South Australia)|Croydon]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Atkinson (politician)|Michael Atkinson]]
+|party = Labor SA
+|votes = 10,200
+|percentage = 51.5
+|change = -15.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Zack McLennan
+|party = Liberal SA
+|votes = 4,809
+|percentage = 24.3
+|change = +5.0
+}}
+
+{{Election box candidate AU party|
+|candidate = James Hickey
+|party = SA Greens
+|votes = 1,743
+|percentage = 8.8
+|change = -0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Max Galanti
+|party = Independent
+|votes = 1,143
+|percentage = 5.8
+|change = +5.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Kat Nicholson
+|party = Gamers 4 Croydon
+|votes = 726
+|percentage = 3.7
+|change = +3.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Alex Tennikoff
+|party = Family First
+|votes = 682
+|percentage = 3.4
+|change = +3.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Shaun Yates
+|party = Democrats
+|votes = 505
+|percentage = 2.5
+|change = -1.5
+}}
+
+{{Election box formal|
+|votes = 19,808
+|percentage = 94.9
+|change = 
+}}
+
+{{Election box informal|
+|votes = 1,002
+|percentage = 5.1
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,810
+  |percentage = 92.6
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Michael Atkinson (politician)|Michael Atkinson]]
+|votes = 12,702
+|percentage = 64.1
+|change = -12.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Zack McLennan
+|votes = 7,106
+|percentage = 35.9
+|change = +12.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -12.0
+}}
+
+{{Election box end}}
+
+=== Davenport ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Davenport|Davenport]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Iain Evans]]
+|party = Liberal SA
+|votes = 10,648
+|percentage = 52.0
+|change = +3.7
+}}
+
+{{Election box candidate AU party|
+|candidate = James Wangmann
+|party = Labor SA
+|votes = 5,134
+|percentage = 25.1
+|change = -5.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Nat Elliott
+|party = SA Greens
+|votes = 2,892
+|percentage = 14.1
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Natasha Burfield
+|party = Family First
+|votes = 808
+|percentage = 3.9
+|change = -0.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Robert de Jonge
+|party = Independent
+|votes = 568
+|percentage = 2.8
+|change = +2.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Bridgid Medder
+|party = Democrats
+|votes = 408
+|percentage = 2.0
+|change = -2.7
+}}
+
+{{Election box formal|
+|votes = 20,458
+|percentage = 97.3
+|change = 
+}}
+
+{{Election box informal|
+|votes = 542
+|percentage = 2.7
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,000
+  |percentage = 93.6
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Iain Evans]]
+|votes = 12,642
+|percentage = 61.8
+|change = +5.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = James Wangmann
+|votes = 7,816
+|percentage = 38.2
+|change = -5.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +5.5
+}}
+
+{{Election box end}}
+
+=== Elder ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Elder|Elder]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Patrick Conlon (politician)|Patrick Conlon]]
+|party = Labor SA
+|votes = 8,805
+|percentage = 43.3
+|change = -10.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Ben Turner
+|party = Liberal SA
+|votes = 7,691
+|percentage = 37.8
+|change = +10.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Daryl Bullen
+|party = SA Greens
+|votes = 2,408
+|percentage = 11.8
+|change = +5.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Wendy Hay
+|party = Family First
+|votes = 1,003
+|percentage = 4.9
+|change = -0.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Greg Croke
+|party = Democrats
+|votes = 437
+|percentage = 2.1
+|change = -0.7
+}}
+
+{{Election box formal|
+|votes = 20,344
+|percentage = 96.1
+|change = 
+}}
+
+{{Election box informal|
+|votes = 791
+|percentage = 3.9
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,135
+  |percentage = 92.4
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Patrick Conlon (politician)|Patrick Conlon]]
+|votes = 10,904
+|percentage = 53.6
+|change = -12.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Ben Turner
+|votes = 9,440
+|percentage = 46.4
+|change = +12.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -12.0
+}}
+
+{{Election box end}}
+
+=== Enfield ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Enfield|Enfield]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Rau]]
+|party = Labor SA
+|votes = 10,506
+|percentage = 52.6
+|change = -10.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Luke Westley
+|party = Liberal SA
+|votes = 6,222
+|percentage = 31.1
+|change = +10.0
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Robert Simms (politician)|Robert Simms]]
+|party = SA Greens
+|votes = 1,601
+|percentage = 8.0
+|change = +1.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Brett Dewey
+|party = Family First
+|votes = 1,214
+|percentage = 6.1
+|change = +0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Stanko
+|party = Independent
+|votes = 432
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box formal|
+|votes = 19,975
+|percentage = 95.8
+|change = 
+}}
+
+{{Election box informal|
+|votes = 876
+|percentage = 4.2
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,851
+  |percentage = 91.3
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[John Rau]]
+|votes = 12,094
+|percentage = 60.5
+|change = -14.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Luke Westley
+|votes = 7,781
+|percentage = 39.5
+|change = +14.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -14.0
+}}
+
+{{Election box end}}
+
+=== Finniss ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Finniss|Finniss]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Pengilly]]
+|party = Liberal SA
+|votes = 10,450
+|percentage = 51.5
+|change = +13.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Mary-Louise Corcoran
+|party = Labor SA
+|votes = 6,134
+|percentage = 30.2
+|change = -0.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Bruce Hicks
+|party = Family First
+|votes = 1,736
+|percentage = 8.6
+|change = +2.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Diane Atkinson
+|party = SA Greens
+|votes = 1,733
+|percentage = 8.5
+|change = +0.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Maris Zalups
+|party = Independent
+|votes = 246
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal|
+|votes = 20,299
+|percentage = 97.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 472
+|percentage = 2.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,771
+  |percentage = 93.2
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Michael Pengilly]]
+|votes = 12,421
+|percentage = 61.2
+|change = +5.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Mary-Louise Corcoran
+|votes = 7,878
+|percentage = 38.8
+|change = -5.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +5.8
+}}
+
+{{Election box end}}
+
+=== Fisher ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Fisher|Fisher]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bob Such]]
+|party = Independent
+|votes = 9,094
+|percentage = 40.8
+|change = -1.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Christopher Moriarty
+|party = Liberal SA
+|votes = 5,976
+|percentage = 26.8
+|change = +6.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Adriana Christopoulos
+|party = Labor SA
+|votes = 4,986
+|percentage = 22.4
+|change = -4.0
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Penny Wright]]
+|party = SA Greens
+|votes = 1,210
+|percentage = 5.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Trish Nolan
+|party = Family First
+|votes = 996
+|percentage = 4.5
+|change = -0.7
+}}
+
+{{Election box formal|
+|votes = 22,262
+|percentage = 96.9
+|change = 
+}}
+
+{{Election box informal|
+|votes = 671
+|percentage = 3.1
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,933
+  |percentage = 94.1
+  |change     = 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = Christopher Moriarty
+|votes = 11,548
+|percentage = 51.9
+|change = +10.3
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Adriana Christopoulos
+|votes = 10,714
+|percentage = 48.1
+|change = -10.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Bob Such]]
+|votes = 14,831
+|percentage = 66.6
+|change = +0.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Christopher Moriarty
+|votes = 7,431
+|percentage = 33.4
+|change = +33.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Independent
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Flinders ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Flinders|Flinders]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Treloar]]
+|party = Liberal SA
+|votes = 11,689
+|percentage = 58.0
+|change = +4.0
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Tauto Sansbury]]
+|party = Labor SA
+|votes = 3,129
+|percentage = 15.5
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Wilbur Klein
+|party = Nationals SA
+|votes = 2,969
+|percentage = 14.7
+|change = -8.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Felicity Wright
+|party = SA Greens
+|votes = 1,394
+|percentage = 6.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Grant Wilson
+|party = Family First
+|votes = 979
+|percentage = 4.9
+|change = +0.7
+}}
+
+{{Election box formal|
+|votes = 20,160
+|percentage = 97.1
+|change = 
+}}
+
+{{Election box informal|
+|votes = 565
+|percentage = 2.9
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,725
+  |percentage = 91.1
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Peter Treloar]]
+|votes = 15,361
+|percentage = 76.2
+|change = +15.2
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Tauto Sansbury]]
+|votes = 4,799
+|percentage = 23.8
+|change = +23.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Florey ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Florey|Florey]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Frances Bedford]]
+|party = Labor SA
+|votes = 9,339
+|percentage = 44.9
+|change = -7.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Pat Trainor
+|party = Liberal SA
+|votes = 7,811
+|percentage = 37.6
+|change = +7.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Graham
+|party = Family First
+|votes = 1,380
+|percentage = 6.6
+|change = -0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Craig McKay
+|party = SA Greens
+|votes = 1,347
+|percentage = 6.5
+|change = +0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Denes Marantos
+|party = Save the RAH
+|votes = 905
+|percentage = 4.4
+|change = +4.4
+}}
+
+{{Election box formal|
+|votes = 20,782
+|percentage = 96.3
+|change =
+}}
+
+{{Election box informal|
+|votes = 756
+|percentage = 3.7
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 21,538
+  |percentage = 93.7
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Frances Bedford]]
+|votes = 11,132
+|percentage = 53.6
+|change = -8.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Pat Trainor
+|votes = 9,650
+|percentage = 46.4
+|change = +8.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -8.5
+}}
+
+{{Election box end}}
+
+=== Frome ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Frome|Frome]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Geoff Brock]]
+|party = Independent
+|votes = 7,965
+|percentage = 37.7
+|change = +37.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Terry Boylan
+|party = Liberal SA
+|votes = 7,713
+|percentage = 36.5
+|change = -12.0
+}}
+
+{{Election box candidate AU party|
+|candidate = John Rohde
+|party = Labor SA
+|votes = 3,900
+|percentage = 18.5
+|change = -22.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Joy O'Brien
+|party = SA Greens
+|votes = 644
+|percentage = 3.1
+|change = -0.7
+}}
+
+{{Election box candidate AU party|
+|candidate = John McComb
+|party = Family First
+|votes = 561
+|percentage = 2.7
+|change = -2.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Max Van Dissel
+|party = Save the RAH
+|votes = 328
+|percentage = 1.6
+|change = +1.6
+}}
+
+{{Election box formal|
+|votes = 21,111
+|percentage = 97.2
+|change = 
+}}
+
+{{Election box informal|
+|votes = 587
+|percentage = 2.8
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,698
+  |percentage = 94.8
+  |change     = 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = John Rohde
+|votes = 10,585
+|percentage = 50.1
+|change = +1.8
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Terry Boylan
+|votes = 10,526
+|percentage = 49.9
+|change = -1.8
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Geoff Brock]]
+|votes = 12,281
+|percentage = 58.2
+|change = +6.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Terry Boylan
+|votes = 8,830
+|percentage = 41.8
+|change = -6.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Independent
+  |swing      = +6.5
+}}
+
+{{Election box end}}
+
+=== Giles ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Giles|Giles]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Lyn Breuer]]
+|party = Labor SA
+|votes = 9,943
+|percentage = 52.6
+|change = -7.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Chad Oldfield
+|party = Liberal SA
+|votes = 5,333
+|percentage = 29.3
+|change = +1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Melville-Smith
+|party = SA Greens
+|votes = 2,290
+|percentage = 12.1
+|change = +7.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Cheryl Kaminski
+|party = Family First
+|votes = 1,134
+|percentage = 6.0
+|change = +0.1
+}}
+
+{{Election box formal|
+|votes = 18,900
+|percentage = 96.2
+|change = 
+}}
+
+{{Election box informal|
+|votes = 693
+|percentage = 3.8
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 19,593
+  |percentage = 88.1
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Lyn Breuer]]
+|votes = 11,696
+|percentage = 61.9
+|change = -4.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Chad Oldfield
+|votes = 7,204
+|percentage = 38.1
+|change = +4.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -4.5
+}}
+
+{{Election box end}}
+
+=== Goyder ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Goyder|Goyder]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Steven Griffiths]]
+|party = Liberal SA
+|votes = 12,524
+|percentage = 60.2
+|change = +10.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Christopher Hansford
+|party = Labor SA
+|votes = 5,243
+|percentage = 25.2
+|change = -7.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Jill Lawrie
+|party = Family First
+|votes = 1,486
+|percentage = 7.1
+|change = -0.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Joy Forrest
+|party = SA Greens
+|votes = 1,046
+|percentage = 5.0
+|change = +0.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Dave Munro
+|party = FREE Australia
+|votes = 499
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal|
+|votes = 20,798
+|percentage = 95.7
+|change =
+}}
+
+{{Election box informal|
+|votes = 856
+|percentage = 4.3
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 21,654
+  |percentage = 93.7
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Steven Griffiths]]
+|votes = 14,212
+|percentage = 68.3
+|change = +9.4
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Christopher Hansford
+|votes = 6,586
+|percentage = 31.7
+|change = -9.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +9.4
+}}
+
+{{Election box end}}
+
+=== Hammond ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Hammond|Hammond]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 13,340
+|percentage = 61.8
+|change = +16.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Hannah MacLeod
+|party = Labor SA
+|votes = 4,973
+|percentage = 23.0
+|change = -4.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Mark Byrne
+|party = SA Greens
+|votes = 1,735
+|percentage = 8.0
+|change = +1.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Joanne Fosdike
+|party = Family First
+|votes = 1,536
+|percentage = 7.1
+|change = -1.4
+}}
+
+{{Election box formal|
+|votes = 21,584
+|percentage = 96.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 731
+|percentage = 3.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,315
+  |percentage = 92.8
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Adrian Pederick]]
+|votes = 14,890
+|percentage = 69.0
+|change = +8.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Hannah McLeod
+|votes = 6,694
+|percentage = 31.0
+|change = -8.1
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +8.1
+}}
+
+{{Election box end}}
+
+=== Hartley ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Hartley|Hartley]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Grace Portolesi]]
+|party = Labor SA
+|votes = 8,560
+|percentage = 43.3
+|change = -3.3
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Joe Scalzi]]
+|party = Liberal SA
+|votes = 8,104
+|percentage = 41.0
+|change = +3.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Keith Oehme
+|party = SA Greens
+|votes = 1,451
+|percentage = 7.3
+|change = +1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Suzanne Neal
+|party = Family First
+|votes = 622
+|percentage = 3.1
+|change = -1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Robert Waltham
+|party = Save the RAH
+|votes = 500
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Mark Freer
+|party = Democratic Labor
+|votes = 326
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Natasha Marona
+|party = Fair Land Tax
+|votes = 187
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal|
+|votes = 19,750
+|percentage = 96.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 696
+|percentage = 3.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,446
+  |percentage = 92.1
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Grace Portolesi]]
+|votes = 10,322
+|percentage = 52.3
+|change = -3.9
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Joe Scalzi]]
+|votes = 9,428
+|percentage = 47.7
+|change = +3.9
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -3.9
+}}
+
+{{Election box end}}
+
+=== Heysen ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Heysen|Heysen]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Isobel Redmond]]
+|party = Liberal SA
+|votes = 12,519
+|percentage = 58.0
+|change = +13.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Stephanie Gheller
+|party = Labor SA
+|votes = 4,278
+|percentage = 19.8
+|change = -6.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Lynton Vonow
+|party = SA Greens
+|votes = 3,662
+|percentage = 17.0
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = John Day
+|party = Family First
+|votes = 728
+|percentage = 3.4
+|change = -3.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Castrique
+|party = Democrats
+|votes = 416
+|percentage = 1.9
+|change = -3.1
+}}
+
+{{Election box formal|
+|votes = 21,603
+|percentage = 97.2
+|change = 
+}}
+
+{{Election box informal|
+|votes = 568
+|percentage = 2.8
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,171
+  |percentage = 93.8
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Isobel Redmond]]
+|votes = 14,368
+|percentage = 66.5
+|change = +11.6
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Stephanie Gheller
+|votes = 7,235
+|percentage = 33.5
+|change = -11.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +11.6
+}}
+
+{{Election box end}}
+
+=== Kaurna ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Kaurna|Kaurna]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Hill (Australian politician)|John Hill]]
+|party = Labor SA
+|votes = 10,353
+|percentage = 49.4
+|change = -10.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Trisha Bird
+|party = Liberal SA
+|votes = 7,036
+|percentage = 33.6
+|change = +12.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Yvonne Wenham
+|party = SA Greens
+|votes = 1,771
+|percentage = 8.5
+|change = +1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = James Chappell
+|party = Family First
+|votes = 1,176
+|percentage = 5.6
+|change = -1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Marie Nicholls
+|party = Democrats
+|votes = 365
+|percentage = 1.7
+|change = -0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Jason Wuttke
+|party = FREE Australia
+|votes = 254
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal|
+|votes = 20,955
+|percentage = 95.8
+|change = 
+}}
+
+{{Election box informal|
+|votes = 751
+|percentage = 4.2
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,706
+  |percentage = 92.3
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[John Hill (Australian politician)|John Hill]]
+|votes = 12,290
+|percentage = 58.6
+|change = -13.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Trisha Bird
+|votes = 8,665
+|percentage = 41.4
+|change = +13.3
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -13.3
+}}
+
+{{Election box end}}
+
+=== Kavel ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Kavel|Kavel]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Goldsworthy]]
+|party = Liberal SA
+|votes = 11,389
+|percentage = 55.6
+|change = +12.4
+}}
+
+{{Election box candidate AU party|
+|candidate = [[John Fulbrook]]
+|party = Labor SA
+|votes = 4,861
+|percentage = 23.7
+|change = -2.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Ian Grosser
+|party = SA Greens
+|votes = 2,604
+|percentage = 12.7
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Colin Croft
+|party = Family First
+|votes = 1,110
+|percentage = 5.4
+|change = -9.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Kathy Brazher-de Laine
+|party = Democrats
+|votes = 529
+|percentage = 2.6
+|change = -1.3
+}}
+
+{{Election box formal|
+|votes = 20,493
+|percentage = 96.8
+|change =
+}}
+
+{{Election box informal|
+|votes = 602
+|percentage = 3.2
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 21,095
+  |percentage = 92.8
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Mark Goldsworthy]]
+|votes = 13,486
+|percentage = 65.8
+|change = +7.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[John Fulbrook]]
+|votes = 7,007
+|percentage = 34.2
+|change = -7.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +7.8
+}}
+
+{{Election box end}}
+
+=== Lee ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Lee|Lee]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Wright (Australian politician)|Michael Wright]]
+|party = Labor SA
+|votes = 9,734
+|percentage = 46.3
+|change = -12.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Sue Gow
+|party = Liberal SA
+|votes = 7,263
+|percentage = 34.5
+|change = +9.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Yesha Joshi
+|party = SA Greens
+|votes = 1,716
+|percentage = 8.2
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Richard Bunting
+|party = Family First
+|votes = 767
+|percentage = 3.6
+|change = -0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Bob Briton
+|party = Independent
+|votes = 608
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Colin Thomas
+|party = Independent
+|votes = 492
+|percentage = 2.3
+|change = +2.3
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Joe Rossi (politician)|Joe Rossi]]
+|party = Independent
+|votes = 455
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box formal|
+|votes = 21,035
+|percentage = 95.3
+|change = 
+}}
+
+{{Election box informal|
+|votes = 976
+|percentage = 4.7
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,011
+  |percentage = 93.0
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Michael Wright (Australian politician)|Michael Wright]]
+|votes = 12,008
+|percentage = 57.1
+|change = -12.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Sue Gow
+|votes = 9,027
+|percentage = 42.9
+|change = +12.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -12.7
+}}
+
+{{Election box end}}
+
+=== Light ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Light|Light]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Piccolo]]
+|party = Labor SA
+|votes = 10,077
+|percentage = 48.5
+|change = +3.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Cosie Costa
+|party = Liberal SA
+|votes = 7,899
+|percentage = 38.0
+|change = -1.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Penny Johnston
+|party = SA Greens
+|votes = 1,088
+|percentage = 5.2
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Tony Bates
+|party = Family First
+|votes = 906
+|percentage = 4.4
+|change = -2.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Simon Stewart-Rattray
+|party = Save the RAH
+|votes = 458
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Matthew Allpress
+|party = Gamers 4 Croydon
+|votes = 216
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Lachlan Hetherington
+|party = Fair Land Tax
+|votes = 150
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box formal|
+|votes = 20,794
+|percentage = 95.8
+|change = 
+}}
+
+{{Election box informal|
+|votes = 758
+|percentage = 4.2
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,552
+  |percentage = 92.9
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Tony Piccolo]]
+|votes = 11,499
+|percentage = 55.3
+|change = +3.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Cosie Costa
+|votes = 9,295
+|percentage = 44.7
+|change = -3.2
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = +3.2
+}}
+
+{{Election box end}}
+
+=== Little Para ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Little Para|Little Para]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 10,332
+|percentage = 47.5
+|change = -8.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Franz Knoll
+|party = Liberal SA
+|votes = 7,583
+|percentage = 34.9
+|change = +10.4
+}}
+
+{{Election box candidate AU party|
+|candidate = David Somerville
+|party = Family First
+|votes = 2,205
+|percentage = 10.1
+|change = +1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Sharpe
+|party = SA Greens
+|votes = 1,612
+|percentage = 7.4
+|change = +2.7
+}}
+
+{{Election box formal|
+|votes = 21,732
+|percentage = 96.3
+|change = 
+}}
+
+{{Election box informal|
+|votes = 784
+|percentage = 3.7
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,516
+  |percentage = 92.4
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Lee Odenwalder]]
+|votes = 12,313
+|percentage = 56.7
+|change = -10.6
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Franz Knoll
+|votes = 9,419
+|percentage = 43.3
+|change = +10.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -10.6
+}}
+
+{{Election box end}}
+
+=== MacKillop ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of MacKillop|MacKillop]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mitch Williams (politician)|Mitch Williams]]
+|party = Liberal SA
+|votes = 12,267
+|percentage = 60.9
+|change = +0.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Darren O'Halloran
+|party = Independent
+|votes = 3,463
+|percentage = 17.2
+|change = +17.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Simone McDonnell
+|party = Labor SA
+|votes = 2,497
+|percentage = 12.4
+|change = -8.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Jenene Childs
+|party = Family First
+|votes = 1,199
+|percentage = 6.0
+|change = -1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Jennings
+|party = SA Greens
+|votes = 718
+|percentage = 3.6
+|change = -0.6
+}}
+
+{{Election box formal|
+|votes = 20,144
+|percentage = 97.2
+|change = 
+}}
+
+{{Election box informal|
+|votes = 572
+|percentage = 2.8
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,716
+  |percentage = 93.0
+  |change     = 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mitch Williams (politician)|Mitch Williams]]
+|party = Liberal SA
+|votes = 15,161
+|percentage = 75.3
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = Simone McDonnell
+|party = Labor SA
+|votes = 4,983
+|percentage = 24.7
+|change = -3.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Mitch Williams (politician)|Mitch Williams]]
+|votes = 14,112
+|percentage = 70.1
+|change = -2.1
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Darren O'Halloran
+|votes = 6,032
+|percentage = 29.9
+|change = +29.9
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Mawson ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Mawson|Mawson]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Leon Bignell]]
+|party = Labor SA
+|votes = 9,849
+|percentage = 45.9
+|change = +2.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Matt Donovan
+|party = Liberal SA
+|votes = 7,642
+|percentage = 35.6
+|change = -4.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Tainsh
+|party = Family First
+|votes = 1,570
+|percentage = 7.3
+|change = +0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Palitja Moore
+|party = SA Greens
+|votes = 1,387
+|percentage = 6.5
+|change = +1.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Ben Ernst
+|party = Gamers 4 Croydon
+|votes = 413
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = David Senior
+|party = Save the RAH
+|votes = 259
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Michael Lee
+|party = Independent
+|votes = 168
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Harry Tsekouras
+|party = Fair Land Tax
+|votes = 155
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box formal|
+|votes = 21,443
+|percentage = 95.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 941
+|percentage = 4.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,384
+  |percentage = 93.5
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Leon Bignell]]
+|votes = 11,659
+|percentage = 54.4
+|change = +2.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Matt Donovan
+|votes = 9,784
+|percentage = 45.6
+|change = -2.2
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = +2.2
+}}
+
+{{Election box end}}
+
+=== Mitchell ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Mitchell (South Australia)|Mitchell]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Alan Sibbons]]
+|party = Labor SA
+|votes = 7,545
+|percentage = 33.9
+|change = -9.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Peta McCance
+|party = Liberal SA
+|votes = 6,386
+|percentage = 28.7
+|change = +6.4
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Kris Hanna]]
+|party = Independent
+|votes = 6,237
+|percentage = 28.0
+|change = +7.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Jeremy Miller
+|party = SA Greens
+|votes = 1,125
+|percentage = 5.1
+|change = +1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Colin Gibson
+|party = Family First
+|votes = 950
+|percentage = 4.3
+|change = -1.7
+}}
+
+{{Election box formal|
+|votes = 22,243
+|percentage = 96.6
+|change = 
+}}
+
+{{Election box informal|
+|votes = 700
+|percentage = 3.4
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,943
+  |percentage = 94.0
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Alan Sibbons]]
+|votes = 11,597
+|percentage = 52.1
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Peta McCance
+|votes = 10,646
+|percentage = 47.9
+|change = +47.9
+}}
+
+{{Election box gain AU party|
+  |winner     = Labor SA
+  |loser      = Independent
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Morialta ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Morialta|Morialta]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|party = Liberal SA
+|votes = 9,882
+|percentage = 47.2
+|change = +10.9
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Lindsay Simmons]]
+|party = Labor SA
+|votes = 8,011
+|percentage = 38.3
+|change = -8.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Scott Andrews
+|party = SA Greens
+|votes = 1,716
+|percentage = 8.2
+|change = +1.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Elizabeth Smit
+|party = Family First
+|votes = 824
+|percentage = 3.9
+|change = -1.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Maddern
+|party = Save the RAH
+|votes = 500
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal|
+|votes = 20,933
+|percentage = 96.9
+|change =
+}}
+
+{{Election box informal|
+|votes = 625
+|percentage = 3.1
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 21,558
+  |percentage = 94.1
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|votes = 11,333
+|percentage = 54.1
+|change = +11.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Lindsay Simmons]]
+|votes = 9,600
+|percentage = 45.9
+|change = -11.1
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal SA
+  |loser      = Labor SA
+  |swing      = +11.1
+}}
+
+{{Election box end}}
+
+=== Morphett ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Morphett|Morphett]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Duncan McFetridge]]
+|party = Liberal SA
+|votes = 11,660
+|percentage = 55.4
+|change = +8.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Tim Looker
+|party = Labor SA
+|votes = 6,595
+|percentage = 31.3
+|change = -6.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Jack Robins
+|party = SA Greens
+|votes = 1,993
+|percentage = 9.5
+|change = +2.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Helen Zafiriou
+|party = Family First
+|votes = 807
+|percentage = 3.8
+|change = -0.5
+}}
+
+{{Election box formal|
+|votes = 21,055
+|percentage = 97.8
+|change = 
+}}
+
+{{Election box informal|
+|votes = 479
+|percentage = 2.4
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,534
+  |percentage = 92.5
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Duncan McFetridge]]
+|votes = 12,856
+|percentage = 61.1
+|change = +7.6
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Tim Looker
+|votes = 8,199
+|percentage = 38.9
+|change = -7.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +7.6
+}}
+
+{{Election box end}}
+
+=== Mount Gambier ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Mount Gambier|Mount Gambier]]
+}}
+{{Election box candidate AU party|
+|candidate = Steve Perryman
+|party = Liberal SA
+|votes = 9,282
+|percentage = 42.6
+|change = +8.7
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Don Pegler]]
+|party = Independent
+|votes = 7,842
+|percentage = 36.0
+|change = +36.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Viv Maher
+|party = Labor SA
+|votes = 2,724
+|percentage = 12.5
+|change = -9.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Henk Bruins
+|party = Family First
+|votes = 929
+|percentage = 4.3
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Donella Peters
+|party = SA Greens
+|votes = 492
+|percentage = 2.3
+|change = +0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Nick Fletcher
+|party = Independent
+|votes = 464
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party|
+|candidate = John Desyllas
+|party = Fair Land Tax
+|votes = 48
+|percentage = 0.2
+|change = +0.2
+}}
+
+{{Election box formal|
+|votes = 21,781
+|percentage = 96.1
+|change = 
+}}
+
+{{Election box informal|
+|votes = 814
+|percentage = 3.9
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,595
+  |percentage = 93.3
+  |change     = 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = Steve Perryman
+|votes = 14,261
+|percentage = 65.5
+|change = +9.9
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Viv Maher
+|votes = 7,520
+|percentage = 34.5
+|change = -9.9
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Don Pegler]]
+|votes = 10,971
+|percentage = 50.4
+|change = +50.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Steve Perryman
+|votes = 10,810
+|percentage = 49.6
+|change = +5.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Independent
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Napier ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Napier|Napier]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael O'Brien (South Australian politician)|Michael O'Brien]]
+|party = Labor SA
+|votes = 11,176
+|percentage = 53.9
+|change = -7.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Brenton Chomel
+|party = Liberal SA
+|votes = 5,497
+|percentage = 26.5
+|change = +7.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Gary Balfort
+|party = Family First
+|votes = 2,162
+|percentage = 10.4
+|change = -0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Louise Rodbourn
+|party = SA Greens
+|votes = 1,257
+|percentage = 6.1
+|change = +0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Wayne Rich
+|party = Independent
+|votes = 661
+|percentage = 3.2
+|change = +3.2
+}}
+
+{{Election box formal|
+|votes = 20,753
+|percentage = 95.3
+|change = 
+}}
+
+{{Election box informal|
+|votes = 916
+|percentage = 4.7
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,669
+  |percentage = 91.3
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Michael O'Brien (South Australian politician)|Michael O'Brien]]
+|votes = 13,646
+|percentage = 65.8
+|change = -8.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Brenton Chomel
+|votes = 7,107
+|percentage = 34.2
+|change = +8.2
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -8.2
+}}
+
+{{Election box end}}
+
+=== Newland ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Newland|Newland]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tom Kenyon]]
+|party = Labor SA
+|votes = 8,886
+|percentage = 42.8
+|change = -3.4
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Trish Draper]]
+|party = Liberal SA
+|votes = 7,980
+|percentage = 38.4
+|change = +4.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Holden Ward
+|party = SA Greens
+|votes = 1,585
+|percentage = 7.6
+|change = +2.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Dale Clegg
+|party = Family First
+|votes = 1,308
+|percentage = 6.3
+|change = -0.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Suren Krishnan
+|party = Save the RAH
+|votes = 463
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Ryan Haby
+|party = Independent
+|votes = 377
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Jim Zavros
+|party = Fair Land Tax
+|votes = 183
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal|
+|votes = 21,357
+|percentage = 93.4
+|change = +1.6
+}}
+
+{{Election box informal|
+|votes = 575
+|percentage = 2.8
+|change = -1.6
+}}
+
+{{Election box turnout|
+  |votes      = 21,932
+  |percentage = 95.9
+  |change     = +2.1
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Tom Kenyon]]
+|votes = 10,841
+|percentage = 52.2
+|change = -4.6
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Trish Draper]]
+|votes = 9,941
+|percentage = 47.8
+|change = +4.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |loser      = Liberal SA
+  |swing      = -4.6
+}}
+
+{{Election box end}}
+
+=== Norwood ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Norwood|Norwood]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Steven Marshall]]
+|party = Liberal SA
+|votes = 9,844
+|percentage = 46.3
+|change = +5.7
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Vini Ciccarello]]
+|party = Labor SA
+|votes = 7,184
+|percentage = 33.8
+|change = -8.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Katie McCusker
+|party = SA Greens
+|votes = 2,498
+|percentage = 11.8
+|change = +3.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Philip Harding
+|party = Save the RAH
+|votes = 489
+|percentage = 2.3
+|change = +2.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Theofanous
+|party = Family First
+|votes = 413
+|percentage = 1.9
+|change = -0.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Rick Neagle
+|party = Dignity for Disability
+|votes = 392
+|percentage = 1.8
+|change = +0.5
+}}
+
+{{Election box candidate AU party|
+|candidate = David Egge
+|party = Gamers 4 Croydon
+|votes = 258
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Pamela Anders
+|party = Fair Land Tax
+|votes = 177
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal|
+|votes = 21,255
+|percentage = 96.4
+|change =
+}}
+
+{{Election box informal|
+|votes = 746
+|percentage = 3.6
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 22,001
+  |percentage = 91.7
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Steven Marshall]]
+|votes = 11,667
+|percentage = 54.9
+|change = +8.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Vini Ciccarello]]
+|votes = 9,588
+|percentage = 45.1
+|change = -8.8
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal SA
+  |loser      = Labor SA
+  |swing      = +8.8
+}}
+
+{{Election box end}}
+
+=== Playford ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Playford|Playford]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jack Snelling]]
+|party = Labor SA
+|votes = 11,292
+|percentage = 54.5
+|change = -9.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Kerry Faggotter
+|party = Liberal SA
+|votes = 5,892
+|percentage = 28.4
+|change = +9.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Ambler
+|party = Family First
+|votes = 1,349
+|percentage = 6.5
+|change = -1.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Dion Ashenden
+|party = SA Greens
+|votes = 1,116
+|percentage = 5.4
+|change = +0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Frank Feldmann
+|party = FREE Australia
+|votes = 647
+|percentage = 3.1
+|change = +3.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Woon
+|party = Democrats
+|votes = 435
+|percentage = 2.1
+|change = -1.6
+}}
+
+{{Election box formal|
+|votes = 20,731
+|percentage = 95.6
+|change = 
+}}
+
+{{Election box informal|
+|votes = 903
+|percentage = 4.4
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,634
+  |percentage = 92.9
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Jack Snelling]]
+|votes = 13,734
+|percentage = 66.2
+|change = -9.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Kerry Faggotter
+|votes = 6,997
+|percentage = 33.8
+|change = +9.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -9.5
+}}
+
+{{Election box end}}
+
+=== Port Adelaide ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Port Adelaide|Port Adelaide]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Kevin Foley (South Australian politician)|Kevin Foley]]
+|party = Labor SA
+|votes = 10,854
+|percentage = 49.9
+|change = -14.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Sue Lawrie
+|party = Liberal SA
+|votes = 5,831
+|percentage = 26.8
+|change = +8.6
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Max James]]
+|party = Independent
+|votes = 2,398
+|percentage = 11.0
+|change = +11.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Marie Boland
+|party = SA Greens
+|votes = 1,368
+|percentage = 6.3
+|change = +0.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Bruce Hambour
+|party = Family First
+|votes = 1,281
+|percentage = 5.9
+|change = -0.1
+}}
+
+{{Election box formal|
+|votes = 21,732
+|percentage = 95.9
+|change = 
+}}
+
+{{Election box informal|
+|votes = 767
+|percentage = 4.1
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,499
+  |percentage = 93.2
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Kevin Foley (South Australian politician)|Kevin Foley]]
+|votes = 13,643
+|percentage = 62.8
+|change = -13.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Sue Lawrie
+|votes = 8,089
+|percentage = 37.2
+|change = +13.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -13.4
+}}
+
+{{Election box end}}
+
+=== Ramsay ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Ramsay|Ramsay]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mike Rann]]
+|party = Labor SA
+|votes = 11,446
+|percentage = 57.9
+|change = -13.6
+}}
+
+{{Election box candidate AU party|
+|candidate = David Balaza
+|party = Liberal SA
+|votes = 4,927
+|percentage = 24.9
+|change = +6.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Dale Ramsey
+|party = Family First
+|votes = 1,900
+|percentage = 9.6
+|change = +9.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Petit
+|party = SA Greens
+|votes = 903
+|percentage = 4.6
+|change = -0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Rod Steinert
+|party = Democrats
+|votes = 587
+|percentage = 3.0
+|change = -0.6
+}}
+
+{{Election box formal|
+|votes = 19,763
+|percentage = 95.3
+|change = 
+}}
+
+{{Election box informal|
+|votes = 900
+|percentage = 4.7
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,663
+  |percentage = 92.1
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Mike Rann]]
+|votes = 13,431
+|percentage = 68.0
+|change = -10.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = David Balaza
+|votes = 6,332
+|percentage = 32.0
+|change = +10.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -10.5
+}}
+
+{{Election box end}}
+
+=== Reynell ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Reynell|Reynell]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Gay Thompson]]
+|party = Labor SA
+|votes = 10,506
+|percentage = 52.0
+|change = -6.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Shane Howard
+|party = Liberal SA
+|votes = 6,228
+|percentage = 30.8
+|change = +7.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Geoff Doecke
+|party = Family First
+|votes = 1,812
+|percentage = 9.0
+|change = +0.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Lisa Adams
+|party = SA Greens
+|votes = 1,645
+|percentage = 8.1
+|change = +3.4
+}}
+
+{{Election box formal|
+|votes = 20,191
+|percentage = 95.9
+|change = 
+}}
+
+{{Election box informal|
+|votes = 818
+|percentage = 4.1
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,009
+  |percentage = 93.2
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Gay Thompson]]
+|votes = 12,187
+|percentage = 60.4
+|change = -8.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Shane Howard
+|votes = 8,004
+|percentage = 39.6
+|change = +8.1
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -8.1
+}}
+
+{{Election box end}}
+
+=== Schubert ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Schubert|Schubert]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Ivan Venning]]
+|party = Liberal SA
+|votes = 11,936
+|percentage = 57.3
+|change = +9.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Lynda Hopgood
+|party = Labor SA
+|votes = 4,772
+|percentage = 22.9
+|change = -11.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Jasemin Rose
+|party = SA Greens
+|votes = 1,902
+|percentage = 9.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party|
+|candidate = James Troup
+|party = Family First
+|votes = 1,355
+|percentage = 6.5
+|change = -1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = William Smidmore
+|party = Independent
+|votes = 862
+|percentage = 4.1
+|change = +4.1
+}}
+
+{{Election box formal|
+|votes = 20,827
+|percentage = 96.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 723
+|percentage = 3.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,550
+  |percentage = 94.8
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Ivan Venning]]
+|votes = 14,113
+|percentage = 67.8
+|change = +11.0
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Lynda Hopgood
+|votes = 6,714
+|percentage = 32.2
+|change = -11.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +11.0
+}}
+
+{{Election box end}}
+
+=== Stuart ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Stuart|Stuart]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 10,929
+|percentage = 52.4
+|change = +6.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Sean Holden
+|party = Labor SA
+|votes = 7,455
+|percentage = 35.8
+|change = -8.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Jane Alcorn
+|party = SA Greens
+|votes = 1,019
+|percentage = 4.9
+|change = +1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Sylvia Holland
+|party = Family First
+|votes = 951
+|percentage = 4.6
+|change = +0.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Rob Williams
+|party = Independent
+|votes = 497
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal|
+|votes = 20,851
+|percentage = 97.0
+|change = 
+}}
+
+{{Election box informal|
+|votes = 624
+|percentage = 3.0
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,475
+  |percentage = 92.0
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Dan van Holst Pellekaan]]
+|votes = 12,015
+|percentage = 57.6
+|change = +7.1
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Sean Holden
+|votes = 8,836
+|percentage = 42.4
+|change = -7.1
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +7.1
+}}
+
+{{Election box end}}
+
+=== Taylor ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Taylor|Taylor]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Leesa Vlahos]]
+|party = Labor SA
+|votes = 11,755
+|percentage = 53.5
+|change = -13.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Cassandra Ludwig
+|party = Liberal SA
+|votes = 6,580
+|percentage = 29.9
+|change = +11.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Coombe
+|party = Family First
+|votes = 2,324
+|percentage = 10.6
+|change = +2.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Kirsten Wahlstrom
+|party = SA Greens
+|votes = 1,326
+|percentage = 6.0
+|change = +2.1
+}}
+
+{{Election box formal|
+|votes = 21,985
+|percentage = 95.1
+|change =
+}}
+
+{{Election box informal|
+|votes = 966
+|percentage = 4.9
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 22,951
+  |percentage = 93.0
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Leesa Vlahos]]
+|votes = 13,429
+|percentage = 61.1
+|change = -15.4
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Cassandra Ludwig
+|votes = 8,556
+|percentage = 38.9
+|change = +15.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -15.4
+}}
+
+{{Election box end}}
+
+=== Torrens ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Torrens|Torrens]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Robyn Geraghty]]
+|party = Labor SA
+|votes = 10,265
+|percentage = 49.4
+|change = -9.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Stuart Lomax
+|party = Liberal SA
+|votes = 7,292
+|percentage = 35.1
+|change = +11.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Fiebig
+|party = SA Greens
+|votes = 1,657
+|percentage = 8.0
+|change = +1.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Owen Hood
+|party = Family First
+|votes = 1,575
+|percentage = 7.6
+|change = +0.3
+}}
+
+{{Election box formal|
+|votes = 20,789
+|percentage = 96.4
+|change =
+}}
+
+{{Election box informal|
+|votes = 710
+|percentage = 3.6
+|change =
+}}
+
+{{Election box turnout|
+  |votes      = 21,499
+  |percentage = 92.0
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Robyn Geraghty]]
+|votes = 11,988
+|percentage = 57.7
+|change = -11.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Stuart Lomax
+|votes = 8,801
+|percentage = 42.3
+|change = +11.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -11.5
+}}
+
+{{Election box end}}
+
+=== Unley ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Unley|Unley]]
+}}
+{{Election box candidate AU party|
+|candidate = [[David Pisoni]]
+|party = Liberal SA
+|votes = 11,691
+|percentage = 56.8
+|change = +10.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Vanessa Vartto
+|party = Labor SA
+|votes = 5,774
+|percentage = 28.1
+|change = -8.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Nikki Mortier
+|party = SA Greens
+|votes = 2,711
+|percentage = 13.2
+|change = +3.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Luke Smolucha
+|party = Family First
+|votes = 396
+|percentage = 1.9
+|change = -0.7
+}}
+
+{{Election box formal|
+|votes = 20,572
+|percentage = 98.3
+|change = 
+}}
+
+{{Election box informal|
+|votes = 335
+|percentage = 1.7
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,907
+  |percentage = 91.6
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[David Pisoni]]
+|votes = 12,804
+|percentage = 62.2
+|change = +10.3
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Vanessa Vartto
+|votes = 7,768
+|percentage = 37.8
+|change = -10.3
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +10.3
+}}
+
+{{Election box end}}
+
+=== Waite ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Waite|Waite]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Martin Hamilton-Smith]]
+|party = Liberal SA
+|votes = 12,166
+|percentage = 56.1
+|change = +9.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Adrian Tisato
+|party = Labor SA
+|votes = 5,997
+|percentage = 27.6
+|change = -6.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Matt Wilson
+|party = SA Greens
+|votes = 2,899
+|percentage = 13.4
+|change = +2.8
+}}
+
+{{Election box candidate AU party|
+|candidate = John Vottari
+|party = Family First
+|votes = 631
+|percentage = 2.9
+|change = -1.3
+}}
+
+{{Election box formal|
+|votes = 21,693
+|percentage = 97.8
+|change = 
+}}
+
+{{Election box informal|
+|votes = 455
+|percentage = 2.2
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 22,148
+  |percentage = 93.07
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = [[Martin Hamilton-Smith]]
+|votes = 13,636
+|percentage = 62.9
+|change = +8.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = Adrian Tisato
+|votes = 8,057
+|percentage = 37.1
+|change = -8.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal SA
+  |swing      = +8.8
+}}
+
+{{Election box end}}
+
+=== West Torrens ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of West Torrens|West Torrens]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tom Koutsantonis]]
+|party = Labor SA
+|votes = 9,684
+|percentage = 47.3
+|change = -9.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Jassmine Wood
+|party = Liberal SA
+|votes = 7,449
+|percentage = 36.4
+|change = +9.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Tim White
+|party = SA Greens
+|votes = 2,232
+|percentage = 10.9
+|change = +2.6
+}}
+
+{{Election box candidate AU party|
+|candidate = David Beattie
+|party = Family First
+|votes = 636
+|percentage = 3.1
+|change = -1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Kon Briggs
+|party = Save the RAH
+|votes = 477
+|percentage = 2.3
+|change = +2.3
+}}
+
+{{Election box formal|
+|votes = 20,478
+|percentage = 96.4
+|change = 
+}}
+
+{{Election box informal|
+|votes = 711
+|percentage = 3.6
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,189
+  |percentage = 92.2
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Tom Koutsantonis]]
+|votes = 11,613
+|percentage = 56.7
+|change = -11.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Jassmine Wood
+|votes = 8,865
+|percentage = 43.3
+|change = +11.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -11.5
+}}
+
+{{Election box end}}
+
+=== Wright ===
+
+{{Election box begin |
+|title=[[2010 South Australian state election]]: [[Electoral district of Wright|Wright]]<ref>[http://www.abc.net.au/elections/sa/2010/guide/wrig.htm ABC 2010 Election Results for Wright]</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Jennifer Rankine]]
+|party = Labor SA
+|votes = 10,688
+|percentage = 48.1
+|change = -9.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Tina Celeste
+|party = Liberal SA
+|votes = 8,309
+|percentage = 37.4
+|change = +10.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Mark Potter
+|party = Family First
+|votes = 1,488
+|percentage = 6.7
+|change = -0.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Arthur Seager
+|party = SA Greens
+|votes = 1,132
+|percentage = 5.1
+|change = +1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Garry Connor
+|party = Dignity for Disability
+|votes = 581
+|percentage = 2.6
+|change = +0.2
+}}
+
+{{Election box formal|
+|votes = 22,198
+|percentage = 93.9
+|change = 
+}}
+
+{{Election box informal|
+|votes = 1,283
+|percentage = 6.1
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 23,481
+  |percentage = 96.2
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor SA
+|candidate = [[Jennifer Rankine]]
+|votes = 12,126
+|percentage = 54.6
+|change = -10.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal SA
+|candidate = Tina Celeste
+|votes = 10,072
+|percentage = 45.4
+|change = +10.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor SA
+  |swing      = -10.7
+}}
+
+{{Election box end}}
+
+==See also==
+* [[Candidates of the 2010 South Australian state election]]
+* [[Members of the South Australian House of Assembly, 2010–2014]]
+
+==References==
+{{reflist}}
+
+[[Category:Results of South Australian elections|2010]]
+[[Category:2010 elections in Australia]]
+[[Category:2010s in South Australia]]

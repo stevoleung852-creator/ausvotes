@@ -1,0 +1,186 @@
+import SwiftUI
+
+enum Jurisdiction: String, Codable, CaseIterable, Identifiable {
+    case federal, nsw, vic, qld, wa, sa, tas, act, nt
+    var id: String { rawValue }
+    var label: String {
+        switch self {
+        case .federal: "Federal"
+        case .nsw: "New South Wales"
+        case .vic: "Victoria"
+        case .qld: "Queensland"
+        case .wa: "Western Australia"
+        case .sa: "South Australia"
+        case .tas: "Tasmania"
+        case .act: "ACT"
+        case .nt: "Northern Territory"
+        }
+    }
+    /// When the next election is held, as of late 2026. Fixed-term places have set dates;
+    /// Federal and Tasmania don't, so they show the latest possible date instead.
+    /// Sources: APH Parliamentary Library (federal), NSW Government (13 Mar 2027 move), Hawker Britton calendar.
+    var nextElection: String {
+        switch self {
+        case .federal: "Next due by 23 Sep 2028"
+        case .nsw: "Next election 13 Mar 2027"
+        case .vic: "Next election 30 Nov 2030"
+        case .qld: "Next election 28 Oct 2028"
+        case .wa: "Next election 10 Mar 2029"
+        case .sa: "Next election 16 Mar 2030"
+        case .tas: "Next due by mid-2029 (no fixed date)"
+        case .act: "Next election 21 Oct 2028"
+        case .nt: "Next election 26 Aug 2028"
+        }
+    }
+
+    var shortLabel: String {
+        switch self {
+        case .federal: "Federal"
+        default: rawValue.uppercased()
+        }
+    }
+    var seatWord: String { self == .federal ? "division" : "district" }
+}
+
+struct ElectionInfo: Codable, Identifiable, Hashable {
+    let id: String
+    let jurisdiction: Jurisdiction
+    let title: String
+    let year: Int
+    let date: String
+    let boundarySet: String
+    let seatCount: Int
+    /// True while votes are still being counted (results are leads, not winners).
+    let provisional: Bool?
+    let updated: String?
+    let counted: Double?
+    var isProvisional: Bool { provisional == true }
+}
+
+struct Election: Codable {
+    let id: String
+    let jurisdiction: Jurisdiction
+    let title: String
+    let year: Int
+    let date: String
+    let boundarySet: String
+    let seatCount: Int
+    let summary: [PartyTotal]
+    let seats: [Seat]
+    let provisional: Bool?
+    /// Electoral commission's "last updated" time for a live count.
+    let updated: String?
+    /// Average share of enrolled voters counted so far, for a live count.
+    let counted: Double?
+    var isProvisional: Bool { provisional == true }
+}
+
+struct PartyTotal: Codable, Identifiable {
+    let party: Party
+    let votes: Int
+    let pct: Double
+    let seats: Int
+    var id: Party { party }
+}
+
+struct Seat: Codable, Identifiable {
+    let name: String
+    let region: String
+    let mapName: String
+    /// Stable identity across renames (e.g. Batman and Cooper share "Cooper").
+    let key: String
+    let candidates: [Candidate]
+    let tcp: [Candidate]
+    let winner: Winner?
+    /// Everyone elected, for multi-member electorates (Tasmania, ACT). Nil for single-member seats.
+    let members: [Winner]?
+    let formal: Int
+    let margin: Double?
+    /// Live counts only: share of enrolled voters counted, and whether the result is declared.
+    let counted: Double?
+    let declared: Bool?
+    var id: String { name }
+    /// Ahead in a count that isn't finished: show "leading" rather than "won".
+    var isLeadOnly: Bool { declared == false }
+
+    /// First-preference share for one party (or the Coalition parties combined).
+    func share(of party: Party) -> Double {
+        let set = party == .coalition ? Party.coalitionMembers : [party]
+        return candidates.filter { set.contains($0.party) }.reduce(0) { $0 + $1.pct }
+    }
+}
+
+struct Candidate: Codable, Identifiable {
+    let name: String
+    let party: Party
+    let partyName: String
+    let votes: Int
+    let pct: Double
+    let swing: Double?
+    let elected: Bool?
+    var id: String { name + partyName }
+}
+
+struct Winner: Codable {
+    let name: String
+    let party: Party
+    let partyName: String
+}
+
+enum Party: String, Codable, CaseIterable, Identifiable {
+    case ALP, LIB, LNP, NAT, CLP, GRN, IND, ONP, KAP, UAP, CA, SFF, JLN, OTH
+    /// Virtual party used for "Coalition" comparisons (Liberal + LNP + Nationals + CLP).
+    case coalition = "COAL"
+
+    var id: String { rawValue }
+    static let coalitionMembers: Set<Party> = [.LIB, .LNP, .NAT, .CLP]
+
+    var name: String {
+        switch self {
+        case .ALP: "Labor"
+        case .LIB: "Liberal"
+        case .LNP: "Liberal National"
+        case .NAT: "Nationals"
+        case .CLP: "Country Liberal"
+        case .GRN: "Greens"
+        case .IND: "Independent"
+        case .ONP: "One Nation"
+        case .KAP: "Katter's Australian"
+        case .UAP: "United Australia"
+        case .CA: "Centre Alliance"
+        case .SFF: "Shooters, Fishers & Farmers"
+        case .JLN: "Jacqui Lambie Network"
+        case .OTH: "Other"
+        case .coalition: "Coalition"
+        }
+    }
+
+    var color: Color {
+        switch self {
+        case .ALP: Color(hex: 0xDE3533)
+        case .LIB: Color(hex: 0x1C4F9C)
+        case .LNP: Color(hex: 0x3C7DD9)
+        case .NAT: Color(hex: 0x00704A)
+        case .CLP: Color(hex: 0xF08A24)
+        case .GRN: Color(hex: 0x10A84E)
+        case .IND: Color(hex: 0x1FA9A0)
+        case .ONP: Color(hex: 0xF36C21)
+        case .KAP: Color(hex: 0x8B1A1A)
+        case .UAP: Color(hex: 0xE5B800)
+        case .CA: Color(hex: 0xFF7A00)
+        case .SFF: Color(hex: 0x8A6D3B)
+        case .JLN: Color(hex: 0x6B3FA0)
+        case .OTH: Color(hex: 0x9A9AA0)
+        case .coalition: Color(hex: 0x1C4F9C)
+        }
+    }
+}
+
+extension Color {
+    init(hex: UInt32) {
+        self.init(.sRGB,
+                  red: Double((hex >> 16) & 0xFF) / 255,
+                  green: Double((hex >> 8) & 0xFF) / 255,
+                  blue: Double(hex & 0xFF) / 255)
+    }
+}

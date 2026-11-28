@@ -1,0 +1,362 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0738F0BC18007EDBD9D6B77A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C219164A08D9D0FFAEB71DAA /* Models.swift */; };
+		0E3A446BFD7A8FAFC998E8B8 /* Data in Resources */ = {isa = PBXBuildFile; fileRef = 9F653E3D1F5785E714ECABD4 /* Data */; };
+		6FB5C92556653FC27AD46899 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C89A7890D672AA4B0020DE /* MapScreen.swift */; };
+		7278C9A096DC431BBFC93C36 /* ResultsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C173FAC1EBDD996FB54798D /* ResultsScreen.swift */; };
+		7B57FD382D2ECFB4C3F74556 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0325BB60C79AD95965854C21 /* DataStore.swift */; };
+		7FEA82BC695CC84BED04CDA2 /* LiveResults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 389C258A3C7D29AF8BD32FAA /* LiveResults.swift */; };
+		BA97C48287D9B2701D2B40A7 /* RemoteData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D4347EC6885D2E9196A553 /* RemoteData.swift */; };
+		C4EFEB6D11863260240C9D41 /* HistoryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C650EDD42FE95910024FE1E /* HistoryScreen.swift */; };
+		C78DB8857E101A321CA304CD /* SeatDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97B52C1750246960B12AB129 /* SeatDetailView.swift */; };
+		D6D6EF8AA68F6564232140FE /* VoteMapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 910CCAADAD66037C93FE0150 /* VoteMapApp.swift */; };
+		FCE6F2C7AF29BAE393A6C537 /* PoliciesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00785741166E5FCFD74D0BA3 /* VoteMap.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VoteMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0325BB60C79AD95965854C21 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		0C650EDD42FE95910024FE1E /* HistoryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryScreen.swift; sourceTree = "<group>"; };
+		389C258A3C7D29AF8BD32FAA /* LiveResults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveResults.swift; sourceTree = "<group>"; };
+		5C173FAC1EBDD996FB54798D /* ResultsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsScreen.swift; sourceTree = "<group>"; };
+		61B9740972D05BD357554EE8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		74C89A7890D672AA4B0020DE /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
+		910CCAADAD66037C93FE0150 /* VoteMapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoteMapApp.swift; sourceTree = "<group>"; };
+		97B52C1750246960B12AB129 /* SeatDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatDetailView.swift; sourceTree = "<group>"; };
+		9F653E3D1F5785E714ECABD4 /* Data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Data; path = VoteMap/Resources/Data; sourceTree = SOURCE_ROOT; };
+		C219164A08D9D0FFAEB71DAA /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoliciesScreen.swift; sourceTree = "<group>"; };
+		D5D4347EC6885D2E9196A553 /* RemoteData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteData.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		44CB70CEE35835E4EEE57719 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9F653E3D1F5785E714ECABD4 /* Data */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		52BC92E9332EAB3C697A6CE0 /* VoteMap */ = {
+			isa = PBXGroup;
+			children = (
+				0325BB60C79AD95965854C21 /* DataStore.swift */,
+				0C650EDD42FE95910024FE1E /* HistoryScreen.swift */,
+				61B9740972D05BD357554EE8 /* Info.plist */,
+				389C258A3C7D29AF8BD32FAA /* LiveResults.swift */,
+				74C89A7890D672AA4B0020DE /* MapScreen.swift */,
+				C219164A08D9D0FFAEB71DAA /* Models.swift */,
+				D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */,
+				D5D4347EC6885D2E9196A553 /* RemoteData.swift */,
+				5C173FAC1EBDD996FB54798D /* ResultsScreen.swift */,
+				97B52C1750246960B12AB129 /* SeatDetailView.swift */,
+				910CCAADAD66037C93FE0150 /* VoteMapApp.swift */,
+				44CB70CEE35835E4EEE57719 /* Resources */,
+			);
+			path = VoteMap;
+			sourceTree = "<group>";
+		};
+		5481CEB3398C56F40184D9E5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00785741166E5FCFD74D0BA3 /* VoteMap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE2C14193B791D2D7BE77944 = {
+			isa = PBXGroup;
+			children = (
+				52BC92E9332EAB3C697A6CE0 /* VoteMap */,
+				5481CEB3398C56F40184D9E5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9C0FD9B09A108A13D890D963 /* VoteMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC760AE37866BC9EEB00BB67 /* Build configuration list for PBXNativeTarget "VoteMap" */;
+			buildPhases = (
+				69533A9502C488F3CBCFBA35 /* Sources */,
+				F001FEBD15AD4F99C130911E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VoteMap;
+			packageProductDependencies = (
+			);
+			productName = VoteMap;
+			productReference = 00785741166E5FCFD74D0BA3 /* VoteMap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		61341CC1C06F365234118397 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9C0FD9B09A108A13D890D963 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E3363D3FEF11CF04C0A5F50F /* Build configuration list for PBXProject "VoteMap" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DE2C14193B791D2D7BE77944;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5481CEB3398C56F40184D9E5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C0FD9B09A108A13D890D963 /* VoteMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F001FEBD15AD4F99C130911E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E3A446BFD7A8FAFC998E8B8 /* Data in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69533A9502C488F3CBCFBA35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B57FD382D2ECFB4C3F74556 /* DataStore.swift in Sources */,
+				C4EFEB6D11863260240C9D41 /* HistoryScreen.swift in Sources */,
+				7FEA82BC695CC84BED04CDA2 /* LiveResults.swift in Sources */,
+				6FB5C92556653FC27AD46899 /* MapScreen.swift in Sources */,
+				0738F0BC18007EDBD9D6B77A /* Models.swift in Sources */,
+				FCE6F2C7AF29BAE393A6C537 /* PoliciesScreen.swift in Sources */,
+				BA97C48287D9B2701D2B40A7 /* RemoteData.swift in Sources */,
+				7278C9A096DC431BBFC93C36 /* ResultsScreen.swift in Sources */,
+				C78DB8857E101A321CA304CD /* SeatDetailView.swift in Sources */,
+				D6D6EF8AA68F6564232140FE /* VoteMapApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2D4B7579E7D6AB98C0E11B4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6D004085099E0F3E60D42496 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DATA_BASE_URL = "http://localhost:8765/v1/";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoteMap/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VoteMap;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = au.votemap.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		92A3A1332C9ED3FB21B0F826 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DATA_BASE_URL = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoteMap/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VoteMap;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = au.votemap.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E496732B44F6B441BE024159 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BC760AE37866BC9EEB00BB67 /* Build configuration list for PBXNativeTarget "VoteMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D004085099E0F3E60D42496 /* Debug */,
+				92A3A1332C9ED3FB21B0F826 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E3363D3FEF11CF04C0A5F50F /* Build configuration list for PBXProject "VoteMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D4B7579E7D6AB98C0E11B4E /* Debug */,
+				E496732B44F6B441BE024159 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 61341CC1C06F365234118397 /* Project object */;
+}

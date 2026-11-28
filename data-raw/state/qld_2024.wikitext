@@ -1,0 +1,7437 @@
+{{Short description|none}}
+{{Use Australian English|date=February 2025}}
+{{Use dmy dates|date=February 2025}}
+
+This is a list of election results for the [[2024 Queensland state election]].
+
+{{Horizontal TOC}}
+
+==Results summary==
+{{excerpt|2024 Queensland state election|section=Results}}
+
+==Results by electoral district==
+
+===Algester===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Algester|Algester]]<ref>{{Cite web |date=2024-11-08 |title=2024 State General Election – Algester – District Summary |url=https://results.elections.qld.gov.au/SGE2024/algester |access-date=2024-11-08 |website=[[Electoral Commission of Queensland]] |language=en-AU}}</ref><ref>{{cite web |title=About Rhys |url=https://rhysbosleyforalgester.au/about-rhys |website=rhysbosleyforalgester.au |access-date=28 August 2025 |archive-url=https://web.archive.org/web/20241103090931/https://rhysbosleyforalgester.au/about-rhys |archive-date=3 November 2024}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Leeanne Enoch]]
+|party = Labor QLD
+|votes = 15,463
+|percentage = 45.81
+|change = -13.11
+}}
+{{Election box candidate AU party
+|candidate = Jitendra Prasad
+|party = Liberal National
+|votes = 10,871
+|percentage = 32.21
+|change = +6.87
+}}
+{{Election box candidate AU party
+|candidate = Andrea Wildin
+|party = Greens QLD
+|votes = 3,219
+|percentage = 9.54
+|change = +1.05
+}}
+{{Election box candidate AU party
+|candidate = George Maris
+|party = One Nation
+|votes = 1,603
+|percentage = 4.75
+|change = -2.5
+}}
+{{Election box candidate AU party
+|candidate = Rhys Bosley
+|party =  Independent 
+|votes = 1,560
+|percentage = 4.62
+|change = +4.62
+}}
+{{Election box candidate AU party
+|candidate = Jane Turner
+|party = Family First 2021
+|votes = 1,035
+|percentage = 3.07
+|change = +3.07
+}}
+{{Election box formal
+| votes = 33,751
+| percentage = 95.38
+| change = -0.39
+}}
+{{Election box informal
+| votes = 1,636
+| percentage = 4.62
+| change = 0.39
+}}
+{{Election box turnout
+| votes = 35,387
+| percentage = 87.94
+| change = +0.32
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Leeanne Enoch]]
+|party = Labor QLD
+|votes = 19,398
+|percentage = 57.47
+|change = -10.3
+}}
+{{Election box candidate AU party
+|candidate = Jitendra Prasad
+|party = Liberal National
+|votes = 14,353
+|percentage = 42.53
+|change = +10.3
+}}
+{{Election box hold AU party
+|winner     = Labor Qld
+|swing      = –10.3
+}}
+{{Election box end}}
+
+===Aspley===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Aspley|Aspley]]<ref>{{Cite web |date=2024-11-08 |title=2024 State General Election – Aspley – District Summary |url=https://results.elections.qld.gov.au/SGE2024/aspley |access-date=2024-11-08 |website=[[Electoral Commission of Queensland]] |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Amanda Cooper (politician)|Amanda Cooper]]
+|party = Liberal National
+|votes = 15,696
+|percentage = 43.91
+|change = +3.41
+}}
+{{Election box candidate AU party
+|candidate = [[Bart Mellish]]
+|party = Labor QLD
+|votes = 13,988
+|percentage = 39.13
+|change = -6.38
+}}
+{{Election box candidate AU party
+|candidate = Fiona Hawkins
+|party = Greens QLD
+|votes = 3,817
+|percentage = 10.68
+|change = +1.74
+}}
+{{Election box candidate AU party
+|candidate = Allan Hall
+|party = One Nation
+|votes = 1,539
+|percentage = 4.30
+|change = +0.90
+}}
+{{Election box candidate AU party
+|candidate = Wayne Capell
+|party = Family First 2021
+|votes = 707
+|percentage = 1.98
+|change = +1.98
+}}
+{{Election box formal
+| votes = 35,747
+| percentage = 96.96
+| change = -0.96
+}}
+{{Election box informal
+| votes = 1,119
+| percentage = 3.04
+| change = +0.96
+}}
+{{Election box turnout
+| votes = 36,866
+| percentage = 92.17
+| change = +1.57
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bart Mellish]]
+|party = Labor QLD
+|votes = 17,889
+|percentage = 50.04
+|change = -5.12
+}}
+{{Election box candidate AU party
+|candidate = [[Amanda Cooper (politician)|Amanda Cooper]]
+|party = Liberal National
+|votes = 17,858
+|percentage = 49.96
+|change = +5.12
+}}
+{{Election box hold AU party
+| winner = Labor Qld
+| swing = –5.12
+}}
+{{Election box end}}
+
+===Bancroft===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Bancroft|Bancroft]]<ref>{{Cite web |date=2024-11-08 |title=2024 State General Election – Bancroft – District Summary |url=https://results.elections.qld.gov.au/SGE2024/bancroft |access-date=2024-11-08 |website=[[Electoral Commission of Queensland]] |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Chris Whiting]]
+|party = Labor QLD
+|votes = 16,141 
+|percentage = 46.86
+|change = -6.74
+}}
+{{Election box candidate AU party
+|candidate = Rob Barridge
+|party = Liberal National
+|votes = 12,150
+|percentage = 35.28
+|change = +6.92
+}}
+{{Election box candidate AU party
+|candidate = Matthew Langfield
+|party = One Nation
+|votes = 2,605
+|percentage = 7.57
+|change = -1.20
+}}
+{{Election box candidate AU party
+|candidate = Gabrielle Unverzagt
+|party = Greens QLD
+|votes = 2,499
+|percentage = 7.26
+|change = +1.28
+}}
+{{Election box candidate AU party
+|candidate = Barry Grant
+|party = Independent
+|votes = 1,046
+|percentage = 3.04
+|change = -0.25
+}}
+{{Election box formal
+| votes = 34,441
+| percentage = 96.24
+| change = -0.26
+}}
+{{Election box informal
+| votes = 1,345
+| percentage = 3.76
+| change = +0.26
+}}
+{{Election box turnout
+| votes = 35,786
+| percentage = 87.91
+| change = +1.71
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Chris Whiting]]
+|party = Labor QLD
+|votes = 19,289
+|percentage = 56.01
+|change = -6.79
+}}
+{{Election box candidate AU party
+|candidate = Rob Barridge
+|party = Liberal National
+|votes = 15,152
+|percentage = 43.99
+|change = +6.79
+}}
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = –6.79
+}}
+{{Election box end}}
+
+===Barron River===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Barron River|Barron River]]<ref>{{Cite web |date=2024-11-13 |title=2024 State General Election – Barron River – District Summary |url=https://results.elections.qld.gov.au/SGE2024/barronriver |access-date=2024-11-17 |website=[[Electoral Commission of Queensland]] |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bree James]]
+|party = Liberal National
+|votes = 13,612
+|percentage = 39.72
+|change = +1.12
+}}
+{{Election box candidate AU party
+|candidate = [[Craig Crawford (politician)|Craig Crawford]]
+|party = Labor QLD
+|votes = 11,208
+|percentage = 32.71
+|change = -6.79
+}}
+{{Election box candidate AU party
+|candidate = Denise Crew
+|party = Greens QLD
+|votes = 3,564
+|percentage = 10.40
+|change = -2.70
+}}
+{{Election box candidate AU party
+|candidate = Peter Eicens
+|party = One Nation
+|votes = 3,032
+|percentage = 8.85
+|change = +2.95
+}}
+{{Election box candidate AU party
+|candidate = Ben Campbell
+|party = Katter's Australian Party
+|votes = 2,851
+|percentage = 8.32
+|change = +8.32
+}}
+{{Election box formal
+| votes = 34,267
+| percentage = 95.95
+| change = -0.79
+}}
+{{Election box informal
+| votes = 1,448
+| percentage = 4.05
+| change = +0.79
+}}
+{{Election box turnout
+| votes = 35,715
+| percentage = 86.23
+| change = -0.30
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bree James]]
+|party = Liberal National
+|votes = 18,403
+|percentage = 53.70
+|change = +6.76
+}}
+{{Election box candidate AU party
+|candidate = [[Craig Crawford (politician)|Craig Crawford]]
+|party = Labor QLD
+|votes = 15,864
+|percentage = 46.30
+|change = -6.76
+}}
+{{Election box gain AU party
+| winner = Liberal National
+| loser = Labor Qld
+| swing = +6.76
+}}
+{{Election box end}}
+
+===Bonney===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Bonney|Bonney]]<ref>{{Cite web |date=2024-11-13 |title=2024 State General Election – Bonney – District Summary |url=https://results.elections.qld.gov.au/SGE2024/bonney |access-date=2024-11-17 |website=[[Electoral Commission of Queensland]] |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sam O'Connor]]
+|party = Liberal National
+|votes = 16,560
+|percentage = 54.32
+|change = +1.06
+}}
+{{Election box candidate AU party
+|candidate = Kyle Kelly-Collins
+|party = Labor QLD
+|votes = 7,988
+|percentage = 26.20
+|change = -5.87
+}}
+{{Election box candidate AU party
+|candidate = Amin Javanmard
+|party = Greens QLD
+|votes = 2,880
+|percentage = 9.45
+|change = +1.75
+}}
+{{Election box candidate AU party
+|candidate = Scott Philip
+|party = One Nation
+|votes = 2,305
+|percentage = 7.56
+|change = +3.69
+}}
+{{Election box candidate AU party
+|candidate = Maria Theresia Rossouw
+|party = Family First 2021
+|votes = 752
+|percentage = 2.47
+|change = +2.47
+}}
+{{Election box formal
+| votes = 30,485
+| percentage = 95.26
+| change = -0.97
+}}
+{{Election box informal
+| votes = 795
+| percentage = 4.5
+| change = +0.97
+}}
+{{Election box turnout
+| votes = 32,002
+| percentage = 84.30
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Sam O'Connor]]
+|party = Liberal National
+|votes = 19,409
+|percentage = 63.67
+|change = +3.60
+}}
+{{Election box candidate AU party
+|candidate = Kyle Kelly-Collins
+|party = Labor QLD
+|votes = 11,076
+|percentage = 36.33
+|change = -3.60
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +3.60
+}}
+{{Election box end}}
+
+===Broadwater===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Broadwater|Broadwater]]<ref>{{Cite web |date=2024-11-13 |title=2024 State General Election – Broadwater – District Summary |url=https://results.elections.qld.gov.au/SGE2024/broadwater |access-date=2024-11-17 |website=[[Electoral Commission of Queensland]] |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Crisafulli]]
+|party = Liberal National
+|votes = 20,916
+|percentage = 63.99
+|change = +4.40
+}}
+{{Election box candidate AU party
+|candidate = Tamika Hicks
+|party = Labor QLD
+|votes = 7,022
+|percentage = 21.48
+|change = -5.05
+}}
+{{Election box candidate AU party
+|candidate = Steven Whitehead
+|party = One Nation
+|votes = 2,244
+|percentage = 6.87
+|change = +0.94
+}}
+{{Election box candidate AU party
+|candidate = Simon Margan
+|party = Greens QLD
+|votes = 1,615
+|percentage = 4.94
+|change = -0.28
+}}
+
+{{Election box candidate AU party
+|candidate = Peter Edwards
+|party = Family First 2021
+|votes = 889
+|percentage = 2.72
+|change = +2.72
+}}
+{{Election box formal
+| votes = 32,686
+| percentage = 96.70
+| change = -0.09
+}}
+{{Election box informal
+| votes = 1,114
+| percentage = 3.30
+| change = +0.09
+}}
+{{Election box turnout
+| votes = 33,800
+| percentage = 88.42
+| change = -0.73
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Crisafulli]]
+|party = Liberal National
+|votes = 23,311
+|percentage = 71.32
+|change = +4.75
+}}
+{{Election box candidate AU party
+|candidate = Tamika Hicks
+|party = Labor QLD
+|votes = 9,375
+|percentage = 28.68
+|change = -4.75
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +4.75
+}}
+{{Election box end}}
+
+===Buderim===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Buderim|Buderim]]<ref>{{Cite web |date=2024-11-13 |title=2024 State General Election – Buderim – District Summary |url=https://results.elections.qld.gov.au/SGE2024/buderim |access-date=2024-11-17 |website=[[Electoral Commission of Queensland]] |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Brent Mickelberg]]
+|party = Liberal National
+|votes = 17,670
+|percentage = 48.87
+|change = +6.37
+}}
+{{Election box candidate AU party
+|candidate = Adrian Burke
+|party = Labor QLD
+|votes = 9,778
+|percentage = 27.04
+|change = -1.26
+}}
+{{Election box candidate AU party
+|candidate = Deborah Moseley
+|party = Greens QLD
+|votes = 4,190
+|percentage = 11.59
+|change = +0.79
+}}
+{{Election box candidate AU party
+|candidate = Ryan Beall
+|party = One Nation
+|votes = 2,493 
+|percentage = 6.89
+|change = +2.19
+}}
+{{Election box candidate AU party
+|candidate = Shaun Sandow
+|party = Legalise Cannabis QLD
+|votes = 2,027
+|percentage = 5.61
+|change = +5.61
+}}
+{{Election box formal
+| votes = 36,158
+| percentage = 96.60
+| change = -0.83
+}}
+{{Election box informal
+| votes = 1,271
+| percentage = 3.40
+| change = +0.83
+}}
+{{Election box turnout
+| votes = 37,429
+| percentage = 89.20
+| change = +0.07
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Brent Mickelberg]]
+|party = Liberal National
+|votes = 21,436
+|percentage = 59.28
+|change = +3.99
+}}
+{{Election box candidate AU party
+|candidate = Adrian Burke
+|party = Labor QLD
+|votes = 14,722
+|percentage = 40.72
+|change = -3.99
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +3.99
+}}
+{{Election box end}}
+
+===Bulimba===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Bulimba|Bulimba]]<ref>{{Cite web |author= Electoral Commission of Queensland |date=2024-11-13 |title=2024 State General Election – Bulimba – District Summary |url=https://results.elections.qld.gov.au/SGE2024/bulimba |access-date=2024-11-18 |website=results.elections.qld.gov.au |language=en}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Di Farmer]]
+|party = Labor QLD
+|votes = 15,560
+|percentage = 42.11
+|change = -6.12
+}}
+{{Election box candidate AU party
+|candidate = Laura Wong
+|party = Liberal National
+|votes = 13,469
+|percentage = 36.45
+|change = +2.26
+}}
+{{Election box candidate AU party
+|candidate = Linda Barry
+|party = Greens QLD
+|votes = 6,095
+|percentage = 16.50
+|change = +3.08
+}}
+{{Election box candidate AU party
+|candidate = Jonathon Andrade
+|party = One Nation
+|votes = 1126
+|percentage = 3.05
+|change = +0.79
+}}
+{{Election box candidate AU party
+|candidate = Matthew Bellina
+|party = Independent
+|votes = 698
+|percentage = 1.89
+|change = +1.89
+}}
+{{Election box formal
+| votes = 36,948
+| percentage = 97.68
+| change = -0.42
+}}
+{{Election box informal
+| votes = 876
+| percentage = 2.32
+| change = +0.42
+}}
+{{Election box turnout|votes=37,824|percentage=90.21|change=+0.68}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Di Farmer]]
+|party = Labor QLD
+|votes = 21,486
+|percentage = 58.15
+|change = -3.24
+}}
+{{Election box candidate AU party
+|candidate = Laura Wong
+|party = Liberal National
+|votes = 15,462
+|percentage = 41.85
+|change = +3.24
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –3.24
+}}
+{{Election box end}}
+
+===Bundaberg===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Bundaberg|Bundaberg]]<ref>{{Cite web |author= Electoral Commission of Queensland |date=2024-11-13 |title=2024 State General Election – Bundaberg – District Summary |url=https://results.elections.qld.gov.au/SGE2024/bundaberg |access-date=2024-11-18 |website=results.elections.qld.gov.au |language=en}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tom Smith (Queensland politician)|Tom Smith]]
+|party = Labor QLD
+|votes = 13,253
+|percentage = 41.47
+|change = -1.73
+}}
+{{Election box candidate AU party
+|candidate = Bree Watson
+|party = Liberal National
+|votes = 12,262
+|percentage = 38.37
+|change = -3.17
+}}
+{{Election box candidate AU party
+|candidate = Alberto Carvalho
+|party = One Nation
+|votes = 2,451
+|percentage = 7.67
+|change = +1.87
+}}
+{{Election box candidate AU party
+|candidate = Ian Zunker
+|party = Legalise Cannabis QLD
+|votes = 1,857
+|percentage = 5.81
+|change = +0.31
+}}
+{{Election box candidate AU party
+|candidate = Nat Baker
+|party = Greens QLD
+|votes = 1,089
+|percentage = 3.41
+|change = +0.21
+}}
+{{Election box candidate AU party
+|candidate = Geoff Warham
+|party = Independent
+|votes = 603
+|percentage = 1.89
+|change = +1.89
+}}
+{{Election box candidate AU party
+|candidate = [[Alan Corbett]]
+|party = Independent
+|votes = 442
+|percentage = 1.38
+|change = +1.38
+}}
+{{Election box formal
+| votes = 31,957
+| percentage = 95.02
+| change = -1.46
+}}
+{{Election box informal
+| votes = 1,676
+| percentage = 4.98
+| change = +1.46
+}}
+{{Election box turnout
+| votes = 33,633
+| percentage = 88.57
+| change = -0.33
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tom Smith (Queensland politician)|Tom Smith]]
+|party = Labor QLD
+|votes = 16,460
+|percentage = 51.51
+|change = +1.51
+}}
+{{Election box candidate AU party
+|candidate = Bree Watson
+|party = Liberal National
+|votes = 15,497
+|percentage = 48.49
+|change = -1.51
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = +1.51
+}}
+{{Election box end}}
+
+===Bundamba===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Bundamba|Bundamba]]<ref>{{Cite web |author= Electoral Commission of Queensland |date=2024-11-13 |title=2024 State General Election – Bundamba – District Summary |url=https://results.elections.qld.gov.au/SGE2024/bundamba |access-date=2024-11-18 |website=results.elections.qld.gov.au |language=en}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Lance McCallum]]
+|party = Labor QLD
+|votes = 15,326
+|percentage = 43.66
+|change = -12.24
+}}
+{{Election box candidate AU party
+|candidate = Carl Mutzelberg
+|party = Liberal National
+|votes = 8,872
+|percentage = 25.27
+|change = +10.27
+}}
+{{Election box candidate AU party
+|candidate = Tracey Nayler
+|party = Greens QLD
+|votes = 3,743
+|percentage = 10.66
+|change = +0.36
+}}
+{{Election box candidate AU party
+|candidate = Kelvin Brown
+|party = One Nation
+|votes = 3,011
+|percentage = 8.58
+|change = -6.32
+}}
+{{Election box candidate AU party
+|candidate = Clive Brazier
+|party = Legalise Cannabis QLD
+|votes = 1,612
+|percentage = 4.59
+|change = +4.59
+}}
+{{Election box candidate AU party
+|candidate = Jeremy Williams
+|party = Family First 2021
+|votes = 1,150
+|percentage = 3.28
+|change = +3.28
+}}
+{{Election box candidate AU party
+|candidate = Angela Lowery
+|party = Animal Justice
+|votes = 808
+|percentage = 2.30
+|change = -1.30
+}}
+{{Election box candidate AU party
+|candidate = Edward Carroll
+|party =  [[Australian Progressives|Independent Progressives]]
+|party style = australian progressives
+|votes = 582
+|percentage = 1.66
+|change = +1.66
+}}
+{{Election box formal
+| votes = 35,104
+| percentage = 93.86
+| change = -1.91
+}}
+{{Election box informal
+| votes = 2,296
+| percentage = 6.14
+| change = +1.91
+}}
+{{Election box turnout
+| votes = 37,400
+| percentage = 82.25
+| change = -1.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lance McCallum]]
+|party = Labor QLD
+|votes = 22,396
+|percentage = 63.80
+|change = -7.40
+}}
+{{Election box candidate AU party
+|candidate = Carl Mutzelberg
+|party = Liberal National
+|votes = 12,708
+|percentage = 36.20 
+|change = +7.40
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –7.40
+}}
+{{Election box end}}
+
+===Burdekin===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Burdekin|Burdekin]]<ref>{{Cite web |author= Electoral Commission of Queensland |date=2024-11-13 |title=2024 State General Election – Burdekin – District Summary |url=https://results.elections.qld.gov.au/SGE2024/burdekin |access-date=2024-11-18 |website=results.elections.qld.gov.au |language=en}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dale Last]]
+|party = Liberal National
+|votes = 16,035
+|percentage = 52.00
+|change = +12.30
+}}
+{{Election box candidate AU party
+|candidate = Anne Baker
+|party = Labor QLD
+|votes = 8,102
+|percentage = 26.27
+|change = -5.43
+}}
+{{Election box candidate AU party
+|candidate = Daniel Carroll
+|party = Katter's Australian
+|votes = 2,630
+|percentage = 8.53
+|change = -5.67
+}}
+{{Election box candidate AU party
+|candidate = Andrew Elborne
+|party = One Nation
+|votes = 2,342
+|percentage = 7.59
+|change = +0.59
+}}
+{{Election box candidate AU party
+|candidate = Amanda Nickson
+|party = Family First 2021
+|votes = 922
+|percentage = 2.99
+|change = +2.99
+}}
+{{Election box candidate AU party
+|candidate = Ben Watkin
+|party = Greens QLD
+|votes = 808
+|percentage = 2.62
+|change = +0.62
+}}
+{{Election box formal
+| votes = 30,839
+| percentage = 96.67
+| change = -0.04
+}}
+{{Election box informal
+| votes = 1,061
+| percentage = 3.33
+| change = +0.04
+}}
+{{Election box turnout
+| votes = 31,900
+| percentage = 87.55
+| change = -0.41
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Dale Last]]
+|party = Liberal National
+|votes = 20,293
+|percentage = 65.80 
+|change = +8.75
+
+}}
+{{Election box candidate AU party
+|candidate = Anne Baker
+|party = Labor QLD
+|votes = 10,546
+|percentage = 34.20
+|change = -8.75
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +8.75
+}}
+{{Election box end}}
+
+===Burleigh===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Burleigh|Burleigh]]<ref>{{Cite web |date=2024-10-27 |title=Burleigh – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/burl|access-date=2024-10-29 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Hermann Vorster]]
+|party = Liberal National
+|votes = 15,002
+|percentage = 49.81
+|change = +10.10
+}}
+{{Election box candidate AU party
+|candidate = Claire Carlin
+|party = Labor QLD
+|votes = 7,370
+|percentage = 24.47
+|change = −11.40
+}}
+{{Election box candidate AU party
+|candidate = Hunter Grove-McGrath
+|party = Greens QLD
+|votes = 2,511
+|percentage = 8.34
+|change = −0.97
+}}
+{{Election box candidate AU party
+|candidate = Cathy Osborne
+|party = Libertarian
+|votes = 1,616
+|percentage = 5.36
+|change = +5.36
+}}
+{{Election box candidate AU party
+|candidate = Eliot Tasses
+|party = One Nation
+|votes = 1,315
+|percentage = 4.36
+|change = −2.79
+}}
+{{Election box candidate AU party
+|candidate = [[Jason Gann]]
+|party = Legalise Cannabis QLD
+|votes = 996
+|percentage = 3.31
+|change = −0.36
+}}
+{{Election box candidate AU party
+|candidate = Amelia Dunn
+|party = Animal Justice
+|votes = 878
+|percentage = 2.91
+|change = −0.30
+}}
+{{Election box candidate AU party
+|candidate = Neena Tester
+|party = Family First 2021
+|votes = 433
+|percentage = 1.44
+|change = +1.44
+}}
+{{Election box formal
+| votes = 30,121
+| percentage = 93.99
+| change = −1.81
+}}
+{{Election box informal
+| votes = 1,926
+| percentage = 6.01
+| change = +1.81
+}}
+{{Election box turnout
+| votes = 32,047
+| percentage = 84.31
+| change = −1.19
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Hermann Vorster]]
+|party = Liberal National
+|votes = 18,902
+|percentage = 62.75
+|change = +11.54
+}}
+{{Election box candidate AU party
+|candidate = Claire Carlin
+|party = Labor QLD
+|votes = 11,219
+|percentage = 37.25
+|change = -11.54
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +11.54
+}}
+{{Election box end}}
+
+===Burnett===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Burnett|Burnett]]<ref>{{Cite web |date=2024-10-27 |title=Burnett – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/burl|access-date=2024-10-29 |website=abc.net.au |language=en-AU}}</ref><ref>{{Cite web |author= Electoral Commission of Queensland |date=2024-11-07 |title=Electoral Commission of Queensland |url=https://results.elections.qld.gov.au/SGE2024/burnett/preference |access-date=2024-11-07 |website=results.elections.qld.gov.au |language=en}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|party = Liberal National
+|votes = 18,247
+|percentage = 50.07
+|change = +1.46
+}}
+{{Election box candidate AU party
+|candidate = Kerri Morgan
+|party = Labor QLD
+|votes = 9,202
+|percentage = 25.25
+|change = -5.46
+}}
+{{Election box candidate AU party
+|candidate = Arno Blank
+|party = One Nation
+|votes = 4,716
+|percentage = 12.94
+|change = +3.96
+}}
+{{Election box candidate AU party
+|candidate = Malcolm Parry
+|party = Legalise Cannabis QLD
+|votes = 1,778
+|percentage = 4.88
+|change = +4.88
+}}
+{{Election box candidate AU party
+|candidate = Esther Vale
+|party = Greens QLD
+|votes = 1,375
+|percentage = 3.77
+|change = -0.78
+}}
+{{Election box candidate AU party
+|candidate = Paul Hudson
+|party = Independent
+|votes = 1,128
+|percentage = 3.09
+|change = -1.15{{efn|Compared to results as a [[Katter's Australian Party]] candidate at the [[Results of the 2020 Queensland state election#Burnett|2020 election]].}}
+}}
+{{Election box formal
+| votes = 36,446
+| percentage = 95.70
+| change =-0.31 
+}}
+{{Election box informal
+| votes = 1,639
+| percentage = 4.30
+| change =+0.31 
+}}
+{{Election box turnout|votes=38,085|percentage=90.62|change=-0.81}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|party = Liberal National
+|votes = 23,843
+|percentage = 65.42
+|change = +4.63
+}}
+{{Election box candidate AU party
+|candidate = Kerri Morgan
+|party = Labor QLD
+|votes = 12,603
+|percentage = 34.58
+|change = -4.63
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +4.63
+}}
+{{Election box end}}
+
+===Cairns===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Cairns|Cairns]]<ref>{{Cite web |date=2024-10-27 |title=Cairns – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/cair|access-date=2024-10-29 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Healy (politician)|Michael Healy]]
+|party = Labor QLD
+|votes = 10,900
+|percentage = 36.07
+|change = −8.13
+}}
+{{Election box candidate AU party
+|candidate = Yolonde Entsch
+|party = Liberal National
+|votes = 9,796
+|percentage = 32.41
+|change = −4.07
+}}
+{{Election box candidate AU party
+|candidate = Geena Court
+|party = One Nation
+|votes = 5,099
+|percentage = 16.87
+|change = +10.94
+}}
+{{Election box candidate AU party
+|candidate = Josh Holt
+|party = Greens QLD
+|votes = 3,390
+|percentage = 11.22
+|change = +1.40
+}}
+{{Election box candidate AU party
+|candidate = Shane Cuthbert
+|party = Independent
+|votes = 1,037
+|percentage = 3.43
+|change = +3.43
+}}
+{{Election box formal
+| votes = 30,222
+| percentage = 95.97
+| change = −0.49
+}}
+{{Election box informal
+| votes = 1,268
+| percentage = 4.03
+| change = +0.49
+}}
+{{Election box turnout
+| votes = 31,490
+| percentage = 79.74
+| change = −1.40
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Michael Healy (politician)|Michael Healy]]
+|party = Labor QLD
+|votes = 15,860
+|percentage = 52.48
+|change = −3.11
+}}
+{{Election box candidate AU party
+|candidate = Yolonde Entsch
+|party = Liberal National
+|votes = 14,362
+|percentage = 47.52
+|change = +3.11
+}}
+{{Election box hold AU party
+|winner     = Labor Qld
+|swing      = −3.11
+}}
+{{Election box end}}
+
+===Callide===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Callide|Callide]]<ref>{{Cite web |date=2024-10-27 |title=Callide – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/call|access-date=2024-10-30 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bryson Head]]
+|party = Liberal National
+|votes = 17,917
+|percentage = 56.88
+|change = −0.32
+}}
+{{Election box candidate AU party
+|candidate = Samantha Dendle
+|party = Labor QLD
+|votes = 5,611
+|percentage = 17.81
+|change = −7.90
+}}
+{{Election box candidate AU party
+|candidate = Chris O'Callaghan
+|party = One Nation
+|votes = 4,978
+|percentage = 15.80
+|change = +15.80
+}}
+{{Election box candidate AU party
+|candidate = Matthew Passant
+|party = Greens QLD
+|votes = 1,279
+|percentage = 4.06
+|change = +0.11
+}}
+{{Election box candidate AU party
+|candidate = John Whittle
+|party = Family First 2021
+|votes = 912
+|percentage = 2.90
+|change = +2.90
+}}
+{{Election box candidate AU party
+|candidate = Duncan Scott
+|party = Independent
+|votes = 804
+|percentage = 2.55
+|change = +2.55
+}}
+{{Election box formal
+| votes = 31,501
+| percentage = 96.49
+| change = −0.55
+}}
+{{Election box informal
+| votes = 1,147
+| percentage = 3.51
+| change = +0.55
+}}
+{{Election box turnout
+| votes = 32,648
+| percentage = 89.49
+| change = +1.25
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bryson Head]]
+|party = Liberal National
+|votes = 23,053
+|percentage = 73.18
+|change = +7.35
+}}
+{{Election box candidate AU party
+|candidate = Samantha Dendle
+|party = Labor QLD
+|votes = 8,448
+|percentage = 26.82
+|change = -7.35
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +7.35
+}}
+{{Election box end}}
+
+===Caloundra===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Caloundra|Caloundra]]<ref>{{Cite web |date=2024-10-27 |title=Caloundra – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/calo |access-date=2024-10-27 |website=abc.net.au |language=en-AU}}</ref><ref>{{Cite web |last=Queensland |first=Electoral Commission of |date=2019-07-01 |title=Electoral Commission of Queensland |url=https://results.elections.qld.gov.au/SGE2024/caloundra/preliminary |access-date=2024-10-27 |website=results.elections.qld.gov.au |language=en}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kendall Morton]]
+|party = lnp
+|votes = 16,771
+|percentage = 43.10
+|change = +5.40
+}}
+{{Election box candidate AU party
+|candidate = [[Jason Hunt]]
+|party = labor qld
+|votes = 13,986
+|percentage = 35.95
+|change = −5.36
+}}
+{{Election box candidate AU party
+|candidate = Peta Higgs
+|party = greens qld
+|votes = 3,237
+|percentage = 8.32
+|change = −1.79
+}}
+{{Election box candidate AU party
+|candidate = Ben Storch
+|party = one nation
+|votes = 2,388
+|percentage = 6.14
+|change = −0.05
+}}
+{{Election box candidate AU party
+|candidate = Allison McMaster
+|party = legalise cannabis qld
+|votes = 1,406
+|percentage = 3.61
+|change = +3.61
+}}
+{{Election box candidate AU party
+|candidate = Pamela Mariko
+|party = animal justice
+|votes = 633
+|percentage = 1.63
+|change = +1.63
+}}
+{{Election box candidate AU party
+|candidate = Mike Jessop
+|party = independent
+|votes = 486
+|percentage = 1.25
+|change = +0.49
+}}
+{{Election box formal
+|votes = 38,907
+|percentage = 95.10
+|change = −0.49
+}}
+{{Election box informal
+|votes = 2,004
+|percentage = 4.90
+|change = +0.49
+}}
+{{Election box turnout
+|votes = 40,911
+|percentage = 89.43
+|change = +1.27
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Kendall Morton]]
+|party = lnp
+|votes = 20,159
+|percentage = 51.81
+|change = +4.32
+}}
+{{Election box candidate AU party
+|candidate = [[Jason Hunt]]
+|party = labor qld
+|votes = 18,748
+|percentage = 48.19
+|change = −4.32
+}}
+{{Election box gain with party link
+| winner = Liberal National Party of Queensland
+| loser = Australian Labor Party (Queensland Branch)
+|swing = +4.32
+}}
+{{Election box end}}
+
+===Capalaba===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Capalaba|Capalaba]]<ref>{{Cite web |date=2024-10-27 |title=Capalaba – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/capa|access-date=2024-10-30 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Russell Field]]
+|party = Liberal National
+|votes = 14,665
+|percentage = 44.39
+|change = +13.48
+}}
+{{Election box candidate AU party
+|candidate = [[Don Brown (Australian politician)|Don Brown]]
+|party = Labor QLD
+|votes = 12,132
+|percentage = 36.73
+|change = −11.48
+}}
+{{Election box candidate AU party
+|candidate = Donna Weston
+|party = Greens QLD
+|votes = 3,869
+|percentage = 11.71
+|change = +3.76
+}}
+{{Election box candidate AU party
+|candidate = David Schmid
+|party = One Nation
+|votes = 2,368
+|percentage = 7.17
+|change = +1.98
+}}
+{{Election box formal
+| votes = 33,034
+| percentage = 96.75
+| change = +0.56
+}}
+{{Election box informal
+| votes = 1,109
+| percentage = 3.25
+| change = −0.56
+}}
+{{Election box turnout
+| votes = 34,143
+| percentage = 90.82
+| change = +0.45
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Russell Field]]
+|party = Liberal National
+|votes = 17,159
+|percentage = 51.94
+|change = +11.75
+}}
+{{Election box candidate AU party
+|candidate = [[Don Brown (Australian politician)|Don Brown]]
+|party = Labor QLD
+|votes = 15,875
+|percentage = 48.06
+|change = −11.75
+}}
+{{Election box gain with party link
+| winner = Liberal National Party of Queensland
+| loser = Australian Labor Party (Queensland Branch)
+|swing = +11.75
+}}
+{{Election box end}}
+
+===Chatsworth===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Chatsworth|Chatsworth]]<ref>{{Cite web |date=2024-10-27 |title=Chatsworth – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/chat|access-date=2024-10-30 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Minnikin]]
+|party = Liberal National
+|votes = 17,309
+|percentage = 52.54
+|change = +6.25
+}}
+{{Election box candidate AU party
+|candidate = Lisa O'Donnell
+|party = Labor QLD
+|votes = 10,331
+|percentage = 31.36
+|change = −8.23
+}}
+{{Election box candidate AU party
+|candidate = James Smart
+|party = Greens QLD
+|votes = 3,479
+|percentage = 10.56
+|change = +1.24
+}}
+{{Election box candidate AU party
+|candidate = Jasmine Harte
+|party = One Nation
+|votes = 1,031
+|percentage = 3.13
+|change = +0.07
+}}
+{{Election box candidate AU party
+|candidate = Eliza Campbell
+|party = Family First 2021
+|votes = 796
+|percentage = 2.41
+|change = +2.41
+}}
+{{Election box formal
+| votes = 32,946
+| percentage = 97.39
+| change = −0.14
+}}
+{{Election box informal
+| votes = 884
+| percentage = 2.61
+| change = +0.14
+}}
+{{Election box turnout
+| votes = 33,830
+| percentage = 91.85
+| change = +1.10
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Steve Minnikin]]
+|party = Liberal National
+|votes = 19,264
+|percentage = 58.47
+|change = +7.18
+}}
+{{Election box candidate AU party
+|candidate = Lisa O'Donnell
+|party = Labor QLD
+|votes = 13,682
+|percentage = 41.53
+|change = −7.18
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +7.18
+}}
+{{Election box end}}
+
+===Clayfield===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Clayfield|Clayfield]]<ref>{{Cite web |date=2024-10-27 |title=Clayfield – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/clay|access-date=2024-10-30 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Nicholls]]
+|party = Liberal National
+|votes = 17,591
+|percentage = 47.37
+|change = +1.48
+}}
+{{Election box candidate AU party
+|candidate = Belle Brookfield
+|party = Labor QLD
+|votes = 10,905
+|percentage = 29.37
+|change = −2.67
+}}
+{{Election box candidate AU party
+|candidate = Jaimyn Mayer
+|party = Greens QLD
+|votes = 6,490
+|percentage = 17.48
+|change = −0.13
+}}
+{{Election box candidate AU party
+|candidate = Michelle Wilde
+|party = One Nation
+|votes = 1,202
+|percentage = 3.24
+|change = +0.89
+}}
+{{Election box candidate AU party
+|candidate = Nick Buick
+|party = Libertarian
+|votes = 943
+|percentage = 2.54
+|change = +2.54
+}}
+{{Election box formal
+| votes = 37,131
+| percentage = 98.00
+| change = +0.02
+}}
+{{Election box informal
+| votes = 758
+| percentage = 2.00
+| change = −0.02
+}}
+{{Election box turnout
+| votes = 37,889
+| percentage = 89.36
+| change = +1.00
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim Nicholls]]
+|party = Liberal National
+|votes = 19,881
+|percentage = 53.54
+|change = +1.99
+}}
+{{Election box candidate AU party
+|candidate = Belle Brookfield
+|party = Labor QLD
+|votes = 17,250
+|percentage = 46.46
+|change = −1.99
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +1.99
+}}
+{{Election box end}}
+
+===Condamine===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Condamine|Condamine]]<ref>{{Cite web |date=2024-10-27 |title=Condamine – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/cond|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Pat Weir]]
+|party = Liberal National
+|votes = 22,562
+|percentage = 60.12
+|change = +5.46
+}}
+{{Election box candidate AU party
+|candidate = Ben Whibley-Faulkner
+|party = Labor QLD
+|votes = 6,685
+|percentage = 17.81
+|change = −5.21
+}}
+{{Election box candidate AU party
+|candidate = Clay Harland
+|party = One Nation
+|votes = 4,122
+|percentage = 10.98
+|change = −4.67
+}}
+{{Election box candidate AU party
+|candidate = Alan Hughes
+|party = Family First 2021
+|votes = 2,086
+|percentage = 5.56
+|change = +5.56
+}}
+{{Election box candidate AU party
+|candidate = Ellisa Parker
+|party = Greens QLD
+|votes = 2,074
+|percentage = 5.53
+|change = +0.62
+}}
+{{Election box formal
+| votes = 37,529
+| percentage = 96.62
+| change = −0.52
+}}
+{{Election box informal
+| votes = 1,312
+| percentage = 3.38
+| change = +0.52
+}}
+{{Election box turnout
+| votes = 38,841
+| percentage = 91.92
+| change = +0.13
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Pat Weir]]
+|party = Liberal National
+|votes = 27,620
+|percentage = 73.60
+|change = +4.40
+}}
+{{Election box candidate AU party
+|candidate = Ben Whibley-Faulkner
+|party = Labor QLD
+|votes = 9,909
+|percentage = 26.40
+|change = −4.40
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +4.40
+}}
+{{Election box end}}
+
+===Cook===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Cook|Cook]]<ref>{{Cite web |date=2024-10-27 |title=Cook – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/cook|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Cynthia Lui]]
+|party = Labor QLD
+|votes = 8,744
+|percentage = 33.34
+|change = −6.68
+}}
+{{Election box candidate AU party
+|candidate = [[David Kempton]]
+|party = Liberal National
+|votes = 8,728
+|percentage = 33.28
+|change = +9.18
+}}
+{{Election box candidate AU party
+|candidate = Duane Amos
+|party = Katter's Australian
+|votes = 5,158
+|percentage = 19.67
+|change = +2.45
+}}
+{{Election box candidate AU party
+|candidate = Peter Campion
+|party = One Nation
+|votes = 1,832
+|percentage = 6.98
+|change = +0.35
+}}
+{{Election box candidate AU party
+|candidate = Troy Miller
+|party = Greens QLD
+|votes = 1,765
+|percentage = 6.73
+|change = +1.69
+}}
+{{Election box formal
+| votes = 26,227
+| percentage = 95.72
+| change = +0.03
+}}
+{{Election box informal
+| votes = 1,172
+| percentage = 4.28
+| change = −0.03
+}}
+{{Election box turnout
+| votes = 27,399
+| percentage = 74.88
+| change = −4.91
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Kempton]]
+|party = Liberal National
+|votes = 14,419
+|percentage = 54.98
+|change = +11.24
+}}
+{{Election box candidate AU party
+|candidate = [[Cynthia Lui]]
+|party = Labor QLD
+|votes = 11,808
+|percentage = 45.02
+|change = −11.24
+}}
+{{Election box gain with party link
+| winner = Liberal National Party of Queensland
+| loser = Australian Labor Party (Queensland Branch)
+|swing = +11.24
+}}
+{{Election box end}}
+
+===Coomera===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Coomera|Coomera]]<ref>{{Cite web |date=2024-10-27 |title=Coomera – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/coom|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Crandon]]
+|party = Liberal National
+|votes = 19,108
+|percentage = 44.35
+|change = +4.38
+}}
+{{Election box candidate AU party
+|candidate = Chris Johnson
+|party = Labor QLD
+|votes = 11,897
+|percentage = 27.61
+|change = −8.69
+}}
+{{Election box candidate AU party
+|candidate = Nick Muir
+|party = One Nation
+|votes = 4,575
+|percentage = 10.62
+|change = +2.30
+}}
+{{Election box candidate AU party
+|candidate = Stuart Fletcher
+|party = Greens QLD
+|votes = 2,847
+|percentage = 6.61
+|change = −1.61
+}}
+{{Election box candidate AU party
+|candidate = Suzette Luyken
+|party = Legalise Cannabis QLD
+|votes = 2,667
+|percentage = 6.19
+|change = +6.19
+}}
+{{Election box candidate AU party
+|candidate = Nathan O'Brien
+|party = Family First 2021
+|votes = 1,993
+|percentage = 4.62
+|change = +4.62
+}}
+{{Election box formal
+| votes = 43,087
+| percentage = 95.16
+| change = +0.06
+}}
+{{Election box informal
+| votes = 2,193
+| percentage = 4.84
+| change = −0.06
+}}
+{{Election box turnout
+| votes = 45,280
+| percentage = 84.03
+| change = −0.30
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Michael Crandon]]
+|party = Liberal National
+|votes = 25,866
+|percentage = 60.03
+|change = +8.95
+}}
+{{Election box candidate AU party
+|candidate = Chris Johnson
+|party = Labor QLD
+|votes = 17,221
+|percentage = 39.97
+|change = −8.95
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +8.95
+}}
+{{Election box end}}
+
+===Cooper===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Cooper|Cooper]]<ref>{{Cite web |date=2024-10-27 |title=Cooper – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/coop|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jonty Bush]]
+|party = Labor QLD
+|votes = 12,941
+|percentage = 37.17
+|change = +3.07
+}}
+{{Election box candidate AU party
+|candidate = Raewyn Bailey
+|party = Liberal National
+|votes = 11,889
+|percentage = 34.15
+|change = +0.71
+}}
+{{Election box candidate AU party
+|candidate = Katinka Winston-Allom
+|party = Greens QLD
+|votes = 8,878
+|percentage = 25.50
+|change = −4.13
+}}
+{{Election box candidate AU party
+|candidate = Susan Ventnor
+|party = One Nation
+|votes = 746
+|percentage = 2.14
+|change = +0.40
+}}
+{{Election box candidate AU party
+|candidate = Donna Gallehawk
+|party = Family First 2021
+|votes = 361
+|percentage = 1.04
+|change = +1.04
+}}
+{{Election box formal
+| votes = 34,815
+| percentage = 98.23
+| change = −0.47
+}}
+{{Election box informal
+| votes = 627
+| percentage = 1.77
+| change = +0.47
+}}
+{{Election box turnout
+| votes = 35,442
+| percentage = 91.74
+| change = +0.29
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jonty Bush]]
+|party = Labor QLD
+|votes = 21,296
+|percentage = 61.17
+|change = +0.68
+}}
+{{Election box candidate AU party
+|candidate = Raewyn Bailey
+|party = Liberal National
+|votes = 13,519
+|percentage = 38.83
+|change = −0.68
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = +0.68
+}}
+{{Election box end}}
+
+===Currumbin===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Currumbin|Currumbin]]<ref>{{Cite web |date=2024-10-27 |title=Currumbin – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/curr|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Laura Gerber]]
+|party = Liberal National
+|votes = 14,328
+|percentage = 47.86
+|change = +7.62
+}}
+{{Election box candidate AU party
+|candidate = Nathan Fleury
+|party = Labor QLD
+|votes = 7,164
+|percentage = 23.93
+|change = −10.79
+}}
+{{Election box candidate AU party
+|candidate = Kath Down
+|party = Independent
+|votes = 2,939
+|percentage = 9.82
+|change = +9.82
+}}
+{{Election box candidate AU party
+|candidate = Braden Smith
+|party = Greens QLD
+|votes = 2,854
+|percentage = 9.53
+|change = −0.34
+}}
+{{Election box candidate AU party
+|candidate = Angela Gunson
+|party = One Nation
+|votes = 1,598
+|percentage = 5.34
+|change = +1.33
+}}
+{{Election box candidate AU party
+|candidate = Jennifer Horsburgh
+|party = Animal Justice
+|votes = 696
+|percentage = 2.32
+|change = +2.32
+}}
+{{Election box candidate AU party
+|candidate = David Totenhofer
+|party = Family First 2021
+|votes = 359
+|percentage = 1.20
+|change = +1.20
+}}
+{{Election box formal
+| votes = 29,938
+| percentage = 94.03
+| change = −1.31
+}}
+{{Election box informal
+| votes = 1,902
+| percentage = 5.97
+| change = +1.31
+}}
+{{Election box turnout
+| votes = 31,840
+| percentage = 84.38
+| change = −2.06
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Laura Gerber]]
+|party = Liberal National
+|votes = 18,657
+|percentage = 62.32
+|change = +11.80
+}}
+{{Election box candidate AU party
+|candidate = Nathan Fleury
+|party = Labor QLD
+|votes = 11,281
+|percentage = 37.68
+|change = −11.80
+}}
+{{Election box hold AU party
+|winner     = Liberal National
+|swing      = +11.80
+}}
+{{Election box end}}
+
+===Everton===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Everton|Everton]]<ref>{{Cite web |date=2024-10-27 |title=Everton – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/ever|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Mander]]
+|party = Liberal National
+|votes = 17,710
+|percentage = 49.43
+|change = +3.64
+}}
+{{Election box candidate AU party
+|candidate = Michelle Byard
+|party = Labor QLD
+|votes = 12,106
+|percentage = 33.79
+|change = −4.00
+}}
+{{Election box candidate AU party
+|candidate = Brent McDowall
+|party = Greens QLD
+|votes = 4,370
+|percentage = 12.20
+|change = +3.02
+}}
+{{Election box candidate AU party
+|candidate = Alan Buchbach
+|party = One Nation
+|votes = 1,643
+|percentage = 4.58
+|change = +1.47
+}}
+{{Election box formal
+| votes = 35,829
+| percentage = 97.26
+| change = −0.48
+}}
+{{Election box informal
+| votes = 1,010
+| percentage = 2.74
+| change = +0.48
+}}
+{{Election box turnout
+| votes = 36,839
+| percentage = 92.70
+| change = +0.66
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim Mander]]
+|party = Liberal National
+|votes = 19,801
+|percentage = 55.27
+|change = +3.03
+}}
+{{Election box candidate AU party
+|candidate = Michelle Byard
+|party = Labor QLD
+|votes = 16,028
+|percentage = 44.73
+|change = −3.03
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +3.03
+}}
+{{Election box end}}
+
+===Ferny Grove===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Ferny Grove|Ferny Grove]]<ref>{{Cite web |date=2024-10-27 |title=Ferny Grove – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/fern|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Furner]]
+|party = Labor QLD
+|votes = 13,631
+|percentage = 39.78
+|change = −5.32
+}}
+{{Election box candidate AU party
+|candidate = Nelson Savanh
+|party = Liberal National
+|votes = 12,290
+|percentage = 35.87
+|change = +2.73
+}}
+{{Election box candidate AU party
+|candidate = Elizabeth McAulay
+|party = Greens QLD
+|votes = 6,679
+|percentage = 19.49
+|change = +4.30
+}}
+{{Election box candidate AU party
+|candidate = Leonie Swanner
+|party = One Nation
+|votes = 1,664
+|percentage = 4.86
+|change = +1.90
+}}
+{{Election box formal
+| votes = 34,264
+| percentage = 97.64
+| change = +0.26
+}}
+{{Election box informal
+| votes = 828
+| percentage = 2.36
+| change = −0.26
+}}
+{{Election box turnout
+| votes = 35,092
+| percentage = 92.31
+| change = +0.67
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mark Furner]]
+|party = Labor QLD
+|votes = 19,834
+|percentage = 57.89
+|change = −3.08
+}}
+{{Election box candidate AU party
+|candidate = Nelson Savanh
+|party = Liberal National
+|votes = 14,430
+|percentage = 42.11
+|change = +3.08
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −3.08
+}}
+{{Election box end}}
+
+===Gaven===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Gaven|Gaven]]<ref>{{Cite web |date=2024-10-27 |title=Gaven – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/gave|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Meaghan Scanlon]]
+|party = Labor QLD
+|votes = 12,057
+|percentage = 41.34
+|change = -6.06
+}}
+{{Election box candidate AU party
+|candidate = Bianca Stone
+|party = Liberal National
+|votes = 11,343
+|percentage = 38.89
+|change = +5.79
+}}
+{{Election box candidate AU party
+|candidate = Sandy Roach
+|party = One Nation
+|votes = 2,440
+|percentage = 8.37
+|change = +0.07
+}}
+{{Election box candidate AU party
+|candidate = Sally Spain
+|party = Greens QLD
+|votes = 1,515
+|percentage = 5.19
+|change = -0.31
+}}
+{{Election box candidate AU party
+|candidate = Jenelle Porter
+|party = Legalise Cannabis QLD
+|votes = 1,240
+|percentage = 4.25
+|change = +0.35
+}}
+{{Election box candidate AU party
+|candidate = Ian Reid
+|party = Family First 2021
+|votes = 573
+|percentage = 1.96
+|change = +1.96
+}}
+{{Election box formal
+| votes = 29,168
+| percentage = 95.45
+| change = +0.40
+}}
+{{Election box informal
+| votes = 1,389
+| percentage = 4.55
+| change = −0.40
+}}
+{{Election box turnout
+| votes = 30,557
+| percentage = 87.33
+| change = +0.61
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Meaghan Scanlon]]
+|party = Labor QLD
+|votes = 14,780
+|percentage = 50.67
+|change = -7.13
+}}
+{{Election box candidate AU party
+|candidate = Bianca Stone
+|party = Liberal National
+|votes = 14,388
+|percentage = 49.33
+|change = +7.13
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −7.13
+}}
+{{Election box end}}
+
+===Gladstone===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Gladstone|Gladstone]]<ref>{{Cite web |date=2024-10-27 |title=Gladstone – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/glad|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|party = Labor QLD
+|votes = 14,067
+|percentage = 44.89
+|change = -19.61
+}}
+{{Election box candidate AU party
+|candidate = Steve Askew
+|party = Liberal National
+|votes = 8,076
+|percentage = 25.77
+|change = +10.57
+}}
+{{Election box candidate AU party
+|candidate = Andrew Jackson
+|party = One Nation
+|votes = 4,497
+|percentage = 14.35
+|change = +1.55
+}}
+{{Election box candidate AU party
+|candidate = Beau Pett
+|party = Greens QLD
+|votes = 1,722
+|percentage = 5.50
+|change = +2.00
+}}
+{{Election box candidate AU party
+|candidate = Brianna Corcoran
+|party = Legalise Cannabis QLD
+|votes = 1,403
+|percentage = 4.48
+|change = +4.48
+}}
+{{Election box candidate AU party
+|candidate = Murray Peterson
+|party = Independent
+|votes = 901
+|percentage = 2.88
+|change = -1.12
+}}
+{{Election box candidate AU party
+|candidate = Christopher Herring
+|party = Family First 2021
+|votes = 668
+|percentage = 2.13
+|change = +2.13
+}}
+{{Election box formal
+| votes = 31,334
+| percentage = 95.70 
+| change = −1.17
+}}
+{{Election box informal
+| votes = 1,407
+| percentage = 4.30
+| change = +1.17
+}}
+{{Election box turnout
+| votes = 32,741
+| percentage = 88.17
+| change = +0.22
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|party = Labor QLD
+|votes = 18,554
+|percentage = 59.21
+|change = -14.29
+}}
+{{Election box candidate AU party
+|candidate = Steve Askew
+|party = Liberal National
+|votes = 12,780
+|percentage = 40.79
+|change = +14.29
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −14.29
+}}
+{{Election box end}}
+
+===Glass House===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Glass House|Glass House]]<ref>{{Cite web |date=2024-10-27 |title=Glass House – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/glas|access-date=2024-11-01 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|party = Liberal National
+|votes = 15,149
+|percentage = 45.42
+|change = +5.12
+}}
+{{Election box candidate AU party
+|candidate = Humphrey Caspersz
+|party = Labor QLD
+|votes = 7,969
+|percentage = 23.89
+|change = -8.21
+}}
+{{Election box candidate AU party
+|candidate = Andrew McLean
+|party = Greens QLD
+|votes = 4,009
+|percentage = 12.02
+|change = -0.88
+}}
+{{Election box candidate AU party
+|candidate = Adam Farr
+|party = One Nation
+|votes = 3,668
+|percentage = 11.00
+|change = +0.70
+}}
+{{Election box candidate AU party
+|candidate = Timothy Hallcroft
+|party = Legalise Cannabis QLD
+|votes = 1,696
+|percentage = 5.08
+|change = +5.08
+}}
+{{Election box candidate AU party
+|candidate = Bronwen Bolitho
+|party = Family First 2021
+|votes = 865
+|percentage = 2.59
+|change = +2.59
+}}
+{{Election box formal
+| votes = 33,356
+| percentage = 95.66
+| change = −0.91
+}}
+{{Election box informal
+| votes = 1,515
+| percentage = 4.34
+| change = +0.91
+}}
+{{Election box turnout
+| votes = 34,871
+| percentage = 89.77
+| change = −0.97
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|party = Liberal National
+|votes = 20,074
+|percentage = 60.18
+|change = +8.58
+}}
+{{Election box candidate AU party
+|candidate = Humphrey Caspersz
+|party = Labor QLD
+|votes = 13,282
+|percentage = 39.82
+|change = -8.58
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +8.58
+}}
+{{Election box end}}
+
+===Greenslopes===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Greenslopes|Greenslopes]]<ref>{{Cite web |date=2024-10-27 |title=Greenslopes – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/gree|access-date=2024-11-02 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Joe Kelly (Queensland politician)|Joe Kelly]]
+|party = Labor QLD
+|votes = 12,205
+|percentage = 35.55
+|change = -5.75
+}}
+{{Election box candidate AU party
+|candidate = Andrew Newbold
+|party = Liberal National
+|votes = 11,711
+|percentage = 34.11
+|change = +2.61
+}}
+{{Election box candidate AU party
+|candidate = Rebecca White
+|party = Greens QLD
+|votes = 9,049
+|percentage = 26.35
+|change = +2.85
+}}
+{{Election box candidate AU party
+|candidate = Hugh Dickson
+|party = One Nation
+|votes = 932
+|percentage = 2.71
+|change = +0.21
+}}
+{{Election box candidate AU party
+|candidate = Karine Davis
+|party = Family First 2021
+|votes = 438
+|percentage = 1.28
+|change = +1.28
+}}
+{{Election box formal
+| votes = 34,335
+| percentage = 97.81
+| change = −0.26
+}}
+{{Election box informal
+| votes = 767
+| percentage = 2.19
+| change = +0.26
+}}
+{{Election box turnout
+| votes = 35,120
+| percentage = 90.60
+| change = +1.97
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Joe Kelly (Queensland politician)|Joe Kelly]]
+|party = Labor QLD
+|votes = 20,534
+|percentage = 59.80
+|change = -3.40
+}}
+{{Election box candidate AU party
+|candidate = Andrew Newbold
+|party = Liberal National
+|votes = 13,801
+|percentage = 40.20
+|change = +3.40
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −3.40
+}}
+{{Election box end}}
+
+===Gregory===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Gregory|Gregory]]<ref>{{Cite web |date=2024-10-27 |title=Gregory – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/greg|access-date=2024-11-02 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sean Dillon (politician)|Sean Dillon]]
+|party = Liberal National
+|votes = 12,249
+|percentage = 57.38
+|change = +3.18
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Humphreys
+|party = Labor QLD
+|votes = 4,486
+|percentage = 21.01
+|change = -3.79
+}}
+{{Election box candidate AU party
+|candidate = Michael Ellison
+|party = One Nation
+|votes = 2,977
+|percentage = 13.94
+|change = +0.14
+}}
+{{Election box candidate AU party
+|candidate = John Campbell
+|party = Family First 2021
+|votes = 993
+|percentage = 4.65
+|change = +4.65
+}}
+{{Election box candidate AU party
+|candidate = Ell-Leigh Ackerman
+|party = Greens QLD
+|votes = 644
+|percentage = 3.02
+|change = +0.22
+}}
+{{Election box formal
+| votes = 21,349
+| percentage = 96.85
+| change = −0.43
+}}
+{{Election box informal
+| votes = 694
+| percentage = 3.15
+| change = +0.43
+}}
+{{Election box turnout
+| votes = 22,043
+| percentage = 83.90
+| change = −1.84
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Sean Dillon (politician)|Sean Dillon]]
+|party = Liberal National
+|votes = 15,167
+|percentage = 71.04
+|change = +3.84
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Humphreys
+|party = Labor QLD
+|votes = 6,182
+|percentage = 28.96
+|change = -3.84
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +3.84
+}}
+{{Election box end}}
+
+===Gympie===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Gympie|Gympie]]<ref>{{Cite web |date=2024-10-27 |title=Gympie – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/gymp|access-date=2024-11-02 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Perrett]]
+|party = Liberal National
+|votes = 17,530
+|percentage = 46.43
+|change = +4.01
+}}
+{{Election box candidate AU party
+|candidate = Lachlan Anderson
+|party = Labor QLD
+|votes = 8,849
+|percentage = 23.44
+|change = −5.20
+}}
+{{Election box candidate AU party
+|candidate = Katy McCallum
+|party = One Nation
+|votes = 8,347
+|percentage = 22.11
+|change = +9.53
+}}
+{{Election box candidate AU party
+|candidate = Emma Buhse
+|party = Greens QLD
+|votes = 3,029
+|percentage = 8.02
+|change = +1.81
+}}
+{{Election box formal
+| votes = 37,755
+| percentage = 95.79
+| change = +0.60
+}}
+{{Election box informal
+| votes = 1,661
+| percentage = 4.21
+| change = −0.60
+}}
+{{Election box turnout
+| votes = 39,416
+| percentage = 89.06
+| change = +0.03
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tony Perrett]]
+|party = Liberal National
+|votes = 24,448
+|percentage = 64.75
+|change = +6.26
+}}
+{{Election box candidate AU party
+|candidate = Lachlan Anderson
+|party = Labor QLD
+|votes = 13,307
+|percentage = 35.25
+|change = −6.26
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +6.26
+}}
+{{Election box end}}
+
+===Hervey Bay===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Hervey Bay|Hervey Bay]]<ref>{{Cite web |date=2024-10-27 |title=Hervey Bay – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/herv|access-date=2024-11-02 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Lee (Australian politician)|David Lee]]
+|party = Liberal National
+|votes = 16,719
+|percentage = 43.77
+|change = +9.42
+}}
+{{Election box candidate AU party
+|candidate = [[Adrian Tantari]]
+|party = Labor QLD
+|votes = 12,331
+|percentage = 32.28
+|change = −7.22
+}}
+{{Election box candidate AU party
+|candidate = Quinn Hendry
+|party = One Nation
+|votes = 4,916
+|percentage = 12.87
+|change = +1.73
+}}
+{{Election box candidate AU party
+|candidate = Jeff Knipe
+|party = Legalise Cannabis QLD
+|votes = 2,679
+|percentage = 7.01
+|change = +7.01
+}}
+{{Election box candidate AU party
+|candidate = Pat Walsh
+|party = Greens QLD
+|votes = 1,553
+|percentage = 4.07
+|change = +0.94
+}}
+{{Election box formal
+| votes = 38,198
+| percentage = 96.34
+| change = −0.11
+}}
+{{Election box informal
+| votes = 1,450
+| percentage = 3.66
+| change = +0.11
+}}
+{{Election box turnout
+| votes = 39,648
+| percentage = 88.57
+| change = −0.07
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Lee (Australian politician)|David Lee]]
+|party = Liberal National
+|votes = 22,306
+|percentage = 58.40
+|change = +10.42
+}}
+{{Election box candidate AU party
+|candidate = [[Adrian Tantari]]
+|party = Labor QLD
+|votes = 15,892
+|percentage = 41.60
+|change = −10.42
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +10.42
+}}
+{{Election box end}}
+
+===Hill===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Hill|Hill]]<ref>{{Cite web |date=2024-10-27 |title=Hervey Bay – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/hill|access-date=2024-11-19 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shane Knuth]]
+|party = Katter's Australian
+|votes = 15,075
+|percentage = 43.61
+|change = -9.01
+}}
+{{Election box candidate AU party
+|candidate = Cameron McCollum
+|party = Liberal National
+|votes = 8,734
+|percentage = 25.27
+|change = +8.32
+}}
+{{Election box candidate AU party
+|candidate = Michael Hodgkin
+|party = Labor QLD
+|votes = 5,250
+|percentage = 15.19
+|change = -4.51
+}}
+{{Election box candidate AU party
+|candidate = Brenda Turner
+|party = One Nation
+|votes = 2,375
+|percentage = 6.87
+|change = +6.87
+}}
+{{Election box candidate AU party
+|candidate = Jennifer Cox
+|party = Greens QLD
+|votes = 2,329
+|percentage = 6.74
+|change = +0.28
+}}
+{{Election box candidate AU party
+|candidate = Matt Lachlan
+|party = Independent
+|votes = 802
+|percentage = 2.32
+|change = +2.32
+}}
+{{Election box formal
+| votes = 34,565
+| percentage = 96.24
+| change = −0.23
+}}
+{{Election box informal
+| votes = 1,351
+| percentage = 3.76
+| change = +0.23
+}}
+{{Election box turnout
+|votes = 35,916
+|percentage = 86.12
+|change = −1.88
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Shane Knuth]]
+|party = Katter's Australian
+|votes = 22,029
+|percentage = 63.73
+|change = -8.68
+}}
+{{Election box candidate AU party
+|candidate = Cameron McCollum
+|party = Liberal National
+|votes = 12,536
+|percentage = 36.27
+|change = +8.68
+}}
+{{Election box hold with party link
+|winner     = Katter's Australian Party
+|loser      = Liberal National Party of Queensland
+|swing      = −8.68
+}}
+{{Election box end}}
+
+===Hinchinbrook===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Hinchinbrook|Hinchinbrook]]<ref>{{Cite web |date=2024-11-30 |title=Hinchinbrook – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/hinc|access-date=2024-11-30 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nick Dametto]]
+|party = Katter's Australian
+|votes = 15,351
+|percentage = 46.42
+|change = +3.88
+}}
+{{Election box candidate AU party
+|candidate = Annette Swaine
+|party = Liberal National
+|votes = 9,331
+|percentage = 28.22
+|change = +3.28
+}}
+{{Election box candidate AU party
+|candidate = Ina Pryor
+|party = Labor QLD
+|votes = 4,639
+|percentage = 14.03
+|change = −5.41
+}}
+{{Election box candidate AU party
+|candidate = Ric Daubert
+|party = PHON Qld
+|votes = 1,523
+|percentage = 4.60
+|change = −2.52
+}}
+{{Election box candidate AU party
+|candidate = Kevin Wheatley
+|party = Legalise Cannabis Qld
+|votes = 1,181
+|percentage = 3.57
+|change = +3.57
+}}
+{{Election box candidate AU party
+|candidate = Jon Kowski
+|party = Greens QLD
+|votes = 1,044
+|percentage = 3.16
+|change = −0.27
+}}
+{{Election box formal
+| votes = 33,069
+| percentage = 96.57
+| change = +0.02
+}}
+{{Election box informal
+| votes = 1,175
+| percentage = 3.43
+| change = −0.02
+}}
+{{Election box turnout
+| votes = 34,244
+| percentage = 87.96
+| change = +0.97
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Nick Dametto]]
+|party = Katter's Australian
+|votes = 20,889
+|percentage = 63.17
+|change = −1.59
+}}
+{{Election box candidate AU party
+|candidate = Annette Swaine
+|party = Liberal National
+|votes = 12,180
+|percentage = 36.83
+|change = +1.59
+}}
+{{Election box hold AU party
+|winner     = KAP
+|swing      = −1.59
+}}
+{{Election box end}}
+
+===Inala===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Inala|Inala]]<ref>{{Cite web |date=2024-10-27 |title=Inala – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/inal|access-date=2024-11-04 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Margie Nightingale]]
+|party = Labor QLD
+|votes = 15,227
+|percentage = 47.13
+|change = −20.29
+}}
+{{Election box candidate AU party
+|candidate = Trang Yen
+|party = Liberal National
+|votes = 9,104
+|percentage = 28.18
+|change = +11.64
+}}
+{{Election box candidate AU party
+|candidate = Linh Nguyen
+|party = Greens QLD
+|votes = 3,925
+|percentage = 12.15
+|change = +4.44
+}}
+{{Election box candidate AU party
+|candidate = Kieu Oanh Do
+|party = Independent
+|votes = 1,495
+|percentage = 4.63
+|change = +4.63
+}}
+{{Election box candidate AU party
+|candidate = Carl Cassin
+|party = One Nation
+|votes = 1,386
+|percentage = 4.29
+|change = −0.26
+}}
+{{Election box candidate AU party
+|candidate = Van Tuan Andy Nguyen
+|party = Animal Justice
+|votes = 1,168
+|percentage = 3.62
+|change = +3.62
+}}
+{{Election box formal
+| votes = 32,305
+| percentage = 95.19
+| change = +0.09
+}}
+{{Election box informal
+| votes = 1,632
+| percentage = 4.81
+| change = −0.09
+}}
+{{Election box turnout
+| votes = 33,937
+| percentage = 86.80
+| change = −0.05
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Margie Nightingale]]
+|party = Labor QLD
+|votes = 20,235
+|percentage = 62.64
+|change = −15.53
+}}
+{{Election box candidate AU party
+|candidate = Trang Yen
+|party = Liberal National
+|votes = 12,070
+|percentage = 37.36
+|change = +15.53
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −15.53
+}}
+{{Election box end}}
+
+===Ipswich===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Ipswich|
+Ipswich]]<ref>{{Cite web |date=2024-10-27 |title=Ipswich – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/ipswich|access-date=2024-11-19 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jennifer Howard (Australian politician)|Jennifer Howard]]
+|party = Labor QLD
+|votes = 14,069
+|percentage = 42.64
+|change = -9.16
+}}
+{{Election box candidate AU party
+|candidate = Damian Culpeper
+|party = Liberal National
+|votes = 9,604
+|percentage = 29.10
+|change = +8.77
+}}
+{{Election box candidate AU party
+|candidate = Amanda Holly
+|party = Greens QLD
+|votes = 3,527
+|percentage = 10.69
+|change = +2.25
+}}
+{{Election box candidate AU party
+|candidate = Mathew Riesenweber
+|party = One Nation
+|votes = 2,427
+|percentage = 7.36
+|change = -6.55
+}}
+{{Election box candidate AU party
+|candidate = Deborah Forrester
+|party = Legalise Cannabis
+|votes = 1,734
+|percentage = 5.25
+|change = -0.27
+}}
+{{Election box candidate AU party
+|candidate = Karen Fuller
+|party = Family First 2021
+|votes = 1,637
+|percentage = 4.96
+|change = +4.96
+}}
+{{Election box formal
+| votes = 32,998
+| percentage = 95.56
+| change = −1.36
+}}
+{{Election box informal
+| votes = 1,533
+| percentage = 4.44
+| change = +1.36
+}}
+{{Election box turnout
+|votes = 35,916
+|percentage = 87.45
+|change = +0.49
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jennifer Howard (Australian politician)|Jennifer Howard]]
+|party = Labor QLD
+|votes = 19,435
+|percentage = 58.90
+|change = -7.62
+}}
+{{Election box candidate AU party
+|candidate = Damian Culpeper
+|party = Liberal National
+|votes = 13,563
+|percentage = 41.10
+|change = +7.62
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −7.62
+}}
+
+{{Election box end}}
+
+===Ipswich West===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Ipswich West|Ipswich West]]{{citation needed|date=September 2025}}
+}}
+{{Election box candidate AU party
+|candidate = [[Wendy Bourne]]
+|party = Labor QLD
+|votes = 12,660
+|percentage = 38.63
+|change = −11.52
+}}
+{{Election box candidate AU party
+|candidate = Georgia Toft
+|party = Liberal National
+|votes = 10,979
+|percentage = 33.50
+|change = +12.39
+}}
+{{Election box candidate AU party
+|candidate = Brad Trussell
+|party = One Nation
+|votes = 2,968
+|percentage = 9.06
+|change = −5.66
+}}
+{{Election box candidate AU party
+|candidate = Mark Delaney
+|party = Greens QLD
+|votes = 2,498
+|percentage = 7.62
+|change = +1.09
+}}
+{{Election box candidate AU party
+|candidate = Harmony Lindsay
+|party = Legalise Cannabis QLD
+|votes = 1,711
+|percentage = 5.22
+|change = +0.68
+}}
+{{Election box candidate AU party
+|candidate = Beverley Byrnes
+|party = Family First 2021
+|votes = 1,458
+|percentage = 4.45
+|change = +4.45
+}}
+{{Election box candidate AU party
+|candidate = Anthony Bull
+|party = Libertarian
+|votes = 497
+|percentage = 1.52
+|change = +1.52
+}}
+{{Election box formal
+| votes = 32,771
+| percentage = 94.89
+| change = −1.10
+}}
+{{Election box informal
+| votes = 1,763
+| percentage = 5.11
+| change = +1.10
+}}
+{{Election box turnout|votes=34,534|percentage=87.44|change=+0.68}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Wendy Bourne]]
+|party = Labor QLD
+|votes = 17,672
+|percentage = 53.93
+|change = −10.42
+}}
+{{Election box candidate AU party
+|candidate = Georgia Toft
+|party = Liberal National
+|votes = 15,099
+|percentage = 46.07
+|change = +10.42
+}}
+{{Election box gain with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|loser      = Liberal National Party of Queensland
+|swing      = −10.42
+}}
+{{Election box end}}
+
+===Jordan===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Jordan|Jordan]]<ref>{{Cite web |date=2024-10-27 |title=Jordan – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/jord|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Charis Mullen]]
+|party = Labor QLD
+|votes = 19,225
+|percentage = 48.57
+|change = −6.87
+}}
+{{Election box candidate AU party
+|candidate = Kevin Burns
+|party = Liberal National
+|votes = 12,300
+|percentage = 31.08
+|change = +8.39
+}}
+{{Election box candidate AU party
+|candidate = Dung Tran
+|party = Greens QLD
+|votes = 4,106
+|percentage = 10.37
+|change = −0.37
+}}
+{{Election box candidate AU party
+|candidate = Sabeh Abou Chahla
+|party = One Nation
+|votes = 2,866
+|percentage = 7.24
+|change = −3.88
+}}
+{{Election box candidate AU party
+|candidate = Michael Pucci
+|party = Libertarian
+|votes = 1,085
+|percentage = 2.74
+|change = +2.74
+}}
+{{Election box formal
+| votes = 39,582
+| percentage = 95.55
+| change = −0.98
+}}
+{{Election box informal
+| votes = 1,842
+| percentage = 4.45
+| change = +0.98
+}}
+{{Election box turnout
+| votes = 41,424
+| percentage = 88.98
+| change = +0.58
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Charis Mullen]]
+|party = Labor QLD
+|votes = 23,729
+|percentage = 59.95
+|change = −7.15
+}}
+{{Election box candidate AU party
+|candidate = Kevin Burns
+|party = Liberal National
+|votes = 15,853
+|percentage = 40.05
+|change = +7.15
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −7.15
+}}
+{{Election box end}}
+
+===Kawana===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Kawana|Kawana]]<ref>{{Cite web |date=2024-10-27 |title=Kawana – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/kawa|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jarrod Bleijie]]
+|party = Liberal National
+|votes = 19,036
+|percentage = 55.56
+|change = +4.72
+}}
+{{Election box candidate AU party
+|candidate = Jim Dawson
+|party = Labor QLD
+|votes = 9,717
+|percentage = 28.36
+|change = −2.60
+}}
+{{Election box candidate AU party
+|candidate = Ian Simons
+|party = Greens QLD
+|votes = 3,263
+|percentage = 9.52
+|change = +0.19
+}}
+{{Election box candidate AU party
+|candidate = Peter Hinton
+|party = One Nation
+|votes = 2,247
+|percentage = 6.56
+|change = +0.50
+}}
+{{Election box formal
+| votes = 34,263
+| percentage = 96.54
+| change = −0.30
+}}
+{{Election box informal
+| votes = 1,229
+| percentage = 3.46
+| change = +0.30
+}}
+{{Election box turnout
+| votes = 35,492
+| percentage = 88.62
+| change = −0.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jarrod Bleijie]]
+|party = Liberal National
+|votes = 21,489
+|percentage = 62.72
+|change = +3.41
+}}
+{{Election box candidate AU party
+|candidate = Jim Dawson
+|party = Labor QLD
+|votes = 12,774
+|percentage = 37.28
+|change = −3.41
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +3.41
+}}
+{{Election box end}}
+
+===Keppel===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Keppel|Keppel]]<ref>{{Cite web |date=2024-10-27 |title=Keppel – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/kepp|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nigel Hutton]]
+|party = Liberal National
+|votes = 12,684
+|percentage = 36.09
+|change = +6.52
+}}
+{{Election box candidate AU party
+|candidate = [[Brittany Lauga]]
+|party = Labor QLD
+|votes = 10,376
+|percentage = 29.52
+|change = −16.70
+}}
+{{Election box candidate AU party
+|candidate = [[James Ashby]]
+|party = One Nation
+|votes = 8,807
+|percentage = 25.06
+|change = +9.41
+}}
+{{Election box candidate AU party
+|candidate = Clancy Mullbrick
+|party = Greens QLD
+|votes = 1,668
+|percentage = 4.75
+|change = +0.76
+}}
+{{Election box candidate AU party
+|candidate = Petrina Murphy
+|party = Independent
+|votes = 806
+|percentage = 2.29
+|change = +2.29
+}}
+{{Election box candidate AU party
+|candidate = Roger McWhinney
+|party = Family First 2021
+|votes = 804
+|percentage = 2.29
+|change = +2.29
+}}
+{{Election box formal
+| votes = 35,145
+| percentage = 96.44
+| change = −0.64
+}}
+{{Election box informal
+| votes = 1,296
+| percentage = 3.56
+| change = +0.64
+}}
+{{Election box turnout
+| votes = 36,441
+| percentage = 90.21
+| change = +0.17
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nigel Hutton]]
+|party = Liberal National
+|votes = 21,254
+|percentage = 60.48
+|change = +16.11
+}}
+{{Election box candidate AU party
+|candidate = [[Brittany Lauga]]
+|party = Labor QLD
+|votes = 13,891
+|percentage = 39.52
+|change = −16.11
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +16.11
+}}
+{{Election box end}}
+
+===Kurwongbah===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Kurwongbah|Kurwongbah]]<ref>{{Cite web |date=2024-10-27 |title=Kurwongbah – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/kurw|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shane King (politician)|Shane King]]
+|party = Labor QLD
+|votes = 15,596
+|percentage = 43.36
+|change = −8.43
+}}
+{{Election box candidate AU party
+|candidate = Tanya McKewen
+|party = Liberal National
+|votes = 12,123
+|percentage = 33.70
+|change = +6.72
+}}
+{{Election box candidate AU party
+|candidate = Jordan Martin
+|party = Greens QLD
+|votes = 3,006
+|percentage = 8.36
+|change = +0.97
+}}
+{{Election box candidate AU party
+|candidate = Christopher Leech
+|party = One Nation
+|votes = 2,789
+|percentage = 7.75
+|change = −1.29
+}}
+{{Election box candidate AU party
+|candidate = William Ross Pitt
+|party = Family First 2021
+|votes = 1,575
+|percentage = 4.38
+|change = +4.38
+}}
+{{Election box candidate AU party
+|candidate = Gregory Dillon
+|party = Animal Justice
+|votes = 883
+|percentage = 2.45
+|change = −0.06
+}}
+{{Election box formal
+| votes = 35,972
+| percentage = 96.39
+| change = +0.05
+}}
+{{Election box informal
+| votes = 1,347
+| percentage = 3.61
+| change = −0.05
+}}
+{{Election box turnout
+| votes = 37,319
+| percentage = 89.31
+| change = +0.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Shane King (politician)|Shane King]]
+|party = Labor QLD
+|votes = 20,103
+|percentage = 55.89
+|change = −7.26
+}}
+{{Election box candidate AU party
+|candidate = Tanya McKewen
+|party = Liberal National
+|votes = 15,869
+|percentage = 44.11
+|change = +7.26
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −7.26
+}}
+{{Election box end}}
+
+===Lockyer===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Lockyer|Lockyer]]<ref>{{Cite web |date=2024-10-27 |title=Lockyer – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/lock|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jim McDonald (Australian politician)|Jim McDonald]]
+|party = Liberal National
+|votes = 17,909
+|percentage = 52.74
+|change = +7.64
+}}
+{{Election box candidate AU party
+|candidate = Euan Tiernan
+|party = Labor QLD
+|votes = 6,758
+|percentage = 19.90
+|change = -4.80
+}}
+{{Election box candidate AU party
+|candidate = Corey West
+|party = One Nation
+|votes = 5,351
+|percentage = 15.76
+|change = +2.46
+}}
+{{Election box candidate AU party
+|candidate = Paul Toner
+|party = Greens QLD
+|votes = 2,120
+|percentage = 6.24
+|change = +1.34
+}}
+{{Election box candidate AU party
+|candidate = Julie Rose
+|party = Family First 2021
+|votes = 1,822
+|percentage = 5.36
+|change = +5.36
+}}
+{{Election box formal
+| votes = 33,960
+| percentage = 96.14
+| change = −0.38
+}}
+{{Election box informal
+| votes = 1,363
+| percentage = 3.86
+| change = +0.38
+}}
+{{Election box turnout
+| votes = 35,323
+| percentage = 89.40
+| change = −0.33
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jim McDonald (Australian politician)|Jim McDonald]]
+|party = Liberal National
+|votes = 23,488
+|percentage = 69.16
+|change = +7.56
+}}
+{{Election box candidate AU party
+|candidate = Euan Tiernan
+|party = Labor QLD
+|votes = 10,472
+|percentage = 30.84
+|change = -7.56
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +7.56
+}}
+{{Election box end}}
+
+===Logan===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Logan|Logan]]<ref>{{Cite web |date=2024-10-27 |title=Logan – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/loga|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Linus Power]]
+|party = Labor QLD
+|votes = 15,965
+|percentage = 40.66
+|change = −12.81
+}}
+{{Election box candidate AU party
+|candidate = Mathew Owens
+|party = Liberal National
+|votes = 13,321
+|percentage = 33.93
+|change = +9.03
+}}
+{{Election box candidate AU party
+|candidate = Aaron Abraham
+|party = One Nation
+|votes = 3,975
+|percentage = 10.13
+|change = −3.68
+}}
+{{Election box candidate AU party
+|candidate = Joshua Riethmuller
+|party = Greens QLD
+|votes = 2,543
+|percentage = 6.48
+|change = +0.35
+}}
+{{Election box candidate AU party
+|candidate = Jacqueline Verne
+|party = Legalise Cannabis QLD
+|votes = 2,062
+|percentage = 5.25
+|change = +5.25
+}}
+{{Election box candidate AU party
+|candidate = Simon Taylor
+|party = Family First 2021
+|votes = 1,395
+|percentage = 3.55
+|change = +3.55
+}}
+{{Election box formal
+| votes = 39,261
+| percentage = 94.38
+| change = −1.88
+}}
+{{Election box informal
+| votes = 2,337
+| percentage = 5.62
+| change = +1.88
+}}
+{{Election box turnout
+| votes = 41,598
+| percentage = 85.29
+| change = −0.20
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Linus Power]]
+|party = Labor QLD
+|votes = 21,304
+|percentage = 54.26
+|change = −9.13
+}}
+{{Election box candidate AU party
+|candidate = Mathew Owens
+|party = Liberal National
+|votes = 17,957
+|percentage = 45.74
+|change = +9.13
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −9.13
+}}
+{{Election box end}}
+
+===Lytton===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Lytton|Lytton]]<ref>{{Cite web |date=2024-10-27 |title=Lytton – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/lytt|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Joan Pease]]
+|party = Labor QLD
+|votes = 14,003
+|percentage = 40.19
+|change = −12.02
+}}
+{{Election box candidate AU party
+|candidate = Chad Gardiner
+|party = Liberal National
+|votes = 13,146
+|percentage = 37.73
+|change = +7.28
+}}
+{{Election box candidate AU party
+|candidate = Jade Whitla
+|party = Greens QLD
+|votes = 3,932
+|percentage = 11.28
+|change = +0.73
+}}
+{{Election box candidate AU party
+|candidate = David White
+|party = One Nation
+|votes = 1,926
+|percentage = 5.53
+|change = +1.59
+}}
+{{Election box candidate AU party
+|candidate = Craig Moore
+|party = Independent
+|votes = 1,158
+|percentage = 3.32
+|change = +3.32
+}}
+{{Election box candidate AU party
+|candidate = James (Jim) Vote
+|party = Family First 2021
+|votes = 681
+|percentage = 1.95
+|change = +1.95
+}}
+{{Election box formal
+| votes = 34,846
+| percentage = 96.77
+| change = −0.68
+}}
+{{Election box informal
+| votes = 1,164
+| percentage = 3.23
+| change = +0.68
+}}
+{{Election box turnout
+| votes = 36,010
+| percentage = 90.85
+| change = +1.09
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Joan Pease]]
+|party = Labor QLD
+|votes = 18,470
+|percentage = 53.00
+|change = −10.35
+}}
+{{Election box candidate AU party
+|candidate = Chad Gardiner
+|party = Liberal National
+|votes = 16,376
+|percentage = 47.00
+|change = +10.35
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −10.35
+}}
+{{Election box end}}
+
+===Macalister===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Macalister|Macalister]]<ref>{{Cite web |date=2024-10-27 |title=Macalister – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/maca|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Melissa McMahon]]
+|party = Labor QLD
+|votes = 13,631
+|percentage = 40.82
+|change = −3.36
+}}
+{{Election box candidate AU party
+|candidate = Rob van Manen
+|party = Liberal National
+|votes = 12,041
+|percentage = 36.06
+|change = +8.92
+}}
+{{Election box candidate AU party
+|candidate = Liam Johns
+|party = Greens QLD
+|votes = 2,369
+|percentage = 7.09
+|change = +0.89
+}}
+{{Election box candidate AU party
+|candidate = Cheree Cooper
+|party = One Nation
+|votes = 2,327
+|percentage = 6.97
+|change = −0.49
+}}
+{{Election box candidate AU party
+|candidate = Meredith Brisk
+|party = Legalise Cannabis QLD
+|votes = 1,568
+|percentage = 4.70
+|change = +4.70
+}}
+{{Election box candidate AU party
+|candidate = Paul Davis
+|party = Family First 2021
+|votes = 1,457
+|percentage = 4.36
+|change = +4.36
+}}
+{{Election box formal
+| votes = 33,393
+| percentage = 94.63
+| change = +0.03
+}}
+{{Election box informal
+| votes = 1,895
+| percentage = 5.37
+| change = −0.03
+}}
+{{Election box turnout
+| votes = 35,288
+| percentage = 84.19
+| change = +0.59
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Melissa McMahon]]
+|party = Labor QLD
+|votes = 17,342
+|percentage = 51.93
+|change = −7.61
+}}
+{{Election box candidate AU party
+|candidate = Rob van Manen
+|party = Liberal National
+|votes = 16,051
+|percentage = 48.07
+|change = +7.61
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −7.61
+}}
+{{Election box end}}
+
+===Mackay===
+{{Election box begin
+|title = [[2024 Queensland state election]]: [[Electoral district of Mackay|Mackay]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/qld/2024/guide/mack |title=Mackay – QLD Electorate, Candidates, Results|access-date=2024-10-28 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Nigel Dalton]]
+|party = Liberal National
+|votes = 15,155
+|percentage = 45.99
+|change = +14.04
+}}
+{{Election box candidate AU party
+|candidate = Belinda Hassan
+|party = Labor QLD
+|votes = 9,985
+|percentage = 30.30
+|change = −16.17
+}}
+{{Election box candidate AU party
+|candidate = Kylee Stanton
+|party = One Nation
+|votes = 3,864
+|percentage = 11.73
+|change = −0.86
+}}
+{{Election box candidate AU party
+|candidate = Paula Creen
+|party = Greens QLD
+|votes = 1,635
+|percentage = 4.96
+|change = +1.56
+}}
+{{Election box candidate AU party
+|candidate = Ben Gauci
+|party = Legalise Cannabis QLD
+|votes = 1,625
+|percentage = 4.93
+|change = +0.55
+}}
+{{Election box candidate AU party
+|candidate = Norman Martin
+|party = Family First 2021
+|votes = 689
+|percentage = 2.09
+|change = +2.09
+}}
+{{Election box formal
+| votes = 32,953
+| percentage = 95.50
+| change = −0.49
+}}
+{{Election box informal
+| votes = 1,551
+| percentage = 4.50
+| change = +0.49
+}}
+{{Election box turnout
+| votes = 34,504
+| percentage = 85.41
+| change = −0.46
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nigel Dalton]]
+|party = Liberal National
+|votes = 19,839
+|percentage = 60.20
+|change = +16.92
+}}
+{{Election box candidate AU party
+|candidate = Belinda Hassan
+|party = Labor QLD
+|votes = 13,114
+|percentage = 39.80
+|change = -16.92
+}}
+{{Election box gain with party link
+| winner = Liberal National Party of Queensland
+| loser = Australian Labor Party (Queensland Branch)
+| swing = +16.92
+}}
+{{Election box end}}
+
+===Maiwar===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Maiwar|Maiwar]]<ref>{{Cite web |date=2024-10-27 |title=Maiwar – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/maiw|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = Natasha Winters
+|party = Liberal National
+|votes = 13,676
+|percentage = 37.70
+|change = +0.50
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Berkman]]
+|party = Greens QLD
+|votes = 12,319
+|percentage = 33.96
+|change = -7.44
+}}
+{{Election box candidate AU party
+|candidate = Susan Irvine
+|party = Labor QLD
+|votes = 9,160
+|percentage = 25.25
+|change = +6.75
+}}
+{{Election box candidate AU party
+|candidate = Grant Spork
+|party = One Nation
+|votes = 1,119
+|percentage = 3.09
+|change = +1.69
+}}
+{{Election box formal
+| votes = 36,274
+| percentage = 98.22
+| change = −0.41
+}}
+{{Election box informal
+| votes = 658
+| percentage = 1.78
+| change = +0.41
+}}
+{{Election box turnout
+| votes = 36,932
+| percentage = 90.84
+| change = +0.39
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Michael Berkman]]
+|party = Greens QLD
+|votes = 19,382
+|percentage = 53.43
+|change = -2.87
+}}
+{{Election box candidate AU party
+|candidate = Natasha Winters
+|party = Liberal National
+|votes = 16,892
+|percentage = 46.57
+|change = +2.87
+}}
+{{Election box hold with party link
+|winner     = Queensland Greens
+|swing      = −2.87
+}}
+{{Election box end}}
+
+===Mansfield===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Mansfield|Mansfield]]<ref>{{Cite web |date=2024-10-27 |title=Mansfield – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mans|access-date=2024-12-13 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Corrine McMillan]]
+|party = Labor QLD
+|votes = 13,674
+|percentage = 42.60
+|change = −3.54
+}}
+{{Election box candidate AU party
+|candidate = Pinky Singh
+|party = Liberal National
+|votes = 12,237
+|percentage = 38.12
+|change = −0.31
+}}
+{{Election box candidate AU party
+|candidate = Wen Li
+|party = Greens QLD
+|votes = 3,776
+|percentage = 11.76
+|change = +2.16
+}}
+{{Election box candidate AU party
+|candidate = Katrina Coleman
+|party = One Nation
+|votes = 1,490
+|percentage = 4.64
+|change = +2.33
+}}
+{{Election box candidate AU party
+|candidate = Anthony Ross Dovey
+|party = Family First 2021
+|votes = 924
+|percentage = 2.88
+|change = +2.88
+}}
+{{Election box formal
+| votes = 32,101
+| percentage = 96.93
+| change = −0.47
+}}
+{{Election box informal
+| votes = 1,017
+| percentage = 3.07
+| change = +0.47
+}}
+{{Election box turnout
+| votes = 33,118
+| percentage = 90.48
+| change = +0.01
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Corrine McMillan]]
+|party = Labor QLD
+|votes = 17,620
+|percentage = 54.89
+|change = −1.91
+}}
+{{Election box candidate AU party
+|candidate = Pinky Singh
+|party = Liberal National
+|votes = 14,481
+|percentage = 45.11
+|change = +1.91
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −1.91
+}}
+{{Election box end}}
+
+===Maroochydore===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Maroochydore|Maroochydore]]<ref>{{Cite web |date=2024-10-27 |title=Maroochydore – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/maro|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Fiona Simpson]]
+|party = Liberal National
+|votes = 16,897
+|percentage = 52.85
+|change = +4.97
+}}
+{{Election box candidate AU party
+|candidate = Naomi McQueen
+|party = Labor QLD
+|votes = 9,007
+|percentage = 28.17
+|change = +2.49
+}}
+{{Election box candidate AU party
+|candidate = Heinrich Koekemoer
+|party = Greens QLD
+|votes = 3,214
+|percentage = 10.05
+|change = −1.02
+}}
+{{Election box candidate AU party
+|candidate = Kyle Haley
+|party = One Nation
+|votes = 2,040
+|percentage = 6.38
+|change = +2.24
+}}
+{{Election box candidate AU party
+|candidate = Mark Wadeson
+|party = Independent
+|votes = 815
+|percentage = 2.55
+|change = +2.06
+}}
+{{Election box formal
+| votes = 31,973
+| percentage = 96.22
+| change = +0.44
+}}
+{{Election box informal
+| votes = 1,256
+| percentage = 3.78
+| change = −0.44
+}}
+{{Election box turnout
+| votes = 33,229
+| percentage = 86.74
+| change = −0.60
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Fiona Simpson]]
+|party = Liberal National
+|votes = 19,479
+|percentage = 60.92
+|change = +1.80
+}}
+{{Election box candidate AU party
+|candidate = Naomi McQueen
+|party = Labor QLD
+|votes = 12,494
+|percentage = 39.08
+|change = -1.80
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +1.80
+}}
+{{Election box end}}
+
+===Maryborough===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Maryborough (Queensland)|Maryborough]]<ref>{{Cite web |date=2024-10-27 |title=Maryborough – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mary|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bruce Saunders]]
+|party = Labor QLD
+|votes = 14,336
+|percentage = 38.63
+|change = −14.64
+}}
+{{Election box candidate AU party
+|candidate = [[John Barounis]]
+|party = Liberal National
+|votes = 13,593
+|percentage = 36.63
+|change = +10.33
+}}
+{{Election box candidate AU party
+|candidate = Taryn Gillard
+|party = One Nation
+|votes = 5,702
+|percentage = 15.37
+|change = +2.19
+}}
+{{Election box candidate AU party
+|candidate = Lauren Granger-Brown
+|party = Greens QLD
+|votes = 1,323
+|percentage = 3.56
+|change = +0.90
+}}
+{{Election box candidate AU party
+|candidate = Kerry Petrus
+|party = Family First 2021
+|votes = 904
+|percentage = 2.44
+|change = +2.44
+}}
+{{Election box candidate AU party
+|candidate = Jamie Miller
+|party = Independent
+|votes = 811
+|percentage = 2.19
+|change = +2.19
+}}
+{{Election box candidate AU party
+|candidate = Daniel James Beattie
+|party = Independent
+|votes = 439
+|percentage = 1.18
+|change = +1.18
+}}
+{{Election box formal
+| votes = 37,108
+| percentage = 95.13
+| change = −1.13
+}}
+{{Election box informal
+| votes = 1,899
+| percentage = 4.87
+| change = +1.13
+}}
+{{Election box turnout
+| votes = 39,007
+| percentage = 90.46
+| change = +0.00
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Barounis]]
+|party = Liberal National
+|votes = 19,609
+|percentage = 52.84
+|change = +14.73
+}}
+{{Election box candidate AU party
+|candidate = [[Bruce Saunders]]
+|party = Labor QLD
+|votes = 17,499
+|percentage = 47.16
+|change = -14.73
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +14.73
+}}
+{{Election box end}}
+
+===McConnel===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of McConnel|McConnel]]<ref>{{Cite web |date=2024-10-27 |title=McConnel – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mcco|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Grace Grace]]
+|party = Labor QLD
+|votes = 12,354
+|percentage = 35.48
+|change = +0.18
+}}
+{{Election box candidate AU party
+|candidate = Christien Duffey
+|party = Liberal National
+|votes = 12,153
+|percentage = 34.90
+|change = +3.93
+}}
+{{Election box candidate AU party
+|candidate = Holstein Wong
+|party = Greens QLD
+|votes = 8,791
+|percentage = 25.24
+|change = −2.91
+}}
+{{Election box candidate AU party
+|candidate = Gavin Jones
+|party = One Nation
+|votes = 1,141
+|percentage = 3.28
+|change = +1.84
+}}
+{{Election box candidate AU party
+|candidate = Kirsty Sands
+|party = Family First 2021
+|votes = 382
+|percentage = 1.10
+|change = +1.10
+}}
+{{Election box formal
+| votes = 34,821
+| percentage = 97.36
+| change = −0.02
+}}
+{{Election box informal
+| votes = 943
+| percentage = 2.64
+| change = +0.02
+}}
+{{Election box turnout
+| votes = 35,764
+| percentage = 84.68
+| change = −0.99
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Grace Grace]]
+|party = Labor QLD
+|votes = 20,458
+|percentage = 58.75
+|change = −2.31
+}}
+{{Election box candidate AU party
+|candidate = Christien Duffey
+|party = Liberal National
+|votes = 14,363
+|percentage = 41.25
+|change = +2.31
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −2.31
+}}
+{{Election box end}}
+
+===Mermaid Beach===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Mermaid Beach|Mermaid Beach]]<ref>{{Cite web |date=2024-10-27 |title=Mermaid Beach – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/merm|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|party = Liberal National
+|votes = 15,762
+|percentage = 51.48
+|change = +7.41
+}}
+{{Election box candidate AU party
+|candidate = Joseph Shiels
+|party = Labor QLD
+|votes = 8,002
+|percentage = 26.14
+|change = −4.35
+}}
+{{Election box candidate AU party
+|candidate = Lucy Carra Schulz
+|party = Greens QLD
+|votes = 3,331
+|percentage = 10.88
+|change = +0.08
+}}
+{{Election box candidate AU party
+|candidate = Roger Marquass
+|party = One Nation
+|votes = 2,097
+|percentage = 6.85
+|change = +1.84
+}}
+{{Election box candidate AU party
+|candidate = Clare Todd
+|party = Family First 2021
+|votes = 1,423
+|percentage = 4.65
+|change = +4.65
+}}
+{{Election box formal
+| votes = 30,615
+| percentage = 94.53
+| change = +0.67
+}}
+{{Election box informal
+| votes = 1,771
+| percentage = 5.47
+| change = −0.67
+}}
+{{Election box turnout
+| votes = 32,386
+| percentage = 84.64
+| change = −0.42
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|party = Liberal National
+|votes = 19,331
+|percentage = 63.14
+|change = +8.75
+}}
+{{Election box candidate AU party
+|candidate = Joseph Shiels
+|party = Labor QLD
+|votes = 11,284
+|percentage = 36.86
+|change = −8.75
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +8.75
+}}
+{{Election box end}}
+
+===Miller===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Miller|Miller]]<ref>{{Cite web |date=2024-10-27 |title=Miller – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mill|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Bailey (politician)|Mark Bailey]]
+|party = Labor QLD
+|votes = 12,378
+|percentage = 37.84
+|change = −4.15
+}}
+{{Election box candidate AU party
+|candidate = Clio Padayachee
+|party = Liberal National
+|votes = 11,122
+|percentage = 34.00
+|change = +3.43
+}}
+{{Election box candidate AU party
+|candidate = Liam Flenady
+|party = Greens QLD
+|votes = 7,706
+|percentage = 23.56
+|change = +2.92
+}}
+{{Election box candidate AU party
+|candidate = Ashley Pettit
+|party = One Nation
+|votes = 990
+|percentage = 3.02
+|change = +1.10
+}}
+{{Election box candidate AU party
+|candidate = Carola Veloso-Busich
+|party = Animal Justice
+|votes = 517
+|percentage = 1.58
+|change = +1.58
+}}
+{{Election box formal
+| votes = 32,713
+| percentage = 98.16
+| change = +0.06
+}}
+{{Election box informal
+| votes = 612
+| percentage = 1.84
+| change = −0.06
+}}
+{{Election box turnout
+| votes = 33,325
+| percentage = 91.51
+| change = +0.10
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mark Bailey (politician)|Mark Bailey]]
+|party = Labor QLD
+|votes = 19,828
+|percentage = 60.61
+|change = −3.21
+}}
+{{Election box candidate AU party
+|candidate = Clio Padayachee
+|party = Liberal National
+|votes = 12,885
+|percentage = 39.39
+|change = +3.21
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = −3.21
+}}
+{{Election box end}}
+
+===Mirani===
+{{Election box begin
+| title = [[2024 Queensland state election]]:[[Electoral district of Mirani| Mirani]]<ref>{{Cite web|date=2024-10-30|title=Mirani – QLD Electorate, Candidates, Results
+|url=https://www.abc.net.au/news/elections/qld/2024/guide/mira |access-date=2024-10-30
+|website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Glen Kelly (politician)|Glen Kelly]]
+|party = Liberal National 
+|votes = 11,750
+|percentage = 36.67
+|change = +9.08
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Andrew]]
+|party = Katter's Australian Party
+|votes = 8,017
+|percentage = 25.02
+|change = +25.02
+}}
+{{Election box candidate AU party
+|candidate = Susan Teder 
+|party = Labor QLD
+|votes = 6,521
+|percentage = 20.35
+|change = -11.62
+}}
+{{Election box candidate AU party
+|candidate = Brett Neal
+|party = One Nation
+|votes = 3,804
+|percentage = 11.87
+|change = -19.79
+}}
+{{Election box candidate AU party
+|candidate = Maria Carty
+|party = Greens QLD
+|votes = 1,043
+|percentage = 3.25
+|change = +0.82
+}}
+{{Election box candidate AU party
+|candidate = Patricia Martin
+|party = Family First 2021
+|votes = 911
+|percentage = 2.84
+|change = +2.84
+}}
+{{Election box formal
+| votes = 32,046
+| percentage = 95.73
+| change = -0.52
+}}
+{{Election box informal
+| votes = 1,429
+| percentage = 4.27
+| change = +0.52
+}}
+{{Election box turnout
+| votes = 33,475
+| percentage = 89.89
+| change = +0.30
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Glen Kelly (politician)|Glen Kelly]]
+|party = Liberal National
+|votes = 16,333
+|percentage = 50.97
+|change = N/A
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Andrew]]
+|party = Katter's Australian
+|votes = 15,713
+|percentage = 49.03
+|change = N/A
+}}
+{{Election box gain with party link
+| winner = Liberal National Party of Queensland
+| loser = Katter's Australian Party
+| swing = N/A
+}}
+{{Election box end}}
+
+===Moggill===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Moggill|Moggill]]<ref>{{Cite web |date=2024-10-27 |title=Moggill – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mogg|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Christian Rowan]]
+|party = Liberal National
+|votes = 16,003
+|percentage = 48.51
+|change = +1.61
+}}
+{{Election box candidate AU party
+|candidate = Eric Richman
+|party = Labor QLD
+|votes = 8,655
+|percentage = 26.24
+|change = -2.16
+}}
+{{Election box candidate AU party
+|candidate = Andrew Kidd
+|party = Greens QLD
+|votes = 6,768
+|percentage = 20.52
+|change = -0.06
+}}
+{{Election box candidate AU party
+|candidate = Cheryl Wood
+|party = One Nation
+|votes = 1,562
+|percentage = 4.73
+|change = +1.83
+}}
+{{Election box formal
+| votes = 32,988
+| percentage = 97.8
+| change = 
+}}
+{{Election box informal
+| votes = 727
+| percentage = 2.2
+| change = 
+}}
+{{Election box turnout
+| votes = 33,715
+| percentage = 91.20
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Christian Rowan]]
+|party = Liberal National
+|votes = 18,350
+|percentage = 55.63
+|change = +2.03
+}}
+{{Election box candidate AU party
+|candidate = Eric Richman
+|party = Labor QLD
+|votes = 14,638
+|percentage = 44.37
+|change = -2.03
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +2.03
+}}
+{{Election box end}}
+
+===Morayfield===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Morayfield|Morayfield]]<ref>{{Cite web |date=2024-10-27 |title=Morayfield – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mora|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|party = Labor QLD
+|votes = 15,479
+|percentage = 45.25
+|change = -9.15
+}}
+{{Election box candidate AU party
+|candidate = Sarah Ross
+|party = Liberal National
+|votes = 9,786
+|percentage = 28.61
+|change = +6.91
+}}
+{{Election box candidate AU party
+|candidate = Rodney Hansen
+|party = One Nation
+|votes = 3,869
+|percentage = 11.31
+|change = -0.59
+}}
+{{Election box candidate AU party
+|candidate = Mark Jessup
+|party = Greens QLD
+|votes = 2,338
+|percentage = 6.83
+|change = -1.07
+}}
+{{Election box candidate AU party
+|candidate = Frank Jordan
+|party = Legalise Cannabis QLD
+|votes = 1,750
+|percentage = 5.12
+|change = +5.12
+}}
+{{Election box candidate AU party
+|candidate = Suniti Hewett
+|party = Family First 2021
+|votes = 986
+|percentage = 2.88
+|change = +2.88
+}}
+{{Election box formal
+| votes = 34,208
+| percentage = 94.87
+| change = 
+}}
+{{Election box informal
+| votes = 1,850
+| percentage = 5.13
+| change = 
+}}
+{{Election box turnout
+| votes = 36,058
+| percentage = 85.15
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|party = Labor QLD
+|votes = 19,520
+|percentage = 57.06
+|change = -9.74
+}}
+{{Election box candidate AU party
+|candidate = Sarah Ross
+|party = Liberal National
+|votes = 14,688
+|percentage = 42.94
+|change = +9.74
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –9.74
+}}
+{{Election box end}}
+
+===Mount Ommaney===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Mount Ommaney|Mount Ommaney]]<ref>{{Cite web |date=2024-10-27 |title=Mount Ommaney – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/momm|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jess Pugh]]
+|party = Labor QLD
+|votes = 15,005
+|percentage = 45.46
+|change = -5.14
+}}
+{{Election box candidate AU party
+|candidate = Lisa Baillie
+|party = Liberal National
+|votes = 12,544
+|percentage = 38.00
+|change = +5.9
+}}
+{{Election box candidate AU party
+|candidate = Chris Richardson
+|party = Greens QLD
+|votes = 3,830
+|percentage = 11.60
+|change = +0.60
+}}
+{{Election box candidate AU party
+|candidate = Thorold Cusack
+|party = One Nation
+|votes = 1,137
+|percentage = 3.45
+|change = +0.95
+}}
+{{Election box candidate AU party
+|candidate = Michelle Jensz
+|party = Animal Justice
+|votes = 492
+|percentage = 1.49
+|change = +1.49
+}}
+{{Election box formal
+| votes = 33,008
+| percentage = 97.15
+| change = 
+}}
+{{Election box informal
+| votes = 970
+| percentage = 2.85
+| change = 
+}}
+{{Election box turnout
+| votes = 33,978
+| percentage = 92.10
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jess Pugh]]
+|party = Labor QLD
+|votes = 18,929
+|percentage = 57.35
+|change = -5.25
+}}
+{{Election box candidate AU party
+|candidate = Lisa Baillie
+|party = Liberal National
+|votes = 14,079
+|percentage = 42.65
+|change = +5.25
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = -5.25
+}}
+{{Election box end}}
+
+===Mudgeeraba===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Mudgeeraba|Mudgeeraba]]<ref>{{Cite web |date=2024-10-27 |title=Mudgeeraba – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mudg|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ros Bates]]
+|party = Liberal National
+|votes = 17,842
+|percentage = 51.69
+|change = +2.69
+}}
+{{Election box candidate AU party
+|candidate = Sophie Lynch
+|party = Labor QLD
+|votes = 8,711
+|percentage = 25.23
+|change = -1.27
+}}
+{{Election box candidate AU party
+|candidate = Carl Mocnik
+|party = One Nation
+|votes = 3,545
+|percentage = 10.27
+|change = +2.57
+}}
+{{Election box candidate AU party
+|candidate = Scott Turner
+|party = Greens QLD
+|votes = 3,261
+|percentage = 9.45
+|change = +0.55
+}}
+{{Election box candidate AU party
+|candidate = Samuel Buckley
+|party = Family First 2021
+|votes = 1,161
+|percentage = 3.36
+|change = +3.36
+}}
+{{Election box formal
+| votes = 34,520
+| percentage = 95.57
+| change = 
+}}
+{{Election box informal
+| votes = 1,601
+| percentage = 4.43
+| change = 
+}}
+{{Election box turnout
+| votes = 36,121
+| percentage = 87.79
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ros Bates]]
+|party = Liberal National
+|votes = 22,053
+|percentage = 63.88
+|change = +3.78
+}}
+{{Election box candidate AU party
+|candidate = Sophie Lynch
+|party = Labor QLD
+|votes = 12,467
+|percentage = 36.12
+|change = -3.78
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +3.78
+}}
+{{Election box end}}
+
+===Mulgrave===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Mulgrave (Queensland)|Mulgrave]]<ref>{{Cite web |date=2024-10-27 |title=Mulgrave – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/mulg|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Terry James]]
+|party = Liberal National
+|votes = 8,369
+|percentage = 27.44
+|change = +1.74
+}}
+{{Election box candidate AU party
+|candidate = Richie Bates
+|party = Labor QLD
+|votes = 7,384
+|percentage = 24.21
+|change = -25.59
+}}
+{{Election box candidate AU party
+|candidate = Steven Lesina
+|party = Katter's Australian
+|votes = 4,934
+|percentage = 16.18
+|change = +4.28
+}}
+{{Election box candidate AU party
+|candidate = Michael McInnes
+|party = One Nation
+|votes = 2,654
+|percentage = 8.70
+|change = +2.30
+}}
+{{Election box candidate AU party
+|candidate = David Raymond
+|party = Independent
+|votes = 2,056
+|percentage = 6.74
+|change = +6.74
+}}
+{{Election box candidate AU party
+|candidate = Nicholas Daniels
+|party = Legalise Cannabis QLD
+|votes = 1,804
+|percentage = 5.92
+|change = +5.92
+}}
+{{Election box candidate AU party
+|candidate = Peter Everett
+|party = Greens QLD
+|votes = 1,289
+|percentage = 4.23
+|change = -1.97
+}}
+{{Election box candidate AU party
+|candidate = Yodie Batzke
+|party = Independent
+|votes = 1,044
+|percentage = 3.42
+|change = +3.42
+}}
+{{Election box candidate AU party
+|candidate = Leslie Searle
+|party = Family First 2021
+|votes = 593
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Ian Floyd
+|party = Independent
+|votes = 370
+|percentage = 1.21
+|change = +1.21
+}}
+{{Election box formal
+| votes = 30,497
+| percentage = 93.51
+| change = 
+}}
+{{Election box informal
+| votes = 2,115
+| percentage = 6.51
+| change = 
+}}
+{{Election box turnout
+| votes = 32,612
+| percentage = 81.75
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Terry James]]
+|party = Liberal National
+|votes = 16,066
+|percentage = 52.68
+|change = +14.88
+}}
+{{Election box candidate AU party
+|candidate = Richie Bates
+|party = Labor QLD
+|votes = 14,431
+|percentage = 47.28
+|change = -14.88
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +14.88
+}}
+{{Election box end}}
+
+===Mundingburra===
+
+{{Election box begin
+|title = [[2024 Queensland state election]]: [[Electoral district of Mundingburra|Mundingburra]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/qld/2024/guide/mund |title=Mundingburra – QLD Electorate, Candidates, Results|access-date=2024-10-28 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Janelle Poole]]
+|party = Liberal National
+|votes = 13,020
+|percentage = 44.36
+|change = +11.96
+}}
+{{Election box candidate AU party
+|candidate = [[Les Walker (politician)|Les Walker]]
+|party = Labor QLD
+|votes = 8,864
+|percentage = 30.20
+|change = -8.10
+}}
+{{Election box candidate AU party
+|candidate = Michael Pugh
+|party = Katter's Australian Party
+|votes = 3,808
+|percentage = 12.97
+|change = +0.87
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Haley
+|party = Greens QLD
+|votes = 2,255
+|percentage = 7.68
+|change = +0.78
+}}
+{{Election box candidate AU party
+|candidate = Mick Olsen
+|party = One Nation
+|votes = 1,405
+|percentage = 4.79
+|change = +0.19
+}}
+{{Election box formal
+| votes = 29,352
+| percentage = 96.02
+| change = 
+}}
+{{Election box informal
+| votes = 1,089
+| percentage = 3.58
+| change = 
+}}
+{{Election box turnout
+| votes = 30,441
+| percentage = 86.63
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Janelle Poole]]
+|party = Liberal National
+|votes = 17,380
+|percentage = 59.21
+|change = +13.11
+}}
+{{Election box candidate AU party
+|candidate = [[Les Walker (politician)|Les Walker]]
+|party = Labor QLD
+|votes = 11,972
+|percentage = 40.79
+|change = -13.11
+}}
+{{Election box gain with party link
+| winner = Liberal National Party of Queensland
+| loser = Australian Labor Party (Queensland Branch)
+| swing = +13.11
+}}
+{{Election box end}}
+
+===Murrumba===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Murrumba|Murrumba]]<ref>{{Cite web |date=2024-10-27 |title=Murrumba – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/murr|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref><ref>{{cite web |title=Scott Donovan running as Independent DLP candidate in Queensland |url=https://dlp.org.au/scott-donovan-running-as-independent-dlp-candidate-in-queensland/ |publisher=Democratic Labour Party |access-date=2 November 2024 |archive-url=https://web.archive.org/web/20241008193928/https://dlp.org.au/scott-donovan-running-as-independent-dlp-candidate-in-queensland/ |archive-date=8 October 2024 |date=18 September 2024}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Steven Miles]]
+|party = Labor QLD
+|votes = 19,076
+|percentage = 47.67
+|change = -2.87
+}}
+{{Election box candidate AU party
+|candidate = Gary Fulton
+|party = Liberal National
+|votes = 12,310
+|percentage = 30.76
+|change = +1.76
+}}
+{{Election box candidate AU party
+|candidate = Deklan Green
+|party = Greens QLD
+|votes = 2,534
+|percentage = 6.33
+|change = -1.87
+}}
+{{Election box candidate AU party
+|candidate = David Zaloudek
+|party = Legalise Cannabis QLD
+|votes = 2,116
+|percentage = 5.29
+|change = +5.29
+}}
+{{Election box candidate AU party
+|candidate = Duncan Geldenhuys
+|party = One Nation
+|votes = 1,727
+|percentage = 4.32
+|change = -3.18
+}}
+{{Election box candidate AU party
+|candidate = Sarah Kropman
+|party = Independent
+|votes = 905
+|percentage = 2.26
+|change = +2.26
+}}
+{{Election box candidate AU party
+|candidate = David Todd
+|party = Family First 2021
+|votes = 846
+|percentage = 2.11
+|change = +2.11
+}}
+{{Election box candidate AU party
+|candidate = Scott Donovan
+|party = [[Democratic Labour Party (Australia, 1978)|Independent DLP]]
+|party style= Democratic Labour Party
+|votes = 314
+|percentage = 0.78
+|change = +0.78
+}}
+{{Election box candidate AU party
+|candidate = Caleb Wells
+|party = Independent
+|votes = 191
+|percentage = 0.48
+|change = +0.48
+}}
+{{Election box formal
+| votes = 40,019
+| percentage = 96.25
+| change = 
+}}
+{{Election box informal
+| votes = 1,560
+| percentage = 3.75
+| change = 
+}}
+{{Election box turnout
+| votes = 41,579
+| percentage = 88.53
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Steven Miles]]
+|party = Labor QLD
+|votes = 23,922
+|percentage = 59.78
+|change = -1.62
+}}
+{{Election box candidate AU party
+|candidate = Gary Fulton
+|party = Liberal National
+|votes = 16,097
+|percentage = 40.22
+|change = +1.62
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –1.62
+}}
+{{Election box end}}
+
+===Nanango===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Nanango|Nanango]]<ref>{{Cite web |date=2024-10-28 |title=Nanango – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/nana |access-date=2024-10-28 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Deb Frecklington]]
+|party = Liberal National
+|votes = 19,319
+|percentage = 55.27
+|change = +5.37
+}}
+{{Election box candidate AU party
+|candidate = Val Heward
+|party = Labor QLD
+|votes = 6,071
+|percentage = 17.37
+|change = -10.33
+}}
+{{Election box candidate AU party
+|candidate = Adam Maslen
+|party = One Nation
+|votes = 4,210
+|percentage = 12.05
+|change = -2.65
+}}
+{{Election box candidate AU party
+|candidate = Jason Miles
+|party = Independent
+|votes = 1,892
+|percentage = 5.41
+|change = -0.89
+}}
+{{Election box candidate AU party
+|candidate = Anthony Hopkins
+|party = Legalise Cannabis
+|votes = 1,350
+|percentage = 3.86
+|change = -0.34
+}}
+{{Election box candidate AU party
+|candidate = Angus Ryan
+|party = Greens QLD
+|votes = 1,120
+|percentage = 3.21
+|change = -0.29
+}} 
+{{Election box candidate AU party|party=Family First 2021
+|candidate=Benjamin Mitchell
+|votes= 693
+|percentage= 1.98
+|change= +1.98
+}}
+{{Election box candidate AU party
+|party=Independent
+|candidate=Nathan Hope
+|votes= 295
+|percentage= 0.85
+|change= +0.85
+}}
+{{Election box formal
+| votes = 34,952
+| percentage = 95.85
+| change = 
+}}
+{{Election box informal
+| votes = 1,514
+| percentage = 4.15
+| change = 
+}}
+{{Election box turnout
+|votes= 36,466
+|percentage= 88.77
+|change=
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Deb Frecklington]]
+|party = Liberal National
+|votes = 25,488
+|percentage = 72.92
+|change = +10.72
+}}
+{{Election box candidate AU party
+|candidate = Val Heward
+|party = Labor QLD
+|votes = 9,464 
+|percentage = 27.08
+|change = -10.72
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +10.72
+}}
+{{Election box end}}
+
+===Nicklin===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Nicklin|Nicklin]]<ref>{{Cite web |date=2024-10-27 |title=Nicklin – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/nick|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Marty Hunt]]
+|party = Liberal National
+|votes = 12,379
+|percentage = 37.84
+|change = -0.06
+}}
+{{Election box candidate AU party
+|candidate = [[Robert Skelton (politician)|Robert Skelton]]
+|party = Labor QLD
+|votes = 9,745
+|percentage = 29.79
+|change = -4.71
+}}
+{{Election box candidate AU party
+|candidate = Sue Etheridge
+|party = Greens QLD
+|votes = 3,292
+|percentage = 10.06
+|change = -2.44
+}}
+{{Election box candidate AU party
+|candidate = Melody Lindsay
+|party = Legalise Cannabis QLD
+|votes = 2,506
+|percentage = 7.66
+|change = +7.66
+}}
+{{Election box candidate AU party
+|candidate = Rebecca McCosker
+|party = One Nation
+|votes = 2,401
+|percentage = 7.34
+|change = +0.94
+}}
+{{Election box candidate AU party
+|candidate = Phillip Eschler
+|party = Family First 2021
+|votes = 1,519
+|percentage = 4.64
+|change = +4.64
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Dickson]]
+|party = Independent
+|votes = 875
+|percentage = 2.67
+|change = +2.67
+}}
+{{Election box formal
+| votes = 32,717
+| percentage = 95.22
+| change = 
+}}
+{{Election box informal
+| votes = 1,644
+| percentage = 4.78
+| change = 
+}}
+{{Election box turnout
+| votes = 34,361
+| percentage = 87.70
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Marty Hunt]]
+|party = Liberal National
+|votes = 17,240
+|percentage = 52.69
+|change = +2.79
+}}
+{{Election box candidate AU party
+|candidate = [[Robert Skelton (politician)|Robert Skelton]]
+|party = Labor QLD
+|votes = 15,477
+|percentage = 47.31
+|change = -2.79
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +2.79
+}}
+{{Election box end}}
+
+===Ninderry===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Ninderry|Ninderry]]<ref>{{Cite web |date=2024-10-27 |title=Ninderry – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/nind|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Dan Purdie]]
+|party = Liberal National
+|votes = 17,950
+|percentage = 48.43
+|change = +4.43
+}}
+{{Election box candidate AU party
+|candidate = Jo Justo
+|party = Labor QLD
+|votes = 9,774
+|percentage = 26.37
+|change = -6.03
+}}
+{{Election box candidate AU party
+|candidate = Tom Carden
+|party = Greens QLD
+|votes = 3,738
+|percentage = 10.08
+|change = -2.42
+}}
+{{Election box candidate AU party
+|candidate = Michael Stewart
+|party = One Nation
+|votes = 3,243
+|percentage = 8.75
+|change = +2.55
+}}
+{{Election box candidate AU party
+|candidate = Timothy Nixon
+|party = Legalise Cannabis QLD
+|votes = 2,362
+|percentage = 6.37
+|change = +6.37
+}}
+{{Election box formal
+| votes = 37,067
+| percentage = 96.34
+| change = 
+}}
+{{Election box informal
+| votes = 1,407
+| percentage = 3.66
+| change = 
+}}
+{{Election box turnout
+| votes = 38,474
+| percentage = 88.70
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Dan Purdie]]
+|party = Liberal National
+|votes = 22,411
+|percentage = 60.46
+|change = +6.36
+}}
+{{Election box candidate AU party
+|candidate = Jo Justo
+|party = Labor QLD
+|votes = 14,656
+|percentage = 39.54
+|change = -6.36
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +6.36
+}}
+{{Election box end}}
+
+===Noosa===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Noosa|Noosa]]<ref>{{Cite web |date=2024-10-27 |title=Noosa – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/noos|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Sandy Bolton]]
+|party = Independent
+|votes = 14,237
+|percentage = 43.22
+|change = -0.68
+}}
+{{Election box candidate AU party
+|candidate = Clare Stewart
+|party = Liberal National
+|votes = 11,843
+|percentage = 35.96
+|change = +6.76
+}}
+{{Election box candidate AU party
+|candidate = Mark Denham
+|party = Labor QLD
+|votes = 3,066
+|percentage = 9.31
+|change = -5.09
+}}
+{{Election box candidate AU party
+|candidate = Rhonda Prescott
+|party = Greens QLD
+|votes = 1,865
+|percentage = 5.66
+|change = -1.54
+}}
+{{Election box candidate AU party
+|candidate = Darrel Hinson
+|party = One Nation
+|votes = 1,550
+|percentage = 4.71
+|change = +1.11
+}}
+{{Election box candidate AU party
+|candidate = Felicity Roser
+|party = Family First 2021
+|votes = 377
+|percentage = 1.14
+|change = +1.14
+}}
+{{Election box formal
+| votes = 32,938
+| percentage = 96.68
+| change = 
+}}
+{{Election box informal
+| votes = 1,131
+| percentage = 3.32
+| change = 
+}}
+{{Election box turnout
+| votes = 34,069
+| percentage = 88.34
+| change =
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Sandy Bolton]]
+|party = Independent
+|votes = 19,283
+|percentage = 58.54
+|change = -7.26
+}}
+{{Election box candidate AU party
+|candidate = Clare Stewart
+|party = Liberal National
+|votes = 13,655
+|percentage = 41.46
+|change = +7.26
+}}
+{{Election box hold AU party
+|winner     = Independent
+|swing      = -7.26
+}}
+{{Election box end}}
+
+===Nudgee===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Nudgee|Nudgee]]<ref>{{Cite web |date=2024-10-27 |title=Nudgee – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/nudg|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Leanne Linard]]
+|party = Labor QLD
+|votes = 16,860
+|percentage = 48.20
+|change = -3.30
+}}
+{{Election box candidate AU party
+|candidate = Robert Wilson
+|party = Liberal National
+|votes = 11,137
+|percentage = 31.84
+|change = +1.84
+}}
+{{Election box candidate AU party
+|candidate = Jim Davies
+|party = Greens QLD
+|votes = 4,721
+|percentage = 13.50
+|change = +0.30
+}}
+{{Election box candidate AU party
+|candidate = Joshua Baer
+|party = One Nation
+|votes = 1,248
+|percentage = 3.57
+|change = +0.07
+}}
+{{Election box candidate AU party
+|candidate = Sharan Hall
+|party = Family First 2021
+|votes = 591
+|percentage = 1.69
+|change = +1.69
+}}
+{{Election box candidate AU party
+|candidate = Bruce Tanti
+|party = Independent
+|votes = 419
+|percentage = 1.20
+|change = +1.20
+}}
+{{Election box formal
+| votes = 34,976
+| percentage = 97.08
+| change = 
+}}
+{{Election box informal
+| votes = 1,053
+| percentage = 2.92
+| change = 
+}}
+{{Election box turnout
+| votes = 36,029
+| percentage = 89.80
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Leanne Linard]]
+|party = Labor QLD
+|votes = 21,686
+|percentage = 62.00
+|change = -3.10
+}}
+{{Election box candidate AU party
+|candidate = Robert Wilson
+|party = Liberal National
+|votes = 13,290
+|percentage = 38.00
+|change = +3.10
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –3.10
+}}
+{{Election box end}}
+
+===Oodgeroo===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Oodgeroo|Oodgeroo]]<ref>{{Cite web |date=2024-10-27 |title=Oodgeroo – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/oodg|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Amanda Stoker]]
+|party = Liberal National
+|votes = 17,360
+|percentage = 55.69
+|change = +14.79
+}}
+{{Election box candidate AU party
+|candidate = Irene Henley
+|party = Labor QLD
+|votes = 9,002
+|percentage = 28.88
+|change = +0.98
+}}
+{{Election box candidate AU party
+|candidate = Callen Sorensen Karklis
+|party = Greens QLD
+|votes = 3,010
+|percentage = 9.66
+|change = +4.36
+}}
+{{Election box candidate AU party
+|candidate = Justin Sheil
+|party = One Nation
+|votes = 1,800
+|percentage = 5.77
+|change = +2.47
+}}
+{{Election box formal
+| votes = 31,172
+| percentage = 97.03
+| change = 
+}}
+{{Election box informal
+| votes = 954
+| percentage = 2.97
+| change = 
+}}
+{{Election box turnout
+| votes = 32,126
+| percentage = 91.67
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Amanda Stoker]]
+|party = Liberal National
+|votes = 19,257
+|percentage = 61.78
+|change = +7.28
+}}
+{{Election box candidate AU party
+|candidate = Irene Henley
+|party = Labor QLD
+|votes = 11,915
+|percentage = 38.22
+|change = -7.28
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +7.28
+}}
+{{Election box end}}
+
+===Pine Rivers===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Pine Rivers|Pine Rivers]]<ref>{{Cite web |date=2024-10-27 |title=Pine Rivers – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/pine|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = Dean Clements
+|party = Liberal National
+|votes = 15,082
+|percentage = 41.25
+|change = +4.85
+}}
+{{Election box candidate AU party
+|candidate = [[Nikki Boyd]]
+|party = Labor QLD
+|votes = 14,406
+|percentage = 39.41
+|change = -5.09
+}}
+{{Election box candidate AU party
+|candidate = Sonja Gerdsen
+|party = Greens QLD
+|votes = 3,546
+|percentage = 9.70
+|change = +0.30
+}}
+{{Election box candidate AU party
+|candidate = Matthew Robinson
+|party = One Nation
+|votes = 2,472
+|percentage = 6.76
+|change = +1.66
+}}
+{{Election box candidate AU party
+|candidate = Maureen Brohman
+|party = Animal Justice
+|votes = 1,052
+|percentage = 2.88
+|change = +1.28
+}}
+{{Election box formal
+| votes = 36,558
+| percentage = 97.08
+| change = 
+}}
+{{Election box informal
+| votes = 1,098
+| percentage = 2.92
+| change = 
+}}
+{{Election box turnout
+| votes = 37,656
+| percentage = 91.48
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nikki Boyd]]
+|party = Labor QLD
+|votes = 18,533
+|percentage = 50.69
+|change = -6.01
+}}
+{{Election box candidate AU party
+|candidate = Dean Clements
+|party = Liberal National
+|votes = 18,025
+|percentage = 49.31
+|change = +6.01
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –6.01
+}}
+{{Election box end}}
+
+===Pumicestone===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Pumicestone|Pumicestone]]<ref>{{Cite web |date=2024-10-27 |title=Pumicestone – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/pumi|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ariana Doolan]]
+|party = Liberal National
+|votes = 15,230
+|percentage = 41.18
+|change = +4.78
+}}
+{{Election box candidate AU party
+|candidate = [[Ali King]]
+|party = Labor QLD
+|votes = 14,985
+|percentage = 40.51
+|change = -5.59
+}}
+{{Election box candidate AU party
+|candidate = Samuel Beaton
+|party = One Nation
+|votes = 2,868
+|percentage = 7.75
+|change = -0.15
+}}
+{{Election box candidate AU party
+|candidate = Rosie Doolan
+|party = Legalise Cannabis QLD
+|votes = 1,647
+|percentage = 4.45
+|change = +0.25
+}}
+{{Election box candidate AU party
+|candidate = Richard Ogden
+|party = Greens QLD
+|votes = 1,560
+|percentage = 4.22
+|change = -0.08
+}}
+{{Election box candidate AU party
+|candidate = Laine Harth
+|party = Family First 2021
+|votes = 698
+|percentage = 1.89
+|change = +1.89
+}}
+{{Election box formal
+| votes = 36,988
+| percentage = 96.14
+| change = 
+}}
+{{Election box informal
+| votes = 1,486
+| percentage = 3.9
+| change = 
+}}
+{{Election box turnout
+| votes = 38,474
+| percentage = 89.55
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ariana Doolan]]
+|party = Liberal National
+|votes = 18,640
+|percentage = 50.39
+|change = +5.69
+}}
+{{Election box candidate AU party
+|candidate = [[Ali King]]
+|party = Labor QLD
+|votes = 18,348
+|percentage = 49.61
+|change = -5.69
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +5.69
+}}
+{{Election box end}}
+
+===Redcliffe===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Redcliffe|Redcliffe]]<ref>{{Cite web |date=2024-10-27 |title=Redcliffe – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/redc|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Kerri-Anne Dooley]]
+|party = Liberal National
+|votes = 15,851
+|percentage = 44.43
+|change = +7.13
+}}
+{{Election box candidate AU party
+|candidate = Kass Hall
+|party = Labor QLD
+|votes = 12,805
+|percentage = 35.89
+|change = -11.01
+}}
+{{Election box candidate AU party
+|candidate = Will Simon
+|party = Greens QLD
+|votes = 3,257
+|percentage = 9.13
+|change = +1.93
+}}
+{{Election box candidate AU party
+|candidate = Simon Salloum
+|party = One Nation
+|votes = 2,654
+|percentage = 7.44
+|change = +3.04
+}}
+{{Election box candidate AU party
+|candidate = Gerard Saunders
+|party = Independent
+|votes = 1,110
+|percentage = 3.11
+|change = +3.11
+}}
+{{Election box formal
+| votes = 35,677
+| percentage = 95.94
+| change = 
+}}
+{{Election box informal
+| votes = 1,508
+| percentage = 4.06
+| change = 
+}}
+{{Election box turnout
+| votes = 37,185
+| percentage = 88.60
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Kerri-Anne Dooley]]
+|party = Liberal National
+|votes = 18,879
+|percentage = 52.92
+|change = +9.02
+}}
+{{Election box candidate AU party
+|candidate = Kass Hall
+|party = Labor QLD
+|votes = 16,798
+|percentage = 47.08
+|change = -9.02
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +9.02
+}}
+{{Election box end}}
+
+===Redlands===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Redlands|Redlands]]<ref>{{Cite web |date=2024-10-27 |title=Redlands – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/redl|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rebecca Young (Australian politician)|Rebecca Young]]
+|party = Liberal National
+|votes = 15,537
+|percentage = 42.43
+|change = +4.33
+}}
+{{Election box candidate AU party
+|candidate = [[Kim Richards (politician)|Kim Richards]]
+|party = Labor QLD
+|votes = 13,848
+|percentage = 37.81
+|change = -5.69
+}}
+{{Election box candidate AU party
+|candidate = Kristie Lockhart
+|party = Greens QLD
+|votes = 2,495
+|percentage = 6.81
+|change = -0.39
+}}
+{{Election box candidate AU party
+|candidate = Gary Williamson
+|party = One Nation
+|votes = 2,036
+|percentage = 5.56
+|change = +1.36
+}}
+{{Election box candidate AU party
+|candidate = Suzanne Spierenburg
+|party = Legalise Cannabis QLD
+|votes = 1,537
+|percentage = 4.20
+|change = +0.70
+}}
+{{Election box candidate AU party
+|candidate = Marita Neville
+|party = Family First 2021
+|votes = 667
+|percentage = 1.82
+|change = +1.82
+}}
+{{Election box candidate AU party
+|candidate = Liela D'Rose
+|party = Animal Justice
+|votes = 503
+|percentage = 1.37
+|change = +1.37
+}}
+{{Election box formal
+| votes = 36,623
+| percentage = 95.87
+| change = 
+}}
+{{Election box informal
+| votes = 1,576
+| percentage = 4.13
+| change = 
+}}
+{{Election box turnout
+| votes = 38,199
+| percentage = 90.05
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Rebecca Young (Australian politician)|Rebecca Young]]
+|party = Liberal National
+|votes = 19,005
+|percentage = 51.89
+|change = +5.79
+}}
+{{Election box candidate AU party
+|candidate = [[Kim Richards (politician)|Kim Richards]]
+|party = Labor QLD
+|votes = 17,618
+|percentage = 48.11
+|change = -5.79
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +5.79
+}}
+{{Election box end}}
+
+===Rockhampton===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Rockhampton|Rockhampton]]<ref>{{Cite web |date=2024-10-27 |title=Rockhampton – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/rock|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = Craig Marshall
+|party = Labor QLD
+|votes = 9,774
+|percentage = 30.20
+|change = -14.10
+}}
+{{Election box candidate AU party
+|candidate = [[Donna Kirkland]]
+|party = Liberal National
+|votes = 9,243
+|percentage = 28.55
+|change = +4.75
+}}
+{{Election box candidate AU party
+|candidate = [[Margaret Strelow]]
+|party = Independent
+|votes = 5,780
+|percentage = 17.86
+|change = +17.86
+}}
+{{Election box candidate AU party
+|candidate = David Bond
+|party = One Nation
+|votes = 4,382
+|percentage = 13.54
+|change = +1.14
+}}
+{{Election box candidate AU party
+|candidate = Jacinta Waller
+|party = Legalise Cannabis QLD
+|votes = 1,279
+|percentage = 3.95
+|change = +0.05
+}}
+{{Election box candidate AU party
+|candidate = Mick Jones
+|party = Greens QLD
+|votes = 1,241
+|percentage = 3.83
+|change = +0.43
+}}
+{{Election box candidate AU party
+|candidate = Fredy Johnson
+|party = Family First 2021
+|votes = 671
+|percentage = 2.07
+|change = +2.07
+}}
+{{Election box formal
+| votes = 32,370
+| percentage = 95.55
+| change = 
+}}
+{{Election box informal
+| votes = 1,506
+| percentage = 4.45
+| change = 
+}}
+{{Election box turnout
+| votes = 33,876
+| percentage = 87.01
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Donna Kirkland]]
+|party = Liberal National
+|votes = 16,772
+|percentage = 51.81
+|change = +10.41
+}}
+{{Election box candidate AU party
+|candidate = Craig Marshall
+|party = Labor QLD
+|votes = 15,598
+|percentage = 48.19
+|change = -10.41
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +10.41
+}}
+{{Election box end}}
+
+===Sandgate===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Sandgate|Sandgate]]<ref>{{Cite web |date=2024-10-27 |title=Sandgate – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/sand|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Bisma Asif]]
+|party = Labor QLD
+|votes = 15,703
+|percentage = 45.94
+|change = -8.56
+}}
+{{Election box candidate AU party
+|candidate = Chris Mangan
+|party = Liberal National
+|votes = 11,497
+|percentage = 33.64
+|change = +6.94
+}}
+{{Election box candidate AU party
+|candidate = Rachel Kennedy
+|party = Greens QLD
+|votes = 3,896
+|percentage = 11.40
+|change = -0.40
+}}
+{{Election box candidate AU party
+|candidate = Glen Barry
+|party = One Nation
+|votes = 1,356
+|percentage = 3.97
+|change = -1.23
+}}
+{{Election box candidate AU party
+|candidate = Chris Simpson
+|party = Independent Democrats
+|votes = 892
+|percentage = 2.61
+|change = +2.61
+}}
+{{Election box candidate AU party
+|candidate = Russell Gee
+|party = Family First 2021
+|votes = 611
+|percentage = 1.79
+|change = +1.79
+}}
+{{Election box candidate AU party
+|candidate = Victor Barwick
+|party = Independent
+|votes = 223
+|percentage = 0.65
+|change = +0.65
+}}
+{{Election box formal
+| votes = 34,178
+| percentage = 96.09
+| change = 
+}}
+{{Election box informal
+| votes = 1,389
+| percentage = 3.91
+| change = 
+}}
+{{Election box turnout
+| votes = 35,567
+| percentage = 91.57
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Bisma Asif]]
+|party = Labor QLD
+|votes = 20,372
+|percentage = 59.61
+|change = -7.69
+}}
+{{Election box candidate AU party
+|candidate = Chris Mangan
+|party = Liberal National
+|votes = 13,806
+|percentage = 40.39
+|change = +7.69
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –7.69
+}}
+{{Election box end}}
+
+===Scenic Rim===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Scenic Rim|Scenic Rim]]<ref>{{Cite web |date=2024-10-27 |title=Scenic Rim – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/scen|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jon Krause]]
+|party = Liberal National
+|votes = 18,641
+|percentage = 51.38
+|change = +3.88
+}}
+{{Election box candidate AU party
+|candidate = Shireen Casey
+|party = Labor QLD
+|votes = 7,744
+|percentage = 21.34
+|change = -5.06
+}}
+{{Election box candidate AU party
+|candidate = Wayne Ziebarth
+|party = One Nation
+|votes = 5,305
+|percentage = 14.62
+|change = -0.38
+}}
+{{Election box candidate AU party
+|candidate = Nicole Thompson
+|party = Greens QLD
+|votes = 3,306
+|percentage = 9.11
+|change = +1.21
+}}
+{{Election box candidate AU party
+|candidate = Louise Austin
+|party = Family First 2021
+|votes = 1,287
+|percentage = 3.55
+|change = +3.55
+}}
+{{Election box formal
+| votes = 36,283
+| percentage = 96.25
+| change = 
+}}
+{{Election box informal
+| votes = 1,415
+| percentage = 3.75
+| change = 
+}}
+{{Election box turnout
+| votes = 37,698
+| percentage = 89.69
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jon Krause]]
+|party = Liberal National
+|votes = 23,987
+|percentage = 66.11
+|change = +4.71
+}}
+{{Election box candidate AU party
+|candidate = Shireen Casey
+|party = Labor QLD
+|votes = 12,296
+|percentage = 33.89
+|change = -4.71
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +4.71
+}}
+{{Election box end}}
+
+===South Brisbane===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of South Brisbane|South Brisbane]]<ref>{{Cite web |date=2024-10-27 |title=South Brisbane – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/sbri|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Amy MacMahon]]
+|party = Greens QLD
+|votes = 12,146
+|percentage = 34.71
+|change = -3.19
+}}
+{{Election box candidate AU party
+|candidate = [[Barbara O'Shea]]
+|party = Labor QLD
+|votes = 11,192
+|percentage = 31.99
+|change = -2.41
+}}
+{{Election box candidate AU party
+|candidate = Marita Parkinson
+|party = Liberal National
+|votes = 10,472
+|percentage = 29.93
+|change = +7.13
+}}
+{{Election box candidate AU party
+|candidate = Richard Henderson
+|party = One Nation
+|votes = 1,179
+|percentage = 3.37
+|change = +1.57
+}}
+{{Election box formal
+| votes = 34,989
+| percentage = 97.56
+| change = +0.14
+}}
+{{Election box informal
+| votes = 874
+| percentage = 2.44
+| change = -0.14
+}}
+{{Election box turnout
+| votes = 35,863
+| percentage = 86.04
+| change = -1.94
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Barbara O'Shea]]
+|party = Labor QLD
+|votes = 19,613
+|percentage = 56.05
+|change = +11.40
+}}
+{{Election box candidate AU party
+|candidate = [[Amy MacMahon]]
+|party = Greens QLD
+|votes = 15,376
+|percentage = 43.95
+|change = -11.40
+}}
+{{Election box gain AU party
+|winner = Labor Qld
+|loser = Greens Qld
+|swing = +11.40
+}}
+{{Election box end}}
+
+===Southern Downs===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Southern Downs|Southern Downs]]<ref>{{Cite web |date=2024-10-27 |title=Southern Downs – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/sdow|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[James Lister (politician)|James Lister]]
+|party = Liberal National
+|votes = 17,890
+|percentage = 53.91
+|change = +2.31
+}}
+{{Election box candidate AU party
+|candidate = Liz Suduk
+|party = One Nation
+|votes = 6,085
+|percentage = 18.33
+|change = +8.33
+}}
+{{Election box candidate AU party
+|candidate = Greg Johnson
+|party = Labor QLD
+|votes = 5,999
+|percentage = 18.08
+|change = -7.92
+}}
+{{Election box candidate AU party
+|candidate = David Newport
+|party = Greens QLD
+|votes = 1,870
+|percentage = 5.63
+|change = +1.53
+}}
+{{Election box candidate AU party
+|candidate = Melinda Keller
+|party = Family First 2021
+|votes = 1,344
+|percentage = 4.05
+|change = +4.05
+}}
+{{Election box formal
+| votes = 33,188
+| percentage = 96.33
+| change = 
+}}
+{{Election box informal
+| votes = 1,265
+| percentage = 3.67
+| change = 
+}}
+{{Election box turnout
+| votes = 34,453
+| percentage = 89.18
+| change =
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[James Lister (politician)|James Lister]]
+|party = Liberal National
+|votes = 22,752
+|percentage = 68.55
+|change = +4.45
+}}
+{{Election box candidate AU party
+|candidate = Liz Suduk
+|party = One Nation
+|votes = 10,436
+|percentage = 31.45
+|change = +31.45
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +4.45
+}}
+{{Election box end}}
+
+===Southport===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Southport|Southport]]<ref>{{Cite web |date=2024-10-27 |title=Southport – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/spor|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Rob Molhoek]]
+|party = Liberal National
+|votes = 15,183
+|percentage = 51.41
+|change = +5.81
+}}
+{{Election box candidate AU party
+|candidate = Letitia Del Fabbro
+|party = Labor QLD
+|votes = 8,128
+|percentage = 27.52
+|change = -6.98
+}}
+{{Election box candidate AU party
+|candidate = David Vaughan
+|party = One Nation
+|votes = 2,581
+|percentage = 8.74
+|change = +2.84
+}}
+{{Election box candidate AU party
+|candidate = Mitch McCausland
+|party = Greens QLD
+|votes = 2,574
+|percentage = 8.71
+|change = -0.29
+}}
+{{Election box candidate AU party
+|candidate = Ruth Fea
+|party = Family First 2021
+|votes = 1,069
+|percentage = 3.62
+|change = +3.62
+}}
+{{Election box formal
+| votes = 29,535
+| percentage = 94.85
+| change = 
+}}
+{{Election box informal
+| votes = 1,605
+| percentage = 5.15
+| change = 
+}}
+{{Election box turnout
+| votes = 31,140
+| percentage = 84.01
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Rob Molhoek]]
+|party = Liberal National
+|votes = 18,060
+|percentage = 61.15
+|change = +5.75
+}}
+{{Election box candidate AU party
+|candidate = Letitia Del Fabbro
+|party = Labor QLD
+|votes = 11,475
+|percentage = 38.85
+|change = -5.75
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +5.75
+}}
+{{Election box end}}
+
+===Springwood===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Springwood|Springwood]]<ref>{{Cite web |date=2024-10-27 |title=Springwood – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/spri|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mick de Brenni]]
+|party = Labor QLD
+|votes = 13,184
+|percentage = 41.19
+|change = -7.61
+}}
+{{Election box candidate AU party
+|candidate = Susanna Damianopoulos
+|party = Liberal National
+|votes = 12,348
+|percentage = 38.58
+|change = +4.08
+}}
+{{Election box candidate AU party
+|candidate = Benjamin Harry
+|party = Greens QLD
+|votes = 2,701
+|percentage = 8.44
+|change = +0.94
+}}
+{{Election box candidate AU party
+|candidate = Glen Cookson
+|party = One Nation
+|votes = 2,201
+|percentage = 6.88
+|change = +1.48
+}}
+{{Election box candidate AU party
+|candidate = Gabrielle Davis
+|party = Family First 2021
+|votes = 1,114
+|percentage = 3.48
+|change = +3.48
+}}
+{{Election box candidate AU party
+|candidate = Karley Saidy-Hennessey
+|party = Independent
+|votes = 458
+|percentage = 1.43
+|change = +1.43
+}}
+{{Election box formal
+| votes = 32,006
+| percentage = 96.30
+| change = 
+}}
+{{Election box informal
+| votes = 1,230
+| percentage = 3.70
+| change = 
+}}
+{{Election box turnout
+| votes = 33,236
+| percentage = 90.33
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mick de Brenni]]
+|party = Labor QLD
+|votes = 16,677
+|percentage = 52.11
+|change = -6.19
+}}
+{{Election box candidate AU party
+|candidate = Susanna Damianopoulos
+|party = Liberal National
+|votes = 15,329
+|percentage = 47.89
+|change = +6.19
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –6.19
+}}
+{{Election box end}}
+
+===Stafford===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Stafford|Stafford]]<ref>{{Cite web |date=2024-10-27 |title=Stafford – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/staf|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Jimmy Sullivan (Queensland politician)|Jimmy Sullivan]]
+|party = Labor QLD
+|votes = 13,856
+|percentage = 38.77
+|change = -6.83
+}}
+{{Election box candidate AU party
+|candidate = Fiona Hammond
+|party = Liberal National
+|votes = 13,605
+|percentage = 38.06
+|change = +6.16
+}}
+{{Election box candidate AU party
+|candidate = Jess Lane
+|party = Greens QLD
+|votes = 6,456
+|percentage = 18.06
+|change = +1.66
+}}
+{{Election box candidate AU party
+|candidate = Stuart Andrews
+|party = One Nation
+|votes = 1,134
+|percentage = 3.17
+|change = +0.17
+}}
+{{Election box candidate AU party
+|candidate = Alan Denaro
+|party = Family First 2021
+|votes = 692
+|percentage = 1.94
+|change = +1.94
+}}
+{{Election box formal
+| votes = 35,743
+| percentage = 97.36
+| change = 
+}}
+{{Election box informal
+| votes = 971
+| percentage = 2.64
+| change = 
+}}
+{{Election box turnout
+| votes = 36,714
+| percentage = 90.23
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jimmy Sullivan (Queensland politician)|Jimmy Sullivan]]
+|party = Labor QLD
+|votes = 19,774
+|percentage = 55.32
+|change = -6.58
+}}
+{{Election box candidate AU party
+|candidate = Fiona Hammond
+|party = Liberal National
+|votes = 15,969
+|percentage = 44.68
+|change = +6.58
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –6.58
+}}
+{{Election box end}}
+
+===Stretton===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Stretton|Stretton]]<ref>{{Cite web |date=2024-10-27 |title=Stretton – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/stre|access-date=2024-12-14 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[James Martin (Queensland politician)|James Martin]]
+|party = Labor QLD
+|votes = 13,347
+|percentage = 45.58
+|change = -11.02
+}}
+{{Election box candidate AU party
+|candidate = [[Freya Ostapovitch]]
+|party = Liberal National
+|votes = 9,952
+|percentage = 33.99
+|change = +3.79
+}}
+{{Election box candidate AU party
+|candidate = Ahmed Abdulhamed
+|party = Greens QLD
+|votes = 4,154
+|percentage = 14.19
+|change = +5.49
+}}
+{{Election box candidate AU party
+|candidate = Stephen Strong
+|party = One Nation
+|votes = 1,094
+|percentage = 3.73
+|change = -0.77
+}}
+{{Election box candidate AU party
+|candidate = Merle Totenhofer
+|party = Family First 2021
+|votes = 735
+|percentage = 2.51
+|change = +2.51
+}}
+{{Election box formal
+| votes = 29,282
+| percentage = 95.37
+| change = 
+}}
+{{Election box informal
+| votes = 1,421
+| percentage = 4.63
+| change = 
+}}
+{{Election box turnout
+| votes = 30,703
+| percentage = 88.75
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[James Martin (Queensland politician)|James Martin]]
+|party = Labor QLD
+|votes = 17,434
+|percentage = 59.54
+|change = -5.26
+}}
+{{Election box candidate AU party
+|candidate = [[Freya Ostapovitch]]
+|party = Liberal National
+|votes = 11,848
+|percentage = 40.46
+|change = +5.26
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –5.26
+}}
+{{Election box end}}
+
+===Surfers Paradise===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Surfers Paradise|Surfers Paradise]]<ref>{{Cite web |date=2024-10-27 |title=Surfers Paradise – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/surf|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[John-Paul Langbroek]]
+|party = Liberal National
+|votes = 18,602
+|percentage = 61.50
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = James Knight
+|party = Labor QLD
+|votes = 5,825
+|percentage = 19.26
+|change = -6.24
+}}
+{{Election box candidate AU party
+|candidate = Mark Jaric
+|party = One Nation
+|votes = 2,338
+|percentage = 7.73
+|change = +1.53
+}}
+{{Election box candidate AU party
+|candidate = Steven Everson
+|party = Greens QLD
+|votes = 2,206
+|percentage = 7.29
+|change = -0.91
+}}
+{{Election box candidate AU party
+|candidate = Andrea Campbell
+|party = Family First 2021
+|votes = 650
+|percentage = 2.15
+|change = +2.15
+}}
+{{Election box candidate AU party
+|candidate = Haydn Jolly
+|party = Animal Justice
+|votes = 627
+|percentage = 2.07
+|change = +2.07
+}}
+{{Election box formal
+| votes = 30,248
+| percentage = 96.05
+| change = 
+}}
+{{Election box informal
+| votes = 1,244
+| percentage = 3.95
+| change = 
+}}
+{{Election box turnout
+| votes = 31,492
+| percentage = 82.73
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John-Paul Langbroek]]
+|party = Liberal National
+|votes = 22,119
+|percentage = 73.13
+|change = +6.93
+}}
+{{Election box candidate AU party
+|candidate = James Knight
+|party = Labor QLD
+|votes = 8,129
+|percentage = 26.87
+|change = -6.93
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +6.93
+}}
+{{Election box end}}
+
+===Theodore===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Theodore|Theodore]]<ref>{{Cite web |date=2024-10-27 |title=Theodore – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/theo|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Mark Boothman]]
+|party = Liberal National
+|votes = 15,875
+|percentage = 49.64
+|change = +5.44
+}}
+{{Election box candidate AU party
+|candidate = Rita Anwari
+|party = Labor QLD
+|votes = 8,600
+|percentage = 26.89
+|change = -11.31
+}}
+{{Election box candidate AU party
+|candidate = Cassandra Duffill
+|party = One Nation
+|votes = 2,815
+|percentage = 8.80
+|change = +1.70
+}}
+{{Election box candidate AU party
+|candidate = Andrew Stimson
+|party = Greens QLD
+|votes = 2,350
+|percentage = 7.35
+|change = +0.35
+}}
+{{Election box candidate AU party
+|candidate = Chloe Snyman
+|party = Animal Justice
+|votes = 1,412
+|percentage = 4.42
+|change = +4.42
+}}
+{{Election box candidate AU party
+|candidate = Eleanor McAlpine
+|party = Family First 2021
+|votes = 928
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box formal
+| votes = 31,980
+| percentage = 95.3
+| change = 
+}}
+{{Election box informal
+| votes = 1,564
+| percentage = 4.7
+| change = 
+}}
+{{Election box turnout
+| votes = 33,544
+| percentage = 86.44
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Mark Boothman]]
+|party = Liberal National
+|votes = 20,137
+|percentage = 62.97
+|change = +9.57
+}}
+{{Election box candidate AU party
+|candidate = Rita Anwari
+|party = Labor QLD
+|votes = 11,843
+|percentage = 37.03
+|change = -9.57
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +9.57
+}}
+{{Election box end}}
+
+===Thuringowa===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Thuringowa|Thuringowa]]<ref>{{Cite web |date=2024-10-27 |title=Thuringowa – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/thur|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Natalie Marr]]
+|party = Liberal National
+|votes = 12,970
+|percentage = 41.81
+|change = +11.41
+}}
+{{Election box candidate AU party
+|candidate = [[Aaron Harper (politician)|Aaron Harper]]
+|party = Labor QLD
+|votes = 9,102
+|percentage = 29.34
+|change = -7.56
+}}
+{{Election box candidate AU party
+|candidate = Reuben Richardson
+|party = Katter's Australian
+|votes = 4,348
+|percentage = 14.01
+|change = -2.09
+}}
+{{Election box candidate AU party
+|candidate = Steven Clare
+|party = One Nation
+|votes = 1,996
+|percentage = 6.43
+|change = -3.37
+}}
+{{Election box candidate AU party
+|candidate = Roxanne Kennedy-Perriman
+|party = Greens QLD
+|votes = 1,392
+|percentage = 4.49
+|change = -0.51
+}}
+{{Election box candidate AU party
+|candidate = Natasha Lane
+|party = Independent
+|votes = 1,216
+|percentage = 3.92
+|change = +3.92
+}}
+{{Election box formal
+| votes = 31,024
+| percentage = 95.2
+| change = 
+}}
+{{Election box informal
+| votes = 1,567
+| percentage = 4.8
+| change = 
+}}
+{{Election box turnout
+| votes = 32,591
+| percentage = 84.41
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Natalie Marr]]
+|party = Liberal National
+|votes = 18,592
+|percentage = 59.93
+|change = +13.23
+}}
+{{Election box candidate AU party
+|candidate = [[Aaron Harper (politician)|Aaron Harper]]
+|party = Labor QLD
+|votes = 12,432
+|percentage = 40.07
+|change = -13.23
+}}
+{{Election box gain with party link
+|winner     = Liberal National Party of Queensland
+|loser      = Australian Labor Party (Queensland Branch)
+|swing      = +13.23
+}}
+{{Election box end}}
+
+===Toohey===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Toohey|Toohey]]<ref>{{Cite web |date=2024-10-27 |title=Toohey – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/tooh|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Russo (politician)|Peter Russo]]
+|party = Labor QLD
+|votes = 12,319
+|percentage = 41.77
+|change = -8.73
+}}
+{{Election box candidate AU party
+|candidate = Taylor Hull
+|party = Liberal National
+|votes = 10,251
+|percentage = 34.76
+|change = +4.66
+}}
+{{Election box candidate AU party
+|candidate = Melissa McArdle
+|party = Greens QLD
+|votes = 5,463
+|percentage = 18.53
+|change = +6.03
+}}
+{{Election box candidate AU party
+|candidate = Hayden O'Brien
+|party = One Nation
+|votes = 1,457
+|percentage = 4.94
+|change = +1.74
+}}
+{{Election box formal
+| votes = 29,490
+| percentage = 96.4
+| change = 
+}}
+{{Election box informal
+| votes = 1,113
+| percentage = 3.6
+| change = 
+}}
+{{Election box turnout
+| votes = 30,603
+| percentage = 88.11
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Peter Russo (politician)|Peter Russo]]
+|party = Labor QLD
+|votes = 17,408
+|percentage = 59.03
+|change = -5.53
+}}
+{{Election box candidate AU party
+|candidate = Taylor Hull
+|party = Liberal National
+|votes = 12,082
+|percentage = 40.97
+|change = +5.53
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –5.53
+}}
+{{Election box end}}
+
+===Toowoomba North===
+
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Toowoomba North|Toowoomba North]]<ref>{{Cite web |title=2024 State General Election – Toowoomba North – District Primary |url=https://results.elections.qld.gov.au/SGE2024/toowoombanorth/primary |access-date=2025-02-28 |website=Electoral Commission of Queensland}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|party = Liberal National
+|votes = 19,909
+|percentage = 57.10
+|change = +7.11
+}}
+{{Election box candidate AU party
+|candidate = James Green
+|party = Labor QLD
+|votes = 8,468
+|percentage = 24.29
+|change = -10.75
+}}
+{{Election box candidate AU party
+|candidate = Thom Roker
+|party = Greens QLD
+|votes = 2,595
+|percentage = 7.44
+|change = +0.99
+}}
+{{Election box candidate AU party
+|candidate = Sebastian Lund
+|party = One Nation
+|votes = 2,457
+|percentage = 7.05
+|change = -0.33
+}}
+{{Election box candidate AU party
+|candidate = Kerri Hislop
+|party = Family First 2021
+|votes = 1,436
+|percentage = 4.12
+|change = +4.12
+}}
+{{Election box formal
+| votes = 34,865
+| percentage = 96.92
+| change = -0.6
+}}
+{{Election box informal
+| votes = 1,109
+| percentage = 3.08
+| change = +0.6
+}}
+{{Election box turnout
+| votes = 35,974
+| percentage = 88.96
+| change = +0.63
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|party = Liberal National
+|votes = 23,193
+|percentage = 66.52
+|change = +9.20
+}}
+{{Election box candidate AU party
+|candidate = James Green
+|party = Labor QLD
+|votes = 11,672
+|percentage = 33.48
+|change = -9.20
+}}
+{{Election box hold with party link
+| winner = Liberal National Party of Queensland
+| loser = Labor QLD
+| swing = +9.20
+}}
+{{Election box end}}
+
+===Toowoomba South===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Toowoomba South|Toowoomba South]]<ref>{{Cite web |date=2024-10-27 |title=Toowoomba South – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/toso|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[David Janetzki]]
+|party = Liberal National
+|votes = 18,566
+|percentage = 53.84
+|change = +2.54
+}}
+{{Election box candidate AU party
+|candidate = Susan Krause
+|party = Labor QLD
+|votes = 8,758
+|percentage = 25.40
+|change = -5.50
+}}
+{{Election box candidate AU party
+|candidate = Wren Beith
+|party = Greens QLD
+|votes = 2,353
+|percentage = 6.82
+|change = +0.02
+}}
+{{Election box candidate AU party
+|candidate = Eaton Haines
+|party = One Nation
+|votes = 1,847
+|percentage = 5.36
+|change = -2.26
+}}
+{{Election box candidate AU party
+|candidate = Alexandra Todd
+|party = Family First 2021
+|votes = 1,590
+|percentage = 4.61
+|change = +4.61
+}}
+{{Election box candidate AU party
+|candidate = Ingrid Weber
+|party = Legalise Cannabis QLD
+|votes = 1,371
+|percentage = 3.97
+|change = +3.97
+}}
+{{Election box formal
+| votes = 34,485
+| percentage = 96.6
+| change = 
+}}
+{{Election box informal
+| votes = 1,224
+| percentage = 3.4
+| change = 
+}}
+{{Election box turnout
+| votes = 35,709
+| percentage = 89.30
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Janetzki]]
+|party = Liberal National
+|votes = 21,723
+|percentage = 62.99
+|change = +2.79
+}}
+{{Election box candidate AU party
+|candidate = Susan Krause
+|party = Labor QLD
+|votes = 12,762
+|percentage = 37.01
+|change = -2.79
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +2.79
+}}
+{{Election box end}}
+
+===Townsville===
+
+{{Election box begin
+|title = [[2024 Queensland state election]]: [[Electoral district of Townsville|Townsville]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/qld/2024/guide/town |title=Townsville – QLD Electorate, Candidates, Results|access-date=2024-10-28 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Adam Baillie]]
+|party = Liberal National
+|votes = 12,346
+|percentage = 41.24
+|change = +7.79
+}}
+{{Election box candidate AU party
+|candidate = [[Scott Stewart (politician)|Scott Stewart]]
+|party = Labor QLD
+|votes = 8,921
+|percentage = 29.80
+|change = -6.40
+}}
+{{Election box candidate AU party
+|candidate = Margie Ryder
+|party = Katter's Australian Party
+|votes = 3,770
+|percentage = 12.59
+|change = +1.02
+}}
+{{Election box candidate AU party
+|candidate = Benjamin Tiley
+|party = Greens QLD
+|votes = 2,428
+|percentage = 8.11
+|change = -0.21
+}}
+{{Election box candidate AU party
+|candidate = Alan Butt
+|party = One Nation
+|votes = 1,222
+|percentage = 4.08
+|change = -0.47
+}}
+{{Election box candidate AU party
+|candidate = Wesley Newman
+|party = Independent
+|votes = 744
+|percentage = 2.49
+|change = +2.49
+}}
+{{Election box candidate AU party
+|candidate = William Tento
+|party = Family First 2021
+|votes = 505
+|percentage = 1.69
+|change = +1.69
+}}
+{{Election box formal
+| votes = 29,936
+| percentage = 95.86
+| change = +0.82
+}}
+{{Election box informal
+| votes = 1,294
+| percentage = 4.14
+| change = -0.82
+}}
+{{Election box turnout
+| votes = 31,230
+| percentage = 82.46
+| change = -2.18
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Adam Baillie]]
+|party = Liberal National
+|votes = 16,644
+|percentage = 55.60
+|change = +8.72
+}}
+{{Election box candidate AU party
+|candidate = [[Scott Stewart (politician)|Scott Stewart]]
+|party = Labor QLD
+|votes = 13,292
+|percentage = 44.40
+|change = -8.72
+}}
+{{Election box gain with party link
+| winner = Liberal National Party of Queensland
+| loser = Australian Labor Party (Queensland Branch)
+| swing = +8.72
+}}
+{{Election box end}}
+
+===Traeger===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Traeger|Traeger]]<ref>{{Cite web |date=2024-10-27 |title=Traeger – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/trae|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Robbie Katter]]
+|party = Katter's Australian
+|votes = 9,831
+|percentage = 49.32
+|change = -9.48
+}}
+{{Election box candidate AU party
+|candidate = Yvonne Tunney
+|party = Liberal National
+|votes = 5,039
+|percentage = 25.28
+|change = +9.18
+}}
+{{Election box candidate AU party
+|candidate = Georgia Heath
+|party = Labor QLD
+|votes = 3,024
+|percentage = 15.17
+|change = -5.43
+}}
+{{Election box candidate AU party
+|candidate = Peter Rawle
+|party = One Nation
+|votes = 1,349
+|percentage = 6.77
+|change = +6.77
+}}
+{{Election box candidate AU party
+|candidate = Louise Raynaud
+|party = Greens QLD
+|votes = 689
+|percentage = 3.46
+|change = +1.26
+}}
+{{Election box formal
+| votes = 19,932
+| percentage = 96.61
+| change = -0.39
+}}
+{{Election box informal
+| votes = 700
+| percentage = 3.39
+| change = +0.39
+}}
+{{Election box turnout
+| votes = 20,632
+| percentage = 74.49
+| change = -5.48
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Robbie Katter]]
+|party = Katter's Australian
+|votes = 12,703
+|percentage = 63.73
+|change = N/A
+}}
+{{Election box candidate AU party
+|candidate = Yvonne Tunney
+|party = Liberal National
+|votes = 7,229
+|percentage = 36.27
+|change = N/A
+}}
+{{Election box hold AU party
+|winner = Katter's Australian
+|swing = N/A
+}}
+{{Election box end}}
+
+===Warrego===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Warrego|Warrego]]<ref>{{Cite web |date=2024-10-27 |title=Warrego – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/warr|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Ann Leahy]]
+|party = Liberal National
+|votes = 16,135
+|percentage = 61.15
+|change = +5.25
+}}
+{{Election box candidate AU party
+|candidate = Jack Hargreaves
+|party = Labor QLD
+|votes = 3,622
+|percentage = 13.73
+|change = -5.97
+}}
+{{Election box candidate AU party
+|candidate = Hayley Titmarsh
+|party = One Nation
+|votes = 2,424
+|percentage = 9.18
+|change = +0.38
+}}
+{{Election box candidate AU party
+|candidate = Christopher Schenk
+|party = Family First 2021
+|votes = 1,396
+|percentage = 5.29
+|change = +5.29
+}}
+{{Election box candidate AU party
+|candidate = Angela Adams
+|party = Legalise Cannabis QLD
+|votes = 1,148
+|percentage = 4.35
+|change = +4.35
+}}
+{{Election box candidate AU party
+|candidate = Daniel Gill
+|party = Independent
+|votes = 1,082
+|percentage = 4.10
+|change = +4.10
+}}
+{{Election box candidate AU party
+|candidate = Ian Mazlin
+|party = Greens QLD
+|votes = 580
+|percentage = 2.20
+|change = -0.10
+}}
+{{Election box formal
+| votes = 26,387
+| percentage = 96.2
+| change = 
+}}
+{{Election box informal
+| votes = 1,045
+| percentage = 3.8
+| change = 
+}}
+{{Election box turnout
+| votes = 27,432
+| percentage = 86.98
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ann Leahy]]
+|party = Liberal National
+|votes = 20,542
+|percentage = 77.85
+|change = +4.75
+}}
+{{Election box candidate AU party
+|candidate = Jack Hargreaves
+|party = Labor QLD
+|votes = 5,845
+|percentage = 22.15
+|change = -4.75
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +4.75
+}}
+{{Election box end}}
+
+===Waterford===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Waterford|Waterford]]<ref>{{Cite web |date=2024-10-27 |title=Waterford – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/wate|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Shannon Fentiman]]
+|party = Labor QLD
+|votes = 14,621
+|percentage = 47.13
+|change = -7.37
+}}
+{{Election box candidate AU party
+|candidate = Jacob Heremaia
+|party = Liberal National
+|votes = 8,733
+|percentage = 28.15
+|change = +2.75
+}}
+{{Election box candidate AU party
+|candidate = Kirsty Petersen
+|party = Greens QLD
+|votes = 2,784
+|percentage = 8.97
+|change = +1.97
+}}
+{{Election box candidate AU party
+|candidate = Callum Whatmore
+|party = One Nation
+|votes = 2,099
+|percentage = 6.77
+|change = -2.33
+}}
+{{Election box candidate AU party
+|candidate = Julius Taylor
+|party = Legalise Cannabis QLD
+|votes = 1,509
+|percentage = 4.86
+|change = +4.86
+}}
+{{Election box candidate AU party
+|candidate = Karen Cloherty
+|party = Family First 2021
+|votes = 1,277
+|percentage = 4.12
+|change = +4.12
+}}
+{{Election box formal
+| votes = 31,023
+| percentage = 94.7
+| change = 
+}}
+{{Election box informal
+| votes = 1,743
+| percentage = 5.3
+| change = 
+}}
+{{Election box turnout
+| votes = 32,766
+| percentage = 82.87
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Shannon Fentiman]]
+|party = Labor QLD
+|votes = 19,002
+|percentage = 61.25
+|change = -4.85
+}}
+{{Election box candidate AU party
+|candidate = Jacob Heremaia
+|party = Liberal National
+|votes = 12,021
+|percentage = 38.75
+|change = +4.85
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = -4.85
+}}
+{{Election box end}}
+
+===Whitsunday===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Whitsunday|Whitsunday]]<ref>{{Cite web |date=2024-10-27 |title=Whitsunday – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/whit|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Amanda Camm]]
+|party = Liberal National
+|votes = 16,941
+|percentage = 52.75
+|change = +19.95
+}}
+{{Election box candidate AU party
+|candidate = Bauke Hovinga
+|party = Labor QLD
+|votes = 7,264
+|percentage = 22.62
+|change = -9.98
+}}
+{{Election box candidate AU party
+|candidate = Julie Hall
+|party = One Nation
+|votes = 5,380
+|percentage = 16.75
+|change = +7.35
+}}
+{{Election box candidate AU party
+|candidate = Elena Quirk
+|party = Greens QLD
+|votes = 1,570
+|percentage = 4.89
+|change = +0.99
+}}
+{{Election box candidate AU party
+|candidate = Peter Atchison
+|party = Family First 2021
+|votes = 962
+|percentage = 2.99
+|change = +2.99
+}}
+{{Election box formal
+| votes = 32,117
+| percentage = 95.8
+| change = 
+}}
+{{Election box informal
+| votes = 1,420
+| percentage = 4.2
+| change = 
+}}
+{{Election box turnout
+| votes = 33,537
+| percentage = 86.85
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Amanda Camm]]
+|party = Liberal National
+|votes = 21,992
+|percentage = 68.47
+|change = +15.17
+}}
+{{Election box candidate AU party
+|candidate = Bauke Hovinga
+|party = Labor QLD
+|votes = 10,125
+|percentage = 31.47
+|change = -15.17
+}}
+{{Election box hold with party link
+|winner     = Liberal National Party of Queensland
+|swing      = +15.17
+}}
+{{Election box end}}
+
+===Woodridge===
+{{Election box begin
+| title = [[2024 Queensland state election]]: [[Electoral district of Woodridge|Woodridge]]<ref>{{Cite web |date=2024-10-27 |title=Woodridge – QLD Electorate, Candidates, Results |url=https://www.abc.net.au/news/elections/qld/2024/guide/wood|access-date=2024-12-15 |website=abc.net.au |language=en-AU}}</ref>
+}}
+{{Election box candidate AU party
+|candidate = [[Cameron Dick]]
+|party = Labor QLD
+|votes = 16,093
+|percentage = 53.61
+|change = -13.39
+}}
+{{Election box candidate AU party
+|candidate = Paul Darwen
+|party = Liberal National
+|votes = 6,315
+|percentage = 21.04
+|change = +6.04
+}}
+{{Election box candidate AU party
+|candidate = Muhammed Ansary
+|party = Greens QLD
+|votes = 3,940
+|percentage = 13.13
+|change = +5.83
+}}
+{{Election box candidate AU party
+|candidate = Zoran Kazovic
+|party = One Nation
+|votes = 2,233
+|percentage = 7.44
+|change = -3.26
+}}
+{{Election box candidate AU party
+|candidate = Karilyn Larsen
+|party = Family First 2021
+|votes = 1,434
+|percentage = 4.78
+|change = +4.78
+}}
+{{Election box formal
+| votes = 30,015
+| percentage = 93.4
+| change = 
+}}
+{{Election box informal
+| votes = 2,137
+| percentage = 6.6
+| change = 
+}}
+{{Election box turnout
+| votes = 32,152
+| percentage = 79.20
+| change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Cameron Dick]]
+|party = Labor QLD
+|votes = 20,510
+|percentage = 68.33
+|change = -7.87
+}}
+{{Election box candidate AU party
+|candidate = Paul Darwen
+|party = Liberal National
+|votes = 9,505
+|percentage = 31.67
+|change = +7.87
+}}
+{{Election box hold with party link
+|winner     = Australian Labor Party (Queensland Branch)
+|swing      = –7.87
+}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+[[Category:2024 Queensland state election]]
+[[Category:Results of Queensland elections]]

@@ -1,0 +1,7790 @@
+{{Use dmy dates|date=January 2018}}
+{{Use Australian English|date=January 2018}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+|title=Parliament of Queensland, Assembly election, 24 March 2012 <ref>{{cite web| title= Queensland state election, 24 March 2012| url= http://www.ecq.qld.gov.au/elections/state/State2012/results/summary.html| url-status= dead| archiveurl= https://web.archive.org/web/20120321083632/http://ecq.qld.gov.au/elections/state/State2012/results/summary.html| archivedate= 21 March 2012| df= dmy-all}}</ref><ref>{{Cite web|url=http://www.abc.net.au/elections/archive/qld/results/2012/ElectionTotals2012.htm|title=Totals for 2012 Election - Election Archive - ABC News (Australian Broadcasting Corporation)|website=www.abc.net.au|access-date=5 February 2018|archive-url=https://web.archive.org/web/20180215110529/http://www.abc.net.au/elections/archive/qld/results/2012/ElectionTotals2012.htm|archive-date=15 February 2018|url-status=live}}</ref>
+| house        = [[Legislative Assembly of Queensland|Legislative Assembly]]
+| series       = Queensland state election
+| back         = 2009
+| forward      = 2015
+| enrolled     = 2,746,844
+| total_votes  = 2,499,612
+| turnout %    = 91.00
+| turnout chg  = +0.07
+| informal     = 53,797
+| informal %   = 2.15
+| informal chg = +0.21
+}}
+{{Australian elections/Party summary|
+  |party_id    = Liberal National
+  |government  = yes
+  |votes       = 1,214,402
+  |votes %     = 49.65
+  |votes chg   = +8.05
+  |seats       = 78
+  |seats chg   = +44
+}}
+{{Australian elections/Party summary|
+  |party_id    = Labor QLD
+  |votes       = 652,092
+  |votes %     = 26.66
+  |votes chg   = –15.59
+  |seats       = 7
+  |seats chg   = –44
+}}
+{{Australian elections/Party summary|
+  |party_id    = Katter's Australian Party
+  |party       = [[Katter's Australian Party]]
+  |votes       = 282,098
+  |votes %     = 11.53
+  |votes chg   = +11.53
+  |seats       = 2
+  |seats chg   = +2
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens QLD
+  |party       = [[Queensland Greens|Greens]]
+  |votes       = 184,147
+  |votes %     = 7.53
+  |votes chg   = –0.84
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Family First
+  |votes       = 33,269
+  |votes %     = 1.36
+  |votes chg   = +0.54
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = One Nation
+  |votes       = 2,525
+  |votes %     = 0.10
+  |votes chg   = –0.28
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 77,282
+  |votes %     = 3.16
+  |votes chg   = –3.42
+  |seats       = 2
+  |seats chg   = –2
+}}
+{{Australian elections/Total row |
+  |total_votes = 2,445,815
+  |total_seats = 89
+}}
+{{end}}
+This is a list of '''[[Electoral districts of Queensland|electoral district]] results for the [[2012 Queensland state election|Queensland 2012 election]]'''.
+
+== Results by Electoral district ==
+
+=== Albert ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Albert|Albert]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark Boothman]]
+|votes = 13,888
+|percentage = 49.59
+|change = +10.43
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Margaret Keech]]
+|votes = 7,943
+|percentage = 28.36
+|change = -21.69
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Adam Hollis
+|votes = 3,045
+|percentage = 10.87
+|change = +10.87
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Amanda Best
+|votes = 1,620
+|percentage = 5.78
+|change = +5.78
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Petrina Maizey
+|votes = 1,511
+|percentage = 5.40
+|change = -1.68
+}}
+
+{{Election box formal
+|votes = 28,007
+|percentage = 97.17
+|change = -0.33
+}}
+
+{{Election box informal
+|votes = 817
+|percentage = 2.83
+|change = +0.33
+}}
+
+{{Election box turnout
+|votes = 28,824
+|percentage = 91.43
+|change = +1.13
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark Boothman]]
+|votes = 15,198
+|percentage = 61.89
+|change = +18.36
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Margaret Keech]]
+|votes = 9,358
+|percentage = 38.11
+|change = -18.36
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +18.36
+}}
+
+{{Election box end}}
+
+=== Algester ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Algester|Algester]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Anthony Shorten]]
+|votes = 13,687
+|percentage = 50.72
+|change = +15.22
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Karen Struthers]]
+|votes = 9,134
+|percentage = 33.85
+|change = -18.78
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Gavan Duffy
+|votes = 2,286
+|percentage = 8.47
+|change = +8.47
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Justin Kerr
+|votes = 1,877
+|percentage = 6.96
+|change = -0.47
+}}
+
+{{Election box formal
+|votes = 26,984
+|percentage = 97.33
+|change = -0.38
+}}
+
+{{Election box informal
+|votes = 740
+|percentage = 2.67
+|change = +0.38
+}}
+
+{{Election box turnout
+|votes = 27,724
+|percentage = 92.82
+|change = +0.99
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Anthony Shorten]]
+|votes = 14,735
+|percentage = 59.15
+|change = +18.36
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Karen Struthers]]
+|votes = 10,177
+|percentage = 40.85
+|change = -18.36
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +18.36
+}}
+
+{{Election box end}}
+
+=== Ashgrove ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Ashgrove|Ashgrove]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Campbell Newman]]
+|votes = 14,932
+|percentage = 51.81
+|change = +14.55
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|votes = 10,549
+|percentage = 36.60
+|change =  -9.11
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Sandra Bayley
+|votes = 2,644
+|percentage = 9.17
+|change = -3.23
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Norman Wicks
+|votes = 478
+|percentage = 1.66
+|change = +1.66
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Trevor Jones
+|votes = 156
+|percentage = 0.54
+|change = +0.54
+}}
+
+{{Election box candidate AU party
+|party = One Nation
+|candidate = Ian Nelson
+|votes = 64
+|percentage = 0.22
+|change = +0.22
+}}
+
+{{Election box formal
+|votes = 28,823
+|percentage = 99.22
+|change = +0.43
+}}
+
+{{Election box informal
+|votes = 227
+|percentage = 0.78
+|change = -0.43
+}}
+
+{{Election box turnout
+|votes = 29,050
+|percentage = 92.40
+|change = +0.73
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Campbell Newman]]
+|votes = 15,537
+|percentage = 55.70
+|change = +12.80
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Kate Jones (politician)|Kate Jones]]
+|votes =  12,358
+|percentage = 44.30
+|change = -12.80
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +12.80
+}}
+
+{{Election box end}}
+
+=== Aspley ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Aspley|Aspley]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tracy Davis]]
+|votes = 17,923
+|percentage = 65.43
+|change = +15.45
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Oskar Bronowicki
+|votes = 6,449
+|percentage = 23.54
+|change = -17.27
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = David Forrest
+|votes = 2,035
+|percentage = 7.43
+|change = +0.58
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Allan Vincent
+|votes = 985
+|percentage = 3.60
+|change = +1.24
+}}
+
+{{Election box formal
+|votes = 27,392
+|percentage = 98.40
+|change = -0.10
+}}
+
+{{Election box informal
+|votes = 445
+|percentage = 1.60
+|change = +0.10
+}}
+
+{{Election box turnout
+|votes = 27,837
+|percentage = 94.42
+|change = +1.29
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tracy Davis]]
+|votes = 18,718
+|percentage = 71.75
+|change = +17.29
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Oskar Bronowicki
+|votes = 7,370
+|percentage = 28.25
+|change = -17.29
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +17.29
+}}
+
+{{Election box end}}
+
+=== Barron River ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Barron River|Barron River]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Trout (Australian politician)|Michael Trout]]
+|votes = 13,652
+|percentage = 45.71
+|change = +1.88
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Steve Wettenhall]]
+|votes = 8,317
+|percentage = 27.85
+|change = -15.40
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Brendan Fitzgerald
+|votes = 4,732
+|percentage = 15.84
+|change = +15.84
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Elaine Harding
+|votes = 2,736
+|percentage = 9.16
+|change = -3.76
+}}
+
+|-
+| {{Australian party style|nq first|width:1px}} | &nbsp;
+| style="text-align:left;"| North Queensland
+| style="text-align:left;"| Mike Squire
+| style="text-align:right;"| 431
+| style="text-align:right;"| 1.44
+| style="text-align:right;"| +1.44
+|-
+
+{{Election box formal
+|votes = 29,868
+|percentage = 97.76
+|change = +0.21
+}}
+
+{{Election box informal
+|votes = 685
+|percentage = 2.24
+|change = -0.21
+}}
+
+{{Election box turnout
+|votes = 30,553
+|percentage = 89.47
+|change = -0.17
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Trout (Australian politician)|Michael Trout]]
+|votes = 15,406
+|percentage = 59.48
+|change = +11.80
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Steve Wettenhall]]
+|votes = 10,494
+|percentage = 40.52
+|change = -11.80
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +11.80
+}}
+
+{{Election box end}}
+
+=== Beaudesert ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Beaudesert|Beaudesert]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jon Krause]]
+|votes = 13,835
+|percentage = 47.11
+|change = +9.21
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Aidan McLindon]]
+|votes = 7,744
+|percentage = 26.37
+|change = +26.37
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Brett McCreadie
+|votes = 4,105
+|percentage = 13.98
+|change = -10.96
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Andy Grodecki
+|votes = 2,448
+|percentage = 8.34
+|change = +1.36
+}}
+
+{{Election box candidate AU party
+|party = One Nation
+|candidate = Jim Savage
+|votes = 760
+|percentage = 2.59
+|change = +2.59
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Walter Abrahamson
+|votes = 478
+|percentage = 1.63
+|change = +1.63
+}}
+
+{{Election box formal
+|votes = 29,370
+|percentage = 97.84
+|change = -0.43
+}}
+
+{{Election box informal
+|votes = 648
+|percentage = 2.16
+|change = +0.43
+}}
+
+{{Election box turnout
+|votes = 30,018
+|percentage = 92.57
+|change = +0.39
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jon Krause]]
+|votes = 14,836
+|percentage = 60.56
+|change = +2.25
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Aidan McLindon]]
+|votes = 9,661
+|percentage = 39.44
+|change = +39.44
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +2.25
+}}
+
+{{Election box end}}
+
+=== Brisbane Central ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Brisbane Central|Brisbane Central]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Robert Cavallucci]]
+|votes = 12,201
+|percentage = 48.70
+|change = +11.46
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Grace Grace]]
+|votes = 8,435
+|percentage = 33.67
+|change = -8.49
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Anne Boccabella
+|votes = 3,842
+|percentage = 15.33
+|change = -1.67
+}}
+
+|-
+| bgcolor=#800000 | &nbsp;
+| style="text-align:left;"| [[The Queensland Party|Queensland Party]]
+| style="text-align:left;"| Ruth Bonnett
+| style="text-align:right;"| 576
+| style="text-align:right;"| 2.30
+| style="text-align:right;"| +2.30
+|-
+
+{{Election box formal
+|votes = 25,054
+|percentage = 98.35
+|change = -0.15
+}}
+
+{{Election box informal
+|votes = 420
+|percentage = 1.65
+|change = +0.15
+}}
+
+{{Election box turnout
+|votes = 25,474
+|percentage = 86.89
+|change = +0.52
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Robert Cavallucci]]
+|votes = 12,689
+|percentage = 54.88
+|change = +10.85
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Grace Grace]]
+|votes = 10,432
+|percentage = 45.12
+|change = -10.85
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing =+10.85
+}}
+
+{{Election box end}}
+
+=== Broadwater ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Broadwater|Broadwater]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Verity Barton]]
+|votes = 13,583
+|percentage = 51.30
+|change = +7.37
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Peta-Kaye Croft]]
+|votes = 8,378
+|percentage = 31.64
+|change = -15.17
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Peter McCambridge
+|votes = 1,408
+|percentage = 5.32
+|change = +5.32
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Ron Clarke]]
+|votes = 1,219
+|percentage = 4.60
+|change = +4.60
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = James Brydges
+|votes = 851
+|percentage = 3.21
+|change = -1.78
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Liz Pforr
+|votes = 552
+|percentage = 2.08
+|change = +2.08
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Ben O'Brien
+|votes = 485
+|percentage = 1.83
+|change = +1.83
+}}
+
+{{Election box formal
+|votes = 26,476
+|percentage = 97.71
+|change = -0.13
+}}
+
+{{Election box informal
+|votes = 620
+|percentage = 2.29
+|change = +0.13
+}}
+
+{{Election box turnout
+|votes = 27,096
+|percentage = 88.57
+|change = -0.09
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Verity Barton]]
+|votes = 14,513
+|percentage = 61.29
+|change = +13.32
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Peta-Kaye Croft]]
+|votes = 9,167
+|percentage = 38.71
+|change = -13.32
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +13.32
+}}
+
+{{Election box end}}
+
+=== Buderim ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Buderim|Buderim]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Steve Dickson]]
+|votes = 16,056
+|percentage = 62.17
+|change = +5.15
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Chris Moore
+|votes = 4,181
+|percentage = 16.19
+|change = -13.26
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Susan Etheridge
+|votes = 2,749
+|percentage = 10.64
+|change = +2.39
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Lynette Bishop
+|votes = 2,003
+|percentage = 7.76
+|change = +7.76
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Tony Moore
+|votes = 838
+|percentage = 3.24
+|change = +0.81
+}}
+
+{{Election box formal
+|votes = 25,827
+|percentage = 98.04
+|change = -0.30
+}}
+
+{{Election box informal
+|votes = 516
+|percentage = 1.96
+|change = +0.30
+}}
+
+{{Election box turnout
+|votes = 26,343
+|percentage = 89.76
+|change = -1.10
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Steve Dickson]]
+|votes = 17,329
+|percentage = 76.01
+|change = +11.73
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Chris Moore
+|votes = 5,469
+|percentage = 23.99
+|change = -11.73
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +11.73
+}}
+
+{{Election box end}}
+
+=== Bulimba ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Bulimba|Bulimba]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Aaron Dillaway]]
+|votes = 13,244
+|percentage = 46.70
+|change = +9.63
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Di Farmer]]
+|votes = 12,169
+|percentage = 42.91
+|change = -4.83
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Justin Bennett
+|votes = 2,947
+|percentage = 10.39
+|change = -1.25
+}}
+
+{{Election box formal
+|votes = 28,360
+|percentage = 98.27
+|change = -0.17
+}}
+
+{{Election box informal
+|votes = 499
+|percentage = 1.73
+|change = +0.17
+}}
+
+{{Election box turnout
+|votes = 28,859
+|percentage = 91.11
+|change = +1.10
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Aaron Dillaway]]
+|votes = 13,690
+|percentage = 50.14
+|change = +7.91
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Di Farmer]]
+|votes = 13,615
+|percentage = 49.86
+|change = -7.91
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +7.91
+}}
+
+{{Election box end}}
+
+=== Bundaberg ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Bundaberg|Bundaberg]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jack Dempsey (politician)|Jack Dempsey]]
+|votes = 14,193
+|percentage = 53.16
+|change = -0.55
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Cindy Hyland
+|votes = 6,335
+|percentage = 23.73
+|change = -17.85
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Doug Anderson
+|votes = 4,117
+|percentage = 15.42
+|change = +15.42
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Trevor Versace
+|votes = 841
+|percentage = 3.15
+|change = +3.15
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Peter Higgins
+|votes = 785
+|percentage = 2.94
+|change = -1.77
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Wyatt
+|votes = 428
+|percentage = 1.60
+|change = +1.60
+}}
+
+{{Election box formal
+|votes = 26,699
+|percentage = 97.59
+|change = -0.51
+}}
+
+{{Election box informal
+|votes = 658
+|percentage = 2.41
+|change = +0.51
+}}
+
+{{Election box turnout
+|votes = 27,357
+|percentage = 91.38
+|change = -0.42
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jack Dempsey (politician)|Jack Dempsey]]
+|votes = 15,900
+|percentage = 68.17
+|change = +12.15
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Cindy Hyland
+|votes = 7,423
+|percentage = 31.83
+|change = -12.15
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +12.15
+}}
+
+{{Election box end}}
+
+=== Bundamba ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Bundamba|Bundamba]]
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jo-Ann Miller]]
+|votes = 10,945
+|percentage = 38.93
+|change = -22.39
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Michael Kitzelmann
+|votes = 10,022
+|percentage = 35.65
+|change = +12.48
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Bernard Gaynor
+|votes = 2,461
+|percentage = 8.75
+|change = +8.75
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Angela Watson
+|votes = 2,213
+|percentage = 7.87
+|change = +7.87
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jim Prentice
+|votes = 1,445
+|percentage = 5.14
+|change = -2.03
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Deborah Acason
+|votes = 897
+|percentage = 3.19
+|change = +0.55
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Alf Viskers
+|votes = 132
+|percentage = 0.47
+|change = +0.47
+}}
+
+{{Election box formal
+|votes = 28,115
+|percentage = 97.38
+|change = -0.22
+}}
+
+{{Election box informal
+|votes = 756
+|percentage = 2.62
+|change = +0.22
+}}
+
+{{Election box turnout
+|votes = 28,871
+|percentage = 91.08
+|change = +0.58
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jo-Ann Miller]]
+|votes = 12,354
+|percentage = 51.82
+|change = -19.41
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Michael Kitzelmann
+|votes = 11,486
+|percentage = 48.18
+|change = +19.41
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -19.41
+}}
+
+{{Election box end}}
+
+=== Burdekin ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Burdekin|Burdekin]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Rosemary Menkens]]
+|votes = 12,873
+|percentage = 47.99
+|change = -2.49
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Ronald Wadforth
+|votes = 7,044
+|percentage = 26.26
+|change = +26.26
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Angela Zyla
+|votes = 5,520
+|percentage = 20.58
+|change = -23.18
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Pete Johnson
+|votes = 732
+|percentage = 2.73
+|change = -3.03
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Amanda Nickson
+|votes = 655
+|percentage = 2.44
+|change = +2.44
+}}
+
+{{Election box formal
+|votes = 26,824
+|percentage = 98.10
+|change = -0.10
+}}
+
+{{Election box informal
+|votes = 489
+|percentage = 1.90
+|change = +0.10
+}}
+
+{{Election box turnout
+|votes = 27,107
+|percentage = 90.96
+|change = -0.45
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Rosemary Menkens]]
+|votes = 13,808
+|percentage = 62.47
+|change = +9.32
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Ronald Wadforth
+|votes = 8,294
+|percentage = 37.53
+|change = +37.53
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +9.32
+}}
+
+{{Election box end}}
+
+=== Burleigh ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Burleigh|Burleigh]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|votes = 14,222
+|percentage = 51.18
+|change = +12.30
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Christine Smith (politician)|Christine Smith]]
+|votes = 8,572
+|percentage = 30.85
+|change = -15.96
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jane Power
+|votes = 2,345
+|percentage = 8.44
+|change = +0.79
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Dean Fisher
+|votes = 1,976
+|percentage = 7.11
+|change = +7.11
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jeremy Fredericks
+|votes = 671
+|percentage = 2.41
+|change = +0.50
+}}
+
+{{Election box formal
+|votes = 27,786
+|percentage = 98.03
+|change = +0.21
+}}
+
+{{Election box informal
+|votes = 559
+|percentage = 1.97
+|change = -0.21
+}}
+
+{{Election box turnout
+|votes = 28,345
+|percentage = 88.41
+|change = -0.44
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Hart (Australian politician)|Michael Hart]]
+|votes = 15,324
+|percentage = 61.05
+|change = +15.95
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Christine Smith (politician)|Christine Smith]]
+|votes = 9,778
+|percentage = 38.95
+|change = -15.95
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +15.95
+}}
+
+{{Election box end}}
+
+=== Burnett ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Burnett|Burnett]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|votes = 11,368
+|percentage = 40.01
+|change = -16.64
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Rob Messenger]]
+|votes = 6,821
+|percentage = 24.00
+|change = +24.00
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Stuart Tomlinson
+|votes = 4,618
+|percentage = 16.25
+|change = -18.39
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Kevin Pauling
+|votes = 4,542
+|percentage = 15.98
+|change = +15.98
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = David Eastland
+|votes = 1,066
+|percentage = 3.75
+|change = -1.23
+}}
+
+{{Election box formal
+|votes = 28,415
+|percentage = 97.91
+|change = -0.16
+}}
+
+{{Election box informal
+|votes = 608
+|percentage = 2.09
+|change = +0.16
+}}
+
+{{Election box turnout
+|votes = 29,023
+|percentage = 91.88
+|change = -0.19
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Stephen Bennett (Australian politician)|Stephen Bennett]]
+|votes = 13,110
+|percentage = 58.50
+|change = -2.60
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Rob Messenger]]
+|votes = 9,302
+|percentage = 41.50
+|change = +41.50
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = N/A
+}}
+
+{{Election box end}}
+
+=== Cairns ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Cairns|Cairns]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Gavin King]]
+|votes = 11,632
+|percentage = 42.51
+|change = +2.76
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Kirsten Lesina
+|votes = 7,520
+|percentage = 27.48
+|change = -18.30
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Darren Hunt
+|votes = 5,125
+|percentage = 18.73
+|change = +18.73
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Geoff Holland
+|votes = 1,946
+|percentage = 7.11
+|change = -3.85
+}}
+
+|-
+| {{Australian party style|nq first|width:1px}} | &nbsp;
+| style="text-align:left;"| North Queensland
+| style="text-align:left;"| John Piva
+| style="text-align:right;"| 1,141
+| style="text-align:right;"| 4.17
+| style="text-align:right;"| +4.17
+|-
+
+{{Election box formal
+|votes = 27,364
+|percentage = 97.68
+|change = +0.09
+}}
+
+{{Election box informal
+|votes = 663
+|percentage = 2.32
+|change = -0.09
+}}
+
+{{Election box turnout
+|votes = 28,015
+|percentage = 87.83
+|change = +0.99
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Gavin King]]
+|votes = 13,573
+|percentage = 58.87
+|change = +13.02
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Kirsten Lesina
+|votes = 9,481
+|percentage = 41.13
+|change = -13.02
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +13.02
+}}
+
+{{Election box end}}
+
+=== Callide ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Callide|Callide]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jeff Seeney]]
+|votes = 14,666
+|percentage = 53.33
+|change = -5.65
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Steve Ensby
+|votes = 7,318
+|percentage = 26.61
+|change = +26.61
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Melissa Newton
+|votes = 4,058
+|percentage = 14.76
+|change = -9.16
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Camilla Percy
+|votes = 892
+|percentage = 3.24
+|change = -0.59
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Duncan Scott
+|votes = 597
+|percentage = 2.06
+|change = +2.06
+}}
+
+{{Election box formal
+|votes = 27,501
+|percentage = 98.46
+|change = -0.13
+}}
+
+{{Election box informal
+|votes = 397
+|percentage = 1.54
+|change = +0.13
+}}
+
+{{Election box turnout
+|votes = 27,501
+|percentage = 92.32
+|change = -0.57
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jeff Seeney]]
+|votes = 15,224
+|percentage = 63.51
+|change = -5.85
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Steve Ensby
+|votes = 8,747
+|percentage = 36.49
+|change = +36.49
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = -5.85
+}}
+
+{{Election box end}}
+
+=== Caloundra ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Caloundra|Caloundra]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark McArdle]]
+|votes = 17,280
+|percentage = 64.22
+|change = +14.16
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Christine Anthony
+|votes = 6,037
+|percentage = 22.44
+|change = -14.41
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Allan McKay
+|votes = 3,589
+|percentage = 13.34
+|change = +3.71
+}}
+
+{{Election box formal
+|votes = 26,906
+|percentage = 97.40
+|change = -0.69
+}}
+
+{{Election box informal
+|votes = 718
+|percentage = 2.60
+|change = +0.69
+}}
+
+{{Election box turnout
+|votes = 27,624
+|percentage = 91.47
+|change = +0.42
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark McArdle]]
+|votes = 17,915
+|percentage = 71.23
+|change = +15.03
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Christine Anthony
+|votes = 7,236
+|percentage = 28.77
+|change = -15.03
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +15.03
+}}
+
+{{Election box end}}
+
+=== Capalaba ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Capalaba|Capalaba]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Steve Davies (politician)|Steve Davies]]
+|votes = 13,345
+|percentage = 46.54
+|change = +9.63
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Michael Choi (politician)|Michael Choi]]
+|votes = 11,004
+|percentage = 38.37
+|change = -14.90
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = [[Penny Allman-Payne]]
+|votes = 2,168
+|percentage = 7.56
+|change = -2.26
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Graeme Moorhouse
+|votes = 1,708
+|percentage = 5.96
+|change = +5.96
+}}
+
+{{Election box candidate AU party
+|party = One Nation
+|candidate = David Chidgey
+|votes = 450
+|percentage = 1.57
+|change = +1.57
+}}
+
+{{Election box formal
+|votes = 28,675
+|percentage = 97.49
+|change = -0.45
+}}
+
+{{Election box informal
+|votes = 738
+|percentage = 2.51
+|change = +0.45
+}}
+
+{{Election box turnout
+|votes = 29,413
+|percentage = 92.97
+|change = +0.28
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Steve Davies (politician)|Steve Davies]]
+|votes = 14,144
+|percentage = 53.73
+|change = +13.40
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Michael Choi (politician)|Michael Choi]]
+|votes = 12,182
+|percentage = 46.27
+|change = -13.40
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +13.40
+}}
+
+{{Election box end}}
+
+=== Chatsworth ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Chatsworth|Chatsworth]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Steve Minnikin]]
+|votes = 16,390
+|percentage = 55.82
+|change = +10.78
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Steve Kilburn]]
+|votes = 8,694
+|percentage = 29.61
+|change = -14.26
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Sarah Henry
+|votes = 1,856
+|percentage = 6.32
+|change = +6.32
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jason Cooney
+|votes = 1,836
+|percentage = 6.25
+|change = -0.79
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Axel Beard
+|votes = 585
+|percentage = 1.99
+|change = +1.99
+}}
+
+{{Election box formal
+|votes = 29,361
+|percentage = 98.13
+|change = -0.11
+}}
+
+{{Election box informal
+|votes = 559
+|percentage = 1.87
+|change = +0.11
+}}
+
+{{Election box turnout
+|votes = 29,920
+|percentage = 91.89
+|change = -0.98
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Steve Minnikin]]
+|votes = 17,464
+|percentage = 63.94
+|change = +14.08
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Steve Kilburn]]
+|votes = 9,848
+|percentage = 36.06
+|change = -14.08
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +14.08
+}}
+
+{{Election box end}}
+
+=== Clayfield ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Clayfield|Clayfield]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tim Nicholls]]
+|votes = 17,468
+|percentage = 62.33
+|change = +13.09
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Brent Davidson
+|votes = 6,115
+|percentage = 21.60
+|change = -14.94
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Luke Morey
+|votes = 3,068
+|percentage = 10.84
+|change = +0.17
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Will Keenan
+|votes = 1,483
+|percentage = 5.24
+|change = +5.24
+}}
+
+{{Election box formal
+|votes = 28,314
+|percentage = 98.37
+|change = -0.28
+}}
+
+{{Election box informal
+|votes = 470
+|percentage = 1.63
+|change = +0.28
+}}
+
+{{Election box turnout
+|votes = 28,784
+|percentage = 91.30
+|change = +0.14
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tim Nicholls]]
+|votes = 18,597
+|percentage = 70.56
+|change = +14.72
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Brent Davidson
+|votes = 7,760
+|percentage = 29.44
+|change = -14.72
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +14.72
+}}
+
+{{Election box end}}
+
+=== Cleveland ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Cleveland|Cleveland]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|votes = 18,497
+|percentage = 61.89
+|change = +15.88
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jo Briskey]]
+|votes = 7,903
+|percentage = 26.44
+|change = -17.14
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Brad Scott
+|votes = 2,263
+|percentage = 7.57
+|change = +0.54
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Ronald Lambert
+|votes = 1,223
+|percentage = 4.09
+|change = +4.09
+}}
+
+{{Election box formal
+|votes = 29,886
+|percentage = 98.02
+|change = -0.21
+}}
+
+{{Election box informal
+|votes = 603
+|percentage = 1.98
+|change = +0.21
+}}
+
+{{Election box turnout|votes=30,489|percentage=93.01|change=+0.44}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark Robinson (Australian politician)|Mark Robinson]]
+|votes = 19,185
+|percentage = 68.10
+|change = +17.82
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jo Briskey]]
+|votes = 8,986
+|percentage = 31.90
+|change = -17.82
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +17.82
+}}
+
+{{Election box end}}
+
+=== Condamine ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Condamine|Condamine]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ray Hopper]]
+|votes = 18,409
+|percentage = 58.30
+|change = +10.64
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = John Mathison
+|votes = 6,732
+|percentage = 21.32
+|change = +21.32
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Nev Swan
+|votes = 4,471
+|percentage = 14.16
+|change = -5.48
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Gabriele Tabikh
+|votes = 1,273
+|percentage = 4.03
+|change = +0.68
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Shane White
+|votes = 691
+|percentage = 2.19
+|change = +2.19
+}}
+
+{{Election box formal
+|votes = 31,576
+|percentage = 98.02
+|change = -0.38
+}}
+
+{{Election box informal
+|votes = 637
+|percentage = 1.98
+|change = +0.38
+}}
+
+{{Election box turnout
+|votes = 32,213
+|percentage = 94.19
+|change = +0.46
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ray Hopper]]
+|votes = 19,324
+|percentage = 70.10
+|change = +8.54
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = John Mathison
+|votes = 8,242
+|percentage = 29.90
+|change = +29.90
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +8.54
+}}
+
+{{Election box end}}
+
+=== Cook ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Cook|Cook]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[David Kempton]]
+|votes = 8,832
+|percentage = 37.51
+|change = -4.90
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jason O'Brien]]
+|votes = 7,634
+|percentage = 32.42
+|change = -13.63
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Lachlan Bensted
+|votes = 5,261
+|percentage = 22.34
+|change = +22.34
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = George Riley
+|votes = 1,295
+|percentage = 5.50
+|change = -1.15
+}}
+
+{{Election box candidate AU party
+|party = One Nation
+|candidate = James Evans
+|votes = 524
+|percentage = 2.23
+|change = +2.23
+}}
+
+{{Election box formal
+|votes = 23,546
+|percentage = 98.49
+|change = +0.29
+}}
+
+{{Election box informal
+|votes = 361
+|percentage = 1.51
+|change = -0.29
+}}
+
+{{Election box turnout
+|votes = 23,907
+|percentage = 86.26
+|change = +0.43
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[David Kempton]]
+|votes = 10,563
+|percentage = 53.43
+|change = +5.67
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jason O'Brien]]
+|votes = 9,205
+|percentage = 46.57
+|change = -5.67
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +5.67
+}}
+
+{{Election box end}}
+
+=== Coomera ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Coomera|Coomera]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Crandon]]
+|votes = 17,951
+|percentage = 61.89
+|change = +14.76
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Graeme Higgs
+|votes = 5,771
+|percentage = 19.90
+|change = -22.93
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Peter Cobb
+|votes = 2,902
+|percentage = 10.01
+|change = +10.01
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Chris Wisbey
+|votes = 1,751
+|percentage = 6.04
+|change = -0.11
+}}
+
+|-
+| {{Australian party style|democratic labour|width:1px}} | &nbsp;
+| style="text-align:left;"| [[Democratic Labour Party (Australia, 1980)|Democratic Labor]]
+| style="text-align:left;"| Rowan Harrip
+| style="text-align:right;"| 628
+| style="text-align:right;"| 2.17
+| style="text-align:right;"| +2.17
+|-
+
+{{Election box formal
+|votes = 29,003
+|percentage = 97.30
+|change = -0.18
+}}
+
+{{Election box informal
+|votes = 805
+|percentage = 2.70
+|change = +0.18
+}}
+
+{{Election box turnout
+|votes = 29,808
+|percentage = 90.63
+|change = +1.03
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Crandon]]
+|votes = 18,932
+|percentage = 73.26
+|change = +21.35
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Graeme Higgs
+|votes = 6,910
+|percentage = 26.74
+|change = -21.35
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +21.35
+}}
+
+{{Election box end}}
+
+=== Currumbin ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Currumbin|Currumbin]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jann Stuckey]]
+|votes = 16,237
+|percentage = 58.84
+|change = +7.77
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Calum Hyslop
+|votes = 6,051
+|percentage = 21.93
+|change = -14.65
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = David Wyatt
+|votes = 2,624
+|percentage = 9.51
+|change = +0.31
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Steve Bowman
+|votes = 1,973
+|percentage = 7.15
+|change = +7.15
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Royston Pickering
+|votes = 710
+|percentage = 2.57
+|change = +2.57
+}}
+
+{{Election box formal
+|votes = 27,595
+|percentage = 97.61
+|change = -0.56
+}}
+
+{{Election box informal
+|votes = 675
+|percentage = 2.39
+|change = +0.56
+}}
+
+{{Election box turnout
+|votes = 28,270
+|percentage = 88.92
+|change = -0.03
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jann Stuckey]]
+|votes = 17,245
+|percentage = 70.19
+|change = +13.30
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Calum Hyslop
+|votes = 7,325
+|percentage = 29.81
+|change = -13.30
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +13.30
+}}
+
+{{Election box end}}
+
+=== Dalrymple ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Dalrymple|Dalrymple]]
+}}
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Shane Knuth]]
+|votes = 13,982
+|percentage = 53.73
+|change = +53.73
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Liz Schmidt
+|votes = 7,576
+|percentage = 29.11
+|change = -12.31
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Benjamin Gertz
+|votes = 2,886
+|percentage = 11.09
+|change = -11.06
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jess Jones
+|votes = 1,230
+|percentage = 4.73
+|change = +1.57
+}}
+
+|-
+| {{Australian party style|Socialist Alliance|width:1px}} | &nbsp;
+| style="text-align:left;"| [[Socialist Alliance (Australia)|Socialist Alliance]]
+| style="text-align:left;"| Jason Briskey
+| style="text-align:right;"| 177
+| style="text-align:right;"| 0.68
+| style="text-align:right;"| +0.68
+|-
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Christopher Williamson
+|votes = 172
+|percentage = 0.66
+|change = +0.66
+}}
+
+{{Election box formal
+|votes = 26,023
+|percentage = 98.53
+|change = -0.26
+}}
+
+{{Election box informal
+|votes = 388
+|percentage = 1.47
+|change = +0.26
+}}
+
+{{Election box turnout
+|votes = 26,411
+|percentage = 90.47
+|change = -0.89
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Shane Knuth]]
+|votes = 15,126
+|percentage = 65.22
+|change = +65.22
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Liz Schmidt
+|votes = 8,067
+|percentage = 34.78
+|change = -20.40
+}}
+
+{{Election box gain AU party
+|winner = Katter's Australian Party
+|loser = Liberal National
+|swing = N/A
+}}
+
+{{Election box end}}
+
+=== Everton ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Everton|Everton]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tim Mander]]
+|votes = 16,364
+|percentage = 57.50
+|change = +13.38
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Murray Watt]]
+|votes = 8,851
+|percentage = 31.10
+|change = -13.29
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Bruce Hallett
+|votes = 2,053
+|percentage = 7.21
+|change = -1.86
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Denym Witherow
+|votes = 1,192
+|percentage = 4.19
+|change = +4.19
+}}
+
+{{Election box formal
+|votes = 28,460
+|percentage = 98.47
+|change = +0.10
+}}
+
+{{Election box informal
+|votes = 442
+|percentage = 1.53
+|change = -0.10
+}}
+
+{{Election box turnout
+|votes = 28,902
+|percentage = 93.64
+|change = +0.38
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tim Mander]]
+|votes = 17,125
+|percentage = 63.15
+|change = +14.54
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Murray Watt]]
+|votes = 9,991
+|percentage = 36.85
+|change = -14.54
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +14.54
+}}
+
+{{Election box end}}
+
+=== Ferny Grove ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Ferny Grove|Ferny Grove]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Dale Shuttleworth]]
+|votes = 15,458
+|percentage = 54.36
+|change = +15.07
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Geoff Wilson (Australian politician)|Geoff Wilson]]
+|votes = 8,929
+|percentage = 31.40
+|change = -12.86
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Howard Nielsen
+|votes = 4,051
+|percentage = 14.25
+|change = +0.30
+}}
+
+{{Election box formal
+|votes = 28,438
+|percentage = 98.27
+|change = -0.31
+}}
+
+{{Election box informal
+|votes = 501
+|percentage = 1.73
+|change = +0.31
+}}
+
+{{Election box turnout
+|votes = 28,939
+|percentage = 94.05
+|change = +0.94
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Dale Shuttleworth]]
+|votes = 16,062
+|percentage = 59.52
+|change = +14.01
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Geoff Wilson (Australian politician)|Geoff Wilson]]
+|votes = 10,922
+|percentage = 40.48
+|change = -14.01
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +14.01
+}}
+
+{{Election box end}}
+
+=== Gaven ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Gaven|Gaven]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Alex Douglas (politician)|Alex Douglas]]
+|votes = 15,175
+|percentage = 55.16
+|change = +13.23
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Michael Riordan
+|votes = 6,289
+|percentage = 22.86
+|change = -16.94
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Brian Zimmerman
+|votes = 2,413
+|percentage = 8.77
+|change = +8.77
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Stephen Power
+|votes = 1,536
+|percentage = 5.58
+|change = -1.43
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Bibe Roadley
+|votes = 1,298
+|percentage = 4.72
+|change = +2.10
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Penny Toland
+|votes = 799
+|percentage = 2.90
+|change = +2.90
+}}
+
+{{Election box formal
+|votes = 27,510
+|percentage = 97.00
+|change = -0.25
+}}
+
+{{Election box informal
+|votes = 850
+|percentage = 3.00
+|change = +0.25
+}}
+
+{{Election box turnout
+|votes = 28,360
+|percentage = 89.54
+|change = -0.65
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Alex Douglas (politician)|Alex Douglas]]
+|votes = 16,471
+|percentage = 69.10
+|change = +18.38
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Michael Riordan
+|votes = 7,365
+|percentage = 30.90
+|change = -18.38
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +18.38
+}}
+
+{{Election box end}}
+
+=== Gladstone ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Gladstone|Gladstone]]
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Liz Cunningham]]
+|votes = 14,020
+|percentage = 48.96
+|change = -5.68
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|votes = 8,359
+|percentage = 29.19
+|change = -13.45
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Russell Schroter
+|votes = 3,109
+|percentage = 10.86
+|change = +10.86
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Anthony Beezley
+|votes = 2,545
+|percentage = 8.89
+|change = +8.89
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Andrew Blake
+|votes = 602
+|percentage = 2.10
+|change = -0.62
+}}
+
+{{Election box formal
+|votes = 28,635
+|percentage = 98.36
+|change = -0.31
+}}
+
+{{Election box informal
+|votes = 477
+|percentage = 1.64
+|change = +0.31
+}}
+
+{{Election box turnout
+|votes = 29,112
+|percentage = 90.92
+|change = -1.19
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Liz Cunningham]]
+|votes = 15,890
+|percentage = 64.03
+|change = +7.90
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Glenn Butcher (politician)|Glenn Butcher]]
+|votes = 8,925
+|percentage = 35.97
+|change = -7.90
+}}
+
+{{Election box hold AU party
+|winner = Independent
+|swing = +7.90
+}}
+
+{{Election box end}}
+
+=== Glass House ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Glass House|Glass House]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|votes = 15,910
+|percentage =  55.85
+|change = +7.23
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Ryan Moore
+|votes = 5,032
+|percentage = 17.67
+|change = -16.10
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Stewart Luke
+|votes = 4,455
+|percentage = 15.64
+|change = -1.97
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Peter Harris
+|votes = 3,088
+|percentage = 10.84
+|change = +10.84
+}}
+
+{{Election box formal
+|votes = 28,485
+|percentage = 97.64
+|change = -0.36
+}}
+
+{{Election box informal
+|votes = 689
+|percentage = 2.36
+|change = +0.36
+}}
+
+{{Election box turnout
+|votes = 29,174
+|percentage = 92.62
+|change = +0.43
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Andrew Powell (politician)|Andrew Powell]]
+|votes = 17,573
+|percentage = 70.39
+|change = +14.58
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Ryan Moore
+|votes = 7,391
+|percentage = 29.61
+|change = -14.58
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +14.58
+}}
+
+{{Election box end}}
+
+=== Greenslopes ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Greenslopes|Greenslopes]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ian Kaye]]
+|votes = 13,076
+|percentage = 47.87
+|change = +10.06
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Cameron Dick]]
+|votes = 10,713
+|percentage = 39.22
+|change = -7.06
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Emma-Kate Rose
+|votes = 3,529
+|percentage = 12.92
+|change = +0.35
+}}
+
+{{Election box formal
+|votes = 27,318
+|percentage = 98.39
+|change = +0.01
+}}
+
+{{Election box informal
+|votes = 448
+|percentage = 1.61
+|change = -0.01
+}}
+
+{{Election box turnout
+|votes = 27,766
+|percentage = 92.01
+|change = +0.56
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ian Kaye]]
+|votes = 13,590
+|percentage = 52.45
+|change = +9.39
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Cameron Dick]]
+|votes = 12,318
+|percentage = 47.55
+|change = -9.39
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +9.39
+}}
+
+{{Election box end}}
+
+=== Gregory ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Gregory|Gregory]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Vaughan Johnson (politician)|Vaughan Johnson]]
+|votes = 13,399
+|percentage = 59.10
+|change = -2.71
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Jack O'Brien
+|votes = 3,970
+|percentage = 17.51
+|change = -16.00
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Pauline Williams
+|votes = 3,855
+|percentage = 17.00
+|change = +17.00
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Bruce Currie
+|votes = 831
+|percentage = 3.67
+|change = +3.67
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Norman Weston
+|votes = 617
+|percentage = 2.72
+|change = -1.96
+}}
+
+{{Election box formal
+|votes = 22,672
+|percentage = 98.42
+|change = -0.25
+}}
+
+{{Election box informal
+|votes = 364
+|percentage = 1.58
+|change = +0.25
+}}
+
+{{Election box turnout
+|votes = 23,036
+|percentage = 89.86
+|change = -1.90
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Vaughan Johnson (politician)|Vaughan Johnson]]
+|votes = 14,895
+|percentage = 75.48
+|change = +11.22
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Jack O'Brien
+|votes = 4,840
+|percentage = 24.52
+|change = -11.22
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +11.22
+}}
+
+{{Election box end}}
+
+=== Gympie ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Gympie|Gympie]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[David Gibson (Australian politician)|David Gibson]]
+|votes = 15,054
+|percentage = 53.03
+|change = -7.60
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Shane Paulger
+|votes = 6,198
+|percentage = 21.83
+|change = +21.83
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Ben Parker
+|votes = 3,475
+|percentage = 12.24
+|change = -2.41
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Shena MacDonald
+|votes = 2,410
+|percentage = 8.49
+|change = -1.90
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Kathy Hawke
+|votes = 917
+|percentage = 3.23
+|change = +3.23
+}}
+
+{{Election box candidate AU party
+|party = One Nation
+|candidate = Santo Ferraro
+|votes = 335
+|percentage = 1.18
+|change = +1.18
+}}
+
+{{Election box formal
+|votes = 28,389
+|percentage = 97.84
+|change = -0.02
+}}
+
+{{Election box informal
+|votes = 627
+|percentage = 2.16
+|change = +0.02
+}}
+
+{{Election box turnout
+|votes = 29,016
+|percentage = 92.53
+|change = +0.47
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[David Gibson (Australian politician)|David Gibson]]
+|votes = 16,194
+|percentage = 67.26
+|change = -9.95
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Shane Paulger
+|votes = 7,883
+|percentage = 32.74
+|change = +32.74
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = -9.95
+}}
+
+{{Election box end}}
+
+=== Hervey Bay ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Hervey Bay|Hervey Bay]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|votes = 17,668
+|percentage = 59.23
+|change = +8.87
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Bernice Allen
+|votes = 6,325
+|percentage = 21.20
+|change = -17.45
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Isobel Dale
+|votes = 3,684
+|percentage = 12.35
+|change = +12.35
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Troy Sullivan
+|votes = 1,124
+|percentage = 3.77
+|change = +3.77
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Glenn Martin
+|votes = 1,029
+|percentage = 3.45
+|change = -1.02
+}}
+
+{{Election box formal
+|votes = 29,830
+|percentage = 97.84
+|change = -0.36
+}}
+
+{{Election box informal
+|votes = 660
+|percentage = 2.16
+|change = +0.36
+}}
+
+{{Election box turnout
+|votes = 30,490
+|percentage = 91.05
+|change = -0.27
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ted Sorensen (politician)|Ted Sorensen]]
+|votes = 19,160
+|percentage = 71.72
+|change = +15.22
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Bernice Allen
+|votes = 7,556
+|percentage = 28.28
+|change = -15.22
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +15.22
+}}
+
+{{Election box end}}
+
+=== Hinchinbrook ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Hinchinbrook|Hinchinbrook]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Andrew Cripps]]
+|votes = 11,952
+|percentage = 44.04
+|change = -13.92
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Jeff Knuth]]
+|votes = 9,564
+|percentage = 35.24
+|change = +35.24
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Tony McGuire
+|votes = 4,491
+|percentage = 16.55
+|change = -13.06
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Pamela Monaghan
+|votes = 867
+|percentage = 3.19
+|change = -2.42
+}}
+
+|-
+| {{Australian party style|nq first|width:1px}} | &nbsp;
+| style="text-align:left;"| North Queensland
+| style="text-align:left;"| Desmond Connors
+| style="text-align:right;"| 263
+| style="text-align:right;"| 0.97
+| style="text-align:right;"| +0.97
+|-
+
+{{Election box formal
+|votes = 27,137
+|percentage = 98.51
+|change = +0.73
+}}
+
+{{Election box informal
+|votes = 410
+|percentage = 1.49
+|change = -0.73
+}}
+
+{{Election box turnout
+|votes = 27,547
+|percentage = 92.17
+|change = +0.63
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Andrew Cripps]]
+|votes = 12,652
+|percentage = 53.63
+|change = -11.06
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Jeff Knuth]]
+|votes = 10,940
+|percentage = 46.37
+|change = +46.37
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = -11.06
+}}
+
+{{Election box end}}
+
+=== Inala ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Inala|Inala]]
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Annastacia Palaszczuk]]
+|votes = 12,016
+|percentage = 46.22
+|change = -17.73
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Joanna Lindgren]]
+|votes = 9,115
+|percentage = 35.06
+|change = +11.34
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Ashley Dodd
+|votes = 2,993
+|percentage = 11.51
+|change = +11.51
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Michael Quall
+|votes = 1,874
+|percentage = 7.21
+|change = -0.82
+}}
+
+{{Election box formal
+|votes = 25,998
+|percentage = 97.01
+|change = -0.63
+}}
+
+{{Election box informal
+|votes = 802
+|percentage = 2.99
+|change = +0.63
+}}
+
+{{Election box turnout
+|votes = 26,800
+|percentage = 90.96
+|change = -0.60
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Annastacia Palaszczuk]]
+|votes = 13,410
+|percentage = 56.90
+|change = -14.63
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Joanna Lindgren]]
+|votes = 10,159
+|percentage = 43.10
+|change = +14.63
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -14.63
+}}
+
+{{Election box end}}
+
+=== Indooroopilly ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Indooroopilly|Indooroopilly]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|votes = 15,225
+|percentage = 60.89
+|change = +14.44
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Oscar Schlamowitz
+|votes = 4,669
+|percentage = 18.67
+|change = -7.87
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Charles Worringham
+|votes = 4,623
+|percentage = 18.49
+|change = -7.44
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Andrew Mooney
+|votes = 488
+|percentage = 1.95
+|change = +1.95
+}}
+
+{{Election box formal
+|votes = 25,005
+|percentage = 98.62
+|change = -0.34
+}}
+
+{{Election box informal
+|votes = 351
+|percentage = 1.38
+|change = +0.34
+}}
+
+{{Election box turnout
+|votes = 25,356
+|percentage = 89.89
+|change = -0.72
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Scott Emerson (politician)|Scott Emerson]]
+|votes = 16,140
+|percentage = 69.55
+|change = +13.68
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Oscar Schlamowitz
+|votes = 7,067
+|percentage = 30.45
+|change = -13.68
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +13.68
+}}
+
+{{Election box end}}
+
+=== Ipswich ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Ipswich|Ipswich]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ian Berry (politician)|Ian Berry]]
+|votes = 10,023
+|percentage = 35.87
+|change = +6.81
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Rachel Nolan]]
+|votes = 8,703
+|percentage = 31.14
+|change = -29.02
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Will Keys
+|votes = 4,041
+|percentage = 14.46
+|change = +14.46
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Patricia Petersen]]
+|votes = 2,470
+|percentage = 8.84
+|change = +8.84
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Veronica White
+|votes = 1,568
+|percentage = 5.61
+|change = -1.09
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Tim Stieler
+|votes = 880
+|percentage = 3.15
+|change = -0.93
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Robert Jeremy
+|votes = 259
+|percentage = 0.93
+|change = +0.93
+}}
+
+{{Election box formal
+|votes = 27,944
+|percentage = 97.33
+|change = -0.73
+}}
+
+{{Election box informal
+|votes = 767
+|percentage = 2.67
+|change = +0.73
+}}
+
+{{Election box turnout
+|votes = 28,711
+|percentage = 92.01
+|change = -0.50
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ian Berry (politician)|Ian Berry]]
+|votes = 12,243
+|percentage = 54.19
+|change = +20.90
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Rachel Nolan]]
+|votes = 10,351
+|percentage = 45.81
+|change = -20.90
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +20.90
+}}
+
+{{Election box end}}
+
+=== Ipswich West ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Ipswich West|Ipswich West]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Sean Choat]]
+|votes = 12,424
+|percentage = 43.54
+|change = +6.18
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Wayne Wendt]]
+|votes = 9,083
+|percentage = 31.83
+|change = -22.16
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Justin Bowman
+|votes = 5,225
+|percentage = 18.31
+|change = +18.31
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Ursula Monsiegneur
+|votes = 1,804
+|percentage = 6.32
+|change = -2.33
+}}
+
+{{Election box formal
+|votes = 28,536
+|percentage = 97.75
+|change = -0.37
+}}
+
+{{Election box informal
+|votes = 657
+|percentage = 2.25
+|change = +0.37
+}}
+
+{{Election box turnout
+|votes = 29,193
+|percentage = 93.24
+|change = +0.23
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Sean Choat]]
+|votes = 14,146
+|percentage = 57.16
+|change = +16.71
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Wayne Wendt]]
+|votes = 10,600
+|percentage = 42.84
+|change = -16.71
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +16.71
+}}
+
+{{Election box end}}
+
+=== Kallangur ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Kallangur|Kallangur]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Trevor Ruthenberg]]
+|votes = 13,983
+|percentage = 52.05
+|change = +12.63
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mary-Anne O'Neill]]
+|votes = 7,750
+|percentage = 28.85
+|change = -18.16
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Michael Bates
+|votes = 3,005
+|percentage = 11.19
+|change = +11.19
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Rachel Doherty
+|votes = 2,125
+|percentage = 7.91
+|change = -0.77
+}}
+
+{{Election box formal
+|votes = 26,863
+|percentage = 97.53
+|change = -0.14
+}}
+
+{{Election box informal
+|votes = 681
+|percentage = 2.47
+|change = +0.14
+}}
+
+{{Election box turnout
+|votes = 27,544
+|percentage = 92.24
+|change = -0.01
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Trevor Ruthenberg]]
+|votes = 15,187
+|percentage = 62.43
+|change = +17.06
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mary-Anne O'Neill]]
+|votes = 9,138
+|percentage = 37.57
+|change = -17.06
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +17.06
+}}
+
+{{Election box end}}
+
+=== Kawana ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Kawana|Kawana]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jarrod Bleijie]]
+|votes = 19,132
+|percentage = 66.84
+|change = +14.57
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Bruce Garner
+|votes = 5,114
+|percentage = 17.87
+|change = -19.87
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Gabrielle Roberts
+|votes = 2,384
+|percentage = 8.33
+|change = -1.66
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Paul Spencer
+|votes = 1,994
+|percentage = 6.97
+|change = +6.97
+}}
+
+{{Election box formal
+|votes = 28,624
+|percentage = 97.82
+|change = -0.05
+}}
+
+{{Election box informal
+|votes = 637
+|percentage = 2.18
+|change = +0.05
+}}
+
+{{Election box turnout
+|votes = 29,261
+|percentage = 90.62
+|change = -0.83
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jarrod Bleijie]]
+|votes = 20,111
+|percentage = 76.26
+|change = +19.33
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Bruce Garner
+|votes = 6,261
+|percentage = 23.74
+|change = -19.33
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +19.33
+}}
+
+{{Election box end}}
+
+=== Keppel ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Keppel|Keppel]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Bruce Young (politician)|Bruce Young]]
+|votes = 13,143
+|percentage = 44.25
+|change = +4.86
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Paul Hoolihan]]
+|votes = 9,935
+|percentage = 33.45
+|change = -19.13
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Luke Hargreaves
+|votes = 4,722
+|percentage = 15.90
+|change = +15.90
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Paul Bambrick
+|votes = 1,905
+|percentage = 6.41
+|change = -1.62
+}}
+
+{{Election box formal
+|votes = 29.705
+|percentage = 97.95
+|change = -0.20
+}}
+
+{{Election box informal
+|votes = 622
+|percentage = 2.05
+|change = +0.20
+}}
+
+{{Election box turnout
+|votes = 30,327
+|percentage = 92.69
+|change = +0.26
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Bruce Young (politician)|Bruce Young]]
+|votes = 14,757
+|percentage = 56.39
+|change = +14.01
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Paul Hoolihan]]
+|votes = 11,411
+|percentage = 43.61
+|change = -14.01
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +14.01
+}}
+
+{{Election box end}}
+
+=== Lockyer ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Lockyer|Lockyer]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ian Rickuss]]
+|votes = 14,348
+|percentage = 52.01
+|change = -1.55
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = David Neuendorf
+|votes = 6,571
+|percentage = 23.82
+|change = +23.82
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = James Wilson
+|votes = 4,876
+|percentage = 17.68
+|change = -19.94
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Clare Rudkin
+|votes = 1,790
+|percentage = 6.49
+|change = -2.33
+}}
+
+{{Election box formal
+|votes = 27,585
+|percentage = 97.66
+|change = -0.07
+}}
+
+{{Election box informal
+|votes = 661
+|percentage = 2.34
+|change = +0.07
+}}
+
+{{Election box turnout
+|votes = 28,246
+|percentage = 93.66
+|change = -0.77
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ian Rickuss]]
+|votes = 15,387
+|percentage = 64.87
+|change = +7.26
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = David Neuendorf
+|votes = 8,334
+|percentage = 35.13
+|change = +35.13
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +7.26
+}}
+
+{{Election box end}}
+
+=== Logan ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Logan|Logan]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Pucci]]
+|votes = 10,388
+|percentage = 41.01
+|change = +9.34
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Linus Power]]
+|votes = 8,431
+|percentage = 33.29
+|change = -23.44
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Tony Karamatic
+|votes = 3,196
+|percentage = 12.62
+|change = +12.62
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mike Kelly
+|votes = 1,559
+|percentage = 6.16
+|change = +6.16
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Julian Hinton
+|votes = 1,362
+|percentage = 5.38
+|change = -3.12
+}}
+
+{{Election box candidate AU party
+|party = One Nation
+|candidate = Troy Aggett
+|votes = 392
+|percentage = 1.55
+|change = +1.55
+}}
+
+{{Election box formal
+|votes = 25,328
+|percentage = 96.63
+|change = -0.31
+}}
+
+{{Election box informal
+|votes = 882
+|percentage = 3.37
+|change = +0.31
+}}
+
+{{Election box turnout
+|votes = 26,210
+|percentage = 91.28
+|change = -0.14
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Michael Pucci]]
+|votes = 11,801
+|percentage = 54.80
+|change = +18.73
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Linus Power]]
+|votes = 9,732
+|percentage = 45.20
+|change = -18.73
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +18.73
+}}
+
+{{Election box end}}
+
+=== Lytton ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Lytton|Lytton]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Neil Symes]]
+|votes = 12,181
+|percentage = 43.66
+|change = +11.43
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Daniel Cheverton
+|votes = 10,961
+|percentage = 39.29
+|change = -13.20
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Daniel Crute
+|votes = 2,256
+|percentage = 8.09
+|change = +0.96
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Jim Vote
+|votes = 1,881
+|percentage = 6.74
+|change = +6.74
+}}
+
+|-
+| {{Australian party style|labor|width:1px}} | &nbsp;
+| style="text-align:left;"| Middle Australian
+| style="text-align:left;"| Russell McVey
+| style="text-align:right;"| 618
+| style="text-align:right;"| 2.22
+| style="text-align:right;"| +2.22
+|-
+
+{{Election box formal
+|votes = 27,897
+|percentage = 97.49
+|change = -0.65
+}}
+
+{{Election box informal
+|votes = 719
+|percentage = 2.51
+|change = +0.65
+}}
+
+{{Election box turnout
+|votes = 28,616
+|percentage = 92.19
+|change = -0.49
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Neil Symes]]
+|votes = 13,101
+|percentage = 51.58
+|change = +13.79
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Daniel Cheverton
+|votes = 12,299
+|percentage = 48.42
+|change = -13.79
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +13.79
+}}
+
+{{Election box end}}
+
+=== Mackay ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mackay|Mackay]]
+}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Tim Mulherin]]
+|votes = 9,920
+|percentage = 38.58
+|change = -22.78
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = John Kerslake
+|votes = 9,499
+|percentage = 36.94
+|change = +6.76
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Lindsay Temple
+|votes = 4,870
+|percentage = 18.94
+|change = +18.94
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Luke Mathews
+|votes = 1,425
+|percentage = 5.54
+|change = -2.92
+}}
+
+{{Election box formal
+|votes = 25,714
+|percentage = 97.80
+|change = +0.07
+}}
+
+{{Election box informal
+|votes = 578
+|percentage = 2.20
+|change = -0.07
+}}
+
+{{Election box turnout
+|votes = 26,292
+|percentage = 89.75
+|change = -1.07
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Tim Mulherin]]
+|votes = 11,317
+|percentage = 50.53
+|change = -16.19
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = John Kerslake
+|votes = 11,081
+|percentage = 49.47
+|change = +16.19
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -16.19
+}}
+
+{{Election box end}}
+
+=== Mansfield ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mansfield|Mansfield]]
+}}
+
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ian Walker (politician)|Ian Walker]]
+|votes = 13,953
+|percentage = 53.67
+|change = +14.05
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Reeves (politician)|Phil Reeves]]
+|votes = 8,416
+|percentage = 32.37
+|change = -14.91
+}}
+
+{{Election box candidate AU party|
+|party = Greens QLD
+|candidate = Craig Sheehan
+|votes = 1,592
+|percentage = 6.12
+|change = -0.65
+}}
+
+{{Election box candidate AU party|
+|party = Katter's Australian Party
+|candidate = Ray Smith
+|votes = 1,135
+|percentage = 4.37
+|change = +4.37
+}}
+
+{{Election box candidate AU party|
+|party = Family First
+|candidate = Carolyn Ferrando
+|votes = 696
+|percentage = 2.68
+|change = -0.78
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Jarrod J Wirth
+|votes = 206
+|percentage = 0.79
+|change = +0.79
+}}
+
+{{Election box formal
+|votes = 25,998
+|percentage = 98.28
+|change = -0.03
+}}
+
+{{Election box informal
+|votes = 454
+|percentage = 1.72
+|change = +0.03
+}}
+
+{{Election box turnout
+|votes = 26,452
+|percentage = 91.94
+|change = -0.47
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal National
+|candidate = [[Ian Walker (politician)|Ian Walker]]
+|votes = 14,886
+|percentage = 61.14
+|change = +15.53
+}}
+
+{{Election box candidate AU party|
+|party = Labor QLD
+|candidate = [[Phil Reeves (politician)|Phil Reeves]]
+|votes = 9,462
+|percentage = 38.86
+|change = -15.53
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +15.53
+}}
+
+{{Election box end}}
+
+=== Maroochydore ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Maroochydore|Maroochydore]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Fiona Simpson]]
+|votes = 16,339
+|percentage = 58.16
+|change = +1.88
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Ray Barber (politician)|Ray Barber]]
+|votes = 5,660
+|percentage = 20.15
+|change = -10.83
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Rainee Skinner
+|votes = 3,652
+|percentage = 13.00
+|change = +0.26
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Mark Maguire
+|votes = 2,440
+|percentage = 8.69
+|change = +8.69
+}}
+
+{{Election box formal
+|votes = 28,091
+|percentage = 97.83
+|change = -0.31
+}}
+
+{{Election box informal
+|votes = 622
+|percentage = 2.17
+|change = +0.31
+}}
+
+{{Election box turnout
+|votes = 28,713
+|percentage = 88.22
+|change = +0.41
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Fiona Simpson]]
+|votes = 17,738
+|percentage = 70.93
+|change = +8.13
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Ray Barber (politician)|Ray Barber]]
+|votes = 7,269
+|percentage = 29.07
+|change = -8.13
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +8.13
+}}
+
+{{Election box end}}
+
+=== Maryborough ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Maryborough (Queensland)|Maryborough]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Anne Maddern]]
+|votes = 10,745
+|percentage = 35.74
+|change = +9.97
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Chris Foley (Australian politician)|Chris Foley]]
+|votes = 9,071
+|percentage = 30.17
+|change = -17.50
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Gordon Dale
+|votes = 5,879
+|percentage = 19.56
+|change = +19.56
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Ezra Burtt
+|votes = 3,538
+|percentage = 11.77
+|change = -11.00
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Garry Claridge
+|votes = 830
+|percentage = 2.76
+|change = -1.02
+}}
+
+{{Election box formal
+|votes = 30,063
+|percentage = 97.96
+|change = -0.09
+}}
+
+{{Election box informal
+|votes = 626
+|percentage = 2.04
+|change = +0.09
+}}
+
+{{Election box turnout
+|votes = 30,689
+|percentage = 92.53
+|change = -0.48
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Anne Maddern]]
+|votes = 12,228
+|percentage = 50.31
+|change = +17.14
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Chris Foley (Australian politician)|Chris Foley]]
+|votes = 12,076
+|percentage = 49.69
+|change = -17.14
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Independent
+|swing = +17.14
+}}
+
+{{Election box end}}
+
+=== Mermaid Beach ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mermaid Beach|Mermaid Beach]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|votes = 17,856
+|percentage = 65.13
+|change = +10.69
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Rachel Paterson
+|votes = 5,064
+|percentage = 18.47
+|change = -15.02
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jenny Boddy
+|votes = 2,043
+|percentage = 7.45
+|change = +0.76
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Ken Law
+|votes = 1,664
+|percentage = 6.07
+|change = +6.07
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Ben Donovan
+|votes = 788
+|percentage = 2.87
+|change = +2.87
+}}
+
+{{Election box formal
+|votes = 27,415
+|percentage = 97.67
+|change = -0.17
+}}
+
+{{Election box informal
+|votes = 653
+|percentage = 2.33
+|change = +0.17
+}}
+
+{{Election box turnout
+|votes = 28,068
+|percentage = 87.97
+|change = -0.09
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ray Stevens (politician)|Ray Stevens]]
+|votes = 18,764
+|percentage = 76.05
+|change = +15.24
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Rachel Paterson
+|votes = 5,910
+|percentage = 23.95
+|change = -15.24
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +15.24
+}}
+
+{{Election box end}}
+
+=== Mirani ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mirani|Mirani]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ted Malone (Australian politician)|Ted Malone]]
+|votes = 13,599
+|percentage = 46.65
+|change = -1.30
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jim Pearce (politician)|Jim Pearce]]
+|votes = 8,369
+|percentage = 28.71
+|change = -17.82
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Bevan Pidgeon
+|votes = 5,585
+|percentage = 19.16
+|change = +19.16
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Christine Carlisle
+|votes = 975
+|percentage = 3.34
+|change = -2.17
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Mike Crouther
+|votes = 626
+|percentage = 2.15
+|change = +2.15
+}}
+
+{{Election box formal
+|votes = 29,154
+|percentage = 98.25
+|change = -0.06
+}}
+
+{{Election box informal
+|votes = 520
+|percentage = 1.75
+|change = +0.06
+}}
+
+{{Election box turnout
+|votes = 29,674
+|percentage = 92.37
+|change = -0.42
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ted Malone (Australian politician)|Ted Malone]]
+|votes = 15,345
+|percentage = 61.19
+|change = +10.60
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jim Pearce (politician)|Jim Pearce]]
+|votes = 9,733
+|percentage = 38.81
+|change = -10.60
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +10.60
+}}
+
+{{Election box end}}
+
+=== Moggill ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Moggill|Moggill]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Bruce Flegg]]
+|votes = 18,348
+|percentage = 63.27
+|change = +14.09
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Michael Nelson
+|votes = 4,540
+|percentage = 15.65
+|change = -8.96
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jake Schoermer
+|votes = 4,001
+|percentage = 13.80
+|change = -0.15
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Barry Searle
+|votes = 2,112
+|percentage = 7.28
+|change = +7.28
+}}
+
+{{Election box formal
+|votes = 29,001
+|percentage = 98.52
+|change = -0.33
+}}
+
+{{Election box informal
+|votes = 435
+|percentage = 1.48
+|change = +0.33
+}}
+
+{{Election box turnout
+|votes = 29,436
+|percentage = 92.84
+|change = +0.16
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Bruce Flegg]]
+|votes = 19,703
+|percentage = 73.91
+|change = +12.63
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Michael Nelson
+|votes = 6,956
+|percentage = 26.09
+|change = -12.63
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +12.63
+}}
+
+{{Election box end}}
+
+=== Morayfield ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Morayfield|Morayfield]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Darren Grimwade]]
+|votes = 12,779
+|percentage = 47.02
+|change = +13.95
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|votes = 9,988
+|percentage = 36.75
+|change = -11.69
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Stephen Beck
+|votes = 2,880
+|percentage = 10.60
+|change = +10.60
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Paul Doherty
+|votes = 1,532
+|percentage = 5.64
+|change = -1.68
+}}
+
+{{Election box formal
+|votes = 27,179
+|percentage = 97.37
+|change = -0.07
+}}
+
+{{Election box informal
+|votes = 734
+|percentage = 2.63
+|change = +0.07
+}}
+
+{{Election box turnout
+|votes = 27,913
+|percentage = 92.17
+|change = +0.01
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Darren Grimwade]]
+|votes = 13,818
+|percentage = 55.57
+|change = +14.70
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mark Ryan (Australian politician)|Mark Ryan]]
+|votes = 11,046
+|percentage = 44.43
+|change = -14.70
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +14.70
+}}
+
+{{Election box end}}
+
+=== Mount Coot-tha ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mount Coot-tha|Mount Coot-tha]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Saxon Rice]]
+|votes = 12,142
+|percentage = 47.74
+|change = +11.48
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Andrew Fraser (Queensland politician)|Andrew Fraser]]
+|votes = 7,285
+|percentage = 28.64
+|change = -9.24
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Adam Stone
+|votes = 5,269
+|percentage = 20.72
+|change = -2.36
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Margaret Waterman
+|votes = 739
+|percentage = 2.91
+|change = +2.91
+}}
+
+{{Election box formal
+|votes = 25,435
+|percentage = 98.77
+|change = -0.01
+}}
+
+{{Election box informal
+|votes = 317
+|percentage = 1.23
+|change = +0.01
+}}
+
+{{Election box turnout
+|votes = 25,752
+|percentage = 89.53
+|change = +1.76
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Saxon Rice]]
+|votes = 13,067
+|percentage = 55.36
+|change = +10.61
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Andrew Fraser (Queensland politician)|Andrew Fraser]]
+|votes = 10,538
+|percentage = 44.64
+|change = -10.61
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +10.61
+}}
+
+{{Election box end}}
+
+=== Mount Isa ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mount Isa|Mount Isa]]
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Rob Katter]]
+|votes = 6,658
+|percentage = 41.61
+|change = +41.61
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Mick Pattel
+|votes = 4,731
+|percentage = 29.57
+|change = +0.08
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Betty Kiernan]]
+|votes = 4,264
+|percentage = 26.65
+|change = -17.80
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Colleen Williams
+|votes = 348
+|percentage = 2.17
+|change = -0.34
+}}
+
+{{Election box formal
+|votes = 16,001
+|percentage = 98.36
+|change = +0.03
+}}
+
+{{Election box informal
+|votes = 267
+|percentage = 1.64
+|change = -0.03
+}}
+
+{{Election box turnout
+|votes = 16,268
+|percentage = 85.42
+|change = -0.34
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Rob Katter]]
+|votes = 7,996
+|percentage = 60.04
+|change = +60.04
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Mick Pattel
+|votes = 5,322
+|percentage = 39.96
+|change = -4.32
+}}
+
+{{Election box gain AU party
+|winner = Katter's Australian Party
+|loser = Labor QLD
+|swing = +60.04
+}}
+
+{{Election box end}}
+
+=== Mount Ommaney ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mount Ommaney|Mount Ommaney]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tarnya Smith]]
+|votes = 15,781
+|percentage = 57.30
+|change = +16.98
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Ben Marczyk
+|votes = 7,086
+|percentage = 25.73
+|change = -21.51
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jenny Mulkearns
+|votes = 2,694
+|percentage = 9.78
+|change = -0.20
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Douglas Newson
+|votes = 1,169
+|percentage = 4.24
+|change = +4.24
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jordan Brown
+|votes = 452
+|percentage = 1.64
+|change = +1.64
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Rex Schmith
+|votes = 360
+|percentage = 1.31
+|change = +1.31
+}}
+
+{{Election box formal
+|votes = 27,542
+|percentage = 97.97
+|change = -0.55
+}}
+
+{{Election box informal
+|votes = 570
+|percentage = 2.03
+|change = +0.55
+}}
+
+{{Election box turnout
+|votes = 28,112
+|percentage = 92.88
+|change = +0.78
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Tarnya Smith]]
+|votes = 16,773
+|percentage = 66.48
+|change = +21.27
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Ben Marczyk
+|votes = 8,457
+|percentage = 33.52
+|change = -21.27
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +21.27
+}}
+
+{{Election box end}}
+
+=== Mudgeeraba ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mudgeeraba|Mudgeeraba]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ros Bates]]
+|votes = 16,534
+|percentage = 61.69
+|change = +15.47
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Aaron Santelises
+|votes = 4,753
+|percentage = 17.73
+|change = -21.10
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Kevin Swan
+|votes = 2,056
+|percentage = 7.67
+|change = +7.67
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Sally Spain
+|votes = 2,056
+|percentage = 7.67
+|change = +0.63
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Barrie Nicholson
+|votes = 1,402
+|percentage = 5.23
+|change = +1.41
+}}
+
+{{Election box formal
+|votes = 26,801
+|percentage = 97.72
+|change = -0.04
+}}
+
+{{Election box informal
+|votes = 626
+|percentage = 2.28
+|change = +0.04
+}}
+
+{{Election box turnout
+|votes = 27,427
+|percentage = 89.61
+|change = -0.77
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Ros Bates]]
+|votes = 17,707
+|percentage = 75.93
+|change = +22.01
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Aaron Santelises
+|votes = 5,612
+|percentage = 24.07
+|change = -22.01
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +22.01
+}}
+
+{{Election box end}}
+
+=== Mulgrave ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mulgrave (Queensland)|Mulgrave]]
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Curtis Pitt]]
+|votes = 8,739
+|percentage = 34.50
+|change = -13.51
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Robyn Quick
+|votes = 8,105
+|percentage = 32.00
+|change = -1.44
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Damian Byrnes
+|votes = 7,585
+|percentage = 29.95
+|change = +29.95
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jim Cavill
+|votes = 899
+|percentage = 3.55
+|change = -2.06
+}}
+
+{{Election box formal
+|votes = 25,328
+|percentage = 98.13
+|change = +0.50
+}}
+
+{{Election box informal
+|votes = 482
+|percentage = 1.87
+|change = -0.50
+}}
+
+{{Election box turnout
+|votes = 25,810
+|percentage = 90.36
+|change = +0.06
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Curtis Pitt]]
+|votes = 10,514
+|percentage = 51.15
+|change = -6.93
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Robyn Quick
+|votes = 10,043
+|percentage = 48.85
+|change = -6.93
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -6.93
+}}
+
+{{Election box end}}
+
+=== Mundingburra ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Mundingburra|Mundingburra]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[David Crisafulli]]
+|votes = 11,069
+|percentage = 43.34
+|change = +5.54
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Mark Harrison
+|votes = 6,569
+|percentage = 25.72
+|change = -22.68
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = David Moyle
+|votes = 5,875
+|percentage = 23.00
+|change = +23.00
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Bret Fishley
+|votes = 1,283
+|percentage = 5.02
+|change = -3.64
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Michael Waters
+|votes = 745
+|percentage = 2.92
+|change = -0.63
+}}
+
+{{Election box formal
+|votes = 25,541
+|percentage = 97.65
+|change = +0.09
+}}
+
+{{Election box informal
+|votes = 614
+|percentage = 2.35
+|change = -0.09
+}}
+
+{{Election box turnout
+|votes = 26,155
+|percentage = 89.89
+|change = +0.84
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[David Crisafulli]]
+|votes = 12,924
+|percentage = 60.19
+|change = +16.78
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Mark Harrison
+|votes = 8,547
+|percentage = 39.81
+|change = -16.78
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +16.78
+}}
+
+{{Election box end}}
+
+=== Murrumba ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Murrumba|Murrumba]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Reg Gulley]]
+|votes = 14,040
+|percentage = 49.11
+|change = +12.04
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Dean Wells (politician)|Dean Wells]]
+|votes = 9,267
+|percentage = 32.42
+|change = -18.38
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Paul Edwards
+|votes = 2,263
+|percentage = 7.92
+|change = +7.92
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Sally Vincent
+|votes = 1,622
+|percentage = 5.67
+|change = +1.07
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Rodney Blair
+|votes = 1,394
+|percentage = 4.88
+|change = -2.65
+}}
+
+{{Election box formal
+|votes = 28,586
+|percentage = 97.71
+|change = -0.02
+}}
+
+{{Election box informal
+|votes = 671
+|percentage = 2.29
+|change = +0.02
+}}
+
+{{Election box turnout
+|votes = 29,257
+|percentage = 91.89
+|change = +0.34
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Reg Gulley]]
+|votes = 15,465
+|percentage = 59.52
+|change = +16.73
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Dean Wells (politician)|Dean Wells]]
+|votes = 10,516
+|percentage = 40.48
+|change = -16.73
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +16.73
+}}
+
+{{Election box end}}
+
+=== Nanango ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Nanango|Nanango]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Deb Frecklington]]
+|votes = 13,493
+|percentage = 45.44
+|change = +4.81
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Carl Rackemann]]
+|votes = 7,818
+|percentage = 26.33
+|change = +26.33
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Dalton
+|votes = 3,804
+|percentage = 12.81
+|change = +12.81
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Virginia Clarke
+|votes = 3,134
+|percentage = 10.55
+|change = -4.80
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Grant Newson
+|votes = 1,090
+|percentage = 3.67
+|change = -0.25
+}}
+
+|-
+| bgcolor=#800000 | &nbsp;
+| style="text-align:left;"| [[The Queensland Party|Queensland Party]]
+| style="text-align:left;"| David Thomson
+| style="text-align:right;"| 357
+| style="text-align:right;"| 1.20
+| style="text-align:right;"| +1.20
+|-
+
+{{Election box formal
+|votes = 29,696
+|percentage = 98.10
+|change = -0.48
+}}
+
+{{Election box informal
+|votes = 575
+|percentage = 1.90
+|change = +0.48
+}}
+
+{{Election box turnout
+|votes = 30,271
+|percentage = 92.48
+|change = -0.11
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Deb Frecklington]]
+|votes = 14,705
+|percentage = 58.98
+|change = +11.88
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Carl Rackemann]]
+|votes = 10,229
+|percentage = 41.02
+|change = +41.02
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Independent
+|swing = +11.88
+}}
+
+{{Election box end}}
+
+=== Nicklin ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Nicklin|Nicklin]]}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Peter Wellington]]
+|votes = 10,725
+|percentage = 39.14
+|change = -10.77
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John Connolly (rugby)|John Connolly]]
+|votes = 9,829
+|percentage = 35.87
+|change = +7.59
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Luke Moore
+|votes = 2,154
+|percentage = 7.86
+|change = -7.89
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Matthew Smith
+|votes = 2,075
+|percentage = 7.57
+|change = +7.57
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = John Law
+|votes = 1,937
+|percentage = 7.07
+|change = +0.51
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Cathy Turner
+|votes = 684
+|percentage = 2.50
+|change = +2.50
+}}
+
+{{Election box formal
+|votes = 27,404
+|percentage = 98.28
+|change = -0.22
+}}
+
+{{Election box informal
+|votes = 481
+|percentage = 1.72
+|change = +0.22
+}}
+
+{{Election box turnout
+|votes = 27,885
+|percentage = 90.85
+|change = -0.07
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Peter Wellington]]
+|votes = 13,186
+|percentage = 54.88
+|change = -11.43
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John Connolly (rugby)|John Connolly]]
+|votes = 10,841
+|percentage = 45.12
+|change = +11.43
+}}
+
+{{Election box hold AU party
+|winner = Independent
+|swing = -11.43
+}}
+
+{{Election box end}}
+
+=== Noosa ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Noosa|Noosa]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Glen Elmes]]
+|votes = 17,121
+|percentage = 60.59
+|change = +4.45
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jim McDonald
+|votes = 4,382
+|percentage = 15.51
+|change = +2.25
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Kurt Hopkins
+|votes = 3,514
+|percentage = 12.44
+|change = -8.13
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Bob Jarvis
+|votes = 2,548
+|percentage = 9.02
+|change = +9.02
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Gemika Maloney
+|votes = 376
+|percentage = 1.33
+|change = -0.57
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Bill Colley
+|votes = 316
+|percentage = 1.12
+|change = +1.12
+}}
+
+{{Election box formal
+|votes = 28,257
+|percentage = 97.99
+|change = -0.43
+}}
+
+{{Election box informal
+|votes = 580
+|percentage = 2.01
+|change = +0.43
+}}
+
+{{Election box turnout
+|votes = 28,837
+|percentage = 89.50
+|change = -0.26
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Glen Elmes]]
+|votes = 18,116
+|percentage = 75.46
+|change = +5.61
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jim McDonald
+|votes = 5,893
+|percentage = 24.54
+|change = +24.54
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +5.61
+}}
+
+{{Election box end}}
+
+=== Nudgee ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Nudgee|Nudgee]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jason Woodforth]]
+|votes = 12,862
+|percentage = 44.49
+|change = +13.55
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Leanne Linard]]
+|votes = 10,837
+|percentage = 37.49
+|change = -18.48
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Anthony Pink
+|votes = 2,337
+|percentage = 8.08
+|change = -0.71
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Terri Bell
+|votes = 1,953
+|percentage = 6.76
+|change = +6.76
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Claude Gonsalves
+|votes = 571
+|percentage = 1.98
+|change = -0.46
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Douglas Crowhurst
+|votes = 349
+|percentage = 1.21
+|change = -0.65
+}}
+
+{{Election box formal
+|votes = 28,909
+|percentage = 97.81
+|change = -0.42
+}}
+
+{{Election box informal
+|votes = 647
+|percentage = 2.19
+|change = +0.42
+}}
+
+{{Election box turnout
+|votes = 29,556
+|percentage = 92.10
+|change = +0.45
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jason Woodforth]]
+|votes = 13,932
+|percentage = 53.11
+|change = +17.37
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Leanne Linard]]
+|votes = 12,300
+|percentage = 46.89
+|change = -17.37
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +17.37
+}}
+
+{{Election box end}}
+
+=== Pine Rivers ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Pine Rivers|Pine Rivers]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Seath Holswich]]
+|votes = 14,590
+|percentage = 52.93
+|change = +13.41
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Patrick Bulman
+|votes = 7,556
+|percentage = 27.41
+|change = -19.95
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = John Alexander
+|votes = 3,091
+|percentage = 11.21
+|change = +11.21
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Di Clark
+|votes = 2,326
+|percentage = 8.44
+|change = -0.21
+}}
+
+{{Election box formal
+|votes = 27,563
+|percentage = 97.38
+|change = -0.48
+}}
+
+{{Election box informal
+|votes = 741
+|percentage = 2.62
+|change = +0.48
+}}
+
+{{Election box turnout
+|votes = 28,304
+|percentage = 93.18
+|change = +0.29
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Seath Holswich]]
+|votes = 15,856
+|percentage = 63.66
+|change = +18.27
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Patrick Bulman
+|votes = 9,052
+|percentage = 36.34
+|change = -18.27
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +18.27
+}}
+
+{{Election box end}}
+
+=== Pumicestone ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Pumicestone|Pumicestone]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Lisa France]]
+|votes = 16,340
+|percentage = 53.15
+|change = +13.05
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Carryn Sullivan]]
+|votes = 9,355
+|percentage = 30.43
+|change = -17.49
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Brandt King
+|votes = 3,186
+|percentage = 10.36
+|change = +10.36
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jenny Fitzgibbon
+|votes = 1,860
+|percentage = 6.05
+|change = -2.21
+}}
+
+{{Election box formal
+|votes = 30,741
+|percentage = 97.70
+|change = -0.12
+}}
+
+{{Election box informal
+|votes = 725
+|percentage = 2.30
+|change = +0.12
+}}
+
+{{Election box turnout
+|votes = 31,466
+|percentage = 91.59
+|change = -0.08
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Lisa France]]
+|votes = 17,521
+|percentage = 62.07
+|change = +17.06
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Carryn Sullivan]]
+|votes = 10,705
+|percentage = 37.93
+|change = -17.06
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +17.06
+}}
+
+{{Election box end}}
+
+=== Redcliffe ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Redcliffe|Redcliffe]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Scott Driscoll]]
+|votes = 13,991
+|percentage = 49.24
+|change = +14.94
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Lillian van Litsenburg]]
+|votes = 8,739
+|percentage = 30.76
+|change = -12.26
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Bevan Collingwood
+|votes = 2,484
+|percentage = 8.74
+|change = +8.74
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Noel Clothier
+|votes = 1,912
+|percentage = 6.73
+|change = +0.61
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Kerri Dooley
+|votes = 1,288
+|percentage = 4.53
+|change = +1.91
+}}
+
+{{Election box formal
+|votes = 28,414
+|percentage = 97.61
+|change = -0.42
+}}
+
+{{Election box informal
+|votes = 695
+|percentage = 2.39
+|change = +0.42
+}}
+
+{{Election box turnout
+|votes = 29,109
+|percentage = 91.11
+|change = +0.21
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Scott Driscoll]]
+|votes = 15,427
+|percentage = 60.10
+|change = +15.67
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Lillian van Litsenburg]]
+|votes = 10,242
+|percentage = 39.90
+|change = -15.67
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +15.67
+}}
+
+{{Election box end}}
+
+=== Redlands ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Redlands|Redlands]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Peter Dowling]]
+|votes = 17,849
+|percentage = 65.80
+|change = +21.08
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Peter Seage
+|votes = 6,524
+|percentage = 24.05
+|change = -18.97
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = David Keogh
+|votes = 2,753
+|percentage = 10.15
+|change = +4.91
+}}
+
+{{Election box formal
+|votes = 27,126
+|percentage = 97.57
+|change = -0.41
+}}
+
+{{Election box informal
+|votes = 675
+|percentage = 2.43
+|change = +0.41
+}}
+
+{{Election box turnout
+|votes = 27,801
+|percentage = 92.16
+|change = +0.08
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Peter Dowling]]
+|votes = 18,381
+|percentage = 71.10
+|change = +21.03
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Peter Seage
+|votes = 7,471
+|percentage = 28.90
+|change = -21.03
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +21.03
+}}
+
+{{Election box end}}
+
+=== Rockhampton ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Rockhampton|Rockhampton]]
+}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Bill Byrne (politician)|Bill Byrne]]
+|votes = 11,002
+|percentage = 39.79
+|change = -21.78
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Gavin Finch
+|votes = 8,781
+|percentage = 31.76
+|change = +4.54
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Shane Guley
+|votes = 3,507
+|percentage = 12.68
+|change = +12.68
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Bruce Diamond
+|votes = 1,847
+|percentage = 6.68
+|change = +6.68
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Bronwen Lloyd
+|votes = 954
+|percentage = 3.45
+|change = -0.62
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Genevieve Ellis
+|votes = 734
+|percentage = 2.65
+|change = +2.65
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Diane Hamilton
+|votes = 541
+|percentage = 1.96
+|change = +1.96
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Chris Hooper
+|votes = 286
+|percentage = 1.03
+|change = +1.03
+}}
+
+{{Election box formal
+|votes = 27,652
+|percentage = 97.02
+|change = -1.06
+}}
+
+{{Election box informal
+|votes = 850
+|percentage = 2.98
+|change = +1.06
+}}
+
+{{Election box turnout
+|votes = 28,502
+|percentage = 91.73
+|change = -0.11
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Bill Byrne (politician)|Bill Byrne]]
+|votes = 12,191
+|percentage = 53.95
+|change = -13.97
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Gavin Finch
+|votes = 10,406
+|percentage = 46.05
+|change = +13.97
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -13.97
+}}
+
+{{Election box end}}
+
+=== Sandgate ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Sandgate|Sandgate]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Kerry Millard]]
+|votes = 12,096
+|percentage = 43.75
+|change = +11.41
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Vicky Darling]]
+|votes = 10,408
+|percentage = 37.64
+|change = -16.41
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Claire Ogden
+|votes = 2,483
+|percentage = 8.98
+|change = +0.78
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = John Dunkley
+|votes = 1,458
+|percentage = 5.27
+|change = +5.27
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Penny McCreery
+|votes = 751
+|percentage = 2.72
+|change = +0.53
+}}
+
+|-
+| {{Australian party style|Socialist Alliance|width:1px}} | &nbsp;
+| style="text-align:left;"| [[Socialist Alliance (Australia)|Socialist Alliance]]
+| style="text-align:left;"| Mike Crook
+| style="text-align:right;"| 454
+| style="text-align:right;"| 1.64
+| style="text-align:right;"| +0.31
+|-
+
+{{Election box formal
+|votes = 27,650
+|percentage = 97.76
+|change = -0.38
+}}
+
+{{Election box informal
+|votes = 633
+|percentage = 2.24
+|change = +0.38
+}}
+
+{{Election box turnout
+|votes = 28,283
+|percentage = 93.06
+|change = +0.18
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Kerry Millard]]
+|votes = 13,228
+|percentage = 52.87
+|change = +15.24
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Vicky Darling]]
+|votes = 11,794
+|percentage = 47.13
+|change = -15.24
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +15.24
+}}
+
+{{Election box end}}
+
+=== South Brisbane ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of South Brisbane|South Brisbane]]
+}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Anna Bligh]]
+|votes = 10,015
+|percentage = 38.57
+|change = -9.85
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Clem Grehan
+|votes = 9,887
+|percentage = 38.07
+|change = +10.16
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jo-Anne Bragg
+|votes = 4,692
+|percentage = 18.07
+|change = +0.66
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Robert Wardrop
+|votes = 883
+|percentage = 3.40
+|change = +3.40
+}}
+
+|-
+| {{Australian party style|Socialist Alliance|width:1px}} | &nbsp;
+| style="text-align:left;"| [[Socialist Alliance (Australia)|Socialist Alliance]]
+| style="text-align:left;"| Liam Flenady
+| style="text-align:right;"| 491
+| style="text-align:right;"| 1.89
+| style="text-align:right;"| +1.89
+|-
+
+{{Election box formal
+|votes = 25,968
+|percentage = 97.94
+|change = -0.25
+}}
+
+{{Election box informal
+|votes = 547
+|percentage = 2.06
+|change = +0.25
+}}
+
+{{Election box turnout
+|votes = 26,515
+|percentage = 87.11
+|change = +0.67
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Anna Bligh]]
+|votes = 12,977
+|percentage = 54.66
+|change = -10.35
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Clem Grehan
+|votes = 10,763
+|percentage = 45.34
+|change = +10.35
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -10.35
+}}
+
+{{Election box end}}
+
+=== Southern Downs ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Southern Downs|Southern Downs]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Lawrence Springborg]]
+|votes = 19,771
+|percentage = 66.62
+|change = -1.65
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Ade Larsen
+|votes = 4,112
+|percentage = 13.86
+|change = +13.86
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Suzanne Kidman
+|votes = 3,979
+|percentage = 13.41
+|change = -12.45
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Michael Kane
+|votes = 1,163
+|percentage = 3.92
+|change = -1.95
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = John Spellman
+|votes = 652
+|percentage = 2.20
+|change = +2.20
+}}
+
+{{Election box formal
+|votes = 29,677
+|percentage = 98.27
+|change = -0.33
+}}
+
+{{Election box informal
+|votes = 522
+|percentage = 1.73
+|change = +0.33
+}}
+
+{{Election box turnout
+|votes = 30,199
+|percentage = 92.33
+|change = -0.75
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Lawrence Springborg]]
+|votes = 20,713
+|percentage = 79.77
+|change = +8.69
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Ade Larsen
+|votes = 5,253
+|percentage = 20.23
+|change = +20.23
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +8.69
+}}
+
+{{Election box end}}
+
+=== Southport ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Southport|Southport]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Rob Molhoek]]
+|votes = 14,890
+|percentage = 55.84
+|change = +15.44
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Peter Lawlor]]
+|votes = 7,580
+|percentage = 28.43
+|change = -16.90
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Kevin Brown
+|votes = 1,987
+|percentage = 7.45
+|change = +7.45
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Stephen Dalton
+|votes = 1,784
+|percentage = 6.69
+|change = -0.64
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Matthew Mackechnie
+|votes = 425
+|percentage = 1.59
+|change = +1.59
+}}
+
+{{Election box formal
+|votes = 26,666
+|percentage = 97.08
+|change = -0.38
+}}
+
+{{Election box informal
+|votes = 803
+|percentage = 2.92
+|change = +0.38
+}}
+
+{{Election box turnout
+|votes = 27,469
+|percentage = 87.59
+|change = -0.30
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Rob Molhoek]]
+|votes = 15,645
+|percentage = 64.72
+|change = +18.20
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Peter Lawlor]]
+|votes = 8,529
+|percentage = 35.28
+|change = -18.20
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +18.20
+}}
+
+{{Election box end}}
+
+=== Springwood ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Springwood|Springwood]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John Grant (Queensland politician)|John Grant]]
+|votes = 15,939
+|percentage = 55.67
+|change = +15.46
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Barbara Stone]]
+|votes = 8,016
+|percentage = 28.00
+|change = -18.95
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Julian Tocaciu
+|votes = 1,923
+|percentage = 6.72
+|change = +6.72
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Neil Cotter
+|votes = 1,910
+|percentage = 6.67
+|change = -0.57
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Chris Lawrie
+|votes = 845
+|percentage = 2.95
+|change = +2.95
+}}
+
+{{Election box formal
+|votes = 28,633
+|percentage = 97.86
+|change = -0.08
+}}
+
+{{Election box informal
+|votes = 625
+|percentage = 2.14
+|change = +0.08
+}}
+
+{{Election box turnout
+|votes = 29,258
+|percentage = 91.35
+|change = -0.50
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John Grant (Queensland politician)|John Grant]]
+|votes = 17,256
+|percentage = 65.39
+|change = +19.47
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Barbara Stone]]
+|votes = 9,132
+|percentage = 34.61
+|change = -19.47
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +19.47
+}}
+
+{{Election box end}}
+
+=== Stafford ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Stafford|Stafford]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Chris Davis (politician)|Chris Davis]]
+|votes = 13,423
+|percentage = 50.23
+|change = +12.35
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Stirling Hinchliffe]]
+|votes = 8,972
+|percentage = 33.58
+|change = -14.87
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Peter Jeremijenko
+|votes = 3,020
+|percentage = 11.30
+|change = -0.49
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Karin Hunter
+|votes = 1,307
+|percentage = 4.89
+|change = +4.89
+}}
+
+{{Election box formal
+|votes = 26,722
+|percentage = 98.10
+|change = -0.11
+}}
+
+{{Election box informal
+|votes = 517
+|percentage = 1.90
+|change = +0.11
+}}
+
+{{Election box turnout
+|votes = 27,239
+|percentage = 91.36
+|change = +0.02
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Chris Davis (politician)|Chris Davis]]
+|votes = 14,302
+|percentage = 57.06
+|change = +14.35
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Stirling Hinchliffe]]
+|votes = 10,763
+|percentage = 42.94
+|change = -14.35
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +14.35
+}}
+
+{{Election box end}}
+
+=== Stretton ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Stretton|Stretton]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Freya Ostapovitch]]
+|votes = 13,000
+|percentage = 46.85
+|change = +9.75
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Duncan Pegg]]
+|votes = 7,968
+|percentage = 28.72
+|change = -24.86
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Forde
+|votes = 5,259
+|percentage = 18.95
+|change = +18.95
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Brian Sadler
+|votes = 1,521
+|percentage = 5.48
+|change = -3.84
+}}
+
+{{Election box formal
+|votes = 27,748
+|percentage = 97.57
+|change = -0.57
+}}
+
+{{Election box informal
+|votes = 690
+|percentage = 2.43
+|change = +2.43
+}}
+
+{{Election box turnout
+|votes = 28,438
+|percentage = 90.16
+|change = -0.62
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Freya Ostapovitch]]
+|votes = 14,239
+|percentage = 59.55
+|change = +19.03
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Duncan Pegg]]
+|votes = 9,670
+|percentage = 40.45
+|change = -19.03
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +19.03
+}}
+
+{{Election box end}}
+
+=== Sunnybank ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Sunnybank|Sunnybank]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark Stewart (politician)|Mark Stewart]]
+|votes = 13,578
+|percentage = 52.70
+|change = +17.27
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Meg Bishop
+|votes = 8,434
+|percentage = 32.73
+|change = -21.77
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Gordon King
+|votes = 2,463
+|percentage = 9.56
+|change = +1.61
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Matt Darragh
+|votes = 1,291
+|percentage = 5.01
+|change = +5.01
+}}
+
+{{Election box formal
+|votes = 25,766
+|percentage = 97.21
+|change = -0.43
+}}
+
+{{Election box informal
+|votes = 739
+|percentage = 2.79
+|change = +0.43
+}}
+
+{{Election box turnout
+|votes = 26,505
+|percentage = 88.94
+|change = -1.06
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mark Stewart (politician)|Mark Stewart]]
+|votes = 14,441
+|percentage = 60.23
+|change = +21.02
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Meg Bishop
+|votes = 9,535
+|percentage = 39.77
+|change = -21.02
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +21.02
+}}
+
+{{Election box end}}
+
+=== Surfers Paradise ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Surfers Paradise|Surfers Paradise]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John-Paul Langbroek]]
+|votes = 18,993
+|percentage = 72.63
+|change = +13.61
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Matthew Donovan
+|votes = 4,325
+|percentage = 16.54
+|change = -10.93
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Helen Wainwright
+|votes = 1,861
+|percentage = 7.12
+|change = +0.58
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Andrea Raymond
+|votes = 971
+|percentage = 3.71
+|change = +3.71
+}}
+
+{{Election box formal
+|votes = 26,150
+|percentage = 97.76
+|change = -0.11
+}}
+
+{{Election box informal
+|votes = 600
+|percentage = 2.24
+|change = +0.11
+}}
+
+{{Election box turnout
+|votes = 26,750
+|percentage = 86.70
+|change = +0.90
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John-Paul Langbroek]]
+|votes = 19,688
+|percentage = 79.50
+|change = +12.98
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Matthew Donovan
+|votes = 5,078
+|percentage = 20.50
+|change = -12.98
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +12.98
+}}
+
+{{Election box end}}
+
+=== Thuringowa ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Thuringowa|Thuringowa]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Sam Cox (Australian politician)|Sam Cox]]
+|votes = 9,837
+|percentage = 36.14
+|change = +2.28
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Steve Todeschini
+|votes = 8,201
+|percentage = 30.13
+|change = +30.13
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Craig Wallace (politician)|Craig Wallace]]
+|votes = 7,448
+|percentage = 27.36
+|change = -21.78
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Bernie Williams
+|votes = 986
+|percentage = 3.62
+|change = -0.64
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Adrian Britton
+|votes = 749
+|percentage = 2.75
+|change = +2.75
+}}
+
+{{Election box formal
+|votes = 27,221
+|percentage = 97.30
+|change = +0.30
+}}
+
+{{Election box informal
+|votes = 754
+|percentage = 2.70
+|change = -0.30
+}}
+
+{{Election box turnout
+|votes = 27,975
+|percentage = 89.78
+|change = -0.08
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Sam Cox (Australian politician)|Sam Cox]]
+|votes = 10,857
+|percentage = 51.38
+|change = +9.85
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Steve Todeschini
+|votes = 10,274
+|percentage = 48.62
+|change = +48.62
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = N/A
+}}
+
+{{Election box end}}
+
+=== Toowoomba North ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Toowoomba North|Toowoomba North]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|votes = 14,898
+|percentage = 49.75
+|change = +7.62
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Kerry Shine]]
+|votes = 9,667
+|percentage = 32.28
+|change = -15.42
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Peter Pyke]]
+|votes = 3,485
+|percentage = 11.64
+|change = +11.64
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Frida Forsberg
+|votes = 1,461
+|percentage = 4.88
+|change = -0.31
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Neil Riethmuller
+|votes = 433
+|percentage = 1.45
+|change = +0.41
+}}
+
+{{Election box formal
+|votes = 29,944
+|percentage = 98.15
+|change = -0.02
+}}
+
+{{Election box informal
+|votes = 563
+|percentage = 1.85
+|change = +0.02
+}}
+
+{{Election box turnout
+|votes = 30,507
+|percentage = 92.36
+|change = +0.67
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Trevor Watts (politician)|Trevor Watts]]
+|votes = 16,126
+|percentage = 59.58
+|change = +12.80
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Kerry Shine]]
+|votes = 10,942
+|percentage = 40.42
+|change = -12.80
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +12.80
+}}
+
+{{Election box end}}
+
+=== Toowoomba South ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Toowoomba South|Toowoomba South]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John McVeigh (politician)|John McVeigh]]
+|votes = 17,283
+|percentage = 58.53
+|change = +5.04
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Sam McFarlane
+|votes = 6,208
+|percentage = 21.03
+|change = -16.40
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = David Curless
+|votes = 3,520
+|percentage = 11.92
+|change = +11.92
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Trevor Smith
+|votes = 1,619
+|percentage = 5.48
+|change = +0.86
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Charlene Phillips
+|votes = 896
+|percentage = 3.03
+|change = +3.03
+}}
+
+{{Election box formal
+|votes = 29,526
+|percentage = 97.95
+|change = -0.31
+}}
+
+{{Election box informal
+|votes = 619
+|percentage = 2.05
+|change = +0.31
+}}
+
+{{Election box turnout
+|votes = 30,145
+|percentage = 91.94
+|change = +0.06
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John McVeigh (politician)|John McVeigh]]
+|votes = 18,794
+|percentage = 71.62
+|change = +13.40
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = Sam McFarlane
+|votes = 7,448
+|percentage = 28.38
+|change = -13.40
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +13.40
+}}
+
+{{Election box end}}
+
+=== Townsville ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Townsville|Townsville]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John Hathaway (Australian politician)|John Hathaway]]
+|votes = 10,011
+|percentage = 38.63
+|change = -0.69
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mandy Johnstone]]
+|votes = 7,585
+|percentage = 29.27
+|change = -15.10
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Ray Grigg
+|votes = 5,654
+|percentage = 21.82
+|change = +21.82
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jenny Stirling
+|votes = 1,988
+|percentage = 7.67
+|change = -2.84
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Michael Punshon
+|votes = 674
+|percentage = 2.60
+|change = +0.22
+}}
+
+{{Election box formal
+|votes = 25,912
+|percentage = 97.76
+|change = +0.20
+}}
+
+{{Election box informal
+|votes = 595
+|percentage = 2.24
+|change = -0.20
+}}
+
+{{Election box turnout
+|votes = 26,507
+|percentage = 87.50
+|change = +0.71
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[John Hathaway (Australian politician)|John Hathaway]]
+|votes = 11,937
+|percentage = 54.83
+|change = +9.66
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Mandy Johnstone]]
+|votes = 9,835
+|percentage = 45.17
+|change = -9.66
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +9.66
+}}
+
+{{Election box end}}
+
+=== Warrego ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Warrego|Warrego]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Howard Hobbs]]
+|votes = 13,770
+|percentage = 58.13
+|change = -1.63
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Robert Earixson
+|votes = 3,330
+|percentage = 14.06
+|change = +14.06
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mark O'Brien
+|votes = 3,124
+|percentage = 13.19
+|change = +13.19
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = David Bowden
+|votes = 2,995
+|percentage = 12.64
+|change = -6.31
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Graeme Maizey
+|votes = 470
+|percentage = 1.98
+|change = +0.20
+}}
+
+{{Election box formal
+|votes = 23,689
+|percentage = 98.40
+|change = -0.16
+}}
+
+{{Election box informal
+|votes = 385
+|percentage = 1.60
+|change = +0.16
+}}
+
+{{Election box turnout
+|votes = 24,074
+|percentage = 91.77
+|change = +0.88
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Howard Hobbs]]
+|votes = 15,107
+|percentage = 75.06
+|change = +0.72
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mark O'Brien
+|votes = 5,019
+|percentage = 24.94
+|change = +24.94
+}}
+
+{{Election box hold AU party
+|winner = Liberal National
+|swing = +0.72
+}}
+
+{{Election box end}}
+
+=== Waterford ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Waterford|Waterford]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mike Latter]]
+|votes = 11,228
+|percentage = 39.62
+|change = +9.98
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Evan Moorhead]]
+|votes = 10,947
+|percentage = 38.63
+|change = -20.56
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Albert Page
+|votes = 2,587
+|percentage = 9.13
+|change = +9.13
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Ray Smith
+|votes = 1,986
+|percentage = 7.01
+|change = -1.30
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Peter Farrar
+|votes = 1,201
+|percentage = 4.24
+|change = +4.24
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Howse
+|votes = 392
+|percentage = 1.38
+|change = -1.48
+}}
+
+{{Election box formal
+|votes = 28,341
+|percentage = 96.59
+|change = -0.17
+}}
+
+{{Election box informal
+|votes = 1,002
+|percentage = 3.41
+|change = +0.17
+}}
+
+{{Election box turnout
+|votes = 29,343
+|percentage = 89.31
+|change = +0.18
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Mike Latter]]
+|votes = 12,653
+|percentage = 51.04
+|change = +17.50
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Evan Moorhead]]
+|votes = 12,135
+|percentage = 48.96
+|change = -17.50
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +17.50
+}}
+
+{{Election box end}}
+
+=== Whitsunday ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Whitsunday|Whitsunday]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jason Costigan]]
+|votes = 12,785
+|percentage = 44.38
+|change = -0.07
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jan Jarratt]]
+|votes = 7,901
+|percentage = 27.43
+|change = -22.28
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = [[Amanda Camm]]
+|votes = 6,424
+|percentage = 22.30
+|change = +22.30
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = Jonathon Dykyj
+|votes = 1,695
+|percentage = 5.88
+|change = +0.03
+}}
+
+{{Election box formal
+|votes = 28,805
+|percentage = 98.32
+|change = +0.10
+}}
+
+{{Election box informal
+|votes = 492
+|percentage = 1.68
+|change = -0.10
+}}
+
+{{Election box turnout
+|votes = 29,297
+|percentage = 90.39
+|change = -0.48
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Jason Costigan]]
+|votes = 14,778
+|percentage = 60.67
+|change = +13.91
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Jan Jarratt]]
+|votes = 9,578
+|percentage = 39.33
+|change = -13.91
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +13.91
+}}
+
+{{Election box end}}
+
+=== Woodridge ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Woodridge|Woodridge]]
+}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Desley Scott]]
+|votes = 11,730
+|percentage = 46.75
+|change = -22.09
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Simon Dorries
+|votes = 9,012
+|percentage = 35.92
+|change = +14.35
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Justin Geange
+|votes = 2,199
+|percentage = 8.76
+|change = +8.76
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = John Reddington
+|votes = 2,150
+|percentage = 8.57
+|change = -1.01
+}}
+
+{{Election box formal
+|votes = 25,091
+|percentage = 95.89
+|change = -1.15
+}}
+
+{{Election box informal
+|votes = 1,075
+|percentage = 4.11
+|change = +1.15
+}}
+
+{{Election box turnout
+|votes = 26,166
+|percentage = 88.04
+|change = -0.04
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Desley Scott]]
+|votes = 12,787
+|percentage = 55.80
+|change = -19.57
+}}
+
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = Simon Dorries
+|votes = 10,130
+|percentage = 44.20
+|change = +19.57
+}}
+
+{{Election box hold AU party
+|winner = Labor QLD
+|swing = -19.57
+}}
+
+{{Election box end}}
+
+=== Yeerongpilly ===
+
+{{Election box begin
+|title = [[2012 Queensland state election]]: [[Electoral district of Yeerongpilly|Yeerongpilly]]
+}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Carl Judge]]
+|votes = 12,356
+|percentage = 43.22
+|change = +8.04
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Simon Finn (politician)|Simon Finn]]
+|votes = 9,875
+|percentage = 34.54
+|change = -11.74
+}}
+
+{{Election box candidate AU party
+|party = Greens QLD
+|candidate = [[Libby Connors]]
+|votes = 4,563
+|percentage = 15.96
+|change = +0.00
+}}
+
+{{Election box candidate AU party
+|party = Katter's Australian Party
+|candidate = Kathleen Hewlett
+|votes = 1,312
+|percentage = 4.59
+|change = +4.59
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Alexandra Todd
+|votes = 480
+|percentage = 1.68
+|change = +1.68
+}}
+
+{{Election box formal
+|votes = 28,586
+|percentage = 98.28
+|change = -0.09
+}}
+
+{{Election box informal
+|votes = 499
+|percentage = 1.72
+|change = +0.09
+}}
+
+{{Election box turnout
+|votes = 29,085
+|percentage = 91.96
+|change = +0.87
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal National
+|candidate = [[Carl Judge]]
+|votes = 13,516
+|percentage = 51.44
+|change = +10.17
+}}
+
+{{Election box candidate AU party
+|party = Labor QLD
+|candidate = [[Simon Finn (politician)|Simon Finn]]
+|votes = 12,760
+|percentage = 48.56
+|change = -10.17
+}}
+
+{{Election box gain AU party
+|winner = Liberal National
+|loser = Labor QLD
+|swing = +10.17
+}}
+
+{{Election box end}}
+
+== See also ==
+
+* [[2012 Queensland state election]]
+* [[Candidates of the 2012 Queensland state election]]
+
+== References ==
+
+{{reflist}}
+
+[[Category:Results of Queensland elections]]

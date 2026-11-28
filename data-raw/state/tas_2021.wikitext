@@ -1,0 +1,1241 @@
+{{Short description|none}}
+{{Use dmy dates|date=April 2022}}
+This is a list of [[Tasmanian House of Assembly|House of Assembly]] results for the [[2021 Tasmanian state election]].
+
+==Results summary==
+The election result was in doubt for multiple days due to the presence of two independents in Clark, and it being in doubt as to whether both would be elected, or an additional Liberal and one independent would be elected. Labor leader Rebecca White conceded the election at approximately 10pm on election night.<ref>{{cite news |last1=Dunlevie |first1=James |title=Labor's Rebecca White concedes defeat |url=https://www.abc.net.au/news/2021-05-01/tas-election-2021-live-updates-results-gutwein-white/100084218 |access-date=1 May 2021 |work=ABC News |date=1 May 2021}}</ref> Despite it at the time being unclear as to whether his party would govern in minority or majority, Liberal Premier Peter Gutwein also claimed victory on election night.<ref>{{cite news |last1=Langenberg |first1=Adam |title=Tas election 2021: Peter Gutwein tops poll, claims Liberal victory |url=https://www.abc.net.au/news/2021-05-01/tasmanian-2021-state-election-liberals-head-for-majority-win/100084224 |access-date=1 May 2021 |work=ABC News |date=1 May 2021}}</ref> On 12 May 2021, the count in Clark completed, electing 2 Liberals in Clark, and as a result giving the party majority government.<ref>{{Cite web|date=2021-05-12|title=Tasmanian Liberals have won majority government, ABC's Antony Green says|url=https://www.abc.net.au/news/2021-05-12/tasmanian-liberals-have-won-majority-government/100132058|access-date=2021-05-12|website=ABC News|language=en-AU}}</ref><ref>{{cite web |title=2021 House of Assembly - Clark |url=https://www.tec.tas.gov.au/House_of_Assembly_Elections/StateElection2021/results/clark/pdf/2021-HoA-Clark-Export-Count-33.pdf |publisher=Tasmanian Electoral Commission |access-date=12 May 2021 |archive-url=https://web.archive.org/web/20210512112400/https://www.tec.tas.gov.au/House_of_Assembly_Elections/StateElection2021/results/clark/pdf/2021-HoA-Clark-Export-Count-33.pdf |archive-date=12 May 2021}}</ref>
+
+{{Excerpt|2021 Tasmanian state election|Results|only=template|templates=Election results}}
+
+==Results by electoral division==
+===Bass===
+{{Election box begin
+|title = [[2021 Tasmanian state election]]: [[Division of Bass (state)|Bass]]<ref>{{cite web|title=2021 Results for Bass|url=https://www.tec.tas.gov.au/House_of_Assembly_Elections/StateElection2021/results/bass/index.html|publisher=Tasmanian Electoral Commission|accessdate=11 May 2021}}</ref>
+}}
+{{Election box quota
+|quota = 11,226
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Peter Gutwein]] '''(elected 1)'''}}
+|party = Liberal TAS
+|votes = 32,482
+|percentage = 48.2
+|change = +24.8
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Michael Ferguson (Australian politician)|Michael Ferguson]] '''(elected 3)'''}}
+|party = Liberal TAS
+|votes = 3,806
+|percentage = 5.7
+|change = −15.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Sarah Courtney]] '''(elected 2)'''}}
+|party = Liberal TAS
+|votes = 2,227
+|percentage = 3.3
+|change = −5.9
+}}
+{{Election box candidate AU party
+|candidate = [[Simon Wood (politician)|Simon Wood]]
+|party = Liberal TAS
+|votes = 707
+|percentage = 1.0
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Greg Kieser
+|party = Liberal TAS
+|votes = 646
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = [[Lara Alexander]]
+|party = Liberal TAS
+|votes = 511
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Michelle O'Byrne]] '''(elected 4)'''}}
+|party = Labor TAS
+|votes = 7,813
+|percentage = 11.6
+|change = −5.2
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Janie Finlay]] '''(elected 5)'''}}
+|party = Labor TAS
+|votes = 5,830
+|percentage = 8.7
+|change = +8.7
+}}
+{{Election box candidate AU party
+|candidate = Adrian Hinds
+|party = Labor TAS
+|votes = 1,663
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = [[Jennifer Houston]]
+|party = Labor TAS
+|votes = 1,512
+|percentage = 2.2
+|change = −1.2
+}}
+{{Election box candidate AU party
+|candidate = Owen Powell
+|party = Labor TAS
+|votes = 706
+|percentage = 1.0
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Jack Davenport
+|party = Greens TAS
+|votes = 2,952
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party
+|candidate = Anne Layton-Bennett
+|party = Greens TAS
+|votes = 1,091
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Tom Hall
+|party = Greens TAS
+|votes = 886
+|percentage = 1.3
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = [[Cecily Rosol]]
+|party = Greens TAS
+|votes = 691
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Mitchell Houghton
+|party = Greens TAS
+|votes = 561
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Andrew Harvey
+|party = Shooters, Fishers and Farmers
+|votes = 1,649
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Sue Woodbury
+|party = Animal Justice
+|votes = 1,242
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Roy Ramage
+|party = Independent
+|votes = 377
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 67,352
+|percentage = 95.0
+|change = +0.1
+}}
+{{Election box informal
+|votes = 3,544
+|percentage = 5.0
+|change = −0.1
+}}
+{{Election box turnout
+|votes = 70,896
+|percentage = 90.7
+|change = −1.1
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 40,379
+|percentage = 60.0
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Labor TAS
+|candidate = 
+|votes = 17,524
+|percentage = 26.0
+|change = −0.4
+}}
+{{Election box candidate AU party
+|party = Greens TAS
+|candidate = 
+|votes = 6,181
+|percentage = 9.2
+|change = −0.1
+}}
+{{Election box candidate AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 1,649
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = 
+|votes = 1,242
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Roy Ramage
+|votes = 377
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +24.8
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = –15.3
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = –5.9
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = –5.2
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = +8.7
+}}
+{{Election box end}}
+
+===Braddon===
+{{Election box begin
+|title = [[2021 Tasmanian state election]]: [[Division of Braddon (state)|Braddon]]<ref>{{cite web|title=2021 Results for Braddon|url=https://www.tec.tas.gov.au/House_of_Assembly_Elections/StateElection2021/results/braddon/index.html|publisher=Tasmanian Electoral Commission|accessdate=11 May 2021}}</ref>
+}}
+{{Election box quota
+|quota = 11,661
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Jeremy Rockliff]] '''(elected 1)'''}}
+|party = Liberal TAS
+|votes = 19,186
+|percentage = 27.4
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = [[Felix Ellis]]
+|party = Liberal TAS
+|votes = 6,229
+|percentage = 8.9
+|change = +6.0
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Adam Brooks (politician)|Adam Brooks]] '''(elected 5)'''}}
+|party = Liberal TAS
+|votes = 6,202
+|percentage = 8.9
+|change = −6.7
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Roger Jaensch]] '''(elected 4)'''}}
+|party = Liberal TAS
+|votes = 4,833
+|percentage = 6.9
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Lara Hendriks
+|party = Liberal TAS
+|votes = 1,856
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Stacey Sheehan
+|party = Liberal TAS
+|votes = 1,708
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Shane Broad]] '''(elected 3)'''}}
+|party = Labor TAS
+|votes = 6,034
+|percentage = 8.6
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Anita Dow]] '''(elected 2)'''}}
+|party = Labor TAS
+|votes = 5,640
+|percentage = 8.1
+|change = −0.7
+}}
+{{Election box candidate AU party
+|candidate = [[Justine Keay]]
+|party = Labor TAS
+|votes = 4,132
+|percentage = 5.9
+|change = +5.9
+}}
+{{Election box candidate AU party
+|candidate = Michelle Rippon
+|party = Labor TAS
+|votes = 1,454
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Amanda Diprose
+|party = Labor TAS
+|votes = 1,300
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = [[Craig Garland]]
+|party = Independent
+|votes = 4,236
+|percentage = 6.1
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Darren Briggs
+|party = Greens TAS
+|votes = 1,853
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|candidate = Tammy Milne
+|party = Greens TAS
+|votes = 670
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Emily Murray
+|party = Greens TAS
+|votes = 584
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Phill Parsons
+|party = Greens TAS
+|votes = 403
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Maureen Corbett
+|party = Greens TAS
+|votes = 372
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Brenton Jones
+|party = Shooters, Fishers and Farmers
+|votes = 1,648
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Kim Swanson
+|party = Shooters, Fishers and Farmers
+|votes = 990
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Liz Hamer
+|party = Independent
+|votes = 337
+|percentage = 0.5
+|change = +0.3
+}}
+{{Election box candidate AU party
+|candidate = Matthew Morgan
+|party = Independent
+|votes = 294
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 69,961
+|percentage = 94.6
+|change = +0.2
+}}
+{{Election box informal
+|votes = 3,963
+|percentage = 5.4
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 73,924
+|percentage = 91.0
+|change = −1.5
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 40,014
+|percentage = 57.2
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = Labor TAS
+|candidate = 
+|votes = 18,560
+|percentage = 26.5
+|change = −0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Craig Garland]]
+|votes = 4,236
+|percentage = 6.1
+|change = +6.1
+}}
+{{Election box candidate AU party
+|party = Greens TAS
+|candidate = 
+|votes = 3,882
+|percentage = 5.5
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 2,638
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Liz Hamer
+|votes = 337
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Matthew Morgan
+|votes = 294
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +1.6
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = –6.7
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +0.4
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = +0.3
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = –0.7
+}}
+{{Election box end}}
+
+===Clark===
+{{Election box begin
+|title = [[2021 Tasmanian state election]]: [[Division of Clark (state)|Clark]]<ref>{{cite web|title=2021 Results for Clark|url=https://www.tec.tas.gov.au/House_of_Assembly_Elections/StateElection2021/results/clark/index.html|publisher=Tasmanian Electoral Commission|accessdate=12 May 2021}}</ref>
+}}
+{{Election box quota
+|quota = 10,626
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Elise Archer]] '''(elected 2)'''}}
+|party = Liberal TAS
+|votes = 9,402
+|percentage = 14.7
+|change = −1.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Madeleine Ogilvie]] '''(elected 4)'''}}
+|party = Liberal TAS
+|votes = 3,992
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|candidate = [[Simon Behrakis]]
+|party = Liberal TAS
+|votes = 3,722
+|percentage = 5.8
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Will Coats
+|party = Liberal TAS
+|votes = 1,690
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Harvey Lennon
+|party = Liberal TAS
+|votes = 1,488
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Ella Haddad]] '''(elected 3)'''}}
+|party = Labor TAS
+|votes = 7,998
+|percentage = 12.5
+|change = +4.4
+}}
+{{Election box candidate AU party
+|candidate = Simon Davis
+|party = Labor TAS
+|votes = 1,986
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Chris Clark
+|party = Labor TAS
+|votes = 1,597
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Sam Mitchell
+|party = Labor TAS
+|votes = 1,294
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = Deb Carnes
+|party = Labor TAS
+|votes = 1,191
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Cassy O'Connor]] '''(elected 1)'''}}
+|party = Greens TAS
+|votes = 9,469
+|percentage = 14.9
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = [[Vica Bayley]]
+|party = Greens TAS
+|votes = 1,372
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Bec Taylor
+|party = Greens TAS
+|votes = 943
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Tim Smith
+|party = Greens TAS
+|votes = 546
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Nathan Volf
+|party = Greens TAS
+|votes = 442
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Kristie Johnston]] '''(elected 5)'''}}
+|party = Independent
+|votes = 6,994
+|percentage = 11.0
+|change = +11.0
+}}
+{{Election box candidate AU party
+|candidate = [[Sue Hickey]]
+|party = Independent
+|votes = 6,261
+|percentage = 9.8
+|change = +9.8
+}}
+{{Election box candidate AU party
+|candidate = Tim Westcott
+|party = Animal Justice
+|votes = 902
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Andrew Large
+|party = Shooters, Fishers and Farmers
+|votes = 588
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Lorraine Bennett
+|party = Shooters, Fishers and Farmers
+|votes = 310
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Mike Dutta
+|party = Independent
+|votes = 615
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = [[Jax Fox|Jax Ewin]]
+|party = Independent
+|votes = 537
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = [[Lisa-ann Gershwin|Lisa Gershwin]]
+|party = Independent
+|votes = 260
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Justin Stringer
+|party = Australian Federation
+|votes = 154
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 63,753
+|percentage = 95.0
+|change = −0.9
+}}
+{{Election box informal
+|votes = 3,378
+|percentage = 5.0
+|change = +0.9
+}}
+{{Election box turnout
+|votes = 67,131
+|percentage = 90.7
+|change = −0.7
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 20,294
+|percentage = 31.8
+|change = −5.9
+}}
+{{Election box candidate AU party
+|party = Labor TAS
+|candidate = 
+|votes = 14,066
+|percentage = 22.1
+|change = −19.8
+}}
+{{Election box candidate AU party
+|party = Greens TAS
+|candidate = 
+|votes = 12,772
+|percentage = 20.0
+|change = +2.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Kristie Johnston]]
+|votes = 6,994
+|percentage = 11.0
+|change = +11.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Sue Hickey]]
+|votes = 6,261
+|percentage = 9.8
+|change = +9.8
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = 
+|votes = 902
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 898
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mike Dutta
+|votes = 615
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jax Ewin
+|votes = 537
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Lisa-ann Gershwin|Lisa Gershwin]]
+|votes = 260
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Australian Federation
+|candidate = 
+|votes = 154
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = –1.6
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +6.3
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = +4.4
+}}
+{{Election box hold AU party
+|winner = Greens TAS
+|swing = +2.4
+}}
+{{Election box gain AU party
+|winner = Independent
+|loser = Labor TAS
+|swing = +11.0
+}}
+{{Election box end}}
+
+===Franklin===
+{{Election box begin
+|title = [[2021 Tasmanian state election]]: [[Division of Franklin (state)|Franklin]]<ref>{{cite web|title=2021 Results for Franklin|url=https://www.tec.tas.gov.au/House_of_Assembly_Elections/StateElection2021/results/franklin/index.html|publisher=Tasmanian Electoral Commission|accessdate=11 May 2021}}</ref>
+}}
+{{Election box quota
+|quota = 11,544
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Jacquie Petrusma]] '''(elected 1)'''}}
+|party = Liberal TAS
+|votes = 14,550
+|percentage = 21.0
+|change = +16.1
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Nic Street]] '''(elected 5)'''}}
+|party = Liberal TAS
+|votes = 5,783
+|percentage = 8.3
+|change = +5.7
+}}
+{{Election box candidate AU party
+|candidate = Bec Enders
+|party = Liberal TAS
+|votes = 3,271
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = [[Dean Young (Australian politician)|Dean Young]]
+|party = Liberal TAS
+|votes = 3,196
+|percentage = 4.6
+|change = +4.6
+}}
+{{Election box candidate AU party
+|candidate = James Walker
+|party = Liberal TAS
+|votes = 2,468
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Dean Winter]] '''(elected 3)'''}}
+|party = Labor TAS
+|votes = 7,859
+|percentage = 11.3
+|change = +11.3
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[David O'Byrne]] '''(elected 4)'''}}
+|party = Labor TAS
+|votes = 7,538
+|percentage = 10.9
+|change = −4.9
+}}
+{{Election box candidate AU party
+|candidate = [[Alison Standen]]
+|party = Labor TAS
+|votes = 3,107
+|percentage = 4.5
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Amy Brumby
+|party = Labor TAS
+|votes = 2,020
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Toby Thorpe
+|party = Labor TAS
+|votes = 1,753
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = [[Fabiano Cangelosi]]
+|party = Labor TAS
+|votes = 724
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Rosalie Woodruff]] '''(elected 2)'''}}
+|party = Greens TAS
+|votes = 10,161
+|percentage = 14.7
+|change = +4.4
+}}
+{{Election box candidate AU party
+|candidate = Bridget Verrier
+|party = Greens TAS
+|votes = 939
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Phoenix Harrison
+|party = Greens TAS
+|votes = 745
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Kit Darko
+|party = Greens TAS
+|votes = 671
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Gideon Cordover
+|party = Greens TAS
+|votes = 606
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Shane Broadby
+|party = Shooters, Fishers and Farmers
+|votes = 788
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|candidate = Rebecca Byfield
+|party = Shooters, Fishers and Farmers
+|votes = 627
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Robert Cairns
+|party = Shooters, Fishers and Farmers
+|votes = 594
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Mark Tanner
+|party = Animal Justice
+|votes = 1,227
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Francis Flannery
+|party = Independent
+|votes = 379
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = George Spiliopoulos
+|party = Independent
+|votes = 252
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 69,258
+|percentage = 95.8
+|change = −0.2
+}}
+{{Election box informal
+|votes = 3,031
+|percentage = 4.2
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 72,289
+|percentage = 92.5
+|change = −1.0
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 29,268
+|percentage = 42.3
+|change = −6.1
+}}
+{{Election box candidate AU party
+|party = Labor TAS
+|candidate = 
+|votes = 23,001
+|percentage = 33.2
+|change = −1.2
+}}
+{{Election box candidate AU party
+|party = Greens TAS
+|candidate = 
+|votes = 13,122
+|percentage = 18.9
+|change = +4.6
+}}
+{{Election box candidate AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 2,009
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = 
+|votes = 1,227
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Francis Flannery
+|votes = 379
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = George Spiliopoulos
+|votes = 252
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +16.1
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +5.7
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = +11.3
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = –4.9
+}}
+{{Election box hold AU party
+|winner = Greens TAS
+|swing = +4.4
+}}
+{{Election box end}}
+
+===Lyons===
+{{Election box begin
+|title = [[2021 Tasmanian state election]]: [[Division of Lyons (state)|Lyons]]<ref>{{cite web|title=2021 Results for Lyons|url=https://www.tec.tas.gov.au/House_of_Assembly_Elections/StateElection2021/results/lyons/index.html|publisher=Tasmanian Electoral Commission|accessdate=11 May 2021}}</ref>
+}}
+{{Election box quota
+|quota = 11,839
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Guy Barnett (Australian politician)|Guy Barnett]] '''(elected 2)'''}}
+|party = Liberal TAS
+|votes = 14,821
+|percentage = 20.9
+|change = +7.2
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Mark Shelton (Australian politician)|Mark Shelton]] '''(elected 3)'''}}
+|party = Liberal TAS
+|votes = 8,613
+|percentage = 12.1
+|change = +0.0
+}}
+{{Election box candidate AU party
+|candidate =  {{nowrap|[[John Tucker (Tasmanian politician)|John Tucker]] '''(elected 5)'''}}
+|party = Liberal TAS
+|votes = 4,619
+|percentage = 6.5
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Stephanie Cameron
+|party = Liberal TAS
+|votes = 3,168
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Justin Derksen
+|party = Liberal TAS
+|votes = 2,622
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Susie Bower
+|party = Liberal TAS
+|votes = 2,517
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Rebecca White]] '''(elected 1)'''}}
+|party = Labor TAS
+|votes = 16,338
+|percentage = 23.0
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = {{nowrap|[[Jen Butler]] '''(elected 4)'''}}
+|party = Labor TAS
+|votes = 2,635
+|percentage = 3.7
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Janet Lambert
+|party = Labor TAS
+|votes = 2,278
+|percentage = 3.2
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Edwin Batt
+|party = Labor TAS
+|votes = 1,141
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|candidate = Gerard Gaffney
+|party = Labor TAS
+|votes = 721
+|percentage = 1.0
+|change = −0.1
+}}
+{{Election box candidate AU party
+|candidate = Liz Johnstone
+|party = Greens TAS
+|votes = 2,883
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Morris]]
+|party = Greens TAS
+|votes = 1,502
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Jill Pierce
+|party = Greens TAS
+|votes = 737
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Isabel Shapcott
+|party = Greens TAS
+|votes = 660
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Glenn Millar
+|party = Greens TAS
+|votes = 511
+|percentage = 0.7
+|change = 0.0
+}}
+{{Election box candidate AU party
+|candidate = [[Carlo Di Falco]]
+|party = Shooters, Fishers and Farmers
+|votes = 3,175
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Sharon McLay
+|party = Animal Justice
+|votes = 1,411
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|candidate = George Lane
+|party = Independent
+|votes = 674
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 71,026
+|percentage = 94.0
+|change = −0.3
+}}
+{{Election box informal
+|votes = 4,539
+|percentage = 6.0
+|change = +0.3
+}}
+{{Election box turnout
+|votes = 75,565
+|percentage = 91.1
+|change = −1.4
+}}
+{{Election box party total votes}}
+{{Election box candidate AU party
+|party = Liberal TAS
+|candidate = 
+|votes = 36,360
+|percentage = 51.2
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = Labor TAS
+|candidate = 
+|votes = 23,113
+|percentage = 32.5
+|change = −0.4
+}}
+{{Election box candidate AU party
+|party = Greens TAS
+|candidate = 
+|votes = 6,293
+|percentage = 8.9
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = Shooters, Fishers and Farmers
+|candidate = 
+|votes = 3,175
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|party = Animal Justice
+|candidate = 
+|votes = 1,411
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = George Lane
+|votes = 674
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +7.2
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +0.0
+}}
+{{Election box hold AU party
+|winner = Liberal TAS
+|swing = +1.6
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = –0.6
+}}
+{{Election box hold AU party
+|winner = Labor TAS
+|swing = +1.4
+}}
+{{Election box end}}
+
+== See also ==
+
+* [[2021 Tasmanian state election]]
+* [[Candidates of the 2021 Tasmanian state election]]
+* [[Members of the Tasmanian House of Assembly, 2021–2024]]
+
+==References==
+{{reflist}}
+
+[[Category:Results of Tasmanian elections]]
+[[Category:2021 elections in Australia]]

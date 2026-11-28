@@ -1,0 +1,6941 @@
+{{Short description|none}} 
+{{Use dmy dates|date=April 2022}}
+This is a list of [[South Australian House of Assembly|House of Assembly]] results for the [[2022 South Australian state election]].<ref name="ecsa-results">{{cite web |title=South Australian Election Results |url=https://result.ecsa.sa.gov.au |publisher=Electoral Commission South Australia |access-date=20 March 2022}}</ref><ref name="abcelections">{{cite web |last1=Green |first1=Antony |title=South Australia Election 2022 Results |url=https://www.abc.net.au/news/elections/sa/2022/results?filter=all&sort=az |website=ABC Elections |publisher=Australian Broadcasting Corporation |access-date=20 March 2022}}</ref><ref>[https://www.ecsa.sa.gov.au/elections/past-state-election-results?view=article&id=636:2022-state-election-results-and-statistics-downloads&catid=12:elections 2022 State Election results and statistics downloads: ECSA]</ref><ref>[https://www.ecsa.sa.gov.au/component/edocman/237-2022se-ha-two-party-preferred-results-by-district-2/download?Itemid=0 House of Assembly two party preferred results by district: ECSA]</ref>
+
+This election was held using [[instant-runoff voting]]. Two seats were won by a party which did not receive the most first preference votes: [[Electoral district of Gibson|Gibson]] and [[Electoral district of Davenport|Davenport]]. These were won by [[South Australian Labor Party|Labor]], even though the [[South Australian Liberal Party|Liberals]] received more first preference votes, because Labor received more preferences from voters who gave their first preference to other parties.
+
+==Summary==
+[[File:2022 South Australian House Of Assembly.svg|thumb|400px|right|Arrangement of the House of Assembly after the 2022 state election.]]
+{{Australian elections/Title row
+| title = South Australian state election, 19 March 2022<ref>{{cite web| url = https://result.ecsa.sa.gov.au| title = South Australian Election Results| website = Electoral Commission South Australia| date = 19 March 2022}}</ref>
+| house = [[South Australian House of Assembly|House of Assembly]]
+| series = South Australian state election
+| back = 2018
+| forward = 2026
+| enrolled = 1,266,719
+| total_votes = 1,127,642
+| turnout % = 89.02
+| turnout chg = {{decrease}} –2.92
+| informal = 36,469
+| informal % = 3.23
+| informal chg = {{decrease}} –0.87
+}}
+ {{Australian elections/Party summary|
+  |party_id = Labor SA
+  |votes = 436,134
+  |votes % = 39.97
+  |votes chg = {{increase}} +7.18
+  |seats = 27
+  |seats chg = {{increase}} +8
+}}
+ {{Australian elections/Party summary|
+  |party_id = Liberal SA
+  |votes = 389,218
+  |votes % = 35.67
+  |votes chg = {{decrease}} –2.30
+  |seats = 16
+  |seats chg = {{decrease}} –9
+}}
+ {{Australian elections/Party summary|
+  |party_id = Greens SA
+  |votes = 99,534
+  |votes % = 9.12
+  |votes chg = {{increase}} +2.46
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = Independents
+  |votes = 79,144
+  |votes % = 7.25
+  |votes chg = {{increase}} +3.75
+  |seats = 4
+  |seats chg = {{increase}} +1
+}}
+ {{Australian elections/Party summary|
+  |party_id = Family First 2021
+  |votes = 40,011
+  |votes % = 3.67
+  |votes chg = {{increase}} +3.67
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = One Nation
+  |votes = 28,664
+  |votes % = 2.63
+  |votes chg = {{increase}} +2.63
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = Animal Justice
+  |votes = 6,107
+  |votes % = 0.56
+  |votes chg = {{increase}} +0.25
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = Nationals SA
+  |votes = 5,279
+  |votes % = 0.48
+  |votes chg = {{increase}} +0.48
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = Australian Family
+  |votes = 3,043
+  |votes % = 0.28
+  |votes chg = {{increase}} +0.28
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = SA-Best
+  |votes = 2,171
+  |votes % = 0.20
+  |votes chg = {{decrease}} –13.95
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = Real Change SA
+  |votes = 1,138
+  |votes % = 0.10
+  |votes chg = {{increase}} +0.10
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+ {{Australian elections/Party summary|
+  |party_id = Liberal Democrats
+  |votes = 730
+  |votes % = 0.07
+  |votes chg = {{increase}} +0.07
+  |seats = 0
+  |seats chg = {{steady}} 0
+}}
+{{Australian elections/Total row |
+  |total_votes = 1,091,173
+  |total_seats = 47
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor SA
+  |2pp votes 1 = 595,663
+  |2pp % 1     = 54.59
+  |2pp chg 1   = {{increase}} +6.52
+  |party id 2  = Liberal SA
+  |2pp votes 2 = 495,510
+  |2pp % 2     = 45.41
+  |2pp chg 2   = {{decrease}} –6.52
+}}
+{{Australian elections/End}}
+
+==Results by electoral district==
+
+===Adelaide===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Adelaide|Adelaide]]
+}}
+{{Election box candidate AU party
+|candidate = [[Lucy Hood (politician)|Lucy Hood]]
+|party = Labor SA
+|votes = 9,477
+|percentage = 40.6
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = [[Rachel Sanderson]]
+|party = Liberal SA
+|votes = 9,273
+|percentage = 39.8
+|change = −7.4
+}}
+{{Election box candidate AU party
+|candidate = Sean Cullen-MacAskill
+|party = SA Greens
+|votes = 3,146
+|percentage = 13.5
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Robert Walker
+|party = Australian Family
+|votes = 545
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Deanna Carbone
+|party = Animal Justice
+|votes = 502
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Tom Birdseye
+|party = Real Change SA
+|votes = 380
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box formal
+|votes = 23,323
+|percentage = 97.6
+|change = 
+}}
+{{Election box informal
+|votes = 569
+|percentage = 2.4
+|change =
+}}
+{{Election box turnout
+|votes = 23,892
+|percentage = 86.9
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lucy Hood (politician)|Lucy Hood]]
+|party = Labor SA
+|votes = 13,097
+|percentage = 56.2
+|change = +7.1
+}}
+{{Election box candidate AU party
+|candidate = [[Rachel Sanderson]]
+|party = Liberal SA
+|votes = 10,226
+|percentage = 43.8
+|change = −7.1
+}}
+{{Election box gain AU party
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +7.1
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Adelaide
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,662
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Lucy Hood (politician)|Lucy Hood]]
+! 9,477
+| +48
+! 9,525
+| +167
+! 9,692
+| +239
+! 9,931
+| +3,166
+! style="background-color:#bbf3bb" | 13,097
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Rachel Sanderson]]
+! 9,237
+| +52
+! 9,325
+| +64
+! 9,389
+| +289
+! 9,678
+| +548
+! 10,226
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Sean Cullen-MacAskill
+! 3,146
+| +70
+! 3,216
+| +253
+! 3,469
+| +245
+! 3,714
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Australian Family Party|Australian Family]]
+| style="text-align:left;" |Robert Walker
+! 545
+| +106
+! 651
+| +122
+! 773
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Deanna Carbone
+! 502
+| +104
+! 606
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Real Change SA|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Real Change SA|Real Change]]
+| style="text-align:left;" |Tom Birdseye
+! 380
+| colspan="8" | ''Excluded''
+|}
+
+===Badcoe===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Badcoe|Badcoe]]
+}}
+{{Election box candidate AU party
+|candidate = [[Jayne Stinson]]
+|party = Labor SA
+|votes = 11,780
+|percentage = 50.0
+|change = +11.2
+}}
+{{Election box candidate AU party
+|candidate = Jordan Dodd
+|party = Liberal SA
+|votes = 6,876
+|percentage = 29.2
+|change = −3.6
+}}
+{{Election box candidate AU party
+|candidate = Finn Caulfield
+|party = SA Greens
+|votes = 2,697
+|percentage = 11.4
+|change = +3.9
+}}
+{{Election box candidate AU party
+|candidate = Tristan Iveson
+|party = One Nation
+|votes = 722
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Fiona Eckersley
+|party = Animal Justice
+|votes = 571
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Nicole Hussey
+|party = Australian Family
+|votes = 488
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Ken Turner
+|party = Family First 2021
+|votes = 428
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 23,562
+|percentage = 96.2
+|change = 
+}}
+{{Election box informal
+|votes = 931
+|percentage = 3.8
+|change =
+}}
+{{Election box turnout
+|votes = 24,493
+|percentage = 89.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Jayne Stinson]]
+|party = Labor SA
+|votes = 15,263
+|percentage = 64.8
+|change = +10.1
+}}
+{{Election box candidate AU party
+|candidate = Jordan Dodd
+|party = Liberal SA
+|votes = 8,299
+|percentage = 35.2
+|change = −10.1
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +10.1
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Badcoe
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,782
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Jayne Stinson]]
+! 11,780
+| +40
+! style="background-color:#bbf3bb" | 11,820
+| +122
+! style="background-color:#bbf3bb" | 11,942
+| +260
+! style="background-color:#bbf3bb" | 12,202
+| +246
+! style="background-color:#bbf3bb" | 12,448
+| +2,815
+! style="background-color:#bbf3bb" | 15,263
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Jordan Dodd
+! 6,876
+| +55
+! 6,931
+| +71
+! 7,002
+| +178
+! 7,180
+| +578
+! 7,758
+| +541
+! 8,299
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Finn Caulfield
+! 2,697
+| +38
+! 2,735
+| +225
+! 2,960
+| +119
+! 3,079
+| +277
+! 3,356
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Tristan Iveson
+! 722
+| +52
+! 774
+| +56
+! 830
+| +271
+! 1,101
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Fiona Eckersley
+! 571
+| +23
+! 594
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Australian Family Party|Australian Family]]
+| style="text-align:left;" |Nicole Hussey
+! 488
+| +220
+! 708
+| +120
+! 828
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Ken Turner
+! 428
+| colspan="10" | ''Excluded''
+|}
+
+===Black===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Black|Black]]
+}}
+{{Election box candidate AU party
+|candidate = [[David Speirs]]
+|party = Liberal SA
+|votes = 11,862
+|percentage = 50.1
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = [[Alex Dighton]] 
+|party = Labor SA
+|votes = 9,037
+|percentage = 38.1
+|change = +7.0
+}}
+{{Election box candidate AU party
+|candidate = Liz Tidemann
+|party = SA Greens
+|votes = 2,785
+|percentage = 11.8
+|change = +5.2
+}}
+{{Election box formal
+|votes = 23,684
+|percentage = 97.4
+|change = 
+}}
+{{Election box informal
+|votes = 643
+|percentage = 2.6
+|change =
+}}
+{{Election box turnout
+|votes = 24,327
+|percentage = 92.0
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Speirs]]
+|party = Liberal SA
+|votes = 12,493
+|percentage = 52.7
+|change = −6.5
+}}
+{{Election box candidate AU party
+|candidate = [[Alex Dighton]] 
+|party = Labor SA
+|votes = 11,191
+|percentage = 47.3
+|change = +6.5
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −6.5
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Black
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,843
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[David Speirs]]
+! style="background-color:#bbf3bb" | 11,862
+| +631
+! style="background-color:#bbf3bb" | 12,493
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Alex Dighton]]
+! 9,037
+| +2,154
+! 11,191
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Liz Tidemann
+! 2,785
+| colspan="2" | ''Excluded''
+|}
+
+===Bragg===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Bragg|Bragg]]
+}}
+{{Election box candidate AU party
+|candidate = [[Vickie Chapman]]
+|party = Liberal SA
+|votes = 12,751
+|percentage = 53.8
+|change = −7.6
+}}
+{{Election box candidate AU party
+|candidate = [[Rick Sarre]]
+|party = Labor SA
+|votes = 6,793
+|percentage = 28.6
+|change = +5.7
+}}
+{{Election box candidate AU party
+|candidate = Michael Petrilli
+|party = SA Greens
+|votes = 3,000
+|percentage = 12.6
+|change = +4.1
+}}
+{{Election box candidate AU party
+|candidate = Daryl McCann
+|party = Family First 2021
+|votes = 1,175
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box formal
+|votes = 23,719
+|percentage = 98.2
+|change = 
+}}
+{{Election box informal
+|votes = 438
+|percentage = 1.8
+|change =
+}}
+{{Election box turnout
+|votes = 24,157
+|percentage = 90.4
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Vickie Chapman]]
+|party = Liberal SA
+|votes = 13,796
+|percentage = 58.2
+|change = −8.8
+}}
+{{Election box candidate AU party
+|candidate = Rick Sarre
+|party = Labor SA
+|votes = 9,923
+|percentage = 41.8
+|change = +8.8
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −8.8
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Bragg
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,860
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Vickie Chapman]]
+! style="background-color:#bbf3bb" | 12,751
+| +418
+! style="background-color:#bbf3bb" | 13,169
+| +627
+! style="background-color:#bbf3bb" | 13,796
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Rick Sarre
+! 6,793
+| +467
+! 7,260
+| +2,663
+! 9,923
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Michael Petrilli
+! 3,000
+| +290
+! 3,290
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Daryl McCann
+! 1,175
+| colspan="4" | ''Excluded''
+|}
+
+===Chaffey===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Chaffey|Chaffey]]
+}}
+{{Election box candidate AU party
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 12,050
+|percentage = 54.6
+|change = +7.6
+}}
+{{Election box candidate AU party
+|candidate = Joanne Sutton
+|party = Labor SA
+|votes = 4,395
+|percentage = 19.9
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = Sab Feleppa
+|party = One Nation
+|votes = 2,180
+|percentage = 9.9
+|change = +9.9
+}}
+{{Election box candidate AU party
+|candidate = Trevor Schloithe
+|party = SA Greens
+|votes = 1,334
+|percentage = 6.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Damien Buijs
+|party = Nationals SA
+|votes = 1,267
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box candidate AU party
+|candidate = Mathew Francis
+|party = Family First 2021
+|votes = 831
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box formal
+|votes = 22,057
+|percentage = 95.5
+|change = 
+}}
+{{Election box informal
+|votes = 1,034
+|percentage = 4.5
+|change =
+}}
+{{Election box turnout
+|votes = 23,091
+|percentage = 89.5
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 14,820
+|percentage = 67.2
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = Joanne Sutton
+|party = Labor SA
+|votes = 7,237
+|percentage = 32.8
+|change = +0.8
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −0.8
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Chaffey
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,029
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Tim Whetstone]]
+! style="background-color:#bbf3bb" | 12,050
+| +188
+! style="background-color:#bbf3bb" | 12,238
+| +239
+! style="background-color:#bbf3bb" | 12,477
+| +837
+! style="background-color:#bbf3bb" | 13,314
+| +1,506
+! style="background-color:#bbf3bb" | 14,820
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Joanne Sutton
+! 4,395
+| +159
+! 4,554
+| +803
+! 5,357
+| +363
+! 5,720
+| +1,517
+! 7,237
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Sab Feleppa
+! 2,180
+| +142
+! 2,322
+| +204
+! 2,526
+| +497
+! 3,023
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Trevor Schloithe
+! 1,334
+| +114
+! 1,448
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |Damien Buijs
+! 1,267
+| +228
+! 1,495
+| +202
+! 1,697
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Mathew Francis
+! 831
+| colspan="8" | ''Excluded''
+|}
+
+===Cheltenham===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Cheltenham|Cheltenham]]
+}}
+{{Election box candidate AU party
+|candidate = [[Joe Szakacs]]
+|party = Labor SA
+|votes = 13,027
+|percentage = 55.6
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Shane Rix
+|party = Liberal SA
+|votes = 5,730
+|percentage = 24.4
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Steffi Medrow
+|party = SA Greens
+|votes = 2,545
+|percentage = 10.9
+|change = +4.6
+}}
+{{Election box candidate AU party
+|candidate = Alex Tennikoff
+|party = Family First 2021
+|votes = 1,513
+|percentage = 6.5
+|change = +6.5
+}}
+{{Election box candidate AU party
+|candidate = Mike Lesiw
+|party = Independent
+|votes = 633
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box formal
+|votes = 23,448
+|percentage = 96.4
+|change = 
+}}
+{{Election box informal
+|votes = 888
+|percentage = 3.6
+|change =
+}}
+{{Election box turnout
+|votes = 24,336
+|percentage = 88.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Joe Szakacs]]
+|party = Labor SA
+|votes = 16,194
+|percentage = 69.1
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Shane Rix
+|party = Liberal SA
+|votes = 7,254
+|percentage = 30.9
+|change = −2.4
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +2.4
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Cheltenham
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,725
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Joe Szakacs]]
+! style="background-color:#bbf3bb" | 13,027
+| +112
+! style="background-color:#bbf3bb" | 13,139
+| +450
+! style="background-color:#bbf3bb" | 13,589
+| +2,605
+! style="background-color:#bbf3bb" | 16,194
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Shane Rix
+! 5,730
+| +68
+! 5,798
+| +849
+! 6,647
+| +607
+! 7,254
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Steffi Medrow
+! 2,545
+| +160
+! 2,705
+| +507
+! 3,212
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Alex Tennikoff
+! 1,513
+| +293
+! 1,806
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Mike Lesiw
+! 633
+| colspan="6" | ''Excluded''
+|}
+
+===Colton===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Colton|Colton]]
+}}
+{{Election box candidate AU party
+|candidate = [[Matt Cowdrey]]
+|party = Liberal SA
+|votes = 13,171
+|percentage = 52.3
+|change = +6.1
+}}
+{{Election box candidate AU party
+|candidate = Paul Alexandrides
+|party = Labor SA
+|votes = 9,277
+|percentage = 36.8
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Deb Cashel
+|party = SA Greens
+|votes = 2,759
+|percentage = 10.9
+|change = +5.6
+}}
+{{Election box formal
+|votes = 25,207
+|percentage = 97.5
+|change = 
+}}
+{{Election box informal
+|votes = 657
+|percentage = 2.5
+|change =
+}}
+{{Election box turnout
+|votes = 25,864
+|percentage = 91.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Matt Cowdrey]]
+|party = Liberal SA
+|votes = 13,816
+|percentage = 54.8
+|change = −1.4
+}}
+{{Election box candidate AU party
+|candidate = Paul Alexandrides
+|party = Labor SA
+|votes = 11,391
+|percentage = 45.2
+|change = +1.4
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −1.4
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Colton
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,604
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Matt Cowdrey]]
+! style="background-color:#bbf3bb" | 13,171
+| +645
+! style="background-color:#bbf3bb" | 13,816
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Paul Alexandrides
+! 9,277
+| +2,114
+! 11,391
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Deb Cashel
+! 2,759
+| colspan="2" | ''Excluded''
+|}
+
+===Croydon===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Croydon (South Australia)|Croydon]]
+}}
+{{Election box candidate AU party
+|candidate = [[Peter Malinauskas]]
+|party = Labor SA
+|votes = 14,064
+|percentage = 60.8
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Michael Santagata
+|party = Liberal SA
+|votes = 5,197
+|percentage = 22.5
+|change = +6.1
+}}
+{{Election box candidate AU party
+|candidate = Tracey Davis
+|party = SA Greens
+|votes = 2,858
+|percentage = 12.3
+|change = +4.6
+}}
+{{Election box candidate AU party
+|candidate = Millie Hammerstein
+|party = Animal Justice
+|votes = 1,029
+|percentage = 4.4
+|change = +1.1
+}}
+{{Election box formal
+|votes = 23,148
+|percentage = 96.7
+|change = 
+}}
+{{Election box informal
+|votes = 800
+|percentage = 3.3
+|change =
+}}
+{{Election box turnout
+|votes = 23,948
+|percentage = 85.0
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Peter Malinauskas]]
+|party = Labor SA
+|votes = 17,305
+|percentage = 74.8
+|change = +1.5
+}}
+{{Election box candidate AU party
+|candidate = Michael Santagata
+|party = Liberal SA
+|votes = 5,843
+|percentage = 25.2
+|change = −1.5
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +1.5
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Croydon
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,575
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Peter Malinauskas]]
+! style="background-color:#bbf3bb" | 14,064
+| +224
+! style="background-color:#bbf3bb" | 14,288
+| +3,017
+! style="background-color:#bbf3bb" | 17,305
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Michael Santagata
+! 5,197
+| +167
+! 5,364
+| +479
+! 5,843
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Tracey Davis
+! 2,858
+| +638
+! 3,496
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Millie Hammerstein
+! 1,029
+| colspan="4" | ''Excluded''
+|}
+
+===Davenport===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Davenport|Davenport]]
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Murray (politician)|Steve Murray]]
+|party = Liberal SA
+|votes = 9,928
+|percentage = 41.2
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = [[Erin Thompson (politician)|Erin Thompson]]
+|party = Labor SA
+|votes = 9,835
+|percentage = 40.8
+|change = +15.4
+}}
+{{Election box candidate AU party
+|candidate = John Photakis
+|party = SA Greens
+|votes = 2,266
+|percentage = 9.4
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Dan Golding
+|party = Independent
+|votes = 2,063
+|percentage = 8.6
+|change = +2.2
+}}
+{{Election box formal
+|votes = 24,092
+|percentage = 97.6
+|change = 
+}}
+{{Election box informal
+|votes = 595
+|percentage = 2.4
+|change =
+}}
+{{Election box turnout
+|votes = 24,687
+|percentage = 92.0
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Erin Thompson (politician)|Erin Thompson]]
+|party = Labor SA
+|votes = 12,870
+|percentage = 53.4
+|change = +11.6
+}}
+{{Election box candidate AU party
+|candidate = [[Steve Murray (politician)|Steve Murray]]
+|party = Liberal SA
+|votes = 11,222
+|percentage = 46.6
+|change = −11.6
+}}
+{{Election box gain AU party
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +11.6
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Davenport
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,047
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Steve Murray (politician)|Steve Murray]]
+! 9,928
+| +822
+! 10,750
+| +472
+! 11,222
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Erin Thompson (politician)|Erin Thompson]]
+! 9,835
+| +733
+! 10,568
+| +2,302
+! style="background-color:#bbf3bb" | 12,870
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |John Photakis
+! 2,266
+| +508
+! 2,774
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Dan Golding
+! 2,063
+| colspan="4" | ''Excluded''
+|}
+
+===Dunstan===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Dunstan|Dunstan]]
+}}
+{{Election box candidate AU party
+|candidate = [[Steven Marshall]]
+|party = Liberal SA
+|votes = 11,219
+|percentage = 46.7
+|change = −2.6
+}}
+{{Election box candidate AU party
+|candidate = [[Cressida O'Hanlon]]
+|party = Labor SA
+|votes = 8,445
+|percentage = 35.2
+|change = +6.4
+}}
+{{Election box candidate AU party
+|candidate = Kay Moncrieff
+|party = SA Greens
+|votes = 3,279
+|percentage = 13.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = Tony Holloway
+|party = Family First 2021
+|votes = 1,067
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box formal
+|votes = 24,010
+|percentage = 98.2
+|change = 
+}}
+{{Election box informal
+|votes = 437
+|percentage = 1.8
+|change =
+}}
+{{Election box turnout|votes=24,447|percentage=89.7|change=}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Steven Marshall]]
+|party = Liberal SA
+|votes = 12,135
+|percentage = 50.5
+|change = −6.9
+}}
+{{Election box candidate AU party
+|candidate = [[Cressida O'Hanlon]]
+|party = Labor SA
+|votes = 11,875
+|percentage = 49.5
+|change = +6.9
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −6.9
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Dunstan
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,006
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Steven Marshall]]
+! 11,219
+| +384
+! 11,603
+| +532
+! style="background-color:#bbf3bb" | 12,135
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Cressida O'Hanlon]]
+! 8,445
+| +446
+! 8,891
+| +2,984
+! 11,875
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Kay Moncrieff
+! 3,279
+| +237
+! 3,516
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Tony Holloway
+! 1,067
+| colspan="4" | ''Excluded''
+|}
+
+===Elder===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Elder|Elder]]
+}}
+{{Election box candidate AU party
+|candidate = [[Nadia Clancy]]
+|party = Labor SA
+|votes = 10,587
+|percentage = 43.4
+|change = +10.1
+}}
+{{Election box candidate AU party
+|candidate = [[Carolyn Power]]
+|party = Liberal SA
+|votes = 9,289
+|percentage = 38.1
+|change = −1.3
+}}
+{{Election box candidate AU party
+|candidate = Brock Le Cerf
+|party = SA Greens
+|votes = 2,402
+|percentage = 9.9
+|change = +2.3
+}}
+{{Election box candidate AU party
+|candidate = Joshua Smith
+|party = Liberal Democrats
+|votes = 730
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Cathryn Crosby-Wright
+|party = Family First 2021
+|votes = 619
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Matt Pastro
+|party = Animal Justice
+|votes = 450
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Eldert Hoebee
+|party = Real Change SA
+|votes = 303
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 24,380
+|percentage = 96.8
+|change = 
+}}
+{{Election box informal
+|votes = 805
+|percentage = 3.3
+|change =
+}}
+{{Election box turnout
+|votes = 25,185
+|percentage = 90.7
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nadia Clancy]]
+|party = Labor SA
+|votes = 13,552
+|percentage = 55.6
+|change = +7.5
+}}
+{{Election box candidate AU party
+|candidate = [[Carolyn Power]]
+|party = Liberal SA
+|votes = 10,828
+|percentage = 44.4
+|change = −7.5
+}}
+{{Election box gain AU party
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +7.5
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Elder
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,191
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Nadia Clancy]]
+! 10,587
+| +26
+! 10,613
+| +111
+! 10,724
+| +101
+! 10,825
+| +242
+! 11,067
+| +2,485
+! style="background-color:#bbf3bb" | 13,552
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Carolyn Power]]
+! 9,289
+| +33
+! 9,322
+| +51
+! 9,373
+| +340
+! 9,713
+| +528
+! 10,241
+| +587
+! 10,828
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Brock Le Cerf
+! 2,402
+| +70
+! 2,472
+| +208
+! 2,680
+| +168
+! 2,848
+| +224
+! 3,072
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Liberal Democrats|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Libertarian Party (Australia)|Liberal Democrats]]
+| style="text-align:left;" |Joshua Smith
+! 730
+| +51
+! 781
+| +33
+! 814
+| +180
+! 994
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Cathryn Crosby-Wright
+! 619
+| +59
+! 678
+| +111
+! 789
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Matt Pastro
+! 450
+| +64
+! 514
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Real Change SA|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Real Change SA|Real Change]]
+| style="text-align:left;" |Eldert Hoebee
+! 303
+| colspan="10" | ''Excluded''
+|}
+
+===Elizabeth===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Elizabeth (South Australia)|Elizabeth]]
+}}
+{{Election box candidate AU party
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 12,086
+|percentage = 54.7
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Jake Fedczyszyn
+|party = Liberal SA
+|votes = 4,281
+|percentage = 19.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = John Lutman
+|party = One Nation
+|votes = 2,290
+|percentage = 10.4
+|change = +10.4
+}}
+{{Election box candidate AU party
+|candidate = Tracey Smallwood
+|party = SA Greens
+|votes = 1,736
+|percentage = 7.9
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = John Bennett
+|party = Family First 2021
+|votes = 1,705
+|percentage = 7.7
+|change = +7.7
+}}
+{{Election box formal
+|votes = 22,098
+|percentage = 96.2
+|change = 
+}}
+{{Election box informal
+|votes = 884
+|percentage = 3.8
+|change =
+}}
+{{Election box turnout
+|votes = 22,982
+|percentage = 82.9
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 15,590
+|percentage = 70.5
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Jake Fedczyszyn
+|party = Liberal SA
+|votes = 6,508
+|percentage = 29.5
+|change = −3.3
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +3.3
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Elizabeth
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,050
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Lee Odenwalder]]
+! style="background-color:#bbf3bb" | 12,086
+| +338
+! style="background-color:#bbf3bb" | 12,424
+| +1,265
+! style="background-color:#bbf3bb" | 13,689
+| +1,901
+! style="background-color:#bbf3bb" | 15,590
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Jake Fedczyszyn
+! 4,281
+| +521
+! 4,802
+| +397
+! 5,199
+| +1,309
+! 6,508
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |John Lutman
+! 2,290
+| +448
+! 2,738
+| +472
+! 3,210
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Tracey Smallwood
+! 1,736
+| +398
+! 2,134
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |John Bennett
+! 1,705
+| colspan="6" | ''Excluded''
+|}
+
+===Enfield===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Enfield|Enfield]]
+}}
+{{Election box candidate AU party
+|candidate = [[Andrea Michaels]]
+|party = Labor SA
+|votes = 12,145
+|percentage = 52.3
+|change = +13.6
+}}
+{{Election box candidate AU party
+|candidate = [[Saru Rana]]
+|party = Liberal SA
+|votes = 6,768
+|percentage = 29.2
+|change = +1.3
+}}
+{{Election box candidate AU party
+|candidate = Busby Cavanagh
+|party = SA Greens
+|votes = 2,310
+|percentage = 10.0
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Rajan Vaid
+|party = One Nation
+|votes = 1,041
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Martin Petho
+|party = Family First 2021
+|votes = 938
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box formal
+|votes = 23,202
+|percentage = 96.7
+|change = 
+}}
+{{Election box informal
+|votes = 793
+|percentage = 3.3
+|change =
+}}
+{{Election box turnout
+|votes = 23,995
+|percentage = 88.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Andrea Michaels]]
+|party = Labor SA
+|votes = 14,972
+|percentage = 64.5
+|change = +8.3
+}}
+{{Election box candidate AU party
+|candidate = [[Saru Rana]]
+|party = Liberal SA
+|votes = 8,230
+|percentage = 35.5
+|change = −8.3
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +8.3
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Enfield
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,602
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Andrea Michaels]]
+! style="background-color:#bbf3bb" | 12,145
+| +328
+! style="background-color:#bbf3bb" | 12,473
+| +314
+! style="background-color:#bbf3bb" | 12,787
+| +2,185
+! style="background-color:#bbf3bb" | 14,972
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Saru Rana]]
+! 6,768
+| +210
+! 6,978
+| +573
+! 7,551
+| +679
+! 8,230
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Busby Cavanagh
+! 2,310
+| +200
+! 2,510
+| +354
+! 2,864
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Rajan Vaid
+! 1,041
+| +200
+! 1,241
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Martin Petho
+! 938
+| colspan="6" | ''Excluded''
+|}
+
+===Finniss===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Finniss|Finniss]]
+}}
+{{Election box candidate AU party
+|candidate = [[David Basham]]
+|party = Liberal SA
+|votes = 10,424
+|percentage = 43.1
+|change = −0.4
+}}
+{{Election box candidate AU party
+|candidate = Amy Hueppauff
+|party = Labor SA
+|votes = 5,532
+|percentage = 22.9
+|change = +6.1
+}}
+{{Election box candidate AU party
+|candidate = [[Lou Nicholson]]
+|party = Independent
+|votes = 4,728
+|percentage = 19.6
+|change = +19.6
+}}
+{{Election box candidate AU party
+|candidate = Anne Bourne
+|party = SA Greens
+|votes = 1,647
+|percentage = 6.8
+|change = −0.9
+}}
+{{Election box candidate AU party
+|candidate = [[Carlos Quaremba]]
+|party = One Nation
+|votes = 1,146
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = Dominic Carli
+|party = Family First 2021
+|votes = 614
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Joe Ienco
+|party = Nationals SA
+|votes = 82
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 24,173
+|percentage = 96.9
+|change = 
+}}
+{{Election box informal
+|votes = 778
+|percentage = 3.1
+|change =
+}}
+{{Election box turnout
+|votes = 24,951
+|percentage = 92.1
+|change =
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[David Basham]]
+|party = Liberal SA
+|votes = 13,715
+|percentage = 56.7
+|change = −12.0
+}}
+{{Election box candidate AU party
+|candidate = Amy Hueppauff
+|party = Labor SA
+|votes = 10,458
+|percentage = 43.3
+|change = +12.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[David Basham]]
+|party = Liberal SA
+|votes = 12,258
+|percentage = 50.7
+|change = −13.7
+}}
+{{Election box candidate AU party
+|candidate = [[Lou Nicholson]]
+|party = Independent
+|votes = 11,915
+|percentage = 49.3
+|change = +49.3
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Finniss
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,087
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[David Basham]]
+! 10,424
+| +23
+! 10,447
+| +130
+! 10,577
+| +230
+! 10,807
+| +164
+! 10,971
+| +1,287
+! style="background-color:#bbf3bb" | 12,258
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Amy Hueppauff
+! 5,532
+| +4
+! 5,536
+| +61
+! 5,597
+| +128
+! 5,725
+| +537
+! 6,262
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |[[Lou Nicholson]]
+! 4,728
+| +18
+! 4,746
+| +174
+! 4,920
+| +918
+! 5,838
+| +1,102
+! 6,940
+| +4,975
+! 11,915
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Anne Bourne
+! 1,647
+| +10
+! 1,657
+| +52
+! 1,709
+| +94
+! 1,803
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |[[Carlos Quaremba]]
+! 1,146
+| +17
+! 1,163
+| +207
+! 1,370
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Dominic Carli
+! 614
+| +10
+! 624
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |Joe Ienco
+! 82
+| colspan="10" | ''Excluded''
+|}
+
+===Flinders===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Flinders|Flinders]]
+}}
+{{Election box candidate AU party
+|candidate = [[Sam Telfer]]
+|party = Liberal SA
+|votes = 9,743
+|percentage = 46.0
+|change = −21.4
+}}
+{{Election box candidate AU party
+|candidate = Liz Habermann
+|party = Independent
+|votes = 5,757
+|percentage = 27.2
+|change = +27.2
+}}
+{{Election box candidate AU party
+|candidate = Sarah Tynan
+|party = Labor SA
+|votes = 2,943
+|percentage = 13.9
+|change = −4.0
+}}
+{{Election box candidate AU party
+|candidate = Kathryn Hardwick-Franco
+|party = SA Greens
+|votes = 996
+|percentage = 4.7
+|change = −2.1
+}}
+{{Election box candidate AU party
+|candidate = Lillian Poynter
+|party = Nationals SA
+|votes = 886
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|candidate = Tracey Dalton
+|party = Family First 2021
+|votes = 860
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box formal
+|votes = 21,185
+|percentage = 96.8
+|change = 
+}}
+{{Election box informal
+|votes = 698
+|percentage = 3.2
+|change =
+}}
+{{Election box turnout
+|votes = 21,883
+|percentage = 87.2
+|change =
+}}
+{{Election box n2pp}}<ref>{{cite web |last1=Green |first1=Antony |title=2022 South Australian Election |url=https://www.antonygreen.com.au/docs/sa/SA2022_ElectionResults.pdf |access-date=24 March 2026}}</ref>
+{{Election box candidate AU party
+|candidate = [[Sam Telfer]]
+|party = Liberal SA
+|votes = 14,901
+|percentage = 70.3
+|change = −5.7
+}}
+{{Election box candidate AU party
+|candidate = Sarah Tynan
+|party = Labor SA
+|votes = 6,284
+|percentage = 29.7
+|change = +5.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Sam Telfer]]
+|party = Liberal SA
+|votes = 11,224
+|percentage = 53.0
+|change = −23.1
+}}
+{{Election box candidate AU party
+|candidate = Liz Habermann
+|party = Independent
+|votes = 9,961
+|percentage = 47.0
+|change = +47.0
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Flinders
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,593
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Sam Telfer]]
+! 9,743
+| +157
+! 9,900
+| +117
+! 10,017
+| +482
+! 10,499
+| +725
+! style="background-color:#bbf3bb" | 11,224
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Liz Habermann
+! 5,757
+| +277
+! 6,034
+| +456
+! 6,490
+| +573
+! 7,063
+| +2,898
+! 9,961
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Sarah Tynan
+! 2,943
+| +76
+! 3,019
+| +373
+! 3,392
+| +231
+! 3,623
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Kathryn Hardwick-Franco
+! 996
+| +77
+! 1,073
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |Lillian Poynter
+! 886
+| +273
+! 1,159
+| +127
+! 1,286
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Tracey Dalton
+! 860
+| colspan="8" | ''Excluded''
+|}
+
+===Florey===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Florey|Florey]]
+}}
+{{Election box candidate AU party
+|candidate = [[Michael Brown (Australian politician)|Michael Brown]]
+|party = Labor SA
+|votes = 10,866
+|percentage = 48.9
+|change = +8.7
+}}
+{{Election box candidate AU party
+|candidate = Janice McShane
+|party = Liberal SA
+|votes = 6,298
+|percentage = 28.4
+|change = +7.0
+}}
+{{Election box candidate AU party
+|candidate = Felicity Green
+|party = SA Greens
+|votes = 2,294
+|percentage = 10.3
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Daniel Masullo
+|party = Family First 2021
+|votes = 1,428
+|percentage = 6.4
+|change = +6.4
+}}
+{{Election box candidate AU party
+|candidate = Tessa Kowaliw
+|party = Independent
+|votes = 1,326
+|percentage = 6.0
+|change = +6.0
+}}
+{{Election box formal
+|votes = 22,212
+|percentage = 95.9
+|change = 
+}}
+{{Election box informal
+|votes = 938
+|percentage = 4.1
+|change =
+}}
+{{Election box turnout
+|votes = 23,150
+|percentage = 87.8
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Michael Brown (Australian politician)|Michael Brown]]
+|party = Labor SA
+|votes = 13,955
+|percentage = 62.8
+|change = −0.6
+}}
+{{Election box candidate AU party
+|candidate = Janice McShane
+|party = Liberal SA
+|votes = 8,257
+|percentage = 37.2
+|change = +0.6
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|notional = yes
+|swing = −0.6
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Florey
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,107
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Michael Brown (Australian politician)|Michael Brown]]
+! 10,866
+| +299
+! style="background-color:#bbf3bb" | 11,165
+| +647
+! style="background-color:#bbf3bb" | 11,812
+| +2,143
+! style="background-color:#bbf3bb" | 13,955
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Janice McShane
+! 6,298
+| +224
+! 6,522
+| +615
+! 7,137
+| +1,120
+! 8,257
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Felicity Green
+! 2,294
+| +360
+! 2,654
+| +609
+! 3,263
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Daniel Masullo
+! 1,428
+| +443
+! 1,871
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Tessa Kowaliw
+! 1,326
+| colspan="6" | ''Excluded''
+|}
+
+===Frome===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Frome|Frome]]
+}}
+{{Election box candidate AU party
+|candidate = [[Penny Pratt]]
+|party = Liberal SA
+|votes = 10,573
+|percentage = 45.0
+|change = −10.1
+}}
+{{Election box candidate AU party
+|candidate = Ashton Charvetto
+|party = Labor SA
+|votes = 6,002
+|percentage = 25.6
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Cate Hunter
+|party = Independent
+|votes = 3,908
+|percentage = 16.6
+|change = +16.6
+}}
+{{Election box candidate AU party
+|candidate = Caterina Johnston
+|party = One Nation
+|votes = 2,588
+|percentage = 11.0
+|change = +11.0
+}}
+{{Election box candidate AU party
+|candidate = Loma Silsbury
+|party = Nationals SA
+|votes = 410
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 23,481
+|percentage = 96.3
+|change = 
+}}
+{{Election box informal
+|votes = 900
+|percentage = 3.7
+|change =
+}}
+{{Election box turnout
+|votes = 24,381
+|percentage = 90.6
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Penny Pratt]]
+|party = Liberal SA
+|votes = 13,645
+|percentage = 58.1
+|change = −10.0
+}}
+{{Election box candidate AU party
+|candidate = Ashton Charvetto
+|party = Labor SA
+|votes = 9,836
+|percentage = 41.9
+|change = +10.0
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|notional = yes
+|swing = −10.0
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Frome
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,741
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Penny Pratt]]
+! 10,573
+| +135
+! 10,708
+| +485
+! 11,193
+| +2,451
+! style="background-color:#bbf3bb" | 13,644
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Ashton Charvetto
+! 6,002
+| +45
+! 6,047
+| +532
+! 6,579
+| +3,258
+! 9,837
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Cate Hunter
+! 3,908
+| +130
+! 4,038
+| +1,671
+! 5,709
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Caterina Johnston
+! 2,588
+| +100
+! 2,688
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |Loma Silsbury
+! 410
+| colspan="6" | ''Excluded''
+|}
+
+===Gibson===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Gibson|Gibson]]
+}}
+{{Election box candidate AU party
+|candidate = [[Corey Wingard]]
+|party = Liberal SA
+|votes = 10,431
+|percentage = 42.6
+|change = −5.4
+}}
+{{Election box candidate AU party
+|candidate = [[Sarah Andrews (politician)|Sarah Andrews]]
+|party = Labor SA
+|votes = 9,701
+|percentage = 39.6
+|change = +14.3
+}}
+{{Election box candidate AU party
+|candidate = Diane Atkinson
+|party = SA Greens
+|votes = 2,712
+|percentage = 11.1
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Fiona Leslie
+|party = Family First 2021
+|votes = 913
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Jaison Midzi
+|party = Independent
+|votes = 746
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 24,503
+|percentage = 97.6
+|change = 
+}}
+{{Election box informal
+|votes = 607
+|percentage = 2.4
+|change =
+}}
+{{Election box turnout
+|votes = 25,110
+|percentage = 89.0
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Sarah Andrews (politician)|Sarah Andrews]]
+|party = Labor SA
+|votes = 12,867
+|percentage = 52.5
+|change = +12.5
+}}
+{{Election box candidate AU party
+|candidate = [[Corey Wingard]]
+|party = Liberal SA
+|votes = 11,636
+|percentage = 47.5
+|change = −12.5
+}}
+{{Election box gain AU party
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +12.5
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Gibson
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,252
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Corey Wingard]]
+! 10,431
+| +115
+! 10,546
+| +455
+! 11,001
+| +635
+! 11,636
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Sarah Andrews (politician)|Sarah Andrews]]
+! 9,701
+| +133
+! 9,834
+| +357
+! 10,191
+| +2,676
+! style="background-color:#bbf3bb" | 12,867
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Diane Atkinson
+! 2,712
+| +229
+! 2,941
+| +370
+! 3,311
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Fiona Leslie
+! 913
+| +269
+! 1,182
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Jaison Midzi
+! 746
+| colspan="6" | ''Excluded''
+|}
+
+===Giles===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Giles|Giles]]
+}}
+{{Election box candidate AU party
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|party = Labor SA
+|votes = 11,285
+|percentage = 58.0
+|change = +10.1
+}}
+{{Election box candidate AU party
+|candidate = Graham Taylor
+|party = Liberal SA
+|votes = 3,460
+|percentage = 17.8
+|change = −2.5
+}}
+{{Election box candidate AU party
+|candidate = Tom Antonio
+|party = SA-Best
+|votes = 2,171
+|percentage = 11.2
+|change = −11.9
+}}
+{{Election box candidate AU party
+|candidate = Barry Drage
+|party = One Nation
+|votes = 1,236
+|percentage = 6.4
+|change = +6.4
+}}
+{{Election box candidate AU party
+|candidate = Jane Mount
+|party = SA Greens
+|votes = 753
+|percentage = 3.9
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = John McComb
+|party = Family First 2021
+|votes = 536
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box formal
+|votes = 19,441
+|percentage = 96.4
+|change = 
+}}
+{{Election box informal
+|votes = 725
+|percentage = 3.6
+|change =
+}}
+{{Election box turnout
+|votes = 20,166
+|percentage = 80.8
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|party = Labor SA
+|votes = 13,798
+|percentage = 71.0
+|change = +6.1
+}}
+{{Election box candidate AU party
+|candidate = Graham Taylor
+|party = Liberal SA
+|votes = 5,643
+|percentage = 29.0
+|change = −6.1
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +6.1
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Giles
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 9,721
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Eddie Hughes (Australian politician)|Eddie Hughes]]
+! style="background-color:#bbf3bb" | 11,285
+| +88
+! style="background-color:#bbf3bb" | 11,373
+| +494
+! style="background-color:#bbf3bb" | 11,867
+| +354
+! style="background-color:#bbf3bb" | 12,221
+| +1,577
+! style="background-color:#bbf3bb" | 13,798
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Graham Taylor
+! 3,460
+| +82
+! 3,542
+| +75
+! 3,617
+| +315
+! 3,932
+| +1,711
+! 5,643
+|-
+| {{Australian party style|SA-Best|width:1px}} |&nbsp;
+| style="text-align:left;" |[[SA Best]]
+| style="text-align:left;" |Tom Antonio
+! 2,171
+| +156
+! 2,327
+| +137
+! 2,464
+| +824
+! 3,288
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Barry Drage
+! 1,236
+| +141
+! 1,377
+| +116
+! 1,493
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Jane Mount
+! 753
+| +69
+! 822
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |John McComb
+! 536
+| colspan="8" | ''Excluded''
+|}
+
+===Hammond===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Hammond|Hammond]]
+}}
+{{Election box candidate AU party
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 9,130
+|percentage = 40.5
+|change = −9.0
+}}
+{{Election box candidate AU party
+|candidate = Belinda Owens
+|party = Labor SA
+|votes = 5,244
+|percentage = 23.3
+|change = +6.2
+}}
+{{Election box candidate AU party
+|candidate = Airlie Keen
+|party = Independent
+|votes = 3,550
+|percentage = 15.7
+|change = +15.7
+}}
+{{Election box candidate AU party
+|candidate = Tonya Scott
+|party = One Nation
+|votes = 1,548
+|percentage = 6.9
+|change = +6.9
+}}
+{{Election box candidate AU party
+|candidate = Timothy White
+|party = SA Greens
+|votes = 1,377
+|percentage = 6.1
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = Cameron Lock
+|party = Family First 2021
+|votes = 979
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box candidate AU party
+|candidate = John Illingworth
+|party = Nationals SA
+|votes = 720
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box formal
+|votes = 22,548
+|percentage = 95.8
+|change = 
+}}
+{{Election box informal
+|votes = 985
+|percentage = 4.2
+|change =
+}}
+{{Election box turnout
+|votes = 23,533
+|percentage = 87.8
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 12,431
+|percentage = 55.1
+|change = −11.7
+}}
+{{Election box candidate AU party
+|candidate = Belinda Owens
+|party = Labor SA
+|votes = 10,117
+|percentage = 44.9
+|change = +11.7
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −11.7
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Hammond
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,275
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Adrian Pederick]]
+! 9,130
+| +169
+! 9,299
+| +388
+! 9,687
+| +184
+! 9,871
+| +415
+! 10,286
+| +2,145
+! style="background-color:#bbf3bb" | 12,431
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Belinda Owens
+! 5,244
+| +92
+! 5,336
+| +135
+! 5,471
+| +525
+! 5,996
+| +288
+! 6,284
+| +3,833
+! 10,117
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Airlie Keen
+! 3,550
+| +279
+! 3,829
+| +173
+! 4,002
+| +535
+! 4,537
+| +1,441
+! 5,978
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Tonya Scott
+! 1,548
+| +74
+! 1,622
+| +210
+! 1,832
+| +312
+! 2,144
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Timothy White
+! 1,377
+| +49
+! 1,426
+| +130
+! 1,556
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Cameron Lock
+! 979
+| +57
+! 1,036
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |John Illingworth
+! 720
+| colspan="10" | ''Excluded''
+|}
+
+===Hartley===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Hartley|Hartley]]
+}}
+{{Election box candidate AU party
+|candidate = [[Vincent Tarzia]]
+|party = Liberal SA
+|votes = 11,591
+|percentage = 51.0
+|change = +9.5
+}}
+{{Election box candidate AU party
+|candidate = Trent Ames
+|party = Labor SA
+|votes = 8,511
+|percentage = 37.4
+|change = +10.5
+}}
+{{Election box candidate AU party
+|candidate = Baeley Dear
+|party = SA Greens
+|votes = 2,627
+|percentage = 11.6
+|change = +6.3
+}}
+{{Election box formal
+|votes = 22,729
+|percentage = 96.9
+|change = 
+}}
+{{Election box informal
+|votes = 717
+|percentage = 3.1
+|change =
+}}
+{{Election box turnout
+|votes = 23,446
+|percentage = 89.6
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Vincent Tarzia]]
+|party = Liberal SA
+|votes = 12,179
+|percentage = 53.6
+|change = −3.0
+}}
+{{Election box candidate AU party
+|candidate = Trent Ames
+|party = Labor SA
+|votes = 10,550
+|percentage = 46.4
+|change = +3.0
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −3.0
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Hartley
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,365
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Vincent Tarzia]]
+! style="background-color:#bbf3bb" | 11,591
+| +588
+! style="background-color:#bbf3bb" | 12,179
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Trent Ames
+! 8,511
+| +2,039
+! 10,550
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Baeley Dear
+! 2,627
+| colspan="2" | ''Excluded''
+|}
+
+===Heysen===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Heysen|Heysen]]
+}}
+{{Election box candidate AU party
+|candidate = [[Josh Teague]]
+|party = Liberal SA
+|votes = 10,336
+|percentage = 43.3
+|change = +3.0
+}}
+{{Election box candidate AU party
+|candidate = Rowan Voogt
+|party = Labor SA
+|votes = 6,410
+|percentage = 26.9
+|change = +8.0
+}}
+{{Election box candidate AU party
+|candidate = Lynton Vonow
+|party = SA Greens
+|votes = 4,937
+|percentage = 20.7
+|change = +8.7
+}}
+{{Election box candidate AU party
+|candidate = Alexander Allwood
+|party = One Nation
+|votes = 1,159
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = Belinda Nikitins
+|party = Family First 2021
+|votes = 1,008
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box formal
+|votes = 23,850
+|percentage = 98.0
+|change = 
+}}
+{{Election box informal
+|votes = 494
+|percentage = 2.0
+|change =
+}}
+{{Election box turnout
+|votes = 24,344
+|percentage = 93.5
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Josh Teague]]
+|party = Liberal SA
+|votes = 12,377
+|percentage = 51.9
+|change = −5.7
+}}
+{{Election box candidate AU party
+|candidate = Rowan Voogt
+|party = Labor SA
+|votes = 11,473
+|percentage = 48.1
+|change = +5.7
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −5.7
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Heysen
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,926
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Josh Teague]]
+! 10,336
+| +249
+! 10,585
+| +663
+! 11,248
+| +1,129
+! style="background-color:#bbf3bb" | 12,377
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Rowan Voogt
+! 6,410
+| +121
+! 6,531
+| +535
+! 7,066
+| +4,407
+! 11,473
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Lynton Vonow
+! 4,937
+| +185
+! 5,122
+| +414
+! 5,536
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Alexander Allwood
+! 1,159
+| +453
+! 1,612
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Belinda Nikitins
+! 1,008
+| colspan="6" | ''Excluded''
+|}
+
+===Hurtle Vale===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Hurtle Vale|Hurtle Vale]]
+}}
+{{Election box candidate AU party
+|candidate = [[Nat Cook]]
+|party = Labor SA
+|votes = 12,161
+|percentage = 53.8
+|change = +7.4
+}}
+{{Election box candidate AU party
+|candidate = Nick Robins
+|party = Liberal SA
+|votes = 6,021
+|percentage = 26.6
+|change = −4.7
+}}
+{{Election box candidate AU party
+|candidate = Joseph Johns
+|party = SA Greens
+|votes = 1,850
+|percentage = 8.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|candidate = David John Sires
+|party = Family First 2021
+|votes = 1,022
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Rob De Jonge
+|party = Independent
+|votes = 915
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Lionel Zschech
+|party = Australian Family
+|votes = 641
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box formal
+|votes = 22,610
+|percentage = 95.7
+|change = 
+}}
+{{Election box informal
+|votes = 1,019
+|percentage = 4.3
+|change =
+}}
+{{Election box turnout
+|votes = 23,629
+|percentage = 89.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nat Cook]]
+|party = Labor SA
+|votes = 14,813
+|percentage = 65.5
+|change = +7.2
+}}
+{{Election box candidate AU party
+|candidate = Nick Robins
+|party = Liberal SA
+|votes = 7,797
+|percentage = 34.5
+|change = −7.2
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +7.2
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Hurtle Vale
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,306
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Nat Cook]]
+! style="background-color:#bbf3bb" | 12,161
+| +42
+! style="background-color:#bbf3bb" | 12,203
+| +186
+! style="background-color:#bbf3bb" | 12,389
+| +354
+! style="background-color:#bbf3bb" | 12,743
+| +2,070
+! style="background-color:#bbf3bb" | 14,813
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Nick Robins
+! 6,021
+| +29
+! 6,050
+| +290
+! 6,340
+| +853
+! 7,193
+| +604
+! 7,797
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Joseph Johns
+! 1,850
+| +67
+! 1,917
+| +136
+! 2,053
+| +621
+! 2,674
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |David John Sires
+! 1,022
+| +394
+! 1,416
+| +412
+! 1,828
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Rob De Jonge
+! 915
+| +109
+! 1,024
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Australian Family Party|Australian Family]]
+| style="text-align:left;" |Lionel Zschech
+! 641
+| colspan="8" | ''Excluded''
+|}
+
+===Kaurna===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Kaurna|Kaurna]]
+}}
+{{Election box candidate AU party
+|candidate = [[Chris Picton]]
+|party = Labor SA
+|votes = 13,696
+|percentage = 56.0
+|change = +0.4
+}}
+{{Election box candidate AU party
+|candidate = Sarika Sharma
+|party = Liberal SA
+|votes = 5,053
+|percentage = 20.7
+|change = −7.4
+}}
+{{Election box candidate AU party
+|candidate = Sean Weatherly
+|party = SA Greens
+|votes = 2,649
+|percentage = 10.8
+|change = +1.7
+}}
+{{Election box candidate AU party
+|candidate = Peter Heggie
+|party = One Nation
+|votes = 2,000
+|percentage = 8.2
+|change = +8.2
+}}
+{{Election box candidate AU party
+|candidate = Steven Price
+|party = Family First 2021
+|votes = 1,050
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box formal
+|votes = 24,448
+|percentage = 96.6
+|change = 
+}}
+{{Election box informal
+|votes = 867
+|percentage = 3.4
+|change =
+}}
+{{Election box turnout
+|votes = 25,315
+|percentage = 87.8
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Chris Picton]]
+|party = Labor SA
+|votes = 17,141
+|percentage = 70.1
+|change = +4.1
+}}
+{{Election box candidate AU party
+|candidate = Sarika Sharma
+|party = Liberal SA
+|votes = 7,307
+|percentage = 29.9
+|change = −4.1
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +4.1
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Kaurna
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,225
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Chris Picton]]
+! style="background-color:#bbf3bb" | 13,696
+| +228
+! style="background-color:#bbf3bb" | 13,924
+| +575
+! style="background-color:#bbf3bb" | 14,499
+| +2,642
+! style="background-color:#bbf3bb" | 17,141
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Sarika Sharma
+! 5,053
+| +199
+! 5,252
+| +1,153
+! 6,405
+| +902
+! 7,307
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Sean Weatherly
+! 2,649
+| +223
+! 2,872
+| +672
+! 3,544
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Peter Heggie
+! 2,000
+| +400
+! 2,400
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Steven Price
+! 1,050
+| colspan="6" | ''Excluded''
+|}
+
+===Kavel===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Kavel|Kavel]]
+}}
+{{Election box candidate AU party
+|candidate = [[Dan Cregan]]
+|party = Independent
+|votes = 12,199
+|percentage = 50.5
+|change = +50.5
+}}
+{{Election box candidate AU party
+|candidate = Rowan Mumford
+|party = Liberal SA
+|votes = 5,036
+|percentage = 20.8
+|change = −26.4
+}}
+{{Election box candidate AU party
+|candidate = Glen Dallimore
+|party = Labor SA
+|votes = 3,458
+|percentage = 14.3
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = [[Melanie Selwood]]
+|party = SA Greens
+|votes = 1,978
+|percentage = 8.2
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Gayle Allwood
+|party = One Nation
+|votes = 894
+|percentage = 3.7
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = Padma Chaplin
+|party = Animal Justice
+|votes = 599
+|percentage = 2.5
+|change = −0.3
+}}
+{{Election box formal
+|votes = 24,164
+|percentage = 97.5
+|change = 
+}}
+{{Election box informal
+|votes = 625
+|percentage = 2.5
+|change =
+}}
+{{Election box turnout
+|votes = 24,789
+|percentage = 91.3
+|change =
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = Rowan Mumford
+|party = Liberal SA
+|votes = 13,194
+|percentage = 54.6
+|change = −9.8
+}}
+{{Election box candidate AU party
+|candidate = Glen Dallimore
+|party = Labor SA
+|votes = 10,970
+|percentage = 45.4
+|change = +9.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Dan Cregan]]
+|party = Independent
+|votes = 18,231
+|percentage = 75.4
+|change = +75.4
+}}
+{{Election box candidate AU party
+|candidate = Rowan Mumford
+|party = Liberal SA
+|votes = 5,933
+|percentage = 24.6
+|change = −39.9
+}}
+{{Election box hold AU party
+|winner = Independent
+|swing = No
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Kavel
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,083
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |[[Dan Cregan]]
+! style="background-color:#bbf3bb" | 12,199
+| +103
+! style="background-color:#bbf3bb" | 12,302
+| +662
+! style="background-color:#bbf3bb" | 12,964
+| +968
+! style="background-color:#bbf3bb" | 13,932
+| +4,299
+! style="background-color:#bbf3bb" | 18,231
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Rowan Mumford
+! 5,036
+| +30
+! 5,066
+| +138
+! 5,204
+| +137
+! 5,341
+| +592
+! 5,933
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Glen Dallimore
+! 3,458
+| +67
+! 3,525
+| +67
+! 3,592
+| +1,299
+! 4,891
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |[[Melanie Selwood]]
+! 1,978
+| +347
+! 2,325
+| +79
+! 2,404
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Gayle Allwood
+! 894
+| +52
+! 946
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Padma Chaplin
+! 599
+| colspan="8" | ''Excluded''
+|}
+
+===King===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of King (South Australia)|King]]
+}}
+{{Election box candidate AU party
+|candidate = [[Rhiannon Pearce]]
+|party = Labor SA
+|votes = 10,366
+|percentage = 43.2
+|change = +8.9
+}}
+{{Election box candidate AU party
+|candidate = [[Paula Luethen]]
+|party = Liberal SA
+|votes = 9,644
+|percentage = 40.2
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Kate Randell
+|party = SA Greens
+|votes = 1,347
+|percentage = 5.6
+|change = −0.2
+}}
+{{Election box candidate AU party
+|candidate = Alisha Minahan
+|party = Family First 2021
+|votes = 874
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Alex Banks
+|party = Australian Family
+|votes = 865
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = Frankie Bray
+|party = Animal Justice
+|votes = 604
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Jodi Hutchinson
+|party = Real Change SA
+|votes = 308
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 24,008
+|percentage = 96.3
+|change = 
+}}
+{{Election box informal
+|votes = 934
+|percentage = 3.7
+|change =
+}}
+{{Election box turnout
+|votes = 24,942
+|percentage = 91.7
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Rhiannon Pearce]]
+|party = Labor SA
+|votes = 12,692
+|percentage = 52.9
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = [[Paula Luethen]]
+|party = Liberal SA
+|votes = 11,316
+|percentage = 47.1
+|change = −3.5
+}}
+{{Election box gain AU party
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +3.5
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: King
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,005
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Rhiannon Pearce]]
+! 10,366
+| +26
+! 10,392
+| +209
+! 10,601
+| +73
+! 10,674
+| +951
+! 11,625
+| +1,067
+! style="background-color:#bbf3bb" | 12,692
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Paula Luethen]]
+! 9,644
+| +24
+! 9,668
+| +74
+! 9,742
+| +125
+! 9,867
+| +376
+! 10,243
+| +1,073
+! 11,316
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Kate Randell
+! 1,347
+| +37
+! 1,384
+| +212
+! 1,596
+| +95
+! 1,691
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Alisha Minahan
+! 874
+| +63
+! 937
+| +103
+! 1,040
+| +736
+! 1,776
+| +364
+! 2,140
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Australian Family Party|Australian Family]]
+| style="text-align:left;" |Alex Banks
+! 865
+| +97
+! 962
+| +67
+! 1,029
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Frankie Bray
+! 604
+| +61
+! 665
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Real Change SA|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Real Change SA|Real Change]]
+| style="text-align:left;" |Jodi Hutchinson
+! 308
+| colspan="10" | ''Excluded''
+|}
+
+===Lee===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Lee|Lee]]
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Mullighan]]
+|party = Labor SA
+|votes = 11,371
+|percentage = 51.3
+|change = +7.5
+}}
+{{Election box candidate AU party
+|candidate = Jake Hall-Evans
+|party = Liberal SA
+|votes = 7,556
+|percentage = 34.1
+|change = +0.6
+}}
+{{Election box candidate AU party
+|candidate = Andrew Payne
+|party = SA Greens
+|votes = 1,854
+|percentage = 8.4
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = John Moldovan
+|party = Family First 2021
+|votes = 1,403
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box formal
+|votes = 22,184
+|percentage = 97.0
+|change = 
+}}
+{{Election box informal
+|votes = 693
+|percentage = 3.0
+|change =
+}}
+{{Election box turnout
+|votes = 22,877
+|percentage = 88.5
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stephen Mullighan]]
+|party = Labor SA
+|votes = 13,577
+|percentage = 61.2
+|change = +5.9
+}}
+{{Election box candidate AU party
+|candidate = Jake Hall-Evans
+|party = Liberal SA
+|votes = 8,607
+|percentage = 38.8
+|change = −5.9
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +5.9
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Lee
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,093
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Stephen Mullighan]]
+! style="background-color:#bbf3bb" | 11,371
+| +415
+! style="background-color:#bbf3bb" | 11,786
+| +1,791
+! style="background-color:#bbf3bb" | 13,577
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Jake Hall-Evans
+! 7,556
+| +555
+! 8,111
+| +496
+! 8,607
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Andrew Payne
+! 1,854
+| +433
+! 2,287
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |John Moldovan
+! 1,403
+| colspan="4" | ''Excluded''
+|}
+
+===Light===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Light|Light]]
+}}
+{{Election box candidate AU party
+|candidate = [[Tony Piccolo]]
+|party = Labor SA
+|votes = 13,144
+|percentage = 57.5
+|change = +6.4
+}}
+{{Election box candidate AU party
+|candidate = Andrew Williamson
+|party = Liberal SA
+|votes = 5,468
+|percentage = 23.9
+|change = −10.5
+}}
+{{Election box candidate AU party
+|candidate = David Duncan
+|party = One Nation
+|votes = 1,542
+|percentage = 6.8
+|change = +6.8
+}}
+{{Election box candidate AU party
+|candidate = Brett Ferris
+|party = SA Greens
+|votes = 1,506
+|percentage = 6.6
+|change = −0.3
+}}
+{{Election box candidate AU party
+|candidate = Benjamin Hackett
+|party = Family First 2021
+|votes = 1,184
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box formal
+|votes = 22,844
+|percentage = 97.0
+|change = 
+}}
+{{Election box informal
+|votes = 704
+|percentage = 3.0
+|change =
+}}
+{{Election box turnout
+|votes = 23,548
+|percentage = 88.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tony Piccolo]]
+|party = Labor SA
+|votes = 15,873
+|percentage = 69.5
+|change = +11.1
+}}
+{{Election box candidate AU party
+|candidate = Andrew Williamson
+|party = Liberal SA
+|votes = 6,971
+|percentage = 30.5
+|change = −11.1
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +11.1
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Light
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,423
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Tony Piccolo]]
+! style="background-color:#bbf3bb" | 13,144
+| +472
+! style="background-color:#bbf3bb" | 13,616
+| +1,169
+! style="background-color:#bbf3bb" | 14,785
+| +1,088
+! style="background-color:#bbf3bb" | 15,873
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Andrew Williamson
+! 5,468
+| +183
+! 5,651
+| +281
+! 5,932
+| +1,039
+! 6,971
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |David Duncan
+! 1,542
+| +310
+! 1,852
+| +275
+! 2,127
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Brett Ferris
+! 1,506
+| +219
+! 1,725
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Benjamin Hackett
+! 1,184
+| colspan="6" | ''Excluded''
+|}
+
+===MacKillop===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of MacKillop|MacKillop]]
+}}
+{{Election box candidate AU party
+|candidate = [[Nick McBride]]
+|party = Liberal SA
+|votes = 14,623
+|percentage = 62.3
+|change = +6.8
+}}
+{{Election box candidate AU party
+|candidate = Mark Braes
+|party = Labor SA
+|votes = 4,703
+|percentage = 20.0
+|change = +10.0
+}}
+{{Election box candidate AU party
+|candidate = Pam Giehr
+|party = One Nation
+|votes = 1,892
+|percentage = 8.1
+|change = +8.1
+}}
+{{Election box candidate AU party
+|candidate = Dayle Baker
+|party = Family First 2021
+|votes = 1,139
+|percentage = 4.9
+|change = +4.9
+}}
+{{Election box candidate AU party
+|candidate = Jonathan Pietzsch
+|party = Nationals SA
+|votes = 1,109
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box formal
+|votes = 23,466
+|percentage = 96.5
+|change = 
+}}
+{{Election box informal
+|votes = 851
+|percentage = 3.5
+|change =
+}}
+{{Election box turnout
+|votes = 24,317
+|percentage = 89.4
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nick McBride]]
+|party = Liberal SA
+|votes = 17,048
+|percentage = 72.6
+|change = −2.6
+}}
+{{Election box candidate AU party
+|candidate = Mark Braes
+|party = Labor SA
+|votes = 6,418
+|percentage = 27.4
+|change = +2.6
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −2.6
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: MacKillop
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,734
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Nick McBride]]
+! style="background-color:#bbf3bb" | 14,623
+| +457
+! style="background-color:#bbf3bb" | 15,080
+| +519
+! style="background-color:#bbf3bb" | 15,599
+| +1,449
+! style="background-color:#bbf3bb" | 17,048
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Mark Braes
+! 4,703
+| +102
+! 4,805
+| +416
+! 5,221
+| +1,197
+! 6,418
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Pam Giehr
+! 1,892
+| +189
+! 2,081
+| +565
+! 2,646
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Dayle Baker
+! 1,139
+| +361
+! 1,500
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |Jonathan Pietzsch
+! 1,109
+| colspan="6" | ''Excluded''
+|}
+
+===Mawson===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Mawson|Mawson]]
+}}
+{{Election box candidate AU party
+|candidate = [[Leon Bignell]]
+|party = Labor SA
+|votes = 12,288
+|percentage = 51.2
+|change = +15.8
+}}
+{{Election box candidate AU party
+|candidate = Amy Williams
+|party = Liberal SA
+|votes = 6,724
+|percentage = 28.0
+|change = −6.6
+}}
+{{Election box candidate AU party
+|candidate = Jason Garrood
+|party = SA Greens
+|votes = 2,126
+|percentage = 8.9
+|change = +0.7
+}}
+{{Election box candidate AU party
+|candidate = Jennifer Game
+|party = One Nation
+|votes = 1,574
+|percentage = 6.6
+|change = +6.6
+}}
+{{Election box candidate AU party
+|candidate = Steve Campbell
+|party = Animal Justice
+|votes = 574
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|candidate = Lynton Barry
+|party = Family First 2021
+|votes = 443
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|candidate = Peter Ieraci
+|party = Australian Family
+|votes = 279
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 24,008
+|percentage = 97.0
+|change = 
+}}
+{{Election box informal
+|votes = 745
+|percentage = 3.0
+|change =
+}}
+{{Election box turnout
+|votes = 24,753
+|percentage = 90.0
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Leon Bignell]]
+|party = Labor SA
+|votes = 15,322
+|percentage = 63.8
+|change = +13.1
+}}
+{{Election box candidate AU party
+|candidate = Amy Williams
+|party = Liberal SA
+|votes = 8,686
+|percentage = 36.2
+|change = −13.1
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +13.1
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Mawson
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,005
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Leon Bignell]]
+! style="background-color:#bbf3bb" | 12,288
+| +19
+! style="background-color:#bbf3bb" | 12,307
+| +75
+! style="background-color:#bbf3bb" | 12,382
+| +185
+! style="background-color:#bbf3bb" | 12,567
+| +410
+! style="background-color:#bbf3bb" | 12,977
+| +2,345
+! style="background-color:#bbf3bb" | 15,322
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Amy Williams
+! 6,724
+| +16
+! 6,740
+| +119
+! 6,859
+| +64
+! 6,923
+| +837
+! 7,760
+| +926
+! 8,686
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Jason Garrood
+! 2,126
+| +25
+! 2,151
+| +70
+! 2,221
+| +270
+! 2,491
+| +780
+! 3,271
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Jennifer Game
+! 1,574
+| +84
+! 1,658
+| +202
+! 1,860
+| +167
+! 2,027
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Steve Campbell
+! 574
+| +12
+! 586
+| +100
+! 686
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Lynton Barry
+! 443
+| +123
+! 566
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Australian Family Party|Australian Family]]
+| style="text-align:left;" |Peter Ieraci
+! 279
+| colspan="10" | ''Excluded''
+|}
+
+===Morialta===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Morialta|Morialta]]
+}}
+{{Election box candidate AU party
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|party = Liberal SA
+|votes = 10,935
+|percentage = 46.2
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Matthew Marozzi
+|party = Labor SA
+|votes = 8,545
+|percentage = 36.1
+|change = +11.7
+}}
+{{Election box candidate AU party
+|candidate = Alex Dinovitser
+|party = SA Greens
+|votes = 2,441
+|percentage = 10.3
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Nick Zollo
+|party = Family First 2021
+|votes = 1,763
+|percentage = 7.4
+|change = +7.4
+}}
+{{Election box formal
+|votes = 23,684
+|percentage = 96.9
+|change = 
+}}
+{{Election box informal
+|votes = 756
+|percentage = 3.1
+|change =
+}}
+{{Election box turnout
+|votes = 24,440
+|percentage = 91.6
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|party = Liberal SA
+|votes = 12,165
+|percentage = 51.4
+|change = −8.0
+}}
+{{Election box candidate AU party
+|candidate = Matthew Marozzi
+|party = Labor SA
+|votes = 11,519
+|percentage = 48.6
+|change = +8.0
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −8.0
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Morialta
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,843
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[John Gardner (Australian politician)|John Gardner]]
+! 10,935
+| +695
+! 11,630
+| +535
+! style="background-color:#bbf3bb" | 12,165
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Matthew Marozzi
+! 8,545
+| +698
+! 9,243
+| +2,276
+! 11,519
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Alex Dinovitser
+! 2,441
+| +370
+! 2,811
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Nick Zollo
+! 1,763
+| colspan="4" | ''Excluded''
+|}
+
+===Morphett===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Morphett|Morphett]]
+}}
+{{Election box candidate AU party
+|candidate = [[Stephen Patterson]]
+|party = Liberal SA
+|votes = 11,730
+|percentage = 51.7
+|change = +8.4
+}}
+{{Election box candidate AU party
+|candidate = Cameron Hurst
+|party = Labor SA
+|votes = 8,086
+|percentage = 35.6
+|change = +10.0
+}}
+{{Election box candidate AU party
+|candidate = Autumn Slavin
+|party = SA Greens
+|votes = 2,881
+|percentage = 12.7
+|change = +7.3
+}}
+{{Election box formal
+|votes = 22,697
+|percentage = 97.5
+|change = 
+}}
+{{Election box informal
+|votes = 583
+|percentage = 2.5
+|change =
+}}
+{{Election box turnout
+|votes = 23,280
+|percentage = 88.8
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Stephen Patterson]]
+|party = Liberal SA
+|votes = 12,380
+|percentage = 54.5
+|change = −6.4
+}}
+{{Election box candidate AU party
+|candidate = Cameron Hurst
+|party = Labor SA
+|votes = 10,317
+|percentage = 45.5
+|change = +6.4
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −6.4
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Morphett
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,349
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Stephen Patterson]]
+! style="background-color:#bbf3bb" | 11,730
+| +650
+! style="background-color:#bbf3bb" | 12,380
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Cameron Hurst
+! 8,086
+| +2,231
+! 10,317
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Autumn Slavin
+! 2,881
+| colspan="2" | ''Excluded''
+|}
+
+===Mount Gambier===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Mount Gambier|Mount Gambier]]
+}}
+{{Election box candidate AU party
+|candidate = [[Troy Bell (politician)|Troy Bell]]
+|party = Independent
+|votes = 10,135
+|percentage = 45.7
+|change = +7.0
+}}
+{{Election box candidate AU party
+|candidate = [[Ben Hood]]
+|party = Liberal SA
+|votes = 6,433
+|percentage = 29.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Katherine Davies
+|party = Labor SA
+|votes = 4,578
+|percentage = 20.6
+|change = +10.8
+}}
+{{Election box candidate AU party
+|candidate = Peter Heaven
+|party = Family First 2021
+|votes = 1,032
+|percentage = 4.7
+|change = +4.7
+}}
+{{Election box formal
+|votes = 22,178
+|percentage = 97.0
+|change = 
+}}
+{{Election box informal
+|votes = 689
+|percentage = 3.0
+|change =
+}}
+{{Election box turnout
+|votes = 22,867
+|percentage = 89.3
+|change =
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[Ben Hood]]
+|party = Liberal SA
+|votes = 14,139
+|percentage = 63.8
+|change = −4.7
+}}
+{{Election box candidate AU party
+|candidate = Katherine Davies
+|party = Labor SA
+|votes = 8,039
+|percentage = 36.2
+|change = +4.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Troy Bell (politician)|Troy Bell]]
+|party = Independent
+|votes = 14,001
+|percentage = 63.1
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = [[Ben Hood]]
+|party = Liberal SA
+|votes = 8,177
+|percentage = 36.9
+|change = −2.9
+}}
+{{Election box hold AU party
+|winner = Independent
+|swing = +2.9
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Mount Gambier
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,090
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |[[Troy Bell (politician)|Troy Bell]]
+! 10,135
+| +505
+! 10,640
+| +3,361
+! style="background-color:#bbf3bb" | 14,001
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Ben Hood]]
+! 6,433
+| +284
+! 6,717
+| +1,460
+! 8,177
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Katherine Davies
+! 4,578
+| +243
+! 4,821
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Peter Heaven
+! 1,032
+| colspan="4" | ''Excluded''
+|}
+
+===Narungga===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Narungga|Narungga]]
+}}
+{{Election box candidate AU party
+|candidate = [[Fraser Ellis]]
+|party = Independent
+|votes = 7,139
+|percentage = 32.5
+|change = +32.5
+}}
+{{Election box candidate AU party
+|candidate = Tom Michael
+|party = Liberal SA
+|votes = 6,327
+|percentage = 28.8
+|change = −18.4
+}}
+{{Election box candidate AU party
+|candidate = Mark Paull
+|party = Labor SA
+|votes = 4,427
+|percentage = 20.2
+|change = +4.1
+}}
+{{Election box candidate AU party
+|candidate = Dianah Walter
+|party = Independent
+|votes = 1,826
+|percentage = 8.3
+|change = +8.3
+}}
+{{Election box candidate AU party
+|candidate = Kerry White
+|party = One Nation
+|votes = 1,183
+|percentage = 5.4
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = Wendy Leanne Joyce
+|party = Family First 2021
+|votes = 770
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|candidate = Ashley Wright
+|party = Nationals SA
+|votes = 283
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 21,955
+|percentage = 95.7
+|change = 
+}}
+{{Election box informal
+|votes = 995
+|percentage = 4.3
+|change =
+}}
+{{Election box turnout
+|votes = 22,950
+|percentage = 91.4
+|change =
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = Tom Michael
+|party = Liberal SA
+|votes = 14,035
+|percentage = 63.9
+|change = −4.3
+}}
+{{Election box candidate AU party
+|candidate = Mark Paull
+|party = Labor SA
+|votes = 7,920
+|percentage = 36.1
+|change = +4.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Fraser Ellis]]
+|party = Independent
+|votes = 12,808
+|percentage = 58.3
+|change = +58.3
+}}
+{{Election box candidate AU party
+|candidate = Tom Michael
+|party = Liberal SA
+|votes = 9,147
+|percentage = 41.7
+|change = −26.6
+}}
+{{Election box hold AU party
+|winner = Independent
+|swing = No
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Narungga
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,978
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |[[Fraser Ellis]]
+! 7,139
+| +51
+! 7,190
+| +268
+! 7,458
+| +502
+! 7,960
+| +1,135
+! 9,096
+| +3,713
+! style="background-color:#bbf3bb" | 12,808
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Tom Michael
+! 6,327
+| +120
+! 6,447
+| +85
+! 6,532
+| +165
+! 6,697
+| +524
+! 7,221
+| +1,926
+! 9,147
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Mark Paull
+! 4,427
+| +19
+! 4,446
+| +124
+! 4,570
+| +200
+! 4,770
+| +869
+! 5,639
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Dianah Walter
+! 1,826
+| +46
+! 1,872
+| +112
+! 1,984
+| +544
+! 2,528
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Kerry White
+! 1,183
+| +30
+! 1,213
+| +198
+! 1,411
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Wendy Leanne Joyce
+! 770
+| +17
+! 787
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |Ashley Wright
+! 283
+| colspan="10" | ''Excluded''
+|}
+
+===Newland===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Newland|Newland]]
+}}
+{{Election box candidate AU party
+|candidate = [[Olivia Savvas]]
+|party = Labor SA
+|votes = 8,599
+|percentage = 36.9
+|change = +3.7
+}}
+{{Election box candidate AU party
+|candidate = [[Richard Harvey (politician)|Richard Harvey]]
+|party = Liberal SA
+|votes = 8,076
+|percentage = 34.6
+|change = +0.5
+}}
+{{Election box candidate AU party
+|candidate = [[Frances Bedford]]
+|party = Independent
+|votes = 2,861
+|percentage = 12.3
+|change = +6.8
+}}
+{{Election box candidate AU party
+|candidate = Adla Mattiske
+|party = SA Greens
+|votes = 1,344
+|percentage = 5.8
+|change = +0.2
+}}
+{{Election box candidate AU party
+|candidate = Hayley Marley-Duncan
+|party = One Nation
+|votes = 885
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = Brett Green
+|party = Family First 2021
+|votes = 844
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|candidate = David Sherlock
+|party = Animal Justice
+|votes = 351
+|percentage = 1.5
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Dan Casey
+|party = Australian Family
+|votes = 225
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Kate Simpson
+|party = Real Change SA
+|votes = 147
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 23,332
+|percentage = 95.6
+|change = 
+}}
+{{Election box informal
+|votes = 1,076
+|percentage = 4.4
+|change =
+}}
+{{Election box turnout
+|votes = 24,408
+|percentage = 90.9
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Olivia Savvas]]
+|party = Labor SA
+|votes = 12,916
+|percentage = 55.4
+|change = +5.4
+}}
+{{Election box candidate AU party
+|candidate = [[Richard Harvey (politician)|Richard Harvey]]
+|party = Liberal SA
+|votes = 10,416
+|percentage = 44.6
+|change = −5.4
+}}
+{{Election box gain AU party
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +5.4
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Newland
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,667
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Olivia Savvas]]
+! 8,599
+| +13
+! 8,612
+| +12
+! 8,624
+| +55
+! 8,679
+| +88
+! 8,767
+| +518
+! 9,285
+| +1,026
+! 10,311
+| +2,605
+! style="background-color:#bbf3bb" | 12,916
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Richard Harvey (politician)|Richard Harvey]]
+! 8,076
+| +6
+! 8,082
+| +12
+! 8,094
+| +48
+! 8,142
+| +123
+! 8,265
+| +351
+! 8,616
+| +265
+! 8,881
+| +1,535
+! 10,416
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |[[Frances Bedford]]
+! 2,861
+| +21
+! 2,882
+| +28
+! 2,910
+| +47
+! 2,957
+| +276
+! 3,233
+| +436
+! 3,669
+| +471
+! 4,140
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Adla Mattiske
+! 1,344
+| +27
+! 1,371
+| +7
+! 1,378
+| +138
+! 1,516
+| +46
+! 1,562
+| +200
+! 1,762
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Hayley Marley-Duncan
+! 885
+| +9
+! 894
+| +47
+! 941
+| +33
+! 974
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Brett Green
+! 844
+| +29
+! 873
+| +119
+! 992
+| +72
+! 1,064
+| +441
+! 1,505
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |David Sherlock
+! 351
+| +36
+! 387
+| +6
+! 393
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Australian Family Party|Australian Family]]
+| style="text-align:left;" |Dan Casey
+! 225
+| +6
+! 231
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|Real Change SA|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Real Change SA|Real Change]]
+| style="text-align:left;" |Kate Simpson
+! 147
+| colspan="14" | ''Excluded''
+|}
+
+===Playford===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Playford|Playford]]
+}}
+{{Election box candidate AU party
+|candidate = [[John Fulbrook]]
+|party = Labor SA
+|votes = 11,922
+|percentage = 53.5
+|change = +3.1
+}}
+{{Election box candidate AU party
+|candidate = Hemant Dave
+|party = Liberal SA
+|votes = 5,511
+|percentage = 24.7
+|change = +6.8
+}}
+{{Election box candidate AU party
+|candidate = David Wright
+|party = SA Greens
+|votes = 2,118
+|percentage = 9.5
+|change = +4.6
+}}
+{{Election box candidate AU party
+|candidate = Rojan Jose
+|party = Family First 2021
+|votes = 1,773
+|percentage = 8.0
+|change = +8.0
+}}
+{{Election box candidate AU party
+|candidate = Shane Quinn
+|party = Independent
+|votes = 973
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box formal
+|votes = 22,297
+|percentage = 95.7
+|change = 
+}}
+{{Election box informal
+|votes = 1,011
+|percentage = 4.3
+|change =
+}}
+{{Election box turnout
+|votes = 23,308
+|percentage = 87.4
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[John Fulbrook]]
+|party = Labor SA
+|votes = 14,777
+|percentage = 66.3
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Hemant Dave
+|party = Liberal SA
+|votes = 7,520
+|percentage = 33.7
+|change = +2.7
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = −2.7
+}}
+{{Election box end}}
+
+===Port Adelaide===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Port Adelaide|Port Adelaide]]
+}}
+{{Election box candidate AU party
+|candidate = [[Susan Close]]
+|party = Labor SA
+|votes = 14,074
+|percentage = 58.3
+|change = +10.4
+}}
+{{Election box candidate AU party
+|candidate = Chad McLaren
+|party = Liberal SA
+|votes = 5,448
+|percentage = 22.6
+|change = +4.0
+}}
+{{Election box candidate AU party
+|candidate = Jim Moss
+|party = SA Greens
+|votes = 2,471
+|percentage = 10.2
+|change = +4.4
+}}
+{{Election box candidate AU party
+|candidate = Lucia Snelling
+|party = Family First 2021
+|votes = 1,204
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Adrian Romeo
+|party = Animal Justice
+|votes = 945
+|percentage = 3.9
+|change = +0.0
+}}
+{{Election box formal
+|votes = 24,142
+|percentage = 96.6
+|change = 
+}}
+{{Election box informal
+|votes = 850
+|percentage = 3.4
+|change =
+}}
+{{Election box turnout
+|votes = 24,992
+|percentage = 88.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Susan Close]]
+|party = Labor SA
+|votes = 17,335
+|percentage = 71.8
+|change = +5.0
+}}
+{{Election box candidate AU party
+|candidate = Chad McLaren
+|party = Liberal SA
+|votes = 6,807
+|percentage = 28.2
+|change = −5.0
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +5.0
+}}
+{{Election box end}}
+
+===Ramsay===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Ramsay|Ramsay]]
+}}
+{{Election box candidate AU party
+|candidate = [[Zoe Bettison]]
+|party = Labor SA
+|votes = 13,401
+|percentage = 60.0
+|change = +9.8
+}}
+{{Election box candidate AU party
+|candidate = Nicholas Charles
+|party = Liberal SA
+|votes = 4,780
+|percentage = 21.4
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Rolando See
+|party = Family First 2021
+|votes = 2,556
+|percentage = 11.4
+|change = +11.4
+}}
+{{Election box candidate AU party
+|candidate = Dominique Lock
+|party = SA Greens
+|votes = 1,598
+|percentage = 7.2
+|change = +1.3
+}}
+{{Election box formal
+|votes = 22,335
+|percentage = 95.8
+|change = 
+}}
+{{Election box informal
+|votes = 968
+|percentage = 4.2
+|change =
+}}
+{{Election box turnout
+|votes = 23,303
+|percentage = 83.8
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Zoe Bettison]]
+|party = Labor SA
+|votes = 15,620
+|percentage = 69.9
+|change = +1.4
+}}
+{{Election box candidate AU party
+|candidate = Nicholas Charles
+|party = Liberal SA
+|votes = 6,715
+|percentage = 30.1
+|change = −1.4
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +1.4
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Ramsay
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,168
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Zoe Bettison]]
+! 13,401
+| +886
+! 14,287
+| +1,333
+! style="background-color:#bbf3bb" | 15,620
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Nicholas Charles
+! 4,780
+| +214
+! 4,994
+| +1,721
+! 6,715
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]] 
+| style="text-align:left;" |Roland See
+! 2,556
+| +498
+! 3,054
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Dominique Lock
+! 1,598
+| colspan="4" | ''Excluded''
+|}
+
+===Reynell===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Reynell|Reynell]]
+}}
+{{Election box candidate AU party
+|candidate = [[Katrine Hildyard]]
+|party = Labor SA
+|votes = 12,458
+|percentage = 54.5
+|change = +10.7
+}}
+{{Election box candidate AU party
+|candidate = Patrick Moller
+|party = Liberal SA
+|votes = 5,639
+|percentage = 24.7
+|change = −1.7
+}}
+{{Election box candidate AU party
+|candidate = Lisa Adams
+|party = SA Greens
+|votes = 2,516
+|percentage = 11.0
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Radosav Jovanovic
+|party = Family First 2021
+|votes = 2,237
+|percentage = 9.8
+|change = +9.8
+}}
+{{Election box formal
+|votes = 22,850
+|percentage = 96.2
+|change = 
+}}
+{{Election box informal
+|votes = 902
+|percentage = 3.8
+|change =
+}}
+{{Election box turnout
+|votes = 23,752
+|percentage = 87.4
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Katrine Hildyard]]
+|party = Labor SA
+|votes = 15,249
+|percentage = 66.7
+|change = +7.3
+}}
+{{Election box candidate AU party
+|candidate = Patrick Moller
+|party = Liberal SA
+|votes = 7,601
+|percentage = 33.3
+|change = −7.3
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +7.3
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Reynell
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,426
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Katrine Hildyard]]
+! 12,458
+| +470
+! 12,928
+| +2,321
+! style="background-color:#bbf3bb" | 15,249
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Patrick Moller
+! 5,639
+| +956
+! 6,595
+| +1,006
+! 7,601
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Lisa Adams
+! 2,516
+| +811
+! 3,327
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Radosav Jovanovic
+! 2,237
+| colspan="4" | ''Excluded''
+|}
+
+===Schubert===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Schubert|Schubert]]
+}}
+{{Election box candidate AU party
+|candidate = [[Ashton Hurn]]
+|party = Liberal SA
+|votes = 12,580
+|percentage = 51.4
+|change = +2.1
+}}
+{{Election box candidate AU party
+|candidate = Connor Watson
+|party = Labor SA
+|votes = 5,557
+|percentage = 22.7
+|change = +1.9
+}}
+{{Election box candidate AU party
+|candidate = Beverley Morris
+|party = SA Greens
+|votes = 2,493
+|percentage = 10.2
+|change = +4.8
+}}
+{{Election box candidate AU party
+|candidate = Phill Mueller
+|party = One Nation
+|votes = 1,658
+|percentage = 6.8
+|change = +6.8
+}}
+{{Election box candidate AU party
+|candidate = Alfred Gerhard
+|party = Family First 2021
+|votes = 934
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|candidate = Lea Rebane
+|party = Independent
+|votes = 707
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|candidate = Bruce Preece
+|party = Nationals SA
+|votes = 522
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box formal
+|votes = 24,451
+|percentage = 96.2
+|change = 
+}}
+{{Election box informal
+|votes = 960
+|percentage = 3.8
+|change =
+}}
+{{Election box turnout
+|votes = 25,411
+|percentage = 92.7
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Ashton Hurn]]
+|party = Liberal SA
+|votes = 15,124
+|percentage = 61.9
+|change = −3.8
+}}
+{{Election box candidate AU party
+|candidate = Connor Watson
+|party = Labor SA
+|votes = 9,327
+|percentage = 38.1
+|change = +3.8
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −3.8
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Schubert
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,226
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Ashton Hurn]]
+! 12,580
+| +226
+! 12,806
+| +114
+! 12,920
+| +239
+! 13,159
+| +1,107
+! 14,266
+| +858
+! style="background-color:#bbf3bb" | 15,124
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Connor Watson
+! 5,557
+| +32
+! 5,589
+| +156
+! 5,745
+| +139
+! 5,884
+| +552
+! 6,436
+| +2,891
+! 9,327
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Beverley Morris
+! 2,493
+| +70
+! 2,563
+| +219
+! 2,782
+| +245
+! 3,027
+| +722
+! 3,749
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Phill Mueller
+! 1,658
+| +71
+! 1,729
+| +123
+! 1,852
+| +529
+! 2,381
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Alfred Gerhard
+! 934
+| +85
+! 1,019
+| +133
+! 1,152
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Lea Rebane
+! 707
+| +38
+! 745
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| style="text-align:left;" |Bruce Preece
+! 522
+| colspan="10" | ''Excluded''
+|}
+
+===Stuart===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Stuart|Stuart]]
+}}
+{{Election box candidate AU party
+|candidate = [[Geoff Brock]]
+|party = Independent
+|votes = 10,396
+|percentage = 48.5
+|change = +13.8
+}}
+{{Election box candidate AU party
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 6,079
+|percentage = 28.3
+|change = −15.9
+}}
+{{Election box candidate AU party
+|candidate = Andrew Wright
+|party = Labor SA
+|votes = 3,124
+|percentage = 14.6
+|change = −0.8
+}}
+{{Election box candidate AU party
+|candidate = David Stone
+|party = One Nation
+|votes = 1,192
+|percentage = 5.5
+|change = +5.5
+}}
+{{Election box candidate AU party
+|candidate = Beth Leese
+|party = SA Greens
+|votes = 660
+|percentage = 3.1
+|change = −1.0
+}}
+{{Election box formal
+|votes = 21,451
+|percentage = 97.6
+|change = 
+}}
+{{Election box informal
+|votes = 525
+|percentage = 2.4
+|change =
+}}
+{{Election box turnout
+|votes = 21,976
+|percentage = 87.0
+|change =
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = Andrew Wright
+|party = Labor SA
+|votes = 10,900
+|percentage = 50.8 
+|change = +14.7
+}}
+{{Election box candidate AU party
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 10,551
+|percentage = 49.2
+|change = −14.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|candidate = [[Geoff Brock]]
+|party = Independent
+|votes = 14,403
+|percentage = 67.1
+|change = +67.1
+}}
+{{Election box candidate AU party
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 7,048
+|percentage = 32.9
+|change = −28.7
+}}
+{{Election box gain AU party
+|winner = Independent
+|loser = Liberal SA
+|swing = No
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Stuart
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,726
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |[[Geoff Brock]]
+! 10,396
+| +260
+! 10,656
+| +667
+! 11,323
+| +3,080
+! style="background-color:#bbf3bb" | 14,403
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[Dan van Holst Pellekaan]]
+! 6,079
+| +101
+! 6,180
+| +265
+! 6,445
+| +603
+! 7,048
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Andrew Wright
+! 3,124
+| +220
+! 3,344
+| +339
+! 3,683
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |David Stone
+! 1,192
+| +79
+! 1,271
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Beth Leese
+! 660
+| colspan="6" | ''Excluded''
+|}
+
+===Taylor===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Taylor|Taylor]]
+}}
+{{Election box candidate AU party
+|candidate = [[Nick Champion]]
+|party = Labor SA
+|votes = 11,752
+|percentage = 53.4
+|change = +8.1
+}}
+{{Election box candidate AU party
+|candidate = Shawn Lock
+|party = Liberal SA
+|votes = 4,629
+|percentage = 21.1
+|change = +0.8
+}}
+{{Election box candidate AU party
+|candidate = Michelle Crowley
+|party = One Nation
+|votes = 1,934
+|percentage = 8.8
+|change = +8.8
+}}
+{{Election box candidate AU party
+|candidate = Gary Balfort
+|party = Family First 2021
+|votes = 1,695
+|percentage = 7.7
+|change = +7.7
+}}
+{{Election box candidate AU party
+|candidate = John Wishart
+|party = SA Greens
+|votes = 1,314
+|percentage = 6.0
+|change = −1.0
+}}
+{{Election box candidate AU party
+|candidate = Rita Kuhlmann
+|party = Independent
+|votes = 668
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal
+|votes = 21,992
+|percentage = 94.8
+|change = 
+}}
+{{Election box informal
+|votes = 1,204
+|percentage = 5.2
+|change =
+}}
+{{Election box turnout
+|votes = 23,196
+|percentage = 83.6
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Nick Champion]]
+|party = Labor SA
+|votes = 15,319
+|percentage = 69.7
+|change = +7.8
+}}
+{{Election box candidate AU party
+|candidate = Shawn Lock
+|party = Liberal SA
+|votes = 6,673
+|percentage = 30.3
+|change = −7.8
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +7.8
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Taylor
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,997
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Nick Champion]]
+! 11,752
+| +129
+! 11,881
+| +787
+! 12,668
+| +475
+! 13,143
+| +2,176
+! style="background-color:#bbf3bb" | 15,319
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Shawn Lock
+! 4,629
+| +52
+! 4,681
+| +135
+! 4,816
+| +400
+! 5,216
+| +1,457
+! 6,673
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Pauline Hanson's One Nation|One Nation]]
+| style="text-align:left;" |Michelle Crowley
+! 1,934
+| +130
+! 2,064
+| +94
+! 2,158
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]] 
+| style="text-align:left;" |Gary Balfort
+! 1,695
+| +171
+! 1,866
+| +484x
+! 2,350
+| +1,283
+! 3,633
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |John Wishart
+! 1,314
+| +186
+! 1,500
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Rita Kuhlmann
+! 668
+| colspan="8" | ''Excluded''
+|}
+
+===Torrens===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Torrens|Torrens]]
+}}
+{{Election box candidate AU party
+|candidate = [[Dana Wortley]]
+|party = Labor SA
+|votes = 11,732
+|percentage = 48.6
+|change = +5.3
+}}
+{{Election box candidate AU party
+|candidate = Ursula Henderson
+|party = Liberal SA
+|votes = 8,114
+|percentage = 33.6
+|change = −3.2
+}}
+{{Election box candidate AU party
+|candidate = Lazaras Panayiotou
+|party = SA Greens
+|votes = 2,559
+|percentage = 10.6
+|change = +3.3
+}}
+{{Election box candidate AU party
+|candidate = Mervin Joshua
+|party = Family First 2021
+|votes = 1,737
+|percentage = 7.2
+|change = +7.2
+}}
+{{Election box formal
+|votes = 24,142
+|percentage = 96.9
+|change = 
+}}
+{{Election box informal
+|votes = 772
+|percentage = 3.1
+|change =
+}}
+{{Election box turnout
+|votes = 24,914
+|percentage = 88.4
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Dana Wortley]]
+|party = Labor SA
+|votes = 14,475
+|percentage = 60.0
+|change = +4.3
+}}
+{{Election box candidate AU party
+|candidate = Ursula Henderson
+|party = Liberal SA
+|votes = 9,667
+|percentage = 40.0
+|change = −4.3
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +4.3
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Torrens
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,072
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Dana Wortley]]
+! 11,732
+| +334
+! 12,066
+| +2,409
+! style="background-color:#bbf3bb" | 14,475
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Ursula Henderson
+! 8,114
+| +963
+! 9,077
+| +590
+! 9,667
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Lazaras Panayiotou
+! 2,559
+| +440
+! 2,999
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Mervin Joshua
+! 1,737
+| colspan="4" | ''Excluded''
+|}
+
+===Unley===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Unley|Unley]]
+}}
+{{Election box candidate AU party
+|candidate = [[David Pisoni]]
+|party = Liberal SA
+|votes = 12,019
+|percentage = 49.2
+|change = −2.7
+}}
+{{Election box candidate AU party
+|candidate = Ryan Harrison
+|party = Labor SA
+|votes = 7,825
+|percentage = 32.1
+|change = +8.8
+}}
+{{Election box candidate AU party
+|candidate = Georgie Hart
+|party = SA Greens
+|votes = 4,577
+|percentage = 18.7
+|change = +9.6
+}}
+{{Election box formal
+|votes = 24,421
+|percentage = 98.2
+|change = 
+}}
+{{Election box informal
+|votes = 439
+|percentage = 1.8
+|change =
+}}
+{{Election box turnout
+|votes = 24,860
+|percentage = 90.1
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[David Pisoni]]
+|party = Liberal SA
+|votes = 12,737
+|percentage = 52.2
+|change = −9.4
+}}
+{{Election box candidate AU party
+|candidate = Ryan Harrison
+|party = Labor SA
+|votes = 11,684
+|percentage = 47.8
+|change = +9.4
+}}
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −9.4
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Unley
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,211
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |[[David Pisoni]]
+! 12,019
+| +718
+! style="background-color:#bbf3bb" | 12,737
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |Ryan Harrison
+! 7,825
+| +3,859
+! 11,684
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Georgie Hart
+! 4,577
+| colspan="2" | ''Excluded''
+|}
+
+===Waite===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Waite|Waite]]
+}}
+{{Election box candidate AU party
+|candidate = [[Catherine Hutchesson]]
+|party = Labor SA
+|votes = 6,698
+|percentage = 26.6
+|change = +2.5
+}}
+{{Election box candidate AU party
+|candidate = Alexander Hyde
+|party = Liberal SA
+|votes = 6,509
+|percentage = 25.8
+|change = −18.7
+}}
+{{Election box candidate AU party
+|candidate = [[Sam Duluk]]
+|party = Independent
+|votes = 4,949
+|percentage = 19.7
+|change = +19.7
+}}
+{{Election box candidate AU party
+|candidate = Heather Holmes-Ross
+|party = Independent
+|votes = 3,665
+|percentage = 14.6
+|change = +14.6
+}}
+{{Election box candidate AU party
+|candidate = Brendan White
+|party = SA Greens
+|votes = 2,872
+|percentage = 11.4
+|change = +0.9
+}}
+{{Election box candidate AU party
+|candidate = Ben Freeling
+|party = Animal Justice
+|votes = 482
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box formal
+|votes = 25,175
+|percentage = 97.6
+|change = 
+}}
+{{Election box informal
+|votes = 607
+|percentage = 2.4
+|change =
+}}
+{{Election box turnout
+|votes = 25,782
+|percentage = 92.6
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Catherine Hutchesson]]
+|party = Labor SA
+|votes = 13,597
+|percentage = 54.0
+|change = +11.4
+}}
+{{Election box candidate AU party
+|candidate = Alexander Hyde
+|party = Liberal SA
+|votes = 11,578
+|percentage = 46.0
+|change = −11.4
+}}
+{{Election box gain AU party
+|winner = Labor SA
+|loser = Liberal SA
+|swing = +11.4
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Waite
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,588
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Catherine Hutchesson|Catherine Hutchesson]]
+! 6,698
+| +65
+! 6,763
+| +1,321
+! 8,084
+| +3,281
+! 11,365
+| +2,232
+! style="background-color:#bbf3bb" | 13,597
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Alexander Hyde
+! 6,509
+| +42
+! 6,551
+| +152
+! 6,703
+| +652
+! 7,355
+| 4,223
+! 11,578
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |[[Sam Duluk|Sam Duluk]]
+! 4,949
+| +81
+! 5,030
+| +252
+! 5,282
+| +1,173
+! 6,455
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left;" |Heather Holmes-Ross
+! 3,665
+| +109
+! 3,774
+| +1,332
+! 5,106
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Brendan White
+! 2,872
+| +185
+! 3,057
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left;" |Ben Freeling
+! 482
+| colspan="8" | ''Excluded''
+|}
+
+===West Torrens===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of West Torrens|West Torrens]]
+}}
+{{Election box candidate AU party
+|candidate = [[Tom Koutsantonis]]
+|party = Labor SA
+|votes = 12,496
+|percentage = 54.9
+|change = +4.3
+}}
+{{Election box candidate AU party
+|candidate = Helika Cruz
+|party = Liberal SA
+|votes = 6,353
+|percentage = 27.9
+|change = −2.4
+}}
+{{Election box candidate AU party
+|candidate = Peta-Anne Louth
+|party = SA Greens
+|votes = 3,919
+|percentage = 17.2
+|change = +5.8
+}}
+{{Election box formal
+|votes = 22,768
+|percentage = 97.0
+|change = 
+}}
+{{Election box informal
+|votes = 708
+|percentage = 3.0
+|change =
+}}
+{{Election box turnout
+|votes = 23,476
+|percentage = 89.2
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Tom Koutsantonis]]
+|party = Labor SA
+|votes = 15,654
+|percentage = 68.8
+|change = +4.5
+}}
+{{Election box candidate AU party
+|candidate = Helika Cruz
+|party = Liberal SA
+|votes = 7,114
+|percentage = 31.2
+|change = −4.5
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +4.5
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: West Torrens
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,385
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Tom Koutsantonis]]
+! 12,496
+| +3,158
+! style="background-color:#bbf3bb" | 15,654
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Helika Cruz
+! 6,353
+| +761
+! 7,114
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Alexandra McGee
+! 3,919
+| colspan="2" | ''Excluded''
+|}
+
+===Wright===
+{{Election box begin
+|title = [[2022 South Australian state election]]: [[Electoral district of Wright|Wright]]
+}}
+{{Election box candidate AU party
+|candidate = [[Blair Boyer]]
+|party = Labor SA
+|votes = 12,231
+|percentage = 52.0
+|change = +14.1
+}}
+{{Election box candidate AU party
+|candidate = Graham Reynolds
+|party = Liberal SA
+|votes = 7,550
+|percentage = 32.1
+|change = +1.0
+}}
+{{Election box candidate AU party
+|candidate = Alexandra McGee
+|party = SA Greens
+|votes = 2,001
+|percentage = 8.5
+|change = +2.7
+}}
+{{Election box candidate AU party
+|candidate = Kym Nancarrow
+|party = Family First 2021
+|votes = 1,737
+|percentage = 7.4
+|change = +7.4
+}}
+{{Election box formal
+|votes = 23,519
+|percentage = 97.2
+|change = 
+}}
+{{Election box informal
+|votes = 670
+|percentage = 2.8
+|change =
+}}
+{{Election box turnout
+|votes = 24,189
+|percentage = 90.7
+|change =
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Blair Boyer]]
+|party = Labor SA
+|votes = 14,548
+|percentage = 61.9
+|change = +8.8
+}}
+{{Election box candidate AU party
+|candidate = Graham Reynolds
+|party = Liberal SA
+|votes = 8,971
+|percentage = 38.1
+|change = −8.8
+}}
+{{Election box hold AU party
+|winner = Labor SA
+|swing = +8.8
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center"
+|+Distribution of preferences: Wright
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:5em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+|-
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+! style="width:5em" | Dist.
+! style="width:5em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,760
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| style="text-align:left;" |[[Blair Boyer]]
+! 12,231
+| +398
+! 12,629
+| +1,919
+! style="background-color:#bbf3bb" | 14,548
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left;" |Graham Reynolds
+! 7,550
+| +859
+! 8,409
+| +562
+! 8,971
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| style="text-align:left;" |Alexandra McGee
+! 2,001
+| +480
+! 2,481
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| style="text-align:left;" |Kym Nancarrow
+! 1,737
+| colspan="4" | ''Excluded''
+|}
+
+==References==
+{{reflist}}
+
+[[Category:Results of South Australian elections|2022]]

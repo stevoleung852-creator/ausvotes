@@ -1,0 +1,5392 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title        = Western Australian state election, 9&nbsp;March 2013<ref>{{cite web|url=https://www.parliament.wa.gov.au/intranet/libpages.nsf/WebFiles/Publications+antony+green+2013+election+analysis/$FILE/publications+antony+green+2013.pdf#page=10|title=2013 Western Australian State Election - Analysis of Results|publisher=Western Australian Parliamentary Library|author=Antony Green|date=May 2013|accessdate=19 June 2013}}</ref>
+| house        = [[Western Australian Legislative Assembly|Legislative Assembly]]
+| series       = Western Australian state election
+| back         = 2008
+| forward      = 2017
+| enrolled     = 1,412,533
+| total_votes  = 1,260,052
+| turnout %    = 89.21%
+| turnout chg  = +2.73%
+| informal     = 75,577
+| informal %   = 6.00%
+| informal chg = +0.68%
+}}
+
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = Liberal WA
+  |votes       = 557,917
+  |votes %     = 47.10
+  |votes chg   = +8.71
+  |seats       = 31
+  |seats chg   = +7
+}}
+{{Australian elections/Party summary|
+  |party_id    = Labor WA
+  |votes       = 392,470
+  |votes %     = 33.13
+  |votes chg   = –2.70
+  |seats       = 21
+  |seats chg   = –7
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens WA
+  |votes       = 99,437
+  |votes %     = 8.40
+  |votes chg   = –3.52
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = WA Nationals
+  |votes       = 71,694
+  |votes %     = 6.05
+  |votes chg   = +1.18
+  |seats       = 7
+  |seats chg   = +3
+}}
+{{Australian elections/Party summary|
+  |party_id    = Australian Christians
+  |votes       = 21,451
+  |votes %     = 1.81
+  |votes chg   = –0.77
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Family First
+  |votes       = 7,039
+  |votes %     = 0.59
+  |votes chg   = –1.35
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |party       = [[Independent (politician)|Independent]]s
+  |votes       = 34,467
+  |votes %     = 2.91
+  |votes chg   = –1.44
+  |seats       = 0
+  |seats chg   = –3
+}}
+{{Australian elections/Total row |
+  |total_votes = 1,184,475
+  |total_seats = 59
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Liberal WA
+  |party 1     = [[Liberal Party of Australia (Western Australian Division)|Liberal]]/[[National Party of Australia (WA)|National]]
+  |2pp votes 1 = 678,231
+  |2pp % 1     = 57.29%
+  |2pp chg 1   = +5.44%
+  |party id 2  = Labor WA
+  |2pp votes 2 = 505,650
+  |2pp % 2     = 42.71%
+  |2pp chg 2   = –5.44%
+}}
+|}
+
+This is a list of [[Electoral districts of Western Australia|electoral district]] results of the [[2013 Western Australian state election|2013 Western Australian election]].
+
+== Results by electoral district ==
+
+=== Albany ===
+
+{{Election box begin |
+|title=[[2013 Western Australian state election]]: [[Electoral district of Albany|Albany]]<ref>{{cite web|title=Albany District Results|publisher=Western Australian Electoral Commission|url=http://www.elections.wa.gov.au/results/sg2013/la/ALB|accessdate=17 March 2013|archive-date=14 March 2013|archive-url=https://web.archive.org/web/20130314015845/http://www.elections.wa.gov.au/results/sg2013/la/ALB|url-status=dead}}</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Watson (politician)|Peter Watson]]
+|party = Labor WA
+|votes = 8,284
+|percentage = 39.3
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Trevor Cosh
+|party = Liberal WA
+|votes = 6,061
+|percentage = 28.8
+|change = –4.1
+}}
+
+{{Election box candidate AU party|
+|party = WA Nationals
+|candidate = Robert Sutton
+|votes = 4,357
+|percentage = 20.7
+|change = +7.4
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Diane Evers (politician)|Diane Evers]]
+|party = Greens WA
+|votes = 1,137
+|percentage = 5.4
+|change = –2.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Hans Vermeulen
+|party = Australian Christians
+|votes = 831
+|percentage = 3.9
+|change = –0.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Barry Critchison
+|party = Family First
+|votes = 386
+|percentage = 1.8
+|change = –0.4
+}}
+
+{{Election box formal|
+|votes = 21,056
+|percentage = 96.2
+|change = –0.9
+}}
+
+{{Election box informal|
+|votes = 828
+|percentage = 3.8
+|change = +0.9
+}}
+
+{{Election box turnout|
+  |votes      = 21,884
+  |percentage = 92.8
+  |change     = +2.7
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Peter Watson (politician)|Peter Watson]]
+|votes = 10,957
+|percentage = 52.0
+|change = +1.8
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Trevor Cosh
+|votes = 10,094
+|percentage = 48.0
+|change = –1.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = +1.8
+}}
+
+{{Election box end}}
+
+=== Alfred Cove ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Alfred Cove|Alfred Cove]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Dean Nalder]]
+|votes = 13,523
+|percentage = 64.4
+|change = +19.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = David Houston
+|votes = 3,532
+|percentage = 16.8
+|change = –3.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Janet Woollard]]
+|votes = 2,114
+|percentage = 10.1
+|change = –13.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Ros Harman
+|votes = 1,665
+|percentage = 7.9
+|change = –2.0
+}}
+
+{{Election box candidate AU party
+|party =
+|candidate = Estelle Gom
+|votes = 161
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 20,995
+|percentage = 95.2
+|change = –0.7
+}}
+
+{{Election box informal
+|votes = 1,047
+|percentage = 4.8
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 22,042
+|percentage = 91.4
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Dean Nalder]]
+|votes = 15,445
+|percentage = 73.6
+|change = +23.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = David Houston
+|votes = 5,544
+|percentage = 26.4
+|change = +26.4
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Independent
+|swing = +23.8
+}}
+
+{{Election box end}}
+
+=== Armadale ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Armadale|Armadale]]<ref>{{cite web|title=Armadale District Results 2013|url=http://www.elections.wa.gov.au/results/sg2013/la/ARM|publisher=WA Electoral Commission|access-date=6 December 2013|archive-date=13 March 2013|archive-url=https://web.archive.org/web/20130313151603/http://www.elections.wa.gov.au/results/sg2013/la/ARM|url-status=dead}}</ref> 
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony Buti]]
+|votes = 10,836
+|percentage = 53.7
+|change = –2.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Katherine Webster
+|votes = 6,613
+|percentage = 32.8
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Jamie Van Burgel
+|votes = 1,403
+|percentage = 7.0
+|change = –0.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Damon Pages-Oliver
+|votes = 1,333
+|percentage = 6.6
+|change = –4.2
+}}
+
+{{Election box formal
+|votes = 20,185
+|percentage = 92.8
+|change = -1.2
+}}
+
+{{Election box informal
+|votes = 1,562
+|percentage = 7.2
+|change = +1.2
+}}
+
+{{Election box turnout
+|votes = 21,747
+|percentage = 87.8
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony Buti]]
+|votes = 12,032
+|percentage = 59.6
+|change = –5.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Katherine Webster
+|votes = 8,149
+|percentage = 40.4
+|change = +5.2
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –5.2
+}}
+
+{{Election box end}}
+
+=== Balcatta ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Balcatta|Balcatta]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Chris Hatton]]
+|votes = 10,756
+|percentage = 51.9
+|change = +10.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Janet Pettigrew
+|votes = 7,341
+|percentage = 35.4
+|change = –6.5
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Sheridan Young
+|votes = 1,705
+|percentage = 8.2
+|change = –3.3
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Peter Dodd
+|votes = 322
+|percentage = 1.6
+|change = –2.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Lesley Croll
+|votes = 264
+|percentage = 1.3
+|change = –0.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Joe Ruzzi
+|votes = 234
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mubarak Kim Kidima
+|votes = 122
+|percentage = 0.6
+|change = +0.6
+}}
+
+{{Election box formal
+|votes = 20,744
+|percentage = 92.3
+|change = -0.7
+}}
+
+{{Election box informal
+|votes = 1,727
+|percentage = 7.7
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 22,471
+|percentage = 89.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Chris Hatton]]
+|votes = 11,886
+|percentage = 57.3
+|change = +9.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Janet Pettigrew
+|votes = 8,841
+|percentage = 42.7
+|change = –9.5
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +9.5
+}}
+
+{{Election box end}}
+
+=== Bassendean ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Bassendean|Bassendean]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|votes = 9,663
+|percentage = 46.7
+|change = –0.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Bob Brown
+|votes = 8,167
+|percentage = 39.5
+|change = +9.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Jennie Carter
+|votes = 2,119
+|percentage = 10.2
+|change = –4.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Paul Mewhor
+|votes = 733
+|percentage = 3.5
+|change = –1.8
+}}
+
+{{Election box formal
+|votes = 20,682
+|percentage = 91.8
+|change = -0.7
+}}
+
+{{Election box informal
+|votes = 1,854
+|percentage = 9.1
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 22,536
+|percentage = 90.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Dave Kelly (politician)|Dave Kelly]]
+|votes = 11,397
+|percentage = 55.1
+|change = –5.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Bob Brown
+|votes = 9,273
+|percentage = 44.9
+|change = +5.2
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –5.2
+}}
+
+{{Election box end}}
+
+=== Bateman ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Bateman|Bateman]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Matt Taylor (politician)|Matt Taylor]]
+|votes = 12,697
+|percentage = 64.1
+|change = +11.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Rob Chasland
+|votes = 5,044
+|percentage = 25.5
+|change = –4.1
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Rebecca Leighton
+|votes = 2,081
+|percentage = 10.5
+|change = –2.4
+}}
+
+{{Election box formal
+|votes = 19,822
+|percentage = 93.2
+|change = -2.3
+}}
+
+{{Election box informal
+|votes = 1,451
+|percentage = 6.8
+|change = +2.3
+}}
+
+{{Election box turnout
+|votes = 21,273
+|percentage = 91.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Matt Taylor (politician)|Matt Taylor]]
+|votes = 13,440
+|percentage = 67.8
+|change = +8.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Rob Chasland
+|votes = 6,372
+|percentage = 32.2
+|change = –8.4
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +8.4
+}}
+
+{{Election box end}}
+
+=== Belmont ===
+
+{{Election box begin |
+|title=[[2013 Western Australian state election]]: [[Electoral district of Belmont|Belmont]]
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Glenys Godfrey]]
+|party = Liberal WA
+|votes = 8,677
+|percentage = 47.1
+|change = +13.2
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Cassie Rowe]]
+|party = Labor WA
+|votes = 7,826
+|percentage = 42.5
+|change = -1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Wolff
+|party = Greens WA
+|votes = 1,503
+|percentage = 8.2
+|change = -4.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Steve Klomp
+|party = Australian Christians
+|votes = 421
+|percentage = 2.3
+|change = -0.8
+}}
+
+{{Election box formal|
+|votes = 18,427
+|percentage = 93.33
+|change = +0.34
+}}
+
+{{Election box informal|
+|votes = 1,317
+|percentage = 6.67
+|change = -0.34
+}}
+
+{{Election box turnout|
+  |votes      = 19,744
+  |percentage = 87.48
+  |change     = +2.02
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Glenys Godfrey]]
+|votes = 9,376
+|percentage = 50.9
+|change = +7.6
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Cassie Rowe]]
+|votes = 9,046
+|percentage = 49.1
+|change = -7.6
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal WA
+  |loser      = Labor WA
+  |swing      = +7.6
+}}
+
+{{Election box end}}
+
+=== Bunbury ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Bunbury|Bunbury]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John Castrilli]]
+|votes = 10,375
+|percentage = 52.7
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Karen Steele
+|votes = 5,595
+|percentage = 28.4
+|change = –1.2
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = James Forsyth
+|votes = 1,562
+|percentage = 7.9
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Mitchella Hutchins
+|votes = 1,250
+|percentage = 6.4
+|change = –2.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Linda Rose
+|votes = 374
+|percentage = 1.9
+|change = –4.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lua Alfa Conedoli
+|votes = 285
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Edward Dabrowski
+|votes = 243
+|percentage = 1.2
+|change = –0.9
+}}
+
+{{Election box formal
+|votes = 19,684
+|percentage = 93.7
+|change = -1.5
+}}
+
+{{Election box informal
+|votes = 1,320
+|percentage = 6.3
+|change = +1.5
+}}
+
+{{Election box turnout
+|votes = 21,004
+|percentage = 89.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John Castrilli]]
+|votes = 12,420
+|percentage = 63.1
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Karen Steele
+|votes = 7,255
+|percentage = 36.9
+|change = –2.0
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +2.0
+}}
+
+{{Election box end}}
+
+=== Butler ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Butler|Butler]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[John Quigley (politician)|John Quigley]]
+|votes = 10,509
+|percentage = 45.5
+|change = –4.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Linda Aitken
+|votes = 9,992
+|percentage = 43.3
+|change = +9.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Thomas Webster
+|votes = 2,067
+|percentage = 8.9
+|change = -1.5
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Steven Leeder
+|votes = 529
+|percentage = 2.3
+|change = +0.1
+}}
+
+{{Election box formal
+|votes = 23,097
+|percentage = 93.1
+|change = -1.5
+}}
+
+{{Election box informal
+|votes = 1,699
+|percentage = 6.9
+|change = +1.5
+}}
+
+{{Election box turnout
+|votes = 24,796
+|percentage = 86.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[John Quigley (politician)|John Quigley]]
+|votes = 11,950
+|percentage = 51.8
+|change = –8.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Linda Aitken
+|votes = 11,136
+|percentage = 48.2
+|change = +8.6
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –8.6
+}}
+
+{{Election box end}}
+
+=== Cannington ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Cannington|Cannington]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|votes = 8,457
+|percentage = 43.8
+|change = –1.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Jesse Jacobs
+|votes = 8,310
+|percentage = 43.0
+|change = +10.2
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Christine Cunningham
+|votes = 1,850
+|percentage = 9.6
+|change = –6.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Mark Harrington
+|votes = 702
+|percentage = 3.6
+|change = +3.6
+}}
+
+{{Election box formal
+|votes = 19,319
+|percentage = 92.6
+|change = -0.4
+}}
+
+{{Election box informal
+|votes = 1,536
+|percentage = 7.4
+|change = +0.4
+}}
+
+{{Election box turnout
+|votes = 20,855
+|percentage = 87.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|votes = 10,054
+|percentage = 52.1
+|change = –7.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Jesse Jacobs
+|votes = 9,259
+|percentage = 47.9
+|change = +7.0
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –7.0
+}}
+
+{{Election box end}}
+
+=== Carine ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Carine|Carine]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Tony Krsticevic]]
+|votes = 13,582
+|percentage = 63.3
+|change = +18.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Sharon Webb
+|votes = 5,278
+|percentage = 24.6
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Nathalie Cattaneo
+|votes = 2,024
+|percentage = 9.4
+|change = –2.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Rick Davey
+|votes = 581
+|percentage = 2.7
+|change = +0.4
+}}
+
+{{Election box formal
+|votes = 21,465
+|percentage = 95.7
+|change = +0.1
+}}
+
+{{Election box informal
+|votes = 959
+|percentage = 4.3
+|change = -0.1
+}}
+
+{{Election box turnout
+|votes = 22,424
+|percentage = 91.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Tony Krsticevic]]
+|votes = 14,625
+|percentage = 68.1
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Sharon Webb
+|votes = 6,839
+|percentage = 31.9
+|change = –5.5
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +5.5
+}}
+
+{{Election box end}}
+
+=== Central Wheatbelt ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Central Wheatbelt|Central Wheatbelt]]
+}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Mia Davies]]
+|votes = 8,414
+|percentage = 43.6
+|change = –5.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Stephen Strange
+|votes = 6,088
+|percentage = 31.5
+|change = +6.6
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = John Watters
+|votes = 3,375
+|percentage = 17.5
+|change = +1.5
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Tricia Walters
+|votes = 637
+|percentage = 3.3
+|change = –2.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Gerald Sturman
+|votes = 474
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Bob Adair
+|votes = 328
+|percentage = 1.7
+|change = –1.5
+}}
+
+{{Election box formal
+|votes = 19,316
+|percentage = 94.7
+|change = –1.4
+}}
+
+{{Election box turnout
+|votes = 1,076
+|percentage = 5.3
+|change = +1.4
+}}
+
+{{Election box turnout
+|votes = 20,392
+|percentage = 90.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Stephen Strange
+|votes = 13,729
+|percentage = 71.1
+|change = –0.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = John Watters
+|votes = 5,573
+|percentage = 28.9
+|change = +0.2
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Mia Davies]]
+|votes = 11,168
+|percentage = 57.9
+|change = –10.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Stephen Strange
+|votes = 8,110
+|percentage = 42.1
+|change = +10.9
+}}
+
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = –10.9
+}}
+
+{{Election box end}}
+
+=== Churchlands ===
+
+{{Election box begin |
+|title=[[2013 Western Australian state election]]: [[Electoral district of Churchlands|Churchlands]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Sean L'Estrange]]
+|party = Liberal WA
+|votes = 13,366
+|percentage = 58.99
+|change = +58.99
+}}
+
+{{Election box candidate AU party|
+|candidate = Patrick Ashforth
+|party = Labor WA
+|votes = 3,543
+|percentage = 15.64
+|change = -2.26
+}}
+
+{{Election box candidate AU party|
+|candidate = Wayne Monks
+|party = Independent
+|votes = 1,828
+|percentage = 8.07
+|change = +8.07
+}}
+
+{{Election box candidate AU party|
+|candidate = Cameron Pidgeon
+|party = Greens WA
+|votes = 1,740
+|percentage = 7.68
+|change = -7.12
+}}
+
+{{Election box candidate AU party|
+|candidate = Elizabeth Re
+|party = Independent
+|votes = 1,072
+|percentage = 4.73
+|change = +4.73
+}}
+
+{{Election box candidate AU party|
+|candidate = Jim Bivoltsis
+|party = Independent
+|votes = 783
+|percentage = 3.46
+|change = +3.46
+}}
+
+{{Election box candidate AU party|
+|candidate = Pat Seymour
+|party = Australian Christians
+|votes = 327
+|percentage = 1.44
+|change = +1.44
+}}
+
+{{Election box formal|
+|votes = 22,659
+|percentage = 96.47
+|change = 
+}}
+
+{{Election box informal|
+|votes = 829
+|percentage = 3.53
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 23,488
+  |percentage = 91.39
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Sean L'Estrange]]
+|votes = 15,887
+|percentage = 70.16
+|change = +70.16
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = Patrick Ashforth
+|votes = 6,756
+|percentage = 29.84
+|change = +3.31
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal WA
+  |loser      = Independent
+  |swing      = +70.16
+}}
+
+{{Election box end}}
+
+=== Cockburn ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Cockburn|Cockburn]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Fran Logan]]
+|votes = 10,628
+|percentage = 47.8
+|change = –0.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Don Barrett
+|votes = 9,336
+|percentage = 42.0
+|change = +10.1
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Shannon Hewitt
+|votes = 1,687
+|percentage = 7.6
+|change = –5.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Derek Rosborough
+|votes = 578
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box formal
+|votes = 22,229
+|percentage = 94.7
+|change = +2.1
+}}
+
+{{Election box informal
+|votes = 1,235
+|percentage = 5.3
+|change = -2.1
+}}
+
+{{Election box turnout
+|votes = 23,464
+|percentage = 90.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Fran Logan]]
+|votes = 11,993
+|percentage = 54.1
+|change = –5.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Don Barrett
+|votes = 10,178
+|percentage = 45.9
+|change = +5.1
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –5.1
+}}
+
+{{Election box end}}
+
+=== Collie-Preston ===
+
+{{Election box begin |
+|title=[[2013 Western Australian state election]]: [[Electoral district of Collie-Preston|Collie-Preston]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mick Murray (politician)|Mick Murray]]
+|party = Labor WA
+|votes = 8,708
+|percentage = 43.2
+|change = -1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Jaimee Motion
+|party = Liberal WA
+|votes = 8,250
+|percentage = 40.9
+|change = +3.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Hutchinson
+|party = WA Nationals
+|votes = 1,513
+|percentage = 7.5
+|change = +7.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Kingsley Gibson
+|party = Greens WA
+|votes = 1,010
+|percentage = 5.0
+|change = -2.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Alice Harper
+|party = Family First
+|votes = 529
+|percentage = 2.6
+|change = -5.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Clinton Knop
+|party = 
+|votes = 158
+|percentage = 0.8
+|change = +0.8
+}}
+
+{{Election box formal|
+|votes = 20,168
+|percentage = 95.0
+|change = -0.6
+}}
+
+{{Election box informal|
+|votes = 1,069
+|percentage = 5.0
+|change = +0.6
+}}
+
+{{Election box turnout|
+  |votes      = 21,237
+  |percentage = 91.72
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Mick Murray (politician)|Mick Murray]]
+|votes = 10,108
+|percentage = 50.1
+|change = -3.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Jaimee Motion
+|votes = 10,052
+|percentage = 49.9
+|change = +3.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = -3.7
+}}
+
+{{Election box end}}
+
+=== Cottesloe ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Cottesloe|Cottesloe]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Colin Barnett]]
+|votes = 14,036
+|percentage = 64.7
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Emma Williams
+|votes = 2,650
+|percentage = 12.2
+|change = –5.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kevin Morgan
+|votes = 2,482
+|percentage = 11.4
+|change = +11.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Greg Boland
+|votes = 2,246
+|percentage = 10.4
+|change = –6.7
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Neil Fearis
+|votes = 281
+|percentage = 1.3
+|change = –0.7
+}}
+
+{{Election box formal
+|votes = 21,695
+|percentage = 96.5
+|change = +0.8
+}}
+
+{{Election box informal
+|votes = 781
+|percentage = 3.5
+|change = -0.8
+}}
+
+{{Election box turnout
+|votes = 22,476
+|percentage = 90.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Colin Barnett]]
+|votes = 15,380
+|percentage = 70.9
+|change = +1.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Emma Williams
+|votes = 6,307
+|percentage = 29.1
+|change = –1.5
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +1.5
+}}
+
+{{Election box end}}
+
+=== Darling Range ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Darling Range|Darling Range]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Tony Simpson]]
+|votes = 13,454
+|percentage = 57.9
+|change = +9.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Barry Urban]]
+|votes = 6,494
+|percentage = 27.9
+|change = –5.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Denise Hardie
+|votes = 2,144
+|percentage = 9.2
+|change = –3.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Madeleine Goiran
+|votes = 1,154
+|percentage = 5.0
+|change = –0.2
+}}
+
+{{Election box formal
+|votes = 23,246
+|percentage = 93.8
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,539
+|percentage = 6.2
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 24,785
+|percentage = 91.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Tony Simpson]]
+|votes = 15,178
+|percentage = 65.3
+|change = +8.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Barry Urban]]
+|votes = 8,065
+|percentage = 34.7
+|change = –8.3
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +8.3
+}}
+
+{{Election box end}}
+
+=== Dawesville ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Dawesville|Dawesville]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Kim Hames]]
+|votes = 11,700
+|percentage = 56.0
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Fred Riebeling]]
+|votes = 6,050
+|percentage = 28.9
+|change = –4.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Dave Schumacher
+|votes = 1,236
+|percentage = 5.9
+|change = +5.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Patricia Armstrong
+|votes = 1,068
+|percentage = 5.1
+|change = –1.6
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Bryn Butler
+|votes = 488
+|percentage = 2.3
+|change = +2.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Brenton Baker
+|votes = 357
+|percentage = 1.7
+|change = –0.9
+}}
+
+{{Election box formal
+|votes = 20,899
+|percentage = 94.2
+|change = -1.1
+}}
+
+{{Election box informal
+|votes = 1,297
+|percentage = 5.8
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 22,196
+|percentage = 89.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Kim Hames]]
+|votes = 13,088
+|percentage = 62.7
+|change = +1.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Fred Riebeling]]
+|votes = 7,799
+|percentage = 37.3
+|change = –1.5
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +1.5
+}}
+
+{{Election box end}}
+
+=== Eyre ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Eyre|Eyre]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Graham Jacobs]]
+|votes = 5,870
+|percentage = 41.1
+|change = –4.8
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Colin de Grussa]]
+|votes = 5,258
+|percentage = 36.8
+|change = +9.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Greg Smith
+|votes = 2,082
+|percentage = 14.6
+|change = –4.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Giorgia Johnson
+|votes = 715
+|percentage = 5.0
+|change = –2.2
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Brett Hilton
+|votes = 366
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box formal
+|votes = 14,291
+|percentage = 94.6
+|change = –0.3
+}}
+
+{{Election box informal
+|votes = 816
+|percentage = 5.4
+|change = +0.3
+}}
+
+{{Election box turnout
+|votes = 15,107
+|percentage = 87.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Graham Jacobs]]
+|votes = 10,474
+|percentage = 73.3
+|change = +4.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Greg Smith
+|votes = 3,817
+|percentage = 26.7
+|change = –4.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Graham Jacobs]]
+|votes = 7,203
+|percentage = 50.4
+|change = –3.0
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Colin de Grussa]]
+|votes = 7,078
+|percentage = 49.6
+|change = +3.0
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = –3.0
+}}
+
+{{Election box end}}
+
+=== Forrestfield ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Forrestfield|Forrestfield]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Nathan Morton]]
+|votes = 9,866
+|percentage = 46.4
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Andrew Waddell (politician)|Andrew Waddell]]
+|votes = 8,656
+|percentage = 40.7
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Peter Burrell
+|votes = 1,434
+|percentage = 6.7
+|change = –5.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Mike Munro
+|votes = 678
+|percentage = 3.2
+|change = –0.6
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Troy Eikelboom
+|votes = 633
+|percentage = 3.0
+|change = –0.4
+}}
+
+{{Election box formal
+|votes = 21,267
+|percentage = 93.0
+|change = -0.5
+}}
+
+{{Election box informal
+|votes = 1,600
+|percentage = 7.0
+|change = +0.5
+}}
+
+{{Election box turnout
+|votes = 22,867
+|percentage = 89.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Nathan Morton]]
+|votes = 11,076
+|percentage = 52.1
+|change = +2.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Andrew Waddell (politician)|Andrew Waddell]]
+|votes = 10,185
+|percentage = 47.9
+|change = –2.3
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +2.3
+}}
+
+{{Election box end}}
+
+=== Fremantle ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Fremantle|Fremantle]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Simone McGurk]]
+|votes = 8,249
+|percentage = 38.2
+|change = –0.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Matthew Hanssen
+|votes = 7,760
+|percentage = 35.9
+|change = +7.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Andrew Sullivan
+|votes = 3,925
+|percentage = 18.2
+|change = –8.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Adele Carles]]
+|votes = 1,186
+|percentage = 5.5
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party =
+|candidate = Sanna Andrew
+|votes = 252
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jan Ter Horst
+|votes = 225
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box formal
+|votes = 21,597
+|percentage = 94.7
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 1,219
+|percentage = 5.3
+|change = -0.3
+}}
+
+{{Election box turnout
+|votes = 22,816
+|percentage = 88.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Simone McGurk]]
+|votes = 12,488
+|percentage = 57.9
+|change = –4.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Matthew Hanssen
+|votes = 9,094
+|percentage = 42.1
+|change = +4.2
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –4.2
+}}
+
+{{Election box end}}
+
+=== Geraldton ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Geraldton|Geraldton]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Blayney]]
+|votes = 9,167
+|percentage = 47.6
+|change = +10.7
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Shane Van Styn
+|votes = 5,081
+|percentage = 26.4
+|change = +7.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Kathryn Mannion
+|votes = 3,299
+|percentage = 17.1
+|change = –12.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Paul Connolly
+|votes = 1,239
+|percentage = 6.4
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Carmen Burdett
+|votes = 469
+|percentage = 2.4
+|change = –0.6
+}}
+
+{{Election box formal
+|votes = 19,255
+|percentage = 94.3
+|change = –1.3
+}}
+
+{{Election box informal
+|votes = 1,161
+|percentage = 5.7
+|change = +1.3
+}}
+
+{{Election box turnout
+|votes = 20,416
+|percentage = 89.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Blayney]]
+|votes = 14,013
+|percentage = 72.8
+|change = +14.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Kathryn Mannion
+|votes = 5,223
+|percentage = 27.2
+|change = –14.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Blayney]]
+|votes = 11,711
+|percentage = 60.9
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Shane Van Styn
+|votes = 7,517
+|percentage = 39.1
+|change = +39.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +2.4
+}}
+
+{{Election box end}}
+
+=== Girrawheen ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Girrawheen|Girrawheen]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Margaret Quirk]]
+|votes = 9,724
+|percentage = 44.1
+|change = –3.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = John Halligan
+|votes = 9,408
+|percentage = 42.6
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Saba Kafami
+|votes = 1,289
+|percentage = 5.8
+|change = –5.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Che Tam Nguyen
+|votes = 847
+|percentage = 3.8
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Mel Davey
+|votes = 801
+|percentage = 3.6
+|change = +1.9
+}}
+
+{{Election box formal
+|votes = 22,069
+|percentage = 92.4
+|change = -0.7
+}}
+
+{{Election box informal
+|votes = 1,824
+|percentage = 7.6
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 23,893
+|percentage = 90.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Margaret Quirk]]
+|votes = 11,557
+|percentage = 52.4
+|change = –4.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = John Halligan
+|votes = 10,501
+|percentage = 47.6
+|change = +4.3
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –4.3
+}}
+
+{{Election box end}}
+
+=== Gosnells ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Gosnells|Gosnells]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Chris Tallentire]]
+|votes = 9,237
+|percentage = 44.8
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = David Goode
+|votes = 8,040
+|percentage = 39.0
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Luke Edmonds
+|votes = 1,207
+|percentage = 5.9
+|change = –6.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Chris Fernandez
+|votes = 850
+|percentage = 4.1
+|change = +4.1
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Mark Staer
+|votes = 782
+|percentage = 3.8
+|change = –0.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Debbie Butler
+|votes = 501
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal
+|votes = 20,617
+|percentage = 92.5
+|change = -1.6
+}}
+
+{{Election box informal
+|votes = 1,682
+|percentage = 7.5
+|change = +1.6
+}}
+
+{{Election box turnout
+|votes = 22,299
+|percentage = 89.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Chris Tallentire]]
+|votes = 10,896
+|percentage = 52.9
+|change = –1.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = David Goode
+|votes = 9,701
+|percentage = 47.1
+|change = +1.9
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –1.9
+}}
+
+{{Election box end}}
+
+=== Hillarys ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Hillarys|Hillarys]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Rob Johnson (Australian politician)|Rob Johnson]]
+|votes = 13,484
+|percentage = 64.3
+|change = +11.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Sam Thomas
+|votes = 4,934
+|percentage = 23.5
+|change = –3.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Adam Collins
+|votes = 2,015
+|percentage = 9.6
+|change = –2.3
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Michael Ford
+|votes = 545
+|percentage = 2.6
+|change = –0.1
+}}
+
+{{Election box formal
+|votes = 20,978
+|percentage = 94.5
+|change = -0.4
+}}
+
+{{Election box informal
+|votes = 1,232
+|percentage = 5.5
+|change = +0.4
+}}
+
+{{Election box turnout
+|votes = 22,210
+|percentage = 90.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Rob Johnson (Australian politician)|Rob Johnson]]
+|votes = 14,463
+|percentage = 69.0
+|change = +6.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Sam Thomas
+|votes = 6,507
+|percentage = 31.0
+|change = –6.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +6.1
+}}
+
+{{Election box end}}
+
+=== Jandakot ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Jandakot|Jandakot]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Joe Francis (politician)|Joe Francis]]
+|votes = 11,998
+|percentage = 55.4
+|change = +10.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Klara Andric]]
+|votes = 7,834
+|percentage = 36.1
+|change = –0.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = John Haynes
+|votes = 1,841
+|percentage = 8.5
+|change = –3.2
+}}
+
+{{Election box formal
+|votes = 21,673
+|percentage = 94.1
+|change = -1.0
+}}
+
+{{Election box informal
+|votes = 1,351
+|percentage = 5.9
+|change = +1.0
+}}
+
+{{Election box turnout
+|votes = 23,024
+|percentage = 91.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Joe Francis (politician)|Joe Francis]]
+|votes = 12,584
+|percentage = 58.1
+|change = +6.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Klara Andric]]
+|votes = 9,085
+|percentage = 41.9
+|change = –6.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +6.2
+}}
+
+{{Election box end}}
+
+=== Joondalup ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Joondalup|Joondalup]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Jan Norberger]]
+|votes = 9,961
+|percentage = 50.3
+|change = +11.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony O'Gorman]]
+|votes = 7,519
+|percentage = 37.9
+|change = –3.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Brittany Young
+|votes = 1,837
+|percentage = 9.3
+|change = –3.6
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Geoff McDavitt
+|votes = 503
+|percentage = 2.5
+|change = –0.7
+}}
+
+{{Election box formal
+|votes = 19,820
+|percentage = 93.6
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,349
+|percentage = 6.4
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 21,169
+|percentage = 88.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Jan Norberger]]
+|votes = 10,796
+|percentage = 54.5
+|change = +7.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony O'Gorman]]
+|votes = 9,023
+|percentage = 45.5
+|change = –7.8
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +7.8
+}}
+
+{{Election box end}}
+
+=== Kalamunda ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Kalamunda|Kalamunda]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John Day (Australian politician)|John Day]]
+|votes = 9,624
+|percentage = 47.5
+|change = –0.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Mick Wainwright
+|votes = 4,480
+|percentage = 22.1
+|change = –9.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Geoff Stallard
+|votes = 2,780
+|percentage = 13.7
+|change = +13.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Toni Warden
+|votes = 1,658
+|percentage = 8.2
+|change = –6.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Greg Ross
+|votes = 1,120
+|percentage = 5.5
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Hannah Williams
+|votes = 612
+|percentage = 3.0
+|change = –1.1
+}}
+
+{{Election box formal
+|votes = 20,274
+|percentage = 94.4
+|change =
+}}
+
+{{Election box informal
+|votes = 1,213
+|percentage = 5.6
+|change =
+}}
+
+{{Election box turnout
+|votes = 21,487
+|percentage = 90.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John Day (Australian politician)|John Day]]
+|votes = 12,241
+|percentage = 60.5
+|change = +4.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Mick Wainwright
+|votes = 8,008
+|percentage = 39.5
+|change = –4.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +4.2
+}}
+
+{{Election box end}}
+
+=== Kalgoorlie ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Kalgoorlie|Kalgoorlie]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Melissa Price (politician)|Melissa Price]]
+|votes = 3,748
+|percentage = 37.3
+|change = +12.6
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Wendy Duncan]]
+|votes = 3,717
+|percentage = 37.0
+|change = +18.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Terrence Winner
+|votes = 1,928
+|percentage = 19.2
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Tim Hall
+|votes = 450
+|percentage = 4.5
+|change = 0.0
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Ross Patterson
+|votes = 202
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box formal
+|votes = 10,045
+|percentage = 94.3
+|change = 0.0
+}}
+
+{{Election box informal
+|votes = 602
+|percentage = 5.7
+|change = 0.0
+}}
+
+{{Election box turnout
+|votes = 10,647
+|percentage = 80.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Melissa Price (politician)|Melissa Price]]
+|votes = 6,715
+|percentage = 66.9
+|change = +7.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Terrence Winner
+|votes = 3,324
+|percentage = 33.1
+|change = –7.1
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Wendy Duncan]]
+|votes = 5,651
+|percentage = 56.3
+|change = +9.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Melissa Price (politician)|Melissa Price]]
+|votes = 4,379
+|percentage = 43.7
+|change = +43.7
+}}
+
+{{Election box gain AU party
+|winner = WA Nationals
+|loser = Independent
+|swing = +16.1
+}}
+
+{{Election box end}}
+
+=== Kimberley ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Kimberley|Kimberley]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Josie Farrer]]
+|votes = 3,030
+|percentage = 26.7
+|change = -14.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Jenny Bloom
+|votes = 2,924
+|percentage = 25.7
+|change = -0.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Chris Maher
+|votes = 2,664
+|percentage = 23.5
+|change = +10.1
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Michele Pucci
+|votes = 2,085
+|percentage = 18.4
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Rod Ogilvie
+|votes = 499
+|percentage = 4.4
+|change = +4.4
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Craig Simons
+|votes = 158
+|percentage = 1.4
+|change = +1.4
+}}
+
+{{Election box formal
+|votes = 11,360
+|percentage = 94.0
+|change = -1.5
+}}
+
+{{Election box informal
+|votes = 595
+|percentage = 6.0
+|change = +1.5
+}}
+
+{{Election box turnout
+|votes = 11,955
+|percentage = 73.0
+|change = +11.0
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Josie Farrer]]
+|votes = 6,255
+|percentage = 55.1
+|change = -1.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Jenny Bloom
+|votes = 5,100
+|percentage = 44.9
+|change = +1.7
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = -1.7
+}}
+
+{{Election box end}}
+
+=== Kingsley ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Kingsley|Kingsley]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Andrea Mitchell (politician)|Andrea Mitchell]]
+|votes = 13,030
+|percentage = 60.0
+|change = +12.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Brian Corr
+|votes = 6,326
+|percentage = 29.1
+|change = –6.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Diana MacTiernan
+|votes = 1,846
+|percentage = 8.5
+|change = –2.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Sophie Ann Mason
+|votes = 510
+|percentage = 2.3
+|change = –0.3
+}}
+
+{{Election box formal
+|votes = 21,712
+|percentage = 94.7
+|change = -0.3
+}}
+
+{{Election box informal
+|votes = 1,207
+|percentage = 5.3
+|change = +0.3
+}}
+
+{{Election box turnout
+|votes = 22,919
+|percentage = 5.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Andrea Mitchell]]
+|votes = 14,056
+|percentage = 64.8
+|change = +10.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Brian Corr
+|votes = 7,640
+|percentage = 35.2
+|change = –10.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +10.2
+}}
+
+{{Election box end}}
+
+=== Kwinana ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Kwinana|Kwinana]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|votes = 9,819
+|percentage = 43.8
+|change = +2.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Carol Adams (politician)|Carol Adams]]
+|votes = 5,406
+|percentage = 24.1
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = John Jamieson
+|votes = 5,330
+|percentage = 23.8
+|change = +3.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Iwan Boskamp
+|votes = 1,340
+|percentage = 6.0
+|change = -4.7
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Stephen Wardell-Kohnson
+|votes = 536
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal
+|votes = 22,431
+|percentage = 93.2
+|change = -1.2
+}}
+
+{{Election box informal
+|votes = 1,633
+|percentage = 6.8
+|change = +1.2
+}}
+
+{{Election box turnout
+|votes = 24,064
+|percentage = 87.85
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|votes = 13,869
+|percentage = 61.8
+|change = -4.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = John Jamieson
+|votes = 8,560
+|percentage = 38.2
+|change = +4.6
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|votes = 11,783
+|percentage = 52.6
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Carol Adams (politician)|Carol Adams]]
+|votes = 10,633
+|percentage = 47.4
+|change = -2.5
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +2.5
+}}
+
+{{Election box end}}
+
+=== Mandurah ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Mandurah|Mandurah]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[David Templeman]]
+|votes = 10,507
+|percentage = 52.5
+|change = –0.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Tony Solin]]
+|votes = 7,531
+|percentage = 37.6
+|change = +3.5
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = [[Chilla Bulbeck]]
+|votes = 724
+|percentage = 3.6
+|change = –2.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Andrew Newhouse
+|votes = 527
+|percentage = 2.6
+|change = –1.2
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Jake Ash
+|votes = 367
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = John Hughes
+|votes = 261
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Charles Bryant
+|votes = 102
+|percentage = 0.5
+|change = +0.5
+}}
+
+{{Election box formal
+|votes = 20,019
+|percentage = 95.4
+|change = +0.9
+}}
+
+{{Election box informal
+|votes = 957
+|percentage = 4.6
+|change = -0.9
+}}
+
+{{Election box turnout
+|votes = 20,976
+|percentage = 88.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[David Templeman]]
+|votes = 11,550
+|percentage = 57.7
+|change = –2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Tony Solin]]
+|votes = 8,465
+|percentage = 42.3
+|change = +2.8
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –2.8
+}}
+
+{{Election box end}}
+
+=== Maylands ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Maylands|Maylands]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Sylvan Albert
+|votes = 8,893
+|percentage = 42.8
+|change = +8.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|votes = 8,796
+|percentage = 42.3
+|change = –1.2
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Dee O'Neill
+|votes = 2,554
+|percentage = 12.3
+|change = –6.6
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Paul Madden
+|votes = 533
+|percentage = 2.6
+|change = –0.9
+}}
+
+{{Election box formal
+|votes = 20,776
+|percentage = 93.5
+|change = -0.2
+}}
+
+{{Election box informal
+|votes = 1,445
+|percentage = 6.5
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 22,221
+|percentage = 88.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|votes = 11,020
+|percentage = 53.1
+|change = –5.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Sylvan Albert
+|votes = 9,751
+|percentage = 46.9
+|change = +5.7
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –5.7
+}}
+
+{{Election box end}}
+
+=== Midland ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Midland|Midland]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Daniel Parasiliti
+|votes = 9,362
+|percentage = 46.2
+|change = +11.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Michelle Roberts]]
+|votes = 8,489
+|percentage = 41.9
+|change = -4.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Pippa Tandy
+|votes = 1,905
+|percentage = 9.4
+|change = -5.6
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Isaac Moran
+|votes = 520
+|percentage = 2.6
+|change = -1.0
+}}
+
+{{Election box formal
+|votes = 20,276
+|percentage = 93.6
+|change = -0.0
+}}
+
+{{Election box informal
+|votes = 1,386
+|percentage = 6.4
+|change = -0.0
+}}
+
+{{Election box turnout
+|votes = 21,662
+|percentage = 89.5
+|change = +2.6
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Michelle Roberts]]
+|votes = 10,142
+|percentage = 50.1
+|change = -8.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Daniel Parasiliti
+|votes = 10,118
+|percentage = 49.9
+|change = +8.2
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = -8.2
+}}
+
+{{Election box end}}
+
+=== Mirrabooka ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Mirrabooka|Mirrabooka]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Janine Freeman]]
+|votes = 9,661
+|percentage = 47.7
+|change = -4.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Andrea Creado
+|votes = 7,879
+|percentage = 38.9
+|change = +8.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Mark William Cooper
+|votes = 1,757
+|percentage = 8.7
+|change = -4.4
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Lois Host
+|votes = 954
+|percentage = 4.7
+|change = +0.9
+}}
+
+{{Election box formal
+|votes = 20,251
+|percentage = 90.0
+|change = -2.0
+}}
+
+{{Election box informal
+|votes = 2,239
+|percentage = 10.0
+|change = +2.0
+}}
+
+{{Election box turnout
+|votes = 22,490
+|percentage = 87.5
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Janine Freeman]]
+|votes = 11,045
+|percentage = 54.6
+|change = -8.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Andrea Creado
+|votes = 9,195
+|percentage = 45.4
+|change = +8.4
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = -8.4
+}}
+
+{{Election box end}}
+
+=== Moore ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Moore|Moore]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Chris Wilkins
+|votes = 7,896
+|percentage = 39.0
+|change = –1.5
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Shane Love]]
+|votes = 7,510
+|percentage = 37.1
+|change = +4.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Peter Johnson
+|votes = 3,316
+|percentage = 16.4
+|change = –0.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = [[Dee Margetts]]
+|votes = 1,131
+|percentage = 5.6
+|change = –0.6
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Wes Porter
+|votes = 386
+|percentage = 1.9
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 20,239
+|percentage = 95.0
+|change = –0.3
+}}
+
+{{Election box informal
+|votes = 1,059
+|percentage = 5.0
+|change = +0.3
+}}
+
+{{Election box turnout
+|votes = 21,298
+|percentage = 90.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Chris Wilkins
+|votes = 14,810
+|percentage = 73.2
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Peter Johnson
+|votes = 5,415
+|percentage = 26.8
+|change = –1.2
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Shane Love]]
+|votes = 11,299
+|percentage = 55.9
+|change = +2.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Chris Wilkins
+|votes = 8,923
+|percentage = 44.1
+|change = –2.8
+}}
+
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = +2.8
+}}
+
+{{Election box end}}
+
+=== Morley ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Morley|Morley]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Britza]]
+|votes = 9,932
+|percentage = 49.9
+|change = +14.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Reece Whitby]]
+|votes = 7,868
+|percentage = 39.5
+|change = +1.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Sally Palmer
+|votes = 1,371
+|percentage = 6.9
+|change = -3.2
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Ross Fraser
+|votes = 430
+|percentage = 2.2
+|change = -1.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Greg Halls
+|votes = 305
+|percentage = 1.5
+|change = +1.5
+}}
+
+{{Election box formal
+|votes = 19,906
+|percentage = 90.5
+|change = -1.7
+}}
+
+{{Election box informal
+|votes = 1,851
+|percentage = 9.5
+|change = +1.7
+}}
+
+{{Election box turnout
+|votes = 21,757
+|percentage = 89.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Britza]]
+|votes = 10,889
+|percentage = 54.7
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Reece Whitby]]
+|votes = 9,003
+|percentage = 45.3
+|change = -5.5
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +5.5
+}}
+
+{{Election box end}}
+
+=== Mount Lawley ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Mount Lawley|Mount Lawley]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Michael Sutherland]]
+|votes = 11,537
+|percentage = 54.5
+|change = +9.6
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Bob Kucera]]
+|votes = 6,888
+|percentage = 32.6
+|change = –2.8
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = [[Tim Clifford (politician)|Tim Clifford]]
+|votes = 2,086
+|percentage = 9.9
+|change = –3.6
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Paul Connelly
+|votes = 452
+|percentage = 2.1
+|change = –0.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Dave Bolt
+|votes = 187
+|percentage = 0.9
+|change = –0.6
+}}
+
+{{Election box formal
+|votes = 21,150
+|percentage = 93.6
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,446
+|percentage = 6.4
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 22,596
+|percentage = 89.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Michael Sutherland]]
+|votes = 12,551
+|percentage = 59.4
+|change = +7.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Bob Kucera]]
+|votes = 8,594
+|percentage = 40.6
+|change = –7.7
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +7.7
+}}
+
+{{Election box end}}
+
+=== Murray-Wellington ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Murray-Wellington|Murray-Wellington]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Murray Cowper]]
+|votes = 10,044
+|percentage = 49.9
+|change = +4.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[David Scaife]]
+|votes = 5,674
+|percentage = 28.2
+|change = –1.4
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Michael Rose
+|votes = 2,280
+|percentage = 11.3
+|change = +3.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Deni Fuller
+|votes = 1,134
+|percentage = 5.6
+|change = –1.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Laurie Rankin
+|votes = 621
+|percentage = 3.1
+|change = –3.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Norm Heslington
+|votes = 383
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box formal
+|votes = 20,136
+|percentage = 93.0
+|change = -1.1
+}}
+
+{{Election box informal
+|votes = 1,507
+|percentage = 7.0
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 21,643
+|percentage = 90.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Murray Cowper]]
+|votes = 12,476
+|percentage = 62.0
+|change = +3.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[David Scaife]]
+|votes = 7,653
+|percentage = 38.0
+|change = –3.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +3.2
+}}
+
+{{Election box end}}
+
+=== Nedlands ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Nedlands|Nedlands]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Bill Marmion]]
+|votes = 12,351
+|percentage = 58.4
+|change = +14.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Tony Walker
+|votes = 2,987
+|percentage = 14.1
+|change = –1.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Max Hipkins
+|votes = 2,758
+|percentage = 13.0
+|change = +13.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = George Crisp
+|votes = 2,752
+|percentage = 13.0
+|change = –1.1
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Gail Forder
+|votes = 316
+|percentage = 1.5
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 21,164
+|percentage = 96.2
+|change = -0.5
+}}
+
+{{Election box informal
+|votes = 827
+|percentage = 3.8
+|change = +0.5
+}}
+
+{{Election box turnout
+|votes = 21,991
+|percentage = 90.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Bill Marmion]]
+|votes = 14,622
+|percentage = 69.1
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Tony Walker
+|votes = 6,529
+|percentage = 30.9
+|change = –2.5
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +2.5
+}}
+
+{{Election box end}}
+
+=== North West Central ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of North West Central|North West Central]]
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Vince Catania]]
+|votes = 3,235
+|percentage = 44.2
+|change = +21.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Tami Maitre
+|votes = 2,114
+|percentage = 28.9
+|change = –0.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Jennifer Shelton
+|votes = 1,523
+|percentage = 20.8
+|change = –11.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Des Pike
+|votes = 364
+|percentage = 5.0
+|change = –0.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Andrew Eddison
+|votes = 86
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal
+|votes = 7262
+|percentage = 94.1
+|change = –1.5
+}}
+
+{{Election box informal
+|votes = 454
+|percentage = 5.9
+|change = +1.5
+}}
+
+{{Election box turnout
+|votes = 7,716
+|percentage = 79.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Tami Maitre
+|votes = 4,611
+|percentage = 63.5
+|change = +10.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Jennifer Shelton
+|votes = 2,649
+|percentage = 36.5
+|change = –10.2
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Vince Catania]]
+|votes = 4,334
+|percentage = 59.3
+|change = +59.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Tami Maitre
+|votes = 2,925
+|percentage = 40.7
+|change = –13.0
+}}
+
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = +59.7
+}}
+
+{{Election box end}}
+
+=== Ocean Reef ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Ocean Reef|Ocean Reef]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Albert Jacob]]
+|votes = 13,700
+|percentage = 65.1
+|change = +18.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Philippa Taylor
+|votes = 5,384
+|percentage = 25.6
+|change = –13.1
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Mary O'Byrne
+|votes = 1,409
+|percentage = 6.7
+|change = –3.5
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Lyn Kennedy
+|votes = 301
+|percentage = 1.4
+|change = –0.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Aliné Croll
+|votes = 243
+|percentage = 1.2
+|change = –1.7
+}}
+
+{{Election box formal
+|votes = 21,037
+|percentage = 93.6
+|change = -1.3
+}}
+
+{{Election box informal
+|votes = 1,430
+|percentage = 6.4
+|change = +1.3
+}}
+
+{{Election box turnout
+|votes = 22,467
+|percentage = 90.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Albert Jacob]]
+|votes = 14,507
+|percentage = 69.0
+|change = +16.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Philippa Taylor
+|votes = 6,527
+|percentage = 31.0
+|change = –16.3
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +16.3
+}}
+
+{{Election box end}}
+
+=== Perth ===
+
+{{Election box begin |
+|title=[[2013 Western Australian state election]]: [[Electoral district of Perth|Perth]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Eleni Evangel]]
+|party = Liberal WA
+|votes = 10,318
+|percentage = 48.6
+|change = +12.0
+}}
+
+{{Election box candidate AU party|
+|candidate = [[John Hyde (Australian state politician)|John Hyde]]
+|party = Labor WA
+|votes = 7,666
+|percentage = 36.1
+|change = -4.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Jonathan Hallett
+|party = Greens WA
+|votes = 2,706
+|percentage = 12.8
+|change = -6.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Kevin Host
+|party = Australian Christians
+|votes = 324
+|percentage = 1.5
+|change = -1.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Farida Iqbal
+|party = Independent
+|votes = 198
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal|
+|votes = 21,212
+|percentage = 94.2
+|change = -0.7
+}}
+
+{{Election box informal|
+|votes = 1,300
+|percentage = 5.8
+|change = +0.7
+}}
+
+{{Election box turnout|
+  |votes      = 22,512
+  |percentage = 86.4
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Eleni Evangel]]
+|votes = 11,165
+|percentage = 52.6
+|change = +10.4
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[John Hyde (Australian state politician)|John Hyde]]
+|votes = 10,045
+|percentage = 47.4
+|change = -10.4
+}}
+
+{{Election box gain AU party|
+  |winner     = Liberal WA
+  |loser      = Labor WA
+  |swing      = +10.4
+}}
+
+{{Election box end}}
+
+=== Pilbara ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Pilbara|Pilbara]]
+}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Brendon Grylls]]
+|votes = 4,866
+|percentage = 38.6
+|change = +15.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Kelly Howlett
+|votes = 3,758
+|percentage = 29.8
+|change = –13.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = George Levissianos
+|votes = 2,911
+|percentage = 23.1
+|change = +3.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Julie Matheson
+|votes = 628
+|percentage = 5.0
+|change = –4.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Brent McKenna
+|votes = 267
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Bruce Richards
+|votes = 168
+|percentage = 1.3
+|change = +1.3
+}}
+
+{{Election box formal
+|votes = 12,598
+|percentage = 95.0
+|change = –0.2
+}}
+
+{{Election box informal
+|votes = 663
+|percentage = 5.0
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 13,261
+|percentage = 76.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = George Levissianos
+|votes = 6,774
+|percentage = 53.8
+|change = +53.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Kelly Howlett
+|votes = 5,823
+|percentage = 46.2
+|change = –11.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Brendon Grylls]]
+|votes = 7,739
+|percentage = 61.5
+|change = +18.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Kelly Howlett
+|votes = 4,850
+|percentage = 38.5
+|change = –18.7
+}}
+
+{{Election box gain AU party
+|winner = WA Nationals
+|loser = Labor WA
+|swing = +18.7
+}}
+
+{{Election box end}}
+
+=== Riverton ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Riverton|Riverton]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Mike Nahan]]
+|votes = 11,807
+|percentage = 56.3
+|change = +13.6
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Hannah Beazley]]
+|votes = 7,388
+|percentage = 35.2
+|change = –3.2
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Marcus Atkinson
+|votes = 1,291
+|percentage = 6.2
+|change = –4.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Joe Delle Donne
+|votes = 477
+|percentage = 2.3
+|change = +2.3
+}}
+
+{{Election box formal
+|votes = 20,963
+|percentage = 94.4
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,237
+|percentage = 5.6
+|change = +0.8
+}}
+
+{{Election box turnout|votes=22,200|percentage=92.2|change=}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Mike Nahan]]
+|votes = 12,405
+|percentage = 59.2
+|change = +7.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Hannah Beazley]]
+|votes = 8,553
+|percentage = 40.8
+|change = –7.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +7.2
+}}
+
+{{Election box end}}
+
+=== Rockingham ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Rockingham|Rockingham]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Mark McGowan]]
+|votes = 11,716
+|percentage = 56.4
+|change = +5.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Matthew Pollock
+|votes = 6,743
+|percentage = 32.5
+|change = –0.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Dawn Jecks
+|votes = 1,265
+|percentage = 6.1
+|change = –6.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Matthew Whitfield
+|votes = 610
+|percentage = 2.9
+|change = +2.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = John Wieske
+|votes = 440
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box formal
+|votes = 20,773
+|percentage = 93.9
+|change = -0.4
+}}
+
+{{Election box informal
+|votes = 1,341
+|percentage = 6.1
+|change = +0.4
+}}
+
+{{Election box turnout
+|votes = 22,114
+|percentage = 88.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Mark McGowan]]
+|votes = 13,127
+|percentage = 63.2
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Matthew Pollock
+|votes = 7,642
+|percentage = 36.8
+|change = –1.8
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +1.8
+}}
+
+{{Election box end}}
+
+=== Scarborough ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Scarborough|Scarborough]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Liza Harvey]]
+|votes = 12,681
+|percentage = 61.8
+|change = +17.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Eddie Lennie]]
+|votes = 5,036
+|percentage = 24.6
+|change = –5.8
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Judith Cullity
+|votes = 2,294
+|percentage = 11.2
+|change = –1.4
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Bruce Olsen
+|votes = 495
+|percentage = 2.4
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 20,506
+|percentage = 94.7
+|change = -0.5
+}}
+
+{{Election box informal
+|votes = 1,156
+|percentage = 5.3
+|change = +0.5
+}}
+
+{{Election box turnout
+|votes = 21,662
+|percentage = 87.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Liza Harvey]]
+|votes = 13,792
+|percentage = 67.3
+|change = +12.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Eddie Lennie]]
+|votes = 6,705
+|percentage = 32.7
+|change = –12.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +12.1
+}}
+
+{{Election box end}}
+
+=== Southern River ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Southern River|Southern River]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Peter Abetz]]
+|votes = 13,949
+|percentage = 63.1
+|change = +18.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Susy Thomas
+|votes = 6,421
+|percentage = 29.0
+|change = –9.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Kate Gnanapragasam
+|votes = 1,176
+|percentage = 5.3
+|change = –4.8
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Damian Posthuma
+|votes = 570
+|percentage = 2.6
+|change = –0.3
+}}
+
+{{Election box formal
+|votes = 22,116
+|percentage = 93.8
+|change = -0.2
+}}
+
+{{Election box informal
+|votes = 1,464
+|percentage = 6.2
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 23,580
+|percentage = 90.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Peter Abetz]]
+|votes = 14,777
+|percentage = 67.0
+|change = +15.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Susy Thomas
+|votes = 7,286
+|percentage = 33.0
+|change = –15.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +15.1
+}}
+
+{{Election box end}}
+
+=== South Perth ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of South Perth|South Perth]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John McGrath (Western Australian politician)|John McGrath]]
+|votes = 13,654
+|percentage = 67.0
+|change = +14.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Dustin Rafferty
+|votes = 4,432
+|percentage = 21.7
+|change = –2.2
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Peter Best
+|votes = 1,800
+|percentage = 8.8
+|change = –1.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = David Mangini
+|votes = 501
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box formal
+|votes = 20,387
+|percentage = 94.9
+|change = -0.8
+}}
+
+{{Election box informal
+|votes = 1,095
+|percentage = 5.1
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 21,482
+|percentage = 88.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John McGrath (Western Australian politician)|John McGrath]]
+|votes = 14,494
+|percentage = 71.1
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Dustin Rafferty
+|votes = 5,890
+|percentage = 28.9
+|change = –6.8
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +6.8
+}}
+
+{{Election box end}}
+
+=== Swan Hills ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Swan Hills|Swan Hills]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Frank Alban]]
+|votes = 11,446
+|percentage = 50.7
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Ian Radisich
+|votes = 8,159
+|percentage = 36.1
+|change = +3.8
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Dominique Lieb
+|votes = 2,028
+|percentage = 9.0
+|change = –7.9
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = John Tapley
+|votes = 481
+|percentage = 2.1
+|change = –0.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Kyran Sharrin
+|votes = 460
+|percentage = 2.0
+|change = –0.7
+}}
+
+{{Election box formal
+|votes = 22,574
+|percentage = 94.5
+|change = -0.2
+}}
+
+{{Election box informal
+|votes = 1,312
+|percentage = 5.5
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 23,886
+|percentage = 91.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Frank Alban]]
+|votes = 12,610
+|percentage = 55.9
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Ian Radisich
+|votes = 9,958
+|percentage = 44.1
+|change = –2.4
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +2.4
+}}
+
+{{Election box end}}
+
+=== Vasse ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Vasse|Vasse]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Troy Buswell]]
+|votes = 11,593
+|percentage = 57.3
+|change = –4.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Lee Edmundson
+|votes = 2,501
+|percentage = 12.4
+|change = –8.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Michael Baldock
+|votes = 2,026
+|percentage = 10.0
+|change = –5.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Bernie Masters]]
+|votes = 1,624
+|percentage = 8.0
+|change = +8.0
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = James Wishart
+|votes = 1,474
+|percentage = 7.3
+|change = +7.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Gary Norden
+|votes = 601
+|percentage = 3.0
+|change = +3.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Julie Westbrook
+|votes = 412
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box formal
+|votes = 20,231
+|percentage = 96.0
+|change = +0.5
+}}
+
+{{Election box informal
+|votes = 848
+|percentage = 4.0
+|change = -0.5
+}}
+
+{{Election box turnout
+|votes = 21,079
+|percentage = 91.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Troy Buswell]]
+|votes = 14,396
+|percentage = 71.2
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Lee Edmundson
+|votes = 5,822
+|percentage = 28.8
+|change = –3.4
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +3.4
+}}
+
+{{Election box end}}
+
+=== Victoria Park ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Victoria Park|Victoria Park]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Ben Wyatt (politician)|Ben Wyatt]]
+|votes = 8,978
+|percentage = 44.7
+|change = –2.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Haider Zaman
+|votes = 8,591
+|percentage = 42.7
+|change = +8.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Sarah Newbold
+|votes = 2,528
+|percentage = 12.6
+|change = –1.4
+}}
+
+{{Election box formal
+|votes = 20,097
+|percentage = 93.5
+|change = -1.8
+}}
+
+{{Election box informal
+|votes = 1,402
+|percentage = 6.5
+|change = +1.8
+}}
+
+{{Election box turnout
+|votes = 21,499
+|percentage = 85.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Ben Wyatt (politician)|Ben Wyatt]]
+|votes = 10,865
+|percentage = 54.1
+|change = –4.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Haider Zaman
+|votes = 9,226
+|percentage = 45.9
+|change = +4.9
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –4.9
+}}
+
+{{Election box end}}
+
+=== Wagin ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Wagin|Wagin]]
+}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Terry Waldron]]
+|votes = 12,108
+|percentage = 63.7
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Phillip Blight
+|votes = 3,316
+|percentage = 17.4
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Josh Stokes
+|votes = 2,122
+|percentage = 11.2
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Shirley Collins
+|votes = 849
+|percentage = 4.5
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Jacky Young
+|votes = 620
+|percentage = 3.3
+|change = –0.6
+}}
+
+{{Election box formal
+|votes = 19,015
+|percentage = 95.6
+|change = –1.1
+}}
+
+{{Election box informal
+|votes = 869
+|percentage = 4.4
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 19,884
+|percentage = 90.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Phillip Blight
+|votes = 14,408
+|percentage = 75.8
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Josh Stokes
+|votes = 4,588
+|percentage = 24.2
+|change = –0.9
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Terry Waldron]]
+|votes = 14,623
+|percentage = 76.9
+|change = –1.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Phillip Blight
+|votes = 4,390
+|percentage = 23.1
+|change = +1.5
+}}
+
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = –1.5
+}}
+
+{{Election box end}}
+
+=== Wanneroo ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Wanneroo|Wanneroo]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|votes = 11,932
+|percentage = 55.7
+|change = +11.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Brett Treby
+|votes = 6,887
+|percentage = 32.1
+|change = –7.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Rob Phillips
+|votes = 1,611
+|percentage = 7.5
+|change = –1.5
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Meg Birch
+|votes = 550
+|percentage = 2.6
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Moyna Rapp
+|votes = 446
+|percentage = 2.1
+|change = –1.0
+}}
+
+{{Election box formal
+|votes = 21,426
+|percentage = 93.4
+|change = -1.4
+}}
+
+{{Election box informal
+|votes = 1,504
+|percentage = 6.6
+|change = +1.4
+}}
+
+{{Election box turnout
+|votes = 22,930
+|percentage = 90.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|votes = 13,089
+|percentage = 61.1
+|change = +10.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Brett Treby
+|votes = 8,328
+|percentage = 38.9
+|change = –10.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +10.2
+}}
+
+{{Election box end}}
+
+=== Warnbro ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Warnbro|Warnbro]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Paul Papalia]]
+|votes = 12,153
+|percentage = 52.8
+|change = +4.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Joel Marks
+|votes = 8,846
+|percentage = 38.4
+|change = +6.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = [[Jordon Steele-John]]
+|votes = 2,016
+|percentage = 8.8
+|change = –3.4
+}}
+
+{{Election box formal
+|votes = 23,015
+|percentage = 92.7
+|change = -2.1
+}}
+
+{{Election box informal
+|votes = 1,800
+|percentage = 7.3
+|change = +2.1
+}}
+
+{{Election box turnout
+|votes = 24,815
+|percentage = 88.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Paul Papalia]]
+|votes = 13,534
+|percentage = 58.8
+|change = –1.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Joel Marks
+|votes = 9,481
+|percentage = 41.2
+|change = +1.3
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –1.3
+}}
+
+{{Election box end}}
+
+=== Warren-Blackwood ===
+
+{{Election box begin |
+|title = [[2013 Western Australian state election]]: [[Electoral district of Warren-Blackwood|Warren-Blackwood]]
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Terry Redman]]
+|party = WA Nationals
+|votes = 7,439
+|percentage = 33.5
+|change = +5.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Ray Colyer
+|party = Liberal WA
+|votes = 6,699
+|percentage = 30.2
+|change = -3.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Nerilee Boshammer
+|party = Greens WA
+|votes = 3,612
+|percentage = 16.3
+|change = +1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = John Thorpe
+|party = Labor WA
+|votes = 3,331
+|percentage = 15.0
+|change = -3.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Louie Scibilia
+|party = Independent
+|votes = 425
+|percentage = 1.9
+|change = +1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Phillip Douglass
+|party = Family First
+|votes = 403
+|percentage = 1.8
+|change = +0.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Kim Redman
+|party = 
+|votes = 273
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal|
+|votes = 22,182
+|percentage = 94.4
+|change = –1.4
+}}
+
+{{Election box informal|
+|votes = 1,322
+|percentage = 5.6
+|change = +1.4
+}}
+
+{{Election box turnout|
+  |votes      = 23,504
+  |percentage = 91.3
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ray Colyer
+|votes = 14,542
+|percentage = 65.6
+|change = +4.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = John Thorpe
+|votes = 7,637
+|percentage = 34.4
+|change = –4.8
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = WA Nationals
+|candidate = [[Terry Redman]]
+|votes = 11,769
+|percentage = 53.1
+|change = -7.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Ray Colyer
+|votes = 10,393
+|percentage = 46.9
+|change = +7.0
+}}
+
+{{Election box hold AU party|
+  |winner     = WA Nationals
+  |swing      = -7.0
+}}
+
+{{Election box end}}
+
+=== West Swan ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of West Swan|West Swan]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Rita Saffioti]]
+|votes = 10,617
+|percentage = 48.0
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Natasha Cheung
+|votes = 9,900
+|percentage = 44.7
+|change = +6.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Peter Leam
+|votes = 1,059
+|percentage = 4.8
+|change = –4.5
+}}
+
+{{Election box candidate AU party
+|party = Australian Christians
+|candidate = Esther Wieske
+|votes = 557
+|percentage = 2.5
+|change = –1.5
+}}
+
+{{Election box formal
+|votes = 22,133
+|percentage = 93.2
+|change = -0.9
+}}
+
+{{Election box informal
+|votes = 1,622
+|percentage = 6.8
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 23,755
+|percentage = 90.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Rita Saffioti]]
+|votes = 11,487
+|percentage = 51.9
+|change = –2.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Natasha Cheung
+|votes = 10,644
+|percentage = 48.1
+|change = +2.2
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –2.2
+}}
+
+{{Election box end}}
+
+=== Willagee ===
+
+{{Election box begin
+|title = [[2013 Western Australian state election]]: [[Electoral district of Willagee|Willagee]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Peter Tinley]]
+|votes = 9,280
+|percentage = 46.5
+|change = –5.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Samuel Piipponen
+|votes = 7,097
+|percentage = 35.6
+|change = +5.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Alisha Ryans-Taylor
+|votes = 2,634
+|percentage = 13.2
+|change = –4.1
+}}
+
+{{Election box candidate AU party
+|party =
+|candidate = Sam Wainwright
+|votes = 397
+|percentage = 2.0
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Teresa van Lieshout]]
+|votes = 361
+|percentage = 1.8
+|change = +1.8
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Wayne Shortland
+|votes = 181
+|percentage = 0.9
+|change = +0.9
+}}
+
+{{Election box formal
+|votes = 19,950
+|percentage = 93.3
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 1,431
+|percentage = 6.7
+|change = -0.3
+}}
+
+{{Election box turnout
+|votes = 21,381
+|percentage = 89.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Peter Tinley]]
+|votes = 12,080
+|percentage = 60.6
+|change = –4.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Samuel Piipponen
+|votes = 7,856
+|percentage = 39.4
+|change = +4.5
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = –4.5
+}}
+
+{{Election box end}}
+
+== See also ==
+
+* [[Results of the Western Australian state election, 2013 (Legislative Council)]]
+* [[2013 Western Australian state election]]
+* [[Candidates of the Western Australian state election, 2013]]
+* [[Members of the Western Australian Legislative Assembly, 2013–2017]]
+
+== References ==
+
+{{Reflist|colwidth=30em}}
+
+[[Category:Results of Western Australian elections]]

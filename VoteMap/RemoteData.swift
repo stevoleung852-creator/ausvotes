@@ -1,0 +1,68 @@
+import Foundation
+
+/// Downloads updated data files from the VoteMap data site (built by tools/publish.py).
+///
+/// The site serves `manifest.json` listing each file with a SHA-256 hash; only files whose hash
+/// changed are downloaded. Files are saved in Caches/remote and override the bundled copies.
+/// With no site configured (VoteMapDataURL empty in Info.plist) everything stays bundled.
+enum RemoteData {
+    struct Manifest: Codable {
+        struct File: Codable { let sha256: String; let bytes: Int; let kind: String?; let updated: String? }
+        let version: Int
+        let generated: String
+        let files: [String: File]
+    }
+
+    /// e.g. https://<user>.github.io/<repo>/v1/  — set per build configuration via DATA_BASE_URL.
+    static let baseURL: URL? = {
+        guard let raw = Bundle.main.object(forInfoDictionaryKey: "VoteMapDataURL") as? String,
+              !raw.isEmpty, let url = URL(string: raw.hasSuffix("/") ? raw : raw + "/") else { return nil }
+        return url
+    }()
+
+    static var isConfigured: Bool { baseURL != nil }
+
+    private static var dir: URL { URL.cachesDirectory.appending(path: "remote", directoryHint: .isDirectory) }
+    private static var appliedManifestURL: URL { dir.appending(path: "manifest.json") }
+
+    /// Local copy of a file downloaded from the site, if any.
+    static func cachedFile(_ name: String) -> URL? {
+        let url = dir.appending(path: name)
+        return FileManager.default.fileExists(atPath: url.path) ? url : nil
+    }
+
+    /// Fetch the manifest and download any changed files among `names`.
+    /// Returns the names that were updated.
+    @discardableResult
+    static func sync(_ names: [String]) async throws -> [String] {
+        guard let base = baseURL else { return [] }
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let remote = try JSONDecoder().decode(Manifest.self, from: try await get(base.appending(path: "manifest.json")))
+        var applied = (try? JSONDecoder().decode(Manifest.self, from: Data(contentsOf: appliedManifestURL)))?.files ?? [:]
+
+        var updated: [String] = []
+        for name in names {
+            guard let entry = remote.files[name] else { continue }
+            if applied[name]?.sha256 == entry.sha256, cachedFile(name) != nil { continue }
+            let data = try await get(base.appending(path: name))
+            try data.write(to: dir.appending(path: name), options: .atomic)
+            applied[name] = entry
+            updated.append(name)
+        }
+        if !updated.isEmpty {
+            let m = Manifest(version: remote.version, generated: remote.generated, files: applied)
+            try JSONEncoder().encode(m).write(to: appliedManifestURL, options: .atomic)
+        }
+        return updated
+    }
+
+    private static func get(_ url: URL) async throws -> Data {
+        var req = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20)
+        req.setValue("VoteMap/0.1 (iOS)", forHTTPHeaderField: "User-Agent")
+        let (data, response) = try await URLSession.shared.data(for: req)
+        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+            throw LiveResultsError.unavailable
+        }
+        return data
+    }
+}

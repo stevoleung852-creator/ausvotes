@@ -1,0 +1,415 @@
+import SwiftUI
+
+// MARK: - Data (built by tools/build_data.py from They Vote For You)
+
+struct PolicyData: Codable {
+    let source: String
+    let sourceURL: String
+    let fetched: String
+    let people: [PolicyPerson]
+    let policies: [Policy]
+}
+
+struct PolicyPerson: Codable {
+    let name: String
+    let party: Party
+    let partyName: String
+    let electorate: String
+    let house: String
+}
+
+struct Policy: Codable, Identifiable {
+    let id: Int
+    let name: String
+    let description: String
+    let divisions: Int
+    let updated: String
+    let parties: [PartyStance]
+    /// Short excerpts from Hansard (OpenAustralia), most recent first. Optional for older data files.
+    let speeches: [Speech]?
+    /// Links to news articles (headline, outlet, date). Optional for older data files.
+    let news: [NewsLink]?
+    /// [person index, agreement 0–100] for current MPs/senators who voted on this policy.
+    let votes: [[Double]]
+
+    func stance(of party: Party) -> PartyStance? {
+        parties.filter { $0.party == party }.max { $0.members < $1.members }
+    }
+}
+
+struct Speech: Codable, Identifiable {
+    let name: String
+    let party: Party
+    let partyName: String
+    let role: String
+    let date: String
+    let debate: String
+    let excerpt: String
+    let url: String
+    var id: String { url }
+
+    /// "2026-11-26" -> "26 Nov 2026"
+    var displayDate: String {
+        let inF = DateFormatter(); inF.dateFormat = "yyyy-MM-dd"; inF.locale = Locale(identifier: "en_AU")
+        guard let d = inF.date(from: date) else { return date }
+        let out = DateFormatter(); out.dateFormat = "d MMM yyyy"; out.locale = Locale(identifier: "en_AU")
+        return out.string(from: d)
+    }
+}
+
+struct NewsLink: Codable, Identifiable {
+    let title: String
+    let url: String
+    let date: String
+    let section: String
+    let source: String
+    var id: String { url }
+}
+
+struct PartyStance: Codable, Identifiable {
+    let party: Party
+    /// Set for minor parties grouped under "Other", so each keeps its own name.
+    let partyName: String
+    let members: Int
+    let agreement: Double
+    let stance: String
+    var id: String { party.rawValue + partyName }
+    var displayName: String { partyName.isEmpty ? party.name : partyName }
+}
+
+
+/// Green for "for", red for "against", grey in the middle.
+func agreementColor(_ a: Double) -> Color {
+    switch a {
+    case 60...: .green
+    case ..<40: .red
+    default: .gray
+    }
+}
+
+// MARK: - List
+
+struct PoliciesScreen: View {
+    @Environment(DataStore.self) private var store
+    @State private var search = ""
+    @State private var focusParty: Party?
+    @State private var sortByAgreement = false
+
+    private var data: PolicyData? { store.policyData }
+    private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
+
+    var body: some View {
+        NavigationStack {
+            Group {
+                if let data {
+                    List {
+                        if let p = focusParty {
+                            Section {
+                                Text("How \(p.name) MPs and senators voted on each policy. Green means mostly for, red mostly against.")
+                                    .font(.footnote).foregroundStyle(.secondary)
+                            }
+                        }
+                        Section {
+                            ForEach(filtered(data)) { policy in
+                                NavigationLink {
+                                    PolicyDetailView(policy: policy, data: data)
+                                } label: {
+                                    PolicyRow(policy: policy, focusParty: focusParty)
+                                }
+                            }
+                        } footer: {
+                            Text("Federal Parliament voting records from \(data.source), updated \(data.fetched). Current members only.")
+                        }
+                    }
+                    .searchable(text: $search, prompt: "Search policies")
+                } else {
+                    ContentUnavailableView("No voting records", systemImage: "checklist",
+                                           description: Text("Run tools/fetch_tvfy.py, then rebuild the data."))
+                }
+            }
+            .task { await store.refreshPolicies() }
+            .refreshable { await store.refreshPolicies() }
+            .navigationTitle("Policies")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Picker("Show party", selection: $focusParty) {
+                            Text("No party").tag(Party?.none)
+                            ForEach(partyChoices) { Text($0.name).tag(Party?.some($0)) }
+                        }
+                        if focusParty != nil {
+                            Toggle("Sort by support", isOn: $sortByAgreement)
+                        }
+                    } label: {
+                        HStack(spacing: 4) {
+                            if let p = focusParty { Circle().fill(p.color).frame(width: 9, height: 9) }
+                            Text(focusParty?.name ?? "Show party").font(.subheadline.weight(.medium))
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private func filtered(_ data: PolicyData) -> [Policy] {
+        var list = data.policies
+        if !search.isEmpty {
+            list = list.filter { $0.name.localizedCaseInsensitiveContains(search)
+                || $0.description.localizedCaseInsensitiveContains(search) }
+        }
+        if let p = focusParty {
+            list = list.filter { $0.stance(of: p) != nil }
+            if sortByAgreement {
+                list.sort { ($0.stance(of: p)?.agreement ?? 0) > ($1.stance(of: p)?.agreement ?? 0) }
+            }
+        }
+        return list
+    }
+}
+
+private struct PolicyRow: View {
+    let policy: Policy
+    let focusParty: Party?
+
+    var body: some View {
+        HStack(alignment: .center, spacing: 10) {
+            VStack(alignment: .leading, spacing: 3) {
+                Text(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
+                    .font(.subheadline.weight(.semibold))
+                if let p = focusParty, let s = policy.stance(of: p) {
+                    Text(s.stance).font(.caption).foregroundStyle(agreementColor(s.agreement))
+                } else {
+                    // Mini summary: main parties' positions as coloured dots.
+                    HStack(spacing: 4) {
+                        ForEach(policy.parties.prefix(5)) { s in
+                            HStack(spacing: 2) {
+                                Circle().fill(s.party.color).frame(width: 7, height: 7)
+                                Image(systemName: s.agreement >= 60 ? "hand.thumbsup.fill"
+                                                  : s.agreement < 40 ? "hand.thumbsdown.fill" : "minus")
+                                    .font(.system(size: 9))
+                                    .foregroundStyle(agreementColor(s.agreement))
+                            }
+                        }
+                    }
+                    .accessibilityElement()
+                    .accessibilityLabel(policy.parties.prefix(5).map { "\($0.displayName) \(Int($0.agreement))%" }.joined(separator: ", "))
+                }
+            }
+            Spacer()
+            if let p = focusParty, let s = policy.stance(of: p) {
+                Text(inFavourText(s.agreement))
+                    .font(.caption.monospacedDigit().weight(.semibold))
+                    .foregroundStyle(agreementColor(s.agreement))
+            }
+        }
+    }
+}
+
+// MARK: - Detail
+
+struct PolicyDetailView: View {
+    let policy: Policy
+    let data: PolicyData
+    @State private var expanded: Set<String> = []
+
+    var body: some View {
+        List {
+            Section {
+                Text("Supporters of this policy believe \(policy.description).")
+                    .font(.subheadline)
+            }
+
+            Section {
+                ForEach(policy.parties) { s in
+                    DisclosureGroup(isExpanded: binding(for: s.id)) {
+                        ForEach(Array(members(of: s).enumerated()), id: \.offset) { _, row in
+                            MemberRow(person: row.person, agreement: row.agreement)
+                        }
+                    } label: {
+                        PartyStanceRow(stance: s)
+                    }
+                }
+            } header: {
+                Text("How each party voted")
+            } footer: {
+                Text("Tap a party to see its members.")
+            }
+
+            if let news = policy.news, !news.isEmpty {
+                Section {
+                    ForEach(news) { NewsRow(link: $0) }
+                } header: {
+                    Text("In the news")
+                } footer: {
+                    Text("Articles from The Guardian Australia that mention this topic. Tap to read on theguardian.com.")
+                }
+            }
+
+            if let speeches = policy.speeches, !speeches.isEmpty {
+                Section {
+                    ForEach(speeches) { SpeechRow(speech: $0) }
+                } header: {
+                    Text("In Parliament")
+                } footer: {
+                    Text("Short excerpts from Hansard, the official record of Parliament, found by searching for this topic. Tap one to read the full debate on OpenAustralia.")
+                }
+            }
+
+            Section("What the percentage means") {
+                Text("Parliament voted \(policy.divisions) \(policy.divisions == 1 ? "time" : "times") on this policy. The percentage is how often a party's members voted **in favour** of it: 100% means they always backed it, 0% means they always voted against it, and 50% means half and half.")
+                    .font(.footnote)
+                Text("Votes where a member was absent count halfway, and some key votes count more than others. A party's figure is the average of its members.")
+                    .font(.footnote).foregroundStyle(.secondary)
+            }
+
+            Section {
+                Link(destination: URL(string: "\(data.sourceURL)/policies/\(policy.id)")!) {
+                    Label("See the votes on They Vote For You", systemImage: "arrow.up.right.square")
+                }
+            } footer: {
+                Text("Current federal MPs and senators only. Data from \(data.source).")
+            }
+        }
+        .navigationTitle(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func binding(for id: String) -> Binding<Bool> {
+        Binding(get: { expanded.contains(id) },
+                set: { if $0 { expanded.insert(id) } else { expanded.remove(id) } })
+    }
+
+    /// Members belonging to this party row, strongest supporters first.
+    private func members(of s: PartyStance) -> [(person: PolicyPerson, agreement: Double)] {
+        policy.votes.compactMap { v -> (person: PolicyPerson, agreement: Double)? in
+            guard v.count == 2, Int(v[0]) < data.people.count else { return nil }
+            let p = data.people[Int(v[0])]
+            let matches = p.party == s.party && (s.partyName.isEmpty || p.partyName == s.partyName)
+            return matches ? (p, v[1]) : nil
+        }
+        .sorted { ($0.agreement, $1.person.name) > ($1.agreement, $0.person.name) }
+    }
+}
+
+/// Plain-English summary of a percentage.
+func inFavourText(_ a: Double) -> String {
+    "\(Int(a.rounded()))% in favour"
+}
+
+private struct PartyStanceRow: View {
+    let stance: PartyStance
+    var body: some View {
+        VStack(alignment: .leading, spacing: 5) {
+            HStack {
+                Circle().fill(stance.party.color).frame(width: 10, height: 10)
+                Text(stance.displayName).font(.subheadline.weight(.semibold))
+                Text("\(stance.members) \(stance.members == 1 ? "member" : "members")")
+                    .font(.caption).foregroundStyle(.secondary)
+                Spacer()
+            }
+            AgreementBar(value: stance.agreement)
+            HStack {
+                Text(stance.stance).foregroundStyle(agreementColor(stance.agreement))
+                Spacer()
+                Text(inFavourText(stance.agreement)).monospacedDigit().foregroundStyle(.secondary)
+            }
+            .font(.caption)
+        }
+        .padding(.vertical, 2)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+private struct NewsRow: View {
+    let link: NewsLink
+    var body: some View {
+        Link(destination: URL(string: link.url) ?? URL(string: "https://www.theguardian.com/au")!) {
+            HStack(alignment: .top, spacing: 10) {
+                Image(systemName: "newspaper").foregroundStyle(.secondary).padding(.top, 2)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(link.title).font(.subheadline).foregroundStyle(.primary).multilineTextAlignment(.leading)
+                    Text([link.source, link.section, displayDate].filter { !$0.isEmpty }.joined(separator: " · "))
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "arrow.up.right").font(.caption).foregroundStyle(.secondary)
+            }
+        }
+        .buttonStyle(.plain)  // normal text colours; still tappable
+        .accessibilityHint("Opens the article on \(link.source)")
+    }
+
+    private var displayDate: String {
+        let inF = DateFormatter(); inF.dateFormat = "yyyy-MM-dd"; inF.locale = Locale(identifier: "en_AU")
+        guard let d = inF.date(from: link.date) else { return link.date }
+        let out = DateFormatter(); out.dateFormat = "d MMM yyyy"; out.locale = Locale(identifier: "en_AU")
+        return out.string(from: d)
+    }
+}
+
+private struct SpeechRow: View {
+    let speech: Speech
+    var body: some View {
+        Link(destination: URL(string: speech.url) ?? URL(string: "https://www.openaustralia.org.au")!) {
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(alignment: .firstTextBaseline) {
+                    Circle().fill(speech.party.color).frame(width: 8, height: 8)
+                    Text(speech.name).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
+                    Spacer()
+                    Text(speech.displayDate).font(.caption).foregroundStyle(.secondary)
+                }
+                Text("\(speech.partyName) · \(speech.role)")
+                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                Text("\u{201C}\(speech.excerpt.trimmingCharacters(in: CharacterSet(charactersIn: ". ")))\u{201D}")
+                    .font(.footnote).italic().foregroundStyle(.primary)
+                    .lineLimit(5)
+                HStack(alignment: .top) {
+                    if !speech.debate.isEmpty {
+                        Label(speech.debate, systemImage: "building.columns")
+                            .font(.caption2).foregroundStyle(.secondary).lineLimit(2)
+                    }
+                    Spacer(minLength: 4)
+                    Text("Full debate").font(.caption2.weight(.semibold)).foregroundStyle(.tint)
+                    Image(systemName: "arrow.up.right").font(.caption2).foregroundStyle(.tint)
+                }
+            }
+            .padding(.vertical, 3)
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint("Opens the full debate on OpenAustralia")
+    }
+}
+
+private struct MemberRow: View {
+    let person: PolicyPerson
+    let agreement: Double
+    var body: some View {
+        HStack {
+            VStack(alignment: .leading, spacing: 1) {
+                Text(person.name).font(.subheadline)
+                Text(person.house == "senate" ? "Senator for \(person.electorate)" : "Member for \(person.electorate)")
+                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+            }
+            Spacer()
+            Text(inFavourText(agreement))
+                .font(.caption.monospacedDigit().weight(.semibold))
+                .foregroundStyle(agreementColor(agreement))
+        }
+        .accessibilityElement(children: .combine)
+    }
+}
+
+private struct AgreementBar: View {
+    let value: Double
+    var body: some View {
+        GeometryReader { geo in
+            ZStack(alignment: .leading) {
+                Capsule().fill(Color.gray.opacity(0.15))
+                Capsule().fill(agreementColor(value)).frame(width: max(4, geo.size.width * value / 100))
+                Rectangle().fill(.secondary).frame(width: 1).offset(x: geo.size.width / 2)
+            }
+        }
+        .frame(height: 6)
+    }
+}

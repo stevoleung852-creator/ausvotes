@@ -1,0 +1,3559 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title = South Australian state election, 15 March 2014<ref>{{cite web|title=Details of SA 2014 Election|url=http://elections.uwa.edu.au/elecdetail.lasso?keyvalue=1881|publisher=Australian Politics and Elections Database}}</ref>
+| house = [[South Australian House of Assembly|House of Assembly]]
+| series = South Australian state election
+| back = 2010
+| forward = 2018
+| enrolled = 1,142,419
+| total_votes = 1,050,359
+| turnout % = 91.94
+| turnout chg = –0.84
+| informal = 32,503
+| informal % = 3.09
+| informal chg = –0.24
+}}
+{{Australian elections/Party summary|
+  |party_id = Liberal SA
+  |votes = 455,797
+  |votes % = 44.78
+  |votes chg = +3.13
+  |seats = 22
+  |seats chg = + 4
+}}
+{{Australian elections/Party summary|
+  |government = yes
+  |party_id = Labor SA
+  |votes = 364,420
+  |votes % = 35.80
+  |votes chg = –1.67
+  |seats = 23
+  |seats chg = – 3
+}}
+{{Australian elections/Party summary|
+  |party_id = SA Greens
+  |votes = 88,600
+  |votes % = 8.70
+  |votes chg = +0.59
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Family First
+  |votes = 63,575
+  |votes % = 6.25
+  |votes chg = +0.87
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Dignity for Disability
+  |votes = 5,934
+  |votes % = 0.58
+  |votes chg = +0.45
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Nationals SA
+  |votes = 1,328
+  |votes % = 0.13
+  |votes chg = –0.92
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = FREE Australia
+  |votes = 247
+  |votes % = 0.02
+  |votes chg = –0.13
+  |seats = 0
+  |seats chg = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id = Independent
+  |votes = 37,955
+  |votes % = 3.73
+  |votes chg = –0.97
+  |seats = 2
+  |seats chg = – 1
+}}
+{{Australian elections/Total row |
+  |total_votes = 1,017,856
+  |total_seats = 47
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor SA
+  |2pp votes 1 = 478,361	
+  |2pp % 1     = 47.00
+  |2pp chg 1   = –1.39
+  |party id 2  = Liberal SA
+  |2pp votes 2 = 539,495	
+  |2pp % 2     = 53.00
+  |2pp chg 2   = +1.39
+}}
+|}
+
+This is a list of [[South Australian House of Assembly|House of Assembly]] results for the [[2014 South Australian state election]].
+
+== Results by district ==
+
+[[File:South_Australia_state_election,_2014_(Simple_Map).svg|thumb|right|Winning party by electorate.]]
+
+=== Adelaide ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Adelaide|Adelaide]]<ref>[http://www.ecsa.sa.gov.au/elections/state-elections/past-state-election-results/7651?view=result 2014 State Election Results – Adelaide], ECSA.</ref><ref>[http://www.abc.net.au/news/sa-election-2014/guide/adel/ 2014 State Election Results – Adelaide], ABC.</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Rachel Sanderson]]
+|party = Liberal SA
+|votes = 10,543
+|percentage = 48.7
+|change = +4.2
+}}
+{{Election box candidate AU party|
+|candidate = [[David O'Loughlin (Australian politician)|David O'Loughlin]]
+|party = Labor SA
+|votes = 7,812
+|percentage = 36.1
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Robert Simms (politician)|Robert Simms]]
+|party = SA Greens
+|votes = 2,551
+|percentage = 11.8
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Anna Tree
+|party = Dignity for Disability
+|votes = 748
+|percentage = 3.5
+|change = +1.6
+}}
+{{Election box formal|
+|votes = 21,654
+|percentage = 98.0
+|change = +1.8
+}}
+{{Election box informal|
+|votes = 433
+|percentage = 2.0
+|change = −1.8
+}}
+{{Election box turnout|
+|votes = 22,087
+|percentage = 89.1
+|change = −0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Rachel Sanderson]]
+|party = Liberal SA
+|votes = 11,341
+|percentage = 52.4
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = [[David O'Loughlin (Australian politician)|David O'Loughlin]]
+|party = Labor SA
+|votes = 10,313
+|percentage = 47.6
+|change = +1.8
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −1.8
+}}
+{{Election box end}}
+
+=== Ashford ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Ashford|Ashford]]
+}}
+{{Election box candidate AU party|
+|candidate = Terina Monteagle
+|party = Liberal SA
+|votes = 9,335
+|percentage = 43.1
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Steph Key]]
+|party = Labor SA
+|votes = 8,597
+|percentage = 39.7
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Christiana Griffith
+|party = SA Greens
+|votes = 2,654
+|percentage = 12.2
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Robyn Munro
+|party = Family First
+|votes = 841
+|percentage = 3.9
+|change = −0.4
+}}
+{{Election box candidate AU party|
+|candidate = Steve Sansom
+|party = FREE Australia
+|votes = 247
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal|
+|votes = 21,674
+|percentage = 96.9
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 700
+|percentage = 3.1
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 22,374
+|percentage = 92.4
+|change = +0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steph Key]]
+|party = Labor SA
+|votes = 11,247
+|percentage = 51.9
+|change = +1.3
+}}
+{{Election box candidate AU party|
+|candidate = Terina Monteagle
+|party = Liberal SA
+|votes = 10,427
+|percentage = 48.1
+|change = −1.3
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +1.3
+}}
+{{Election box end}}
+
+=== Bragg ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Bragg|Bragg]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Vickie Chapman]]
+|party = Liberal SA
+|votes = 15,033
+|percentage = 65.7
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Ella Waters
+|party = Labor SA
+|votes = 4,958
+|percentage = 21.7
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Ami Harrison
+|party = SA Greens
+|votes = 2,891
+|percentage = 12.6
+|change = +0.4
+}}
+{{Election box formal|
+|votes = 22,882
+|percentage = 98.3
+|change = +0.2
+}}
+{{Election box informal|
+|votes = 400
+|percentage = 1.7
+|change = −0.2
+}}
+{{Election box turnout|
+|votes = 23,282
+|percentage = 92.7
+|change = +0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Vickie Chapman]]
+|party = Liberal SA
+|votes = 15,711
+|percentage = 68.7
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Ella Waters
+|party = Labor SA
+|votes = 7,171
+|percentage = 31.3
+|change = +1.5
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −1.5
+}}
+{{Election box end}}
+
+=== Bright ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Bright|Bright]]
+}}
+{{Election box candidate AU party|
+|candidate = [[David Speirs]]
+|party = Liberal SA
+|votes = 10,780
+|percentage = 48.5
+|change = +4.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Chloë Fox]]
+|party = Labor SA
+|votes = 8,491
+|percentage = 38.2
+|change = −4.0
+}}
+{{Election box candidate AU party|
+|candidate = Jamie Ryan
+|party = SA Greens
+|votes = 2,081
+|percentage = 9.4
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Steve Price
+|party = Family First
+|votes = 852
+|percentage = 3.8
+|change = +0.9
+}}
+{{Election box formal|
+|votes = 22,204
+|percentage = 97.8
+|change = +0.8
+}}
+{{Election box informal|
+|votes = 488
+|percentage = 2.2
+|change = −0.8
+}}
+{{Election box turnout|
+|votes = 22,692
+|percentage = 93.1
+|change = −0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[David Speirs]]
+|party = Liberal SA
+|votes = 11,829
+|percentage = 53.3
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Chloë Fox]]
+|party = Labor SA
+|votes = 10,375
+|percentage = 46.7
+|change = −3.7
+}}
+{{Election box gain AU party|
+|winner = Liberal SA
+|loser = Labor SA
+|swing = +3.7
+}}
+{{Election box end}}
+
+=== Chaffey ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Chaffey|Chaffey]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 14,196
+|percentage = 64.8
+|change = +17.1
+}}
+{{Election box candidate AU party|
+|candidate = Mahanbir Grewal
+|party = Labor SA
+|votes = 3,615
+|percentage = 16.5
+|change = +9.1
+}}
+{{Election box candidate AU party|
+|candidate = Yvonne Zeppel
+|party = Family First
+|votes = 2,891
+|percentage = 13.2
+|change = +5.7
+}}
+{{Election box candidate AU party|
+|candidate = Jason Garrood
+|party = SA Greens
+|votes = 1,199
+|percentage = 5.5
+|change = +3.3
+}}
+{{Election box formal|
+|votes = 21,901
+|percentage = 96.6
+|change = −0.3
+}}
+{{Election box informal|
+|votes = 767
+|percentage = 3.4
+|change = +0.3
+}}
+{{Election box turnout|
+|votes = 22,668
+|percentage = 92.2
+|change = −1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tim Whetstone]]
+|party = Liberal SA
+|votes = 16,454
+|percentage = 75.1
+|change = −3.3
+}}
+{{Election box candidate AU party|
+|candidate = Mahanbir Grewal
+|party = Labor SA
+|votes = 5,447
+|percentage = 24.9
+|change = +3.3
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Cheltenham ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Cheltenham|Cheltenham]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jay Weatherill]]
+|party = Labor SA
+|votes = 12,060
+|percentage = 55.4
+|change = −0.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Jack Batty]]
+|party = Liberal SA
+|votes = 6,414
+|percentage = 29.5
+|change = +5.1
+}}
+{{Election box candidate AU party|
+|candidate = Rebecca Galdies
+|party = SA Greens
+|votes = 1,831
+|percentage = 8.4
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = Alex Tennikoff
+|party = Family First
+|votes = 1,470
+|percentage = 6.8
+|change = +1.3
+}}
+{{Election box formal|
+|votes = 21,775
+|percentage = 96.5
+|change = +0.8
+}}
+{{Election box informal|
+|votes = 786
+|percentage = 3.5
+|change = −0.8
+}}
+{{Election box turnout|
+|votes = 22,561
+|percentage = 91.3
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jay Weatherill]]
+|party = Labor SA
+|votes = 13,993
+|percentage = 64.3
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = [[Jack Batty]]
+|party = Liberal SA
+|votes = 7,782
+|percentage = 35.7
+|change = +1.8
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −1.8
+}}
+{{Election box end}}
+
+=== Colton ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Colton|Colton]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Paul Caica]]
+|party = Labor SA
+|votes = 10,394
+|percentage = 44.8
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Joe Barry
+|party = Liberal SA
+|votes = 10,363
+|percentage = 44.7
+|change = +4.7
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Payne
+|party = SA Greens
+|votes = 1,584
+|percentage = 6.8
+|change = −1.4
+}}
+{{Election box candidate AU party|
+|candidate = Kym McKay
+|party = Family First
+|votes = 859
+|percentage = 3.7
+|change = +0.2
+}}
+{{Election box formal|
+|votes = 23,200
+|percentage = 97.3
+|change = +1.0
+}}
+{{Election box informal|
+|votes = 656
+|percentage = 2.7
+|change = −1.0
+}}
+{{Election box turnout|
+|votes = 23,856
+|percentage = 93.5
+|change = −0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Paul Caica]]
+|party = Labor SA
+|votes = 11,938
+|percentage = 51.5
+|change = −2.2
+}}
+{{Election box candidate AU party|
+|candidate = Joe Barry
+|party = Liberal SA
+|votes = 11,262
+|percentage = 48.5
+|change = +2.2
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −2.2
+}}
+{{Election box end}}
+
+=== Croydon ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Croydon (South Australia)|Croydon]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Atkinson (politician)|Michael Atkinson]]
+|party = Labor SA
+|votes = 11,872
+|percentage = 57.8
+|change = +4.8
+}}
+{{Election box candidate AU party|
+|candidate = Glenda Noble
+|party = Liberal SA
+|votes = 5,462
+|percentage = 26.6
+|change = +3.3
+}}
+{{Election box candidate AU party|
+|candidate = Cherie Hoyle
+|party = SA Greens
+|votes = 2,342
+|percentage = 11.4
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Nkweto Nkamba
+|party = Family First
+|votes = 866
+|percentage = 4.2
+|change = +0.6
+}}
+{{Election box formal|
+|votes = 20,542
+|percentage = 96.6
+|change = +1.4
+}}
+{{Election box informal|
+|votes = 716
+|percentage = 3.4
+|change = −1.4
+}}
+{{Election box turnout|
+|votes = 21,258
+|percentage = 90.7
+|change = −1.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Atkinson (politician)|Michael Atkinson]]
+|party = Labor SA
+|votes = 14,156
+|percentage = 68.9
+|change = +3.5
+}}
+{{Election box candidate AU party|
+|candidate = Glenda Noble
+|party = Liberal SA
+|votes = 6,386
+|percentage = 31.1
+|change = −3.5
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +3.5
+}}
+{{Election box end}}
+
+=== Davenport ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Davenport|Davenport]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Iain Evans]]
+|party = Liberal SA
+|votes = 11,581
+|percentage = 51.0
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Lucie Lock-Weir
+|party = Labor SA
+|votes = 6,498
+|percentage = 28.6
+|change = +4.1
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Thomas
+|party = SA Greens
+|votes = 3,468
+|percentage = 15.3
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Natasha Edmonds
+|party = Family First
+|votes = 1,158
+|percentage = 5.1
+|change = +1.1
+}}
+{{Election box formal|
+|votes = 22,705
+|percentage = 97.8
+|change = +0.4
+}}
+{{Election box informal|
+|votes = 511
+|percentage = 2.2
+|change = −0.4
+}}
+{{Election box turnout|
+|votes = 23,216
+|percentage = 93.4
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Iain Evans]]
+|party = Liberal SA
+|votes = 13,192
+|percentage = 58.1
+|change = −2.8
+}}
+{{Election box candidate AU party|
+|candidate = Lucie Lock-Weir
+|party = Labor SA
+|votes = 9,513
+|percentage = 41.9
+|change = +2.8
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −2.8
+}}
+{{Election box end}}
+
+=== Dunstan ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Dunstan|Dunstan]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Steven Marshall]]
+|party = Liberal SA
+|votes = 10,978
+|percentage = 50.0
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Jo Chapley
+|party = Labor SA
+|votes = 7,881
+|percentage = 35.9
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Michael Donato
+|party = SA Greens
+|votes = 2,465
+|percentage = 11.2
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Rick Neagle
+|party = Dignity for Disability
+|votes = 624
+|percentage = 2.8
+|change = +1.0
+}}
+{{Election box formal|
+|votes = 21,948
+|percentage = 97.8
+|change = +1.4
+}}
+{{Election box informal|
+|votes = 494
+|percentage = 2.2
+|change = −1.4
+}}
+{{Election box turnout|
+|votes = 22,442
+|percentage = 91.3
+|change = −0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steven Marshall]]
+|party = Liberal SA
+|votes = 11,656
+|percentage = 53.1
+|change = −1.7
+}}
+{{Election box candidate AU party|
+|candidate = Jo Chapley
+|party = Labor SA
+|votes = 10,292
+|percentage = 46.9
+|change = +1.7
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −1.7
+}}
+{{Election box end}}
+
+=== Elder ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Elder|Elder]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Carolyn Habib]]
+|party = Liberal SA
+|votes = 8,828
+|percentage = 41.8
+|change = +2.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Annabel Digance]]
+|party = Labor SA
+|votes = 8,350
+|percentage = 39.5
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Paul Petherick
+|party = SA Greens
+|votes = 1,990
+|percentage = 9.4
+|change = −1.7
+}}
+{{Election box candidate AU party|
+|candidate = Cosimo Russo
+|party = Family First
+|votes = 1,035
+|percentage = 4.9
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Nick Schumi
+|party = Dignity for Disability
+|votes = 910
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box formal|
+|votes = 21,113
+|percentage = 96.4
+|change = +0.1
+}}
+{{Election box informal|
+|votes = 787
+|percentage = 3.6
+|change = −0.1
+}}
+{{Election box turnout|
+|votes = 21,900
+|percentage = 91.9
+|change = −0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Annabel Digance]]
+|party = Labor SA
+|votes = 10,945
+|percentage = 51.8
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = [[Carolyn Habib]]
+|party = Liberal SA
+|votes = 10,168
+|percentage = 48.2
+|change = +0.1
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −0.1
+}}
+{{Election box end}}
+
+=== Enfield ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Enfield|Enfield]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Rau]]
+|party = Labor SA
+|votes = 9,650
+|percentage = 48.5
+|change = −2.4
+}}
+{{Election box candidate AU party|
+|candidate = Scott Roberts
+|party = Liberal SA
+|votes = 6,737
+|percentage = 33.9
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Roger Levi
+|party = SA Greens
+|votes = 1,599
+|percentage = 8.0
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Lisa Hood
+|party = Family First
+|votes = 1,300
+|percentage = 6.5
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Andrew Stanko
+|party = Independent
+|votes = 591
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box formal|
+|votes = 19,877
+|percentage = 96.0
+|change = +0.2
+}}
+{{Election box informal|
+|votes = 832
+|percentage = 4.0
+|change = −0.2
+}}
+{{Election box turnout|
+|votes = 20,709
+|percentage = 89.9
+|change = −1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John Rau]]
+|party = Labor SA
+|votes = 11,550
+|percentage = 58.1
+|change = −0.9
+}}
+{{Election box candidate AU party|
+|candidate = Scott Roberts
+|party = Liberal SA
+|votes = 8,327
+|percentage = 41.9
+|change = +0.9
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −0.9
+}}
+{{Election box end}}
+
+=== Finniss ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Finniss|Finniss]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Michael Pengilly]]
+|party = Liberal SA
+|votes = 11,674
+|percentage = 52.9
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Melanie Smart
+|party = Labor SA
+|votes = 5,166
+|percentage = 23.4
+|change = −6.8
+}}
+{{Election box candidate AU party|
+|candidate = Moira Jenkins
+|party = SA Greens
+|votes = 2,883
+|percentage = 13.1
+|change = +4.5
+}}
+{{Election box candidate AU party|
+|candidate = Bruce Hicks
+|party = Family First
+|votes = 2,361
+|percentage = 10.7
+|change = +2.1
+}}
+{{Election box formal|
+|votes = 22,084
+|percentage = 97.1
+|change = −0.6
+}}
+{{Election box informal|
+|votes = 648
+|percentage = 2.9
+|change = +0.6
+}}
+{{Election box turnout|
+|votes = 22,732
+|percentage = 92.6
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Michael Pengilly]]
+|party = Liberal SA
+|votes = 14,086
+|percentage = 63.8
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = Melanie Smart
+|party = Labor SA
+|votes = 7,998
+|percentage = 36.2
+|change = −2.6
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +2.6
+}}
+{{Election box end}}
+
+=== Fisher ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Fisher|Fisher]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bob Such]]
+|party = Independent
+|votes = 9,038
+|percentage = 38.5
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Sam Duluk]]
+|party = Liberal SA
+|votes = 8,249
+|percentage = 35.1
+|change = +7.0
+}}
+{{Election box candidate AU party|
+|candidate = Jake Neville
+|party = Labor SA
+|votes = 4,170
+|percentage = 17.7
+|change = −8.6
+}}
+{{Election box candidate AU party|
+|candidate = Malwina Wyra
+|party = SA Greens
+|votes = 1,112
+|percentage = 4.7
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Daryl van den Brink
+|party = Family First
+|votes = 936
+|percentage = 4.0
+|change = −0.8
+}}
+{{Election box formal|
+|votes = 23,505
+|percentage = 97.6
+|change = +0.1
+}}
+{{Election box informal|
+|votes = 582
+|percentage = 2.4
+|change = −0.1
+}}
+{{Election box turnout|
+|votes = 24,087
+|percentage = 93.3
+|change = −0.3
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[Sam Duluk]]
+|votes = 13,456
+|percentage = 57.2
+|change = +6.5
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Jake Neville
+|votes = 10,049
+|percentage = 42.8
+|change = −6.5
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Bob Such]]
+|votes = 13,951
+|percentage = 59.4
+|change = −8.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[Sam Duluk]]
+|votes = 9,554
+|percentage = 40.6
+|change = +8.1
+}}
+
+{{Election box hold AU party
+|winner = Independent
+|swing = −8.1
+}}
+
+{{Election box end}}
+
+=== Flinders ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Flinders|Flinders]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Treloar]]
+|party = Liberal SA
+|votes = 14,994
+|percentage = 72.0
+|change = +14.0
+}}
+{{Election box candidate AU party|
+|candidate = Mathew Deane
+|party = Labor SA
+|votes = 3,214
+|percentage = 15.4
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = Grant Wilson
+|party = Family First
+|votes = 1,313
+|percentage = 6.3
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Felicity Wright
+|party = SA Greens
+|votes = 1,299
+|percentage = 6.2
+|change = −0.7
+}}
+{{Election box formal|
+|votes = 20,820
+|percentage = 97.6
+|change = +0.4
+}}
+{{Election box informal|
+|votes = 505
+|percentage = 2.4
+|change = −0.4
+}}
+{{Election box turnout|
+|votes = 21,325
+|percentage = 91.1
+|change = −0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Peter Treloar]]
+|party = Liberal SA
+|votes = 16,480
+|percentage = 79.2
+|change = +3.0
+}}
+{{Election box candidate AU party|
+|candidate = Mathew Deane
+|party = Labor SA
+|votes = 4,340
+|percentage = 20.8
+|change = −3.0
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +3.0
+}}
+{{Election box end}}
+
+=== Florey ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Florey|Florey]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Frances Bedford]]
+|party = Labor SA
+|votes = 8,983
+|percentage = 43.8
+|change = −1.1
+}}
+{{Election box candidate AU party|
+|candidate = Damian Wyld
+|party = Liberal SA
+|votes = 8,317
+|percentage = 40.6
+|change = +3.0
+}}
+{{Election box candidate AU party|
+|candidate = Richard Bunting
+|party = Family First
+|votes = 1,677
+|percentage = 8.2
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Kim Thomson
+|party = SA Greens
+|votes = 1,517
+|percentage = 7.4
+|change = +0.9
+}}
+{{Election box formal|
+|votes = 20,494
+|percentage = 96.7
+|change = +0.2
+}}
+{{Election box informal|
+|votes = 708
+|percentage = 3.3
+|change = −0.2
+}}
+{{Election box turnout|
+|votes = 21,202
+|percentage = 92.5
+|change = −1.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Frances Bedford]]
+|party = Labor SA
+|votes = 10,755
+|percentage = 52.5
+|change = −1.1
+}}
+{{Election box candidate AU party|
+|candidate = Damian Wyld
+|party = Liberal SA
+|votes = 9,739
+|percentage = 47.5
+|change = +1.1
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −1.1
+}}
+{{Election box end}}
+
+=== Frome ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Frome|Frome]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Geoff Brock]]
+|party = Independent
+|votes = 10,342
+|percentage = 45.2
+|change = +10.1
+}}
+{{Election box candidate AU party|
+|candidate = Kendall Jackson
+|party = Liberal SA
+|votes = 8,217
+|percentage = 35.9
+|change = −2.7
+}}
+{{Election box candidate AU party|
+|candidate = Marcus Connelly
+|party = Labor SA
+|votes = 2,598
+|percentage = 11.3
+|change = −7.1
+}}
+{{Election box candidate AU party|
+|candidate = Wendy Joyce
+|party = Family First
+|votes = 1,156
+|percentage = 5.1
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Rob Scott
+|party = SA Greens
+|votes = 578
+|percentage = 2.5
+|change = −0.6
+}}
+{{Election box formal|
+|votes = 22,891
+|percentage = 97.6
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 566
+|percentage = 2.4
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 23,457
+|percentage = 93.0
+|change = −1.8
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = Kendall Jackson
+|votes =
+|percentage = 60.8
+|change = +9.1
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Marcus Connelly
+|votes =
+|percentage = 39.2
+|change = −9.1
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Geoff Brock]]
+|votes = 13,451
+|percentage = 58.8
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = Kendall Jackson
+|votes = 9,440
+|percentage = 41.2
+|change = −2.1
+}}
+
+{{Election box hold AU party
+|winner = Independent
+|swing = +2.1
+}}
+{{Election box end}}
+
+=== Giles ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Giles|Giles]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|party = Labor SA
+|votes = 9,800
+|percentage = 51.4
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Bernadette Abraham
+|party = Liberal SA
+|votes = 7,134
+|percentage = 37.4
+|change = +8.1
+}}
+{{Election box candidate AU party|
+|candidate = Cheryl Kaminski
+|party = Family First
+|votes = 1,196
+|percentage = 6.3
+|change = +0.3
+}}
+{{Election box candidate AU party|
+|candidate = Alison Sentance
+|party = SA Greens
+|votes = 942
+|percentage = 4.9
+|change = −7.2
+}}
+{{Election box formal|
+|votes = 19,072
+|percentage = 97.0
+|change = +0.6
+}}
+{{Election box informal|
+|votes = 581
+|percentage = 3.0
+|change = −0.6
+}}
+{{Election box turnout|
+|votes = 19,653
+|percentage = 86.5
+|change = −1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|party = Labor SA
+|votes = 10,877
+|percentage = 57.0
+|change = −4.9
+}}
+{{Election box candidate AU party|
+|candidate = Bernadette Abraham
+|party = Liberal SA
+|votes = 8,195
+|percentage = 43.0
+|change = +4.9
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −4.9
+}}
+{{Election box end}}
+
+=== Goyder ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Goyder|Goyder]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Steven Griffiths]]
+|party = Liberal SA
+|votes = 11,968
+|percentage = 53.7
+|change = −4.5
+}}
+{{Election box candidate AU party|
+|candidate = Elyse Ramsay
+|party = Labor SA
+|votes = 6,394
+|percentage = 28.7
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = John Bennett
+|party = Family First
+|votes = 1,633
+|percentage = 7.3
+|change = +0.1
+}}
+{{Election box candidate AU party|
+|candidate = Bob Nicholls
+|party = Independent
+|votes = 1,126
+|percentage = 5.1
+|change = +5.1
+}}
+{{Election box candidate AU party|
+|candidate = Graham Smith
+|party = SA Greens
+|votes = 744
+|percentage = 3.3
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Kim McWaters
+|party = Nationals SA
+|votes = 416
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box formal|
+|votes = 22,281
+|percentage = 96.2
+|change = +0.2
+}}
+{{Election box informal|
+|votes = 878
+|percentage = 3.8
+|change = −0.2
+}}
+{{Election box turnout|
+|votes = 23,159
+|percentage = 93.5
+|change = −0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Steven Griffiths]]
+|party = Liberal SA
+|votes = 14,022
+|percentage = 62.9
+|change = −2.8
+}}
+{{Election box candidate AU party|
+|candidate = Elyse Ramsay
+|party = Labor SA
+|votes = 8,259
+|percentage = 37.1
+|change = +2.8
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −2.8
+}}
+{{Election box end}}
+
+=== Hammond ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Hammond|Hammond]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 11,469
+|percentage = 55.1
+|change = −5.0
+}}
+{{Election box candidate AU party|
+|candidate = Lou Bailey
+|party = Labor SA
+|votes = 5,314
+|percentage = 25.5
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Daniel Gutteridge
+|party = Family First
+|votes = 1,654
+|percentage = 7.9
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Damien Pyne
+|party = SA Greens
+|votes = 1,458
+|percentage = 7.0
+|change = −1.4
+}}
+{{Election box candidate AU party|
+|candidate = Rachel Titley
+|party = Nationals SA
+|votes = 912
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box formal|
+|votes = 20,807
+|percentage = 96.8
+|change = +0.0
+}}
+{{Election box informal|
+|votes = 697
+|percentage = 3.2
+|change = −0.0
+}}
+{{Election box turnout|
+|votes = 21,504
+|percentage = 92.1
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Adrian Pederick]]
+|party = Liberal SA
+|votes = 13,444
+|percentage = 64.6
+|change = −3.1
+}}
+{{Election box candidate AU party|
+|candidate = Lou Bailey
+|party = Labor SA
+|votes = 7,363
+|percentage = 35.4
+|change = +3.1
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −3.1
+}}
+{{Election box end}}
+
+=== Hartley ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Hartley|Hartley]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Vincent Tarzia]]
+|party = Liberal SA
+|votes = 10,118
+|percentage = 47.3
+|change = +4.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Grace Portolesi]]
+|party = Labor SA
+|votes = 8,539
+|percentage = 39.9
+|change = −1.7
+}}
+{{Election box candidate AU party|
+|candidate = Paul Birkwood
+|party = SA Greens
+|votes = 1,804
+|percentage = 8.4
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = David Maegraith
+|party = Family First
+|votes = 939
+|percentage = 4.4
+|change = +1.2
+}}
+{{Election box formal|
+|votes = 21,400
+|percentage = 97.3
+|change = +1.2
+}}
+{{Election box informal|
+|votes = 595
+|percentage = 2.7
+|change = −1.2
+}}
+{{Election box turnout|
+|votes = 21,995
+|percentage = 91.9
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|candidate = [[Vincent Tarzia]]
+|party = Liberal SA
+|votes = 11,217
+|percentage = 52.4
+|change = +2.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Grace Portolesi]]
+|party = Labor SA
+|votes = 10,183
+|percentage = 47.6
+|change = −2.6
+}}
+{{Election box gain AU party|
+|winner = Liberal SA
+|loser = Labor SA
+|swing = +2.6
+}}
+{{Election box end}}
+
+=== Heysen ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Heysen|Heysen]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Isobel Redmond]]
+|party = Liberal SA
+|votes = 12,768
+|percentage = 55.5
+|change = −2.4
+}}
+{{Election box candidate AU party|
+|candidate = Lynton Vonow
+|party = SA Greens
+|votes = 4,527
+|percentage = 19.7
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = Paul Yiallouros
+|party = Labor SA
+|votes = 4,527
+|percentage = 19.7
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = Amy Park
+|party = Dignity for Disability
+|votes = 1,192
+|percentage = 5.2
+|change = +5.2
+}}
+{{Election box formal|
+|votes = 23,014
+|percentage = 97.3
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 630
+|percentage = 2.7
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 23,644
+|percentage = 93.1
+|change = −0.7
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[Isobel Redmond]]
+|votes = 14,619
+|percentage = 63.5
+|change = −3.0
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Paul Yiallouros
+|votes = 8,395
+|percentage = 36.5
+|change = +3.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[Isobel Redmond]]
+|votes = 14,040
+|percentage = 61.0
+|change = −5.5
+}}
+
+{{Election box candidate AU party
+|party = SA Greens
+|candidate = Lynton Vonow
+|votes = 8,974
+|percentage = 39.0
+|change = +39.0
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Kaurna ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Kaurna|Kaurna]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Chris Picton]]
+|party = Labor SA
+|votes = 8,844
+|percentage = 43.4
+|change = −5.9
+}}
+{{Election box candidate AU party|
+|candidate = Ben Caudle
+|party = Liberal SA
+|votes = 6,233
+|percentage = 30.6
+|change = −2.9
+}}
+{{Election box candidate AU party|
+|candidate = Maureen Cullen
+|party = SA Greens
+|votes = 2,041
+|percentage = 10.0
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Kym Richardson]]
+|party = Independent
+|votes = 1,899
+|percentage = 9.3
+|change = +9.3
+}}
+{{Election box candidate AU party|
+|candidate = Layla Nahavandi
+|party = Family First
+|votes = 1,347
+|percentage = 6.6
+|change = +1.2
+}}
+{{Election box formal|
+|votes = 20,364
+|percentage = 96.6
+|change = +0.1
+}}
+{{Election box informal|
+|votes = 716
+|percentage = 3.4
+|change = −0.1
+}}
+{{Election box turnout|
+|votes = 21,080
+|percentage = 91.0
+|change = −1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Chris Picton]]
+|party = Labor SA
+|votes = 11,740
+|percentage = 57.7
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Ben Caudle
+|party = Liberal SA
+|votes = 8,624
+|percentage = 42.3
+|change = +1.2
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −1.2
+}}
+{{Election box end}}
+
+=== Kavel ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Kavel|Kavel]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark Goldsworthy]]
+|party = Liberal SA
+|votes = 12,116
+|percentage = 54.4
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = Richard Hilton
+|party = Labor SA
+|votes = 4,838
+|percentage = 21.7
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Ian Grosser
+|party = SA Greens
+|votes = 3,481
+|percentage = 15.6
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Darryl Stott
+|party = Family First
+|votes = 1,854
+|percentage = 8.3
+|change = +2.9
+}}
+{{Election box formal|
+|votes = 22,289
+|percentage = 97.1
+|change = −0.0
+}}
+{{Election box informal|
+|votes = 655
+|percentage = 2.9
+|change = +0.0
+}}
+{{Election box turnout|
+|votes = 22,944
+|percentage = 92.6
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mark Goldsworthy]]
+|party = Liberal SA
+|votes = 14,258
+|percentage = 64.0
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Richard Hilton
+|party = Labor SA
+|votes = 8,031
+|percentage = 36.0
+|change = +1.8
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −1.8
+}}
+{{Election box end}}
+
+=== Lee ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Lee|Lee]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Mullighan]]
+|party = Labor SA
+|votes = 9,418
+|percentage = 41.0
+|change = −5.8
+}}
+{{Election box candidate AU party|
+|candidate = Liz Davies
+|party = Liberal SA
+|votes = 8,216
+|percentage = 35.7
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Gary Johanson
+|party = Independent
+|votes = 2,581
+|percentage = 11.2
+|change = +11.2
+}}
+{{Election box candidate AU party|
+|candidate = Jo Seater
+|party = SA Greens
+|votes = 1,794
+|percentage = 7.8
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Denis Power
+|party = Family First
+|votes = 686
+|percentage = 3.0
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Melita Calone
+|party = Independent
+|votes = 301
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal|
+|votes = 22,996
+|percentage = 96.4
+|change = +1.1
+}}
+{{Election box informal|
+|votes = 861
+|percentage = 3.6
+|change = −1.1
+}}
+{{Election box turnout|
+|votes = 23,857
+|percentage = 91.9
+|change = −1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephen Mullighan]]
+|party = Labor SA
+|votes = 12,530
+|percentage = 54.5
+|change = −3.2
+}}
+{{Election box candidate AU party|
+|candidate = Liz Davies
+|party = Liberal SA
+|votes = 10,466
+|percentage = 45.5
+|change = +3.2
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −3.2
+}}
+{{Election box end}}
+
+=== Light ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Light|Light]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Piccolo]]
+|party = Labor SA
+|votes = 9,919
+|percentage = 46.2
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Cosie Costa
+|party = Liberal SA
+|votes = 9,011
+|percentage = 42.0
+|change = +1.5
+}}
+{{Election box candidate AU party|
+|candidate = Wendy Rose
+|party = Family First
+|votes = 1,355
+|percentage = 6.3
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Terry Allen
+|party = SA Greens
+|votes = 1,193
+|percentage = 5.6
+|change = +0.2
+}}
+{{Election box formal|
+|votes = 21,478
+|percentage = 97.3
+|change = +0.8
+}}
+{{Election box informal|
+|votes = 592
+|percentage = 2.7
+|change = −0.8
+}}
+{{Election box turnout|
+|votes = 22,070
+|percentage = 92.6
+|change = −0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tony Piccolo]]
+|party = Labor SA
+|votes = 11,334
+|percentage = 52.8
+|change = −0.0
+}}
+{{Election box candidate AU party|
+|candidate = Cosie Costa
+|party = Liberal SA
+|votes = 10,144
+|percentage = 47.2
+|change = +0.0
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −0.0
+}}
+{{Election box end}}
+
+=== Little Para ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Little Para|Little Para]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 10,300
+|percentage = 47.0
+|change = −4.2
+}}
+{{Election box candidate AU party|
+|candidate = Damien Pilkington
+|party = Liberal SA
+|votes = 7,201
+|percentage = 32.9
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Lloyd Rowlands
+|party = Family First
+|votes = 1,997
+|percentage = 9.1
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Samantha Blake
+|party = SA Greens
+|votes = 1,459
+|percentage = 6.7
+|change = −0.3
+}}
+{{Election box candidate AU party|
+|candidate = Scott Whelan
+|party = Dignity for Disability
+|votes = 954
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box formal|
+|votes = 21,911
+|percentage = 95.6
+|change = −0.9
+}}
+{{Election box informal|
+|votes = 997
+|percentage = 4.4
+|change = +0.9
+}}
+{{Election box turnout|
+|votes = 22,908
+|percentage = 89.9
+|change = −2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Lee Odenwalder]]
+|party = Labor SA
+|votes = 12,573
+|percentage = 57.4
+|change = −3.9
+}}
+{{Election box candidate AU party|
+|candidate = Damien Pilkington
+|party = Liberal SA
+|votes = 9,338
+|percentage = 42.6
+|change = +3.9
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −3.9
+}}
+{{Election box end}}
+
+=== MacKillop ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of MacKillop|MacKillop]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mitch Williams (politician)|Mitch Williams]]
+|party = Liberal SA
+|votes = 13,803
+|percentage = 65.1
+|change = +5.0
+}}
+{{Election box candidate AU party|
+|candidate = Terry Soulmatis
+|party = Labor SA
+|votes = 3,099
+|percentage = 14.6
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Bill Pomery
+|party = Family First
+|votes = 1,602
+|percentage = 7.5
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = Steve Davies
+|party = Independent
+|votes = 1,503
+|percentage = 7.1
+|change = +7.1
+}}
+{{Election box candidate AU party|
+|candidate = Donella Peters
+|party = SA Greens
+|votes = 1,212
+|percentage = 5.7
+|change = +2.3
+}}
+{{Election box formal|
+|votes = 21,219
+|percentage = 97.1
+|change = −0.2
+}}
+{{Election box informal|
+|votes = 638
+|percentage = 2.9
+|change = +0.2
+}}
+{{Election box turnout|
+|votes = 21,857
+|percentage = 92.8
+|change = −0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Mitch Williams (politician)|Mitch Williams]]
+|party = Liberal SA
+|votes = 16,280
+|percentage = 76.7
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate =Terry Soulmatis
+|party = Labor SA
+|votes = 4,939
+|percentage = 23.3
+|change = −2.0
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Mawson ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Mawson|Mawson]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Leon Bignell]]
+|party = Labor SA
+|votes = 9,666
+|percentage = 45.0
+|change = −0.8
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Annells
+|party = Liberal SA
+|votes = 8,012
+|percentage = 37.3
+|change = +1.9
+}}
+{{Election box candidate AU party|
+|candidate = Geoff Doecke
+|party = Family First
+|votes = 1,944
+|percentage = 9.1
+|change = +1.4
+}}
+{{Election box candidate AU party|
+|candidate = Katie Wright
+|party = SA Greens
+|votes = 1,843
+|percentage = 8.6
+|change = +1.8
+}}
+{{Election box formal|
+|votes = 21,465
+|percentage = 96.9
+|change = +1.1
+}}
+{{Election box informal|
+|votes = 695
+|percentage = 3.1
+|change = −1.1
+}}
+{{Election box turnout|
+|votes = 22,160
+|percentage = 92.5
+|change = −1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leon Bignell]]
+|party = Labor SA
+|votes = 11,925
+|percentage = 55.6
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Stephen Annells
+|party = Liberal SA
+|votes = 9,540
+|percentage = 44.4
+|change = −1.0
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +1.0
+}}
+{{Election box end}}
+
+=== Mitchell ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Mitchell (South Australia)|Mitchell]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Corey Wingard]]
+|party = Liberal SA
+|votes = 7,995
+|percentage = 36.6
+|change = +8.1
+}}
+{{Election box candidate AU party|
+|candidate = [[Alan Sibbons]]
+|party = Labor SA
+|votes = 7,309
+|percentage = 33.5
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = [[Kris Hanna]]
+|party = Independent
+|votes = 4,006
+|percentage = 18.4
+|change = −9.4
+}}
+{{Election box candidate AU party|
+|candidate = Simon Roberts-Thomson
+|party = SA Greens
+|votes = 1,473
+|percentage = 6.8
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Barbara Bishop
+|party = Family First
+|votes = 1,034
+|percentage = 4.7
+|change = +0.4
+}}
+{{Election box formal|
+|votes = 21,817
+|percentage = 96.8
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 711
+|percentage = 3.2
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 22,528
+|percentage = 93.1
+|change = −0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Corey Wingard]]
+|party = Liberal SA
+|votes = 11,161
+|percentage = 51.2
+|change = +3.6
+}}
+{{Election box candidate AU party|
+|candidate = [[Alan Sibbons]]
+|party = Labor SA
+|votes = 10,656
+|percentage = 48.8
+|change = −3.6
+}}
+{{Election box gain AU party|
+|winner = Liberal SA
+|loser = Labor SA
+|swing = +3.6
+}}
+{{Election box end}}
+
+=== Morialta ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Morialta|Morialta]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|party = Liberal SA
+|votes = 12,419
+|percentage = 54.1
+|change = +8.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Clare Scriven]]
+|party = Labor SA
+|votes = 7,162
+|percentage = 31.2
+|change = −8.1
+}}
+{{Election box candidate AU party|
+|candidate = Scott Andrews
+|party = SA Greens
+|votes = 2,033
+|percentage = 8.9
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = Sue Neal
+|party = Family First
+|votes = 1,357
+|percentage = 5.9
+|change = +1.5
+}}
+{{Election box formal|
+|votes = 22,971
+|percentage = 96.9
+|change = −0.2
+}}
+{{Election box informal|
+|votes = 740
+|percentage = 3.1
+|change = +0.2
+}}
+{{Election box turnout|
+|votes = 23,711
+|percentage = 93.4
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[John Gardner (Australian politician)|John Gardner]]
+|party = Liberal SA
+|votes = 13,793
+|percentage = 60.0
+|change = +7.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Clare Scriven]]
+|party = Labor SA
+|votes = 9,178
+|percentage = 40.0
+|change = −7.3
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +7.3
+}}
+{{Election box end}}
+
+=== Morphett ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Morphett|Morphett]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Duncan McFetridge]]
+|party = Liberal SA
+|votes = 12,164
+|percentage = 57.7
+|change = +3.1
+}}
+{{Election box candidate AU party|
+|candidate = Tim Looker
+|party = Labor SA
+|votes = 5,973
+|percentage = 28.3
+|change = −3.7
+}}
+{{Election box candidate AU party|
+|candidate = Matthew Carey
+|party = SA Greens
+|votes = 2,128
+|percentage = 10.1
+|change = +0.9
+}}
+{{Election box candidate AU party|
+|candidate = [[Bob Randall (politician)|Bob Randall]]
+|party = Family First
+|votes = 808
+|percentage = 3.8
+|change = +0.3
+}}
+{{Election box formal|
+|votes = 21,073
+|percentage = 97.5
+|change = −0.3
+}}
+{{Election box informal|
+|votes = 547
+|percentage = 2.5
+|change = +0.3
+}}
+{{Election box turnout|
+|votes = 21,620
+|percentage = 91.1
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Duncan McFetridge]]
+|party = Liberal SA
+|votes = 13,264
+|percentage = 62.9
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Tim Looker
+|party = Labor SA
+|votes = 7,809
+|percentage = 37.1
+|change = −2.4
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +2.4
+}}
+{{Election box end}}
+
+=== Mount Gambier ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Mount Gambier|Mount Gambier]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Troy Bell (politician)|Troy Bell]]
+|party = Liberal SA
+|votes = 11,100
+|percentage = 51.8
+|change = +9.3
+}}
+{{Election box candidate AU party|
+|candidate = [[Don Pegler]]
+|party = Independent
+|votes = 5,872
+|percentage = 27.4
+|change = −8.8
+}}
+{{Election box candidate AU party|
+|candidate = Jim Maher
+|party = Labor SA
+|votes = 2,338
+|percentage = 10.9
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Peter Heaven
+|party = Family First
+|votes = 1,095
+|percentage = 5.1
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = John Baseley
+|party = SA Greens
+|votes = 1,031
+|percentage = 4.8
+|change = +2.5
+}}
+{{Election box formal|
+|votes = 21,436
+|percentage = 97.2
+|change = +0.8
+}}
+{{Election box informal|
+|votes = 616
+|percentage = 2.8
+|change = −0.8
+}}
+{{Election box turnout|
+|votes = 22,052
+|percentage = 92.3
+|change = −1.0
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[Troy Bell (politician)|Troy Bell]]
+|votes =
+|percentage = 71.4
+|change = +5.9
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Jim Maher
+|votes =
+|percentage = 28.6
+|change = −5.9
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[Troy Bell (politician)|Troy Bell]]
+|votes = 12,251
+|percentage = 57.2
+|change = +7.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Don Pegler]]
+|votes = 9,185
+|percentage = 42.8
+|change = −7.7
+}}
+
+{{Election box gain AU party
+|winner = Liberal SA
+|loser = Independent
+|swing = +7.7
+}}
+{{Election box end}}
+
+=== Napier ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Napier|Napier]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jon Gee]]
+|party = Labor SA
+|votes = 9,689
+|percentage = 47.6
+|change = −7.2
+}}
+{{Election box candidate AU party|
+|candidate = Robert Leggatt
+|party = Liberal SA
+|votes = 6,206
+|percentage = 30.5
+|change = +4.0
+}}
+{{Election box candidate AU party|
+|candidate = Gary Balfort
+|party = Family First
+|votes = 2,741
+|percentage = 13.5
+|change = +3.7
+}}
+{{Election box candidate AU party|
+|candidate = Sam Miles
+|party = SA Greens
+|votes = 1,722
+|percentage = 8.5
+|change = +2.9
+}}
+{{Election box formal|
+|votes = 20,358
+|percentage = 95.7
+|change = −0.0
+}}
+{{Election box informal|
+|votes = 906
+|percentage = 4.3
+|change = +0.0
+}}
+{{Election box turnout|
+|votes = 21,264
+|percentage = 89.9
+|change = −1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jon Gee]]
+|party = Labor SA
+|votes = 12,024
+|percentage = 59.1
+|change = −7.1
+}}
+{{Election box candidate AU party|
+|candidate = Robert Leggatt
+|party = Liberal SA
+|votes = 8,334
+|percentage = 40.9
+|change = +7.1
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −7.1
+}}
+{{Election box end}}
+
+=== Newland ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Newland|Newland]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tom Kenyon]]
+|party = Labor SA
+|votes = 9,473
+|percentage = 42.8
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = [[Glenn Docherty]]
+|party = Liberal SA
+|votes = 9,269
+|percentage = 41.8
+|change = +3.8
+}}
+{{Election box candidate AU party|
+|candidate = Kate Horan
+|party = Family First
+|votes = 1,774
+|percentage = 8.0
+|change = +1.1
+}}
+{{Election box candidate AU party|
+|candidate = Mark Nolan
+|party = SA Greens
+|votes = 1,641
+|percentage = 7.4
+|change = −0.6
+}}
+{{Election box formal|
+|votes = 22,157
+|percentage = 96.9
+|change = +0.4
+}}
+{{Election box informal|
+|votes = 700
+|percentage = 3.1
+|change = −0.4
+}}
+{{Election box turnout|
+|votes = 22,857
+|percentage = 93.4
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tom Kenyon]]
+|party = Labor SA
+|votes = 11,394
+|percentage = 51.4
+|change = −1.2
+}}
+{{Election box candidate AU party|
+|candidate = [[Glenn Docherty]]
+|party = Liberal SA
+|votes = 10,763
+|percentage = 48.6
+|change = +1.2
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −1.2
+}}
+{{Election box end}}
+
+=== Playford ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Playford|Playford]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jack Snelling]]
+|party = Labor SA
+|votes = 11,352
+|percentage = 52.5
+|change = −1.5
+}}
+{{Election box candidate AU party|
+|candidate = Michael Santagata
+|party = Liberal SA
+|votes = 6,779
+|percentage = 31.4
+|change = +2.4
+}}
+{{Election box candidate AU party|
+|candidate = Greg Evitts
+|party = Family First
+|votes = 2,052
+|percentage = 9.5
+|change = +2.9
+}}
+{{Election box candidate AU party|
+|candidate = Danny Carroll
+|party = SA Greens
+|votes = 1,426
+|percentage = 6.6
+|change = +1.2
+}}
+{{Election box formal|
+|votes = 21,609
+|percentage = 95.8
+|change = −0.0
+}}
+{{Election box informal|
+|votes = 942
+|percentage = 4.2
+|change = +0.0
+}}
+{{Election box turnout|
+|votes = 22,551
+|percentage = 91.7
+|change = −1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jack Snelling]]
+|party = Labor SA
+|votes = 13,533
+|percentage = 62.6
+|change = −2.0
+}}
+{{Election box candidate AU party|
+|candidate = Michael Santagata
+|party = Liberal SA
+|votes = 8,076
+|percentage = 37.4
+|change = +2.0
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −2.0
+}}
+{{Election box end}}
+
+=== Port Adelaide ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Port Adelaide|Port Adelaide]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Susan Close]]
+|party = Labor SA
+|votes = 11,760
+|percentage = 51.8
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = Brad Vermeer
+|party = Liberal SA
+|votes = 7,330
+|percentage = 32.3
+|change = +5.4
+}}
+{{Election box candidate AU party|
+|candidate = Mark Seater
+|party = SA Greens
+|votes = 1,815
+|percentage = 8.0
+|change = +1.6
+}}
+{{Election box candidate AU party|
+|candidate = Bruce Hambour
+|party = Family First
+|votes = 1,783
+|percentage = 7.9
+|change = +2.1
+}}
+{{Election box formal|
+|votes = 22,688
+|percentage = 96.6
+|change = +0.0
+}}
+{{Election box informal|
+|votes = 800
+|percentage = 3.4
+|change = −0.0
+}}
+{{Election box turnout|
+|votes = 23,488
+|percentage = 91.4
+|change = −1.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Susan Close]]
+|party = Labor SA
+|votes = 13,745
+|percentage = 60.6
+|change = −2.1
+}}
+{{Election box candidate AU party|
+|candidate = Brad Vermeer
+|party = Liberal SA
+|votes = 8,943
+|percentage = 39.4
+|change = +2.1
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −2.1
+}}
+{{Election box end}}
+
+=== Ramsay ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Ramsay|Ramsay]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Zoe Bettison]]
+|party = Labor SA
+|votes = 11,283
+|percentage = 56.1
+|change = −1.7
+}}
+{{Election box candidate AU party|
+|candidate = Anthony Antoniadis
+|party = Liberal SA
+|votes = 4,988
+|percentage = 24.8
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Paul Coombe
+|party = Family First
+|votes = 2,347
+|percentage = 11.7
+|change = +2.1
+}}
+{{Election box candidate AU party|
+|candidate = Brett Ferris
+|party = SA Greens
+|votes = 1,483
+|percentage = 7.4
+|change = +2.8
+}}
+{{Election box formal|
+|votes = 20,101
+|percentage = 95.1
+|change = −0.6
+}}
+{{Election box informal|
+|votes = 1,041
+|percentage = 4.9
+|change = +0.6
+}}
+{{Election box turnout|
+|votes = 21,142
+|percentage = 90.8
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Zoe Bettison]]
+|party = Labor SA
+|votes = 13,742
+|percentage = 68.4
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = Anthony Antoniadis
+|party = Liberal SA
+|votes = 6,359
+|percentage = 31.6
+|change = −0.5
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +0.5
+}}
+{{Election box end}}
+
+=== Reynell ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Reynell|Reynell]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Katrine Hildyard]]
+|party = Labor SA
+|votes = 10,434
+|percentage = 49.7
+|change = −2.5
+}}
+{{Election box candidate AU party|
+|candidate = Heidi Greaves
+|party = Liberal SA
+|votes = 6,539
+|percentage = 31.1
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = Nick Zollo
+|party = Family First
+|votes = 2,294
+|percentage = 10.9
+|change = +2.2
+}}
+{{Election box candidate AU party|
+|candidate = Robyn Holtham
+|party = SA Greens
+|votes = 1,734
+|percentage = 8.3
+|change = +0.2
+}}
+{{Election box formal|
+|votes = 21,001
+|percentage = 95.6
+|change = −0.5
+}}
+{{Election box informal|
+|votes = 965
+|percentage = 4.4
+|change = +0.5
+}}
+{{Election box turnout|
+|votes = 21,966
+|percentage = 91.7
+|change = −1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Katrine Hildyard]]
+|party = Labor SA
+|votes = 12,600
+|percentage = 60.0
+|change = −0.5
+}}
+{{Election box candidate AU party|
+|candidate = Heidi Greaves
+|party = Liberal SA
+|votes = 8,401
+|percentage = 40.0
+|change = +0.5
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −0.5
+}}
+{{Election box end}}
+
+=== Schubert ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Schubert|Schubert]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Stephan Knoll]]
+|party = Liberal SA
+|votes = 11,922
+|percentage = 54.1
+|change = −3.2
+}}
+{{Election box candidate AU party|
+|candidate = Adam Slobodian
+|party = Labor SA
+|votes = 5,180
+|percentage = 23.5
+|change = +0.6
+}}
+{{Election box candidate AU party|
+|candidate = Tony Hurn
+|party = Family First
+|votes = 2,713
+|percentage = 12.3
+|change = +5.8
+}}
+{{Election box candidate AU party|
+|candidate = Jasemin Rose
+|party = SA Greens
+|votes = 2,221
+|percentage = 10.1
+|change = +0.9
+}}
+{{Election box formal|
+|votes = 22,036
+|percentage = 96.9
+|change = +0.3
+}}
+{{Election box informal|
+|votes = 697
+|percentage = 3.1
+|change = −0.3
+}}
+{{Election box turnout|
+|votes = 22,733
+|percentage = 94.1
+|change = −0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Stephan Knoll]]
+|party = Liberal SA
+|votes = 14,237
+|percentage = 64.6
+|change = −3.2
+}}
+{{Election box candidate AU party|
+|candidate = Adam Slobodian
+|party = Labor SA
+|votes = 7,799
+|percentage = 35.4
+|change = +3.2
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −3.2
+}}
+{{Election box end}}
+
+=== Stuart ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Stuart|Stuart]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 13,806
+|percentage = 65.7
+|change = +13.3
+}}
+{{Election box candidate AU party|
+|candidate = Josh Vines
+|party = Labor SA
+|votes = 5,051
+|percentage = 24.0
+|change = −11.7
+}}
+{{Election box candidate AU party|
+|candidate = Sylvia Holland
+|party = Family First
+|votes = 1,128
+|percentage = 5.4
+|change = +0.8
+}}
+{{Election box candidate AU party|
+|candidate = Brendan Fitzgerald
+|party = SA Greens
+|votes = 1,035
+|percentage = 4.9
+|change = +0.0
+}}
+{{Election box formal|
+|votes = 21,020
+|percentage = 97.5
+|change = +0.4
+}}
+{{Election box informal|
+|votes = 550
+|percentage = 2.5
+|change = −0.4
+}}
+{{Election box turnout|
+|votes = 21,570
+|percentage = 91.4
+|change = −0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dan van Holst Pellekaan]]
+|party = Liberal SA
+|votes = 14,812
+|percentage = 70.5
+|change = +12.8
+}}
+{{Election box candidate AU party|
+|candidate = Josh Vines
+|party = Labor SA
+|votes = 6,208
+|percentage = 29.5
+|change = −12.8
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = +12.8
+}}
+{{Election box end}}
+
+=== Taylor ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Taylor|Taylor]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Leesa Vlahos]]
+|party = Labor SA
+|votes = 10,723
+|percentage = 51.0
+|change = −4.0
+}}
+{{Election box candidate AU party|
+|candidate = Alexander Hyde
+|party = Liberal SA
+|votes = 6,542
+|percentage = 31.1
+|change = +2.7
+}}
+{{Election box candidate AU party|
+|candidate = Lenny Jessiman
+|party = Family First
+|votes = 2,309
+|percentage = 11.0
+|change = +0.4
+}}
+{{Election box candidate AU party|
+|candidate = Kirsten Wahlstrom
+|party = SA Greens
+|votes = 1,448
+|percentage = 6.9
+|change = +1.1
+}}
+{{Election box formal|
+|votes = 21,022
+|percentage = 95.9
+|change = +0.1
+}}
+{{Election box informal|
+|votes = 895
+|percentage = 4.1
+|change = −0.1
+}}
+{{Election box turnout|
+|votes = 21,917
+|percentage = 91.3
+|change = −1.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Leesa Vlahos]]
+|party = Labor SA
+|votes = 12,940
+|percentage = 61.6
+|change = −1.0
+}}
+{{Election box candidate AU party|
+|candidate = Alexander Hyde
+|party = Liberal SA
+|votes = 8,082
+|percentage = 38.4
+|change = +1.0
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −1.0
+}}
+{{Election box end}}
+
+=== Torrens ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Torrens|Torrens]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Dana Wortley]]
+|party = Labor SA
+|votes = 8,959
+|percentage = 43.8
+|change = −5.9
+}}
+{{Election box candidate AU party|
+|candidate = Michael Manetta
+|party = Liberal SA
+|votes = 8,111
+|percentage = 39.6
+|change = +5.0
+}}
+{{Election box candidate AU party|
+|candidate = Anne Walker
+|party = SA Greens
+|votes = 1,853
+|percentage = 9.1
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Owen Hood
+|party = Family First
+|votes = 1,552
+|percentage = 7.6
+|change = −0.1
+}}
+{{Election box formal|
+|votes = 20,475
+|percentage = 96.6
+|change = −0.1
+}}
+{{Election box informal|
+|votes = 727
+|percentage = 3.4
+|change = +0.1
+}}
+{{Election box turnout|
+|votes = 21,202
+|percentage = 91.0
+|change = −1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Dana Wortley]]
+|party = Labor SA
+|votes = 10,958
+|percentage = 53.5
+|change = −4.7
+}}
+{{Election box candidate AU party|
+|candidate = Michael Manetta
+|party = Liberal SA
+|votes = 9,517
+|percentage = 46.5
+|change = +4.7
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −4.7
+}}
+{{Election box end}}
+
+=== Unley ===
+
+{{Election box begin
+|title=[[2014 South Australian state election]]: [[Electoral district of Unley|Unley]]
+}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[David Pisoni]]
+|votes = 12,312
+|percentage = 55.8
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Lara Golding
+|votes = 6,429
+|percentage = 29.1
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = SA Greens
+|candidate = Nikki Mortier
+|votes = 2,481
+|percentage = 11.2
+|change = −2.2
+}}
+
+{{Election box candidate AU party
+|party = Dignity for Disability
+|candidate = Joanne Blesing
+|votes = 854
+|percentage = 3.9
+|change = +3.9
+}}
+
+{{Election box formal
+|votes = 22,076
+|percentage = 98.2
+|change =
+}}
+
+{{Election box informal
+|votes = 409
+|percentage = 1.8
+|change =
+}}
+
+{{Election box turnout
+|votes = 22,485
+|percentage = 91.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal SA
+|candidate = [[David Pisoni]]
+|votes = 13,195
+|percentage = 59.8
+|change = −2.2
+}}
+
+{{Election box candidate AU party
+|party = Labor SA
+|candidate = Lara Golding
+|votes = 8,881
+|percentage = 40.2
+|change = +2.2
+}}
+
+{{Election box hold AU party
+|winner = Liberal SA
+|swing = −2.2
+}}
+
+{{Election box end}}
+
+=== Waite ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Waite|Waite]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Martin Hamilton-Smith]]
+|party = Liberal SA
+|votes = 12,585
+|percentage = 54.8
+|change = −0.1
+}}
+{{Election box candidate AU party|
+|candidate = Rebekah Huppatz
+|party = Labor SA
+|votes = 6,239
+|percentage = 27.1
+|change = −1.3
+}}
+{{Election box candidate AU party|
+|candidate = Simon Hope
+|party = SA Greens
+|votes = 2,639
+|percentage = 11.5
+|change = −1.4
+}}
+{{Election box candidate AU party|
+|candidate = Steve Edmonds
+|party = Family First
+|votes = 868
+|percentage = 3.8
+|change = +0.5
+}}
+{{Election box candidate AU party|
+|candidate = Cathi Tucker
+|party = Dignity for Disability
+|votes = 652
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box formal|
+|votes = 22,983
+|percentage = 97.6
+|change = −0.4
+}}
+{{Election box informal|
+|votes = 575
+|percentage = 2.4
+|change = +0.4
+}}
+{{Election box turnout|
+|votes = 23,558
+|percentage = 92.8
+|change = −0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Martin Hamilton-Smith]]
+|party = Liberal SA
+|votes = 14,106
+|percentage = 61.4
+|change = −0.7
+}}
+{{Election box candidate AU party|
+|candidate = Rebekah Huppatz
+|party = Labor SA
+|votes = 8,877
+|percentage = 38.6
+|change = +0.7
+}}
+{{Election box hold AU party|
+|winner = Liberal SA
+|swing = −0.7
+}}
+{{Election box end}}
+
+=== West Torrens ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of West Torrens|West Torrens]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tom Koutsantonis]]
+|party = Labor SA
+|votes = 10,261
+|percentage = 49.1
+|change = −1.0
+}}
+{{Election box candidate AU party|
+|candidate = Serge Ambrose
+|party = Liberal SA
+|votes = 7,295
+|percentage = 34.9
+|change = +2.0
+}}
+{{Election box candidate AU party|
+|candidate = Tim White
+|party = SA Greens
+|votes = 2,454
+|percentage = 11.7
+|change = −0.2
+}}
+{{Election box candidate AU party|
+|candidate = Tim Leeder
+|party = Family First
+|votes = 894
+|percentage = 4.3
+|change = +0.8
+}}
+{{Election box formal|
+|votes = 20,904
+|percentage = 96.7
+|change = +0.1
+}}
+{{Election box informal|
+|votes = 712
+|percentage = 3.3
+|change = −0.1
+}}
+{{Election box turnout|
+|votes = 21,616
+|percentage = 90.5
+|change = −1.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tom Koutsantonis]]
+|party = Labor SA
+|votes = 12,716
+|percentage = 60.8
+|change = +0.0
+}}
+{{Election box candidate AU party|
+|candidate = Serge Ambrose
+|party = Liberal SA
+|votes = 8,188
+|percentage = 39.2
+|change = −0.0
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = +0.0
+}}
+{{Election box end}}
+
+=== Wright ===
+
+{{Election box begin |
+|title=[[2014 South Australian state election]]: [[Electoral district of Wright|Wright]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Jennifer Rankine]]
+|party = Labor SA
+|votes = 9,838
+|percentage = 43.6
+|change = −4.6
+}}
+{{Election box candidate AU party|
+|candidate = Lyn Petrie
+|party = Liberal SA
+|votes = 8,685
+|percentage = 38.5
+|change = +1.2
+}}
+{{Election box candidate AU party|
+|candidate = Mark Potter
+|party = Family First
+|votes = 1,904
+|percentage = 8.4
+|change = +1.7
+}}
+{{Election box candidate AU party|
+|candidate = Tom Lowe
+|party = SA Greens
+|votes = 1,441
+|percentage = 6.4
+|change = +1.0
+}}
+{{Election box candidate AU party|
+|candidate = Danyse Soester
+|party = Independent
+|votes = 696
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box formal|
+|votes = 22,564
+|percentage = 96.3
+|change = −0.6
+}}
+{{Election box informal|
+|votes = 856
+|percentage = 3.7
+|change = +0.6
+}}
+{{Election box turnout|
+|votes = 23,420
+|percentage = 93.8
+|change = −0.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Jennifer Rankine]]
+|party = Labor SA
+|votes = 11,965
+|percentage = 53.0
+|change = −1.8
+}}
+{{Election box candidate AU party|
+|candidate = Lyn Petrie
+|party = Liberal SA
+|votes = 10,599
+|percentage = 47.0
+|change = +1.8
+}}
+{{Election box hold AU party|
+|winner = Labor SA
+|swing = −1.8
+}}
+{{Election box end}}
+
+==See also==
+* [[Candidates of the 2014 South Australian state election]]
+* [[Members of the South Australian House of Assembly, 2014–2018]]
+
+==References==
+{{reflist}}
+
+[[Category:Results of South Australian elections|2014]]
+[[Category:2014 elections in Australia]]
+[[Category:2010s in South Australia]]

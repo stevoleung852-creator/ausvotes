@@ -1,0 +1,9028 @@
+{{short description|State election for New South Wales, Australia in March 2007}}
+{{Use Australian English|date=May 2020}}
+{{Use dmy dates|date=May 2020}}
+{{#section:2007 New South Wales state election|Results}}
+{{2007 New South Wales state election sidebar}}
+
+This is a list of [[Electoral districts of New South Wales|electoral district]] results for the [[2007 New South Wales state election]].
+
+== Results by electoral district ==
+
+=== Albury ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Albury|Albury]]{{hsp}}<ref name="Green 2007 Albury">{{cite NSW election |year=2007 |district=Albury |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Greg Aplin]]
+	|party		= Liberal NSW
+	|votes		= 27,643
+	|percentage	= 65.3
+	|change		= +19.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Chris Ryan
+	|party		= Labor NSW
+	|votes		= 11,589
+	|percentage	= 27.4
+	|change		= +13.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Chris Sobey
+	|party		= Greens NSW
+	|votes		= 3,077
+	|percentage	= 7.3
+	|change		= +4.4
+}}
+
+{{Election box formal
+	|votes		= 42,309
+	|percentage	= 97.4
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 1,143
+	|percentage	= 2.6
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 43,452
+	|percentage	= 90.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Greg Aplin]]
+	|votes		= 28,311
+	|percentage	= 69.0
+	|change		= -3.4
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Chris Ryan
+	|votes		= 12,731
+	|percentage	= 31.0
+	|change		= +3.4
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= -3.4
+}}
+
+{{Election box end}}
+
+=== Auburn ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Auburn|Auburn]]{{hsp}}<ref name="Green 2007 Auburn">{{cite NSW election |year=2007 |district=Auburn |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Barbara Perry (politician)|Barbara Perry]]
+	|party		= Labor NSW
+	|votes		= 24,314
+	|percentage	= 60.3
+	|change		= +0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= George Pierides
+	|party		= Liberal NSW
+	|votes		= 5,771
+	|percentage	= 14.3
+	|change		= -2.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jack Au
+	|party		= Unity
+	|votes		= 3,866
+	|percentage	= 9.6
+	|change		= +2.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Malikeh Michaels
+	|party		= Greens NSW
+	|votes		= 1,621
+	|percentage	= 4.0
+	|change		= -4.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Allan Lotfizadeh
+	|party		= Christian Democrats
+	|votes		= 1,582
+	|percentage	= 3.9
+	|change		= +1.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Mamdouh Habib]]
+	|party		= Independent
+	|votes		= 1,554
+	|percentage	= 3.9
+	|change		= +3.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Silma Ihram]]
+	|party		= Democrats
+	|votes		= 1,087
+	|percentage	= 2.7
+	|change		= +1.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bob Vinnicombe
+	|party		= Independent
+	|votes		= 536
+	|percentage	= 1.3
+	|change		= +1.3
+}}
+
+{{Election box formal
+	|votes		= 42,331
+	|percentage	= 95.8
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 1,775
+	|percentage	= 4.2
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 42,106
+	|percentage	= 91.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Barbara Perry (politician)|Barbara Perry]]
+	|votes		= 27,095
+	|percentage	= 78.7
+	|change		= +2.2
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= George Pierides
+	|votes		= 7,312
+	|percentage	= 21.3
+	|change		= -2.2
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= +2.2
+}}
+
+{{Election box end}}
+
+=== Ballina ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Ballina|Ballina]]{{hsp}}<ref name="Green 2007 Ballina">{{cite NSW election |year=2007 |district=Ballina |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Don Page (politician)|Don Page]]
+	|party		= Nationals NSW
+	|votes		= 21,983
+	|percentage	= 54.4
+	|change		= +2.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Melanie Doriean
+	|party		= Labor NSW
+	|votes		= 9,330
+	|percentage	= 23.1
+	|change		= -2.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Bailey
+	|party		= Greens NSW
+	|votes		= 7,861
+	|percentage	= 19.4
+	|change		= -0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ben Smith
+	|party		= Democrats
+	|votes		= 714
+	|percentage	= 1.8
+	|change		= +1.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Flora Boyd
+	|party		= AAFI
+	|votes		= 551
+	|percentage	= 1.4
+	|change		= +1.4
+}}
+
+{{Election box formal
+	|votes		= 41,439
+	|percentage	= 98.5
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 612
+	|percentage	= 1.5
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 41,051
+	|percentage	= 89.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Don Page (politician)|Don Page]]
+	|votes		= 23,201
+	|percentage	= 64.5
+	|change		= +5.1
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Melanie Doriean
+	|votes		= 12,778
+	|percentage	= 35.5
+	|change		= -5.1
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +5.1
+}}
+
+{{Election box end}}
+
+=== Balmain ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Balmain|Balmain]]{{hsp}}<ref name="Green 2007 Balmain">{{cite NSW election |year=2007 |district=Balmain |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Verity Firth]]
+	|party		= Labor NSW
+	|votes		= 16,562
+	|percentage	= 39.2
+	|change		= -2.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Rochelle Porteous
+	|party		= Greens NSW
+	|votes		= 12,471
+	|percentage	= 29.5
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Shmigel
+	|party		= Liberal NSW
+	|votes		= 10,031
+	|percentage	= 23.8
+	|change		= +2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jane Ward
+	|party		= Independent
+	|votes		= 1,297
+	|percentage	= 3.1
+	|change		= +3.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jane Hyde
+	|party		= Independent
+	|votes		= 987
+	|percentage	= 2.3
+	|change		= +2.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Edward Okulicz
+	|party		= Democrats
+	|votes		= 881
+	|percentage	= 2.1
+	|change		= -0.3
+}}
+
+{{Election box formal
+	|votes		= 42,229
+	|percentage	= 97.5
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 1,088
+	|percentage	= 2.5
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,317
+	|percentage	= 89.8
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Verity Firth]]
+	|votes		= 24,566
+	|percentage	= 67.8
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Peter Shmigel
+	|votes		= 11,659
+	|percentage	= 32.2
+	|change		= -0.2
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Verity Firth]]
+	|votes		= 17,933
+	|percentage	= 53.7
+	|change		= -3.4
+}}
+
+{{Election box candidate AU party
+	|party		= Greens NSW
+	|candidate	= Rochelle Porteous
+	|votes		= 15,431
+	|percentage	= 46.3
+	|change		= +3.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|notional	= yes
+	|swing		= -3.4
+}}
+
+{{Election box end}}
+
+=== Bankstown ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Bankstown|Bankstown]]{{hsp}}<ref name="Green 2007 Bankstown">{{cite NSW election |year=2007 |district=Bankstown |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Tony Stewart (politician)|Tony Stewart]]
+	|party		= Labor NSW
+	|votes		= 25,671
+	|percentage	= 64.2
+	|change		= +2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mark Majewski
+	|party		= Liberal NSW
+	|votes		= 7,977
+	|percentage	= 20.0
+	|change		= +2.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Simon Brooks
+	|party		= Greens NSW
+	|votes		= 2,142
+	|percentage	= 5.4
+	|change		= -1.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Zarif Abdulla
+	|party		= Christian Democrats
+	|votes		= 1,897
+	|percentage	= 4.7
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Shawky Salah
+	|party		= Unity
+	|votes		= 1,444
+	|percentage	= 3.6
+	|change		= -0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lynette Rogers
+	|party		= AAFI
+	|votes		= 845
+	|percentage	= 2.1
+	|change		= +0.6
+}}
+
+{{Election box formal
+	|votes		= 39,976
+	|percentage	= 94.9
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 2,154
+	|percentage	= 5.1
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 42,130
+	|percentage	= 92.7
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Tony Stewart (politician)|Tony Stewart]]
+	|votes		= 27,234
+	|percentage	= 75.4
+	|change		= -1.0
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Mark Majewski
+	|votes		= 8,870
+	|percentage	= 24.6
+	|change		= +1.0
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -1.0
+}}
+
+{{Election box end}}
+
+=== Barwon ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Barwon|Barwon]]{{hsp}}<ref name="Green 2007 Barwon">{{cite NSW election |year=2007 |district=Barwon |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=24|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Kevin Humphries]]
+	|party		= Nationals NSW
+	|votes		= 17,591
+	|percentage	= 44.3
+	|change		= -8.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tim Horan
+	|party		= Independent
+	|votes		= 11,607
+	|percentage	= 29.2
+	|change		= +29.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Meryl Dillon
+	|party		= Labor NSW
+	|votes		= 7,732
+	|percentage	= 19.5
+	|change		= -9.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Darren Bodell
+	|party		= Greens NSW
+	|votes		= 1,180
+	|percentage	= 3.0
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Heath Wilson
+	|party		= Christian Democrats
+	|votes		= 906
+	|percentage	= 2.3
+	|change		= +2.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Les Paul
+	|party		= Independent
+	|votes		= 696
+	|percentage	= 1.8
+	|change		= +1.8
+}}
+
+{{Election box formal
+	|votes		= 39,712
+	|percentage	= 97.8
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 877
+	|percentage	= 2.2
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 40,589
+	|percentage	= 91.1
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Kevin Humphries]]
+	|votes		= 20,932
+	|percentage	= 68.9
+	|change		= +4.6
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Meryl Dillon
+	|votes		= 9,450
+	|percentage	= 31.1
+	|change		= -4.6
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Kevin Humphries]]
+	|votes		= 19,021
+	|percentage	= 56.0
+	|change		= -8.3
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= Tim Horan
+	|votes		= 14,950
+	|percentage	= 44.0
+	|change		= +44.0
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= -8.3
+}}
+
+{{Election box end}}
+
+=== Bathurst ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Bathurst|Bathurst]]{{hsp}}<ref name="Green 2007 Bathurst">{{cite NSW election |year=2007 |district=Bathurst |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Gerard Martin (politician)|Gerard Martin]]
+	|party		= Labor NSW
+	|votes		= 23,443
+	|percentage	= 53.4
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Susan Williams
+	|party		= Nationals NSW
+	|votes		= 13,496
+	|percentage	= 30.8
+	|change		= -0.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ray Thompson
+	|party		= Independent
+	|votes		= 4,816
+	|percentage	= 11.0
+	|change		= +11.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sebria Lawrence
+	|party		= Greens NSW
+	|votes		=2,124
+	|percentage	= 4.8
+	|change		= -1.4
+}}
+
+{{Election box formal
+	|votes		= 43,879
+	|percentage	= 98.1
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 872
+	|percentage	= 1.9
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 44,751
+	|percentage	= 93.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Gerard Martin (politician)|Gerard Martin]]
+	|votes		= 25,195
+	|percentage	= 63.0
+	|change		= -0.2
+}}
+
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= Susan Williams
+	|votes		= 14,781
+	|percentage	= 37.0
+	|change		= +0.2
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -0.2
+}}
+
+{{Election box end}}
+
+=== Baulkham Hills ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Baulkham Hills|Baulkham Hills]]{{hsp}}<ref name="Green 2007 Baulkham Hills">{{cite NSW election |year=2007 |district=Baulkham Hills |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Wayne Merton]]
+	|party		= Liberal NSW
+	|votes		= 23,153
+	|percentage	= 51.5
+	|change		= +5.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tony Hay
+	|party		= Labor NSW
+	|votes		= 13,940
+	|percentage	= 31.0
+	|change		= -5.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mark Rodowicz
+	|party		= Greens NSW
+	|votes		= 3,359
+	|percentage	= 7.5
+	|change		= +0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Godwin Goh
+	|party		= Christian Democrats
+	|votes		= 2,173
+	|percentage	= 4.8
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Yan Li
+	|party		= Unity
+	|votes		= 1,251
+	|percentage	= 2.8
+	|change		= +0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Gregory Piol
+	|party		= AAFI
+	|votes		= 1,046
+	|percentage	= 2.3
+	|change		= +0.0
+}}
+
+{{Election box formal
+	|votes		= 44,922
+	|percentage	= 97.5
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 1,147
+	|percentage	= 2.5
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 46,069
+	|percentage	= 94.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Wayne Merton]]
+	|votes		= 24,870
+	|percentage	= 60.5
+	|change		= +6.5
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Tony Hay
+	|votes		= 16,211
+	|percentage	= 39.5
+	|change		= -6.5
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +6.5
+}}
+
+{{Election box end}}
+
+=== Bega ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Bega|Bega]]{{hsp}}<ref name="Green 2007 Bega">{{cite NSW election |year=2007 |district=Bega |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Andrew Constance]]
+	|party		= Liberal NSW
+	|votes		= 20,196
+	|percentage	= 46.9
+	|change		= +10.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Wilma Chinnock
+	|party		= Labor NSW
+	|votes		= 15,053
+	|percentage	= 34.9
+	|change		= +4.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Margaret Perger
+	|party		= Greens NSW
+	|votes		= 3,248
+	|percentage	= 7.5
+	|change		= -2.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Hede
+	|party		= Independent
+	|votes		= 3,071
+	|percentage	= 7.1
+	|change		= +7.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Philip Hodge
+	|party		= AAFI
+	|votes		= 799
+	|percentage	= 1.9
+	|change		= +1.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Wess Buckley
+	|party		= Christian Democrats
+	|votes		= 714
+	|percentage	= 1.7
+	|change		= +0.4
+}}
+
+{{Election box formal
+	|votes		= 43,081
+	|percentage	= 97.8
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 949
+	|percentage	= 2.2
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 44,030
+	|percentage	= 92.5
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Andrew Constance]]
+	|votes		= 21,778
+	|percentage	= 55.1
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Wilma Chinnock
+	|votes		= 17,771
+	|percentage	= 44.9
+	|change		= -0.4
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +0.4
+}}
+
+{{Election box end}}
+
+=== Blacktown ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Blacktown|Blacktown]]{{hsp}}<ref name="Green 2007 Blacktown">{{cite NSW election |year=2007 |district=Blacktown |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Paul Gibson (politician)|Paul Gibson]]
+	|party		= Labor NSW
+	|votes		= 25,698
+	|percentage	= 61.7
+	|change		= -1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mark Spencer
+	|party		= Liberal NSW
+	|votes		= 8,649
+	|percentage	= 20.8
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bernie Gesling
+	|party		= Christian Democrats
+	|votes		= 2,965
+	|percentage	= 7.1
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Forrester
+	|party		= Greens NSW
+	|votes		= 2,008
+	|percentage	= 4.8
+	|change		= +0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Donald McNaught
+	|party		= AAFI
+	|votes		= 1,262
+	|percentage	= 3.0
+	|change		= +1.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= F Ivor
+	|party		= Independent
+	|votes		= 678
+	|percentage	= 1.6
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bill Jiang
+	|party		= Unity
+	|votes		= 419
+	|percentage	= 1.0
+	|change		= +0.2
+}}
+
+{{Election box formal
+	|votes		= 41,679
+	|percentage	= 96.3
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 1,622
+	|percentage	= 3.7
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 43,301
+	|percentage	= 93.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Paul Gibson (politician)|Paul Gibson]]
+	|votes		= 27,192
+	|percentage	= 72.4
+	|change		= -2.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Mark Spencer
+	|votes		= 10,362
+	|percentage	= 27.6
+	|change		= +2.5
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -2.5
+}}
+
+{{Election box end}}
+
+=== Blue Mountains ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Blue Mountains|Blue Mountains]]{{hsp}}<ref name="Green 2007 Blue Mountains">{{cite NSW election |year=2007 |district=Blue Mountains |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Phil Koperberg]]
+	|party		= Labor NSW
+	|votes		= 17,449
+	|percentage	= 40.8
+	|change		= -4.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Paag
+	|party		= Liberal NSW
+	|votes		= 12,179
+	|percentage	= 28.5
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Pippa McInnes
+	|party		= Greens NSW
+	|votes		= 6,947
+	|percentage	= 16.2
+	|change		= -1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Robert Stock
+	|party		= Independent
+	|votes		= 4,700
+	|percentage	= 11.0
+	|change		= +11.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Robert Dwight
+	|party		= AAFI
+	|votes		= 837
+	|percentage	= 2.0
+	|change		= +2.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bob Wilcox
+	|party		= Outdoor Recreation
+	|votes		= 675
+	|percentage	= 1.6
+	|change		= +1.6
+}}
+
+{{Election box formal
+	|votes		= 42,787
+	|percentage	= 97.9
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 922
+	|percentage	= 2.1
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,709
+	|percentage	= 93.5
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Phil Koperberg]]
+	|votes		= 22,413
+	|percentage	= 61.1
+	|change		= -3.7
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Michael Paag
+	|votes		= 14,298
+	|percentage	= 38.9
+	|change		= +3.7
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -3.7
+}}
+
+{{Election box end}}
+
+=== Burrinjuck ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Burrinjuck|Burrinjuck]]{{hsp}}<ref name="Green 2007 Burrinjuck">{{cite NSW election |year=2007 |district=Burrinjuck |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Katrina Hodgkinson]]
+	|party		= Nationals NSW
+	|votes		= 27,939
+	|percentage	= 64.7
+	|change		= +7.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jessica Forde
+	|party		= Labor NSW
+	|votes		= 12,601
+	|percentage	= 29.2
+	|change		= -3.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Iain Fyfe
+	|party		= Greens NSW
+	|votes		= 2,645
+	|percentage	= 6.1
+	|change		= +1.8
+}}
+
+{{Election box formal
+	|votes		= 43,185
+	|percentage	= 98.0
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 862
+	|percentage	= 2.0
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 44,047
+	|percentage	= 93.5
+  |change     =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Katrina Hodgkinson]]
+	|votes		= 28,442
+	|percentage	= 67.3
+	|change		= +4.9
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Jessica Forde
+	|votes		= 13,799
+	|percentage	= 32.7
+	|change		= -4.9
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +4.9
+}}
+
+{{Election box end}}
+
+=== Cabramatta ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Cabramatta|Cabramatta]]{{hsp}}<ref name="Green 2007 Cabramatta">{{cite NSW election |year=2007 |district=Cabramatta |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Reba Meagher]]
+	|party		= Labor NSW
+	|votes		= 29,962
+	|percentage	= 69.1
+	|change		= +3.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Victor Smith
+	|party		= Liberal NSW
+	|votes		= 7,082
+	|percentage	= 16.3
+	|change		= +4.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Andrew Su
+	|party		= Unity
+	|votes		= 3,343
+	|percentage	= 7.7
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Rodrigo Gutierrez
+	|party		= Greens NSW
+	|votes		= 2,988
+	|percentage	= 6.9
+	|change		= +3.8
+}}
+
+{{Election box formal
+	|votes		= 43,375
+	|percentage	= 96.1
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,770
+	|percentage	= 3.9
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 45,145
+	|percentage	= 92.6
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Reba Meagher]]
+	|votes		= 31,584
+	|percentage	= 79.0
+	|change		= -2.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Victor Smith
+	|votes		= 8,373
+	|percentage	= 21.0
+	|change		= +2.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -2.4
+}}
+
+{{Election box end}}
+
+=== Camden ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Camden|Camden]]{{hsp}}<ref name="Green 2007 Camden">{{cite NSW election |year=2007 |district=Camden |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Geoff Corrigan]]
+	|party		= Labor NSW
+	|votes		= 18,658
+	|percentage	= 44.8
+	|change		= -5.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Chris Patterson (politician)|Chris Patterson]]
+	|party		= Liberal NSW
+	|votes		= 16,071
+	|percentage	= 38.6
+	|change		= +3.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Allen Powell
+	|party		= Greens NSW
+	|votes		= 2,150
+	|percentage	= 5.2
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Judy Morris
+	|party		= Christian Democrats
+	|votes		= 1,578
+	|percentage	= 3.8
+	|change		= +3.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Chris Bowen
+	|party		= AAFI
+	|votes		= 1,228
+	|percentage	= 2.9
+	|change		= +0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Katryna Thirup
+	|party		= Independent
+	|votes		= 1,131
+	|percentage	= 2.7
+	|change		= +2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Leon Belgrave
+	|party		= Independent
+	|votes		= 503
+	|percentage	= 1.2
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Chris Buchtmann
+	|party		= Independent
+	|votes		= 346
+	|percentage	= 0.8
+	|change		= +0.8
+}}
+
+{{Election box formal
+	|votes		= 41,665
+	|percentage	= 96.8
+	|change		= -0.5
+}}
+
+{{Election box informal
+	|votes		= 1,366
+	|percentage	= 3.2
+	|change		= +0.5
+}}
+
+{{Election box turnout
+	|votes		= 43,031
+	|percentage	= 94.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Geoff Corrigan]]
+	|votes		= 20,333
+	|percentage	= 53.9
+	|change		= -4.8
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Chris Patterson (politician)|Chris Patterson]]
+	|votes		= 17,370
+	|percentage	= 46.1
+	|change		= +4.8
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -4.8
+}}
+
+{{Election box end}}
+
+=== Campbelltown ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Campbelltown|Campbelltown]]{{hsp}}<ref name="Green 2007 Campbelltown">{{cite NSW election |year=2007 |district=Campbelltown |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Graham West]]
+	|party		= Labor NSW
+	|votes		= 22,032
+	|percentage	= 55.6
+	|change		= -4.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Stacey Copas
+	|party		= Liberal NSW
+	|votes		= 9,687
+	|percentage	= 24.4
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Colin Marsh
+	|party		= AAFI
+	|votes		= 2,849
+	|percentage	= 7.2
+	|change		= +3.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Victoria Waldron Hahn
+	|party		= Greens NSW
+	|votes		= 2,612
+	|percentage	= 6.6
+	|change		= +1.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Wright
+	|party		= Christian Democrats
+	|votes		= 2,446
+	|percentage	= 6.2
+	|change		= +5.1
+}}
+
+{{Election box formal
+	|votes		= 39,626
+	|percentage	= 96.2
+	|change		= -0.6
+}}
+
+{{Election box informal
+	|votes		= 1,555
+	|percentage	= 3.8
+	|change		= +0.6
+}}
+
+{{Election box turnout
+	|votes		= 41,181
+	|percentage	= 93.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Graham West]]
+	|votes		= 24,251
+	|percentage	= 68.5
+	|change		= -1.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Stacey Copas
+	|votes		= 11,169
+	|percentage	= 31.5
+	|change		= +1.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -1.4
+}}
+
+{{Election box end}}
+
+=== Canterbury ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Canterbury|Canterbury]]{{hsp}}<ref name="Green 2007 Canterbury">{{cite NSW election |year=2007 |district=Canterbury |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Linda Burney]]
+	|party		= Labor NSW
+	|votes		= 24,634
+	|percentage	= 57.1
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Philip Mansour
+	|party		= Liberal NSW
+	|votes		= 7,907
+	|percentage	= 18.3
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Christine Donayre
+	|party		= Greens NSW
+	|votes		= 5,629
+	|percentage	= 13.0
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jing Ren
+	|party		= Unity
+	|votes		= 2,809
+	|percentage	= 6.5
+	|change		= +0.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ehab Hennien
+	|party		= Christian Democrats
+	|votes		= 1,359
+	|percentage	= 3.1
+	|change		= +3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Alan Cronin
+	|party		= AAFI
+	|votes		= 822
+	|percentage	= 1.9
+	|change		= +1.9
+}}
+
+{{Election box formal
+	|votes		= 43,160
+	|percentage	= 95.8
+	|change		= +0.0
+}}
+
+{{Election box informal
+	|votes		= 1,878
+	|percentage	= 4.2
+	|change		= +0.0
+}}
+
+{{Election box turnout
+	|votes		= 45,038
+	|percentage	= 92.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Linda Burney]]
+	|votes		= 29,046
+	|percentage	= 77.1
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Philip Mansour
+	|votes		= 8,609
+	|percentage	= 22.9
+	|change		= +0.3
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -0.3
+}}
+
+{{Election box end}}
+
+=== Castle Hill ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Castle Hill|Castle Hill]]{{hsp}}<ref name="Green 2007 Castle Hill">{{cite NSW election |year=2007 |district=Castle Hill |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Michael Richardson (politician)|Michael Richardson]]
+	|party		= Liberal NSW
+	|votes		= 24,999
+	|percentage	= 56.5
+	|change		= +6.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Alex Mustafa
+	|party		= Labor NSW
+	|votes		= 10,138
+	|percentage	= 22.9
+	|change		= -5.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Carol Flanagan
+	|party		= Greens NSW
+	|votes		= 3,961
+	|percentage	= 9.0
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Darryl Allen
+	|party		= Christian Democrats
+	|votes		= 2,362
+	|percentage	= 5.3
+	|change		= +0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sheng Lin
+	|party		= Unity
+	|votes		= 1,987
+	|percentage	= 4.5
+	|change		= +0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mervyn Foley
+	|party		= AAFI
+	|votes		= 780
+	|percentage	= 1.8
+	|change		= +0.4
+}}
+
+{{Election box formal
+	|votes		= 44,227
+	|percentage	= 97.6
+	|change		= -0.5
+}}
+
+{{Election box informal
+	|votes		= 1,094
+	|percentage	= 2.4
+	|change		= +0.5
+}}
+
+{{Election box turnout
+	|votes		= 45,321
+	|percentage	= 93.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Michael Richardson (politician)|Michael Richardson]]
+	|votes		= 27,340
+	|percentage	= 69.1
+	|change		= +8.3
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Alex Mustafa
+	|votes		= 12,240
+	|percentage	= 30.9
+	|change		= -8.3
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|notional	= yes
+	|swing		= +8.3
+}}
+
+{{Election box end}}
+
+=== Cessnock ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Cessnock|Cessnock]]{{hsp}}<ref name="Green 2007 Cessnock">{{cite NSW election |year=2007 |district=Cessnock |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Kerry Hickey]]
+	|party		= Labor NSW
+	|votes		= 24,026
+	|percentage	= 54.8
+	|change		= -3.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Trevor Hollingshed
+	|party		= Nationals NSW
+	|votes		= 13,754
+	|percentage	= 31.4
+	|change		= +12.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= James Ryan
+	|party		= Greens NSW
+	|votes		= 6,053
+	|percentage	= 13.8
+	|change		= +6.7
+}}
+
+{{Election box formal
+	|votes		= 43,833
+	|percentage	= 96.9
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 1,379
+	|percentage	= 3.1
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 45,212
+	|percentage	= 94.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Kerry Hickey]]
+	|votes		= 25,347
+	|percentage	= 62.4
+	|change		= -6.7
+}}
+
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= Trevor Hollingshed
+	|votes		= 15,264
+	|percentage	= 37.6
+	|change		= +6.7
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -6.7
+}}
+
+{{Election box end}}
+
+=== Charlestown ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Charlestown|Charlestown]]{{hsp}}<ref name="Green 2007 Charlestown">{{cite NSW election |year=2007 |district=Charlestown |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=17|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Matthew Morris (politician)|Matthew Morris]]
+	|party		= Labor NSW
+	|votes		= 18,633
+	|percentage	= 43.5
+	|change		= -6.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Paul Scarfe
+	|party		= Independent
+	|votes		= 10,531
+	|percentage	= 24.6
+	|change		= +24.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lindsay Paterson
+	|party		= Liberal NSW
+	|votes		= 7,988
+	|percentage	= 18.6
+	|change		= -10.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jane Smith
+	|party		= Greens NSW
+	|votes		= 4,378
+	|percentage	= 10.2
+	|change		= +1.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jim Kendall
+	|party		= Christian Democrats
+	|votes		= 1,342
+	|percentage	= 3.1
+	|change		= +0.9
+}}
+
+{{Election box formal
+	|votes		= 42,872
+	|percentage	= 97.2
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 1,228
+	|percentage	= 2.8
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 44,100
+	|percentage	= 94.2
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Matthew Morris (politician)|Matthew Morris]]
+	|votes		= 22,404
+	|percentage	= 64.6
+	|change		= +1.3
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Lindsay Paterson
+	|votes		= 12,280
+	|percentage	= 35.4
+	|change		= -1.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Matthew Morris (politician)|Matthew Morris]]
+	|votes		= 21,139
+	|percentage	= 57.0
+	|change		= -6.3
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= Paul Scarfe
+	|votes		= 15,924
+	|percentage	= 43.0
+	|change		= +43.0
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= N/A
+}}
+
+{{Election box end}}
+
+=== Clarence ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Clarence|Clarence]]{{hsp}}<ref name="Green 2007 Clarence">{{cite NSW election |year=2007 |district=Clarence |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Steve Cansdell]]
+	|party		= Nationals NSW
+	|votes		= 23,181
+	|percentage	= 52.9
+	|change		= +4.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mark Kingsley
+	|party		= Labor NSW
+	|votes		= 13,148
+	|percentage	= 30.0
+	|change		= -6.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Craig Howe
+	|party		= Independent
+	|votes		= 3,274
+	|percentage	= 7.5
+	|change		= +7.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Theo Jongen
+	|party		= Greens NSW
+	|votes		= 3,081
+	|percentage	= 7.0
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Doug Behn
+	|party		= Independent
+	|votes		= 1,147
+	|percentage	= 2.6
+	|change		= +0.8
+}}
+
+{{Election box formal
+	|votes		= 43,831
+	|percentage	= 98.1
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 870
+	|percentage	= 1.9
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 44,701
+	|percentage	= 93.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Steve Cansdell]]
+	|votes		= 24,470
+	|percentage	= 61.6
+	|change		= +6.3
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Mark Kingsley
+	|votes		= 15,285
+	|percentage	= 38.4
+	|change		= -6.3
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +6.3
+}}
+{{Election box end}}
+
+=== Coffs Harbour ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Coffs Harbour|Coffs Harbour]]{{hsp}}<ref name="Green 2007 Coffs Harbour">{{cite NSW election |year=2007 |district=Coffs Harbour |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Andrew Fraser (New South Wales politician)|Andrew Fraser]]
+	|party		= Nationals NSW
+	|votes		= 22,351
+	|percentage	= 52.0
+	|change		= +11.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Kennedy
+	|party		= Labor NSW
+	|votes		= 8,898
+	|percentage	= 20.7
+	|change		= -1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Keith Rhoades
+	|party		= Independent
+	|votes		= 6,421
+	|percentage	= 14.9
+	|change		= +4.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Rodney Degens
+	|party		= Greens NSW
+	|votes		= 3,205
+	|percentage	= 7.5
+	|change		= +1.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Deborah Lions
+	|party		= Christian Democrats
+	|votes		= 1,592
+	|percentage	= 3.7
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Gerry Evic
+	|party		= AAFI
+	|votes		= 550
+	|percentage	= 1.3
+	|change		= +1.3
+}}
+
+{{Election box formal
+	|votes		= 43,017
+	|percentage	= 98.3
+	|change		= +0.4
+}}
+
+{{Election box informal
+	|votes		= 738
+	|percentage	= 1.7
+	|change		= -0.4
+}}
+
+{{Election box turnout
+	|votes		= 43,755
+	|percentage	= 92.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Andrew Fraser (New South Wales politician)|Andrew Fraser]]
+	|votes		= 24,884
+	|percentage	= 67.6
+	|change		= +5.7
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= David Kennedy
+	|votes		= 11,914
+	|percentage	= 32.4
+	|change		= -5.7
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +5.7
+}}
+
+{{Election box end}}
+
+=== Coogee ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Coogee|Coogee]]{{hsp}}<ref name="Green 2007 Coogee">{{cite NSW election |year=2007 |district=Coogee |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Paul Pearce]]
+	|party		= Labor NSW
+	|votes		= 15,623
+	|percentage	= 39.0
+	|change		= -6.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jonathon Flegg
+	|party		= Liberal NSW
+	|votes		= 14,323
+	|percentage	= 35.8
+	|change		= +5.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kelly Marks
+	|party		= Greens NSW
+	|votes		= 8,457
+	|percentage	= 21.1
+	|change		= +3.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Nicole Tillotson
+	|party		= Democrats
+	|votes		= 1,138
+	|percentage	= 2.8
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Yuan Wu
+	|party		= Unity
+	|votes		= 488
+	|percentage	= 1.2
+	|change		= +0.2
+}}
+
+{{Election box formal
+	|votes		= 40,029
+	|percentage	= 97.6
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 989
+	|percentage	= 2.4
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 41,018
+	|percentage	= 88.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Paul Pearce]]
+	|votes		= 20,775
+	|percentage	= 57.2
+	|change		= -6.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Jonathon Flegg
+	|votes		= 15,521
+	|percentage	= 42.8
+	|change		= +6.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -6.4
+}}
+
+{{Election box end}}
+
+=== Cronulla ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Cronulla|Cronulla]]{{hsp}}<ref name="Green 2007 Cronulla">{{cite NSW election |year=2007 |district=Cronulla |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Malcolm Kerr (politician)|Malcolm Kerr]]
+	|party		= Liberal NSW
+	|votes		= 24,339
+	|percentage	= 56.7
+	|change		= +10.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Paul Constance
+	|party		= Labor NSW
+	|votes		= 11,195
+	|percentage	= 26.1
+	|change		= -3.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Naomi Waizer
+	|party		= Greens NSW
+	|votes		= 2,948
+	|percentage	= 6.9
+	|change		= +1.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Beth Smith
+	|party		= Christian Democrats
+	|votes		= 1,963
+	|percentage	= 4.6
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Warren Feinbier
+	|party		= AAFI
+	|votes		= 1,299
+	|percentage	= 3.0
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Moffat
+	|party		= Independent
+	|votes		= 1,193
+	|percentage	= 2.8
+	|change		= +2.7
+}}
+
+{{Election box formal
+	|votes		= 42,937
+	|percentage	= 97.7
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 1,013
+	|percentage	= 2.3
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,950
+	|percentage	= 93.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Malcolm Kerr (politician)|Malcolm Kerr]]
+	|votes		= 26,363
+	|percentage	= 67.5
+	|change		= +8.7
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Paul Constance
+	|votes		= 12,708
+	|percentage	= 32.5
+	|change		= -8.7
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +8.7
+}}
+
+{{Election box end}}
+
+=== Davidson ===
+
+{{Election box begin
+  |title=[[2007 New South Wales state election]]: [[Electoral district of Davidson|Davidson]]{{hsp}}<ref name="Green 2007 Davidson">{{cite NSW election |year=2007 |district=Davidson |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+  |party      = Liberal NSW
+  |candidate  = [[Jonathan O'Dea]] 
+	|votes		= 25,358  
+	|percentage	= 60.4	
+	|change		= +0.2 
+}}
+{{Election box candidate AU party
+  |party      = Labor NSW
+  |candidate  = Doug McLeod 
+	|votes		= 7,058
+	|percentage	= 16.8
+	|change		= -3.0
+}}
+{{Election box candidate AU party
+  |candidate   = Jo-Anne Lentern
+  |party       = Greens NSW
+  |votes       = 5,671
+  |percentage  = 13.5
+  |change      = +1.7
+}}
+{{Election box candidate AU party
+  |party      = Democrats
+  |candidate  = Clinton Barnes 
+	|votes		= 1,143   
+	|percentage	= 2.7
+	|change		= +0.8
+}}
+{{Election box candidate AU party
+  |party      = Christian Democrats
+  |candidate  = Bruce York
+	|votes		= 1,934
+	|percentage	= 4.6
+	|change		= +1.9
+}}
+{{Election box candidate AU party
+  |party      = AAFI
+  |candidate  = David Kitson
+	|votes		= 807      
+	|percentage	= 1.9
+	|change		= +0.6
+}}
+{{Election box formal
+	|votes		= 41,971
+	|percentage	= 97.2
+	|change		= -1.0
+}}
+{{Election box informal
+	|votes		= 1,210  
+	|percentage	= 2.8
+	|change		= +1.0
+}}
+{{Election box turnout
+	|votes		= 43,181
+	|percentage	= 92.0
+	|change		= 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Liberal NSW
+  |candidate  = [[Jonathan O'Dea]]
+	|votes		= 27,516   
+	|percentage	= 74.7
+	|change		= +3.8
+}}
+{{Election box candidate AU party
+  |party      = Labor NSW
+  |candidate  = Doug McLeod 
+	|votes		= 9,334   
+	|percentage	= 25.3	
+	|change		= -3.8
+}}
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +3.8
+}}
+{{Election box end}}
+
+=== Drummoyne ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Drummoyne|Drummoyne]]{{hsp}}<ref name="Green 2007 Drummoyne">{{cite NSW election |year=2007 |district=Drummoyne |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Angela D'Amore]]
+	|party		= Labor NSW
+	|votes		= 20,007
+	|percentage	= 47.3
+	|change		= -0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Greg Long
+	|party		= Liberal NSW
+	|votes		= 15,519
+	|percentage	= 36.7
+	|change		= +1.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bernard Rooney
+	|party		= Greens NSW
+	|votes		= 3,995
+	|percentage	= 9.4
+	|change		= +0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Vescio
+	|party		= Independent
+	|votes		= 1,258
+	|percentage	= 3.0
+	|change		= +3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ozlem Huseyin
+	|party		= Unity
+	|votes		= 694
+	|percentage	= 1.6
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Edeltraud Guener
+	|party		= AAFI
+	|votes		= 475
+	|percentage	= 1.1
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Stitt
+	|party		= Outdoor Recreation
+	|votes		= 391
+	|percentage	= 0.9
+	|change		= +0.9
+}}
+
+{{Election box formal
+	|votes		= 42,339
+	|percentage	= 97.3
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 1,194
+	|percentage	= 2.7
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,533
+	|percentage	= 93.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Angela D'Amore]]
+	|votes		= 22,509
+	|percentage	= 57.6
+	|change		= -1.1
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Greg Long
+	|votes		= 16,559
+	|percentage	= 42.4
+	|change		= +1.1
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -1.1
+}}
+
+{{Election box end}}
+
+=== Dubbo ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Dubbo|Dubbo]]{{hsp}}<ref name="Green 2007 Dubbo">{{cite NSW election |year=2007 |district=Dubbo |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=19|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= Greg Matthews
+	|party		= Nationals NSW
+	|votes		= 18,702
+	|percentage	= 42.6
+	|change		= -1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Dawn Fardell]]
+	|party		= Independent
+	|votes		= 18,296
+	|percentage	= 41.7
+	|change		= +8.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Adrian Hough
+	|party		= Labor NSW
+	|votes		= 4,889
+	|percentage	= 11.1
+	|change		= -4.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jan McDonald
+	|party		= Greens NSW
+	|votes		= 1,074
+	|percentage	= 2.4
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Sichel
+	|party		= Christian Democrats
+	|votes		= 952
+	|percentage	= 2.2
+	|change		= +2.1
+}}
+
+{{Election box formal
+	|votes		= 43,913
+	|percentage	= 97.8
+	|change		= -0.5
+}}
+
+{{Election box informal
+	|votes		= 988
+	|percentage	= 2.2
+	|change		= +0.5
+}}
+
+{{Election box turnout
+	|votes		= 44,901
+	|percentage	= 94.2
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= Greg Matthews
+	|votes		= 22,936
+	|percentage	= 75.0
+	|change		= +4.4
+}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Adrian Hough
+	|votes		= 7,648
+	|percentage	= 25.0
+	|change		= -4.4
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Dawn Fardell]]
+	|votes		= 20,584
+	|percentage	= 50.9
+	|change		= +0.6
+}}
+
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= Greg Matthews
+	|votes		= 19,877
+	|percentage	= 49.1
+	|change		= -0.6
+}}
+
+{{Election box hold AU party
+	|winner		= Independent
+	|swing		= +0.6
+}}
+
+{{Election box end}}
+
+=== East Hills ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of East Hills|East Hills]]{{hsp}}<ref name="Green 2007 East Hills">{{cite NSW election |year=2007 |district=East Hills |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Alan Ashton (politician)|Alan Ashton]]
+	|party		= Labor NSW
+	|votes		= 22,190
+	|percentage	= 53.6
+	|change		= -1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Glenn Brookes]]
+	|party		= Liberal NSW
+	|votes		= 11,352
+	|percentage	= 27.4
+	|change		= +2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Stephen Chavura
+	|party		= Christian Democrats
+	|votes		= 2,724
+	|percentage	= 6.6
+	|change		= +2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Tierney
+	|party		= Greens NSW
+	|votes		= 2,538
+	|percentage	= 6.1
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Francis Dale
+	|party		= AAFI
+	|votes		= 1,472
+	|percentage	= 3.6
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Andy Truong
+	|party		= Unity
+	|votes		= 1,109
+	|percentage	= 2.7
+	|change		= +0.9
+}}
+
+{{Election box formal
+	|votes		= 41,385
+	|percentage	= 96.2
+	|change		= -0.6
+}}
+
+{{Election box informal
+	|votes		= 1,622
+	|percentage	= 3.8
+	|change		= +0.6
+}}
+
+{{Election box turnout
+	|votes		= 43,007
+	|percentage	= 94.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Alan Ashton (politician)|Alan Ashton]]
+	|votes		= 23,921
+	|percentage	= 64.1
+	|change		= -3.8
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Glenn Brookes]]
+	|votes		= 13,417
+	|percentage	= 35.9
+	|change		= +3.8
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -3.8
+}}
+
+{{Election box end}}
+
+=== Epping ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Epping|Epping]]{{hsp}}<ref name="Green 2007 Epping">{{cite NSW election |year=2007 |district=Epping |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Greg Smith (New South Wales politician)|Greg Smith]]
+	|party		= Liberal NSW
+	|votes		= 18,283
+	|percentage	= 42.8
+	|change		= -3.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Nicole Campbell
+	|party		= Labor NSW
+	|votes		= 11,087
+	|percentage	= 25.9
+	|change		= -2.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lindsay Peters
+	|party		= Greens NSW
+	|votes		= 5,229
+	|percentage	= 12.2
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Martin Levine
+	|party		= Independent
+	|votes		= 2,327
+	|percentage	= 5.4
+	|change		= +5.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Simon Tam
+	|party		= Unity
+	|votes		= 2,037
+	|percentage	= 4.8
+	|change		= -0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Kingsmill
+	|party		= Christian Democrats
+	|votes		= 1,807
+	|percentage	= 4.2
+	|change		= -0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Havyatt
+	|party		= Democrats
+	|votes		= 741
+	|percentage	= 1.7
+	|change		= -0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Christina Metlikovec
+	|party		= Independent
+	|votes		= 717
+	|percentage	= 1.7
+	|change		= +1.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Bergman
+	|party		= AAFI
+	|votes		= 528
+	|percentage	= 1.2
+	|change		= -0.6
+}}
+
+{{Election box formal
+	|votes		= 42,756
+	|percentage	= 97.6
+	|change		= -0.5
+}}
+
+{{Election box informal
+	|votes		= 1,066
+	|percentage	= 2.4
+	|change		= +0.5
+}}
+
+{{Election box turnout
+	|votes		= 43,822
+	|percentage	= 92.7
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Greg Smith (New South Wales politician)|Greg Smith]]
+	|votes		= 21,052
+	|percentage	= 58.0
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Nicole Campbell
+	|votes		= 15,253
+	|percentage	= 42.0
+	|change		= -0.4
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +0.4
+}}
+
+{{Election box end}}
+
+=== Fairfield ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Fairfield|Fairfield]]{{hsp}}<ref name="Green 2007 Fairfield">{{cite NSW election |year=2007 |district=Fairfield |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Joe Tripodi]]
+	|party		= Labor NSW
+	|votes		= 24,767
+	|percentage	= 58.3
+	|change		= -5.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= James Conna
+	|party		= Liberal NSW
+	|votes		= 9,628
+	|percentage	= 22.7
+	|change		= +4.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lizza Gebilagin
+	|party		= Greens NSW
+	|votes		= 2,637
+	|percentage	= 6.2
+	|change		= +1.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Alex Sharah
+	|party		= Christian Democrats
+	|votes		= 2,253
+	|percentage	= 5.3
+	|change		= +4.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Yuen
+	|party		= Unity
+	|votes		= 2,113
+	|percentage	= 5.0
+	|change		= -1.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Vanderwel
+	|party		= AAFI
+	|votes		= 1,099
+	|percentage	= 2.6
+	|change		= +0.9
+}}
+
+{{Election box formal
+	|votes		= 42,497
+	|percentage	= 95.1
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 2,171
+	|percentage	= 4.9
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 44,668
+	|percentage	= 92.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Joe Tripodi]]
+	|votes		= 26,382
+	|percentage	= 70.4
+	|change		= -6.0
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= James Conna
+	|votes		= 11,098
+	|percentage	= 29.6
+	|change		= +6.0
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -6.0
+}}
+
+{{Election box end}}
+
+=== Gosford ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Gosford|Gosford]]{{hsp}}<ref name="Green 2007 Gosford">{{cite NSW election |year=2007 |district=Gosford |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Marie Andrews]]
+	|party		= Labor NSW
+	|votes		= 18,448
+	|percentage	= 42.7
+	|change		= -2.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Chris Holstein]]
+	|party		= Liberal NSW
+	|votes		= 15,057
+	|percentage	= 34.8
+	|change		= +3.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Debra Wales
+	|party		= Independent
+	|votes		= 3,852
+	|percentage	= 8.9
+	|change		= +8.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Hillary Morris
+	|party		= Greens NSW
+	|votes		= 2,977
+	|percentage	= 6.9
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= George Grant
+	|party		= Christian Democrats
+	|votes		= 1,241
+	|percentage	= 2.9
+	|change		= +2.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Robert Moulds
+	|party		= AAFI
+	|votes		= 1,141
+	|percentage	= 2.6
+	|change		= +1.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bryan Ellis
+	|party		= Save Our Suburbs
+	|votes		= 524
+	|percentage	= 1.2
+	|change		= +0.9
+}}
+
+{{Election box formal
+	|votes		= 43,240
+	|percentage	= 97.4
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 1,165
+	|percentage	= 2.6
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 44,405
+	|percentage	= 93.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Marie Andrews]]
+	|votes		= 20,535
+	|percentage	= 54.9
+	|change		= -3.7
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Chris Holstein]]
+	|votes		= 16,900
+	|percentage	= 45.1
+	|change		= +3.7
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -3.7
+    |notional   = yes
+}}
+
+{{Election box end}}
+
+=== Goulburn ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Goulburn|Goulburn]]{{hsp}}<ref name="Green 2007 Goulburn">{{cite NSW election |year=2007 |district=Goulburn |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=20|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Pru Goward]]
+	|party		= Liberal NSW
+	|votes		= 17,115
+	|percentage	= 39.9
+	|change		= +7.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Paul Stephenson
+	|party		= Independent
+	|votes		= 10,603
+	|percentage	= 24.7
+	|change		= +24.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Rob Parker
+	|party		= Labor NSW
+	|votes		= 9,695
+	|percentage	= 22.6
+	|change		= -16.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bill Dorman
+	|party		= Greens NSW
+	|votes		= 2,834
+	|percentage	= 6.6
+	|change		= -0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Geoff Peet
+	|party		= Christian Democrats
+	|votes		= 1,817
+	|percentage	= 4.2
+	|change		= +3.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Hughes
+	|party		= AAFI
+	|votes		= 860
+	|percentage	= 2.0
+	|change		= +2.0
+}}
+
+{{Election box formal
+	|votes		= 42,924
+	|percentage	= 97.8
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 958
+	|percentage	= 2.2
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 43,882
+	|percentage	= 93.7
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Pru Goward]]
+	|votes		= 20,162
+	|percentage	= 58.6
+	|change		= +4.1
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Rob Parker
+	|votes		= 14,249
+	|percentage	= 41.4
+	|change		= -4.1
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Pru Goward]]
+	|votes		= 18,769
+	|percentage	= 51.3
+	|change		= -3.2
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= Paul Stephenson
+	|votes		= 17,807
+	|percentage	= 48.7
+	|change		= +48.7
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= -3.2
+}}
+
+{{Election box end}}
+
+=== Granville ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Granville|Granville]]{{hsp}}<ref name="Green 2007 Granville">{{cite NSW election |year=2007 |district=Granville |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[David Borger]]
+	|party		= Labor NSW
+	|votes		= 20,178
+	|percentage	= 48.1
+	|change		= -10.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Eddy Sarkis
+	|party		= Liberal NSW
+	|votes		= 11,833
+	|percentage	= 28.2
+	|change		= +2.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Paul Garrard
+	|party		= Independent
+	|votes		= 3,993
+	|percentage	= 9.5
+	|change		= +9.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Karen Pender
+	|party		= Christian Democrats
+	|votes		= 1,874
+	|percentage	= 4.5
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Pauline Tyrrell
+	|party		= Greens NSW
+	|votes		= 1,676
+	|percentage	= 4.0
+	|change		= -1.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lily Su
+	|party		= Unity
+	|votes		= 1,623
+	|percentage	= 3.9
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Dowman
+	|party		= AAFI
+	|votes		= 752
+	|percentage	= 1.8
+	|change		= +0.4
+}}
+
+{{Election box formal
+	|votes		= 41,929
+	|percentage	= 95.9
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 1,801
+	|percentage	= 4.1
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,730
+	|percentage	= 92.6
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[David Borger]]
+	|votes		= 22,076
+	|percentage	= 61.1
+	|change		= -8.1
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Eddy Sarkis
+	|votes		= 14,072
+	|percentage	= 38.9
+	|change		= +8.1
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -8.1
+}}
+
+{{Election box end}}
+
+=== Hawkesbury ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Hawkesbury|Hawkesbury]]{{hsp}}<ref name="Green 2007 Hawkesbury">{{cite NSW election |year=2007 |district=Hawkesbury |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=20|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Ray Williams (politician)|Ray Williams]]
+	|party		= Liberal NSW
+	|votes		= 19,611
+	|percentage	= 45.6
+	|change		= -1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Steven Pringle]]
+	|party		= Independent
+	|votes		= 11,661
+	|percentage	= 27.1
+	|change		= +27.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Alicia McCosker
+	|party		= Labor NSW
+	|votes		= 6,872
+	|percentage	= 16.0
+	|change		= -6.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jocelyn Howden
+	|party		= Greens NSW
+	|votes		= 2,785
+	|percentage	= 6.5
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Gregg Pringle
+	|party		= AAFI
+	|votes		= 2,069
+	|percentage	= 4.8
+	|change		= +3.1
+}}
+
+{{Election box formal
+	|votes		= 42,998
+	|percentage	= 97.4
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 1,135
+	|percentage	= 2.6
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 44,133
+	|percentage	= 94.1
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Ray Williams (politician)|Ray Williams]]
+	|votes		= 23,217
+	|percentage	= 69.3
+	|change		= +4.8
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Alicia McCosker
+	|votes		= 10,273
+	|percentage	= 30.7
+	|change		= -4.8
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Ray Williams (politician)|Ray Williams]]
+	|votes		= 20,402
+	|percentage	= 56.0
+	|change		= -8.6
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Steven Pringle]]
+	|votes		= 16,012
+	|percentage	= 44.0
+	|change		= +44.0
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= -8.6{{hsp}}{{efn|name=Hawkesbury 2011|In [[2003 New South Wales state election|2003]], [[Electoral district of Hawkesbury|Hawkesbury]] was won by Steve Pringle, representing the Liberals on a 14.6% margin against Labor. In 2006, he defected from the Liberals to become an independent.}}
+}}
+
+{{Election box end}}
+
+=== Heathcote ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Heathcote|Heathcote]]{{hsp}}<ref name="Green 2007 Heathcote">{{cite NSW election |year=2007 |district=Heathcote |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Paul McLeay]]
+	|party		= Labor NSW
+	|votes		= 18,377
+	|percentage	= 43.2
+	|change		= -4.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Lee Evans (Australian politician)|Lee Evans]]
+	|party		= Liberal NSW
+	|votes		= 13,712
+	|percentage	= 32.2
+	|change		= +2.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jill Merrin
+	|party		= Greens NSW
+	|votes		= 6,171
+	|percentage	= 14.5
+	|change		= +0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Vanderjagt
+	|party		= Christian Democrats
+	|votes		= 2,442
+	|percentage	= 5.7
+	|change		= +1.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mary Kelly
+	|party		= AAFI
+	|votes		= 1,865
+	|percentage	= 4.4
+	|change		= +2.2
+}}
+
+{{Election box formal
+	|votes		= 42,567
+	|percentage	= 97.8
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 948
+	|percentage	= 2.2
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,515
+	|percentage	= 94.0
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Paul McLeay]]
+	|votes		= 22,427
+	|percentage	= 58.8
+	|change		= -3.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Lee Evans (Australian politician)|Lee Evans]]
+	|votes		= 15,745
+	|percentage	= 41.2
+	|change		= +3.5
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -3.5
+}}
+
+{{Election box end}}
+
+=== Heffron ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Heffron|Heffron]]{{hsp}}<ref name="Green 2007 Heffron">{{cite NSW election |year=2007 |district=Heffron |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Kristina Keneally]]
+	|party		= Labor NSW
+	|votes		= 23,066
+	|percentage	= 56.4
+	|change		= +2.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Scott Nash
+	|party		= Liberal NSW
+	|votes		= 8,889
+	|percentage	= 21.8
+	|change		= +4.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ben Spies-Butcher
+	|party		= Greens NSW
+	|votes		= 8,031
+	|percentage	= 19.7
+	|change		= +6.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= James Cogan
+	|party		= 
+	|votes		= 875
+	|percentage	= 2.1
+	|change		= +2.1
+}}
+
+{{Election box formal
+	|votes		= 40,861
+	|percentage	= 96.3
+	|change		= 
+}}
+
+{{Election box informal
+	|votes		= 1,549
+	|percentage	= 3.7
+	|change		= 
+}}
+
+{{Election box turnout
+	|votes		= 42,410
+	|percentage	= 89.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Kristina Keneally]]
+	|votes		= 27,371
+	|percentage	= 73.7
+	|change		= -0.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Scott Nash
+	|votes		= 9,783
+	|percentage	= 26.3
+	|change		= +0.5
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -0.5
+}}
+
+{{Election box end}}
+
+=== Hornsby ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Hornsby|Hornsby]]{{hsp}}<ref name="Green 2007 Hornsby">{{cite NSW election |year=2007 |district=Hornsby |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Judy Hopwood]]
+	|party		= Liberal NSW
+	|votes		= 23,636
+	|percentage	= 52.9
+	|change		= +8.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Janelle McIntosh
+	|party		= Labor NSW
+	|votes		= 10,201
+	|percentage	= 22.8
+	|change		= -10.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Catherine Turner
+	|party		= Greens NSW
+	|votes		= 4,714
+	|percentage	= 10.5
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Leighton Thew
+	|party		= Christian Democrats
+	|votes		= 2,067
+	|percentage	= 4.6
+	|change		= +1.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mick Gallagher
+	|party		= Independent
+	|votes		= 1,389
+	|percentage	= 3.1
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Fei Zhou
+	|party		= Unity
+	|votes		= 878
+	|percentage	= 2.0
+	|change		= +0.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Fallon
+	|party		= Democrats
+	|votes		= 676
+	|percentage	= 1.5
+	|change		= +0.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lyndon Shepherd
+	|party		= AAFI
+	|votes		= 640
+	|percentage	= 1.4
+	|change		= +0.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ian Johnston
+	|party		= Independent
+	|votes		= 494
+	|percentage	= 1.1
+	|change		= +1.1
+}}
+
+{{Election box formal
+	|votes		= 44,695
+	|percentage	= 97.6
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,110
+	|percentage	= 2.4
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 45,805
+	|percentage	= 93.8
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Judy Hopwood]]
+	|votes		= 26,118
+	|percentage	= 66.5
+	|change		= +12.3
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Janelle McIntosh
+	|votes		= 13,137
+	|percentage	= 33.5
+	|change		= -12.3
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +12.3
+}}
+
+{{Election box end}}
+
+=== Keira ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Keira|Keira]]{{hsp}}<ref name="Green 2007 Keira">{{cite NSW election |year=2007 |district=Keira |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[David Campbell (Australian politician)|David Campbell]]
+	|party		= Labor NSW
+	|votes		= 24,513
+	|percentage	= 57.8
+	|change		= +3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Moulds
+	|party		= Liberal NSW
+	|votes		= 8,701
+	|percentage	= 20.5
+	|change		= +2.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kate Brandreth
+	|party		= Greens NSW
+	|votes		= 5,469
+	|percentage	= 12.9
+	|change		= -2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= George Carfield
+	|party		= Christian Democrats
+	|votes		= 2,092
+	|percentage	= 4.9
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Marcus Aussie-Stone
+	|party		= Independent
+	|votes		= 924
+	|percentage	= 2.2
+	|change		= +2.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Maria Patakfalvy
+	|party		= AAFI
+	|votes		= 680
+	|percentage	= 1.6
+	|change		= -0.6
+}}
+
+{{Election box formal
+	|votes		= 42,379
+	|percentage	= 97.6
+	|change		= +1.2
+}}
+
+{{Election box informal
+	|votes		= 1,026
+	|percentage	= 2.4
+	|change		= -1.2
+}}
+
+{{Election box turnout
+	|votes		= 43,405
+	|percentage	= 93.7
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[David Campbell (Australian politician)|David Campbell]]
+	|votes		= 27,245
+	|percentage	= 72.0
+	|change		= -1.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= David Moulds
+	|votes		= 10,576
+	|percentage	= 28.0
+	|change		= +1.5
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -1.5
+}}
+
+{{Election box end}}
+
+=== Kiama ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Kiama|Kiama]]{{hsp}}<ref name="Green 2007 Kiama">{{cite NSW election |year=2007 |district=Kiama |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Matt Brown (Australian politician)|Matt Brown]]
+	|party		= Labor NSW
+	|votes		= 21,971
+	|percentage	= 50.7
+	|change		= +4.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Ann Sudmalis]]
+	|party		= Liberal NSW
+	|votes		= 13,224
+	|percentage	= 30.5
+	|change		= -2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ben van der Wijngaart
+	|party		= Greens NSW
+	|votes		= 3,759
+	|percentage	= 8.7
+	|change		= -0.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Kadwell
+	|party		= Christian Democrats
+	|votes		= 2,082
+	|percentage	= 4.8
+	|change		= +0.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Garth Bridge
+	|party		= Fishing Party
+	|votes		= 1,680
+	|percentage	= 3.9
+	|change		= +3.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jack Burnett
+	|party		= AAFI
+	|votes		= 645
+	|percentage	= 1.5
+	|change		= +0.7
+}}
+
+{{Election box formal
+	|votes		= 43,361
+	|percentage	= 98.0
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 902
+	|percentage	= 2.0
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 44,263
+	|percentage	= 94.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Matt Brown (Australian politician)|Matt Brown]]
+	|votes		= 24,910
+	|percentage	= 62.0
+	|change		= +3.7
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Ann Sudmalis]]
+	|votes		= 15,273
+	|percentage	= 38.0
+	|change		= -3.7
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= +3.7
+}}
+
+{{Election box end}}
+
+=== Kogarah ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Kogarah|Kogarah]]{{hsp}}<ref name="Green 2007 Kogarah">{{cite NSW election |year=2007 |district=Kogarah |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Cherie Burton]]
+	|party		= Labor NSW
+	|votes		= 24,301
+	|percentage	= 56.8
+	|change		= -2.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter El Khouri
+	|party		= Liberal NSW
+	|votes		= 11,534
+	|percentage	= 27.0
+	|change		= -0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Therese Bolt
+	|party		= Greens NSW
+	|votes		= 3,042
+	|percentage	= 7.1
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Marcus Ho
+	|party		= Unity
+	|votes		= 2,172
+	|percentage	= 5.1
+	|change		= +0.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Chris Svolos
+	|party		= Christian Democrats
+	|votes		= 1,708
+	|percentage	= 4.0
+	|change		= +4.0
+}}
+
+{{Election box formal
+	|votes		= 42,757
+	|percentage	= 96.8
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 1,396
+	|percentage	= 3.2
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 44,153
+	|percentage	= 93.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Cherie Burton]]
+	|votes		= 26,448
+	|percentage	= 67.7
+	|change		= -1.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Peter El Khouri
+	|votes		= 12,616
+	|percentage	= 32.3
+	|change		= +1.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -1.4
+}}
+
+{{Election box end}}
+
+=== Ku-ring-gai ===
+
+{{Election box begin
+  |title=[[2007 New South Wales state election]]: [[Electoral district of Ku-ring-gai|Ku-ring-gai]]{{hsp}}<ref name="Green 2007 Ku-ring-gai">{{cite NSW election |year=2007 |district=Kuringgai |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+  |party      = Liberal NSW
+  |candidate  = [[Barry O'Farrell]] 
+	|votes		= 27,831    
+	|percentage	= 65.6	
+	|change		= +7.4
+}}
+{{Election box candidate AU party
+  |party      = Labor NSW
+  |candidate  = Adrian Macarthur-King
+	|votes		= 5,839   	
+	|percentage	= 13.8	
+	|change		= -7.3
+}}
+{{Election box candidate AU party
+  |candidate   = Susie Gemmell
+  |party       = Greens NSW
+  |votes       = 5,592      
+  |percentage  = 13.2
+  |change      = +1.2
+}}
+{{Election box candidate AU party
+  |candidate  = Witold Wiszniewski
+  |party      = Christian Democrats
+	|votes		= 1,402   
+	|percentage	= 3.3
+	|change		= +0.3
+}}
+{{Election box candidate AU party
+  |candidate  = Jeannette Tsoulos
+  |party      = Democrats
+	|votes		= 1,002   
+	|percentage	= 2.4
+	|change		= +0.4
+}}
+{{Election box candidate AU party
+  |party      = Unity
+  |candidate  = Michael Sun
+	|votes		= 790   
+	|percentage	= 1.9
+	|change		= -0.9
+}}
+{{Election box formal
+	|votes		= 42,456
+	|percentage	= 98.0
+	|change		= -0.2
+}}
+{{Election box informal
+	|votes		= 857  
+	|percentage	= 2.0
+	|change		= +0.2
+}}
+{{Election box turnout
+	|votes		= 43,313
+	|percentage	= 92.4
+	|change		= 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Liberal NSW
+  |candidate  = [[Barry O'Farrell]] 
+	|votes		= 29,939       
+	|percentage	= 79.0	
+	|change		= +10.3
+}}
+{{Election box candidate AU party
+  |party      = Labor NSW
+  |candidate  = Adrian Macarthur-King
+	|votes		= 7,965   	
+	|percentage	= 21.0	
+	|change		= -10.3
+}}
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +10.3
+}}
+{{Election box end}}
+
+=== Lake Macquarie ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Lake Macquarie|Lake Macquarie]]{{hsp}}<ref name="Green 2007 Lake Macquarie">{{cite NSW election |year=2007 |district=Lake Macquarie |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=22|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Jeff Hunter (politician)|Jeff Hunter]]
+	|party		= Labor NSW
+	|votes		= 17,290
+	|percentage	= 40.5
+	|change		= -11.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Greg Piper]]
+	|party		= Independent
+	|votes		= 12,917
+	|percentage	= 30.3
+	|change		= +30.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ken Paxinos
+	|party		= Liberal NSW
+	|votes		= 8,310
+	|percentage	= 19.5
+	|change		= -13.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Suzanne Pritchard
+	|party		= Greens NSW
+	|votes		= 2,441
+	|percentage	= 5.7
+	|change		= -2.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Rex Morgan
+	|party		= Christian Democrats
+	|votes		= 921
+	|percentage	= 2.2
+	|change		= +1.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Leonard Hodge
+	|party		= AAFI
+	|votes		= 770
+	|percentage	= 1.8
+	|change		= -1.0
+}}
+
+{{Election box formal
+	|votes		= 42,649
+	|percentage	= 97.7
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 1,005
+	|percentage	= 2.3
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,654
+	|percentage	= 93.1
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Jeff Hunter (politician)|Jeff Hunter]]
+	|votes		= 20,954
+	|percentage	= 65.0
+	|change		= +3.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Ken Paxinos
+	|votes		= 11,292
+	|percentage	= 35.0
+	|change		= -3.4
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Greg Piper]]
+	|votes		= 18,654
+	|percentage	= 50.1
+	|change		= +50.1
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Jeff Hunter (politician)|Jeff Hunter]]
+	|votes		= 18,548
+	|percentage	= 49.9
+	|change		= -11.7
+}}
+
+{{Election box gain AU party
+	|winner		= Independent
+	|loser		= Labor NSW
+	|swing		= +11.7
+}}
+
+{{Election box end}}
+
+=== Lakemba ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Lakemba|Lakemba]]{{hsp}}<ref name="Green 2007 Lakemba">{{cite NSW election |year=2007 |district=Lakemba |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Morris Iemma]]
+	|party		= Labor NSW
+	|votes		= 31,907
+	|percentage	= 73.9
+	|change		= +9.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Morris Mansour
+	|party		= Liberal NSW
+	|votes		= 5,698
+	|percentage	= 13.2
+	|change		= -2.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Josephine Sammut
+	|party		= Christian Democrats
+	|votes		= 1,716
+	|percentage	= 4.0
+	|change		= +1.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bashir Sawalha
+	|party		= Greens NSW
+	|votes		= 1,671
+	|percentage	= 3.9
+	|change		= -3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Omar Moussa
+	|party		= Unity
+	|votes		= 1,476
+	|percentage	= 3.4
+	|change		= -1.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Garry Dalrymple
+	|party		= Democrats
+	|votes		= 473
+	|percentage	= 1.1
+	|change		= +0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Joanne Kuniansky
+	|party		= 
+	|votes		= 237
+	|percentage	= 0.5
+	|change		= +0.5
+}}
+
+{{Election box formal
+	|votes		= 43,178
+	|percentage	= 95.8
+	|change		= +0.3
+}}
+
+{{Election box informal
+	|votes		= 1,902
+	|percentage	= 4.2
+	|change		= -0.3
+}}
+
+{{Election box turnout
+	|votes		= 45,080
+	|percentage	= 92.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Morris Iemma]]
+	|votes		= 33,596
+	|percentage	= 84.0
+	|change		= +5.2
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Morris Mansour
+	|votes		= 6,415
+	|percentage	= 16.0
+	|change		= -5.2
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= +5.2
+}}
+
+{{Election box end}}
+
+=== Lane Cove ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Lane Cove|Lane Cove]]{{hsp}}<ref name="Green 2007 Lane Cove">{{cite NSW election |year=2007 |district=Lane Cove |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Anthony Roberts]]
+	|party		= Liberal NSW
+	|votes		= 21,579
+	|percentage	= 52.3
+	|change		= +6.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Gabrielle O'Donnell
+	|party		= Labor NSW
+	|votes		= 10,094
+	|percentage	= 24.4
+	|change		= -8.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Shauna Forrest
+	|party		= Greens NSW
+	|votes		= 6,059
+	|percentage	= 14.7
+	|change		= -0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kate Botting
+	|party		= Democrats
+	|votes		= 1,801
+	|percentage	= 4.4
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Arie Baalbergen
+	|party		= Christian Democrats
+	|votes		= 960
+	|percentage	= 2.3
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= William Ho
+	|party		= Unity
+	|votes		= 806
+	|percentage	= 2.0
+	|change		= -0.1
+}}
+
+{{Election box formal
+	|votes		= 41,299
+	|percentage	= 97.4
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 1,113
+	|percentage	= 2.6
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 42,412
+	|percentage	= 91.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Anthony Roberts]]
+	|votes		= 23,365
+	|percentage	= 62.4
+	|change		= +9.6
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Gabrielle O'Donnell
+	|votes		= 14,101
+	|percentage	= 37.6
+	|change		= -9.6
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +9.6
+}}
+
+{{Election box end}}
+
+=== Lismore ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Lismore|Lismore]]{{hsp}}<ref name="Green 2007 Lismore">{{cite NSW election |year=2007 |district=Lismore |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Thomas George (Australian politician)|Thomas George]]
+	|party		= Nationals NSW
+	|votes		= 23,620
+	|percentage	= 54.2
+	|change		= +3.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Lanyon
+	|party		= Labor NSW
+	|votes		= 11,155
+	|percentage	= 25.6
+	|change		= -1.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Andy Gough
+	|party		= Greens NSW
+	|votes		= 7,726
+	|percentage	= 17.7
+	|change		= +0.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Julia Melland
+	|party		= Democrats
+	|votes		= 1,086
+	|percentage	= 2.5
+	|change		= +1.0
+}}
+
+{{Election box formal
+	|votes		= 43,587
+	|percentage	= 98.4
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 698
+	|percentage	= 1.6
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 44,285
+	|percentage	= 91.8
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Thomas George (Australian politician)|Thomas George]]
+	|votes		= 24,505
+	|percentage	= 60.0
+	|change		= +1.8
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Peter Lanyon
+	|votes		= 16,340
+	|percentage	= 40.0
+	|change		= -1.8
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +1.8
+}}
+
+{{Election box end}}
+
+=== Liverpool ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Liverpool|Liverpool]]{{hsp}}<ref name="Green 2007 Liverpool">{{cite NSW election |year=2007 |district=Liverpool |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Paul Lynch (politician)|Paul Lynch]]
+	|party		= Labor NSW
+	|votes		= 26,206
+	|percentage	= 64.9
+	|change		= -4.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ned Mannoun
+	|party		= Liberal NSW
+	|votes		= 7,251
+	|percentage	= 18.0
+	|change		= +2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Liliana Ljubicic
+	|party		= Independent
+	|votes		= 2,093
+	|percentage	= 5.2
+	|change		= +5.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Elizabeth Hall
+	|party		= Christian Democrats
+	|votes		= 1,686
+	|percentage	= 4.2
+	|change		= +1.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bill Cashman
+	|party		= Greens NSW
+	|votes		= 1,597
+	|percentage	= 4.0
+	|change		= -0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ian Gelling
+	|party		= AAFI
+	|votes		= 855
+	|percentage	= 2.1
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kek Tai
+	|party		= Unity
+	|votes		= 685
+	|percentage	= 1.7
+	|change		= -0.5
+}}
+
+{{Election box formal
+	|votes		= 40,373
+	|percentage	= 95.4
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 1,935
+	|percentage	= 4.6
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 42,308
+	|percentage	= 91.6
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Paul Lynch (politician)|Paul Lynch]]
+	|votes		= 28,036
+	|percentage	= 76.9
+	|change		= -3.7
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Ned Mannoun
+	|votes		= 8,410
+	|percentage	= 23.1
+	|change		= +3.7
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -3.7
+}}
+
+{{Election box end}}
+
+=== Londonderry ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Londonderry|Londonderry]]{{hsp}}<ref name="Green 2007 Londonderry">{{cite NSW election |year=2007 |district=Londonderry |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Allan Shearan]]
+	|party		= Labor NSW
+	|votes		= 19,288
+	|percentage	= 47.5
+	|change		= +0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Bart Bassett]]
+	|party		= Liberal NSW
+	|votes		= 13,957
+	|percentage	= 34.4
+	|change		= +26.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Joel Macrae
+	|party		= Greens NSW
+	|votes		= 2,708
+	|percentage	= 6.7
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Phillips
+	|party		= Christian Democrats
+	|votes		= 2,694
+	|percentage	= 6.6
+	|change		= +2.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ross Dedman
+	|party		= AAFI
+	|votes		= 1,936
+	|percentage	= 4.8
+	|change		= -0.6
+}}
+
+{{Election box formal
+	|votes		= 40,583
+	|percentage	= 96.1
+	|change		= -0.8
+}}
+
+{{Election box informal
+	|votes		= 1,655
+	|percentage	= 3.9
+	|change		= +0.8
+}}
+
+{{Election box turnout
+	|votes		= 42,238
+	|percentage	= 93.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Allan Shearan]]
+	|votes		= 20,936
+	|percentage	= 56.9
+	|change		= -4.0
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Bart Bassett]]
+	|votes		= 15,834
+	|percentage	= 43.1
+	|change		= +4.0
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -4.0
+}}
+
+{{Election box end}}
+
+=== Macquarie Fields ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Macquarie Fields|Macquarie Fields]]{{hsp}}<ref name="Green 2007 Macquarie Fields">{{cite NSW election |year=2007 |district=Macquarie Fields |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Andrew McDonald (Australian politician)|Andrew McDonald]]
+	|party		= Labor NSW
+	|votes		= 21,918
+	|percentage	= 53.0
+	|change		= -10.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Nola Fraser]]
+	|party		= Liberal NSW
+	|votes		= 13,678
+	|percentage	= 33.1
+	|change		= +11.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Butler
+	|party		= Greens NSW
+	|votes		= 2,092
+	|percentage	= 5.1
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Hany Gayed
+	|party		= Christian Democrats
+	|votes		= 1,806
+	|percentage	= 4.4
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Frank Corrigan
+	|party		= AAFI
+	|votes		= 1,160
+	|percentage	= 2.8
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mick Allen
+	|party		= Independent
+	|votes		= 703
+	|percentage	= 1.7
+	|change		= +0.9
+}}
+
+{{Election box formal
+	|votes		= 41,357
+	|percentage	= 95.7
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 1,858
+	|percentage	= 4.3
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,215
+	|percentage	= 92.0
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Andrew McDonald (Australian politician)|Andrew McDonald]]
+	|votes		= 23,359
+	|percentage	= 61.1
+	|change		= -12.2
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Nola Fraser]]
+	|votes		= 14,860
+	|percentage	= 38.9
+	|change		= +12.2
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+ 	|swing		= -12.2
+}}
+
+{{Election box end}}
+
+=== Maitland ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Maitland|Maitland]]{{hsp}}<ref name="Green 2007 Maitland">{{cite NSW election |year=2007 |district=Maitland |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=23|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Frank Terenzini]]
+	|party		= Labor NSW
+	|votes		= 17,823
+	|percentage	= 39.7
+	|change		= -9.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Peter Blackmore (politician)|Peter Blackmore]]
+	|party		= Independent
+	|votes		= 11,942
+	|percentage	= 26.6
+	|change		= +26.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bob Geoghegan
+	|party		= Liberal NSW
+	|votes		= 9,218
+	|percentage	= 20.5
+	|change		= -11.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kellie Tranter
+	|party		= Independent
+	|votes		= 3,692
+	|percentage	= 8.2
+	|change		= +8.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jan Davis
+	|party		= Greens NSW
+	|votes		= 2,262
+	|percentage	= 5.0
+	|change		= -0.5
+}}
+
+{{Election box formal
+	|votes		= 44,937
+	|percentage	= 97.8
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 1,013
+	|percentage	= 2.2
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 45,950
+	|percentage	= 94.9
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Frank Terenzini]]
+	|votes		= 21,692
+	|percentage	= 59.7
+	|change		= -0.6
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Bob Geoghegan
+	|votes		= 14,628
+	|percentage	= 40.3
+	|change		= +0.6
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Frank Terenzini]]
+	|votes		= 19,989
+	|percentage	= 52.0
+	|change		= -8.3
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Peter Blackmore (politician)|Peter Blackmore]]
+	|votes		= 18,463
+	|percentage	= 48.0
+	|change		= +48.0
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -8.3
+}}
+
+{{Election box end}}
+
+=== Manly ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Manly|Manly]]{{hsp}}<ref name="Green 2007 Manly">{{cite NSW election |year=2007 |district=Manly |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=23|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Mike Baird]]
+	|party		= Liberal NSW
+	|votes		= 18,284
+	|percentage	= 45.1
+	|change		= +4.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[David Barr (politician)|David Barr]]
+	|party		= Independent
+	|votes		= 12,655
+	|percentage	= 31.2
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Daniel Pearce
+	|party		= Labor NSW
+	|votes		= 3,981
+	|percentage	= 9.8
+	|change		= -3.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sarah Weate
+	|party		= Greens NSW
+	|votes		= 3,931
+	|percentage	= 9.7
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Penelope Wynne
+	|party		= Independent
+	|votes		= 660
+	|percentage	= 1.6
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Wally Vanderpoll
+	|party		= Christian Democrats
+	|votes		= 573
+	|percentage	= 1.4
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Neil Hamilton
+	|party		= AAFI
+	|votes		= 443
+	|percentage	= 1.1
+	|change		= -0.6
+}}
+
+{{Election box formal
+	|votes		= 40,527
+	|percentage	= 98.1
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 805
+	|percentage	= 1.9
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 41,332
+	|percentage	= 90.6
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Mike Baird]]
+	|votes		= 20,854
+	|percentage	= 71.8
+	|change		= +7.5
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Daniel Pearce
+	|votes		= 8,184
+	|percentage	= 28.2
+	|change		= -7.5
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Mike Baird]]
+	|votes		= 19,263
+	|percentage	= 53.4
+	|change		= +4.6
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[David Barr (politician)|David Barr]]
+	|votes		= 16,842
+	|percentage	= 46.6
+	|change		= -4.6
+}}
+
+{{Election box gain AU party
+	|winner		= Liberal NSW
+	|loser		= Independent
+	|swing		= +4.6
+}}
+
+{{Election box end}}
+
+=== Maroubra ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Maroubra|Maroubra]]{{hsp}}<ref name="Green 2007 Maroubra">{{cite NSW election |year=2007 |district=Maroubra |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Michael Daley]]
+	|party		= Labor NSW
+	|votes		= 22,078
+	|percentage	= 52.9
+	|change		= -10.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Robert Belleli
+	|party		= Liberal NSW
+	|votes		= 11,581
+	|percentage	= 27.7
+	|change		= +4.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Anne Gardiner
+	|party		= Greens NSW
+	|votes		= 4,972
+	|percentage	= 11.9
+	|change		= +3.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Derek Pitman
+	|party		= Independent
+	|votes		= 1,542
+	|percentage	= 3.7
+	|change		= +3.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kirsten Bennell
+	|party		= Democrats
+	|votes		= 958
+	|percentage	= 2.3
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Anthony Ayres
+	|party		= Unity
+	|votes		= 634
+	|percentage	= 1.5
+	|change		= -0.5
+}}
+
+{{Election box formal
+	|votes		= 41,765
+	|percentage	= 96.6
+	|change		= -0.7
+}}
+
+{{Election box informal
+	|votes		= 1,452
+	|percentage	= 3.4
+	|change		= +0.7
+}}
+
+{{Election box turnout
+	|votes		= 43,217
+	|percentage	= 92.5
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Michael Daley]]
+	|votes		= 24,183
+	|percentage	= 66.1
+	|change		= -7.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Robert Belleli
+	|votes		= 12,386
+	|percentage	= 33.9
+	|change		= +7.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -7.4
+}}
+
+{{Election box end}}
+
+=== Marrickville ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: Marrickville<ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=24|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=23 September 2019}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Carmel Tebbutt]]
+	|party		= Labor NSW
+	|votes		= 19,683
+	|percentage	= 46.6
+	|change		= -1.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Fiona Byrne
+	|party		= Greens NSW
+	|votes		= 13,735
+	|percentage	= 32.5
+	|change		= +4.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ramzy Mansour
+	|party		= Liberal NSW
+	|votes		= 5,305
+	|percentage	= 12.6
+	|change		= -0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Angus Wood
+	|party		= Independent
+	|votes		= 716
+	|percentage	= 1.7
+	|change		= +1.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Martine Eve-Macleod
+	|party		= Democrats
+	|votes		= 688
+	|percentage	= 1.6
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Pip Hinman
+	|party		= Socialist Alliance
+	|votes		= 666
+	|percentage	= 1.6
+	|change		= -1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Joseph Tuiletufuga
+	|party		= Christian Democrats
+	|votes		= 634
+	|percentage	= 1.5
+	|change		= +1.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Grace Chen
+	|party		= Unity
+	|votes		= 557
+	|percentage	= 1.3
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Patrick O'Connor
+	|party		= 
+	|votes		= 216
+	|percentage	= 0.5
+	|change		= +0.5
+}}
+
+{{Election box formal
+	|votes		= 42,200
+	|percentage	= 96.9
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 1,340
+	|percentage	= 3.1
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 43,540
+	|percentage	= 90.5
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Carmel Tebbutt]]
+	|votes		= 28,379
+	|percentage	= 81.2
+	|change		= -0.1
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Ramzy Mansour
+	|votes		= 6,557
+	|percentage	= 18.8
+	|change		= +0.1
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Carmel Tebbutt]]
+	|votes		= 21,073
+	|percentage	= 57.5
+	|change		= -2.5
+}}
+
+{{Election box candidate AU party
+	|party		= Greens NSW
+	|candidate	= Fiona Byrne
+	|votes		= 15,588
+	|percentage	= 42.5
+	|change		= +2.5
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -2.5
+}}
+
+{{Election box end}}
+
+=== Menai ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Menai|Menai]]{{hsp}}<ref name="Green 2007 Menai">{{cite NSW election |year=2007 |district=Menai |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Alison Megarrity]]
+	|party		= Labor NSW
+	|votes		= 19,276
+	|percentage	= 45.4
+	|change		= -6.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Steve Simpson
+	|party		= Liberal NSW
+	|votes		= 18,100
+	|percentage	= 42.6
+	|change		= +5.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Neerav Bhatt
+	|party		= Greens NSW
+	|votes		= 1,915
+	|percentage	= 4.5
+	|change		= -0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Collins
+	|party		= AAFI
+	|votes		= 1,314
+	|percentage	= 3.1
+	|change		= +3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Chris McLachlan
+	|party		= Independent
+	|votes		= 1,104
+	|percentage	= 2.6
+	|change		= +2.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mark Clyburn
+	|party		= Democrats
+	|votes		= 751
+	|percentage	= 1.8
+	|change		= +0.8
+}}
+
+{{Election box formal
+	|votes		= 42,460
+	|percentage	= 97.5
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,084
+	|percentage	= 2.5
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 43,544
+	|percentage	= 94.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Alison Megarrity]]
+	|votes		= 21,045
+	|percentage	= 52.7
+	|change		= -6.2
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Steve Simpson
+	|votes		= 18,912
+	|percentage	= 47.3
+	|change		= +6.2
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -6.2
+}}
+
+{{Election box end}}
+
+=== Miranda ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Miranda|Miranda]]{{hsp}}<ref name="Green 2007 Miranda">{{cite NSW election |year=2007 |district=Miranda |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Barry Collier (politician)|Barry Collier]]
+	|party		= Labor NSW
+	|votes		= 18,160
+	|percentage	= 42.8
+	|change		= -8.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Graham Annesley]]
+	|party		= Liberal NSW
+	|votes		= 17,993
+	|percentage	= 42.4
+	|change		= +6.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Julie Simpson
+	|party		= Greens NSW
+	|votes		= 2,817
+	|percentage	= 6.6
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Albert Young
+	|party		= Christian Democrats
+	|votes		= 1,531
+	|percentage	= 3.6
+	|change		= +3.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Samantha Feinbier
+	|party		= AAFI
+	|votes		= 924
+	|percentage	= 2.2
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Brett
+	|party		= Independent
+	|votes		= 692
+	|percentage	= 1.6
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Rob Bunt
+	|party		= Democrats
+	|votes		= 338
+	|percentage	= 0.8
+	|change		= +0.8
+}}
+
+{{Election box formal
+	|votes		= 42,455
+	|percentage	= 98.0
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 880
+	|percentage	= 2.0
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 43,335
+	|percentage	= 94.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Barry Collier (politician)|Barry Collier]]
+	|votes		= 20,097
+	|percentage	= 50.8
+	|change		= -8.3
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Graham Annesley]]
+	|votes		= 19,494
+	|percentage	= 49.2
+	|change		= +8.3
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -8.3
+}}
+
+{{Election box end}}
+
+=== Monaro ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Monaro|Monaro]]{{hsp}}<ref name="Green 2007 Monaro">{{cite NSW election |year=2007 |district=Monaro |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Steve Whan]]
+	|party		= Labor NSW
+	|votes		= 19,769
+	|percentage	= 47.9
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Madew
+	|party		= Nationals NSW
+	|votes		= 16,244
+	|percentage	= 39.3
+	|change		= -2.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Catherine Moore
+	|party		= Greens NSW
+	|votes		= 4,123
+	|percentage	= 10.0
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Frank Fragiacomo
+	|party		= Independent
+	|votes		= 1,155
+	|percentage	= 2.8
+	|change		= +2.8
+}}
+
+{{Election box formal
+	|votes		= 41,291
+	|percentage	= 97.5
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 1,050
+	|percentage	= 2.5
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 42,341
+	|percentage	= 90.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Steve Whan]]
+	|votes		= 21,978
+	|percentage	= 56.3
+	|change		= +1.9
+}}
+
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= David Madew
+	|votes		= 17,060
+	|percentage	= 43.7
+	|change		= -1.9
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= +1.9
+}}
+
+{{Election box end}}
+
+=== Mount Druitt ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Mount Druitt|Mount Druitt]]{{hsp}}<ref name="Green 2007 Mount Druitt">{{cite NSW election |year=2007 |district=Mount Druitt |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Richard Amery]]
+	|party		= Labor NSW
+	|votes		= 25,317
+	|percentage	= 64.0
+	|change		= -2.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= George Bilic
+	|party		= Liberal NSW
+	|votes		= 7,752
+	|percentage	= 19.6
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Dave Vincent
+	|party		= Christian Democrats
+	|votes		= 2,908
+	|percentage	= 7.4
+	|change		= +1.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Debbie Robertson
+	|party		= Greens NSW
+	|votes		= 2,040
+	|percentage	= 5.2
+	|change		= +1.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Newton
+	|party		= AAFI
+	|votes		= 1,523
+	|percentage	= 3.9
+	|change		= +1.4
+}}
+
+{{Election box formal
+	|votes		= 39,540
+	|percentage	= 95.5
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 1,877
+	|percentage	= 4.5
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 41,417
+	|percentage	= 92.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Richard Amery]]
+	|votes		= 27,201
+	|percentage	= 75.4
+	|change		= -1.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= George Bilic
+	|votes		= 8,892
+	|percentage	= 24.6
+	|change		= +1.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -1.4
+}}
+
+{{Election box end}}
+
+=== Mulgoa ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Mulgoa|Mulgoa]]{{hsp}}<ref name="Green 2007 Mulgoa">{{cite NSW election |year=2007 |district=Mulgoa |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Diane Beamer]]
+	|party		= Labor NSW
+	|votes		= 23,097
+	|percentage	= 55.0
+	|change		= -3.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Karen Chijoff
+	|party		= Liberal NSW
+	|votes		= 14,835
+	|percentage	= 35.3
+	|change		= +6.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Wade Smith
+	|party		= Greens NSW
+	|votes		= 2,065
+	|percentage	= 4.9
+	|change		= +0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Geoffrey Dakin
+	|party		= AAFI
+	|votes		= 2,019
+	|percentage	= 4.8
+	|change		= +2.4
+}}
+
+{{Election box formal
+	|votes		= 42,016
+	|percentage	= 96.4
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 1,575
+	|percentage	= 3.6
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 43,591
+	|percentage	= 94.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Diane Beamer]]
+	|votes		= 24,261
+	|percentage	= 61.1
+	|change		= -5.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Karen Chijoff
+	|votes		= 15,432
+	|percentage	= 38.9
+	|change		= +5.5
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -5.5
+}}
+
+{{Election box end}}
+
+=== Murray-Darling ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Murray-Darling|Murray-Darling]]{{hsp}}<ref name="Green 2007 Murray-Darling">{{cite NSW election |year=2007 |district=MurrayDarling |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[John Williams (New South Wales state politician)|John Williams]]
+	|party		= Nationals NSW
+	|votes		= 22,918
+	|percentage	= 56.5
+	|change		= +10.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Peter Black (Australian politician)|Peter Black]]
+	|party		= Labor NSW
+	|votes		= 15,015
+	|percentage	= 37.0
+	|change		= -6.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tom Kennedy
+	|party		= Independent
+	|votes		= 1,069
+	|percentage	= 2.6
+	|change		= +2.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Judy Renner
+	|party		= Greens NSW
+	|votes		= 983
+	|percentage	= 2.4
+	|change		= -0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ron Page
+	|party		= Independent
+	|votes		= 571
+	|percentage	= 1.4
+	|change		= +1.4
+}}
+
+{{Election box formal
+	|votes		= 40,556
+	|percentage	= 97.9
+	|change		= +0.6
+}}
+
+{{Election box informal
+	|votes		= 868
+	|percentage	= 2.1
+	|change		= -0.6
+}}
+
+{{Election box turnout
+	|votes		= 41,424
+	|percentage	= 89.5
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[John Williams (New South Wales state politician)|John Williams]]
+	|votes		= 23,595
+	|percentage	= 60.1
+	|change		= +8.8
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Peter Black (Australian politician)|Peter Black]]
+	|votes		= 15,664
+	|percentage	= 39.9
+	|change		= -8.8
+}}
+
+{{Election box gain AU party
+	|winner		= Nationals NSW
+	|loser		= Labor NSW
+	|swing		= +8.8
+}}
+
+{{Election box end}}
+
+Note : In [[2003 New South Wales state election|2003]], Labor won [[Electoral district of Murray-Darling|Murray Darling]] on a 6.7% margin, however the subsequent redistribution made it notionally National. Labor officially lost the seat at the 2007 election.
+
+=== Murrumbidgee ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Murrumbidgee|Murrumbidgee]]{{hsp}}<ref name="Green 2007 Murrumbidgee">{{cite NSW election |year=2007 |district=Murrumbidgee |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Adrian Piccoli]]
+	|party		= Nationals NSW
+	|votes		= 26,772
+	|percentage	= 63.2
+	|change		= -2.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Kidd
+	|party		= Labor NSW
+	|votes		= 13,496
+	|percentage	= 31.9
+	|change		= +3.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Carruthers
+	|party		= Greens NSW
+	|votes		= 2,060
+	|percentage	= 4.9
+	|change		= +0.7
+}}
+
+{{Election box formal
+	|votes		= 42,328
+	|percentage	= 97.7
+	|change		= -0.6
+}}
+
+{{Election box informal
+	|votes		= 978
+	|percentage	= 2.3
+	|change		= +0.6
+}}
+
+{{Election box turnout
+	|votes		= 43,306
+	|percentage	= 92.0
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Adrian Piccoli]]
+	|votes		= 27,365
+	|percentage	= 66.1
+	|change		= -2.8
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Michael Kidd
+	|votes		= 14,051
+	|percentage	= 33.9
+	|change		= +2.8
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= -2.8
+}}
+
+{{Election box end}}
+
+=== Myall Lakes ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Myall Lakes|Myall Lakes]]{{hsp}}<ref name="Green 2007 Myall Lakes">{{cite NSW election |year=2007 |district=Myall Lakes |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[John Turner (Australian politician)|John Turner]]
+	|party		= Nationals NSW
+	|votes		= 21,640
+	|percentage	= 49.2
+	|change		= +11.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lisa Clancy
+	|party		= Labor NSW
+	|votes		= 8,970
+	|percentage	= 20.4
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Eddie Loftus
+	|party		= Independent
+	|votes		= 8,318
+	|percentage	= 18.9
+	|change		= +18.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Judy Donnelly
+	|party		= Greens NSW
+	|votes		= 2,640
+	|percentage	= 6.0
+	|change		= +1.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Stephens
+	|party		= Independent
+	|votes		= 1,458
+	|percentage	= 3.3
+	|change		= +3.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Waldron Perry
+	|party		= AAFI
+	|votes		= 990
+	|percentage	= 2.2
+	|change		= +1.1
+}}
+
+{{Election box formal
+	|votes		= 44,016
+	|percentage	= 98.1
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 870
+	|percentage	= 1.9
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 44,886
+	|percentage	= 93.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[John Turner (Australian politician)|John Turner]]
+	|votes		= 23,779
+	|percentage	= 67.4
+	|change		= +3.5
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Lisa Clancy
+	|votes		= 11,505
+	|percentage	= 32.6
+	|change		= -3.5
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +3.5
+}}
+
+{{Election box end}}
+
+=== Newcastle ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Newcastle|Newcastle]]{{hsp}}<ref name="Green 2007 Newcastle">{{cite NSW election |year=2007 |district=Newcastle |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=26|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Jodi McKay]]
+	|party		= Labor NSW
+	|votes		= 13,166
+	|percentage	= 31.2
+	|change		= -17.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[John Stuart Tate|John Tate]]
+	|party		= Independent
+	|votes		= 10,159
+	|percentage	= 24.1
+	|change		= +24.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Bryce Gaudry]]{{hsp}}{{efn|name=Newcastle|[[Bryce Gaudry]] was the Labor member for Newcastle from 1991 to 2007.  When [[Jodi McKay]] was preselected at the request of the Premier, he left Labor and contested the election as an independent.}}
+	|party		= Independent
+	|votes		= 8,870
+	|percentage	= 21.0
+	|change		= +21.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Osborne
+	|party		= Greens NSW
+	|votes		= 4,729
+	|percentage	= 11.2
+	|change		= -4.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Martin Babakhan
+	|party		= Liberal NSW
+	|votes		= 4,129
+	|percentage	= 9.8
+	|change		= -16.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Lee
+	|party		= Christian Democrats
+	|votes		= 535
+	|percentage	= 1.3
+	|change		= -0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Simon Hutabarat
+	|party		= Independent
+	|votes		= 306
+	|percentage	= 0.7
+	|change		= +0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Hilda Armstrong
+	|party		= Independent
+	|votes		= 168
+	|percentage	= 0.4
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Noel Holt
+	|party		= Independent
+	|votes		= 110
+	|percentage	= 0.3
+	|change		= +0.3
+}}
+
+{{Election box formal
+	|votes		= 42,172
+	|percentage	= 97.6
+	|change		= +0.4
+}}
+
+{{Election box informal
+	|votes		= 1,033
+	|percentage	= 2.4
+	|change		= -0.4
+}}
+
+{{Election box turnout
+	|votes		= 43,205
+	|percentage	= 91.1
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Jodi McKay]]
+	|votes		= 18,627
+	|percentage	= 67.8
+	|change		= +2.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Martin Babakhan
+	|votes		= 8,833
+	|percentage	= 32.2
+	|change		= -2.5
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Jodi McKay]]
+	|votes		= 16,311
+	|percentage	= 51.2
+	|change		= -14.2
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[John Stuart Tate|John Tate]]
+	|votes		= 15,524
+	|percentage	= 48.8
+	|change		= +48.8
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= N/A
+}}
+
+{{Election box end}}
+
+=== North Shore ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of North Shore|North Shore]]{{hsp}}<ref name="Green 2007 North Shore">{{cite NSW election |year=2007 |district=North Shore |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Jillian Skinner]]
+	|party		= Liberal NSW
+	|votes		= 22,531
+	|percentage	= 53.4
+	|change		= +3.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lynne Saville
+	|party		= Greens NSW
+	|votes		= 7,553
+	|percentage	= 17.9
+	|change		= +2.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tabitha Winton
+	|party		= Labor NSW
+	|votes		= 7,523
+	|percentage	= 17.8
+	|change		= -7.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jim Reid
+	|party		= Independent
+	|votes		= 3,080
+	|percentage	= 7.3
+	|change		= +0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jan De Voogd
+	|party		= Democrats
+	|votes		= 781
+	|percentage	= 1.9
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Brock
+	|party		= Christian Democrats
+	|votes		= 720
+	|percentage	= 1.7
+	|change		= +1.7
+}}
+
+{{Election box formal
+	|votes		= 42,188
+	|percentage	= 97.9
+	|change		= -0.6
+}}
+
+{{Election box informal
+	|votes		= 926
+	|percentage	= 2.1
+	|change		= +0.6
+}}
+
+{{Election box turnout
+	|votes		= 43,114
+	|percentage	= 89.0
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Jillian Skinner]]
+	|votes		= 24,911
+	|percentage	= 69.2
+	|change		= +7.1
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Tabitha Winton
+	|votes		= 11,099
+	|percentage	= 30.8
+	|change		= –7.1
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Jillian Skinner]]
+	|votes		= 24,299
+	|percentage	= 65.8
+	|change		= +3.7
+}}
+
+{{Election box candidate AU party
+	|party		= Greens NSW
+	|candidate	= Lynne Saville
+	|votes		= 12,602
+	|percentage	= 34.2
+	|change		= +34.2
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +3.7
+}}
+
+{{Election box end}}
+
+=== Northern Tablelands ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Northern Tablelands|Northern Tablelands]]{{hsp}}<ref name="Green 2007 Northern Tableland">{{cite NSW election |year=2007 |district=Northern Tableland |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=26|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Richard Torbay]]
+	|party		= Independent
+	|votes		= 32,615
+	|percentage	= 72.7
+	|change		= +8.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Phillip Kelly
+	|party		= Nationals NSW
+	|votes		= 7,951
+	|percentage	= 17.7
+	|change		= -2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Phil Usher
+	|party		= Labor NSW
+	|votes		= 1,947
+	|percentage	= 4.3
+	|change		= -2.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Vanessa Bible
+	|party		= Greens NSW
+	|votes		= 1,418
+	|percentage	= 3.2
+	|change		= -0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Isabel Strutt
+	|party		= Christian Democrats
+	|votes		= 904
+	|percentage	= 2.0
+	|change		= +0.0
+}}
+
+{{Election box formal
+	|votes		= 44,835
+	|percentage	= 99.0
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 442
+	|percentage	= 1.0
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 45,277
+	|percentage	= 93.0
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= Phillip Kelly
+	|votes		= 13,256
+	|percentage	= 68.8
+	|change		= +5.4
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Phil Usher
+	|votes		= 6,019
+	|percentage	= 31.2
+	|change		= -5.4
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Richard Torbay]]
+	|votes		= 34,420
+	|percentage	= 80.2
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= Phillip Kelly
+	|votes		= 8,471
+	|percentage	= 19.8
+	|change		= -0.3
+}}
+
+{{Election box hold AU party
+	|winner		= Independent
+	|swing		= +0.2
+}}
+
+{{Election box end}}
+
+=== Oatley ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Oatley|Oatley]]{{hsp}}<ref name="Green 2007 Oatley">{{cite NSW election |year=2007 |district=Oatley |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Kevin Greene (politician)|Kevin Greene]]
+	|party		= Labor NSW
+	|votes		= 22,213
+	|percentage	= 52.4
+	|change		= -0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Roger Gray
+	|party		= Liberal NSW
+	|votes		= 12,149
+	|percentage	= 28.7
+	|change		= -2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Nancy Liu
+	|party		= Unity
+	|votes		= 2,086
+	|percentage	= 4.9
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Paul Gage
+	|party		= Greens NSW
+	|votes		= 1,880
+	|percentage	= 4.4
+	|change		= -1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Martin Baker
+	|party		= Christian Democrats
+	|votes		= 1,786
+	|percentage	= 4.2
+	|change		= +3.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michele Adair
+	|party		= Independent
+	|votes		= 1,291
+	|percentage	= 3.0
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= John McGrath
+	|party		= AAFI
+	|votes		= 679
+	|percentage	= 1.6
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Greg Briscoe-Hough
+	|party		= Independent
+	|votes		= 306
+	|percentage	= 0.7
+	|change		= +0.5
+}}
+
+{{Election box formal
+	|votes		= 42,390
+	|percentage	= 97.3
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,154
+	|percentage	= 2.7
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 43,544
+	|percentage	= 93.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Kevin Greene (politician)|Kevin Greene]]
+	|votes		= 23,960
+	|percentage	= 64.4
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Roger Gray
+	|votes		= 13,271
+	|percentage	= 35.6
+	|change		= -0.2
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|notional	= yes
+	|swing		= +0.2
+}}
+
+{{Election box end}}
+
+=== Orange ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Orange|Orange]]{{hsp}}<ref name="Green 2007 Orange">{{cite NSW election |year=2007 |district=Orange |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=27|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Russell Turner]]
+	|party		= Nationals NSW
+	|votes		= 22,034
+	|percentage	= 50.6
+	|change		= +7.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Davis
+	|party		= Independent
+	|votes		= 10,303
+	|percentage	= 23.6
+	|change		= +23.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kevin Duffy
+	|party		= Labor NSW
+	|votes		= 8,937
+	|percentage	= 20.5
+	|change		= −13.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Jeremy Buckingham]]
+	|party		= Greens NSW
+	|votes		= 2,295
+	|percentage	= 5.3
+	|change		= +0.4
+}}
+
+{{Election box formal
+	|votes		= 43,569
+	|percentage	= 98.0
+	|change		= 0.0
+}}
+
+{{Election box informal
+	|votes		= 874
+	|percentage	= 2.0
+	|change		= 0.0
+}}
+
+{{Election box turnout
+	|votes		= 44,443
+	|percentage	= 94.0
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Russell Turner]]
+	|votes		= 24,563
+	|percentage	= 67.2
+	|change		= +11.3
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Kevin Duffy
+	|votes		= 12,012
+	|percentage	= 32.8
+	|change		= -11.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Russell Turner]]
+	|votes		= 23,769
+	|percentage	= 61.7
+	|change		= +5.8
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= John Davis
+	|votes		= 14,766
+	|percentage	= 38.3
+	|change		= +38.3
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +5.8
+}}
+
+{{Election box end}}
+
+=== Oxley ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Oxley|Oxley]]{{hsp}}<ref name="Green 2007 Oxley">{{cite NSW election |year=2007 |district=Oxley |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Andrew Stoner]]
+	|party		= Nationals NSW
+	|votes		= 24,750
+	|percentage	= 59.1
+	|change		= +8.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Stuart Holmes
+	|party		= Labor NSW
+	|votes		= 10,452
+	|percentage	= 25.0
+	|change		= -5.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Gabrielle Tindall
+	|party		= Greens NSW
+	|votes		= 4,480
+	|percentage	= 10.7
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Brian Gardyne
+	|party		= AAFI
+	|votes		= 1,265
+	|percentage	= 3.0
+	|change		= +3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sherry Stumm
+	|party		= Democrats
+	|votes		= 929
+	|percentage	= 2.2
+	|change		= +2.2
+}}
+
+{{Election box formal
+	|votes		= 41,876
+	|percentage	= 97.8
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 931
+	|percentage	= 2.2
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 42,807
+	|percentage	= 92.5
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Andrew Stoner]]
+	|votes		= 25,657
+	|percentage	= 65.9
+	|change		= +6.0
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Stuart Holmes
+	|votes		= 13,261
+	|percentage	= 34.1
+	|change		= -6.0
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +6.0
+}}
+
+{{Election box end}}
+
+=== Parramatta ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Parramatta|Parramatta]]{{hsp}}<ref name="Green 2007 Parramatta">{{cite NSW election |year=2007 |district=Parramatta |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Tanya Gadiel]]
+	|party		= Labor NSW
+	|votes		= 21,110
+	|percentage	= 51.4
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Chedid
+	|party		= Liberal NSW
+	|votes		= 11,844
+	|percentage	= 28.8
+	|change		= +0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tim Hendry
+	|party		= Greens NSW
+	|votes		= 2,742
+	|percentage	= 6.7
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Doug Morrison
+	|party		= Christian Democrats
+	|votes		= 2,220
+	|percentage	= 5.4
+	|change		= +2.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ada Wong
+	|party		= Unity
+	|votes		= 1,625
+	|percentage	= 4.0
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Mansfield
+	|party		= AAFI
+	|votes		= 797
+	|percentage	= 1.9
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Robert McFarlane
+	|party		= Democrats
+	|votes		= 750
+	|percentage	= 1.8
+	|change		= +0.3
+}}
+
+{{Election box formal
+	|votes		= 41,088
+	|percentage	= 96.9
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,296
+	|percentage	= 3.1
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 42,384
+	|percentage	= 91.5
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Tanya Gadiel]]
+	|votes		= 23,537
+	|percentage	= 63.7
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= John Chedid
+	|votes		= 13,399
+	|percentage	= 36.3
+	|change		= -0.1
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= +0.1
+}}
+
+{{Election box end}}
+
+=== Penrith ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Penrith|Penrith]]{{hsp}}<ref name="Green 2007 Penrith">{{cite NSW election |year=2007 |district=Penrith |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Karyn Paluzzano]]
+	|party		= Labor NSW
+	|votes		= 19,983
+	|percentage	= 48.7
+	|change		= +2.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tricia Hitchen
+	|party		= Liberal NSW
+	|votes		= 13,368
+	|percentage	= 32.6
+	|change		= -3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Andrew Green
+	|party		= Christian Democrats
+	|votes		= 2,544
+	|percentage	= 6.2
+	|change		= +3.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Suzie Wright
+	|party		= Greens NSW
+	|votes		= 2,285
+	|percentage	= 5.6
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Geoff Brown
+	|party		= Independent
+	|votes		= 1,468
+	|percentage	= 3.6
+	|change		= +3.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Andrew Mavin
+	|party		= AAFI
+	|votes		= 1,052
+	|percentage	= 2.6
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Geraldine Waters
+	|party		= Democrats
+	|votes		= 365
+	|percentage	= 0.9
+	|change		= +0.0
+}}
+
+{{Election box formal
+	|votes		= 41,065
+	|percentage	= 97.3
+	|change		= +0.3
+}}
+
+{{Election box informal
+	|votes		= 1,151
+	|percentage	= 2.7
+	|change		= -0.3
+}}
+
+{{Election box turnout
+	|votes		= 42,216
+	|percentage	= 93.7
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Karyn Paluzzano]]
+	|votes		= 22,020
+	|percentage	= 59.2
+	|change		= +2.6
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Tricia Hitchen
+	|votes		= 15,146
+	|percentage	= 40.8
+	|change		= -2.6
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= +2.6
+}}
+
+{{Election box end}}
+
+=== Pittwater ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Pittwater|Pittwater]]{{hsp}}<ref name="Green 2007 Pittwater">{{cite NSW election |year=2007 |district=Pittwater |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=28|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Rob Stokes]]
+	|party		= Liberal NSW
+	|votes		= 20,807
+	|percentage	= 50.3
+	|change		= -10.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Alex McTaggart]]
+	|party		= Independent
+	|votes		= 11,107
+	|percentage	= 26.9
+	|change		= +26.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Craige McWhirter
+	|party		= Greens NSW
+	|votes		= 4,039
+	|percentage	= 9.8
+	|change		= -4.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Pat Boydell
+	|party		= Labor NSW
+	|votes		= 3,046
+	|percentage	= 7.4
+	|change		= -11.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Patricia Giles
+	|party		= Christian Democrats
+	|votes		= 1,350
+	|percentage	= 3.3
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Charles Byrne
+	|party		= AAFI
+	|votes		= 648
+	|percentage	= 1.6
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mario Nicotra
+	|party		= Democrats
+	|votes		= 363
+	|percentage	= 0.9
+	|change		= -1.3
+}}
+
+{{Election box formal
+	|votes		= 41,360
+	|percentage	= 97.8
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 912
+	|percentage	= 2.2
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 42,272
+	|percentage	= 92.3
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Rob Stokes]]
+	|votes		= 24,654
+	|percentage	= 79.8
+	|change		= +9.6
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Pat Boydell
+	|votes		= 6,256
+	|percentage	= 20.2
+	|change		= -9.6
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Rob Stokes]]
+	|votes		= 22,109
+	|percentage	= 59.4
+	|change		= -10.7
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Alex McTaggart]]
+	|votes		= 15,123
+	|percentage	= 40.6
+	|change		= +40.6
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= -10.7{{hsp}}{{efn|name=Pittwater 2007|[[Electoral district of Pittwater|Pittwater]] was won by an independent in a [[2005 Pittwater state by-election|2005 by-election]] and the shown swing is based on the [[2003 New South Wales state election|2003 election]] when it was won by the Liberals.}}
+}}
+
+{{Election box end}}
+
+=== Port Macquarie ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Port Macquarie|Port Macquarie]]{{hsp}}<ref name="Green 2007 Port Macquarie">{{cite NSW election |year=2007 |district=Port Macquarie |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=28|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Rob Oakeshott]]
+	|party		= Independent
+	|votes		= 28,523
+	|percentage	= 67.1
+	|change		= +3.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Leslie Williams (politician)|Leslie Williams]]
+	|party		= Nationals NSW
+	|votes		= 8,258
+	|percentage	= 19.4
+	|change		= +0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Monica Hayes
+	|party		= Labor NSW
+	|votes		= 3,886
+	|percentage	= 9.1
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Susie Russell
+	|party		= Greens NSW
+	|votes		= 1,170
+	|percentage	= 2.8
+	|change		= -1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Frank Reid
+	|party		= AAFI
+	|votes		= 648
+	|percentage	= 1.5
+	|change		= +0.9
+}}
+
+{{Election box formal
+	|votes		= 42,485
+	|percentage	= 98.7
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 542
+	|percentage	= 1.3
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,027
+	|percentage	= 93.5
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Leslie Williams (politician)|Leslie Williams]]
+	|votes		= 12,502
+	|percentage	= 62.9
+	|change		= +5.3
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Monica Hayes
+	|votes		= 7,369
+	|percentage	= 37.1
+	|change		= -5.3
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Rob Oakeshott]]
+	|votes		= 31,107
+	|percentage	= 78.2
+	|change		= -3.7
+}}
+
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Leslie Williams (politician)|Leslie Williams]]
+	|votes		= 8,661
+	|percentage	= 21.8
+	|change		= +3.7
+}}
+
+{{Election box hold AU party
+	|winner		= Independent
+	|swing		= -3.7
+}}
+
+{{Election box end}}
+
+=== Port Stephens ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Port Stephens|Port Stephens]]{{hsp}}<ref name="Green 2007 Port Stephens">{{cite NSW election |year=2007 |district=Port Stephens |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Craig Baumann]]
+	|party		= Liberal NSW
+	|votes		= 17,881
+	|percentage	= 42.5
+	|change		= +8.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jim Arneman
+	|party		= Labor NSW
+	|votes		= 17,536
+	|percentage	= 41.7
+	|change		= -6.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Charmian Eckersley
+	|party		= Greens NSW
+	|votes		= 2,541
+	|percentage	= 6.0
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Paul Hennelly
+	|party		= Fishing Party
+	|votes		= 1,972
+	|percentage	= 4.7
+	|change		= +4.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Margaret Higgins
+	|party		= Christian Democrats
+	|votes		= 1,235
+	|percentage	= 2.9
+	|change		= +1.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lawrence Wood
+	|party		= AAFI
+	|votes		= 912
+	|percentage	= 2.2
+	|change		= +2.1
+}}
+
+{{Election box formal
+	|votes		= 42,077
+	|percentage	= 97.4
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 1,141
+	|percentage	= 2.6
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 43,218
+	|percentage	= 93.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Craig Baumann]]
+	|votes		= 19,369
+	|percentage	= 50.1
+	|change		= +7.3
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Jim Arneman
+	|votes		= 19,301
+	|percentage	= 49.9
+	|change		= -7.3
+}}
+
+{{Election box gain AU party
+	|winner		= Liberal NSW
+	|loser		= Labor NSW
+	|swing		= +7.3
+}}
+
+{{Election box end}}
+
+=== Riverstone ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Riverstone|Riverstone]]{{hsp}}<ref name="Green 2007 Riverstone">{{cite NSW election |year=2007 |district=Riverstone |access-date=4 May 2020}}</ref>
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[John Aquilina]]
+	|party		= Labor NSW
+	|votes		= 23,809
+	|percentage	= 53.6
+	|change		= +0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Kevin Conolly]]
+	|party		= Liberal NSW
+	|votes		= 15,589
+	|percentage	= 35.1
+	|change		= +9.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sheryl Jarecki
+	|party		= Greens NSW
+	|votes		= 1,918
+	|percentage	= 4.3
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tony Pettitt
+	|party		= Independent
+	|votes		= 1,607
+	|percentage	= 3.6
+	|change		= +3.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ronald Atkins
+	|party		= AAFI
+	|votes		= 1,474
+	|percentage	= 3.3
+	|change		= +1.1
+}}
+
+{{Election box formal
+	|votes		= 44,397
+	|percentage	= 97.1
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 1,346
+	|percentage	= 2.9
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 45,743
+	|percentage	= 93.8
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[John Aquilina]]
+	|votes		= 24,925
+	|percentage	= 60.1
+	|change		= -3.3
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Kevin Conolly]]
+	|votes		= 16,568
+	|percentage	= 39.9
+	|change		= +3.3
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -3.3
+}}
+
+{{Election box end}}
+
+=== Rockdale ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Rockdale|Rockdale]]{{hsp}}<ref name="Green 2007 Rockdale">{{cite NSW election |year=2007 |district=Rockdale |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Frank Sartor]]
+	|party		= Labor NSW
+	|votes		= 20,891
+	|percentage	= 50.2
+	|change		= +0.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lili Gestakovska
+	|party		= Liberal NSW
+	|votes		= 13,864
+	|percentage	= 33.3
+	|change		= +9.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Liam McGillicuddy
+	|party		= Greens NSW
+	|votes		= 3,139
+	|percentage	= 7.5
+	|change		= +1.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Brian Walsh
+	|party		= Independent
+	|votes		= 1,672
+	|percentage	= 4.0
+	|change		= +4.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Gang Wang
+	|party		= Unity
+	|votes		= 1,036
+	|percentage	= 2.5
+	|change		= +0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Amin Abbas
+	|party		= 
+	|votes		= 533
+	|percentage	= 1.3
+	|change		= +1.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lesleyanne Azel
+	|party		= Save Our Suburbs
+	|votes		= 461
+	|percentage	= 1.1
+	|change		= +0.3
+}}
+
+{{Election box formal
+	|votes		= 41,596
+	|percentage	= 95.8
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,816
+	|percentage	= 4.2
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 43,412
+	|percentage	= 93.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Frank Sartor]]
+	|votes		= 22,486
+	|percentage	= 60.3
+	|change		= -5.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Lili Gestakovska
+	|votes		= 14,807
+	|percentage	= 39.7
+	|change		= +5.5
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -5.5
+}}
+
+{{Election box end}}
+
+=== Ryde ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Ryde|Ryde]]{{hsp}}<ref name="Green 2007 Ryde">{{cite NSW election |year=2007 |district=Ryde |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[John Watkins (Australian politician)|John Watkins]]
+	|party		= Labor NSW
+	|votes		= 18,780
+	|percentage	= 44.8
+	|change		= -8.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Vic Tagg
+	|party		= Liberal NSW
+	|votes		= 11,979
+	|percentage	= 28.6
+	|change		= -2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Ivan Petch]]
+	|party		= Independent
+	|votes		= 3,539
+	|percentage	= 8.4
+	|change		= +8.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Bell
+	|party		= Greens NSW
+	|votes		= 3,297
+	|percentage	= 7.9
+	|change		= +0.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Robyn Peebles
+	|party		= Christian Democrats
+	|votes		= 1,532
+	|percentage	= 3.7
+	|change		= +0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kevin Chin
+	|party		= Unity
+	|votes		= 1,510
+	|percentage	= 3.6
+	|change		= +0.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Furgen Gruener
+	|party		= AAFI
+	|votes		= 660
+	|percentage	= 1.6
+	|change		= +1.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Goldfinch
+	|party		= Democrats
+	|votes		= 588
+	|percentage	= 1.4
+	|change		= -0.4
+}}
+
+{{Election box formal
+	|votes		= 41,885
+	|percentage	= 97.4
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,103
+	|percentage	= 2.6
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 42,988
+	|percentage	= 93.0
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[John Watkins (Australian politician)|John Watkins]]
+	|votes		= 22,060
+	|percentage	= 60.1
+	|change		= -4.7
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Vic Tagg
+	|votes		= 14,654
+	|percentage	= 39.9
+	|change		= +4.7
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -4.7
+}}
+
+{{Election box end}}
+
+=== Shellharbour ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Shellharbour|Shellharbour]]{{hsp}}<ref name="Green 2007 Shellharbour">{{cite NSW election |year=2007 |district=Shellharbour |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=29|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Lylea McMahon]]
+	|party		= Labor NSW
+	|votes		= 24,718
+	|percentage	= 57.8
+	|change		= -3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Alex Darling]]
+	|party		= Independent
+	|votes		= 7,409
+	|percentage	= 17.3
+	|change		= +17.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Stuart Wright
+	|party		= Liberal NSW
+	|votes		= 6,307
+	|percentage	= 14.8
+	|change		= -0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sonya McKay
+	|party		= Greens NSW
+	|votes		= 3,242
+	|percentage	= 7.6
+	|change		= -0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tibor Patakfalvy
+	|party		= AAFI
+	|votes		= 1,076
+	|percentage	= 2.5
+	|change		= +1.0
+}}
+
+{{Election box formal
+	|votes		= 42,752
+	|percentage	= 96.7
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 1,445
+	|percentage	= 3.3
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 44,197
+	|percentage	= 94.3
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Lylea McMahon]]
+	|votes		= 27,272
+	|percentage	= 76.8
+	|change		= ''N/A''
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Stuart Wright
+	|votes		= 8,236
+	|percentage	= 23.2
+	|change		= ''N/A''
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Lylea McMahon]]
+	|votes		= 26,430
+	|percentage	= 71.6
+	|change		= -5.2
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Alex Darling]]
+	|votes		= 10,473
+	|percentage	= 28.4
+	|change		= +28.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|notional	= yes
+	|swing		= -5.2
+}}
+
+{{Election box end}}
+
+=== Smithfield ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Smithfield|Smithfield]]{{hsp}}<ref name="Green 2007 Smithfield">{{cite NSW election |year=2007 |district=Smithfield |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Ninos Khoshaba]]
+	|party		= Labor NSW
+	|votes		= 22,921
+	|percentage	= 52.4
+	|change		= -13.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Andrew Rohan]]
+	|party		= Liberal NSW
+	|votes		= 12,053
+	|percentage	= 27.5
+	|change		= +7.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Vlaudin Vega
+	|party		= Greens NSW
+	|votes		= 3,587
+	|percentage	= 8.2
+	|change		= +3.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Liam Pender
+	|party		= Christian Democrats
+	|votes		= 2,373
+	|percentage	= 5.4
+	|change		= +2.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Alexander Pini
+	|party		= AAFI
+	|votes		= 1,500
+	|percentage	= 3.4
+	|change		= +2.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Minh Phu
+	|party		= Unity
+	|votes		= 1,329
+	|percentage	= 3.0
+	|change		= +0.5
+}}
+
+{{Election box formal
+	|votes		= 43,763
+	|percentage	= 95.2
+	|change		= -0.6
+}}
+
+{{Election box informal
+	|votes		= 2,188
+	|percentage	= 4.8
+	|change		= +0.6
+}}
+
+{{Election box turnout
+	|votes		= 45,951
+	|percentage	= 94.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Ninos Khoshaba]]
+	|votes		= 24,959
+	|percentage	= 65.5
+	|change		= -10.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Andrew Rohan]]
+	|votes		= 13,171
+	|percentage	= 34.5
+	|change		= +10.4
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -10.4
+}}
+
+{{Election box end}}
+
+=== South Coast ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of South Coast|South Coast]]{{hsp}}<ref name="Green 2007 South Coast">{{cite NSW election |year=2007 |district=South Coast |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Shelley Hancock]]
+	|party		= Liberal NSW
+	|votes		= 21,111
+	|percentage	= 49.0
+	|change		= +10.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michelle Miran
+	|party		= Labor NSW
+	|votes		= 14,183
+	|percentage	= 32.9
+	|change		= -2.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Amanda Findley
+	|party		= Greens NSW
+	|votes		= 3,973
+	|percentage	= 9.2
+	|change		= +3.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Paul Green (Australian politician)|Paul Green]]
+	|party		= Christian Democrats
+	|votes		= 2,733
+	|percentage	= 6.3
+	|change		= +3.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Rex Dobson
+	|party		= AAFI
+	|votes		= 1,050
+	|percentage	= 2.4
+	|change		= +2.4
+}}
+
+{{Election box formal
+	|votes		= 43,050
+	|percentage	= 98.0
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 900
+	|percentage	= 2.0
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 43,950
+	|percentage	= 93.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Shelley Hancock]]
+	|votes		= 23,167
+	|percentage	= 57.8
+	|change		= +6.2
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Michelle Miran
+	|votes		= 16,921
+	|percentage	= 42.2
+	|change		= -6.2
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +6.2
+}}
+
+{{Election box end}}
+
+=== Strathfield ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Strathfield|Strathfield]]{{hsp}}<ref name="Green 2007 Strathfield">{{cite NSW election |year=2007 |district=Strathfield |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Virginia Judge]]
+	|party		= Labor NSW
+	|votes		= 21,717
+	|percentage	= 52.1
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bill Carney
+	|party		= Liberal NSW
+	|votes		= 12,232
+	|percentage	= 29.4
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michele Sacco
+	|party		= Greens NSW
+	|votes		= 3,894
+	|percentage	= 9.3
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Benjamin Cai
+	|party		= Unity
+	|votes		= 1,874
+	|percentage	= 4.5
+	|change		= -1.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= John Maloney
+	|party		= Christian Democrats
+	|votes		= 1,384
+	|percentage	= 3.3
+	|change		= +3.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Patrick Garson
+	|party		= Democrats
+	|votes		= 563
+	|percentage	= 1.4
+	|change		= -0.1
+}}
+
+{{Election box formal
+	|votes		= 41,664
+	|percentage	= 97.4
+	|change		= +0.1
+}}
+
+{{Election box informal
+	|votes		= 1,130
+	|percentage	= 2.6
+	|change		= -0.1
+}}
+
+{{Election box turnout
+	|votes		= 42,794
+	|percentage	= 91.7
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Virginia Judge]]
+	|votes		= 24,883
+	|percentage	= 65.1
+	|change		= -0.1
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Bill Carney
+	|votes		= 13,349
+	|percentage	= 34.9
+	|change		= +0.1
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -0.1
+}}
+
+{{Election box end}}
+
+=== Swansea ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Swansea|Swansea]]{{hsp}}<ref name="Green 2007 Swansea">{{cite NSW election |year=2007 |district=Swansea |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Robert Coombs (politician)|Robert Coombs]]
+	|party		= Labor NSW
+	|votes		= 19,979
+	|percentage	= 45.9
+	|change		= -11.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Garry Edwards]]
+	|party		= Liberal NSW
+	|votes		= 10,345
+	|percentage	= 23.8
+	|change		= -4.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Laurie Coghlan
+	|party		= Independent
+	|votes		= 6,453
+	|percentage	= 14.8
+	|change		= +14.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sue Wynn
+	|party		= Greens NSW
+	|votes		= 3,739
+	|percentage	= 8.6
+	|change		= +2.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jill Wood
+	|party		= Christian Democrats
+	|votes		= 1,413
+	|percentage	= 3.2
+	|change		= +2.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Barbara Abrahams
+	|party		= AAFI
+	|votes		= 1,038
+	|percentage	= 2.4
+	|change		= +0.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Peter Lee
+	|party		= Democrats
+	|votes		= 574
+	|percentage	= 1.3
+	|change		= -1.1
+}}
+
+{{Election box formal
+	|votes		= 43,541
+	|percentage	= 97.1
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 1,311
+	|percentage	= 2.9
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 44,852
+	|percentage	= 94.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Robert Coombs (politician)|Robert Coombs]]
+	|votes		= 22,828
+	|percentage	= 60.8
+	|change		= -6.3
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Garry Edwards]]
+	|votes		= 14,741
+	|percentage	= 39.2
+	|change		= +6.3
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -6.3
+}}
+
+{{Election box end}}
+
+=== Sydney ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Sydney|Sydney]]{{hsp}}<ref name="Green 2007 Sydney">{{cite NSW election |year=2007 |district=Sydney |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Clover Moore]]
+	|party		= Independent
+	|votes		= 16,316
+	|percentage	= 39.6
+	|change		= +7.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Edward Mandla]]
+	|party		= Liberal NSW
+	|votes		= 8,877
+	|percentage	= 21.6
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Linda Scott
+	|party		= Labor NSW
+	|votes		= 8,235
+	|percentage	= 20.0
+	|change		= -6.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Chris Harris (New South Wales politician)|Chris Harris]]
+	|party		= Greens NSW
+	|votes		= 6,407
+	|percentage	= 15.6
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Malcolm Duncan
+	|party		= Independent
+	|votes		= 735
+	|percentage	= 1.8
+	|change		= +1.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Imanuel Choyce
+	|party		= Unity
+	|votes		= 614
+	|percentage	= 1.5
+	|change		= +1.1
+}}
+
+{{Election box formal
+	|votes		= 41,184
+	|percentage	= 97.8
+	|change		= -0.1
+}}
+
+{{Election box informal
+	|votes		= 910
+	|percentage	= 2.2
+	|change		= +0.1
+}}
+
+{{Election box turnout
+	|votes		= 42,094
+	|percentage	= 84.1
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Linda Scott
+	|votes		= 15,184
+	|percentage	= 56.9
+	|change		= -6.5
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Edward Mandla]]
+	|votes		= 11,523
+	|percentage	= 43.1
+	|change		= +6.5
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Clover Moore]]
+	|votes		= 20,364
+	|percentage	= 66.6
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Linda Scott
+	|votes		= 10,193
+	|percentage	= 33.4
+	|change		= -1.6
+}}
+
+{{Election box hold AU party
+	|winner		= Independent
+	|notional	= yes
+	|swing		= +1.6
+}}
+
+{{Election box end}}
+
+=== Tamworth ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Tamworth|Tamworth]]{{hsp}}<ref name="Green 2007 Tamworth">{{cite NSW election |year=2007 |district=Tamworth |access-date=4 May 2020}}</ref><ref>{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=30|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Peter Draper (politician)|Peter Draper]]
+	|party		= Independent
+	|votes		= 20,531
+	|percentage	= 46.2
+	|change		= +10.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Kevin Anderson (Australian politician)|Kevin Anderson]]
+	|party		= Nationals NSW
+	|votes		= 17,912
+	|percentage	= 40.3
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Denise McHugh
+	|party		= Labor NSW
+	|votes		= 3,813
+	|percentage	= 8.6
+	|change		= -4.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Neville Mammen
+	|party		= Christian Democrats
+	|votes		= 963
+	|percentage	= 2.2
+	|change		= -2.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bruce Taylor
+	|party		= Greens NSW
+	|votes		= 537
+	|percentage	= 1.2
+	|change		= -0.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Norman Parsons
+	|party		= AAFI
+	|votes		= 435
+	|percentage	= 1.0
+	|change		= +1.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Stan Heuston
+	|party		= 
+	|votes		= 209
+	|percentage	= 0.5
+	|change		= +0.5
+}}
+
+{{Election box formal
+	|votes		= 44,400
+	|percentage	= 98.8
+	|change		= +0.3
+}}
+
+{{Election box informal
+	|votes		= 527
+	|percentage	= 1.2
+	|change		= -0.3
+}}
+
+{{Election box turnout
+	|votes		= 44,927
+	|percentage	= 94.8
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Kevin Anderson (Australian politician)|Kevin Anderson]]
+	|votes		= 22,429
+	|percentage	= 74.9
+	|change		= +5.7
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Denise McHugh
+	|votes		= 7,521
+	|percentage	= 25.1
+	|change		= -5.7
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= [[Peter Draper (politician)|Peter Draper]]
+	|votes		= 22,690
+	|percentage	= 54.8
+	|change		= +2.9
+}}
+
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Kevin Anderson (Australian politician)|Kevin Anderson]]
+	|votes		= 18,721
+	|percentage	= 45.2
+	|change		= -2.9
+}}
+
+{{Election box hold AU party
+	|winner		= Independent
+	|swing		= +2.9
+}}
+
+{{Election box end}}
+
+=== Terrigal ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Terrigal|Terrigal]]{{hsp}}<ref name="Green 2007 Terrigal">{{cite NSW election |year=2007 |district=Terrigal |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Chris Hartcher]]
+	|party		= Liberal NSW
+	|votes		= 20,857
+	|percentage	= 49.9
+	|change		= +3.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Deborah O'Neill]]
+	|party		= Labor NSW
+	|votes		= 14,211
+	|percentage	= 34.0
+	|change		= -8.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Terry Jones
+	|party		= Greens NSW
+	|votes		= 3,595
+	|percentage	= 8.6
+	|change		= +1.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mark McAllan
+	|party		= Christian Democrats
+	|votes		= 1,272
+	|percentage	= 3.0
+	|change		= +2.8
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kay Hayes
+	|party		= AAFI
+	|votes		= 915
+	|percentage	= 2.2
+	|change		= +2.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= David Begg
+	|party		= Outdoor Recreation
+	|votes		= 501
+	|percentage	= 1.2
+	|change		= +1.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mark Ellis
+	|party		= Save Our Suburbs
+	|votes		= 435
+	|percentage	= 1.0
+	|change		= -0.3
+}}
+
+{{Election box formal
+	|votes		= 41,786
+	|percentage	= 97.8
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 942
+	|percentage	= 2.2
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 42,728
+	|percentage	= 93.3
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Chris Hartcher]]
+	|votes		= 22,374
+	|percentage	= 58.4
+	|change		= +7.8
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Deborah O'Neill]]
+	|votes		= 15,907
+	|percentage	= 41.6
+	|change		= -7.8
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|notional	= yes
+	|swing		= +7.8
+}}
+
+{{Election box end}}
+
+=== The Entrance ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of The Entrance|The Entrance]]{{hsp}}<ref name="Green 2007 The Entrance">{{cite NSW election |year=2007 |district=The Entrance |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Grant McBride]]
+	|party		= Labor NSW
+	|votes		= 20,239
+	|percentage	= 47.5
+	|change		= -2.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Phil Walker
+	|party		= Liberal NSW
+	|votes		= 16,954
+	|percentage	= 39.8
+	|change		= +6.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kerryn Parry-Jones
+	|party		= Greens NSW
+	|votes		= 3,763
+	|percentage	= 8.8
+	|change		= +3.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Maria Overend
+	|party		= AAFI
+	|votes		= 1,663
+	|percentage	= 3.9
+	|change		= +2.5
+}}
+
+{{Election box formal
+	|votes		= 42,619
+	|percentage	= 97.4
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 1,122
+	|percentage	= 2.6
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 43,741
+	|percentage	= 93.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Grant McBride]]
+	|votes		= 21,762
+	|percentage	= 54.9
+	|change		= -4.8
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Phil Walker
+	|votes		= 17,907
+	|percentage	= 45.1
+	|change		= +4.8
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -4.8
+}}
+
+{{Election box end}}
+
+=== Toongabbie ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Toongabbie|Toongabbie]]{{hsp}}<ref name="Green 2007 Toongabbie">{{cite NSW election |year=2007 |district=Toongabbie |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Nathan Rees]]
+	|party		= Labor NSW
+	|votes		= 22,533
+	|percentage	= 51.7
+	|change		= -4.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Kirsty Lloyd
+	|party		= Liberal NSW
+	|votes		= 12,030
+	|percentage	= 27.6
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sam Baissari
+	|party		= Christian Democrats
+	|votes		= 3,457
+	|percentage	= 7.9
+	|change		= +3.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Doug Williamson
+	|party		= Greens NSW
+	|votes		= 2,983
+	|percentage	= 6.8
+	|change		= +2.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Norman Carey
+	|party		= AAFI
+	|votes		= 1,713
+	|percentage	= 3.9
+	|change		= +1.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Chuan Ren
+	|party		= Unity
+	|votes		= 848
+	|percentage	= 1.9
+	|change		= +0.7
+}}
+
+{{Election box formal
+	|votes		= 43,564
+	|percentage	= 96.0
+	|change		= -0.8
+}}
+
+{{Election box informal
+	|votes		= 1,802
+	|percentage	= 4.0
+	|change		= +0.8
+}}
+
+{{Election box turnout
+	|votes		= 45,366
+	|percentage	= 95.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Nathan Rees]]
+	|votes		= 24,967
+	|percentage	= 64.5
+	|change		= -2.2
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Kirsty Lloyd
+	|votes		= 13,758
+	|percentage	= 35.5
+	|change		= +2.2
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|notional	= yes
+	|swing		= -2.2
+}}
+
+{{Election box end}}
+
+=== Tweed ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Tweed|Tweed]]{{hsp}}<ref name="Green 2007 Tweed">{{cite NSW election |year=2007 |district=Tweed |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Geoff Provest]]
+	|party		= Nationals NSW
+	|votes		= 18,585
+	|percentage	= 46.2
+	|change		= +4.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Neville Newell]]
+	|party		= Labor NSW
+	|votes		= 15,531
+	|percentage	= 38.6
+	|change		= -7.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Tom Tabart
+	|party		= Greens NSW
+	|votes		= 3,116
+	|percentage	= 7.7
+	|change		= +0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Gavin Lawrie
+	|party		= Independent
+	|votes		= 1,225
+	|percentage	= 3.0
+	|change		= +3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Julie Boyd
+	|party		= Independent
+	|votes		= 1,222
+	|percentage	= 3.0
+	|change		= +3.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Will King
+	|party		= AAFI
+	|votes		= 540
+	|percentage	= 1.3
+	|change		= +1.3
+}}
+
+{{Election box formal
+	|votes		= 40,219
+	|percentage	= 97.7
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 950
+	|percentage	= 2.3
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 41,169
+	|percentage	= 90.4
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[Geoff Provest]]
+	|votes		= 19,435
+	|percentage	= 53.0
+	|change		= +7.1
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Neville Newell]]
+	|votes		= 17,257
+	|percentage	= 47.0
+	|change		= -7.1
+}}
+
+{{Election box gain AU party
+	|winner		= Nationals NSW
+	|loser		= Labor NSW
+	|swing		= +7.1
+}}
+
+{{Election box end}}
+
+=== Upper Hunter ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Upper Hunter|Upper Hunter]]{{hsp}}<ref name="Green 2007 Upper Hunter">{{cite NSW election |year=2007 |district=Upper Hunter |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[George Souris]]
+	|party		= Nationals NSW
+	|votes		= 26,342
+	|percentage	= 60.2
+	|change		= +16.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jennifer Lecky
+	|party		= Labor NSW
+	|votes		= 13,685
+	|percentage	= 31.3
+	|change		= -4.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Bev Smiles
+	|party		= Greens NSW
+	|votes		= 3,731
+	|percentage	= 8.5
+	|change		= +2.9
+}}
+
+{{Election box formal
+	|votes		= 43,758
+	|percentage	= 97.9
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 939
+	|percentage	= 2.1
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 44,697
+	|percentage	= 94.1
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Nationals NSW
+	|candidate	= [[George Souris]]
+	|votes		= 27,189
+	|percentage	= 64.7
+	|change		= +7.4
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Jennifer Lecky
+	|votes		= 14,807
+	|percentage	= 35.3
+	|change		= -7.4
+}}
+
+{{Election box hold AU party
+	|winner		= Nationals NSW
+	|swing		= +7.4
+}}
+
+{{Election box end}}
+
+=== Vaucluse ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Vaucluse|Vaucluse]]{{hsp}}<ref name="Green 2007 Vaucluse">{{cite NSW election |year=2007 |district=Vaucluse |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Peter Debnam]]
+	|party		= Liberal NSW
+	|votes		= 24,377
+	|percentage	= 59.9
+	|change		= +6.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[David Shoebridge]]
+	|party		= Greens NSW
+	|votes		= 8,319
+	|percentage	= 20.4
+	|change		= +3.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Alison Rahill
+	|party		= Labor NSW
+	|votes		= 7,992
+	|percentage	= 19.6
+	|change		= -5.8
+}}
+
+{{Election box formal
+	|votes		= 40,688
+	|percentage	= 97.2
+	|change		= -0.6
+}}
+
+{{Election box informal
+	|votes		= 1,170
+	|percentage	= 2.8
+	|change		= +0.6
+}}
+
+{{Election box turnout
+	|votes		= 41,858
+	|percentage	= 88.7
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Peter Debnam]]
+	|votes		= 25,445
+	|percentage	= 67.9
+	|change		= +7.0
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Alison Rahill
+	|votes		= 12,055
+	|percentage	= 32.1
+	|change		= –7.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Peter Debnam]]
+	|votes		= 24,986
+	|percentage	= 66.1
+	|change		= +5.2
+}}
+
+{{Election box candidate AU party
+	|party		= Greens NSW
+	|candidate	= [[David Shoebridge]]
+	|votes		= 12,842
+	|percentage	= 33.9
+	|change		= +33.9
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +5.2
+}}
+
+{{Election box end}}
+
+=== Wagga Wagga ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Wagga Wagga|Wagga Wagga]]{{hsp}}<ref name="Green 2007 Wagga Wagga">{{cite NSW election |year=2007 |district=Wagga Wagga |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Daryl Maguire]]
+	|party		= Liberal NSW
+	|votes		= 25,750
+	|percentage	= 59.1
+	|change		= +10.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Glenn Elliott-Rudder
+	|party		= Labor NSW
+	|votes		= 14,196
+	|percentage	= 32.6
+	|change		= -0.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Ray Goodlass
+	|party		= Greens NSW
+	|votes		= 3,661
+	|percentage	= 8.4
+	|change		= +2.9
+}}
+
+{{Election box formal
+	|votes		= 43,607
+	|percentage	= 97.9
+	|change		= -0.2
+}}
+
+{{Election box informal
+	|votes		= 947
+	|percentage	= 2.1
+	|change		= +0.2
+}}
+
+{{Election box turnout
+	|votes		= 44,554
+	|percentage	= 93.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Daryl Maguire]]
+	|votes		= 26,453
+	|percentage	= 63.0
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Glenn Elliott-Rudder
+	|votes		= 15,506
+	|percentage	= 37.0
+	|change		= -0.3
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +0.4
+}}
+
+{{Election box end}}
+
+=== Wakehurst ===
+
+{{Election box begin
+  |title=[[2007 New South Wales state election]]: [[Electoral district of Wakehurst|Wakehurst]]{{hsp}}<ref name="Green 2007 Wakehurst">{{cite NSW election |year=2007 |district=Wakehurst |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+  |party      = Liberal NSW
+  |candidate  = [[Brad Hazzard]] 
+	|votes		= 24,488     
+	|percentage	= 56.9	
+	|change		= +8.9
+}}
+{{Election box candidate AU party
+  |party      = Labor NSW
+  |candidate  = Patricio Chavez
+	|votes		= 10,305     	
+	|percentage	= 24.0	
+	|change		= +0.3
+}}
+{{Election box candidate AU party
+  |candidate   = Conny Harris
+  |party       = Greens NSW
+  |votes       = 5,436         
+  |percentage  = 12.6
+  |change      = +2.2
+}}
+{{Election box candidate AU party
+  |candidate  = Georgina Johanson
+  |party      = Democrats
+	|votes		= 1,528   
+	|percentage	= 3.6
+	|change		= +2.2
+}}
+{{Election box candidate AU party
+  |party      = AAFI
+  |candidate  = Thomas Moody
+	|votes		= 1,249    
+	|percentage	= 2.9
+	|change		= +1.3
+}}
+{{Election box formal
+	|votes		= 43,006
+	|percentage	= 96.9
+	|change		= +0.1
+}}
+{{Election box informal
+	|votes		= 1,389    
+	|percentage	= 3.1
+	|change		= -0.1
+}}
+{{Election box turnout
+	|votes		= 44,395
+	|percentage	= 92.4
+	|change		= 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = Liberal NSW
+  |candidate  = [[Brad Hazzard]] 
+	|votes		= 25,980    
+	|percentage	= 67.3	
+	|change		= +4.1
+}}
+{{Election box candidate AU party
+  |party      = Labor NSW
+  |candidate  = Patricio Chavez
+	|votes		= 12,628   	
+	|percentage	= 32.7	
+	|change		= -4.1
+}}
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= +4.1
+}}
+{{Election box end}}
+
+=== Wallsend ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Wallsend|Wallsend]]{{hsp}}<ref name="Green 2007 Wallsend">{{cite NSW election |year=2007 |district=Wallsend |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Sonia Hornery]]
+	|party		= Labor NSW
+	|votes		= 21,607
+	|percentage	= 51.0
+	|change		= -4.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= James Herington
+	|party		= Liberal NSW
+	|votes		= 10,737
+	|percentage	= 25.4
+	|change		= +2.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Keith Parsons
+	|party		= Greens NSW
+	|votes		= 5,145
+	|percentage	= 12.2
+	|change		= +2.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Dallas Davies
+	|party		= Fishing Party
+	|votes		= 2,857
+	|percentage	= 6.7
+	|change		= +6.7
+}}
+
+{{Election box candidate AU party
+	|candidate	= Milton Caine
+	|party		= Christian Democrats
+	|votes		= 1,989
+	|percentage	= 4.7
+	|change		= +2.0
+}}
+
+{{Election box formal
+	|votes		= 42,335
+	|percentage	= 96.8
+	|change		= -0.3
+}}
+
+{{Election box informal
+	|votes		= 1,378
+	|percentage	= 3.2
+	|change		= +0.3
+}}
+
+{{Election box turnout
+	|votes		= 43,713
+	|percentage	= 94.2
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Sonia Hornery]]
+	|votes		= 24,690
+	|percentage	= 65.8
+	|change		= -4.0
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= James Herington
+	|votes		= 12,834
+	|percentage	= 34.2
+	|change		= +4.0
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -4.0
+}}
+
+{{Election box end}}
+
+=== Willoughby ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Willoughby|Willoughby]]{{hsp}}<ref name="Green 2007 Willoughby">{{cite NSW election |year=2007 |district=Willoughby |access-date=4 May 2020}}</ref><ref name="Green analysis">{{cite web|url=https://www.parliament.nsw.gov.au/researchpapers/Documents/2007-new-south-wales-election-final-analysis/2007ELection%20Final.pdf#page=33|title=2007 New South Wales Election: Final Analysis|last=Green|first=Antony|date=February 2008|access-date=21 September 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Gladys Berejiklian]]
+	|party		= Liberal NSW
+	|votes		= 20,998
+	|percentage	= 50.2
+	|change		= +13.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Pat Reilly
+	|party		= Independent
+	|votes		= 7,456
+	|percentage	= 17.8
+	|change		= -5.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Linda Beattie
+	|party		= Labor NSW
+	|votes		= 6,354
+	|percentage	= 15.2
+	|change		= -6.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Mike Steel
+	|party		= Greens NSW
+	|votes		= 4,683
+	|percentage	= 11.2
+	|change		= +0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Cherie Kam
+	|party		= Unity
+	|votes		= 1,189
+	|percentage	= 2.8
+	|change		= -1.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Esther Heng
+	|party		= Christian Democrats
+	|votes		= 699
+	|percentage	= 1.7
+	|change		= +0.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Roy Day
+	|party		= Democrats
+	|votes		= 478
+	|percentage	= 1.1
+	|change		= -0.4
+}}
+
+{{Election box formal
+	|votes		= 41,857
+	|percentage	= 97.7
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 985
+	|percentage	= 2.3
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 42,842
+	|percentage	= 90.6
+	|change		= 
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Gladys Berejiklian]]
+	|votes		= 23,717
+	|percentage	= 71.0
+	|change		= +14.0
+}}
+
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= Linda Beattie
+	|votes		= 9,709
+	|percentage	= 29.0
+	|change		= -14.0
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Gladys Berejiklian]]
+	|votes		= 22,679
+	|percentage	= 64.5
+	|change		= 
+}}
+
+{{Election box candidate AU party
+	|party		= Independent
+	|candidate	= Pat Reilly
+	|votes		= 12,496
+	|percentage	= 35.5
+	|change		= 
+}}
+
+{{Election box hold AU party
+	|winner		= Liberal NSW
+	|swing		= N/A{{hsp}}{{efn|The redistribution made it too difficult to calculate the Liberal-Independent swing.<ref name="Green analysis"/>}}
+}}
+
+{{Election box end}}
+
+=== Wollondilly ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Wollondilly|Wollondilly]]{{hsp}}<ref name="Green 2007 Wollondilly">{{cite NSW election |year=2007 |district=Wollondilly |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Phil Costa]]
+	|party		= Labor NSW
+	|votes		= 18,652
+	|percentage	= 44.3
+	|change		= -2.4
+}}
+
+{{Election box candidate AU party
+	|candidate	= Sharryn Hilton
+	|party		= Liberal NSW
+	|votes		= 16,524
+	|percentage	= 39.2
+	|change		= -0.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Danny Stewart
+	|party		= Independent
+	|votes		= 3,069
+	|percentage	= 7.3
+	|change		= +7.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Geraldine Hunt
+	|party		= Greens NSW
+	|votes		= 2,931
+	|percentage	= 7.0
+	|change		= +0.9
+}}
+
+{{Election box candidate AU party
+	|candidate	= Maurice Nelmes
+	|party		= Independent
+	|votes		= 926
+	|percentage	= 2.2
+	|change		= +2.2
+}}
+
+{{Election box formal
+	|votes		= 42,102
+	|percentage	= 96.4
+	|change		= -0.8
+}}
+
+{{Election box informal
+	|votes		= 1,577
+	|percentage	= 3.6
+	|change		= +0.8
+}}
+
+{{Election box turnout
+	|votes		= 43,679
+	|percentage	= 93.9
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Phil Costa]]
+	|votes		= 20,803
+	|percentage	= 53.3
+	|change		= -1.3
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Sharryn Hilton
+	|votes		= 18,226
+	|percentage	= 46.7
+	|change		= +1.3
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|notional	= yes
+	|swing		= -1.3
+}}
+
+{{Election box end}}
+
+=== Wollongong ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Wollongong|Wollongong]]{{hsp}}<ref name="Green 2007 Wollongong">{{cite NSW election |year=2007 |district=Wollongong |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[Noreen Hay]]
+	|party		= Labor NSW
+	|votes		= 25,393
+	|percentage	= 58.4
+	|change		= +9.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Colin Fowler
+	|party		= Liberal NSW
+	|votes		= 7,306
+	|percentage	= 16.8
+	|change		= +6.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Trevor Jones
+	|party		= Greens NSW
+	|votes		= 4,263
+	|percentage	= 9.8
+	|change		= -2.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Clarrie Pratt
+	|party		= Christian Democrats
+	|votes		= 2,456
+	|percentage	= 5.6
+	|change		= +2.2
+}}
+
+{{Election box candidate AU party
+	|candidate	= Lenny Fares
+	|party		= Independent
+	|votes		= 1,983
+	|percentage	= 4.6
+	|change		= +4.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Michael Chehoff
+	|party		= AAFI
+	|votes		= 812
+	|percentage	= 1.9
+	|change		= +0.0
+}}
+
+{{Election box candidate AU party
+	|candidate	= Madeleine Roberts
+	|party		= Democrats
+	|votes		= 703
+	|percentage	= 1.6
+	|change		= +1.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= Jess Moore
+	|party		= Socialist Alliance
+	|votes		= 591
+	|percentage	= 1.4
+	|change		= +1.4
+}}
+
+{{Election box formal
+	|votes		= 43,507
+	|percentage	= 96.2
+	|change		= +0.2
+}}
+
+{{Election box informal
+	|votes		= 1,710
+	|percentage	= 3.8
+	|change		= -0.2
+}}
+
+{{Election box turnout
+	|votes		= 45,217
+	|percentage	= 92.8
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[Noreen Hay]]
+	|votes		= 27,882
+	|percentage	= 75.3
+	|change		= -1.6
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= Colin Fowler
+	|votes		= 9,154
+	|percentage	= 24.7
+	|change		= +1.6
+}}
+
+{{Election box hold AU party
+	|winner		= Labor NSW
+	|swing		= -1.6
+}}
+
+{{Election box end}}
+
+=== Wyong ===
+
+{{Election box begin
+|title=[[2007 New South Wales state election]]: [[Electoral district of Wyong|Wyong]]{{hsp}}<ref name="Green 2007 Wyong">{{cite NSW election |year=2007 |district=Wyong |access-date=4 May 2020}}</ref>
+}}
+{{Election box candidate AU party
+	|candidate	= [[David Harris (Australian politician)|David Harris]]
+	|party		= Labor NSW
+	|votes		= 18,006
+	|percentage	= 42.5
+	|change		= -12.6
+}}
+
+{{Election box candidate AU party
+	|candidate	= [[Ben Morton (politician)|Ben Morton]]
+	|party		= Liberal NSW
+	|votes		= 13,363
+	|percentage	= 31.6
+	|change		= -1.5
+}}
+
+{{Election box candidate AU party
+	|candidate	= Greg Best
+	|party		= Independent
+	|votes		= 6,058
+	|percentage	= 14.3
+	|change		= +14.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Scott Rickard
+	|party		= Greens NSW
+	|votes		= 2,138
+	|percentage	= 5.0
+	|change		= +0.1
+}}
+
+{{Election box candidate AU party
+	|candidate	= Richard Spark
+	|party		= AAFI
+	|votes		= 1,627
+	|percentage	= 3.8
+	|change		= +2.3
+}}
+
+{{Election box candidate AU party
+	|candidate	= Adrian Loel
+	|party		= Christian Democrats
+	|votes		= 1,151
+	|percentage	= 2.7
+	|change		= +0.5
+}}
+
+{{Election box formal
+	|votes		= 42,343
+	|percentage	= 97.2
+	|change		= -0.4
+}}
+
+{{Election box informal
+	|votes		= 1,204
+	|percentage	= 2.8
+	|change		= +0.4
+}}
+
+{{Election box turnout
+	|votes		= 43,547
+	|percentage	= 93.5
+	|change		= 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+	|party		= Labor NSW
+	|candidate	= [[David Harris (Australian politician)|David Harris]]
+	|votes		= 20,217
+	|percentage	= 56.9
+	|change		= -5.4
+}}
+
+{{Election box candidate AU party
+	|party		= Liberal NSW
+	|candidate	= [[Ben Morton (politician)|Ben Morton]]
+	|votes		= 15,342
+	|percentage	= 43.1
+	|change		= +5.4
+}}
+
+{{Election box hold AU party
+| winner = Labor
+| swing = –5.4
+}}
+
+{{Election box end}}
+
+==See also==
+* [[Candidates of the 2007 New South Wales state election]]
+* [[Members of the New South Wales Legislative Assembly, 2007–2011]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{reflist}}
+{{Results of New South Wales state elections|state=expanded}}
+{{Electoral results for the districts of the New South Wales Legislative Assembly}}
+{{Electoral results for the former districts of the New South Wales Legislative Assembly}}
+
+[[Category:Results of New South Wales elections|2007]]

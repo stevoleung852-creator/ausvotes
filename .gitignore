@@ -1,0 +1,16 @@
+# Secrets
+tools/.tvfy_key
+
+# Build output
+build/
+site/
+*.xcodeproj/xcuserdata/
+.DS_Store
+
+# Large / regenerated downloads (boundaries are ~1 GB; live pages are re-fetched by CI)
+data-raw/geo/
+data-raw/vic2026/
+data-build/
+tools/node_modules/
+tools/.oa_key
+tools/.guardian_key

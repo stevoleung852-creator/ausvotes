@@ -1,0 +1,5364 @@
+{{Short description|End results of political campaigns}}
+{{Use dmy dates|date=April 2022}}
+{{Australian elections/Title row
+| table style = float:right;clear:right;margin-left:1em;
+| title        = Western Australian state election, 6&nbsp;September 2008<ref>{{cite web|url=http://elections.uwa.edu.au/elecdetail.lasso?keyvalue=1356|title=Parliament of Western Australia, Assembly election|publisher=University of Western Australia}}</ref><ref>{{cite web|url=http://www.abc.net.au/elections/archive/wa/WA2008_Results.pdf#page=28|title=2008 Western Australian State Election - Analysis of Results|publisher=Western Australian Parliamentary Library|author=Antony Green|date=March 2009|accessdate=24 April 2013}}</ref>
+| house        = [[Western Australian Legislative Assembly|Legislative Assembly]]
+| series       = Western Australian state election
+| back         = 2005
+| forward      = 2013
+| enrolled     = 1,330,399
+| total_votes  = 1,150,497
+| turnout %    = 86.48%
+| turnout chg  = –3.36%
+| informal     = 61,200 <!-- total on Results by District minus total on Party results - confirmed by WAEC to be informal. -->
+| informal %   = 5.32%
+| informal chg = +0.08%
+}}
+
+{{Australian elections/Party summary|
+  |government  = yes
+  |party_id    = Liberal WA
+  |votes       = 418,208
+  |votes %     = 38.39
+  |votes chg   = +2.76
+  |seats       = 24
+  |seats chg   = + 6
+}}
+{{Australian elections/Party summary|
+  |party_id    = Labor WA
+  |votes       = 390,339
+  |votes %     = 35.84
+  |votes chg   = –6.05
+  |seats       = 28
+  |seats chg   = – 4
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens WA
+  |votes       = 129,827
+  |votes %     = 11.92
+  |votes chg   = +4.35
+  |seats       = 0
+  |seats chg   = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = WA Nationals
+  |votes       = 53,086
+  |votes %     = 4.87
+  |votes chg   = +1.18
+  |seats       = 4
+  |seats chg   = – 1
+}}
+{{Australian elections/Party summary|
+  |party_id    = Christian Democrats
+  |votes       = 28,079
+  |votes %     = 2.58
+  |votes chg   = –0.36
+  |seats       = 0
+  |seats chg   = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Family First
+  |votes       = 21,204
+  |votes %     = 1.95
+  |votes chg   = –0.08
+  |seats       = 0
+  |seats chg   = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = CEC
+  |votes       = 1,161
+  |votes %     = 0.11
+  |votes chg   = +0.02
+  |seats       = 0
+  |seats chg   = ± 0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |party       = [[Independent (politician)|Independent]]
+  |votes       = 47,353
+  |votes %     = 4.35
+  |votes chg   = +0.19
+  |seats       = 3
+  |seats chg   = + 1
+}}
+{{Australian elections/Total row |
+  |total_votes = 1,089,257
+  |total_seats = 59
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Liberal WA
+  |party 1     = [[Liberal Party of Australia (Western Australian Division)|Liberal]]/[[National Party of Australia (WA)|National]]
+  |2pp votes 1 = 564,490
+  |2pp % 1     = 51.85%
+  |2pp chg 1   = +4.13%
+  |party id 2  = Labor WA
+  |2pp votes 2 = 524,149
+  |2pp % 2     = 48.15%
+  |2pp chg 2   = –4.13%
+}}
+|}
+
+This is a list of [[Electoral districts of Western Australia|electoral district]] results of the [[2008 Western Australian state election|2008 Western Australian election]].
+
+== Results by electoral district ==
+
+=== Albany ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Albany|Albany]]<ref>{{cite web|title=2008 State General Election Details: District of Albany Results|publisher=Western Australian Electoral Commission|url=http://www.waec.wa.gov.au/elections/state_elections/election_results/2008_State_General_Election/District_of_Albany/District_results.php|accessdate=3 December 2011|archive-date=22 March 2012|archive-url=https://web.archive.org/web/20120322103608/http://www.waec.wa.gov.au/elections/state_elections/election_results/2008_State_General_Election/District_of_Albany/District_results.php|url-status=dead}}</ref>
+}}
+{{Election box candidate AU party|
+|candidate = [[Peter Watson (politician)|Peter Watson]]
+|party = Labor WA
+|votes = 7,709
+|percentage = 39.14
+|change = +2.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Partington
+|party = Liberal WA
+|votes = 6,486
+|percentage = 32.93
+|change = −2.7
+}}
+
+{{Election box candidate AU party|
+|party = WA Nationals
+|candidate = Sam Harma
+|votes = 2,628
+|percentage = 13.34
+|change = +5.2
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Diane Evers (politician)|Diane Evers]]
+|party = Greens WA
+|votes = 1,492
+|percentage = 7.58
+|change = +1.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Justin Moseley
+|party = Christian Democrats
+|votes = 950
+|percentage = 4.82
+|change = +0.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Colin Pyle
+|party = Family First
+|votes = 431
+|percentage = 2.19
+|change = −0.7
+}}
+
+{{Election box formal|
+|votes = 19,696
+|percentage = 97.09
+|change = +1.30
+}}
+
+{{Election box informal|
+|votes = 590
+|percentage = 2.91
+|change = −1.30
+}}
+
+{{Election box turnout|
+  |votes      = 20,286
+  |percentage = 90.13
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Peter Watson (politician)|Peter Watson]]
+|votes = 9,884
+|percentage = 50.23
+|change = +2.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Andrew Partington
+|votes = 9,795
+|percentage = 49.77
+|change = –2.5
+}}
+
+{{Election box gain AU party|
+  |winner     = Labor WA
+  |loser      = Liberal WA
+  |swing      = +2.5
+}}
+
+{{Election box end}}
+
+=== Alfred Cove ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Alfred Cove|Alfred Cove]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Chris Back]]
+|party = Liberal WA
+|votes = 8,628
+|percentage = 43.14
+|change = +5.20
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Janet Woollard]]
+|party = Independent
+|votes = 5,094
+|percentage = 25.47
+|change = +1.51
+}}
+
+{{Election box candidate AU party|
+|candidate = Catherine Barratt
+|party = Labor WA
+|votes = 4,059
+|percentage = 20.29
+|change = −2.55
+}}
+
+{{Election box candidate AU party|
+|candidate = Michael Bennett
+|party = Greens WA
+|votes = 1,907
+|percentage = 9.53
+|change = +3.17
+}}
+
+{{Election box candidate AU party|
+|candidate = Stephen Wardell-Johnson
+|party = Christian Democrats
+|votes = 314
+|percentage = 1.57
+|change = −0.54
+}}
+
+{{Election box formal|
+|votes = 20,002
+|percentage = 95.96
+|change = −0.54
+}}
+
+{{Election box informal|
+|votes = 843
+|percentage = 4.04
+|change = +0.54
+}}
+
+{{Election box turnout|
+  |votes      = 20,845
+  |percentage = 88.38
+  |change     = −3.47
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Janet Woollard]]
+|votes = 10,200
+|percentage = 51.01
+|change = −3.56
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Chris Back]]
+|votes = 9,795
+|percentage = 48.99
+|change = +3.56
+}}
+
+{{Election box hold AU party|
+  |winner     = Independent
+  |swing      = −3.56
+}}
+
+{{Election box end}}
+
+=== Armadale ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Armadale|Armadale]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Alannah MacTiernan]]
+|party = Labor WA
+|votes = 10,899
+|percentage = 55.96
+|change = −0.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Steven Innes
+|party = Liberal WA
+|votes = 5,050
+|percentage = 25.93
+|change = +1.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Caroline Wielinga
+|party = Greens WA
+|votes = 2,107
+|percentage = 10.82
+|change = +6.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Kevin Swarts
+|party = Christian Democrats
+|votes = 1,422
+|percentage = 7.30
+|change = +1.5
+}}
+
+{{Election box formal|
+|votes = 19,478
+|percentage = 94.04
+|change = 
+}}
+
+{{Election box informal|
+|votes = 1,235
+|percentage = 5.96
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,713
+  |percentage = 85.88
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Alannah MacTiernan]]
+|votes = 12,628
+|percentage = 64.85
+|change = +0.6
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Steven Innes
+|votes = 6,845
+|percentage = 35.15
+|change = −0.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = +0.6
+}}
+
+{{Election box end}}
+
+=== Balcatta ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Balcatta|Balcatta]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Kobelke]]
+|party = Labor WA
+|votes = 7,897
+|percentage = 42.10
+|change = −9.7
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Chris Hatton]]
+|party = Liberal WA
+|votes = 7,682
+|percentage = 40.95
+|change = +6.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Irma Lachmund
+|party = Greens WA
+|votes = 2,110
+|percentage = 11.25
+|change = +2.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Schofield
+|party = Christian Democrats
+|votes = 692
+|percentage = 3.69
+|change = −1.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Inge George
+|party = Family First
+|votes = 377
+|percentage = 2.01
+|change = +2.01
+}}
+
+{{Election box formal|
+|votes = 18,758
+|percentage = 93.05
+|change = 
+}}
+
+{{Election box informal|
+|votes = 1,402
+|percentage = 6.95
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,160
+  |percentage = 86.28
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[John Kobelke]]
+|votes = 9,804
+|percentage = 52.30
+|change = −6.9
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Chris Hatton]]
+|votes = 8,941
+|percentage = 47.70
+|change = +6.9
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = −6.9
+}}
+
+{{Election box end}}
+
+=== Bassendean ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Bassendean|Bassendean]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Martin Whitely]]
+|party = Labor WA
+|votes = 8,973
+|percentage = 47.80
+|change = −6.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Benjamin Smith
+|party = Liberal WA
+|votes = 5,751
+|percentage = 30.64
+|change = +4.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Jennie Carter
+|party = Greens WA
+|votes = 2,999
+|percentage = 15.98
+|change = +7.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Paul Mewhor
+|party = Christian Democrats
+|votes = 1,049
+|percentage = 5.59
+|change = +2.1
+}}
+
+{{Election box formal|
+|votes = 18,772
+|percentage = 92.44
+|change = −0.88
+}}
+
+{{Election box informal|
+|votes = 1,535
+|percentage = 7.56
+|change = +0.88
+}}
+
+{{Election box turnout|
+  |votes      = 20,307
+  |percentage = 87.92
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Martin Whitely]]
+|votes = 11,320
+|percentage = 60.33
+|change = −1.5
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Benjamin Smith
+|votes = 7,442
+|percentage = 39.67
+|change = +1.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = −1.5
+}}
+
+{{Election box end}}
+
+=== Bateman ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Bateman|Bateman]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Christian Porter]]
+|party = Liberal WA
+|votes = 10,541
+|percentage = 53.40
+|change = +5.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Tony Stokes
+|party = Labor WA
+|votes = 5,538
+|percentage = 28.05
+|change = −5.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrea Callaghan
+|party = Greens WA
+|votes = 2,562
+|percentage = 12.98
+|change = +6.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Ka-ren Chew
+|party = Christian Democrats
+|votes = 750
+|percentage = 3.80
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Won-Sik Choi
+|party = Independent
+|votes = 350
+|percentage = 1.77
+|change = +1.77
+}}
+
+{{Election box formal|
+|votes = 19,741
+|percentage = 95.67
+|change = 
+}}
+
+{{Election box informal|
+|votes = 893
+|percentage = 4.33
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,634
+  |percentage = 89.59
+  |change     = 
+}}
+
+{{Election box 2pp}}{{ref label|1|1|1}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Christian Porter]]
+|votes = 12,116
+|percentage = 61.39
+|change = +4.5
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = Tony Stokes
+|votes = 7,620
+|percentage = 38.61
+|change = −4.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = +4.5
+}}
+
+{{Election box end}}
+
+=== Belmont ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Belmont|Belmont]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Eric Ripper]]
+|party = Labor WA
+|votes = 7,650
+|percentage = 43.54
+|change = −10.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Edward Richards
+|party = Liberal WA
+|votes = 5,953
+|percentage = 33.88
+|change = +2.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Louise Judge
+|party = Greens WA
+|votes = 2,143
+|percentage = 12.20
+|change = +4.5
+}}
+
+{{Election box candidate AU party|
+|candidate = John Yarrow
+|party = Family First
+|votes = 677
+|percentage = 3.85
+|change = +3.85
+}}
+
+{{Election box candidate AU party|
+|candidate = John Gleeson
+|party = Independent
+|votes = 603
+|percentage = 3.43
+|change = +3.43
+}}
+
+{{Election box candidate AU party|
+|candidate = Tasman Gilbert
+|party = Christian Democrats
+|votes = 543
+|percentage = 3.09
+|change = −1.0
+}}
+
+{{Election box formal|
+|votes = 17,569
+|percentage = 92.99
+|change = 
+}}
+
+{{Election box informal|
+|votes = 1,325
+|percentage = 7.01
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 18,894
+  |percentage = 85.46
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Eric Ripper]]
+|votes = 9,962
+|percentage = 56.74
+|change = −5.0
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Edward Richards
+|votes = 7,596
+|percentage = 43.26
+|change = +5.0
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = −5.0
+}}
+
+{{Election box end}}
+
+=== Blackwood-Stirling ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Blackwood-Stirling|Blackwood-Stirling]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Terry Redman]]
+|party = WA Nationals
+|votes = 8,003
+|percentage = 44.91
+|change = +28.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Wade de Campo
+|party = Liberal WA
+|votes = 4,518
+|percentage = 25.35
+|change = −15.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Raymond Phillips
+|party = Labor WA
+|votes = 2,527
+|percentage = 14.18
+|change = −4.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Luke Petersen
+|party = Greens WA
+|votes = 1,837
+|percentage = 10.31
+|change = +1.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Graham Lawn
+|party = Christian Democrats
+|votes = 350
+|percentage = 1.96
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Stephen Carson
+|party = Family First
+|votes = 264
+|percentage = 1.48
+|change = −1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Ken Gunson
+|party = Independent
+|votes = 176
+|percentage = 0.99
+|change = +0.99
+}}
+
+{{Election box candidate AU party|
+|candidate = Keith Smith
+|party = Independent
+|votes = 145
+|percentage = 0.81
+|change = +0.81
+}}
+
+{{Election box formal|
+|votes = 17,820
+|percentage = 96.14
+|change = 
+}}
+
+{{Election box informal|
+|votes = 715
+|percentage = 3.86
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 18,535
+  |percentage = 89.44
+  |change     = 
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = WA Nationals
+|candidate = [[Terry Redman]]
+|votes = 11,992
+|percentage = 67.34
+|change = N/A
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Wade de Campo
+|votes = 5,816
+|percentage = 32.66
+|change = N/A
+}}
+
+{{Election box hold AU party|
+  |winner     = WA Nationals
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Bunbury ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Bunbury|Bunbury]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Castrilli]]
+|party = Liberal WA
+|votes = 9,400
+|percentage = 53.58
+|change = +12.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter MacFarlane
+|party = Labor WA
+|votes = 5,192
+|percentage = 29.60
+|change = −12.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Eckersley
+|party = Greens WA
+|votes = 1,591
+|percentage = 9.07
+|change = +3.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Mandy Roberts
+|party = Family First
+|votes = 1,009
+|percentage = 5.75
+|change = +1.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Edward Dabrowski
+|party = Christian Democrats
+|votes = 351
+|percentage = 2.00
+|change = +0.7
+}}
+
+{{Election box formal|
+|votes = 17,543
+|percentage = 95.35
+|change = 
+}}
+
+{{Election box informal|
+|votes = 856
+|percentage = 4.65
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 18,399
+  |percentage = 83.87
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[John Castrilli]]
+|votes = 10,825
+|percentage = 61.73
+|change = +12.6
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = Peter MacFarlane
+|votes = 6,711
+|percentage = 38.27
+|change = −12.6
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = +12.6
+}}
+
+{{Election box end}}
+
+=== Cannington ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Cannington|Cannington]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|party = Labor WA
+|votes = 8,475
+|percentage = 45.44
+|change = −8.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Ryan Chorley
+|party = Liberal WA
+|votes = 6,105
+|percentage = 32.73
+|change = +3.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Christine Cunningham
+|party = Greens WA
+|votes = 3,045
+|percentage = 16.32
+|change = +9.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Mark Staer
+|party = Christian Democrats
+|votes = 1,028
+|percentage = 5.51
+|change = +1.6
+}}
+
+{{Election box formal|
+|votes = 18,653
+|percentage = 93.02
+|change = 
+}}
+
+{{Election box informal|
+|votes = 1,399
+|percentage = 6.98
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,052
+  |percentage = 86.44
+  |change     = 
+}}
+
+{{Election box 2pp}}{{ref label|1|1|1}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Bill Johnston (politician)|Bill Johnston]]
+|votes = 11,003
+|percentage = 59.04
+|change = −4.3
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Ryan Chorley
+|votes = 7,633
+|percentage = 40.96
+|change = +4.3
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = −4.3
+}}
+
+{{Election box end}}
+
+=== Carine ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Carine|Carine]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Krsticevic]]
+|party = Liberal WA
+|votes = 8,733
+|percentage = 43.83
+|change = −7.6
+}}
+
+{{Election box candidate AU party|
+|candidate = James Benson-Lidholm
+|party = Labor WA
+|votes = 4,383
+|percentage = 22.00
+|change = −11.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Bill Stewart
+|party = Independent
+|votes = 3,572
+|percentage = 17.93
+|change = +17.93
+}}
+
+{{Election box candidate AU party|
+|candidate = Ross Copeland
+|party = Greens WA
+|votes = 2,246
+|percentage = 11.27
+|change = +1.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Henri Chew
+|party = Christian Democrats
+|votes = 380
+|percentage = 1.91
+|change = −2.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Wayne Thompson
+|party = Independent
+|votes = 316
+|percentage = 1.59
+|change = +1.59
+}}
+
+{{Election box candidate AU party|
+|candidate = Peter Rose
+|party = Family First
+|votes = 295
+|percentage = 1.48
+|change = +1.0
+}}
+
+{{Election box formal|
+|votes = 19,925
+|percentage = 95.72
+|change = 
+}}
+
+{{Election box informal|
+|votes = 890
+|percentage = 4.28
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,815
+  |percentage = 88.98
+  |change     = 
+}}
+
+{{Election box 2pp}}{{ref label|1|1|1}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Tony Krsticevic]]
+|votes = 12,832
+|percentage = 64.48
+|change = +6.8
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = James Benson-Lidholm
+|votes = 7,070
+|percentage = 35.52
+|change = −6.8
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = +6.8
+}}
+
+{{Election box end}}
+
+=== Central Wheatbelt ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Central Wheatbelt|Central Wheatbelt]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Brendon Grylls]]
+|party = WA Nationals
+|votes = 8,334
+|percentage = 47.79
+|change = −7.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Stephen Strange
+|party = Liberal WA
+|votes = 4,471
+|percentage = 25.64
+|change = +11.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Gerry Sturman
+|party = Labor WA
+|votes = 2,909
+|percentage = 16.68
+|change = +1.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Yvonne Dols
+|party = Greens WA
+|votes = 996
+|percentage = 5.71
+|change = +1.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Ross Patterson
+|party = Christian Democrats
+|votes = 573
+|percentage = 3.29
+|change = +0.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Judy Sudholz
+|party = CEC
+|votes = 155
+|percentage = 0.89
+|change = +0.89
+}}
+
+{{Election box formal|
+|votes = 17,438
+|percentage = 96.01
+|change = 
+}}
+
+{{Election box informal|
+|votes = 724
+|percentage = 3.99
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 18,162
+  |percentage = 88.63
+  |change     = 
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = WA Nationals
+|candidate = [[Brendon Grylls]]
+|votes = 11,806
+|percentage = 67.92
+|change = N/A
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Stephen Strange
+|votes = 5,577
+|percentage = 32.08
+|change = N/A
+}}
+
+{{Election box hold AU party|
+  |winner     = WA Nationals
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Churchlands ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Churchlands|Churchlands]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Liz Constable]]
+|party = Independent
+|votes = 13,326
+|percentage = 67.30
+|change = +36.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Sinisa Krstic
+|party = Labor WA
+|votes = 3,545
+|percentage = 17.90
+|change = −4.9
+}}
+
+{{Election box candidate AU party|
+|candidate = George Crisp
+|party = Greens WA
+|votes = 2,931
+|percentage = 14.80
+|change = +5.0
+}}
+
+{{Election box formal|
+|votes = 19,802
+|percentage = 96.70
+|change = 
+}}
+
+{{Election box informal|
+|votes = 676
+|percentage = 3.30
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20,478
+  |percentage = 87.52
+  |change     = 
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Liz Constable]]
+|votes = 14,549
+|percentage = 73.47
+|change = +4.7
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = Sinisa Krstic
+|votes = 5,253
+|percentage = 26.53
+|change = −4.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Independent
+  |swing      = +4.7
+}}
+
+{{Election box end}}
+
+=== Cockburn ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Cockburn|Cockburn]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Fran Logan]]
+|party = Labor WA
+|votes = 9,620
+|percentage = 48.70
+|change = −4.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Donald Barrett
+|party = Liberal WA
+|votes = 6,188
+|percentage = 31.32
+|change = +6.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Sullivan
+|party = Greens WA
+|votes = 2,531
+|percentage = 12.81
+|change = +5.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Mary Jenkins
+|party = Independent
+|votes = 1,416
+|percentage = 7.17
+|change = +7.2
+}}
+
+{{Election box formal|
+|votes = 19,755
+|percentage = 92.43
+|change = +1.3
+}}
+
+{{Election box informal|
+|votes = 1,617
+|percentage = 7.57
+|change = −1.3
+}}
+
+{{Election box turnout|
+  |votes      = 21,372
+  |percentage = 87.45
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Fran Logan]]
+|votes = 11,773
+|percentage = 59.60
+|change = −5.2
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Donald Barrett
+|votes = 7,982
+|percentage = 40.40
+|change = +5.2
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = −5.2
+}}
+
+{{Election box end}}
+
+=== Collie-Preston ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Collie-Preston|Collie-Preston]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mick Murray (politician)|Mick Murray]]
+|party = Labor WA
+|votes = 8,439
+|percentage = 41.00
+|change = −1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Steve Thomas (politician)|Steve Thomas]]
+|party = Liberal WA
+|votes = 8,260
+|percentage = 40.13
+|change = +2.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Richard Chapman
+|party = Greens WA
+|votes = 1,802
+|percentage = 8.75
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Keith Hopper
+|party = Family First
+|votes = 1,534
+|percentage = 7.45
+|change = +4.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Wayne Barnett
+|party = Christian Democrats
+|votes = 548
+|percentage = 2.66
+|change = +1.2
+}}
+
+{{Election box formal|
+|votes = 20,583
+|percentage = 95.46
+|change = 
+}}
+
+{{Election box informal|
+|votes = 979
+|percentage = 4.54
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 21,562
+  |percentage = 90.33
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Mick Murray (politician)|Mick Murray]]
+|votes = 10,494
+|percentage = 51.00
+|change = +0.1
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Steve Thomas (politician)|Steve Thomas]]
+|votes = 10,083
+|percentage = 49.00
+|change = −0.1
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = +0.1
+}}
+
+{{Election box end}}
+
+=== Cottesloe ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Cottesloe|Cottesloe]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Colin Barnett]]
+|party = Liberal WA
+|votes = 12,552
+|percentage = 63.45
+|change = +7.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Dave Hume
+|party = Labor WA
+|votes = 3,470
+|percentage = 17.54
+|change = −7.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Greg Boland
+|party = Greens WA
+|votes = 3,366
+|percentage = 17.02
+|change = +0.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Pat Seymour
+|party = Christian Democrats
+|votes = 393
+|percentage = 1.99
+|change = −1.1
+}}
+
+{{Election box formal|
+|votes = 19,781
+|percentage = 95.74
+|change = 
+}}
+
+{{Election box informal|
+|votes = 880
+|percentage = 4.26
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 20.661
+  |percentage = 85.96
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Colin Barnett]]
+|votes = 13,729
+|percentage = 69.42
+|change = +7.9
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = Dave Hume
+|votes = 6,047
+|percentage = 30.58
+|change = −7.9
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = +7.9
+}}
+
+{{Election box end}}
+
+=== Darling Range ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Darling Range|Darling Range]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tony Simpson]]
+|party = Liberal WA
+|votes = 9513
+|percentage = 46.80
+|change = +5.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Lisa Griffiths
+|party = Labor WA
+|votes = 6,893
+|percentage = 33.91
+|change = −7.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Denise Hardie
+|party = Greens WA
+|votes = 2,913
+|percentage = 14.33
+|change = +7.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Rachel Cabrera
+|party = Christian Democrats
+|votes = 1,010
+|percentage = 4.97
+|change = +1.3
+}}
+
+{{Election box formal|
+|votes = 20,329
+|percentage = 94.54
+|change = −1.08
+}}
+
+{{Election box informal|
+|votes = 1,173
+|percentage = 5.46
+|change = +1.08
+}}
+
+{{Election box turnout|
+  |votes      = 21,502
+  |percentage = 89.32
+  |change     = −2.95
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Tony Simpson]]
+|votes = 11,292
+|percentage = 55.6
+|change = +6.3
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = Lisa Griffiths
+|votes = 9,030
+|percentage = 44.4
+|change = −6.3
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = +6.3
+}}
+
+{{Election box end}}
+
+=== Dawesville ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Dawesville|Dawesville]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Kim Hames]]
+|party = Liberal WA
+|votes = 9,836
+|percentage = 55.74
+|change = +12.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Marion Blair
+|party = Labor WA
+|votes = 5,832
+|percentage = 33.05
+|change = −9.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Rebecca Brown
+|party = Greens WA
+|votes = 1,191
+|percentage = 6.75
+|change = +2.7
+}}
+
+{{Election box candidate AU party|
+|candidate = Andrew Newhouse
+|party = Family First
+|votes = 460
+|percentage = 2.61
+|change = −0.1
+}}
+
+{{Election box candidate AU party|
+|candidate = Mike Sutton-Smith
+|party = Christian Democrats
+|votes = 233
+|percentage = 1.32
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Roger Blakeway
+|party = CEC
+|votes = 93
+|percentage = 0.53
+|change = +0.3
+}}
+
+{{Election box formal|
+|votes = 17,645
+|percentage = 95.28
+|change = 
+}}
+
+{{Election box informal|
+|votes = 874
+|percentage = 4.72
+|change = 
+}}
+
+{{Election box turnout|
+  |votes      = 18,519
+  |percentage = 85.49
+  |change     = −4.81
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Kim Hames]]
+|votes = 10,776
+|percentage = 61.11
+|change = +6.96
+}}
+
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = Marion Blair
+|votes = 6,857
+|percentage = 38.89
+|change = −6.96
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = +9.4
+}}
+
+{{Election box end}}
+
+=== Eyre ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Eyre|Eyre]]
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Graham Jacobs]]
+|party = Liberal WA
+|votes = 6,515
+|percentage = 46.1
+|change = +0.5
+}}
+
+{{Election box candidate AU party|
+|candidate = Suzie Williams
+|party = WA Nationals
+|votes = 3,754
+|percentage = 26.6
+|change = +9.9
+}}
+
+{{Election box candidate AU party|
+|candidate = John Keogh
+|party = Labor WA
+|votes = 2,745
+|percentage = 19.4
+|change = −9.0
+}}
+
+{{Election box candidate AU party|
+|candidate = Linda Parker
+|party = Greens WA
+|votes = 1,019
+|percentage = 7.2
+|change = +3.6
+}}
+
+{{Election box candidate AU party|
+|candidate = Arthur Edward Harvey
+|party = CEC
+|votes = 104
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box formal|
+|votes = 14,137
+|percentage = 94.9
+|change = −0.9
+}}
+
+{{Election box informal|
+|votes = 757
+|percentage = 5.1
+|change = +0.9
+}}
+
+{{Election box turnout|
+  |votes      = 14,894
+  |percentage = 83.7
+  |change = 
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Graham Jacobs]]
+|votes = 7,578
+|percentage = 53.6
+|change = −11.2
+}}
+
+{{Election box candidate AU party|
+|party = WA Nationals
+|candidate = Suzie Williams
+|votes = 6,550
+|percentage = 46.4
+|change = +46.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = −11.2
+}}
+
+{{Election box end}}
+
+=== Forrestfield ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Forrestfield|Forrestfield]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Nathan Morton]]
+|votes = 8,153
+|percentage = 40.9
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Andrew Waddell (politician)|Andrew Waddell]]
+|votes = 7,884
+|percentage = 39.5
+|change = −6.1
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Owen Davies
+|votes = 2,488
+|percentage = 12.5
+|change = +5.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Lisa Saladine
+|votes = 747
+|percentage = 3.7
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Joel Hammen
+|votes = 672
+|percentage = 3.4
+|change = −0.6
+}}
+
+{{Election box formal
+|votes = 19,944
+|percentage = 93.5
+|change = −0.9
+}}
+
+{{Election box informal
+|votes = 1,394
+|percentage = 6.5
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 21,338
+|percentage = 88.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Andrew Waddell (politician)|Andrew Waddell]]
+|votes = 10,017
+|percentage = 50.2
+|change = −4.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Nathan Morton]]
+|votes = 9,919
+|percentage = 49.8
+|change = +4.3
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −4.3
+}}
+
+{{Election box end}}
+
+=== Fremantle ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Fremantle|Fremantle]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Jim McGinty]]
+|votes = 7,286
+|percentage = 38.7
+|change = −5.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Brian Christie
+|votes = 5,689
+|percentage = 30.2
+|change = +3.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = [[Adele Carles]]
+|votes = 5,191
+|percentage = 27.6
+|change = +10.5
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Julie Hollett
+|votes = 350
+|percentage = 1.9
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Andriétte Du Plessis
+|votes = 318
+|percentage = 1.7
+|change = −0.1
+}}
+
+{{Election box formal
+|votes = 18,834
+|percentage = 94.3
+|change = +1.9
+}}
+
+{{Election box informal
+|votes = 1,132
+|percentage = 5.7
+|change = −1.9
+}}
+
+{{Election box turnout
+|votes = 19,966
+|percentage = 84.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Jim McGinty]]
+|votes = 11,667
+|percentage = 62.0
+|change = −2.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Brian Christie
+|votes = 7,147
+|percentage = 38.0
+|change = +2.1
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −2.1
+}}
+
+{{Election box end}}
+
+=== Geraldton ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Geraldton|Geraldton]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Blayney]]
+|votes = 6,616
+|percentage = 36.9
+|change = −2.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Shane Hill]]
+|votes = 5,213
+|percentage = 29.1
+|change = −9.4
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Andrew Short
+|votes = 3,460
+|percentage = 19.3
+|change = +9.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jane Foreman
+|votes = 1,036
+|percentage = 5.8
+|change = +5.8
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Adam Volkerts
+|votes = 1,030
+|percentage = 5.8
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Philip Sprigg
+|votes = 551
+|percentage = 3.1
+|change = −0.4
+}}
+
+{{Election box formal
+|votes = 17,906
+|percentage = 95.7
+|change = +0.4
+}}
+
+{{Election box informal
+|votes = 812
+|percentage = 4.3
+|change = −0.4
+}}
+
+{{Election box turnout
+|votes = 18,718
+|percentage = 87.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Blayney]]
+|votes = 10,467
+|percentage = 58.5
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Shane Hill]]
+|votes = 7,420
+|percentage = 41.5
+|change = −5.0
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +5.0
+}}
+
+{{Election box end}}
+
+=== Girrawheen ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Girrawheen|Girrawheen]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Margaret Quirk]]
+|votes = 9,155
+|percentage = 51.1
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = John Halligan
+|votes = 6,109
+|percentage = 34.1
+|change = +11.5
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Tamara Desiatov
+|votes = 2,658
+|percentage = 14.8
+|change = +9.3
+}}
+
+{{Election box formal
+|votes = 17,922
+|percentage = 91.9
+|change = −1.1
+}}
+
+{{Election box informal
+|votes = 1,587
+|percentage = 8.1
+|change = +1.1
+}}
+
+{{Election box turnout
+|votes = 19,509
+|percentage = 85.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Margaret Quirk]]
+|votes = 11,014
+|percentage = 61.5
+|change = −7.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = John Halligan
+|votes = 6,905
+|percentage = 38.5
+|change = +7.6
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −7.6
+}}
+
+{{Election box end}}
+
+=== Gosnells ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Gosnells|Gosnells]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Chris Tallentire]]
+|votes = 7,874
+|percentage = 42.9
+|change = −9.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Chris Fernandez
+|votes = 6,453
+|percentage = 35.2
+|change = +6.1
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Luke Edmonds
+|votes = 2,251
+|percentage = 12.3
+|change = +6.1
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Madeleine Goiran
+|votes = 923
+|percentage = 5.0
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Dave Bolt
+|votes = 846
+|percentage = 4.6
+|change = +0.7
+}}
+
+{{Election box formal
+|votes = 18,347
+|percentage = 93.9
+|change = +0.2
+}}
+
+{{Election box informal
+|votes = 1,183
+|percentage = 6.1
+|change = −0.2
+}}
+
+{{Election box turnout
+|votes = 19,530
+|percentage = 86.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Chris Tallentire]]
+|votes = 10,172
+|percentage = 55.5
+|change = −5.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Chris Fernandez
+|votes = 8,162
+|percentage = 44.5
+|change = +5.9
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −5.9
+}}
+
+{{Election box end}}
+
+=== Hillarys ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Hillarys|Hillarys]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Rob Johnson (Australian politician)|Rob Johnson]]
+|votes = 10,471
+|percentage = 52.9
+|change = +7.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Kym Endersby
+|votes = 5,633
+|percentage = 28.4
+|change = −8.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Barry Redhead
+|votes = 2,610
+|percentage = 13.2
+|change = +5.0
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Norman Henley
+|votes = 572
+|percentage = 2.9
+|change = −0.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Moyna Rapp
+|votes = 522
+|percentage = 2.6
+|change = −0.9
+}}
+
+{{Election box formal
+|votes = 19,808
+|percentage = 94.9
+|change = −0.3
+}}
+
+{{Election box informal
+|votes = 1,071
+|percentage = 5.1
+|change = +0.3
+}}
+
+{{Election box turnout
+|votes = 20,879
+|percentage = 88.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Rob Johnson (Australian politician)|Rob Johnson]]
+|votes = 12,145
+|percentage = 61.4
+|change = +7.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Kym Endersby
+|votes = 7,648
+|percentage = 38.6
+|change = −7.8
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +7.8
+}}
+
+{{Election box end}}
+
+=== Jandakot ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Jandakot|Jandakot]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Joe Francis (politician)|Joe Francis]]
+|votes = 9,176
+|percentage = 44.5
+|change = +5.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Anne Wood
+|votes = 7,630
+|percentage = 37.0
+|change = −7.2
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Serena Breadmore
+|votes = 2,418
+|percentage = 11.7
+|change = +4.9
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Damon Fowler
+|votes = 808
+|percentage = 3.9
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Bill Heggers
+|votes = 585
+|percentage = 2.8
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 20,617
+|percentage = 95.2
+|change = +0.4
+}}
+
+{{Election box informal
+|votes = 1,040
+|percentage = 4.8
+|change = −0.4
+}}
+
+{{Election box turnout
+|votes = 21,657
+|percentage = 89.6
+|change = +0.4
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Joe Francis (politician)|Joe Francis]]
+|votes = 10,680
+|percentage = 51.8
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Anne Wood
+|votes = 9,920
+|percentage = 48.2
+|change = −5.5
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +5.5
+}}
+
+{{Election box end}}
+
+=== Joondalup ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Joondalup|Joondalup]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony O'Gorman]]
+|votes = 7,788
+|percentage = 41.8
+|change = −3.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Milly Zuvela
+|votes = 7,083
+|percentage = 38.1
+|change = +1.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Anibeth Desierto
+|votes = 2,431
+|percentage = 13.1
+|change = +5.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Nathan Clifford
+|votes = 711
+|percentage = 3.8
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Margaret Laundy
+|votes = 600
+|percentage = 3.2
+|change = +0.8
+}}
+
+{{Election box formal
+|votes = 18,613
+|percentage = 94.4
+|change = −0.6
+}}
+
+{{Election box informal
+|votes = 1,101
+|percentage = 5.6
+|change = +0.6
+}}
+
+{{Election box turnout
+|votes = 19,714
+|percentage = 85.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony O'Gorman]]
+|votes = 9,950
+|percentage = 53.5
+|change = −0.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Milly Zuvela
+|votes = 8,655
+|percentage = 46.5
+|change = +0.8
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −0.8
+}}
+
+{{Election box end}}
+
+=== Kalamunda ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Kalamunda|Kalamunda]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John Day (Australian politician)|John Day]]
+|votes = 9,257
+|percentage = 47.6
+|change = +4.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Juliana Plummer
+|votes = 6,121
+|percentage = 31.5
+|change = −8.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Toni Warden
+|votes = 2,871
+|percentage = 14.8
+|change = +6.0
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Rob Merrells
+|votes = 806
+|percentage = 4.1
+|change = +0.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Ian Hopkinson
+|votes = 401
+|percentage = 2.1
+|change = −0.3
+}}
+
+{{Election box formal
+|votes = 19,456
+|percentage = 94.4
+|change = −0.8
+}}
+
+{{Election box informal
+|votes = 1,158
+|percentage = 5.6
+|change = +0.8
+}}
+
+{{Election box turnout
+|votes = 20,614
+|percentage = 87.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John Day (Australian politician)|John Day]]
+|votes = 10,939
+|percentage = 56.3
+|change = +6.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Juliana Plummer
+|votes = 8,508
+|percentage = 43.8
+|change = −6.1
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +6.1
+}}
+
+{{Election box end}}
+
+=== Kalgoorlie ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Kalgoorlie|Kalgoorlie]]
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[John Bowler (politician)|John Bowler]]
+|votes = 3,466
+|percentage = 34.0
+|change = +34.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Nat James
+|votes = 2,540
+|percentage = 24.9
+|change = −26.0
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Tony Crook (politician)|Tony Crook]]
+|votes = 1,942
+|percentage = 19.0
+|change = +19.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Mathew Cuomo
+|votes = 1,790
+|percentage = 17.6
+|change = −19.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Andy Huntley
+|votes = 461
+|percentage = 4.5
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 10,199
+|percentage = 94.4
+|change = −1.5
+}}
+
+{{Election box informal
+|votes = 605
+|percentage = 5.6
+|change = +1.5
+}}
+
+{{Election box turnout
+|votes = 10,804
+|percentage = 76.4
+|change =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[John Bowler (politician)|John Bowler]]
+|votes = 5,462
+|percentage = 53.6
+|change = +53.6
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Tony Crook (politician)|Tony Crook]]
+|votes = 4,731
+|percentage = 46.4
+|change = +46.4
+}}
+
+{{Election box gain AU party
+|winner = Independent
+|loser = Liberal WA
+|swing = N/A
+}}
+
+{{Election box end}}
+
+=== Kimberley ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Kimberley|Kimberley]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Carol Martin (politician)|Carol Martin]]
+|votes = 4,066
+|percentage = 41.2
+|change = −1.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ruth Webb-Smith
+|votes = 2,566
+|percentage = 26.0
+|change = −8.9
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = John McCourt
+|votes = 1,809
+|percentage = 18.3
+|change = +18.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Annabelle Sandes
+|votes = 1,320
+|percentage = 13.4
+|change = +0.1
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = James Ockerby
+|votes = 100
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box formal
+|votes = 9,861
+|percentage = 95.5
+|change =
+}}
+
+{{Election box informal
+|votes = 463
+|percentage = 4.5
+|change =
+}}
+
+{{Election box turnout
+|votes = 10,324
+|percentage = 62.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Carol Martin (politician)|Carol Martin]]
+|votes = 5,587
+|percentage = 56.8
+|change = −0.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ruth Webb-Smith
+|votes = 4,257
+|percentage = 43.2
+|change = +0.1
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −0.1
+}}
+
+{{Election box end}}
+
+=== Kingsley ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Kingsley|Kingsley]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Andrea Mitchell (politician)|Andrea Mitchell]]
+|votes = 9,710
+|percentage = 47.7
+|change = +10.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Judy Hughes]]
+|votes = 7,230
+|percentage = 35.5
+|change = −1.2
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Diana MacTiernan
+|votes = 2,289
+|percentage = 11.3
+|change = +5.3
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Bronwyn Phipson
+|votes = 571
+|percentage = 2.8
+|change = −0.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Frank Hultgren
+|votes = 545
+|percentage = 2.7
+|change = +0.3
+}}
+
+{{Election box formal
+|votes = 20,345
+|percentage = 95.1
+|change = −0.1
+}}
+
+{{Election box informal
+|votes = 1,052
+|percentage = 4.9
+|change = +0.1
+}}
+
+{{Election box turnout
+|votes = 21,397
+|percentage = 90.5
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Andrea Mitchell (politician)|Andrea Mitchell]]
+|votes = 11,085
+|percentage = 54.5
+|change = +4.6
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Judy Hughes]]
+|votes = 9,252
+|percentage = 45.5
+|change = −4.6
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +4.6
+}}
+
+{{Election box end}}
+
+=== Kwinana ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Kwinana|Kwinana]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|votes = 7,990
+|percentage = 42.0
+|change = −17.6
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Carol Adams (politician)|Carol Adams]]
+|votes = 4,364
+|percentage = 23.0
+|change = +23.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Alexander Bellotti
+|votes = 3,590
+|percentage = 18.9
+|change = −3.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Dawn Jecks
+|votes = 2,030
+|percentage = 10.7
+|change = +4.6
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Malcolm George
+|votes = 719
+|percentage = 3.8
+|change = −0.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Peter Lambert
+|votes = 318
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 19,011
+|percentage = 94.3
+|change = +0.5
+}}
+
+{{Election box informal
+|votes = 1,149
+|percentage = 5.7
+|change = −0.5
+}}
+
+{{Election box turnout
+|votes = 20,160
+|percentage = 85.8
+|change =
+}}
+
+{{Election box n2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|votes = 12,845
+|percentage = 67.6
+|change = −1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Alexander Bellotti
+|votes = 6,162
+|percentage = 32.4
+|change = +1.6
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Roger Cook (politician)|Roger Cook]]
+|votes = 9,648
+|percentage = 50.8
+|change = −18.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Carol Adams (politician)|Carol Adams]]
+|votes = 9,348
+|percentage = 49.2
+|change = +49.2
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −18.4
+}}
+
+{{Election box end}}
+
+=== Mandurah ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Mandurah|Mandurah]]<ref>{{cite web|url=http://www.waec.wa.gov.au/elections/state_elections/election_results/2008_State_General_Election/District_of_Mandurah/District_results.php|publisher=Western Australian Electoral Commission|title=2008 State General Election Details: District of Mandurah Results|accessdate=4 December 2011|archive-date=22 March 2012|archive-url=https://web.archive.org/web/20120322105906/http://www.waec.wa.gov.au/elections/state_elections/election_results/2008_State_General_Election/District_of_Mandurah/District_results.php|url-status=dead}}</ref>
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[David Templeman]]
+|votes = 9,188
+|percentage = 52.9
+|change = +0.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Les Atkins
+|votes = 5,922
+|percentage = 34.1
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Clare Nunan
+|votes = 1,067
+|percentage = 6.1
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Rhonda Hamersley
+|votes = 657
+|percentage = 3.8
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Michelle Shave
+|votes = 437
+|percentage = 2.5
+|change = +1.2
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Keith Hallam
+|votes = 98
+|percentage = 0.6
+|change = +0.0
+}}
+
+{{Election box formal
+|votes = 17,369
+|percentage = 94.6
+|change = +0.1
+}}
+
+{{Election box informal
+|votes = 995
+|percentage = 5.4
+|change = −0.1
+}}
+
+{{Election box turnout
+|votes = 18,364
+|percentage = 87.0
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[David Templeman]]
+|votes = 10,494
+|percentage = 60.5
+|change = +2.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Les Atkins
+|votes = 6,864
+|percentage = 39.5
+|change = −2.0
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +2.0
+}}
+
+{{Election box end}}
+
+=== Maylands ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Maylands|Maylands]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|votes = 8,065
+|percentage = 43.7
+|change = −10.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ainslie Gatt
+|votes = 6,270
+|percentage = 33.9
+|change = +7.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Hsien Harper
+|votes = 3,524
+|percentage = 19.1
+|change = +7.2
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Dunstan Hartley
+|votes = 614
+|percentage = 3.3
+|change = −0.4
+}}
+
+{{Election box formal
+|votes = 18,473
+|percentage = 93.7
+|change = −0.6
+}}
+
+{{Election box informal
+|votes = 1,241
+|percentage = 6.3
+|change = +0.6
+}}
+
+{{Election box turnout
+|votes = 19,714
+|percentage = 84.7
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Lisa Baker (Australian politician)|Lisa Baker]]
+|votes = 10,899
+|percentage = 59.0
+|change = −8.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ainslie Gatt
+|votes = 7,572
+|percentage = 41.0
+|change = +8.4
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −8.4
+}}
+
+{{Election box end}}
+
+=== Midland ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Midland|Midland]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Michelle Roberts]]
+|votes = 8,968
+|percentage = 46.8
+|change = −1.8
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Peter McDowell
+|votes = 6,645
+|percentage = 34.7
+|change = +0.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Caz Bowman
+|votes = 2,869
+|percentage = 15.0
+|change = +4.5
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Lukas Butler
+|votes = 687
+|percentage = 3.6
+|change = +0.0
+}}
+
+{{Election box formal
+|votes = 19,169
+|percentage = 93.6
+|change = −0.9
+}}
+
+{{Election box informal
+|votes = 1,304
+|percentage = 6.4
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 20,473
+|percentage = 86.9
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Michelle Roberts]]
+|votes = 11,174
+|percentage = 58.3
+|change = −1.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Peter McDowell
+|votes = 7,977
+|percentage = 41.7
+|change = +1.3
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −1.3
+}}
+
+{{Election box end}}
+
+=== Mindarie ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Mindarie|Mindarie]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[John Quigley (politician)|John Quigley]]
+|votes = 9,288
+|percentage = 48.6
+|change = −1.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Murray McLennan
+|votes = 6,839
+|percentage = 35.8
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Johannes Herrmann
+|votes = 1,949
+|percentage = 10.2
+|change = +4.2
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Daniel Storey
+|votes = 644
+|percentage = 3.4
+|change = +0.0
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Amanda Varley
+|votes = 401
+|percentage = 2.1
+|change = −0.1
+}}
+
+{{Election box formal
+|votes = 19,121
+|percentage = 94.8
+|change = +0.4
+}}
+
+{{Election box informal
+|votes = 1,052
+|percentage = 5.2
+|change = −0.4
+}}
+
+{{Election box turnout
+|votes = 20,173
+|percentage = 85.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[John Quigley (politician)|John Quigley]]
+|votes = 11,184
+|percentage = 58.5
+|change = +1.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Murray McLennan
+|votes = 7,930
+|percentage = 41.5
+|change = −1.6
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +1.6
+}}
+
+{{Election box end}}
+
+=== Moore ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Moore|Moore]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Gary Snook]]
+|votes = 7,556
+|percentage = 40.5
+|change = −2.2
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Grant Woodhams]]
+|votes = 6,025
+|percentage = 32.3
+|change = +9.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Peter Johnson
+|votes = 3,105
+|percentage = 16.7
+|change = −3.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Des Pike
+|votes = 1,157
+|percentage = 6.2
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Boyd Davey
+|votes = 389
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Bernie Wallace
+|votes = 317
+|percentage = 1.7
+|change = −0.2
+}}
+
+{{Election box candidate AU party
+|party = 
+|candidate = David Shier
+|votes = 49
+|percentage = 0.3
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Norman Gay
+|votes = 45
+|percentage = 0.2
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 18,643
+|percentage = 95.3
+|change = +0.4
+}}
+
+{{Election box informal
+|votes = 918
+|percentage = 4.7
+|change = −0.4
+}}
+
+{{Election box turnout
+|votes = 19,561
+|percentage = 87.8
+|change =
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Grant Woodhams]]
+|votes = 9,884
+|percentage = 53.1
+|change = +5.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Gary Snook]]
+|votes = 8,742
+|percentage = 46.9
+|change = −5.9
+}}
+
+{{Election box gain AU party
+|winner = WA Nationals
+|loser = Liberal WA
+|swing = +5.9
+}}
+
+{{Election box end}}
+
+=== Morley ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Morley|Morley]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Reece Whitby]]
+|votes = 7,010
+|percentage = 35.7
+|change = −15.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Britza]]
+|votes = 6,797
+|percentage = 34.7
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[John D'Orazio]]
+|votes = 3,145
+|percentage = 16.0
+|change = +16.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Sally Palmer
+|votes = 1,687
+|percentage = 8.6
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Andrew Partington
+|votes = 635
+|percentage = 3.2
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Azeem Shah
+|votes = 337
+|percentage = 1.7
+|change = +1.7
+}}
+
+{{Election box formal
+|votes = 19,611
+|percentage = 93.6
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 1,340
+|percentage = 6.4
+|change = −0.3
+}}
+
+{{Election box turnout
+|votes = 20,951
+|percentage = 89.2
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Ian Britza]]
+|votes = 9,969
+|percentage = 50.9
+|change = +10.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Reece Whitby]]
+|votes = 9,629
+|percentage = 49.1
+|change = −10.8
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +10.8
+}}
+
+{{Election box end}}
+
+=== Mount Lawley ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Mount Lawley|Mount Lawley]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Michael Sutherland]]
+|votes = 8,607
+|percentage = 46.4
+|change = +8.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Karen Brown
+|votes = 6,487
+|percentage = 35.0
+|change = −10.5
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Chris Dickinson
+|votes = 2,639
+|percentage = 14.2
+|change = +4.9
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Paul Connelly
+|votes = 516
+|percentage = 2.8
+|change = +0.0
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Kay Warwick
+|votes = 305
+|percentage = 1.6
+|change = +0.1
+}}
+
+{{Election box formal
+|votes = 18,554
+|percentage = 94.6
+|change =
+}}
+
+{{Election box informal
+|votes = 1,049
+|percentage = 5.4
+|change =
+}}
+
+{{Election box turnout
+|votes = 19,603
+|percentage = 85.7
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Michael Sutherland]]
+|votes = 9,680
+|percentage = 52.2
+|change = +8.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Karen Brown
+|votes = 8,865
+|percentage = 47.8
+|change = −8.1
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +8.1
+}}
+
+{{Election box end}}
+
+=== Murray-Wellington ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Murray-Wellington|Murray-Wellington]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Murray Cowper]]
+|votes = 8,713
+|percentage = 44.4
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Anthony Marinovich
+|votes = 5,824
+|percentage = 29.6
+|change = −5.7
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Michael Rose
+|votes = 1,643
+|percentage = 8.4
+|change = +0.8
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Deni Fuller
+|votes = 1,374
+|percentage = 7.0
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = David Bolt
+|votes = 1,232
+|percentage = 6.3
+|change = +4.7
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Vivian Hill
+|votes = 415
+|percentage = 2.1
+|change = +0.2
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Alycia Bermingham
+|votes = 216
+|percentage = 1.1
+|change = +1.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kevin Cloghan
+|votes = 143
+|percentage = 0.7
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Brian McCarthy
+|votes = 85
+|percentage = 0.4
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 19,645
+|percentage = 94.1
+|change = −0.4
+}}
+
+{{Election box informal
+|votes = 1,234
+|percentage = 5.9
+|change = +0.4
+}}
+
+{{Election box turnout
+|votes = 20,879
+|percentage = 87.8
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Murray Cowper]]
+|votes = 11,467
+|percentage = 58.4
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Anthony Marinovich
+|votes = 8,154
+|percentage = 41.6
+|change = −2.4
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +2.4
+}}
+
+{{Election box end}}
+
+=== Nedlands ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Nedlands|Nedlands]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Bill Marmion]]
+|party = Liberal WA
+|votes = 8,889
+|percentage = 45.5
+|change = −8.3
+}}
+
+{{Election box candidate AU party|
+|candidate = [[Sue Walker (politician)|Sue Walker]]
+|party = Independent
+|votes = 4,449
+|percentage = 22.8
+|change = +22.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Colin Cochrane
+|party = Labor WA
+|votes = 3,098
+|percentage = 15.8
+|change = −10.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Lee Hemsley
+|party = Greens WA
+|votes = 2,754
+|percentage = 14.1
+|change = −1.8
+}}
+
+{{Election box candidate AU party|
+|candidate = Gail Forder
+|party = Christian Democrats
+|votes = 233
+|percentage = 1.2
+|change = −1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Brian Langenberg
+|party = Family First
+|votes = 131
+|percentage = 0.7
+|change = −1.0
+}}
+
+{{Election box formal|
+|votes = 19,554
+|percentage = 96.8
+|change = +0.3
+}}
+
+{{Election box informal|
+|votes = 656
+|percentage = 3.2
+|change = −0.3
+}}
+
+{{Election box turnout|
+  |votes      = 20,210
+  |percentage = 85.51
+  |change     = −3.7
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = [[Bill Marmion]]
+|votes = 14,533
+|percentage = 52.5
+|change = −7.6
+}}
+
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Sue Walker (politician)|Sue Walker]]
+|votes = 10,388
+|percentage = 47.5
+|change = +47.5
+}}
+
+{{Election box hold AU party|
+  |winner     = Liberal WA
+  |swing      = N/A
+}}
+
+{{Election box end}}
+
+=== Nollamara ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Nollamara|Nollamara]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Janine Freeman]]
+|votes = 9,427
+|percentage = 51.2
+|change = −4.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Trent Charlton-Maughan
+|votes = 5,678
+|percentage = 30.8
+|change = +7.0
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Glen George
+|votes = 2,459
+|percentage = 13.3
+|change = +7.9
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Marty Firth
+|votes = 863
+|percentage = 4.7
+|change = +1.6
+}}
+
+{{Election box formal
+|votes = 18,427
+|percentage = 92.1
+|change = +0.9
+}}
+
+{{Election box informal
+|votes = 1,587
+|percentage = 7.9
+|change = −0.9
+}}
+
+{{Election box turnout
+|votes = 20,014
+|percentage = 84.9
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Janine Freeman]]
+|votes = 11,552
+|percentage = 62.7
+|change = −6.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Trent Charlton-Maughan
+|votes = 6,860
+|percentage = 37.3
+|change = +6.5
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −6.5
+}}
+
+{{Election box end}}
+
+=== North West ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of North West|North West]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Vince Catania]]
+|votes = 4,161
+|percentage = 36.2
+|change = −7.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Rod Sweetman]]
+|votes = 3,071
+|percentage = 26.7
+|change = −10.4
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = Tom Day
+|votes = 2,609
+|percentage = 22.7
+|change = +22.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Peter Shaw
+|votes = 840
+|percentage = 7.3
+|change = +2.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lex Fullarton
+|votes = 828
+|percentage = 7.2
+|change = −3.0
+}}
+
+{{Election box formal
+|votes = 11,509
+|percentage = 95.7
+|change = +0.4
+}}
+
+{{Election box informal
+|votes = 520
+|percentage = 4.3
+|change = −0.4
+}}
+
+{{Election box turnout
+|votes = 12,029
+|percentage = 75.4
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Vince Catania]]
+|votes = 6,103
+|percentage = 53.1
+|change = +0.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Rod Sweetman]]
+|votes = 5,384
+|percentage = 46.9
+|change = +0.0
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +0.0
+}}
+
+{{Election box end}}
+
+=== Ocean Reef ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Ocean Reef|Ocean Reef]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Albert Jacob]]
+|votes = 9,163
+|percentage = 47.7
+|change = +5.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Louise Durack
+|votes = 7,056
+|percentage = 36.7
+|change = −7.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Justin Wood
+|votes = 2,001
+|percentage = 10.4
+|change = +3.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Frederick Hay
+|votes = 543
+|percentage = 2.8
+|change = −0.6
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Kevin Mullen
+|votes = 438
+|percentage = 2.3
+|change = +0.2
+}}
+
+{{Election box formal
+|votes = 19,201
+|percentage = 95.0
+|change = −0.2
+}}
+
+{{Election box informal
+|votes = 1,020
+|percentage = 5.0
+|change = +0.2
+}}
+
+{{Election box turnout
+|votes = 20,221
+|percentage = 87.7
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Albert Jacob]]
+|votes = 10,445
+|percentage = 54.4
+|change = +6.0
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Louise Durack
+|votes = 8,747
+|percentage = 45.6
+|change = −6.0
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +6.0
+}}
+
+{{Election box end}}
+
+=== Perth ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Perth|Perth]]
+}}
+{{Election box candidate AU party|
+|candidate = [[John Hyde (Australian state politician)|John Hyde]]
+|party = Labor WA
+|votes = 7,724
+|percentage = 41.00
+|change = –7.01
+}}
+
+{{Election box candidate AU party|
+|candidate = Chris Edwards
+|party = Liberal WA
+|votes = 6,907
+|percentage = 36.67
+|change = +2.82
+}}
+
+{{Election box candidate AU party|
+|candidate = Jonathan Hallett
+|party = Greens WA
+|votes = 3,631
+|percentage = 19.28
+|change = +6.47
+}}
+
+{{Election box candidate AU party|
+|candidate = Guennadi Moukine
+|party = Christian Democrats
+|votes = 576
+|percentage = 3.06
+|change = +0.49
+}}
+
+{{Election box formal|
+|votes = 18,837
+|percentage = 94.90
+|change = +0.01
+}}
+
+{{Election box informal|
+|votes = 1,013
+|percentage = 5.10
+|change = –0.01
+}}
+
+{{Election box turnout|
+  |votes      = 19,850
+  |percentage = 81.42
+  |change     = –6.36
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[John Hyde (Australian state politician)|John Hyde]]
+|votes = 10,899
+|percentage = 57.84
+|change = –2.96
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = Chris Edwards
+|votes = 7,937
+|percentage = 42.16
+|change = +2.96
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = –2.96
+}}
+
+{{Election box end}}
+
+=== Pilbara ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Pilbara|Pilbara]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Tom Stephens]]
+|party = Labor WA
+|votes = 3,336
+|percentage = 44.4
+|change = −4.4
+}}
+
+{{Election box candidate AU party|
+|candidate = Alan Cochrane
+|party = WA Nationals
+|votes = 1,724
+|percentage = 22.9
+|change = +22.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Rosie Vrancic
+|party = Liberal WA
+|votes = 1,321
+|percentage = 17.6
+|change = −14.2
+}}
+
+{{Election box candidate AU party|
+|candidate = Kelly Howlett
+|party = Greens WA
+|votes = 724
+|percentage = 9.6
+|change = +0.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Joan Foley
+|party = Family First
+|votes = 412
+|percentage = 5.5
+|change = +5.5
+}}
+
+{{Election box formal|
+|votes = 7,517
+|percentage = 94.8
+|change = −0.2
+}}
+
+{{Election box informal|
+|votes = 409
+|percentage = 5.2
+|change = +0.2
+}}
+
+{{Election box turnout|
+  |votes      = 7,926
+  |percentage = 69.2
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|candidate = [[Tom Stephens]]
+|party = Labor WA
+|votes = 4,024
+|percentage = 53.6
+|change = −6.9
+}}
+
+{{Election box candidate AU party|
+|candidate = Alan Cochrane
+|party = WA Nationals
+|votes = 3,490
+|percentage = 46.4
+|change = +46.4
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = −6.9
+}}
+
+{{Election box end}}
+
+=== Riverton ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Riverton|Riverton]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Mike Nahan]]
+|votes = 8,002
+|percentage = 41.3
+|change = +1.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony McRae (politician)|Tony McRae]]
+|votes = 7,722
+|percentage = 39.9
+|change = −4.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Sol Hanna
+|votes = 2,037
+|percentage = 10.5
+|change = +4.6
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Daniel Ossevoort
+|votes = 652
+|percentage = 3.4
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Joy Drennan
+|votes = 548
+|percentage = 2.8
+|change = +0.3
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Christopher Boots
+|votes = 403
+|percentage = 2.1
+|change = +2.1
+}}
+
+{{Election box formal
+|votes = 19,364
+|percentage = 95.1
+|change = +0.3
+}}
+
+{{Election box informal
+|votes = 1,004
+|percentage = 4.9
+|change = −0.3
+}}
+
+{{Election box turnout
+|votes = 20,368
+|percentage = 89.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Mike Nahan]]
+|votes = 9,708
+|percentage = 50.2
+|change = +2.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Tony McRae (politician)|Tony McRae]]
+|votes = 9,644
+|percentage = 49.8
+|change = −2.2
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +2.2
+}}
+
+{{Election box end}}
+
+=== Rockingham ===
+
+{{Election box begin |
+|title=[[2008 Western Australian state election]]: [[Electoral district of Rockingham|Rockingham]]
+}}
+{{Election box candidate AU party|
+|candidate = [[Mark McGowan]]
+|party = Labor WA
+|votes = 9,559
+|percentage = 51.2
+|change = −4.1
+}}
+
+{{Election box candidate AU party|
+|candidate = David Simpson
+|party = Liberal WA
+|votes = 6,371
+|percentage = 34.1
+|change = +1.3
+}}
+
+{{Election box candidate AU party|
+|candidate = James Mumme
+|party = Greens WA
+|votes = 2,432
+|percentage = 13.0
+|change = +8.3
+}}
+
+{{Election box candidate AU party|
+|candidate = Rob Totten
+|party = CEC
+|votes = 318
+|percentage = 1.7
+|change = +1.3
+}}
+
+{{Election box formal|
+|votes = 18,680
+|percentage = 94.5
+|change = −0.1
+}}
+
+{{Election box informal|
+|votes = 1,097
+|percentage = 5.5
+|change = +0.1
+}}
+
+{{Election box turnout|
+  |votes      = 19,777
+  |percentage = 86.4
+  |change     = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party|
+|party = Labor WA
+|candidate = [[Mark McGowan]]
+|votes = 11,321
+|percentage = 60.6
+|change = −0.7
+}}
+
+{{Election box candidate AU party|
+|party = Liberal WA
+|candidate = David Simpson
+|votes = 7,355
+|percentage = 39.4
+|change = +0.7
+}}
+
+{{Election box hold AU party|
+  |winner     = Labor WA
+  |swing      = −0.7
+}}
+
+{{Election box end}}
+
+=== Scarborough ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Scarborough|Scarborough]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Liza Harvey]]
+|votes = 8,374
+|percentage = 44.9
+|change = +14.2
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Scott Blackwell
+|votes = 5,622
+|percentage = 30.1
+|change = −2.3
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Sonja Lundie-Jenkins
+|votes = 2,338
+|percentage = 12.5
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Elizabeth Re
+|votes = 1,707
+|percentage = 9.1
+|change = +9.1
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Jennifer Whately
+|votes = 400
+|percentage = 2.1
+|change = −1.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Jim McCourt
+|votes = 223
+|percentage = 1.2
+|change = +1.2
+}}
+
+{{Election box formal
+|votes = 18,664
+|percentage = 95.0
+|change = −0.6
+}}
+
+{{Election box informal
+|votes = 972
+|percentage = 5.0
+|change = +0.6
+}}
+
+{{Election box turnout
+|votes = 19,636
+|percentage = 83.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Liza Harvey]]
+|votes = 10,290
+|percentage = 55.2
+|change = +2.6
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Scott Blackwell
+|votes = 8,360
+|percentage = 44.8
+|change = −2.6
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +2.6
+}}
+
+{{Election box end}}
+
+=== South Perth ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of South Perth|South Perth]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John McGrath (Western Australian politician)|John McGrath]]
+|votes = 10,136
+|percentage = 52.9
+|change = +7.5
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Leena Michael
+|votes = 4,594
+|percentage = 24.0
+|change = −8.5
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Ros Harman
+|votes = 2,016
+|percentage = 10.5
+|change = +2.1
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jim Grayden
+|votes = 1,767
+|percentage = 9.2
+|change = −1.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Karen McDonald
+|votes = 473
+|percentage = 2.5
+|change = +2.5
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Frank Hough]]
+|votes = 184
+|percentage = 1.0
+|change = +1.0
+}}
+
+{{Election box formal
+|votes = 19,170
+|percentage = 95.7
+|change = −0.9
+}}
+
+{{Election box informal
+|votes = 858
+|percentage = 4.3
+|change = +0.9
+}}
+
+{{Election box turnout
+|votes = 20,028
+|percentage = 85.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[John McGrath (Western Australian politician)|John McGrath]]
+|votes = 12,310
+|percentage = 64.3
+|change = +6.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Leena Michael
+|votes = 6,845
+|percentage = 35.7
+|change = −6.9
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +6.9
+}}
+
+{{Election box end}}
+
+=== Southern River ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Southern River|Southern River]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Peter Abetz]]
+|votes = 9,382
+|percentage = 45.0
+|change = +7.4
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Paul Andrews (Australian politician)|Paul Andrews]]
+|votes = 8,119
+|percentage = 39.0
+|change = −8.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Nicola Wiseman
+|votes = 2,149
+|percentage = 10.3
+|change = +5.5
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Renise Judge
+|votes = 648
+|percentage = 3.1
+|change = −0.7
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Scott Kuipers
+|votes = 534
+|percentage = 2.6
+|change = −0.4
+}}
+
+{{Election box formal
+|votes = 20,832
+|percentage = 94.1
+|change = −0.7
+}}
+
+{{Election box informal
+|votes = 1,299
+|percentage = 5.9
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 22,131
+|percentage = 89.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Peter Abetz]]
+|votes = 10,759
+|percentage = 51.6
+|change = +6.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Paul Andrews (Australian politician)|Paul Andrews]]
+|votes = 10,073
+|percentage = 48.4
+|change = −6.8
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +6.8
+}}
+
+{{Election box end}}
+
+=== Swan Hills ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Swan Hills|Swan Hills]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Frank Alban]]
+|votes = 9,589
+|percentage = 45.5
+|change = +6.3
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Graham Giffard]]
+|votes = 7,183
+|percentage = 34.1
+|change = −11.1
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Jenni Bowman
+|votes = 3,009
+|percentage = 14.3
+|change = +7.3
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Craig Watson
+|votes = 734
+|percentage = 3.5
+|change = +1.9
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Keith Blok
+|votes = 540
+|percentage = 2.6
+|change = +0.1
+}}
+
+{{Election box formal
+|votes = 21,055
+|percentage = 94.8
+|change = −0.6
+}}
+
+{{Election box informal
+|votes = 1,158
+|percentage = 5.2
+|change = +0.6
+}}
+
+{{Election box turnout
+|votes = 22,213
+|percentage = 89.6
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Frank Alban]]
+|votes = 11,268
+|percentage = 53.5
+|change = +7.1
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Graham Giffard]]
+|votes = 9,777
+|percentage = 46.5
+|change = −7.1
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +7.1
+}}
+
+{{Election box end}}
+
+=== Vasse ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Vasse|Vasse]]
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Troy Buswell]]
+|votes = 11,306
+|percentage = 55.5
+|change = +14.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Marilyn Elson
+|votes = 4,427
+|percentage = 21.8
+|change = −0.8
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Mitchella Hutchins
+|votes = 3,653
+|percentage = 17.9
+|change = +8.3
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Gail Gifford
+|votes = 967
+|percentage = 4.8
+|change = +3.6
+}}
+
+{{Election box formal
+|votes = 20,653
+|percentage = 95.6
+|change = +0.1
+}}
+
+{{Election box informal
+|votes = 947
+|percentage = 4.4
+|change = −0.1
+}}
+
+{{Election box turnout
+|votes = 21,300
+|percentage = 87.8
+|change = 
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Troy Buswell]]
+|votes = 12,913
+|percentage = 63.5
+|change = +3.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Marilyn Elson
+|votes = 7,423
+|percentage = 36.5
+|change = −3.9
+}}
+
+{{Election box hold AU party
+|winner = Liberal WA
+|swing = +3.9
+}}
+
+{{Election box end}}
+
+=== Victoria Park ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Victoria Park|Victoria Park]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Ben Wyatt (politician)|Ben Wyatt]]
+|votes = 9,137
+|percentage = 46.8
+|change = −2.3
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ben Travia
+|votes = 6,723
+|percentage = 34.4
+|change = +4.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Kim Lisson
+|votes = 2,726
+|percentage = 13.9
+|change = +4.6
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Saskia Matthews
+|votes = 490
+|percentage = 2.5
+|change = −0.4
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = James Olsen
+|votes = 468
+|percentage = 2.4
+|change = +2.4
+}}
+
+{{Election box formal
+|votes = 19,544
+|percentage = 95.2
+|change = +0.1
+}}
+
+{{Election box informal
+|votes = 979
+|percentage = 4.8
+|change = −0.1
+}}
+
+{{Election box turnout
+|votes = 20,523
+|percentage = 84.8
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Ben Wyatt (politician)|Ben Wyatt]]
+|votes = 11,523
+|percentage = 59.0
+|change = −4.7
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Ben Travia
+|votes = 8,012
+|percentage = 41.0
+|change = +4.7
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −4.7
+}}
+
+{{Election box end}}
+
+=== Wagin ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Wagin|Wagin]]
+}}
+
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Terry Waldron]]
+|votes = 11,155
+|percentage = 63.0
+|change = −1.0
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Steve Martin (Western Australian politician)|Steve Martin]]
+|votes = 3,254
+|percentage = 18.4
+|change = +9.8
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = Douglas Melville
+|votes = 1,839
+|percentage = 10.4
+|change = −4.2
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Jacky Young
+|votes = 677
+|percentage = 3.8
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Adrian Price
+|votes = 615
+|percentage = 3.5
+|change = −0.1
+}}
+
+{{Election box candidate AU party
+|party = CEC
+|candidate = Jean Robinson
+|votes = 163
+|percentage = 0.9
+|change = −0.7
+}}
+
+{{Election box formal
+|votes = 17,703
+|percentage = 96.8
+|change = +1.1
+}}
+
+{{Election box informal
+|votes = 593
+|percentage = 3.2
+|change = −1.1
+}}
+
+{{Election box turnout
+|votes = 18,296
+|percentage = 89.8
+|change = 
+}}
+
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = WA Nationals
+|candidate = [[Terry Waldron]]
+|votes = 13,640
+|percentage = 77.1
+|change = −2.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Steve Martin (Western Australian politician)|Steve Martin]]
+|votes = 4,045
+|percentage = 22.9
+|change = +22.9
+}}
+
+{{Election box hold AU party
+|winner = WA Nationals
+|swing = −2.6
+}}
+
+{{Election box end}}
+
+=== Wanneroo ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Wanneroo|Wanneroo]]
+}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|votes = 9,849
+|percentage = 43.7
+|change = +7.7
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Dianne Guise]]
+|votes = 8,990
+|percentage = 39.9
+|change = −9.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Heather Aquilina
+|votes = 1,974
+|percentage = 8.8
+|change = +4.1
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Rod Grasso
+|votes = 640
+|percentage = 2.8
+|change = −1.2
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Mary Birch
+|votes = 599
+|percentage = 2.7
+|change = +0.4
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Russell Sewell
+|votes = 496
+|percentage = 2.2
+|change = +2.2
+}}
+
+{{Election box formal
+|votes = 22,548
+|percentage = 94.9
+|change = +0.2
+}}
+
+{{Election box informal
+|votes = 1,223
+|percentage = 5.1
+|change = −0.2
+}}
+
+{{Election box turnout
+|votes = 23,771
+|percentage = 88.9
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Paul Miles (politician)|Paul Miles]]
+|votes = 11,429
+|percentage = 50.7
+|change = +6.9
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Dianne Guise]]
+|votes = 11,107
+|percentage = 49.3
+|change = −6.9
+}}
+
+{{Election box gain AU party
+|winner = Liberal WA
+|loser = Labor WA
+|swing = +6.9
+}}
+
+{{Election box end}}
+
+=== Warnbro ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Warnbro|Warnbro]]
+}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Paul Papalia]]
+|votes = 9,666
+|percentage = 48.5
+|change = −4.4
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Shane Bathgate
+|votes = 6,412
+|percentage = 32.1
+|change = +0.7
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Colin Booth
+|votes = 2,414
+|percentage = 12.1
+|change = +5.7
+}}
+
+{{Election box candidate AU party
+|party = Family First
+|candidate = Matt Pollock
+|votes = 1,457
+|percentage = 7.3
+|change = +4.3
+}}
+
+{{Election box formal
+|votes = 19,949
+|percentage = 94.9
+|change = −0.1
+}}
+
+{{Election box informal
+|votes = 1,066
+|percentage = 5.1
+|change = +0.1
+}}
+
+{{Election box turnout
+|votes = 21,015
+|percentage = 86.3
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Paul Papalia]]
+|votes = 11,907
+|percentage = 59.7
+|change = −1.5
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Shane Bathgate
+|votes = 8,039
+|percentage = 40.3
+|change = +1.5
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −1.5
+}}
+
+{{Election box end}}
+
+=== West Swan ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of West Swan|West Swan]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Rita Saffioti]]
+|votes = 8,612
+|percentage = 46.2
+|change = −7.1
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Rod Henderson
+|votes = 7,017
+|percentage = 37.6
+|change = +5.9
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Michael Boswell
+|votes = 1,676
+|percentage = 9.0
+|change = +3.9
+}}
+
+{{Election box candidate AU party
+|party = Christian Democrats
+|candidate = Barbara Butler
+|votes = 872
+|percentage = 4.7
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Independent
+|candidate = Chris Fayle
+|votes = 483
+|percentage = 2.6
+|change = +2.6
+}}
+
+{{Election box formal
+|votes = 18,660
+|percentage = 93.7
+|change = −0.7
+}}
+
+{{Election box informal
+|votes = 1,246
+|percentage = 6.3
+|change = +0.7
+}}
+
+{{Election box turnout
+|votes = 19,906
+|percentage = 89.0
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Rita Saffioti]]
+|votes = 10,156
+|percentage = 54.4
+|change = −6.2
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = Rod Henderson
+|votes = 8,497
+|percentage = 45.6
+|change = +6.2
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = −6.2
+}}
+
+{{Election box end}}
+
+=== Willagee ===
+
+{{Election box begin
+|title = [[2008 Western Australian state election]]: [[Electoral district of Willagee|Willagee]]
+}}
+
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Alan Carpenter]]
+|votes = 9,718
+|percentage = 51.7
+|change = +3.6
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Matt Taylor (politician)|Matt Taylor]]
+|votes = 5,820
+|percentage = 30.9
+|change = +5.6
+}}
+
+{{Election box candidate AU party
+|party = Greens WA
+|candidate = Robert Delves
+|votes = 3,277
+|percentage = 17.4
+|change = +8.4
+}}
+
+{{Election box formal
+|votes = 18,815
+|percentage = 93.3
+|change = +0.6
+}}
+
+{{Election box informal
+|votes = 1,350
+|percentage = 6.7
+|change = −0.6
+}}
+
+{{Election box turnout
+|votes = 20,165
+|percentage = 86.1
+|change =
+}}
+
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor WA
+|candidate = [[Alan Carpenter]]
+|votes = 12,150
+|percentage = 64.6
+|change = +0.9
+}}
+
+{{Election box candidate AU party
+|party = Liberal WA
+|candidate = [[Matt Taylor (politician)|Matt Taylor]]
+|votes = 6,664
+|percentage = 35.4
+|change = −0.9
+}}
+
+{{Election box hold AU party
+|winner = Labor WA
+|swing = +0.9
+}}
+
+{{Election box end}}
+
+== See also ==
+
+* [[Results of the Western Australian state election, 2008 (Legislative Council)]]
+* [[2008 Western Australian state election]]
+* [[Candidates of the Western Australian state election, 2008]]
+* [[Members of the Western Australian Legislative Assembly, 2008–2013]]
+
+== References ==
+
+{{Reflist|colwidth=30em}}
+
+[[Category:Results of Western Australian elections]]
+[[Category:2008 elections in Australia]]

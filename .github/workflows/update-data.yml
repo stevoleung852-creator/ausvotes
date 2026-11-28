@@ -1,0 +1,72 @@
+# Rebuilds the VoteMap data site and publishes it to GitHub Pages.
+#  - every 10 minutes: re-download the live Victorian count from the VEC (one fetch serves every app user)
+#  - daily (03:00 Melbourne time): also re-download They Vote For You voting records and commit them
+# Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia), GUARDIAN_KEY (Guardian Open Platform).
+# When the live count is finished, delete the */10 schedule line to stop polling the VEC.
+name: Update data
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+    - cron: "0 16 * * *"   # 16:00 UTC = 03:00 AEDT
+  workflow_dispatch:
+    inputs:
+      policies:
+        description: "Also refresh voting records"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Decide what to refresh
+        id: what
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 16 * * *" ] || [ "${{ inputs.policies }}" = "true" ]; then
+            echo "policies=--fetch-policies" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build site
+        env:
+          TVFY_KEY: ${{ secrets.TVFY_KEY }}
+          OA_KEY: ${{ secrets.OA_KEY }}
+          GUARDIAN_KEY: ${{ secrets.GUARDIAN_KEY }}
+        run: python3 -I tools/publish.py --fetch-live ${{ steps.what.outputs.policies }}
+
+      - name: Commit refreshed voting records
+        if: steps.what.outputs.policies != ''
+        run: |
+          git config user.name "votemap-bot"
+          git config user.email "votemap-bot@users.noreply.github.com"
+          git add data-raw/tvfy data-raw/oa data-raw/guardian
+          git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts and news links" && git push)
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

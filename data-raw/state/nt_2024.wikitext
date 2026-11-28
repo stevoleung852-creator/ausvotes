@@ -1,0 +1,1582 @@
+{{Short description|none}}
+{{EngvarB|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+This is a list of [[Electoral divisions of the Northern Territory|electoral division]] results from the [[2024 Northern Territory general election]].<ref>{{cite web |last1=Bowles |first1=Annabel |title=2024 NT election results: How each electorate voted and which candidates won |url=https://www.abc.net.au/news/2024-08-26/nt-election-results-electorate-seat-candidates/104252768 |publisher=ABC News |access-date=9 February 2026 |archive-url=https://web.archive.org/web/20250824083906/https://www.abc.net.au/news/2024-08-26/nt-election-results-electorate-seat-candidates/104252768 |archive-date=24 August 2025 |date=26 August 2024}}</ref>
+
+==Results summary==
+{{excerpt|2024 Northern Territory general election|section=Results summary}}
+
+==Results by electoral division==
+===Arafura===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Arafura|Arafura]]}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Manuel Brown]]
+ |votes      = 1,887
+ |percentage = 69.7
+ |change     = +20.7
+}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Yanja Thompson
+ |votes      = 821
+ |percentage = 30.3
+ |change     = −9.8
+}}
+{{Election box formal
+ |votes      = 2,708
+ |percentage = 97.9
+ |change     = +3.1
+}}
+{{Election box informal
+ |votes      = 57
+ |percentage = 2.1
+ |change     = -3.1
+}}
+{{Election box turnout
+ |votes      = 2,765
+ |percentage = 44.6
+ |change     = -8.1
+}}
+{{Election box hold AU party
+ |winner     = Labor NT
+ |swing      = +16.1
+}}
+{{Election box end}}
+
+===Araluen===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Araluen|Araluen]]}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = [[Robyn Lambley]]
+ |votes      = 1,638
+ |percentage = 40.7
+ |change     = +11.5
+}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Sean Heenan
+ |votes      = 1,062
+ |percentage = 26.4
+ |change     = −11.6
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Hugo Wells
+ |votes      = 666
+ |percentage = 16.6
+ |change     = +6.1
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Gagandeep Sodhi
+ |votes      = 536
+ |percentage = 13.3
+ |change     = −4.7
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Wayne Wright
+ |votes      = 119
+ |percentage = 3.0
+ |change     = +1.4
+}}
+{{Election box formal
+ |votes      = 4,021
+ |percentage = 96.5
+ |change     = −0.0
+}}
+{{Election box informal
+ |votes      = 144
+ |percentage = 3.5
+ |change     = +0.0
+}}
+{{Election box turnout
+ |votes      = 4,165
+ |percentage = 70.7
+ |change     = -8.0
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref>{{cite web |title=NT2024 – Analysis of the Northern Territory Election |url=https://antonygreen.com.au/nt2024-analysis-of-the-northern-territory-election/ |publisher=Antony Green's Election Blog |access-date=9 February 2026 |archive-url=https://web.archive.org/web/20260209022910/https://antonygreen.com.au/nt2024-analysis-of-the-northern-territory-election/ |archive-date=9 February 2026 |date=17 December 2024}}</ref><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Sean Heenan
+  |votes      = 2,481
+  |percentage = 61.7
+  |change     = -0.9
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Gagandeep Sodhi
+  |votes      = 1,540
+  |percentage = 38.3
+  |change     = +0.9
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = [[Robyn Lambley]]
+  |votes      = 2,603
+  |percentage = 64.7
+  |change     = +14.3
+}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Sean Heenan
+ |votes      = 1,418
+ |percentage = 35.3
+ |change     = −14.3
+}}
+{{Election box hold AU party
+ |winner     = Independent
+ |swing      = +14.3
+}}
+{{Election box end}}
+
+===Arnhem===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Arnhem|Arnhem]]}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Selena Uibo]]
+ |votes      = 2,162
+ |percentage = 64.3
+ |change     = +22.6
+}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Ian Mongunu Gumbula
+ |votes      = 1,202
+ |percentage = 35.7
+ |change     = +20.4
+}}
+{{Election box formal
+ |votes      = 3,364
+ |percentage = 97.3
+ |change     = 
+}}
+{{Election box informal
+ |votes      = 92
+ |percentage = 2.7
+ |change     = 
+}}
+{{Election box turnout
+ |votes      = 3,456
+ |percentage = 52.0
+ |change     = 
+}}
+{{Election box hold AU party
+ |winner     = Labor NT
+ |swing      = −3.3
+}}
+{{Election box end}}
+
+===Barkly===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Barkly|Barkly]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Steve Edgington]]
+ |votes      = 1,571
+ |percentage = 51.9
+ |change     = +10.9
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Lizzie Hogan
+ |votes      = 1,454
+ |percentage = 48.1
+ |change     = +10.0
+}}
+{{Election box formal
+ |votes      = 3,017
+ |percentage = 97.6
+ |change     = +1.9
+}}
+{{Election box informal
+ |votes      = 75
+ |percentage = 2.4
+ |change     = −1.9
+}}
+{{Election box turnout
+ |votes      = 3,100
+ |percentage = 50.7
+ |change     = 
+}}
+{{Election box hold AU party
+ |winner     = CLP
+ |swing      = +1.7
+}}
+{{Election box end}}
+
+===Blain===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Blain|Blain]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Matthew Kerle]]
+ |votes      = 1,895
+ |percentage = 46.5
+ |change     = +12.9
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = [[Mark Turner (politician)|Mark Turner]]
+ |votes      = 1,584
+ |percentage = 38.9
+ |change     = +38.9
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Danielle Eveleigh
+ |votes      = 596
+ |percentage = 14.6
+ |change     = −25.9
+}}
+{{Election box formal
+ |votes      = 4,075
+ |percentage = 96.2
+ |change     = −0.1
+}}
+{{Election box informal
+ |votes      = 161
+ |percentage = 3.8
+ |change     = +0.1
+}}
+{{Election box turnout
+ |votes      = 4,236
+ |percentage = 65.8
+ |change     = 
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Matthew Kerle]]
+  |votes      = 2,938
+  |percentage = 72.1
+  |change     = +23.4
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Danielle Eveleigh
+  |votes      = 1,137
+  |percentage = 27.9
+  |change     = -23.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Matthew Kerle]]
+ |votes      = 2,106
+ |percentage = 52.0
+ |change     = +2.2
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = [[Mark Turner (politician)|Mark Turner]]
+ |votes      = 1,946
+ |percentage = 48.0
+ |change     = +48.0
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +3.3
+}}
+{{Election box end}}
+
+===Braitling===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Braitling|Braitling]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Joshua Burgoyne]]
+ |votes      = 2,101
+ |percentage = 50.0
+ |change     = +14.8
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = [[Asta Hill]]
+ |votes      = 1,627
+ |percentage = 38.8
+ |change     = +30.1
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Allison Bitar
+ |votes      = 469
+ |percentage = 11.2
+ |change     = −11.4
+}}
+{{Election box formal
+ |votes      = 4,198
+ |percentage = 97.4
+ |change     = −0.5
+}}
+{{Election box informal
+ |votes      = 111
+ |percentage = 2.6
+ |change     = −0.5
+}}
+{{Election box turnout
+ |votes      = 4,309
+ |percentage = 70.4
+ |change     = 
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Joshua Burgoyne]]
+  |votes      = 2,445
+  |percentage = 58.2
+  |change     = +7.0
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Allison Bitar
+  |votes      = 1,753
+  |percentage = 41.8
+  |change     = -7.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Joshua Burgoyne]]
+ |votes      = 2,261
+ |percentage = 53.9
+ |change     = +2.5
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = [[Asta Hill]]
+ |votes      = 1,937
+ |percentage = 46.1
+ |change     = +46.1
+}}
+{{Election box hold AU party
+ |winner     = CLP
+ |swing      = +2.6
+}}
+{{Election box end}}
+
+===Brennan===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Brennan|Brennan]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Marie-Clare Boothby]]
+ |votes      = 3,529
+ |percentage = 73.9
+ |change     = +31.5
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Tony Sievers]]
+ |votes      = 1,246
+ |percentage = 26.1
+ |change     = −13.8
+}}
+{{Election box formal
+ |votes      = 4,775
+ |percentage = 97.3
+ |change     = +0.2
+}}
+{{Election box informal
+ |votes      = 132
+ |percentage = 2.7
+ |change     = −0.2
+}}
+{{Election box turnout
+ |votes      = 4,907
+ |percentage = 78.7
+ |change     = 
+}}
+{{Election box hold AU party
+ |winner     = CLP
+ |swing      = +20.9
+}}
+{{Election box end}}
+
+===Casuarina===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Casuarina|Casuarina]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Khoda Patel]]
+ |votes      = 2,055
+ |percentage = 44.1
+ |change     = +21.7
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Lauren Moss]]
+ |votes      = 1,559
+ |percentage = 33.4
+ |change     = −17.8
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Pamela McCalman
+ |votes      = 578
+ |percentage = 12.4
+ |change     = +1.5
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Martin Jackson
+ |votes      = 472
+ |percentage = 10.1
+ |change     = +10.1
+}}
+{{Election box formal
+ |votes      = 4,664
+ |percentage = 96.9
+ |change     = −0.5
+}}
+{{Election box informal
+ |votes      = 147
+ |percentage = 3.1
+ |change     = +0.5
+}}
+{{Election box turnout
+ |votes      = 4,811
+ |percentage = 81.5
+ |change     = 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Khoda Patel]]
+  |votes      = 2,365
+  |percentage = 50.7
+  |change     = +16.7
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Lauren Moss]]
+  |votes      = 2,281
+  |percentage = 49.3
+  |change     = −16.7
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +16.7
+}}
+{{Election box end}}
+
+===Daly===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Daly|Daly]]}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Dheran Young]]
+ |votes      = 2,323
+ |percentage = 52.3
+ |change     = +18.4
+}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Kris Civitarese
+ |votes      = 2,119
+ |percentage = 47.7
+ |change     = +11.7
+}}
+{{Election box formal
+ |votes      = 4,442
+ |percentage = 97.1
+ |change     = 
+}}
+{{Election box informal
+ |votes      = 131
+ |percentage = 2.9
+ |change     = 
+}}
+{{Election box turnout
+ |votes      = 4,573
+ |percentage = 73.4
+ |change     = 
+}}
+{{Election box hold AU party
+ |winner     = Labor NT
+ |swing      = +3.8
+}}
+{{Election box end}}
+
+===Drysdale===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Drysdale|Drysdale]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Clinton Howe]]
+ |votes      = 2,466
+ |percentage = 58.7
+ |change     = +28.4
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Eva Lawler]]
+ |votes      = 1,254
+ |percentage = 29.8
+ |change     = −12.1
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Cindy Mebbingarri Roberts
+ |votes      = 484
+ |percentage = 11.5
+ |change     = +11.5
+}}
+{{Election box formal
+ |votes      = 4,204
+ |percentage = 96.4
+ |change     = 
+}}
+{{Election box informal
+ |votes      = 156
+ |percentage = 3.6
+ |change     = 
+}}
+{{Election box turnout
+ |votes      = 4,360
+ |percentage = 68.7
+ |change     = 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Clinton Howe]]
+  |votes      = 2,732
+  |percentage = 65.0
+  |change     = +20.4
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Eva Lawler]]
+  |votes      = 1,472
+  |percentage = 35.0
+  |change     = −20.4
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +20.4
+}}
+{{Election box end}}
+
+===Fannie Bay===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Fannie Bay|Fannie Bay]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Laurie Zio]]
+ |votes      = 1,858
+ |percentage = 39.9
+ |change     = +6.8
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Suki Dorras-Walker
+ |votes      = 1,340
+ |percentage = 28.7
+ |change     = +17.6
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Brent Potter]]
+ |votes      = 1,276
+ |percentage = 27.4
+ |change     = −21.1
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Leonard May
+ |votes      = 187
+ |percentage = 4.0
+ |change     = +4.0
+}}
+{{Election box formal
+ |votes      = 4,661
+ |percentage = 97.8
+ |change     = N/A
+}}
+{{Election box informal
+ |votes      = 104
+ |percentage = 2.2
+ |change     = N/A
+}}
+{{Election box turnout
+ |votes      = 4,765
+ |percentage = 77.5
+ |change     = N/A
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Brent Potter]]
+  |votes      = 2,442
+  |percentage = 52.4
+  |change     = -8.5
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Laurie Zio]]
+  |votes      = 2,219
+  |percentage = 47.6
+  |change     = +8.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Laurie Zio]]
+ |votes      = 2,349
+ |percentage = 50.4
+ |change     = +11.3
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Suki Dorras-Walker
+ |votes      = 2,312
+ |percentage = 49.6
+ |change     = +49.6
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = N/A
+}}
+{{Election box end}}
+
+===Fong Lim===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Fong Lim|Fong Lim]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Tanzil Rahman]]
+ |votes      = 2,050
+ |percentage = 48.5
+ |change     = +12.1
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Mark Monaghan]]
+ |votes      = 1,174
+ |percentage = 27.8
+ |change     = −14.0
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Simon Niblock
+ |votes      = 672
+ |percentage = 15.9
+ |change     = +15.9
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Amye Un
+ |votes      = 329
+ |percentage = 7.8
+ |change     = -2.2
+}}
+{{Election box formal
+ |votes      = 4,225
+ |percentage = 97.7
+ |change     = +0.2
+}}
+{{Election box informal
+ |votes      = 118
+ |percentage = 2.7
+ |change     = −0.2
+}}
+{{Election box turnout
+ |votes      = 4,343
+ |percentage = 76.5
+ |change     = 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Tanzil Rahman]]
+  |votes      = 2,428
+  |percentage = 57.5
+  |change     = +9.6
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Mark Monaghan]]
+  |votes      = 1,791
+  |percentage = 42.5
+  |change     = −9.6
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +9.6
+}}
+{{Election box end}}
+
+===Goyder===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Goyder|Goyder]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Andrew Mackay (Australian politician)|Andrew Mackay]]
+ |votes      = 2,846
+ |percentage = 56.2
+ |change     = +28.8
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Belinda Kolstad
+ |votes      = 1,049
+ |percentage = 20.7
+ |change     = +20.7
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Sandy Griffin
+ |votes      = 691
+ |percentage = 13.7
+ |change     = +1.1
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Mathew Salter
+ |votes      = 367
+ |percentage = 7.2
+ |change     = +7.2
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Trevor Jenkins
+ |votes      = 109
+ |percentage = 2.2
+ |change     = +0.8
+}}
+{{Election box formal
+ |votes      = 5,062
+ |percentage = 96.7
+ |change     = +0.5
+}}
+{{Election box informal
+ |votes      = 175
+ |percentage = 3.3
+ |change     = −0.6
+}}
+{{Election box turnout
+ |votes      = 5,237
+ |percentage = 83.0
+ |change     = 
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Andrew Mackay (Australian politician)|Andrew Mackay]]
+  |votes      = 3,819
+  |percentage = 75.4
+  |change     = +11.0
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Sandy Griffin
+  |votes      = 1,245
+  |percentage = 24.6
+  |change     = -11.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Andrew Mackay (Australian politician)|Andrew Mackay]]
+  |votes      = 3,172
+  |percentage = 62.7
+  |change     = +19.4
+}}
+{{Election box candidate AU party
+  |party      = Independent
+  |candidate  = Belinda Kolstad
+  |votes      = 1,890
+  |percentage = 37.3
+  |change     = +37.3
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Independent
+ |swing      = +19.4
+}}
+{{Election box end}}
+
+===Gwoja===
+{{Election box begin
+| title = [[2024 Northern Territory general election]]: [[Electoral division of Gwoja|Gwoja]]
+}}
+{{Election box candidate AU party
+| candidate  = [[Chansey Paech]]
+| party      = Labor NT
+| votes      = 1,654
+| percentage = 65.8
+| change     = +5.9
+}}
+{{Election box candidate AU party
+| candidate  = Jarrod Jupurula Williams
+| party      = CLP
+| votes      = 858
+| percentage = 34.2
+| change     = +7.9
+}}
+{{Election box formal
+| votes      = 2,512
+| percentage = 97.4
+| change     = +2.6
+}}
+{{Election box informal
+| votes      = 68
+| percentage = 2.6
+| change     = −2.6
+}}
+{{Election box turnout
+| votes      = 2,580
+| percentage = 42.1
+| change     = 
+}}
+{{Election box hold AU party
+| winner = Labor NT
+| swing  = +1.1
+}}
+{{Election box end}}
+
+===Johnston===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Johnston|Johnston]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Gary Strachan
+ |votes      = 1,456
+ |percentage = 34.6
+ |change     = +14.3
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = [[Justine Davis]]
+ |votes      = 1,273
+ |percentage = 30.3
+ |change     = +30.3
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Joel Bowden]]
+ |votes      = 1,108
+ |percentage = 26.3
+ |change     = −19.6
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Billie Barton
+ |votes      = 370
+ |percentage = 8.8
+ |change     = −7.0
+}}
+{{Election box formal
+ |votes      = 4,207
+ |percentage = 98.2
+ |change     = +1.2
+}}
+{{Election box informal
+ |votes      = 120
+ |percentage = 2.8
+ |change     = −1.2
+}}
+{{Election box turnout
+ |votes      = 4,327
+ |percentage = 75.3
+ |change     = 
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Joel Bowden]]
+  |votes      = 2,224
+  |percentage = 52.9
+  |change     = -13.1
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Gary Strachan
+  |votes      = 1,983
+  |percentage = 47.1
+  |change     = +13.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = [[Justine Davis]]
+ |votes      = 2,425
+ |percentage = 57.6
+ |change     = +57.6
+}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Gary Strachan
+ |votes      = 1,782
+ |percentage = 42.4
+ |change     = +8.4
+}}
+{{Election box gain AU party
+ |winner     = Independent
+ |loser      = Labor NT
+ |swing      = +57.6
+}}
+{{Election box end}}
+
+===Karama===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Karama|Karama]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Brian O'Gallagher]]
+ |votes      = 2,060
+ |percentage = 49.7
+ |change     = +20.7
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Ngaree Ah Kit]]
+ |votes      = 1,096
+ |percentage = 26.4
+ |change     = −22.8
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Justine Glover
+ |votes      = 669
+ |percentage = 16.1
+ |change     = +16.1
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Andy Rowan
+ |votes      = 322
+ |percentage = 7.8
+ |change     = +7.8
+}}
+{{Election box formal
+ |votes      = 4,127
+ |percentage = 96.1
+ |change     = −0.9
+}}
+{{Election box informal
+ |votes      = 167
+ |percentage = 3.9
+ |change     = +0.9
+}}
+{{Election box turnout|votes=4,314|percentage=72.1|change=}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Brian O'Gallagher]]
+  |votes      = 2,542
+  |percentage = 61.3
+  |change     = +19.6
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Ngaree Ah Kit]]
+  |votes      = 1,605
+  |percentage = 38.7
+  |change     = −19.6
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +19.6
+}}
+{{Election box end}}
+
+===Katherine===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Katherine|Katherine]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Jo Hersey]]
+ |votes      = 2,181
+ |percentage = 56.9
+ |change     = +24.4
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Sam Phelan
+ |votes      = 1,071
+ |percentage = 28.0
+ |change     = +28.0
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Nick Lovering
+ |votes      = 578
+ |percentage = 15.1
+ |change     = −17.9
+}}
+{{Election box formal
+ |votes      = 3,830
+ |percentage = 96.6
+ |change     = 
+}}
+{{Election box informal
+ |votes      = 136
+ |percentage = 3.4
+ |change     = 
+}}
+{{Election box turnout
+ |votes      = 3,966
+ |percentage = 64.2
+ |change     = 
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Jo Hersey]]
+  |votes      = 2,673
+  |percentage = 69.8
+  |change     = +17.5
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Nick Lovering
+  |votes      = 1,157
+  |percentage = 30.2
+  |change     = -17.5
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Jo Hersey]]
+ |votes      = 2,381
+ |percentage = 62.2
+ |change     = +9.6
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Sam Phelan
+ |votes      = 1,449
+ |percentage = 37.8
+ |change     = +37.8
+}}
+{{Election box hold AU party
+ |winner     = CLP
+ |swing      = +9.6
+}}
+{{Election box end}}
+
+===Mulka===
+{{Election box begin
+| title = [[2024 Northern Territory general election]]: [[Electoral division of Mulka|Mulka]]
+}}
+{{Election box candidate AU party
+| candidate  = [[Yingiya Mark Guyula]]
+| party      = Independent
+| votes      = 2,299
+| percentage = 75.2
+| change     = +20.1
+}}
+{{Election box candidate AU party
+| candidate  = Allen Fanning
+| party      = CLP
+| votes      = 758
+| percentage = 24.8
+| change     = +24.8
+}}
+{{Election box formal
+| votes      = 3,057
+| percentage = 97.1
+| change     = −0.6
+}}
+{{Election box informal
+| votes      = 90
+| percentage = 2.9
+| change     = +0.6
+}}
+{{Election box turnout
+| votes      = 3,147
+| percentage = 46.0
+| change     = 
+}}
+{{Election box hold AU party
+| winner = Independent
+| swing  = +20.1
+}}
+{{Election box end}}
+
+===Namatjira===
+
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Namatjira|Namatjira]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Bill Yan]]
+ |votes      = 1,896
+ |percentage = 55.1
+ |change     = +25.5
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Sheralee Taylor
+ |votes      = 874
+ |percentage = 25.4
+ |change     = −1.7
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Blair McFarland
+ |votes      = 671
+ |percentage = 19.5
+ |change     = +11.8
+}}
+{{Election box formal
+ |votes      = 3,441
+ |percentage = 95.7
+ |change     = +0.5
+}}
+{{Election box informal
+ |votes      = 154
+ |percentage = 4.3
+ |change     = −0.5
+}}
+{{Election box turnout
+ |votes      = 3,595
+ |percentage = 55.2
+ |change     = 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Bill Yan
+  |votes      = 2,115
+  |percentage = 61.5
+  |change     = +11.2
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Sheralee Taylor
+  |votes      = 1,326
+  |percentage = 38.5
+  |change     = −11.2
+}}
+{{Election box hold AU party
+ |winner     = CLP
+ |swing      = +11.8
+}}
+{{Election box end}}
+
+===Nelson===
+
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Nelson (Northern Territory)|Nelson]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Gerard Maley]]
+ |votes      = 3,653
+ |percentage = 71.6
+ |change     = +20.6
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Beverley Ratahi
+ |votes      = 743
+ |percentage = 14.5
+ |change     = −13.3
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Anthony Venes
+ |votes      = 708
+ |percentage = 13.9
+ |change     = +1.9
+}}
+{{Election box formal
+ |votes      = 5,104
+ |percentage = 97.2
+ |change     = +0.3
+}}
+{{Election box informal
+ |votes      = 146
+ |percentage = 2.8
+ |change     = −0.3
+}}
+{{Election box turnout
+ |votes      = 5,250
+ |percentage = 82.3
+ |change     = 
+}}
+{{Election box 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp">{{cite web |title=NT2024 – Analysis of the Northern Territory Election |url=https://antonygreen.com.au/nt2024-analysis-of-the-northern-territory-election/ |publisher=Antony Green's Election Blog |access-date=9 February 2026 |archive-url=https://web.archive.org/web/20260209022910/https://antonygreen.com.au/nt2024-analysis-of-the-northern-territory-election/ |archive-date=9 February 2026 |date=17 December 2024}}</ref><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = [[Gerard Maley]]
+  |votes      = 4,057
+  |percentage = 79.5
+  |change     = +7.2
+}}
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = Anthony Venes
+  |votes      = 1,047
+  |percentage = 20.5
+  |change     = -7.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Gerard Maley]]
+ |votes      = 3,949
+ |percentage = 77.4
+ |change     = +5.1
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Beverley Ratahi
+ |votes      = 1,155
+ |percentage = 22.6
+ |change     = −5.1
+}}
+{{Election box hold AU party
+ |winner     = CLP
+ |swing      = +5.1
+}}
+{{Election box end}}
+
+===Nightcliff===
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Nightcliff|Nightcliff]]}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Natasha Fyles]]
+ |votes      = 1,467
+ |percentage = 32.8
+ |change     = −20.0
+}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = Helen Secretary
+ |votes      = 1,060
+ |percentage = 23.7
+ |change     = +5.0
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = [[Kat McNamara]]
+ |votes      = 981
+ |percentage = 22.0
+ |change     = +3.2
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Mililma May
+ |votes      = 858
+ |percentage = 19.2
+ |change     = +19.2
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = George Mamouzellos
+ |votes      = 102
+ |percentage = 2.3
+ |change     = +2.3
+}}
+{{Election box formal
+ |votes      = 4,468
+ |percentage = 97.2
+ |change     = 
+}}
+{{Election box informal
+ |votes      = 127
+ |percentage = 2.8
+ |change     =
+}}
+{{Election box turnout|votes=4,595|percentage=81.3|change=}}
+{{Election box estimated 2pp}}{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+{{Election box candidate AU party
+  |party      = Labor NT
+  |candidate  = [[Natasha Fyles]]
+  |votes      = 2,908
+  |percentage = 65.1
+  |change     = -9.0
+}}
+{{Election box candidate AU party
+  |party      = CLP
+  |candidate  = Helen Secretary
+  |votes      = 1,559
+  |percentage = 34.9
+  |change     = +9.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = [[Kat McNamara]]
+ |votes      = 2,252
+ |percentage = 50.4
+ |change     = +50.4
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Natasha Fyles]]
+ |votes      = 2,216
+ |percentage = 49.6
+ |change     = −24.5
+}}
+{{Election box gain AU party
+ |winner     = Greens NT
+ |loser      = Labor NT
+ |swing      = No
+}}
+{{Election box end}}
+
+===Port Darwin===
+
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Port Darwin|Port Darwin]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Robyn Cahill]]
+ |votes      = 2,149
+ |percentage = 52.2
+ |change     = +14.4
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Brian Manning
+ |votes      = 972
+ |percentage = 23.6
+ |change     = −13.9
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Greg Dickson
+ |votes      = 681
+ |percentage = 16.5
+ |change     = +9.2
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Leah Potter
+ |votes      = 234
+ |percentage = 5.7
+ |change     = +0.8
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Janey Davies
+ |votes      = 83
+ |percentage = 2.0
+ |change     = +2.0
+}}
+{{Election box formal
+ |votes      = 4,119
+ |percentage = 97.1
+ |change     = −0.4
+}}
+{{Election box informal
+ |votes      = 121
+ |percentage = 2.9
+ |change     = +0.4
+}}
+{{Election box turnout
+ |votes      = 4,240
+ |percentage = 74.0
+ |change     = 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Robyn Cahill]]
+ |votes      = 2,543
+ |percentage = 61.7
+ |change     = +13.7
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Brian Manning
+ |votes      = 1,576
+ |percentage = 38.3
+ |change     = −13.7
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +13.7
+}}
+{{Election box end}}
+
+===Sanderson===
+
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Sanderson|Sanderson]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Jinson Charls]]
+ |votes      = 2,311
+ |percentage = 52.2
+ |change     = +29.9
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = [[Kate Worden]]
+ |votes      = 2,116
+ |percentage = 47.8
+ |change     = −11.7
+}}
+{{Election box formal
+ |votes      = 4,427
+ |percentage = 96.7
+ |change     = −0.9
+}}
+{{Election box informal
+ |votes      = 149
+ |percentage = 3.3
+ |change     = +0.9
+}}
+{{Election box turnout
+ |votes      = 4,576
+ |percentage = 77.8
+ |change     = 
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +21.0
+}}
+{{Election box end}}
+
+===Spillett===
+
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Spillett|Spillett]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Lia Finocchiaro]]
+ |votes      = 3,712
+ |percentage = 79.6
+ |change     = +23.5
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Caleb Burke
+ |votes      = 952
+ |percentage = 20.4
+ |change     = −12.5
+}}
+{{Election box formal
+ |votes      = 4,664
+ |percentage = 97.5
+ |change     = +0.2
+}}
+{{Election box informal
+ |votes      = 121
+ |percentage = 2.5
+ |change     = −0.2
+}}
+{{Election box turnout
+ |votes      = 4,785
+ |percentage = 78.5
+ |change     = 
+}}
+{{Election box hold AU party
+ |winner     = CLP
+ |swing      = +16.1
+}}
+{{Election box end}}
+
+===Wanguri===
+
+{{Election box begin|title = [[2024 Northern Territory general election]]: [[Electoral division of Wanguri|Wanguri]]}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Oly Carlson]]
+ |votes      = 2,069
+ |percentage = 47.7
+ |change     = +22.8
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Shlok Sharma
+ |votes      = 1,139
+ |percentage = 26.2
+ |change     = −36.6
+}}
+{{Election box candidate AU party
+ |party      = Independent
+ |candidate  = Graeme Sawyer
+ |votes      = 769
+ |percentage = 17.7
+ |change     = +17.7
+}}
+{{Election box candidate AU party
+ |party      = Greens NT
+ |candidate  = Andrew Coates
+ |votes      = 364
+ |percentage = 8.4
+ |change     = +8.4
+}}
+{{Election box formal
+ |votes      = 4,341
+ |percentage = 96.5
+ |change     = −0.8
+}}
+{{Election box informal
+ |votes      = 158
+ |percentage = 3.5
+ |change     = +0.8
+}}
+{{Election box turnout
+ |votes      = 4,499
+ |percentage = 80.0
+ |change     = 
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+ |party      = CLP
+ |candidate  = [[Oly Carlson]]
+ |votes      = 2,561
+ |percentage = 59.0
+ |change     = +26.3
+}}
+{{Election box candidate AU party
+ |party      = Labor NT
+ |candidate  = Shlok Sharma
+ |votes      = 1,780
+ |percentage = 41.0
+ |change     = −26.3
+}}
+{{Election box gain AU party
+ |winner     = CLP
+ |loser      = Labor NT
+ |swing      = +26.3
+}}
+{{Election box end}}
+
+==Results by region==
+{| class="wikitable sortable"
+! colspan="4" | [[Two-party-preferred vote]] by region{{efn|name=TPP2024|Estimated [[two-party-preferred]] count by [[Antony Green]].}}<ref name="ag2pp" /><!--Must repeat full reference for embedding purposes-->
+|-
+! rowspan="2" | Region
+! colspan="2" | TPP
+! rowspan="2" | Swing (to CLP)
+|-
+! [[Territory Labor Party|ALP]]
+! [[Country Liberal Party|CLP]]
+|-
+| Darwin CBD
+| 44.7%
+| {{Australian party shading/CLP}} | '''55.3%'''
+| +10.6
+|-
+| Northern Darwin
+| 49.3%
+| {{Australian party shading/CLP}} | '''50.7%'''
+| +17.6
+|-
+| [[Palmerston, Northern Territory|Palmerston]]
+| 27.1%
+| {{Australian party shading/CLP}} | '''72.9%'''
+| +20.4
+|-
+| '''[[Darwin, Northern Territory|Greater Darwin]]'''
+| 38.5%
+| {{Australian party shading/CLP}} | '''61.5%'''
+| +16.1
+|-
+| '''Regional/Remote NT'''
+| 48.4%
+| {{Australian party shading/CLP}} | '''51.6%'''
+| +2.4
+|-
+| '''Total'''
+| 41.6%
+| {{Australian party shading/CLP}} | '''58.4%'''
+| +11.7
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Results of Northern Territory elections|2024]]

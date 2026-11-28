@@ -1,0 +1,2010 @@
+{{Use dmy dates|date=April 2022}}
+This is a list of '''[[Electoral divisions of the Northern Territory|electoral division]] results for the [[2016 Northern Territory general election|Northern Territory 2016 general election]]'''.
+
+==Overall results==
+
+{{Australian elections/Title row
+| title        = Northern Territory general election, 27 August 2016<ref name=ntec-summary>{{cite web |url=http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/default.aspx |title=Legislative Assembly General Election |publisher=Northern Territory Electoral Commission |access-date=31 August 2016 |archive-date=30 August 2016 |archive-url=https://web.archive.org/web/20160830134215/http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/default.aspx |url-status=dead }}</ref><ref name=abc>{{cite web |url=https://www.abc.net.au/news/elections/nt-election-2016/ |title=Northern Territory Election 2016 |publisher=Australian Broadcasting Corporation |access-date=31 August 2016}}</ref><ref name=antony2pp>{{cite web |url=https://www.abc.net.au/news/2016-08-28/northern-territory-2-party-preferred-swings/9388808 |title=Northern Territory 2-Party Preferred Swings |date=28 August 2016 |publisher=Antony Green - Australian Broadcasting Corporation |access-date=31 August 2016}}</ref>
+| house        = [[Northern Territory Legislative Assembly|Legislative Assembly]]
+| series       = Northern Territory general election
+| back         = 2012
+| forward      =
+| enrolled     = 135,506
+| total_votes  = 100,304
+| turnout %    = 74.0
+| turnout chg  = −2.9
+| informal     = 2,005
+| informal %   = 2.0
+| informal chg = −1.2
+}}
+{{Australian elections/Party summary|
+  |government = yes
+  |party_id    = Labor NT
+  |votes       = 41,476
+  |votes %     = 42.2
+  |votes chg   = +5.7
+  |seats       = 18
+  |seats chg   = +11
+}}
+{{Australian elections/Party summary|
+  |party_id    = CLP
+  |votes       = 31,263
+  |votes %     = 31.8
+  |votes chg   = −18.8
+  |seats       = 2
+  |seats chg   = −9
+}}
+{{Australian elections/Party summary|
+  |party_id    = 1 Territory
+  |votes       = 3,520
+  |votes %     = 3.6
+  |votes chg   = +3.6
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Greens NT
+  |votes       = 2,817
+  |votes %     = 2.9
+  |votes chg   = −0.4
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Shooters and Fishers
+  |votes       = 523
+  |votes %     = 0.5
+  |votes chg   = +0.5
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = CEC
+  |votes       = 189
+  |votes %     = 0.2
+  |votes chg   = +0.2
+  |seats       = 0
+  |seats chg   = ±0
+}}
+{{Australian elections/Party summary|
+  |party_id    = Independent
+  |votes       = 18,511
+  |votes %     = 18.8
+  |votes chg   = +12.8
+  |seats       = 5
+  |seats chg   = −2
+}}
+{{Australian elections/Total row |
+  |total_votes = 98,299
+  |total_seats = 25
+}}
+{{Australian elections/2PP summary |
+  |party id 1  = Labor NT
+  |2pp votes 1 = 
+  |2pp % 1     = 58.5
+  |2pp chg 1   = +14.3
+  |party id 2  = CLP
+  |2pp votes 2 = 
+  |2pp % 2     = 41.5
+  |2pp chg 2   = −14.3
+}}
+|}
+
+Independents: [[Robyn Lambley]] ([[Electoral division of Araluen|Araluen]]), [[Terry Mills (Australian politician)|Terry Mills]] ([[Electoral division of Blain|Blain]]), [[Kezia Purick]] ([[Electoral division of Goyder|Goyder]]), [[Gerry Wood]] ([[Electoral division of Nelson (Northern Territory)|Nelson]]), [[Yingiya Mark Guyula]] ([[Electoral division of Nhulunbuy|Nhulunbuy]])
+
+== Results by electoral division ==
+
+=== Arafura ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Arafura<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/results/pages/Arafura.aspx Arafura – Electorate Summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Lawrence Costa]]
+|votes = 1,087
+|percentage = 46.3
+|change = +11.7
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Francis Xavier Kurrupuwu]]
+|votes = 903
+|percentage = 38.4
+|change = –5.5
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Jon Lotu
+|votes = 284
+|percentage = 12.1
+|change = +12.1
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Tristan Mungatopi
+|votes = 75
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box formal
+|votes = 2,349
+|percentage = 98.6
+|change = +3.1
+}}
+{{Election box informal
+|votes = 34
+|percentage = 1.4
+|change = −3.1
+}}
+{{Election box turnout
+|votes = 2,383
+|percentage = 49.2
+|change = −11.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Lawrence Costa]]
+|votes = 1,234
+|percentage = 54.7
+|change = +7.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Francis Xavier Kurrupuwu]]
+|votes = 1,020
+|percentage = 45.3
+|change = −7.2
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +7.2
+}}
+{{Election box end}}
+
+=== Araluen ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Araluen<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Araluen.aspx Araluen – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref><ref>[https://www.abc.net.au/elections/archive/nt/NT2016_Results.pdf Details of NT 2016 Election], ABC</ref>
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Robyn Lambley]]
+|votes = 1,835
+|percentage = 38.9
+|change = +38.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Stephen Brown
+|votes = 1,720
+|percentage = 36.4
+|change = −28.5
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Adam Findlay
+|votes = 1,165
+|percentage = 24.7
+|change = +2.9
+}}
+{{Election box formal
+|votes = 4,720
+|percentage = 97.8
+|change = +1.1
+}}
+{{Election box informal
+|votes = 106
+|percentage = 2.2
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 4,826
+|percentage = 82.5
+|change = −1.1
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = Stephen Brown
+|party = CLP
+|votes = 2,308
+|percentage = 55.3
+|change = −14.7
+}}
+{{Election box candidate AU party
+|candidate = Adam Findlay
+|party = Labor NT
+|votes = 1,868
+|percentage = 44.7
+|change = +14.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Robyn Lambley]]
+|votes = 2,604
+|percentage = 58.2
+|change = +58.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Stephen Brown
+|votes = 1,873
+|percentage = 41.8
+|change = −28.1
+}}
+{{Election box gain AU party
+|winner = Independent
+|loser = CLP
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Arnhem ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Arnhem<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Arnhem.aspx Arnhem – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Selena Uibo]]
+|votes = 1,565
+|percentage = 54.1
+|change = +9.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Ian Gumbula
+|votes = 804
+|percentage = 27.8
+|change = −25.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lance Lawrence
+|votes = 211
+|percentage = 7.3
+|change = +7.3
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = James Gaykamangu
+|votes = 197
+|percentage = 6.8
+|change = +6.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Larisa Lee]]
+|votes = 117
+|percentage = 4.0
+|change = +4.0
+}}
+{{Election box formal
+|votes = 2,894
+|percentage = 97.4
+|change = +1.1
+}}
+{{Election box informal
+|votes = 78
+|percentage = 2.6
+|change = −1.1
+}}
+{{Election box turnout
+|votes = 2,972
+|percentage = 57.6
+|change = +0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Selena Uibo]]
+|votes = 1,777
+|percentage = 64.3
+|change = +18.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Ian Gumbula
+|votes = 985
+|percentage = 35.7
+|change = −18.6
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +18.6
+}}
+{{Election box end}}
+
+=== Barkly ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Barkly<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Barkly.aspx Barkly – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref><ref>[https://www.abc.net.au/elections/archive/nt/NT2016_Results.pdf Details of NT 2016 Election], ABC</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Gerry McCarthy]]
+|votes = 1,387
+|percentage = 43.1
+|change = −2.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Elliot McAdam]]
+|votes = 869
+|percentage = 27.1
+|change = +27.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Tony Jack
+|votes = 595
+|percentage = 18.5
+|change = −17.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jack Green
+|votes = 367
+|percentage = 11.4
+|change = +11.4
+}}
+{{Election box formal
+|votes = 3,218
+|percentage = 98.4
+|change = +2.1
+}}
+{{Election box informal
+|votes = 53
+|percentage = 1.6
+|change = −2.1
+}}
+{{Election box turnout
+|votes = 3,271
+|percentage = 63.1
+|change = −4.0
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[Gerry McCarthy]]
+|party = Labor NT
+|votes = 1,864
+|percentage = 62.2
+|change = +4.7
+}}
+{{Election box candidate AU party
+|candidate = Tony Jack
+|party = CLP
+|votes = 1,132
+|percentage = 37.8
+|change = −4.7
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Gerry McCarthy]]
+|votes = 1,739
+|percentage = 58.0
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Elliot McAdam]]
+|votes = 1,260
+|percentage = 42.0
+|change = +42.0
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Blain ===
+{{Election box begin |title=Northern Territory general election, 2016: Blain<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Blain.aspx Blain – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>}}
+{{Election box candidate AU party
+   |party      = Labor NT
+   |candidate  = [[Damian Hale]]
+   |votes      = 1,597
+   |percentage = 37.3
+   |change     = +5.3
+ }}
+{{Election box candidate AU party
+   |party      = Independent
+   |candidate  = [[Terry Mills (Australian politician)|Terry Mills]]
+   |votes      = 1,341
+   |percentage = 31.3
+   |change     = +31.3
+ }}
+{{Election box candidate AU party
+   |party      = CLP
+   |candidate  = [[Marie-Clare Boothby]]
+   |votes      = 1,102
+   |percentage = 25.7
+   |change     = −37.9
+ }}
+{{Election box candidate AU party
+   |party      = Independent
+   |candidate  = Gregory Knowles
+   |votes      = 241
+   |percentage = 5.6
+   |change     = +5.6
+ }}
+{{Election box formal|
+|votes = 4,280
+|percentage = 97.3
+|change = +0.6
+}}
+{{Election box informal|
+|votes = 121
+|percentage = 2.7
+|change = −0.6
+}}
+{{Election box turnout|
+  |votes      = 4,402
+  |percentage = 78.9
+  |change     = +16.4
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[Damian Hale]]
+|party = Labor NT
+|votes = 2,056
+|percentage = 54.8
+|change = +20.0
+}}
+{{Election box candidate AU party
+|candidate = [[Marie-Clare Boothby]]
+|party = CLP
+|votes = 1,693
+|percentage = 45.2
+|change = −20.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = [[Terry Mills (Australian politician)|Terry Mills]]
+|votes = 1,953
+|percentage = 51.4
+|change = +51.4
+}}
+{{Election box candidate AU party|
+|party = Labor NT
+|candidate = [[Damian Hale]]
+|votes = 1,849
+|percentage = 48.6
+|change = +13.8
+}}
+{{Election box gain AU party|
+  |winner     = Independent
+  |loser        = CLP
+  |swing      = N/A
+}}
+{{Election box end}}
+
+=== Braitling ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Braitling<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Braitling.aspx Braitling – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Adam Giles]]
+|votes = 2,091
+|percentage = 42.8
+|change = −20.0
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Dale Wakefield]]
+|votes = 1,601
+|percentage = 32.8
+|change = +14.3
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Dalton Dupuy
+|votes = 493
+|percentage = 10.1
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Phil Walcott
+|votes = 332
+|percentage = 6.8
+|change = +6.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Eli Melky
+|votes = 211
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jane Clark
+|votes = 125
+|percentage = 2.6
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Alfred Gould
+|votes = 36
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 4,889
+|percentage = 98.3
+|change = +0.9
+}}
+{{Election box informal
+|votes = 84
+|percentage = 1.7
+|change = −0.9
+}}
+{{Election box turnout
+|votes = 4,973
+|percentage = 82.9
+|change = −7.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Dale Wakefield]]
+|votes = 2,314
+|percentage = 50.3
+|change = +19.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Adam Giles]]
+|votes = 2,287
+|percentage = 49.7
+|change = −19.9
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +19.9
+}}
+{{Election box end}}
+
+=== Brennan ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Brennan<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Brennan.aspx Brennan – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Tony Sievers]]
+|votes = 1,939
+|percentage = 48.0
+|change = +12.0
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Chandler (politician)|Peter Chandler]]
+|votes = 1,784
+|percentage = 44.2
+|change = −19.8
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Dorothy Fox
+|votes = 314
+|percentage = 7.8
+|change = +7.8
+}}
+{{Election box formal
+|votes = 4,037
+|percentage = 97.1
+|change = −0.6
+}}
+{{Election box informal
+|votes = 122
+|percentage = 2.9
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 4,159
+|percentage = 79.9
+|change = +4.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Tony Sievers]]
+|votes = 2,077
+|percentage = 52.6
+|change = +16.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Chandler (politician)|Peter Chandler]]
+|votes = 1,869
+|percentage = 47.4
+|change = −16.6
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +16.6
+}}
+{{Election box end}}
+
+=== Casuarina ===
+{{Election box begin |
+  |title=Northern Territory general election, 2016: Casuarina<ref name=ntec>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Casuarina.aspx Casuarina – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party|
+  |party      = Labor NT
+  |candidate  = [[Lauren Moss]]
+  |votes      = 2,688
+  |percentage = 61.3
+  |change     = +2.5
+}}
+{{Election box candidate AU party|
+  |party      = CLP
+  |candidate  = Giovanna Webb
+  |votes      = 1,694
+  |percentage = 38.7
+  |change     = −2.5
+}}
+{{Election box formal|
+|votes = 4,382
+|percentage = 97.4
+|change = −0.5
+}}
+{{Election box informal|
+|votes = 117
+|percentage = 2.6
+|change = +0.5
+}}
+{{Election box turnout|
+  |votes      = 4,499
+  |percentage = 82.4
+  |change     = +4.3
+}}
+{{Election box hold AU party|
+  |winner     = Labor NT
+  |swing      = +2.5
+}}
+{{Election box end}}
+
+=== Daly ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Daly<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/results/pages/Daly.aspx Daly – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Gary Higgins]]
+|votes = 1,583
+|percentage = 42.4
+|change = −9.2
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Anthony Venes
+|votes = 1,361
+|percentage = 36.5
+|change = −2.1
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Joan Growden
+|votes = 246
+|percentage = 6.6
+|change = +6.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Allan McKay
+|votes = 166
+|percentage = 4.5
+|change = +4.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Regina McCarthy
+|votes = 128
+|percentage = 3.4
+|change = +3.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kevin Wanganeen
+|votes = 119
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Thong Sum Lee
+|votes = 90
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = CEC
+|candidate = Ian Barry
+|votes = 37
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 3,730
+|percentage = 97.5
+|change = +3.1
+}}
+{{Election box informal
+|votes = 94
+|percentage = 2.5
+|change = −3.1
+}}
+{{Election box turnout
+|votes = 3,824
+|percentage = 71.0
+|change = −2.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Gary Higgins]]
+|votes = 1,763
+|percentage = 52.1
+|change = −3.1
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Anthony Venes
+|votes = 1,622
+|percentage = 47.9
+|change = +3.1
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = −3.1
+}}
+{{Election box end}}
+
+=== Drysdale ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Drysdale<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/results/pages/Drysdale.aspx Drysdale – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Eva Lawler]]
+|votes = 1,593
+|percentage = 41.0
+|change = +9.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Ben Hosking
+|votes = 1,341
+|percentage = 34.5
+|change = −20.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Lyle Mackay
+|votes = 395
+|percentage = 10.2
+|change = +10.2
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Hayden Bray
+|votes = 250
+|percentage = 6.4
+|change = +6.4
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = David Cartwright
+|votes = 165
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party|
+|party = Independent
+|candidate = Margy Kerle
+|votes = 141
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box formal
+|votes = 3,885
+|percentage = 97.2
+|change = +0.5
+}}
+{{Election box informal
+|votes = 111
+|percentage = 2.8
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 3,996
+|percentage = 73.2
+|change = +0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Eva Lawler]]
+|votes = 1,964
+|percentage = 55.2
+|change = +16.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Ben Hosking
+|votes = 1,597
+|percentage = 44.8
+|change = −16.6
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +16.6
+}}
+{{Election box end}}
+
+=== Fannie Bay ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Fannie Bay<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/results/pages/Fannie_Bay.aspx Fannie Bay – Electorate summary], Northern Territory Electoral Commission, 30 August 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Michael Gunner]]
+|votes = 2,539
+|percentage = 59.3
+|change = +11.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Karen Brown
+|votes = 1,393
+|percentage = 32.5
+|change = −8.3
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Greg Strettles
+|votes = 349
+|percentage = 8.2
+|change = +8.2
+}}
+{{Election box formal
+|votes = 4,281
+|percentage = 97.8
+|change = +0.7
+}}
+{{Election box informal
+|votes = 95
+|percentage = 2.2
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 4,376
+|percentage = 78.0
+|change = +4.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Michael Gunner]]
+|votes = 2,688
+|percentage = 64.2
+|change = +7.8
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Karen Brown
+|votes = 1,499
+|percentage = 35.8
+|change = −7.8
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = +7.8
+}}
+{{Election box end}}
+
+=== Fong Lim ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Fong Lim<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/results/pages/Fong_Lim.aspx Fong Lim – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Jeff Collins (Australian politician)|Jeff Collins]]
+|votes = 1,802
+|percentage = 45.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Tim Dixon
+|votes = 1,439
+|percentage = 36.1
+|change = −11.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Ilana Eldridge
+|votes = 384
+|percentage = 9.6
+|change = +9.6
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Sue Fraser-Adams
+|votes = 356
+|percentage = 8.9
+|change = +8.9
+}}
+{{Election box formal
+|votes = 3,981
+|percentage = 98.2
+|change = +1.0
+}}
+{{Election box informal
+|votes = 74
+|percentage = 1.8
+|change = −1.0
+}}
+{{Election box turnout
+|votes = 4,055
+|percentage = 75.8
+|change = +3.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Jeff Collins (Australian politician)|Jeff Collins]]
+|votes = 2,171
+|percentage = 57.8
+|change = +7.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Tim Dixon
+|votes = 1,588
+|percentage = 42.2
+|change = −7.9
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +7.9
+}}
+{{Election box end}}
+
+=== Goyder ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Goyder<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/results/pages/Goyder.aspx Goyder – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Kezia Purick]]
+|votes = 2,496
+|percentage = 55.0
+|change = +55.0
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Carolyn Reynolds
+|votes = 919
+|percentage = 20.2
+|change = −41.4
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Mick Taylor
+|votes = 860
+|percentage = 18.9
+|change = −11.0
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Billee McGinley
+|votes = 188
+|percentage = 4.1
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = CEC
+|candidate = Peter Flynn
+|votes = 76
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box formal
+|votes = 4,539
+|percentage = 98.3
+|change = +1.5
+}}
+{{Election box informal
+|votes = 78
+|percentage = 1.7
+|change = −1.5
+}}
+{{Election box turnout
+|votes = 4,617
+|percentage = 82.6
+|change = −3.4
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = Mick Taylor
+|party = Labor NT
+|votes = 1,679
+|percentage = 52.0
+|change = +18.0
+}}
+{{Election box candidate AU party
+|candidate = Carolyn Reynolds
+|party = CLP
+|votes = 1,551
+|percentage = 48.0
+|change = −18.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Kezia Purick]]
+|votes = 3,109
+|percentage = 75.3
+|change = +75.3
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Carolyn Reynolds
+|votes = 1,020
+|percentage = 24.7
+|change = −41.3
+}}
+{{Election box gain AU party
+|winner = Independent
+|loser = CLP
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Johnston ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Johnston<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/results/pages/Johnston.aspx Johnston – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ken Vowles]]
+|votes = 2,019
+|percentage = 51.4
+|change = +3.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Steven Klose
+|votes = 1,234
+|percentage = 31.4
+|change = −7.6
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Melanie Ross
+|votes = 676
+|percentage = 17.2
+|change = +9.3
+}}
+{{Election box formal
+|votes = 3,929
+|percentage = 98.1
+|change = +1.6
+}}
+{{Election box informal
+|votes = 77
+|percentage = 1.9
+|change = −1.6
+}}
+{{Election box turnout
+|votes = 4,006
+|percentage = 80.4
+|change = +0.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ken Vowles]]
+|votes = 2,453
+|percentage = 64.7
+|change = +8.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Steven Klose
+|votes = 1,339
+|percentage = 35.3
+|change = −8.1
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = +8.1
+}}
+{{Election box end}}
+
+=== Karama ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Karama<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Karama.aspx Karama – Electorate summary], Northern Territory Electoral Commission, 5 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ngaree Ah Kit]]
+|votes = 1,373
+|percentage = 34.0
+|change = −18.7
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Delia Lawrie]]
+|votes = 1,316
+|percentage = 32.6
+|change = +32.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Jarred Ilett
+|votes = 923
+|percentage = 22.8
+|change = −18.7
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Edward D'Solo
+|votes = 249
+|percentage = 6.2
+|change = +6.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Trevor Jenkins
+|votes = 79
+|percentage = 2.0
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Sonja Jebbink
+|votes = 56
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jimmy Gimini
+|votes = 44
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 4,040
+|percentage = 97.7
+|change = +1.3
+}}
+{{Election box informal
+|votes = 93
+|percentage = 2.3
+|change = −1.3
+}}
+{{Election box turnout
+|votes = 4,133
+|percentage = 79.1
+|change = −1.1
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[Ngaree Ah Kit]]
+|party = Labor NT
+|votes = 2,037
+|percentage = 63.0
+|change = +6.6
+}}
+{{Election box candidate AU party
+|candidate = Jarred Ilett
+|party = CLP
+|votes = 1,196
+|percentage = 37.0
+|change = −6.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Ngaree Ah Kit]]
+|votes = 1,702
+|percentage = 50.8
+|change = −5.6
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Delia Lawrie]]
+|votes = 1,647
+|percentage = 49.2
+|change = +49.2
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Katherine ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Katherine<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Katherine.aspx Katherine – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Willem Westra van Holthe]]
+|votes = 1,434
+|percentage = 35.2
+|change = −30.9
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Sandra Nelson (politician)|Sandra Nelson]]
+|votes = 1,274
+|percentage = 31.3
+|change = +10.4
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Braedon Earley
+|votes = 744
+|percentage = 18.3
+|change = +18.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Dean David
+|votes = 285
+|percentage = 7.0
+|change = +7.0
+}}
+{{Election box candidate AU party
+|party = Shooters and Fishers
+|candidate = Chris Righton
+|votes = 278
+|percentage = 6.8
+|change = +6.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Leon Cellier
+|votes = 58
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box formal
+|votes = 4,073
+|percentage = 98.4
+|change = +0.2
+}}
+{{Election box informal
+|votes = 66
+|percentage = 1.6
+|change = −0.2
+}}
+{{Election box turnout
+|votes = 4,139
+|percentage = 78.3
+|change = −5.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Sandra Nelson (politician)|Sandra Nelson]]
+|votes = 1,843
+|percentage = 50.5
+|change = +22.7
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Willem Westra van Holthe]]
+|votes = 1,810
+|percentage = 49.5
+|change = −22.7
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +22.7
+}}
+{{Election box end}}
+
+=== Namatjira ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Namatjira<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Namatjira.aspx Namatjira – Electorate summary], Northern Territory Electoral Commission, 2 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Chansey Paech]]
+|votes = 1,442
+|percentage = 46.3
+|change = +21.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Heidi Williams
+|votes =1,024
+|percentage = 32.9
+|change = −33.2
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = [[Vincent Forrester]]
+|votes = 484
+|percentage = 15.5
+|change = +13.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Alan Keeling
+|votes = 165
+|percentage = 5.3
+|change = +5.3
+}}
+{{Election box formal
+|votes = 3,115
+|percentage = 98.2
+|change = +2.7
+}}
+{{Election box informal
+|votes = 56
+|percentage = 1.8
+|change = −2.7
+}}
+{{Election box turnout
+|votes = 3,171
+|percentage = 58.3
+|change = −4.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Chansey Paech]]
+|votes = 1,742
+|percentage = 58.5
+|change = +29.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Heidi Williams
+|votes = 1,236
+|percentage = 41.5
+|change = −29.2
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +29.2
+}}
+{{Election box end}}
+
+=== Nelson ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Nelson<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Nelson.aspx Nelson – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Gerry Wood]]
+|votes = 2,804
+|percentage = 60.5
+|change = +11.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Gerard Maley]]
+|votes = 1,029
+|percentage = 22.2
+|change = −18.7
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Kirsty Hunt
+|votes = 510
+|percentage = 11.0
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = Shooters and Fishers
+|candidate = Marty Reinhold
+|votes = 245
+|percentage = 5.3
+|change = +5.3
+}}
+{{Election box candidate AU party
+|party = CEC
+|candidate = Brigid McCullough
+|votes = 47
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 4,635
+|percentage = 98.7
+|change = +0.7
+}}
+{{Election box informal
+|votes = 61
+|percentage = 1.3
+|change = −0.7
+}}
+{{Election box turnout
+|votes = 4,696
+|percentage = 80.4
+|change = +2.6
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[Gerard Maley]]
+|party = CLP
+|votes = 1,803
+|percentage = 57.0
+|change = −10.1
+}}
+{{Election box candidate AU party
+|candidate = Kirsty Hunt
+|party = Labor NT
+|votes = 1,360
+|percentage = 43.0
+|change = +10.1
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Gerry Wood]]
+|votes = 3,209
+|percentage = 73.0
+|change = +17.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Gerard Maley]]
+|votes = 1,189
+|percentage = 27.0
+|change = −17.5
+}}
+{{Election box hold AU party
+|winner = Independent
+|swing = +17.5
+}}
+{{Election box end}}
+
+=== Nhulunbuy ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Nhulunbuy<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Nhulunbuy.aspx Nhulunbuy – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Lynne Walker (politician)|Lynne Walker]]
+|votes = 1,502
+|percentage = 44.4
+|change = −7.9
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Yingiya Mark Guyula]]
+|votes = 1,404
+|percentage = 41.5
+|change = +41.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Charlie Yunupingu
+|votes = 444
+|percentage = 13.1
+|change = −16.4
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jackson Anni
+|votes = 35
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 3,385
+|percentage = 97.9
+|change = +2.3
+}}
+{{Election box informal
+|votes = 73
+|percentage = 2.1
+|change = −2.3
+}}
+{{Election box turnout
+|votes = 3,458
+|percentage = 58.7
+|change = −7.3
+}}
+{{Election box n2pp}}
+{{Election box candidate AU party
+|candidate = [[Lynne Walker (politician)|Lynne Walker]]
+|party = Labor NT
+|votes = 2,026
+|percentage = 65.9
+|change = +2.2
+}}
+{{Election box candidate AU party
+|candidate = Charlie Yunupingu
+|party = CLP
+|votes = 1,049
+|percentage = 34.1
+|change = −2.2
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = [[Yingiya Mark Guyula]]
+|votes = 1,648
+|percentage = 50.1
+|change = +50.1
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Lynne Walker (politician)|Lynne Walker]]
+|votes = 1,640
+|percentage = 49.9
+|change = −13.8
+}}
+{{Election box gain AU party
+|winner = Independent
+|loser  = Labor NT
+|swing = N/A
+}}
+{{Election box end}}
+
+=== Nightcliff ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Nightcliff<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Nightcliff.aspx Nightcliff – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Natasha Fyles]]
+|votes = 2,485
+|percentage = 60.9
+|change = +25.3
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Ted Dunstan
+|votes = 868
+|percentage = 21.3
+|change = −11.1
+}}
+{{Election box candidate AU party
+|party = Greens NT
+|candidate = Matt Haubrick
+|votes = 726
+|percentage = 17.8
+|change = +11.0
+}}
+{{Election box formal
+|votes = 4,079
+|percentage = 98.1
+|change = +1.4
+}}
+{{Election box informal
+|votes = 78
+|percentage = 1.9
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 4,157
+|percentage = 77.8
+|change = +0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Natasha Fyles]]
+|votes = 3,049
+|percentage = 76.9
+|change = +17.8
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Ted Dunstan
+|votes = 918
+|percentage = 23.1
+|change = −17.8
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = +17.8
+}}
+{{Election box end}}
+
+=== Port Darwin ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Port Darwin<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Port_Darwin.aspx Port Darwin – Electorate summary], Northern Territory Legislative Assembly, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Paul Kirby]]
+|votes = 1,496
+|percentage = 38.4
+|change = +5.4
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rohan Kelly
+|votes = 1,412
+|percentage = 36.3
+|change = −19.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Matthew Baker
+|votes = 498
+|percentage = 12.8
+|change = +12.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Carol Phayer
+|votes = 313
+|percentage = 8.0
+|change = +8.0
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = David Cameron
+|votes = 123
+|percentage = 3.2
+|change = +3.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Kenneth Wu
+|votes = 52
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box formal
+|votes = 3,894
+|percentage = 97.9
+|change = +0.5
+}}
+{{Election box informal
+|votes = 82
+|percentage = 2.1
+|change = −0.5
+}}
+{{Election box turnout
+|votes = 3,976
+|percentage = 75.3
+|change = +2.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Paul Kirby]]
+|votes = 1,875
+|percentage = 52.8
+|change = +12.5
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Rohan Kelly
+|votes = 1,676
+|percentage = 47.2
+|change = −12.5
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +12.5
+}}
+{{Election box end}}
+
+=== Sanderson ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Sanderson<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Sanderson.aspx Sanderson – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Kate Worden]]
+|votes = 2,323
+|percentage = 52.3
+|change = +9.3
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Styles (politician)|Peter Styles]]
+|votes = 1,573
+|percentage = 35.4
+|change = −15.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Andrew Arthur
+|votes = 331
+|percentage = 7.4
+|change = +7.4
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Trudi Andersson
+|votes = 135
+|percentage = 3.0
+|change = +3.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Thomas Lynch
+|votes = 81
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box formal
+|votes = 4,443
+|percentage = 98.6
+|change = +1.5
+}}
+{{Election box informal
+|votes = 63
+|percentage = 1.4
+|change = −1.5
+}}
+{{Election box turnout
+|votes = 4,506
+|percentage = 81.2
+|change = −1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Kate Worden]]
+|votes =2,578
+|percentage = 60.5
+|change = +13.6
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Peter Styles (politician)|Peter Styles]]
+|votes = 1,680
+|percentage = 39.5
+|change = −13.6
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +13.6
+}}
+{{Election box end}}
+
+=== Spillett ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Spillett<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Spillett.aspx Spillett – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Lia Finocchiaro]]
+|votes = 2,277
+|percentage = 56.1
+|change = −5.6
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Phil Tilbrook
+|votes = 1,247
+|percentage = 30.7
+|change = +4.0
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Jeff Norton
+|votes = 237
+|percentage = 5.8
+|change = +5.8
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Richard Smith
+|votes = 175
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Sonia McKay
+|votes = 95
+|percentage = 2.3
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = CEC
+|candidate = Trudy Campbell
+|votes = 29
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 4,060
+|percentage = 98.2
+|change = +1.4
+}}
+{{Election box informal
+|votes = 76
+|percentage = 1.8
+|change = −1.4
+}}
+{{Election box turnout
+|votes = 4,136
+|percentage = 78.3
+|change = +7.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Lia Finocchiaro]]
+|votes = 2,438
+|percentage = 63.1
+|change = −4.9
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = Phil Tilbrook
+|votes = 1,428
+|percentage = 36.9
+|change = +4.9
+}}
+{{Election box hold AU party
+|winner = CLP
+|swing = −4.9
+}}
+{{Election box end}}
+
+=== Stuart ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Stuart<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Stuart.aspx Stuart – Electorate summary], Northern Territory Electoral Commission, 2 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Scott McConnell (politician)|Scott McConnell]]
+|votes = 1,937
+|percentage = 67.4
+|change = +32.2
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Bess Price]]
+|votes = 590
+|percentage = 20.5
+|change = −26.2
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Maurie Ryan
+|votes = 228
+|percentage = 7.9
+|change = +7.9
+}}
+{{Election box candidate AU party
+|party = 1 Territory
+|candidate = Andi Bracey
+|votes = 119
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box formal
+|votes = 2,874
+|percentage = 98.9
+|change = +4.3
+}}
+{{Election box informal
+|votes = 32
+|percentage = 1.1
+|change = −4.3
+}}
+{{Election box turnout
+|votes = 2,906
+|percentage = 55.4
+|change = −9.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Scott McConnell (politician)|Scott McConnell]]
+|votes = 2,114
+|percentage = 75.4
+|change = +30.9
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = [[Bess Price]]
+|votes = 690
+|percentage = 24.6
+|change = −30.9
+}}
+{{Election box gain AU party
+|winner = Labor NT
+|loser = CLP
+|swing = +30.9
+}}
+{{Election box end}}
+
+=== Wanguri ===
+{{Election box begin
+|title = Northern Territory general election, 2016: Wanguri<ref>[http://www.ntec.nt.gov.au/2016%20Territory%20Election/Results/Pages/Wanguri.aspx Wanguri – Electorate summary], Northern Territory Electoral Commission, 9 September 2016</ref>
+}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Nicole Manison]]
+|votes = 2,673
+|percentage = 58.6
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Steven Doherty
+|votes = 1,079
+|percentage = 23.6
+|change = −19.5
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Shauna Mounsey
+|votes = 684
+|percentage = 15.0
+|change = +15.0
+}}
+{{Election box candidate AU party
+|party = Independent
+|candidate = Jan Pile
+|votes = 129
+|percentage = 2.8
+|change = +2.8
+}}
+{{Election box formal
+|votes = 4,565
+|percentage = 98.3
+|change = +0.3
+}}
+{{Election box informal
+|votes = 81
+|percentage = 1.7
+|change = −0.3
+}}
+{{Election box turnout
+|votes = 4,646
+|percentage = 83.4
+|change = +6.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = Labor NT
+|candidate = [[Nicole Manison]]
+|votes = 3,026
+|percentage = 69.9
+|change = +13.1
+}}
+{{Election box candidate AU party
+|party = CLP
+|candidate = Steven Doherty
+|votes = 1,302
+|percentage = 30.1
+|change = −13.1
+}}
+{{Election box hold AU party
+|winner = Labor NT
+|swing = +13.1
+}}
+{{Election box end}}
+
+== References ==
+
+{{reflist|2}}
+
+[[Category:Elections in the Northern Territory]]
+[[Category:Results of Northern Territory elections]]

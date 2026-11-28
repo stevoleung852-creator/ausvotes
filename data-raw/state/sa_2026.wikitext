@@ -1,0 +1,7547 @@
+{{short description|none}}
+{{Use dmy dates|date=March 2026}}
+{{Infobox legislative election
+| election_name = [[2026 South Australian state election]]<br />(House of Assembly)
+| country = South Australia
+| previous_election = [[Results of the 2022 South Australian state election (House of Assembly)|2022]]
+| next_election = ''2030''
+| seats_for_election = All 47 seats in the [[South Australian House of Assembly]]
+| majority_seats = 24
+| election_date = {{Start date|2026|03|21|df=y}}
+| turnout = 1,167,715 (88.7%)
+| time_zone = [[UTC+10:30|ACDT]]
+
+<!-- Labor -->| leader1 = [[Peter Malinauskas]]
+| party1 = South Australian Labor Party
+| last_election1 = 27
+| seats1 = 34
+| percentage1 = 37.5
+<!-- Liberal -->| leader2 = [[Ashton Hurn]]
+| party2 = South Australian Liberal Party
+| last_election2 = 16
+| seats2 = 5
+| percentage2 = 18.9
+<!-- One Nation -->| leader3 = [[Cory Bernardi]]
+| party3 = One Nation
+| last_election3 = 0
+| seats3 = 4
+| percentage3 = 22.9
+<!-- Independent -->| leader4 = ''N/A''
+| party4 = Independent politicians in Australia
+| last_election4 = 4
+| seats4 = 4
+| percentage4 = 5.5
+| map = 2026 South Australian state election.svg
+| map_size = 
+| map_caption = Map of House of Assembly electorates.
+| title = [[Premier of South Australia|Premier]]
+| before_election = [[Peter Malinauskas]]
+| before_party = [[South Australian Labor Party|Labor]]
+| after_election = [[Peter Malinauskas]]
+| after_party = [[South Australian Labor Party|Labor]]
+| elected_members = Members of the South Australian House of Assembly, 2026–2030
+| outgoing_members = Members of the South Australian House of Assembly, 2022–2026
+}}
+The '''2026 South Australian House of Assembly election''' was held on 21 March 2026 to elect all 47 members of the [[South Australian House of Assembly]] as part of the [[2026 South Australian state election]].
+
+==Retiring members==
+{{Multiple image
+| image1            = Susan Close at the Hugh Stretton Oration 2026 (DSCF7304).jpg
+| alt1              = Portrait photo of Susan Close
+| caption1          = Susan Close; [[Deputy Premier of South Australia|Deputy Premier]] (2022–2025)
+| image2            = Stephen Mullighan.jpg
+| alt2              = Photo of Stephen Mullighan
+| caption2          = Stephen Mullighan; [[Treasurer of South Australia|Treasurer]] (2022–2025)
+| total_width       = 400
+}}
+===Labor===
+* [[Susan Close]] MP ([[Electoral district of Port Adelaide|Port Adelaide]]) – announced 18 September 2025<ref name="CloseMullighan">{{cite web|url=https://www.abc.net.au/news/2025-09-18/susan-close-stephen-mullighan-resign-from-sa-cabinet/105789202|title=Kyam Maher to be deputy premier after Susan Close, Stephen Mullighan to quit politics|website=ABC News|date=18 September 2025}}</ref>
+* [[Stephen Mullighan]] MP ([[Electoral district of Lee|Lee]]) – announced 18 September 2025<ref name="CloseMullighan"/>
+* [[Lee Odenwalder]] MP ([[Electoral district of Elizabeth (South Australia)|Elizabeth]]) – announced 9 October 2025<ref name="OdenwalderWortley">{{cite web|url=https://www.adelaidenow.com.au/news/south-australia/state-election/labor-stalwarts-lee-odenwalder-and-dana-wortley-to-retire-at-next-election/news-story/e7154abe8a5d4ad6624cd065627474c9|url-access=subscription|title=Labor stalwarts Lee Odenwalder and Dana Wortley to retire at next election|first=Aden|last=Hill|date=9 October 2025|website=The Advertiser|url-status=live}}</ref>
+* [[Dana Wortley]] MP ([[Electoral district of Torrens|Torrens]]) – announced 9 October 2025<ref name="OdenwalderWortley"/>
+* [[Leon Bignell]] MP ([[Electoral district of Mawson|Mawson]]) – announced 27 November 2025<ref>{{cite web|url=https://www.abc.net.au/news/2025-11-27/labor-mp-leon-bignell-quits-politics/106074020|title=Long-time SA Labor MP Leon Bignell to quit politics at March election|website=ABC News|date=27 November 2025}}</ref>
+* [[Andrea Michaels]] MP ([[Electoral district of Enfield|Enfield]]) – announced 30 January 2026<ref>{{cite web|url=https://www.abc.net.au/news/2026-01-30/andrea-michaels-to-quit-politics-after-sa-election/106285782|title=SA Arts Minister Andrea Michaels to quit politics after state election|website=ABC News|date=30 January 2025}}</ref>
+
+===Liberal===
+* [[David Pisoni]] MP ([[Electoral district of Unley|Unley]]) – announced 8 October 2024<ref>{{Cite news|last=Starick|first=Paul|date=8 October 2024|title=Former Liberal minister David Pisoni expected to be replaced in Unley by Rosalie Rotolo-Hassan|work=The Advertiser|url=https://www.adelaidenow.com.au/news/south-australia/former-liberal-minister-david-pisoni-expected-to-be-replaced-in-unley-by-rosalie-rotolohassan/news-story/8ca8fe5700955a10abf65f3faca50683?amp|access-date=8 October 2024}}</ref>
+* [[John Gardner (Australian politician)|John Gardner]] MP ([[Electoral district of Morialta|Morialta]]) – announced 13 December 2024<ref>{{Cite news|last=Kelsall|first=Thomas|date=13 December 2024|title=Liberal deputy leader John Gardner to leave parliament|work=InDaily|url=https://www.indailysa.com.au/news/just-in/2024/12/13/liberal-deputy-leader-john-gardner-to-leave-politics/news-story/8ca8fe5700955a10abf65f3faca50683?amp|access-date=28 March 2025}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}</ref>
+* [[Matt Cowdrey]] MP ([[Electoral district of Colton|Colton]]) – announced 27 June 2025<ref>https://www.adelaidenow.com.au/news/south-australia/liberal-frontbencher-matt-cowdrey-to-retire-from-politics-at-next-years-sa-state-election/news-story/559f7b0762c015c8e7d72786533cf7f2</ref>
+
+===Independent===
+* [[Dan Cregan]] MP ([[Electoral district of Kavel|Kavel]]) – announced 28 January 2025<ref>{{cite news |work=ABC News |url=https://www.abc.net.au/news/2025-01-28/sa-government-minister-dan-cregan-quitting-politics/104865758 |date=28 January 2025 |title=SA minister Dan Cregan leaves cabinet ahead of retirement from politics |access-date=11 February 2025 |archive-url=https://web.archive.org/web/20250215003147/https://www.abc.net.au/news/2025-01-28/sa-government-minister-dan-cregan-quitting-politics/104865758 |url-status=live |archive-date=15 February 2025}}</ref>
+* [[Troy Bell (politician)|Troy Bell]] MP ([[Electoral district of Mount Gambier|Mount Gambier]]) – resigned 1 September 2025. Seat left vacant.<ref name=abcNews2>{{Cite news |date=2025-09-01 |title=South Australian MP Troy Bell resigns from parliament after failed appeal for fraud and theft offences |url=https://www.abc.net.au/news/2025-09-02/mount-gambier-mp-troy-bell-resigns-from-parliament/105723822 |work=ABC News |publisher=Australian Broadcasting Corporation |access-date=2025-09-02}}</ref>
+
+==Overall results==
+[[File:South Australian House of Assembly chart 2026.svg|right|thumb|250px|'''[[Government of South Australia|Government]] (34)'''
+<br/>{{Color box|{{Australian politics/party colours|Labor}}|border=darkgray}} [[South Australian Labor Party|Labor]] (34)
+<br/>
+<br/>'''[[Opposition (South Australia)|Opposition]] (5)'''
+<br/>{{Color box|{{Australian politics/party colours|Liberal}}|border=darkgray}} [[South Australian Liberal Party|Liberal]] (5)
+<br/>
+<br/>'''[[Crossbencher|Crossbench]] (8)'''
+<br/>{{Color box|{{Australian politics/party colours|One Nation}}|border=darkgray}} [[One Nation]] (4)
+<br/>{{Color box|{{Australian politics/party colours|Independent}}|border=darkgray}} [[Independent politicians in Australia|Independent]] (4){{efn|[[Independent politician|Independent]] MPs: [[Geoff Brock]] ([[Electoral district of Stuart|Stuart]]),  [[Matt Schultz (Australian politician)|Matt Schultz]] ([[Electoral district of Kavel|Kavel]]),  [[Travis Fatchen]] ([[Electoral district of Mount Gambier|Mount Gambier]]), and [[Lou Nicholson]] ([[Electoral district of Finniss|Finniss]]).}}
+]]
+{| class="wikitable sortable mw-datatable" style="text-align:right; margin-bottom:0"
+|+House of Assembly ([[Instant-runoff voting|IRV]]) – Turnout 88.5% ([[Compulsory voting|CV]])
+| colspan="7" align="center" |[[File:South Australia House of Assembly 2026.svg]]
+|-
+! colspan="2" rowspan="2" style="width:200px" |Party
+! colspan="3" |Primary votes
+! colspan="2" |Seats
+|-
+! style="width:70px;" |Votes
+! style="width:40px;" | %
+! style="width:40px;" |Swing ({{abbr|pp|percentage points}})
+! style="width:40px;" |Seats
+! style="width:40px;" |Change
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| 418,255
+| 37.5
+| –2.4
+| 34
+| {{increase}} 7
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[One Nation]]
+| 255,264
+| 22.9
+| +20.3
+| 4
+| {{increase}} 4
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| 211,125
+| 18.9
+| –16.8
+| 5
+| {{decrease}} 11
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Greens|Greens]]
+| 115,723
+| 10.4
+| +1.3
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Independent politicians in Australia|Independent]]
+| 60,949
+| 5.5
+| –3.0
+| 4
+| {{steady}}
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Family First Party (2021)|Family First]]
+| 19,497
+| 1.7
+| –1.5
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Legalise Cannabis|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Legalise Cannabis Australia|Legalise Cannabis]]
+| 10,878
+| 1.0
+| ''New''
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Australian Family Party|Australian Family]]
+| 9,257
+| 0.8
+| +0.6
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Animal Justice Party|Animal Justice]]
+| 5,531
+| 0.5
+| +0.4
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Real Change SA|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Real Change SA|Real Change]]
+| 2,965
+| 0.3
+| +0.2
+| 0
+| {{steady}}
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left;" |[[Fair Go for Australians|Fair Go]]
+| 2,680
+| 0.2
+| ''New''
+| 0
+| {{steady}}
+|-
+| {{Australian party style|United Voice Australia|width:1px}} |&nbsp;
+| style="text-align:left;" |[[United Voice Australia Party|United Voice]]
+| 2,057
+| 0.2
+| ''New''
+| 0
+| {{steady}}
+|-
+| {{Australian party style|National|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian National Party|National]]
+| 1,426
+| 0.1
+| –0.2
+| 0
+| {{steady}}
+|-
+| {{Australian party style|SA-Best|width:1px}} |&nbsp;
+| style="text-align:left;" |[[SA Best]]
+| 257
+| 0.0
+| –0.2
+| 0
+| {{steady}}
+|-
+! colspan="7" |
+|-
+| colspan="2" align="right" |'''Total'''
+| '''1,115,864'''
+| '''100.0'''
+| 
+| '''47'''
+| 
+|-
+! colspan="7" |
+|-
+| colspan="2" style="text-align:left;" |Informal votes
+| 50,332
+| 4.3
+| +0.7
+|-
+| colspan="2" style="text-align:left;" |Turnout
+| 1,166,196
+| 88.5
+| –0.7
+|-
+| colspan="2" style="text-align:left;" |Enrolled voters
+| 1,317,186
+|
+|
+|-
+| colspan="7" style="text-align:left; background-color:#eaecf0" |'''Source:''' [[Electoral Commission of South Australia]]<ref>{{cite web|url=https://result.ecsa.sa.gov.au/|title=South Australian Election Results|website=[[Electoral Commission of South Australia]]}}</ref>
+|}
+
+===Two-party-preferred vote===
+In Australian politics, the [[two-party-preferred vote]] is the result of an election in which [[Ranked voting|preferences]] are distributed between the two major parties, being, in South Australia, the [[South Australian Labor Party|Labor Party]] and the [[South Australian Liberal Party|Liberal Party]]. However, due to the overperformance of [[One Nation]], the [[Electoral Commission of South Australia]] did not calculate a state-wide two-party-preferred vote. As such, a number of psephologists and polling firms have estimated the two-party-preferred vote based on known preference flows between parties.
+
+Of the 47 two-candidate-preferred contests, 25 were Labor–One Nation, 13 were Labor–Liberal, four were Liberal–One Nation, two were One Nation–Independent, and there was one matchup each of Labor–Greens, Liberal–Independent, and Labor–Independent.
+
+[[Antony Green]], the [[Australian Broadcasting Corporation|ABC]]'s former chief elections analyst, calculated a two-party-preferred vote between Labor and "Non-Labor". This was estimated at 55.7–44.3 in favour of the Labor Party, a 1.1 [[percentage point|pp]] swing towards them since the [[2022 South Australian state election|2022 election]]. He noted that given how poorly the Liberals polled, Labor likely would've polled above 58% in a traditional two-party contest. At the time of publication, full preference flow data was not yet available, but the published distribution of preferences had Greens preferences flowing 80–85% to Labor, One Nation preferences flowed 65–70% to Liberal, and Liberal preferences flowing 55–65% to One Nation.<ref name=Green/>
+
+Kevin Bonham estimated both a Labor–Liberal and a Labor–One Nation two-party-preferred vote. In a classic two-party contest, he had Labor winning 57.9–42.1, a swing of 3.3 pp. An estimated "shadow 2PP" had an even larger margin of victory for the Labor Party at 58.2–41.8 over One Nation. He referred to his methodology as the "actual distribution method", where if one of the two-party-preferred sides is excluded during the count, the total up until that point is credited, with any votes beyond that point having their preference flows estimated. These estimations were that in a contest with the Liberal Party, Labor received 27.2% of One Nation preferences, 85.9% of Greens preferences, and 50.8% of independent preferences. In a contest with One Nation, Labor received 33.9% of Liberal preferences, 84.8% of Greens preferences, and 55.9% of Independent preferences.<ref>{{cite web|url=https://kevinbonham.blogspot.com/2026/04/the-amazing-2026-south-australian.html|title=The Amazing 2026 South Australian Election: Final Lower House Results and Poll Performance|first=Kevin|last=Bonham|date=10 April 2026|archive-url=https://web.archive.org/web/20260417055548/https://kevinbonham.blogspot.com/2026/04/the-amazing-2026-south-australian.html|archive-date=17 April 2026|url-status=live}}</ref>
+
+In their first opinion poll following the state election, DemosAU calculated a two-party-preferred vote between Labor and One Nation of 58.1–41.9. No two-party-preferred was calculated with the Liberal Party, whose preferences were distributed 66.6% in favour of One Nation. Greens preferences were 80.4% in favour of Labor, and "others" were distributed 57.9% to Labor.<ref>{{cite web|url=https://demosau.com/wp-content/uploads/2026/06/DemosAU-South-Australian-Poll-June-26.pdf|title=South Australian Poll|website=DemosAU|date=26 June 2026|archive-url=https://web.archive.org/web/20260627213321/https://demosau.com/wp-content/uploads/2026/06/DemosAU-South-Australian-Poll-June-26.pdf|archive-date=27 June 2026|url-status=live}}</ref>
+
+{| class="wikitable"
+|+ Preference flow estimates
+! colspan="2" rowspan="3" | From party
+! colspan="3" | Two-party-preferred
+|-
+! ALP
+! LIB
+! ONP
+|-
+! {{Australian party style|Labor}} |
+! {{Australian party style|Liberal}} |
+! {{Australian party style|One Nation}} |
+|-
+! colspan="5" | [[Antony Green]] (9 April 2026)
+|-
+! {{Australian party style|One Nation}} |&nbsp;
+| [[One Nation]]
+| 31.1%
+| {{Australian party shading/Liberal}} | 68.9%
+| {{N/A}}
+|-
+! {{Australian party style|Liberal}} |&nbsp;
+| [[South Australian Liberal Party|Liberal]]
+| 34.5%
+| {{N/A}}
+| {{Australian party shading/One Nation}} | 65.5%
+|-
+! rowspan="2" {{Australian party style|Greens}} |&nbsp;
+| rowspan="2" | [[South Australian Greens|Greens]]
+| {{Australian party shading/Labor}} | 84.5%
+| 15.5%
+| {{N/A}}
+|-
+| {{Australian party shading/Labor}} | 80.4%
+| {{N/A}}
+| 19.6%
+|-
+! colspan="5" | Kevin Bonham (10 April 2026)
+|-
+! {{Australian party style|One Nation}} |&nbsp;
+| [[One Nation]]
+| 27.2%
+| {{Australian party shading/Liberal}} | 72.8%
+| {{N/A}}
+|-
+! {{Australian party style|Liberal}} |&nbsp;
+| [[South Australian Liberal Party|Liberal]]
+| 33.9%
+| {{N/A}}
+| {{Australian party shading/One Nation}} | 66.1%
+|-
+! rowspan="2" {{Australian party style|Greens}} |&nbsp;
+| rowspan="2" | [[South Australian Greens|Greens]]
+| {{Australian party shading/Labor}} | 85.9%
+| 14.1%
+| {{N/A}}
+|-
+| {{Australian party shading/Labor}} | 84.8%
+| {{N/A}}
+| 15.2%
+|-
+! rowspan="2" {{Australian party style|Independent}} |&nbsp;
+| rowspan="2" | [[Independent politicians in Australia|Independent]]
+| {{Australian party shading/Labor}} | 50.8%
+| 49.2%
+| {{N/A}}
+|-
+| {{Australian party shading/Labor}} | 55.9%
+| {{N/A}}
+| 44.1%
+|-
+! colspan="5" | DemosAU (26 June 2026)
+|-
+! {{Australian party style|Liberal}} |&nbsp;
+| [[South Australian Liberal Party|Liberal]]
+| 33.4%
+| {{N/A}}
+| {{Australian party shading/One Nation}} | 66.6%
+|-
+! {{Australian party style|Greens}} |&nbsp;
+| [[South Australian Greens|Greens]]
+| {{Australian party shading/Labor}} | 80.4%
+| {{N/A}}
+| 19.6%
+|-
+! &nbsp;
+| Others
+| {{Australian party shading/Labor}} | 57.9%
+| {{N/A}}
+| 42.1%
+|}
+
+==Results by district==
+===Adelaide===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Adelaide|Adelaide]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/adel|title=Adelaide - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Lucy Hood (politician)|Lucy Hood]]
+|votes = 10,189
+|percentage = 42.6
+|change = +2.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Julian Amato
+|votes = 5,084
+|percentage = 21.3
+|change = -18.5
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Bronte Colmer
+|votes = 3,531
+|percentage = 14.8
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Aoi Baxter {{small|(disendorsed)}}
+|votes = 2,771
+|percentage = 11.6
+|change = +11.6
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Keiran Snape
+|votes = 2,002
+|percentage = 8.4
+|change = +8.4
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Dan Casey
+|votes = 317
+|percentage = 1.3
+|change = -1.0
+}}
+{{Election box formal
+|votes = 23,894
+|percentage = 97.6
+|change = ±0.0
+}}
+{{Election box informal
+|votes = 591
+|percentage = 2.4
+|change = ±0.0
+}}
+{{Election box turnout
+|votes = 24,485
+|percentage = 87.3
+|change = +0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Lucy Hood (politician)|Lucy Hood]]
+|votes = 16,307
+|percentage = 68.2
+|change = +12.1
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Julian Amato
+|votes = 7,587
+|percentage = 31.8
+|change = -12.1
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = +12.1
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Adelaide
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,948
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Lucy Hood (politician)|Lucy Hood]]
+! 10,189
+| +54
+! 10,243
+| +472
+! 10,715
+| +791
+! 11,506
+| +4,801
+! style="background-color:#bbf3bb" | 16,307
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Julian Amato
+! 5,084
+| +71
+! 5,155
+| +302
+! 5,457
+| +1,800
+! 7,257
+| +330
+! 7,587
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Bronte Colmer
+! 3,531
+| +27
+! 3,558
+| +1,138
+! 4,696
+| +435
+! style="background-color:#fbb" | 5,131
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Aoi Baxter
+! 2,771
+| +137
+! 2,908
+| +118
+! style="background-color:#fbb" | 3,026
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Keiran Snape
+! 2,002
+| +28
+! style="background-color:#fbb" | 2,030
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Dan Casey
+! style="background-color:#fbb" | 317
+| colspan="8" | ''Excluded''
+|}
+
+===Badcoe===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Badcoe|Badcoe]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/badc|title=Badcoe - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Jayne Stinson]]
+|votes = 11,508
+|percentage = 49.0
+|change = -1.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Daniel Shepherd
+|votes = 4,181
+|percentage = 17.8
+|change = +14.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Josh Andersen-Ward
+|votes = 3,889
+|percentage = 16.6
+|change = +5.1
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Amar Singh
+|votes = 3,240
+|percentage = 13.8
+|change = -15.4
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Radosav Jovanovic
+|votes = 469
+|percentage = 2.0
+|change = +0.2
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Jonathan Attard
+|votes = 183
+|percentage = 0.8
+|change = -1.3
+}}
+{{Election box formal
+|votes = 23,470
+|percentage = 97.4
+|change = +1.2
+}}
+{{Election box informal
+|votes = 619
+|percentage = 2.6
+|change = -1.2
+}}
+{{Election box turnout
+|votes = 24,089
+|percentage = 88.1
+|change = -1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Jayne Stinson]]
+|votes = 16,700
+|percentage = 71.2
+|change = +6.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Daniel Shepherd
+|votes = 6,770
+|percentage = 28.8
+|change = +28.8
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Badcoe
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,736
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Jayne Stinson]]
+! 11,508
+| +24
+! 11,532
+| +115
+! 11,647
+| +917
+! style="background-color:#bbf3bb" | 12,564
+| +4,136
+! style="background-color:#bbf3bb" | 16,700
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Daniel Shepherd
+! 4,181
+| +27
+! 4,208
+| +198
+! 4,406
+| +1,980
+! 6,386
+| +384
+! 6,770
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Josh Andersen-Ward
+! 3,889
+| +32
+! 3,921
+| +114
+! 4,035
+| +485
+! style="background-color:#fbb" | 4,520
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Amar Singh
+! 3,240
+| +11
+! 3,251
+| +131
+! style="background-color:#fbb" | 3,382
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Radosav Jovanovic
+! 469
+| +89
+! style="background-color:#fbb" | 558
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Jonathan Attard
+! style="background-color:#fbb" | 183
+| colspan="8" | ''Excluded''
+|}
+
+===Black===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Black|Black]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/blac|title=Black - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Alex Dighton]]
+|votes = 10,286
+|percentage = 43.0
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Paula Wilson
+|votes = 4,469
+|percentage = 18.7
+|change = +18.7
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[David Speirs]]
+|votes = 3,317
+|percentage = 13.9
+|change = +13.9
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Sarah Luscombe
+|votes = 2,929
+|percentage = 12.2
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Rhees Bishop
+|votes = 2,475
+|percentage = 10.3
+|change = -39.7
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Dianne Squirrell
+|votes = 271
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Jennifer Game
+|votes = 107
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Jethro Attard
+|votes = 76
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 23,930
+|percentage = 96.5
+|change = -0.8
+}}
+{{Election box informal
+|votes = 863
+|percentage = 3.5
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 24,793
+|percentage = 92.9
+|change = +0.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Alex Dighton]]
+|votes = 15,647
+|percentage = 65.4
+|change = +18.1
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Paula Wilson
+|votes = 8,283
+|percentage = 34.6
+|change = +34.6
+}}
+{{Election box gain AU party
+|notional = yes
+|winner = sa labor
+|loser = sa liberal
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Black
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,966
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Alex Dighton]]
+! 10,286
+| +8
+! 10,294
+| +12
+! 10,306
+| +39
+! 10,345
+| +467
+! 10,812
+| +2,344
+! style="background-color:#bbf3bb" | 13,156
+| +2,491
+! style="background-color:#bbf3bb" | 15,647
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Paula Wilson
+! 4,469
+| +7
+! 4,476
+| +29
+! 4,505
+| +133
+! 4,638
+| +1,267
+! 5,905
+| +369
+! 6,274
+| +2,009
+! 8,283
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |[[David Speirs]]
+! 3,317
+| +7
+! 3,324
+| +15
+! 3,339
+| +58
+! 3,397
+| +545
+! 3,942
+| +558
+! style="background-color:#fbb" | 4,500
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Sarah Luscombe
+! 2,929
+| +9
+! 2,938
+| +20
+! 2,958
+| +47
+! 3,005
+| +266
+! style="background-color:#fbb" | 3,271
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Rhees Bishop
+! 2,475
+| +3
+! 2,478
+| +16
+! 2,494
+| +51
+! style="background-color:#fbb" | 2,545
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Dianne Squirrell
+! 271
+| +32
+! 303
+| +25
+! style="background-color:#fbb" | 328
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |Jennifer Game
+! 107
+| +10
+! style="background-color:#fbb" | 117
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Jethro Attard
+! style="background-color:#fbb" | 76
+| colspan="12" | ''Excluded''
+|}
+
+===Bragg===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Bragg|Bragg]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/brag|title=Bragg - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Jack Batty]]
+|votes = 11,684
+|percentage = 48.3
+|change = -5.4
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Rick Sarre]]
+|votes = 6,814
+|percentage = 28.2
+|change = -0.4
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Susan Ditter
+|votes = 3,219
+|percentage = 13.3
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Russell Paterson
+|votes = 2,211
+|percentage = 9.1
+|change = +9.1
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Robert Walker
+|votes = 242
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 24,170
+|percentage = 98.4
+|change = +0.2
+}}
+{{Election box informal
+|votes = 386
+|percentage = 1.6
+|change = -0.2
+}}
+{{Election box turnout
+|votes = 23,832
+|percentage = 91.4
+|change = +1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Jack Batty]]
+|votes = 14,145
+|percentage = 58.5
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Rick Sarre]]
+|votes = 10,025
+|percentage = 41.5
+|change = -0.4
+}}
+{{Election box hold AU party
+|winner = sa liberal
+|swing = +0.4
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Bragg
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,086
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |[[Jack Batty]]
+! 11,684
+| +44
+! 11,728
+| +1,718
+! style="background-color:#bbf3bb" | 13,446
+| +699
+! style="background-color:#bbf3bb" | 14,145
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Rick Sarre]]
+! 6,814
+| +82
+! 6,896
+| +316
+! 7,212
+| +2,813
+! 10,025
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Susan Ditter
+! 3,219
+| +32
+! 3,251
+| +261
+! style="background-color:#fbb" | 3,512
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Russell Paterson
+! 2,211
+| +84
+! style="background-color:#fbb" | 2,295
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Robert Walker
+! style="background-color:#fbb" | 242
+| colspan="8" | ''Excluded''
+|}
+
+===Chaffey===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Chaffey|Chaffey]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/chaf|title=Chaffey - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref><ref name=Green/>{{rp|11}}
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Tim Whetstone]]
+|votes = 7,839
+|percentage = 35.4
+|change = -19.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Jenny Troeth
+|votes = 7,506
+|percentage = 33.9
+|change = +24.0
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Oscar Harding
+|votes = 3,420
+|percentage = 15.4
+|change = -4.5
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Alice Kuersch
+|votes = 1,018
+|percentage = 4.6
+|change = -1.5
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Jason Perrin
+|votes = 842
+|percentage = 3.8
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Tim Oakley
+|votes = 593
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Jeff Knipe
+|votes = 550
+|percentage = 2.5
+|change = +2.5
+}}
+{{Election box candidate AU party
+|party = sa nationals
+|candidate = Imelda Adamson Agars
+|votes = 190
+|percentage = 0.9
+|change = -4.9
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Jakob Gamertsfelder
+|votes = 183
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 22,141
+|percentage = 94.2
+|change = -1.3
+}}
+{{Election box informal
+|votes = 1,367
+|percentage = 5.8
+|change = +1.3
+}}
+{{Election box turnout
+|votes = 23,508
+|percentage = 88.1
+|change = -1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Tim Whetstone]]
+|votes = 15,182
+|percentage = 68.6
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Oscar Harding
+|votes = 6,959
+|percentage = 31.4
+|change = -1.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Tim Whetstone]]
+|votes = 12,392
+|percentage = 56.0
+|change = -11.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Jenny Troeth
+|votes = 9,749
+|percentage = 44.0
+|change = +44.0
+}}
+{{Election box hold AU party
+|winner = sa liberal
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Chaffey
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,071
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |[[Tim Whetstone]]
+! 7,839
+| +17
+! 7,856
+| +59
+! 7,915
+| +94
+! 8,009
+| +163
+! 8,172
+| +165
+! 8,337
+| +750
+! 9,087
+| +3,305
+! style="background-color:#bbf3bb" | 12,392
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Jenny Troeth
+! 7,506
+| +26
+! 7,532
+| +38
+! 7,570
+| +143
+! 7,713
+| +105
+! 7,818
+| +159
+! 7,977
+| +410
+! 8,387
+| +1,362
+! 9,749
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |Oscar Harding
+! 3,420
+| +44
+! 3,464
+| +7
+! 3,471
+| +84
+! 3,555
+| +63
+! 3,618
+| +612
+! 4,230
+| +437
+! style="background-color:#fbb" | 4,667
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Alice Kuersch
+! 1,018
+| +14
+! 1,032
+| +12
+! 1,044
+| +113
+! 1,157
+| +78
+! style="background-color:#fbb" | 1,235
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Jason Perrin
+! 842
+| +52
+! 894
+| +35
+! 929
+| +70
+! 999
+| +299
+! 1,298
+| +299
+! style="background-color:#fbb" | 1,597
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Tim Oakley
+! 593
+| +15
+! 608
+| +32
+! 640
+| +68
+! style="background-color:#fbb" | 708
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Legalise Cannabis|width:1px}} |&nbsp;
+| style="text-align:left" |[[Legalise Cannabis Australia|Legalise Cannabis]]
+| style="text-align:left" |Jeff Knipe
+! 550
+| +13
+! 563
+| +9
+! style="background-color:#fbb" | 572
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Nationals|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian National Party|National]]
+| style="text-align:left" |Imelda Adamson Agars
+! 190
+| +2
+! style="background-color:#fbb" | 192
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |	Jakob Gamertsfelder
+! style="background-color:#fbb" | 183
+| colspan="14" | ''Excluded''
+|}
+
+===Cheltenham===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Cheltenham|Cheltenham]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/chel|title=Cheltenham - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Joe Szakacs]]
+|votes = 11,434
+|percentage = 47.8
+|change = -7.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Melissa Higgins
+|votes = 5,045
+|percentage = 21.1
+|change = +21.1
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Steffi Medrow
+|votes = 3,159
+|percentage = 13.2
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Helen Pike
+|votes = 2,195
+|percentage = 9.2
+|change = -15.3
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Kosta Hadjimarkou
+|votes = 809
+|percentage = 3.4
+|change = +3.4
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Alex Tennikoff
+|votes = 569
+|percentage = 2.4
+|change = -4.1
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Karoline Brown
+|votes = 418
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = John Martin
+|votes = 281
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box formal
+|votes = 23,910
+|percentage = 95.1
+|change = -1.2
+}}
+{{Election box informal
+|votes = 1,225
+|percentage = 4.9
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 25,135
+|percentage = 87.8
+|change = -0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Joe Szakacs]]
+|votes = 16,028
+|percentage = 67.0
+|change = -2.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Melissa Higgins
+|votes = 7,882
+|percentage = 33.0
+|change = +33.0
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Cheltenham
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,956
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Joe Szakacs]]
+! 11,434
+| +29
+! 11,463
+| +34
+! 11,497
+| +138
+! 11,635
+| +249
+! 11,884
+| +799
+! style="background-color:#bbf3bb" | 12,683
+| +3,345
+! style="background-color:#bbf3bb" | 16,028
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Melissa Higgins
+! 5,045
+| +24
+! 5,069
+| +87
+! 5,156
+| +138
+! 5,294
+| +337
+! 5,631
+| +1,331
+! 6,962
+| +920
+! 7,882
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Steffi Medrow
+! 3,159
+| +51
+! 3,210
+| +254
+! 3,464
+| +118
+! 3,582
+| +221
+! 3,803
+| +462
+! style="background-color:#fbb" | 4,265
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Helen Pike
+! 2,195
+| +13
+! 2,208
+| +53
+! 2,261
+| +105
+! 2,366
+| +226
+! style="background-color:#fbb" | 2,592
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Kosta Hadjimarkou
+! 809
+| +17
+! 826
+| +22
+! 848
+| +185
+! style="background-color:#fbb" | 1,033
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Alex Tennikoff
+! 569
+| +86
+! 655
+| +29
+! style="background-color:#fbb" | 684
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |Karoline Brown
+! 418
+| +61
+! style="background-color:#fbb" | 479
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |John Martin
+! style="background-color:#fbb" | 281
+| colspan="12" | ''Excluded''
+|}
+
+===Colton===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Colton|Colton]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/colt|title=Colton - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Aria Bolkus]]
+|votes = 10,988
+|percentage = 44.2
+|change = +7.4
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Bec Sutton
+|votes = 6,047
+|percentage = 24.3
+|change = -27.9
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Rocco DeAngelis
+|votes = 4,407
+|percentage = 17.7
+|change = +17.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Adelaide Xerri
+|votes = 2,087
+|percentage = 8.4
+|change = -2.5
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Jake Hall-Evans
+|votes = 441
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Lili Parsons
+|votes = 309
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Mathew Schulz
+|votes = 297
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Brad Lloyd
+|votes = 140
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Tony Schirripa
+|votes = 118
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 24,834
+|percentage = 95.6
+|change = -1.9
+}}
+{{Election box informal
+|votes = 1,150
+|percentage = 4.4
+|change = +1.9
+}}
+{{Election box turnout
+|votes = 25,984
+|percentage = 90.5
+|change = -0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Aria Bolkus]]
+|votes = 14,869
+|percentage = 59.9
+|change = +14.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Bec Sutton
+|votes = 9,965
+|percentage = 40.1
+|change = -14.7
+}}
+{{Election box gain AU party
+|winner = sa labor
+|loser = sa liberal
+|swing = +14.7
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Colton
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,418
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Aria Bolkus]]
+! 10,988
+| +24
+! 11,012
+| +38
+! 11,050
+| +56
+! 11,106
+| +51
+! 11,157
+| +126
+! 11,283
+| +2,007
+! style="background-color:#bbf3bb" | 13,290
+| +1,579
+! style="background-color:#bbf3bb" | 14,869
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Bec Sutton
+! 6,047
+| +8
+! 6,055
+| +24
+! 6,079
+| +29
+! 6,108
+| +77
+! 6,185
+| +193
+! 6,378
+| +291
+! 6,669
+| +3,296
+! 9,965
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Rocco DeAngelis
+! 4,407
+| +35
+! 4,442
+| +15
+! 4,457
+| +52
+! 4,509
+| +142
+! 4,651
+| +92
+! 4,743
+| +132
+! style="background-color:#fbb" | 4,875
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Adelaide Xerri
+! 2,087
+| +5
+! 2,092
+| +28
+! 2,120
+| +122
+! 2,242
+| +44
+! 2,286
+| +144
+! style="background-color:#fbb" | 2,430
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Jake Hall-Evans
+! 441
+| +4
+! 445
+| +24
+! 469
+| +33
+! 502
+| +53
+! style="background-color:#fbb" | 555
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left" |Lili Parsons
+! 309
+| +4
+! 313
+| +5
+! style="background-color:#fbb" | 318
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Mathew Schulz
+! 297
+| +37
+! 334
+| +7
+! 341
+| +26
+! style="background-color:#fbb" | 367
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Real Change SA|width:1px}} |&nbsp;
+| style="text-align:left" |[[Real Change SA|Real Change]]
+| style="text-align:left" |Brad Lloyd
+! 140
+| +1
+! style="background-color:#fbb" | 141
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Tony Schirripa
+! style="background-color:#fbb" | 118
+| colspan="14" | ''Excluded''
+|}
+
+===Croydon===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Croydon (South Australia)|Croydon]]<ref name="Croy26">{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/croy|title=Croydon - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref><ref name=Green>{{cite web|url=https://www.antonygreen.com.au/docs/sa/SA2026_DraftResults.pdf|title=House of Assembly Election – Draft Analysis|first=Antony|last=Green|author-link=Antony Green|date=9 April 2026}}</ref>{{rp|11}}
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Peter Malinauskas]]
+|votes = 12,774
+|percentage = 55.4
+|change = -5.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Dale Blackeby
+|votes = 2,934
+|percentage = 12.7
+|change = +12.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Ruby Dolling
+|votes = 2,686
+|percentage = 11.6
+|change = -0.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Michael Santagata
+|votes = 1,797
+|percentage = 7.8
+|change = -14.7
+}}
+{{Election box candidate AU party
+|party = independent sa socialists
+|candidate = Ahmed Azhar
+|votes = 1,308
+|percentage = 5.7
+|change = +5.7
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Hieu Pham
+|votes = 1,017
+|percentage = 4.4
+|change = +4.4
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Suzanne Pope
+|votes = 334
+|percentage = 1.4
+|change = -3.0
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Joey Elms
+|votes = 122
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Daniel Bettinelli
+|votes = 84
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 23,056
+|percentage = 95.0
+|change = -1.6
+}}
+{{Election box informal
+|votes = 1,208
+|percentage = 5.0
+|change = +1.6
+}}
+{{Election box turnout
+|votes = 24,264
+|percentage = 83.7
+|change = -1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Peter Malinauskas]]
+|votes = 18,350
+|percentage = 79.7
+|change = +4.9
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Dale Blackeby
+|votes = 4,688
+|percentage = 20.3
+|change = +20.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Peter Malinauskas]]
+|votes = 17,067
+|percentage = 74.0
+|change = -0.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Ruby Dolling
+|votes = 5,989
+|percentage = 26.0
+|change = +26.0
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Croydon
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,529
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Peter Malinauskas]]
+! style="background-color:#bbf3bb" | 12,774
+| +14
+! style="background-color:#bbf3bb" | 12,788
+| +14
+! style="background-color:#bbf3bb" | 12,802
+| +55
+! style="background-color:#bbf3bb" | 12,857
+| +488
+! style="background-color:#bbf3bb" | 13,345
+| +345
+! style="background-color:#bbf3bb" | 13,690
+| +767
+! style="background-color:#bbf3bb" | 14,457
+| +2,610
+! style="background-color:#bbf3bb" | 17,067
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Dale Blackeby
+! 2,934
+| +11
+! 2,945
+| +17
+! 2,962
+| +41
+! 3,003
+| +244
+! 3,247
+| +78
+! 3,325
+| +905
+! style="background-color:#fbb" | 4,230
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Ruby Dolling
+! 2,686
+| +8
+! 2,694
+| +14
+! 2,708
+| +202
+! 2,910
+| +103
+! 3,013
+| +983
+! 3,996
+| +373
+! 4,369
+| +1,620
+! 5,989
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Michael Santagata
+! 1,797
+| +7
+! 1,804
+| +14
+! 1,818
+| +20
+! 1,838
+| +127
+! 1,965
+| +80
+! style="background-color:#fbb" | 2,045
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|SA Socialists|width:1px}} |&nbsp;
+| style="text-align:left" |[[SA Socialists|Independent Socialist]]
+| style="text-align:left" |Ahmed Azhar
+! 1,308
+| +7
+! 1,315
+| +6
+! 1,321
+| +27
+! 1,348
+| +138
+! style="background-color:#fbb" | 1,486
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Hieu Pham
+! 1,017
+| +9
+! 1,026
+| +42
+! 1,068
+| +32
+! style="background-color:#fbb" | 1,100
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left" |Suzanne Pope
+! 334
+| +7
+! 341
+| +36
+! style="background-color:#fbb" | 377
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Joey Elms
+! 122
+| +21
+! style="background-color:#fbb" | 143
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|United Voice Australia|width:1px}} |&nbsp;
+| style="text-align:left" |[[United Voice Australia Party|United Voice]]
+| style="text-align:left" |Daniel Bettinelli
+! style="background-color:#fbb" | 84
+| colspan="14" | ''Excluded''
+|}
+
+===Davenport===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Davenport|Davenport]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/dave|title=Davenport - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Erin Thompson (politician)|Erin Thompson]]
+|votes = 11,829
+|percentage = 48.6
+|change = +7.8
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Jon Howell
+|votes = 4,921
+|percentage = 20.2
+|change = +20.2
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Trent Burnard
+|votes = 3,601
+|percentage = 14.8
+|change = -26.4
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = John Photakis
+|votes = 2,737
+|percentage = 11.2
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Dan Golding
+|votes = 718
+|percentage = 2.9
+|change = -5.6
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Mathew Francis
+|votes = 400
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Rachel Smith
+|votes = 147
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 24,353
+|percentage = 97.4
+|change = -0.2
+}}
+{{Election box informal
+|votes = 648
+|percentage = 2.6
+|change = +0.2
+}}
+{{Election box turnout
+|votes = 25,001
+|percentage = 91.7
+|change = -0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Erin Thompson (politician)|Erin Thompson]]
+|votes = 16,171
+|percentage = 66.4
+|change = +13.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Jonathan Howell
+|votes = 8,182
+|percentage = 33.6
+|change = +33.6
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Davenport
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,177
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Erin Thompson (politician)|Erin Thompson]]
+! 11,829
+| +43
+! 11,872
+| +86
+! 11,958
+| +249
+! style="background-color:#bbf3bb" | 12,207
+| +2,601
+! style="background-color:#bbf3bb" | 14,808
+| +1,363
+! style="background-color:#bbf3bb" | 16,171
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Jon Howell
+! 4,921
+| +13
+! 4,934
+| +202
+! 5,136
+| +149
+! 5,285
+| +194
+! 5,479
+| +2,703
+! 8,182
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Trent Burnard
+! 3,601
+| +6
+! 3,607
+| +89
+! 3,696
+| +131
+! 3,827
+| +239
+! style="background-color:#fbb" | 4,066
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |John Photakis
+! 2,737
+| +7
+! 2,744
+| +39
+! 2,783
+| +251
+! style="background-color:#fbb" | 3,034
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Dan Golding
+! 718
+| +8
+! 726
+| +54
+! style="background-color:#fbb" | 780
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Mathew Francis
+! 400
+| +70
+! style="background-color:#fbb" | 470
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Rachel Smith
+! style="background-color:#fbb" | 147
+| colspan="10" | ''Excluded''
+|}
+
+===Dunstan===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Dunstan|Dunstan]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/duns|title=Dunstan - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Cressida O'Hanlon]]
+|votes = 8,824
+|percentage = 37.9
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Anna Finizio
+|votes = 6,593
+|percentage = 28.3
+|change = -18.4
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Christel Mex
+|votes = 3,839
+|percentage = 16.5
+|change = +2.8
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Victoria Pollifrone
+|votes = 2,725
+|percentage = 11.7
+|change = +11.7
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Ian McBryde
+|votes = 443
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Miranda Smith
+|votes = 429
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Fiona Leslie
+|votes = 276
+|percentage = 1.2
+|change = -3.3
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Nick Zollo
+|votes = 94
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Ricci Stanley
+|votes = 82
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 23,305
+|percentage = 96.0
+|change = -2.2
+}}
+{{Election box informal
+|votes = 974
+|percentage = 4.0
+|change = +2.2
+}}
+{{Election box turnout
+|votes = 24,279
+|percentage = 89.8
+|change = +0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Cressida O'Hanlon]]
+|votes = 13,532
+|percentage = 58.1
+|change = +8.6
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Anna Finizio
+|votes = 9,773
+|percentage = 41.9
+|change = -8.6
+}}
+{{Election box gain AU party
+|notional = yes
+|winner = sa labor
+|loser = sa liberal
+|swing = +8.6
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Dunstan
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,653
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Cressida O'Hanlon]]
+! 8,824
+| +8
+! 8,832
+| +3
+! 8,835
+| +37
+! 8,872
+| +60
+! 8,932
+| +118
+! 9,050
+| +516
+! 9,566
+| +3,966
+! style="background-color:#bbf3bb" | 13,532
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Anna Finizio
+! 6,593
+| +13
+! 6,606
+| +13
+! 6,619
+| +79
+! 6,698
+| +39
+! 6,737
+| +129
+! 6,866
+| +2,158
+! 9,024
+| +749
+! 9,773
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Christel Mex
+! 3,839
+| +6
+! 3,845
+| +3
+! 3,848
+| +26
+! 3,874
+| +187
+! 4,061
+| +218
+! 4,279
+| +436
+! style="background-color:#fbb" | 4,715
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Victoria Pollifrone
+! 2,725
+| +39
+! 2,764
+| +18
+! 2,782
+| +118
+! 2,900
+| +120
+! 3,020
+| +90
+! style="background-color:#fbb" | 3,110
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Ian McBryde
+! 443
+| +4
+! 447
+| +10
+! 457
+| +42
+! 499
+| +56
+! style="background-color:#fbb" | 555
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left" |Miranda Smith
+! 429
+| +2
+! 431
+| +11
+! 442
+| +20
+! style="background-color:#fbb" | 462
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Fiona Leslie
+! 276
+| +6
+! 282
+| +40
+! style="background-color:#fbb" | 322
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Nick Zollo
+! 94
+| +4
+! style="background-color:#fbb" | 98
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |Ricci Stanley
+! style="background-color:#fbb" | 82
+| colspan="14" | ''Excluded''
+|}
+
+===Elder===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Elder|Elder]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/elde|title=Elder - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Nadia Clancy]]
+|votes = 12,364
+|percentage = 50.2
+|change = +6.8
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Shawn van Groesen
+|votes = 4,450
+|percentage = 18.1
+|change = -20.0
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Stef Rozitis
+|votes = 3,569
+|percentage = 14.5
+|change = +4.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Matt Mangelsdorf
+|votes = 3,540
+|percentage = 14.4
+|change = +14.4
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Rosanne Walston-Leo
+|votes = 399
+|percentage = 1.6
+|change = -0.9
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Linda Cheng
+|votes = 178
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Robert Lonie
+|votes = 139
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 24,639
+|percentage = 97.1
+|change = +0.3
+}}
+{{Election box informal
+|votes = 737
+|percentage = 2.9
+|change = -0.3
+}}
+{{Election box turnout
+|votes = 25,376
+|percentage = 90.6
+|change = -0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Nadia Clancy]]
+|votes = 17,032
+|percentage = 69.1
+|change = +13.5
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Shawn van Groesen
+|votes = 7,607
+|percentage = 30.9
+|change = -13.5
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = +13.5
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Elder
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,320
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Nadia Clancy]]
+! style="background-color:#bbf3bb" | 12,364
+| +15
+! style="background-color:#bbf3bb" | 12,379
+| +28
+! style="background-color:#bbf3bb" | 12,407
+| +110
+! style="background-color:#bbf3bb" | 12,517
+| +3,199
+! style="background-color:#bbf3bb" | 15,716
+| +1,316
+! style="background-color:#bbf3bb" | 17,032
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Shawn van Groesen
+! 4,450
+| +14
+! 4,464
+| +35
+! 4,499
+| +147
+! 4,646
+| +315
+! 4,961
+| +2,646
+! 7,607
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Stef Rozitis
+! 3,569
+| +12
+! 3,581
+| +42
+! 3,623
+| +84
+! style="background-color:#fbb" | 3,707
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Matt Mangelsdorf
+! 3,540
+| +15
+! 3,555
+| +43
+! 3,598
+| +171
+! 3,769
+| +193
+! style="background-color:#fbb" | 3,962
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Rosanne Walston-Leo
+! 399
+| +73
+! 472
+| +40
+! style="background-color:#fbb" | 512
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |Linda Cheng
+! 178
+| +10
+! style="background-color:#fbb" | 188
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Robert Lonie
+! style="background-color:#fbb" | 139
+| colspan="10" | ''Excluded''
+|}
+
+===Elizabeth===
+[[File:2026 South Australian State election in Elizabeth map.svg|thumb|Electoral district results by polling booths]]
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Elizabeth (South Australia)|Elizabeth]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/eliz|title=Elizabeth - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Ella Shaw]]
+|votes = 8,506
+|percentage = 39.9
+|change = -15.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Kym Hanton
+|votes = 7,090
+|percentage = 33.3
+|change = +23.4
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = David Deex
+|votes = 2,208
+|percentage = 10.4
+|change = +2.6
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Dawid Jurczak
+|votes = 1,368
+|percentage = 6.4
+|change = -12.1
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Sanja Hendrick
+|votes = 887
+|percentage = 4.2
+|change = -3.6
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Matthew Field
+|votes = 729
+|percentage = 3.4
+|change = +3.4
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Brae McKee
+|votes = 197
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Angela Rojas
+|votes = 174
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Marco Lorenzi
+|votes = 147
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 21,306
+|percentage = 93.0
+|change = -3.1
+}}
+{{Election box informal
+|votes = 1,602
+|percentage = 7.0
+|change = +3.1
+}}
+{{Election box turnout
+|votes = 22,908
+|percentage = 80.9
+|change = -2.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Ella Shaw]]
+|votes = 11,607
+|percentage = 54.5
+|change = -17.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Kym Hanton
+|votes = 9,699
+|percentage = 45.5
+|change = +45.5
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Elizabeth
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,654
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Ella Shaw]]
+! 8,506
+| +8
+! 8,514
+| +35
+! 8,549
+| +81
+! 8,630
+| +181
+! 8,811
+| +281
+! 9,092
+| +448
+! 9,540
+| +2,067
+! style="background-color:#bbf3bb" | 11,607
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Kym Hanton
+! 7,090
+| +25
+! 7,115
+| +23
+! 7,138
+| +24
+! 7,162
+| +191
+! 7,353
+| +395
+! 7,748
+| +926
+! 8,674
+| +1,025
+! 9,699
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |David Deex
+! 2,208
+| +24
+! 2,232
+| +21
+! 2,253
+| +31
+! 2,284
+| +211
+! 2,495
+| +274
+! 2,769
+| +323
+! style="background-color:#fbb" | 3,092
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Dawid Jurczak
+! 1,368
+| +4
+! 1,372
+| +32
+! 1,404
+| +13
+! 1,417
+| +69
+! 1,486
+| +211
+! style="background-color:#fbb" | 1,697
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Sanja Hendrick
+! 887
+| +11
+! 898
+| +33
+! 931
+| +78
+! 1,009
+| +152
+! style="background-color:#fbb" | 1,161
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Legalise Cannabis|width:1px}} |&nbsp;
+| style="text-align:left" |[[Legalise Cannabis Australia|Legalise Cannabis]]
+| style="text-align:left" |Matthew Field
+! 729
+| +23
+! 752
+| +26
+! 778
+| +26
+! style="background-color:#fbb" | 804
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Brae McKee
+! 197
+| +39
+! 236
+| +17
+! style="background-color:#fbb" | 253
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |Angela Rojas
+! 174
+| +13
+! style="background-color:#fbb" | 187
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|United Voice Australia|width:1px}} |&nbsp;
+| style="text-align:left" |[[United Voice Australia Party|United Voice]]
+| style="text-align:left" |Marco Lorenzi
+! style="background-color:#fbb" | 147
+| colspan="14" | ''Excluded''
+|}
+
+===Enfield===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Enfield|Enfield]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/enfi|title=Enfield - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Lawrence Ben]]
+|votes = 10,792
+|percentage = 45.9
+|change = -6.5
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Paul Morrell
+|votes = 4,344
+|percentage = 18.5
+|change = +14.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Oscar Ong
+|votes = 3,503
+|percentage = 14.9
+|change = -14.3
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Chris Siclari
+|votes = 2,727
+|percentage = 11.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = independent sa socialists
+|candidate = Leila Clendon
+|votes = 1,172
+|percentage = 5.0
+|change = +5.0
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Daniel Solomon
+|votes = 575
+|percentage = 2.4
+|change = -1.6
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Andrew Riglin
+|votes = 287
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Ariah Merrett
+|votes = 137
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 23,537
+|percentage = 95.5
+|change = -1.2
+}}
+{{Election box informal
+|votes = 1,105
+|percentage = 4.5
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 24,642
+|percentage = 87.7
+|change = -0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Lawrence Ben]]
+|votes = 16,184
+|percentage = 68.8
+|change = +4.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Paul Morrell
+|votes = 7,353
+|percentage = 31.2
+|change = +31.2
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Enfield
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 11,769
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Lawrence Ben]]
+! 10,792
+| +16
+! 10,808
+| +59
+! 10,867
+| +110
+! 10,977
+| +234
+! 11,211
+| +2,920
+! style="background-color:#bbf3bb" | 14,131
+| +2,053
+! style="background-color:#bbf3bb" | 16,184
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Paul Morrell
+! 4,344
+| +8
+! 4,352
+| +156
+! 4,508
+| +242
+! 4,750
+| +38
+! 4,788
+| +253
+! 5,041
+| +2,312
+! 7,353
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Oscar Ong
+! 3,503
+| +11
+! 3,514
+| +18
+! 3,532
+| +143
+! 3,675
+| +194
+! 3,869
+| +496
+! style="background-color:#fbb" | 4,365
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Chris Siclari
+! 2,727
+| +22
+! 2,749
+| +6
+! 2,755
+| +96
+! 2,851
+| +818
+! style="background-color:#fbb" | 3,669
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|SA Socialists|width:1px}} |&nbsp;
+| style="text-align:left" |[[SA Socialists|Independent Socialist]]
+| style="text-align:left" |Leila Clendon
+! 1,172
+| +14
+! 1,186
+| +41
+! 1,227
+| +57
+! style="background-color:#fbb" | 1,284
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Daniel Solomon
+! 575
+| +60
+! 635
+| +13
+! style="background-color:#fbb" | 648
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|United Voice Australia|width:1px}} |&nbsp;
+| style="text-align:left" |[[United Voice Australia Party|United Voice]]
+| style="text-align:left" |Andrew Riglin
+! 287
+| +6
+! style="background-color:#fbb" | 293
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Ariah Merrett
+! style="background-color:#fbb" | 137
+| colspan="12" | ''Excluded''
+|}
+
+===Finniss===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Finniss|Finniss]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/finn|title=Finniss - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref><ref name=Green/>{{rp|13}}
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[David Basham]]
+|votes = 6,940
+|percentage = 27.2
+|change = -16.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Greg Powell
+|votes = 5,842
+|percentage = 22.9
+|change = +18.1
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Phoebe Redington
+|votes = 4,725
+|percentage = 18.5
+|change = -4.4
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Lou Nicholson]]
+|votes = 4,617
+|percentage = 18.1
+|change = -1.5
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Bartholomew Astill-Pearce
+|votes = 1,603
+|percentage = 6.3
+|change = -0.5
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Bron Lewis
+|votes = 1,045
+|percentage = 4.1
+|change = +4.1
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Tanya Hussey
+|votes = 417
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = David Abram
+|votes = 264
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Michael Scott
+|votes = 98
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 25,551
+|percentage = 95.5
+|change = -1.4
+}}
+{{Election box informal
+|votes = 1,210
+|percentage = 4.5
+|change = +1.4
+}}
+{{Election box turnout
+|votes = 26,761
+|percentage = 90.6
+|change = -1.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[David Basham]]
+|votes = 14,579
+|percentage = 57.1
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Phoebe Redington
+|votes = 10,972
+|percentage = 42.9
+|change = -0.3
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Lou Nicholson]]
+|votes = 14,102
+|percentage = 55.2
+|change = +5.9
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[David Basham]]
+|votes = 11,449
+|percentage = 44.8
+|change = -5.9
+}}
+{{Election box gain AU party
+|winner = independent
+|loser = sa liberal
+|swing = +5.9
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Finniss
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,776
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |[[David Basham]]
+! 6,940
+| +25
+! 6,965
+| +67
+! 7,032
+| +39
+! 7,071
+| +174
+! 7,245
+| +93
+! 7,338
+| +1,001
+! 8,339
+| +3,110
+! 11,449
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Greg Powell
+! 5,842
+| +24
+! 5,866
+| +80
+! 5,946
+| +65
+! 6,011
+| +93
+! 6,104
+| +96
+! 6,200
+| +680
+! style="background-color:#fbb" | 6,880
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |Phoebe Redington
+! 4,725
+| +7
+! 4,732
+| +18
+! 4,750
+| +61
+! 4,811
+| +142
+! 4,953
+| +576
+! style="background-color:#fbb" | 5,529
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |[[Lou Nicholson]]
+! 4,617
+| +10
+! 4,627
+| +34
+! 4,661
+| +63
+! 4,724
+| +611
+! 5,335
+| +1,149
+! 6,484
+| +3,848
+! 10,332
+| +3,770
+! style="background-color:#bbf3bb" | 14,102
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Bartholomew Astill-Pearce
+! 1,603
+| +8
+! 1,611
+| +30
+! 1,641
+| +170
+! 1,811
+| +103
+! style="background-color:#fbb" | 1,914
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Bron Lewis
+! 1,045
+| +5
+! 1,050
+| +33
+! 1,083
+| +40
+! style="background-color:#fbb" | 1,123
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left" |Tanya Hussey
+! 417
+| +4
+! 421
+| +17
+! style="background-color:#fbb" | 438
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |David Abram
+! 264
+| +15
+! style="background-color:#fbb" | 279
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |Michael Scott
+! style="background-color:#fbb" | 98
+| colspan="14" | ''Excluded''
+|}
+
+===Flinders===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Flinders|Flinders]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/flin|title=Flinders - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref><ref name=Green/>{{rp|13}}
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Sam Telfer]]
+|votes = 7,232
+|percentage = 33.8
+|change = -12.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Brenton Hincks
+|votes = 6,042
+|percentage = 28.2
+|change = +28.2
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Meghan Petherick
+|votes = 2,870
+|percentage = 13.4
+|change = +13.4
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Ben Anchor
+|votes = 1,959
+|percentage = 9.2
+|change = -4.7
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Craig Haslam
+|votes = 1,190
+|percentage = 5.6
+|change = +5.6
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Kathryn Hardwick-Franco
+|votes = 760
+|percentage = 3.6
+|change = -1.1
+}}
+{{Election box candidate AU party
+|party = sa nationals
+|candidate = Dylan Cowley
+|votes = 460
+|percentage = 2.1
+|change = -2.0
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Rod Keogh
+|votes = 308
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = sa-best
+|candidate = Thomas McNab
+|votes = 257
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Sam Fulwood
+|votes = 175
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Spiro Manolakis
+|votes = 145
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 21,398
+|percentage = 93.8
+|change = -3.1
+}}
+{{Election box informal
+|votes = 1,425
+|percentage = 6.2
+|change = +3.1
+}}
+{{Election box turnout
+|votes = 22,823
+|percentage = 86.5
+|change = -0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Sam Telfer]]
+|votes = 15,868
+|percentage = 74.1
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Ben Anchor
+|votes = 5,548
+|percentage = 25.9
+|change = -3.8
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Sam Telfer]]
+|votes = 12,762
+|percentage = 59.6
+|change = +6.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Brenton Hincks
+|votes = 8,636
+|percentage = 40.4
+|change = +40.4
+}}
+{{Election box hold AU party
+|winner = sa liberal
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Flinders
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+! colspan="2" | Round 8
+! colspan="2" | Round 9
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,700
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |[[Sam Telfer]]
+! 7,232
+| +27
+! 7,259
+| +43
+! 7,302
+| +52
+! 7,354
+| +62
+! 7,416
+| +125
+! 7,541
+| +90
+! 7,631
+| +373
+! 8,004
+| +570
+! 8,574
+| +4,188
+! style="background-color:#bbf3bb" | 12,762
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Brenton Hincks
+! 6,042
+| +15
+! 6,057
+| +46
+! 6,103
+| +75
+! 6,178
+| +33
+! 6,211
+| +78
+! 6,289
+| +50
+! 6,339
+| +223
+! 6,562
+| +511
+! 7,073
+| +1,563
+! 8,636
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Meghan Petherick
+! 2,870
+| +23
+! 2,893
+| +18
+! 2,911
+| +39
+! 2,950
+| +79
+! 3,029
+| +91
+! 3,120
+| +203
+! 3,323
+| +734
+! 4,057
+| +1,694
+! style="background-color:#fbb" | 5,751
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |Ben Anchor
+! 1,959
+| +20
+! 1,979
+| +20
+! 1,999
+| +35
+! 2,034
+| +13
+! 2,047
+| +50
+! 2,097
+| +298
+! 2,395
+| +380
+! style="background-color:#fbb" | 2,775
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Craig Haslam
+! 1,190
+| +11
+! 1,201
+| +9
+! 1,210
+| +41
+! 1,251
+| +106
+! 1,357
+| +111
+! 1,468
+| +242
+! style="background-color:#fbb" | 1,710
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Kathryn Hardwick-Franco
+! 760
+| +3
+! 763
+| +10
+! 773
+| +10
+! 783
+| +34
+! 817
+| +66
+! style="background-color:#fbb" | 883
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Nationals|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian National Party|National]]
+| style="text-align:left" |Dylan Cowley
+! 460
+| +4
+! 464
+| +8
+! 472
+| +33
+! 505
+| +16
+! style="background-color:#fbb" | 521
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |Rod Keogh
+! 308
+| +9
+! 317
+| +10
+! 327
+| +16
+! style="background-color:#fbb" | 343
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|SA-Best|width:1px}} |&nbsp;
+| style="text-align:left" |[[SA Best]]
+| style="text-align:left" |Thomas McNab
+! 257
+| +27
+! 284
+| +17
+! style="background-color:#fbb" | 301
+| colspan="14" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Sam Fulwood
+! 175
+| +6
+! style="background-color:#fbb" | 181
+| colspan="16" | ''Excluded''
+|-
+| {{Australian party style|Real Change SA|width:1px}} |&nbsp;
+| style="text-align:left" |[[Real Change SA|Real Change]]
+| style="text-align:left" |Spiro Manolakis
+! style="background-color:#fbb" | 145
+| colspan="18" | ''Excluded''
+|}
+
+===Florey===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Florey|Florey]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/flor|title=Florey - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Michael Brown (Australian politician)|Michael Brown]]
+|votes = 10,376
+|percentage = 47.3
+|change = -1.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Riley Size
+|votes = 5,038
+|percentage = 23.0
+|change = +23.0
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Alexandra McGee
+|votes = 2,344
+|percentage = 10.7
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Denise George
+|votes = 2,054
+|percentage = 9.4
+|change = -19.0
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Frances Bedford]]
+|votes = 1,059
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Mark Hawke
+|votes = 707
+|percentage = 3.2
+|change = -3.2
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Dieter Fischer
+|votes = 206
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Robert Jameson
+|votes = 87
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Trent Wilton
+|votes = 65
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 21,936
+|percentage = 94.4
+|change = -1.5
+}}
+{{Election box informal
+|votes = 1,292
+|percentage = 5.6
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 23,228
+|percentage = 88.2
+|change = +0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Michael Brown (Australian politician)|Michael Brown]]
+|votes = 14,505
+|percentage = 66.1
+|change = +3.3
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Riley Size
+|votes = 7,431
+|percentage = 33.9
+|change = +33.9
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Florey
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+! colspan="2" | Round 7
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,969
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Michael Brown (Australian politician)|Michael Brown]]
+! 10,376
+| +6
+! 10,382
+| +12
+! 10,394
+| +32
+! 10,426
+| +141
+! 10,567
+| +427
+! style="background-color:#bbf3bb" | 10,994
+| +732
+! style="background-color:#bbf3bb" | 11,726
+| +2,779
+! style="background-color:#bbf3bb" | 14,505
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Riley Size
+! 5,038
+| +14
+! 5,052
+| +27
+! 5,079
+| +45
+! 5,124
+| +305
+! 5,429
+| +309
+! 5,738
+| +1,216
+! 6,954
+| +477
+! 7,431
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Alexandra McGee
+! 2,344
+| +9
+! 2,353
+| +4
+! 2,357
+| +26
+! 2,383
+| +98
+! 2,481
+| +295
+! 2,776
+| +480
+! style="background-color:#fbb" | 3,256
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Denise George
+! 2,054
+| +4
+! 2,058
+| +14
+! 2,072
+| +28
+! 2,100
+| +112
+! 2,212
+| +216
+! style="background-color:#fbb" | 2,428
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Independent|width:1px}} |&nbsp;
+| style="text-align:left" |[[Independent politicians in Australia|Independent]]
+| style="text-align:left" |[[Frances Bedford]]
+! 1,059
+| +14
+! 1,073
+| +7
+! 1,080
+| +18
+! 1,098
+| +149
+! style="background-color:#fbb" | 1,247
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Mark Hawke
+! 707
+| +3
+! 710
+| +11
+! 721
+| +84
+! style="background-color:#fbb" | 805
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Dieter Fischer
+! 206
+| +7
+! 213
+| +20
+! style="background-color:#fbb" | 233
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Fair Go for Australians|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |Robert Jameson
+! 87
+| +8
+! style="background-color:#fbb" | 95
+| colspan="12" | ''Excluded''
+|-
+| {{Australian party style|United Voice Australia|width:1px}} |&nbsp;
+| style="text-align:left" |[[United Voice Australia Party|United Voice]]
+| style="text-align:left" |Trent Wilton
+! style="background-color:#fbb" | 65
+| colspan="14" | ''Excluded''
+|}
+
+===Gibson===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Gibson|Gibson]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/gibs|title=Gibson - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Sarah Andrews (politician)|Sarah Andrews]]
+|votes = 11,335
+|percentage = 46.0
+|change = +6.4
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Jane Fleming
+|votes = 5,758
+|percentage = 23.4
+|change = -19.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Zoran Ananijev
+|votes = 3,625
+|percentage = 14.7
+|change = +14.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Mike Trewartha
+|votes = 3,092
+|percentage = 12.5
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Bin Liu
+|votes = 356
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Darryl Easther
+|votes = 303
+|percentage = 1.2
+|change = -2.5
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Glenn O'Rourke
+|votes = 116
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = John Lutman
+|votes = 74
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 24,659
+|percentage = 97.0
+|change = -0.6
+}}
+{{Election box informal
+|votes = 771
+|percentage = 3.0
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 25,430
+|percentage = 88.8
+|change = -0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Sarah Andrews (politician)|Sarah Andrews]]
+|votes = 15,706
+|percentage = 63.7
+|change = +11.2
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Jane Fleming
+|votes = 8,953
+|percentage = 36.3
+|change = -11.2
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = +11.2
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Gibson
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,330
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Sarah Andrews (politician)|Sarah Andrews]]
+! 11,335
+| +14
+! 11,349
+| +18
+! 11,367
+| +46
+! 11,413
+| +82
+! 11,495
+| +2,721
+! style="background-color:#bbf3bb" | 14,216
+| +1,490
+! style="background-color:#bbf3bb" | 15,706
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Jane Fleming
+! 5,758
+| +19
+! 5,777
+| +5
+! 5,782
+| +124
+! 5,906
+| +48
+! 5,954
+| +336
+! 6,290
+| +2,663
+! 8,953
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Zoran Ananijev
+! 3,625
+| +11
+! 3,636
+| +16
+! 3,652
+| +110
+! 3,762
+| +59
+! 3,821
+| +332
+! style="background-color:#fbb" | 4,153
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Mike Trewartha
+! 3,092
+| +10
+! 3,102
+| +20
+! 3,122
+| +41
+! 3,163
+| +226
+! style="background-color:#fbb" | 3,389
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left" |Bin Liu
+! 356
+| +6
+! 362
+| +15
+! 377
+| +38
+! style="background-color:#fbb" | 415
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Darryl Easther
+! 303
+| +8
+! 311
+| +59
+! style="background-color:#fbb" | 359
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Glenn O'Rourke
+! 116
+| +6
+! style="background-color:#fbb" | 122
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Fair Go|width:1px}} |&nbsp;
+| style="text-align:left" |[[Fair Go for Australians|Fair Go]]
+| style="text-align:left" |John Lutman
+! style="background-color:#fbb" | 74
+| colspan="12" | ''Excluded''
+|}
+
+===Giles===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Giles|Giles]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/gile|title=Giles - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|votes = 10,450
+|percentage = 48.7
+|change = -9.3
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Barry Drage
+|votes = 7,122
+|percentage = 33.2
+|change = +26.8
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Sunny Singh
+|votes = 2,005
+|percentage = 9.3
+|change = -8.5
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Alex Taylor
+|votes = 1,150
+|percentage = 5.4
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Gary Balfort
+|votes = 491
+|percentage = 2.3
+|change = -0.5
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Jasper Price
+|votes = 242
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 21,460
+|percentage = 96.7
+|change = -0.9
+}}
+{{Election box informal
+|votes = 731
+|percentage = 3.3
+|change = +0.9
+}}
+{{Election box turnout
+|votes = 22,191
+|percentage = 81.5
+|change = -7.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Eddie Hughes (Australian politician)|Eddie Hughes]]
+|votes = 12,547
+|percentage = 58.5
+|change = -12.5
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Barry Drage
+|votes = 8,913
+|percentage = 41.5
+|change = +41.5
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Giles
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 10,731
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Eddie Hughes (Australian politician)|Eddie Hughes]]
+! 10,450
+| +65
+! 10,515
+| +149
+! 10,664
+| +901
+! style="background-color:#bbf3bb" | 11,565
+| +982
+! style="background-color:#bbf3bb" | 12,547
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Barry Drage
+! 7,122
+| +20
+! 7,142
+| +288
+! 7,430
+| +201
+! 7,631
+| +1,282
+! 8,913
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Sunny Singh
+! 2,005
+| +18
+! 2,023
+| +67
+! 2,090
+| +174
+! style="background-color:#fbb" | 2,264
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Alex Taylor
+! 1,150
+| +25
+! 1,175
+| +101
+! style="background-color:#fbb" | 1,276
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Gary Balfort
+! 491
+| +114
+! style="background-color:#fbb" | 605
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Jasper Price
+! style="background-color:#fbb" | 242
+| colspan="8" | ''Excluded''
+|}
+
+
+
+===Hammond===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Hammond|Hammond]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/hamm|title=Hammond - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[Robert Roylance]]
+|votes = 6,440
+|percentage = 27.4
+|change = +20.5
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Simone Bailey
+|votes = 6,355
+|percentage = 27.0
+|change = +3.8
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Adrian Pederick]]
+|votes = 5,244
+|percentage = 22.3
+|change = -18.2
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Airlie Keen
+|votes = 2,294
+|percentage = 9.7
+|change = -6.0
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Nicole Palachicky
+|votes = 1,166
+|percentage = 5.0
+|change = -1.2
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = James Murphy
+|votes = 780
+|percentage = 3.3
+|change = +3.3
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Robert North
+|votes = 422
+|percentage = 1.8
+|change = -2.5
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Ruby Eckermann
+|votes = 356
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Lucas Hope
+|votes = 229
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Bruce Hicks
+|votes = 114
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Carmelo Graziano
+|votes = 88
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Tristan Iveson
+|votes = 34
+|percentage = 0.1
+|change = +0.1
+}}
+{{Election box formal
+|votes = 23,523
+|percentage = 92.3
+|change = -3.5
+}}
+{{Election box informal
+|votes = 1,961
+|percentage = 7.7
+|change = +3.5
+}}
+{{Election box turnout
+|votes = 25,484
+|percentage = 87.4
+|change = -0.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[Robert Roylance]]
+|votes = 12,913
+|percentage = 54.9
+|change = +54.9
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Simone Bailey
+|votes = 10,609
+|percentage = 45.1
+|change = +0.2
+}}
+{{Election box gain AU party
+|winner = one nation
+|loser = sa liberal
+|swing = No
+}}
+{{Election box end}}
+
+===Hartley===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Hartley|Hartley]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/hart|title=Hartley - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Jenn Roberts]]
+|votes = 8,374
+|percentage = 36.8
+|change = -0.6
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Vincent Tarzia]]
+|votes = 6,747
+|percentage = 29.6
+|change = -21.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = David Dwyer
+|votes = 3,644
+|percentage = 16.0
+|change = +16.0
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Melanie Searle
+|votes = 2,882
+|percentage = 12.7
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Hugh Thompson
+|votes = 468
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Mara Dottore
+|votes = 344
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Peter Salerno
+|votes = 126
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Bruce Smith
+|votes = 101
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Robert Mill
+|votes = 76
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 22,762
+|percentage = 94.9
+|change = -2.0
+}}
+{{Election box informal
+|votes = 1,234
+|percentage = 5.1
+|change = +2.0
+}}
+{{Election box turnout
+|votes = 23,996
+|percentage = 89.6
+|change = ±0.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Jenn Roberts]]
+|votes = 12,455
+|percentage = 54.7
+|change = +8.3
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Vincent Tarzia]]
+|votes = 10,313
+|percentage = 45.3
+|change = -8.3
+}}
+{{Election box gain AU party
+|winner = sa labor
+|loser = sa liberal
+|swing = +8.3
+}}
+{{Election box end}}
+
+===Heysen===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Heysen|Heysen]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/heys|title=Heysen - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Josh Teague]]
+|votes = 8,697
+|percentage = 32.6
+|change = -9.4
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Marisa Bell
+|votes = 6,472
+|percentage = 24.2
+|change = -1.3
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Genevieve Dawson-Scott
+|votes = 5,838
+|percentage = 21.9
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Tom Kovac
+|votes = 4,313
+|percentage = 16.2
+|change = +11.5
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Gregory Davis
+|votes = 477
+|percentage = 1.8
+|change = +1.8
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Andrew Granger
+|votes = 454
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Chris Baker
+|votes = 285
+|percentage = 1.1
+|change = -2.8
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Craig Wilson
+|votes = 90
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Tonya Scott
+|votes = 78
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 26,704
+|percentage = 96.1
+|change = -1.9
+}}
+{{Election box informal
+|votes = 1,095
+|percentage = 3.9
+|change = +1.9
+}}
+{{Election box turnout
+|votes = 27,799
+|percentage = 92.5
+|change = -1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Josh Teague]]
+|votes = 13,531
+|percentage = 50.6
+|change = -1.3
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Marisa Bell
+|votes = 13,184
+|percentage = 49.4
+|change = +1.3
+}}
+{{Election box hold AU party
+|winner = sa liberal
+|swing = -1.3
+}}
+{{Election box end}}
+
+===Hurtle Vale===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Hurtle Vale|Hurtle Vale]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/hurt|title=Hurtle Vale - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Nat Cook]]
+|votes = 11,245
+|percentage = 45.0
+|change = -8.8
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Katrina Emmerson
+|votes = 6,700
+|percentage = 26.8
+|change = +26.8
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Charlotte Grundy
+|votes = 2,531
+|percentage = 10.1
+|change = -16.5
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Tammy Scott
+|votes = 2,407
+|percentage = 9.6
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Sarah Kopeikin
+|votes = 851
+|percentage = 3.4
+|change = -1.1
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Jane Savage
+|votes = 683
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Jannah Fahiz
+|votes = 355
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Michael Mitchard
+|votes = 199
+|percentage = 0.8
+|change = -2.0
+}}
+{{Election box formal
+|votes = 24,971
+|percentage = 96.4
+|change = +0.7
+}}
+{{Election box informal
+|votes = 943
+|percentage = 3.6
+|change = -0.7
+}}
+{{Election box turnout
+|votes = 25,914
+|percentage = 88.1
+|change = -1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Nat Cook]]
+|votes = 15,181
+|percentage = 60.8
+|change = -4.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Katrina Emmerson
+|votes = 9,790
+|percentage = 39.2
+|change = +39.2
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+{| class="wikitable" style="text-align:center; font-size:85%"
+|+Distribution of preferences: Hurtle Vale
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidate
+! rowspan="2" style="width:4em" | Votes
+! colspan="2" | Round 1
+! colspan="2" | Round 2
+! colspan="2" | Round 3
+! colspan="2" | Round 4
+! colspan="2" | Round 5
+! colspan="2" | Round 6
+|-
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+! style="width:4em" | Dist.
+! style="width:4em" | Total
+|-
+| colspan="3" style="text-align:right" | '''Quota''' (50% + 1)
+| 12,486
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Labor Party|Labor]]
+| style="text-align:left" |[[Nat Cook]]
+! 11,245
+| +25
+! 11,270
+| +59
+! 11,329
+| +155
+! 11,484
+| +178
+! 11,662
+| +692
+! 12,354
+| +2,827
+! style="background-color:#bbf3bb" | 15,181
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left" |[[One Nation]]
+| style="text-align:left" |Katrina Emmerson
+! 6,700
+| +16
+! 6,716
+| +43
+! 6,759
+| +149
+! 6,908
+| +379
+! 7,287
+| +1,679
+! 8,966
+| +824
+! 9,790
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Liberal Party|Liberal]]
+| style="text-align:left" |Charlotte Grundy
+! 2,531
+| +33
+! 2,564
+| +32
+! 2,596
+| +39
+! 2,635
+| +175
+! style="background-color:#fbb" | 2,810
+| colspan="4" | ''Excluded''
+|-
+| {{Australian party style|Greens|width:1px}} |&nbsp;
+| style="text-align:left" |[[South Australian Greens|Greens]]
+| style="text-align:left" |Tammy Scott
+! 2,407
+| +17
+! 2,424
+| +128
+! 2,552
+| +288
+! 2,840
+| +372
+! 3,212
+| +439
+! style="background-color:#fbb" | 3,651
+| colspan="2" | ''Excluded''
+|-
+| {{Australian party style|Family First 2021|width:1px}} |&nbsp;
+| style="text-align:left" |[[Family First Party (2021)|Family First]]
+| style="text-align:left" |Sarah Kopeikin
+! 851
+| +81
+! 932
+| +51
+! 983
+| +121
+! style="background-color:#fbb" | 1,104
+| colspan="6" | ''Excluded''
+|-
+| {{Australian party style|Legalise Cannabis|width:1px}} |&nbsp;
+| style="text-align:left" |[[Legalise Cannabis Australia|Legalise Cannabis]]
+| style="text-align:left" |Jane Savage
+! 683
+| +6
+! 689
+| +63
+! style="background-color:#fbb" | 752
+| colspan="8" | ''Excluded''
+|-
+| {{Australian party style|Animal Justice|width:1px}} |&nbsp;
+| style="text-align:left" |[[Animal Justice Party|Animal Justice]]
+| style="text-align:left" |Jannah Fahiz
+! 355
+| +21
+! style="background-color:#fbb" | 376
+| colspan="10" | ''Excluded''
+|-
+| {{Australian party style|Australian Family|width:1px}} |&nbsp;
+| style="text-align:left" |[[Australian Family Party|Australian Family]]
+| style="text-align:left" |Michael Mitchard
+! style="background-color:#fbb" | 199
+| colspan="12" | ''Excluded''
+|}
+
+===Kaurna===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Kaurna|Kaurna]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/kaur|title=Kaurna - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Chris Picton]]
+|votes = 10,936
+|percentage = 45.0
+|change = -11.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Zoe Jones
+|votes = 6,552
+|percentage = 26.9
+|change = +18.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Sean Weatherly
+|votes = 2,874
+|percentage = 11.8
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Shane Carter
+|votes = 1,969
+|percentage = 8.1
+|change = -12.6
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Amanda Brohier
+|votes = 684
+|percentage = 2.8
+|change = -1.5
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Gary Haddrell
+|votes = 595
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Anastasios Manolakis
+|votes = 572
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Patrick Amadio
+|votes = 138
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 24,320
+|percentage = 95.8
+|change = -0.8
+}}
+{{Election box informal
+|votes = 1,078
+|percentage = 4.2
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 25,398
+|percentage = 88.0
+|change = +0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Chris Picton]]
+|votes = 15,071
+|percentage = 62.0
+|change = -8.1
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Zoe Jones
+|votes = 9,249
+|percentage = 38.0
+|change = +38.0
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Kavel===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Kavel|Kavel]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/kave|title=Kavel - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = David Leach
+|votes = 5,901
+|percentage = 23.5
+|change = +8.9
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Matt Schultz (Australian politician)|Matt Schultz]]
+|votes = 5,227
+|percentage = 20.9
+|change = +20.9
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Bradley Orr
+|votes = 4,990
+|percentage = 19.9
+|change = -0.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Christiaan Loch
+|votes = 4,890
+|percentage = 19.5
+|change = +15.8
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Sam Tyler
+|votes = 2,767
+|percentage = 11.0
+|change = +2.9
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Padma Chaplin
+|votes = 392
+|percentage = 1.6
+|change = -1.0
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Dayle Baker
+|votes = 351
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Ashley Moule
+|votes = 256
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Jacob van Raalte
+|votes = 127
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Baden Ashman
+|votes = 115
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = David Stone
+|votes = 48
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 25,064
+|percentage = 94.8
+|change = -2.7
+}}
+{{Election box informal
+|votes = 1,384
+|percentage = 5.2
+|change = +2.7
+}}
+{{Election box turnout
+|votes = 26,448
+|percentage = 91.3
+|change = +0.0
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Matt Schultz (Australian politician)|Matt Schultz]]
+|votes = 15,182
+|percentage = 60.6
+|change = +60.6
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = David Leach
+|votes = 9,882
+|percentage = 39.4
+|change = +39.4
+}}
+{{Election box gain AU party
+|winner = independent
+|loser = independent
+|swing = No
+}}
+{{Election box end}}
+
+===King===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of King (South Australia)|King]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/king|title=King - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Rhiannon Pearce]]
+|votes = 11,106
+|percentage = 43.0
+|change = -0.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = David Kerrison
+|votes = 7,924
+|percentage = 30.7
+|change = +30.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Amanda Hendry
+|votes = 3,101
+|percentage = 12.0
+|change = -28.2
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Samuel Moore
+|votes = 2,405
+|percentage = 9.3
+|change = +3.7
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Julie Glasgow
+|votes = 636
+|percentage = 2.5
+|change = -1.1
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Adriana Haynes
+|votes = 191
+|percentage = 0.7
+|change = -0.6
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Angela Zakarias
+|votes = 165
+|percentage = 0.6
+|change = -3.0
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Lukas Gleeson
+|votes = 153
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Tyla Finlay
+|votes = 120
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 25,801
+|percentage = 96.3
+|change = ±0.0
+}}
+{{Election box informal
+|votes = 985
+|percentage = 3.7
+|change = ±0.0
+}}
+{{Election box turnout
+|votes = 26,786
+|percentage = 90.1
+|change = -1.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Rhiannon Pearce]]
+|votes = 14,125
+|percentage = 55.2
+|change = +2.3
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = David Kerrison
+|votes = 11,459
+|percentage = 44.8
+|change = +44.8
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Lee===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Lee|Lee]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/lee|title=Lee - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[David Wilkins (politician)|David Wilkins]]
+|votes = 10,072
+|percentage = 43.7
+|change = -7.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Fabio Sturm
+|votes = 5,844
+|percentage = 25.4
+|change = +25.4
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Merlindie Fardone
+|votes = 3,685
+|percentage = 16.0
+|change = -18.1
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Brett Ferris
+|votes = 2,302
+|percentage = 10.0
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Krystal Schulz
+|votes = 482
+|percentage = 2.1
+|change = -4.2
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Vasko Vukoje
+|votes = 269
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Sarah McGrath
+|votes = 214
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Bill Day
+|votes = 154
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 23,022
+|percentage = 95.3
+|change = -1.7
+}}
+{{Election box informal
+|votes = 1,124
+|percentage = 4.7
+|change = +1.7
+}}
+{{Election box turnout
+|votes = 24,146
+|percentage = 89.1
+|change = +0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[David Wilkins (politician)|David Wilkins]]
+|votes = 13,666
+|percentage = 59.4
+|change = -1.8
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Fabio Sturm
+|votes = 9,356
+|percentage = 40.6
+|change = +40.6
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Light===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Light|Light]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/ligh|title=Light - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[James Agness]]
+|votes = 8,889
+|percentage = 36.9
+|change = -20.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Alexander Banks
+|votes = 8,327
+|percentage = 34.5
+|change = +27.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Andrew Williamson
+|votes = 2,961
+|percentage = 12.3
+|change = -11.6
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = James Scalzi
+|votes = 2,174
+|percentage = 9.0
+|change = 2.4
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Jacinta Roberts
+|votes = 837
+|percentage = 3.5
+|change = -1.7
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Liam Morgan
+|votes = 663
+|percentage = 2.7
+|change = +2.7
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Dan Hale
+|votes = 260
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 24,111
+|percentage = 96.0
+|change = -1.0
+}}
+{{Election box informal
+|votes = 1,004
+|percentage = 4.0
+|change = +1.0
+}}
+{{Election box turnout
+|votes = 25,115
+|percentage = 85.7
+|change = -2.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[James Agness]]
+|votes = 12,445
+|percentage = 51.6
+|change = -17.9
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Alex Banks
+|votes = 11,658
+|percentage = 48.4
+|change = +48.4
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===MacKillop===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of MacKillop|MacKillop]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/mack|title=MacKillop - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[Jason Virgo]]
+|votes = 8,407
+|percentage = 35.3
+|change = +27.2
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Rebekah Rosser
+|votes = 5,623
+|percentage = 23.6
+|change = -38.7
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Mark Braes
+|votes = 3,715
+|percentage = 15.6
+|change = -4.5
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Nick McBride]]
+|votes = 3,398
+|percentage = 14.2
+|change = +14.2
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Cathy Olsson
+|votes = 862
+|percentage = 3.6
+|change = +3.6
+}}
+{{Election box candidate AU party
+|party = sa nationals
+|candidate = Jonathan Pietzsch
+|votes = 780
+|percentage = 3.3
+|change = -1.5
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Tim Green
+|votes = 528
+|percentage = 2.2
+|change = +2.2
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Joanna Day
+|votes = 350
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Steven Davies
+|votes = 180
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box formal
+|votes = 23,843
+|percentage = 95.0
+|change = -1.5
+}}
+{{Election box informal
+|votes = 1,267
+|percentage = 5.0
+|change = +1.5
+}}
+{{Election box turnout
+|votes = 25,110
+|percentage = 90.0
+|change = -0.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[Jason Virgo]]
+|votes = 12,123
+|percentage = 50.8
+|change = +50.8
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Rebekah Rosser
+|votes = 11,720
+|percentage = 49.2
+|change = -23.4
+}}
+{{Election box gain AU party
+|winner = one nation
+|loser = sa liberal
+|swing = No
+}}
+{{Election box end}}
+
+===Mawson===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Mawson|Mawson]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/maws|title=Mawson - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Jenni Mitton]]
+|votes = 9,394
+|percentage = 37.4
+|change = -13.8
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Tyler Green
+|votes = 6,554
+|percentage = 26.1
+|change = +19.5
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Mike Holden
+|votes = 4,331
+|percentage = 17.2
+|change = -10.8
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Lawrence Johnson
+|votes = 3,220
+|percentage = 12.8
+|change = +4.0
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Lesley Gray
+|votes = 1,051
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Peter Ieraci
+|votes = 294
+|percentage = 1.2
+|change = +0.0
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Kelly Schumacher
+|votes = 274
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 25,118
+|percentage = 96.5
+|change = -0.5
+}}
+{{Election box informal
+|votes = 905
+|percentage = 3.5
+|change = +0.5
+}}
+{{Election box turnout
+|votes = 26,023
+|percentage = 88.9
+|change = -1.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Jenni Mitton]]
+|votes = 14,224
+|percentage = 56.6
+|change = -7.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Tyler Green
+|votes = 10,894
+|percentage = 43.4
+|change = +43.4
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Morialta===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Morialta|Morialta]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/mori|title=Morialta - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Matthew Marozzi]]
+|votes = 9,610
+|percentage = 40.6
+|change = +4.5
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Scott Kennedy
+|votes = 5,974
+|percentage = 25.2
+|change = -21.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Peter Ellery
+|votes = 4,343
+|percentage = 18.3
+|change = +18.3
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Jenn Tranter
+|votes = 2,695
+|percentage = 11.4
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Rosie Cirocco
+|votes = 574
+|percentage = 2.4
+|change = -5.0
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Janice Hutchison
+|votes = 314
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = James Bodycote
+|votes = 98
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Casey Marley-Duncan
+|votes = 75
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 23,683
+|percentage = 96.3
+|change = -0.6
+}}
+{{Election box informal
+|votes = 904
+|percentage = 3.7
+|change = +0.6
+}}
+{{Election box turnout
+|votes = 24,587
+|percentage = 90.3
+|change = -1.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Matthew Marozzi]]
+|votes = 13,846
+|percentage = 58.5
+|change = +9.9
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Scott Kennedy
+|votes = 9,836
+|percentage = 41.5
+|change = -9.9
+}}
+{{Election box gain AU party
+|winner = sa labor
+|loser = sa liberal
+|swing = +9.9
+}}
+{{Election box end}}
+
+===Morphett===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Morphett|Morphett]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/morp|title=Morphett - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Toby Priest]]
+|votes = 8,052
+|percentage = 35.9
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Stephen Patterson]]
+|votes = 7,857
+|percentage = 35.1
+|change = -16.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Tim March
+|votes = 3,413
+|percentage = 15.2
+|change = +15.2
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Isabella Litt
+|votes = 2,303
+|percentage = 10.3
+|change = -2.4
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Ren Ryba
+|votes = 288
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Craig Attard
+|votes = 274
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Tim Birdseye
+|votes = 155
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Maria Ruta
+|votes = 72
+|percentage = 0.3
+|change = +0.3
+}}
+{{Election box formal
+|votes = 22,414
+|percentage = 96.3
+|change = -1.2
+}}
+{{Election box informal
+|votes = 837
+|percentage = 3.7
+|change = +1.2
+}}
+{{Election box turnout
+|votes = 23,281
+|percentage = 89.3
+|change = +0.5
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Toby Priest]]
+|votes = 11,360
+|percentage = 50.7
+|change = +5.2
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Stephen Patterson]]
+|votes = 11,054
+|percentage = 49.3
+|change = -5.2
+}}
+{{Election box gain AU party
+|winner = sa labor
+|loser = sa liberal
+|swing = +5.2
+}}
+{{Election box end}}
+
+===Mount Gambier===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Mount Gambier|Mount Gambier]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/moun|title=Mount Gambier - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Travis Fatchen]]
+|votes = 5,979
+|percentage = 27.1
+|change = +27.1
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Annie-Marie Loef
+|votes = 5,939
+|percentage = 26.9
+|change = +26.9
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Matthew Key
+|votes = 3,319
+|percentage = 15.0
+|change = -5.6
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Lamorna Alexander
+|votes = 2,768
+|percentage = 12.5
+|change = -16.5
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Cody Scholes
+|votes = 1,401
+|percentage = 6.3
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Sharon Holmes
+|votes = 1,050
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Kate Amoroso
+|votes = 930
+|percentage = 4.2
+|change = +4.2
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Martin Godfrey
+|votes = 271
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Rachael Kenyon
+|votes = 221
+|percentage = 1.0
+|change = -3.7
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = James Thomson
+|votes = 141
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Eleanor Day
+|votes = 85
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 22,104
+|percentage = 93.0
+|change = -4.0
+}}
+{{Election box informal
+|votes = 1,671
+|percentage = 7.0
+|change = +4.0
+}}
+{{Election box turnout
+|votes = 23,775
+|percentage = 88.9
+|change = -0.4
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Travis Fatchen]]
+|votes = 13,349
+|percentage = 60.4
+|change = +60.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Annie-Marie Loef
+|votes = 8,755
+|percentage = 39.6
+|change = +39.6
+}}
+{{Election box gain AU party
+|winner = independent
+|loser = independent
+|swing = No
+}}
+{{Election box end}}
+
+===Narungga===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Narungga|Narungga]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/naru|title=Narungga - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[Chantelle Thomas]]
+|votes = 9,037
+|percentage = 37.5
+|change = +32.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Tania Stock
+|votes = 5,409
+|percentage = 22.5
+|change = -7.6
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Fraser Ellis]]
+|votes = 4,101
+|percentage = 17.0
+|change = -13.5
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = Esther Short
+|votes = 3,745
+|percentage = 15.6
+|change = -4.6
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Jessica Scriven
+|votes = 692
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Nicole Lornie
+|votes = 451
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = John Bennett
+|votes = 334
+|percentage = 1.4
+|change = -1.9
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Maria Vottari
+|votes = 132
+|percentage = 0.5
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Joanne Taylerson
+|votes = 122
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Peter Illingworth
+|votes = 56
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 24,079
+|percentage = 94.3
+|change = 
+}}
+{{Election box informal
+|votes = 1,444
+|percentage = 5.7
+|change = 
+}}
+{{Election box turnout
+|votes = 25,523
+|percentage = 90.3
+|change = 
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[Chantelle Thomas]]
+|votes = 12,073
+|percentage = 50.1
+|change = +50.1
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Tania Stock
+|votes = 12,015
+|percentage = 49.9
+|change = +8.0
+}}
+{{Election box gain AU party
+|winner = one nation
+|loser = independent
+|swing = +50.1
+}}
+{{Election box end}}
+
+===Newland===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Newland|Newland]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/newl|title=Newland - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Olivia Savvas]]
+|votes = 11,348
+|percentage = 46.2
+|change = +9.3
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Alison Dew-Fennell
+|votes = 6,088
+|percentage = 24.8
+|change = +21.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Sarai Birch
+|votes = 3,789
+|percentage = 15.4
+|change = -19.2
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Helen Wright
+|votes = 2,118
+|percentage = 8.6
+|change = +2.8
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Rachel Mathew
+|votes = 658
+|percentage = 2.7
+|change = -0.9
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Colin Stanford
+|votes = 211
+|percentage = 0.9
+|change = -0.1
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Abe Lazootin
+|votes = 206
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Hayley Marley-Duncan
+|votes = 136
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 24,554
+|percentage = 96.9
+|change = +1.3
+}}
+{{Election box informal
+|votes = 785
+|percentage = 3.1
+|change = -1.3
+}}
+{{Election box turnout
+|votes = 25,339
+|percentage = 93.8
+|change = +2.9
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Olivia Savvas]]
+|votes = 14,221
+|percentage = 60.3
+|change = +4.9
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Alison Dew-Fennell
+|votes = 9,382
+|percentage = 39.7
+|change = +39.7
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Ngadjuri===
+<onlyinclude>{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Ngadjuri|Ngadjuri]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/ngad|title=Ngadjuri - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[David Paton (politician)|David Paton]]
+|votes = 8,499
+|percentage = 34.9
+|change = +23.9
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Tony Piccolo]]
+|votes = 7,186
+|percentage = 29.5
+|change = +3.9
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Penny Pratt]]
+|votes = 6,161
+|percentage = 25.3
+|change = -19.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Danielle Every
+|votes = 1,125
+|percentage = 4.6
+|change = +4.6
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Mark Lobban
+|votes = 455
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Cherie Steele
+|votes = 396
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Sharon Pearce
+|votes = 358
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Jonathan Jenkins
+|votes = 109
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Shari Olsson
+|votes = 90
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 24,379
+|percentage = 95.9
+|change = -0.4
+}}
+{{Election box informal
+|votes = 1,033
+|percentage = 4.1
+|change = +0.4
+}}
+{{Election box turnout
+|votes = 25,412
+|percentage = 90.7
+|change = +0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = [[David Paton (politician)|David Paton]]
+|votes = 13,944
+|percentage = 57.1
+|change = +57.1
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Tony Piccolo]]
+|votes = 10,496
+|percentage = 42.9
+|change = +1.0
+}}
+{{Election box gain AU party
+|winner = one nation
+|loser = sa liberal
+|swing = No
+}}
+{{Election box end}}</onlyinclude>
+
+{{small|Swing is compared to the 2022 results in the electoral district of Frome.}}
+
+===Playford===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Playford|Playford]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/play|title=Playford - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[John Fulbrook]]
+|votes = 11,209
+|percentage = 50.8
+|change = -2.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Nickolas Tsentidis
+|votes = 5,343
+|percentage = 24.2
+|change = +24.2
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = David Wright
+|votes = 1,988
+|percentage = 9.0
+|change = -0.5
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Christopher Jones
+|votes = 1,760
+|percentage = 8.0
+|change = -16.7
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Antonio Rangel
+|votes = 765
+|percentage = 3.5
+|change = -4.5
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Trent Oehme
+|votes = 526
+|percentage = 2.4
+|change = +2.4
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Richard Bunting
+|votes = 247
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Grace Bawden
+|votes = 206
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box formal
+|votes = 22,044
+|percentage = 94.7
+|change = -1.0
+}}
+{{Election box informal
+|votes = 1,238
+|percentage = 5.3
+|change = +1.0
+}}
+{{Election box turnout
+|votes = 23,282
+|percentage = 86.6
+|change = -0.8
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[John Fulbrook]]
+|votes = 14,809
+|percentage = 67.2
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Nickolas Tsentidis
+|votes = 7,239
+|percentage = 32.8
+|change = +32.8
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Port Adelaide===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Port Adelaide|Port Adelaide]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/port|title=Port Adelaide - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Cheyne Rich]]
+|votes = 9,312
+|percentage = 39.3
+|change = -19.1
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Joel Hendrie
+|votes = 5,080
+|percentage = 21.4
+|change = +21.4
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Claire Boan
+|votes = 3,097
+|percentage = 13.1
+|change = +13.1
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Hayden Shaw
+|votes = 2,425
+|percentage = 10.2
+|change = +0.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Scott Anderson
+|votes = 1,724
+|percentage = 7.3
+|change = -15.3
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Sallyann Keen
+|votes = 511
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Gary Johanson
+|votes = 446
+|percentage = 1.9
+|change = +1.9
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Anne McMenamin
+|votes = 341
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Lucia Snelling
+|votes = 332
+|percentage = 1.4
+|change = -3.6
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Galina Brunoli
+|votes = 253
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Tom Day
+|votes = 135
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Aaron Machado
+|votes = 44
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 23,700
+|percentage = 92.8
+|change = -3.8
+}}
+{{Election box informal
+|votes = 1,848
+|percentage = 7.2
+|change = +3.8
+}}
+{{Election box turnout
+|votes = 25,548
+|percentage = 88.8
+|change = +0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Cheyne Rich]]
+|votes = 15,272
+|percentage = 64.4
+|change = -7.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Joel Hendrie
+|votes = 8,428
+|percentage = 35.6
+|change = +35.6
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = -7.4
+}}
+{{Election box end}}
+
+===Ramsay===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Ramsay|Ramsay]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/rams|title=Ramsay - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Zoe Bettison]]
+|votes = 10,896
+|percentage = 49.0
+|change = -11.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Ralph Chambers
+|votes = 6,231
+|percentage = 28.0
+|change = +28.0
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Luke Skinner
+|votes = 1,791
+|percentage = 8.1
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Daryl McCann
+|votes = 1,386
+|percentage = 6.2
+|change = -15.2
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Mark Eckermann
+|votes = 769
+|percentage = 3.5
+|change = +3.5
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Luz Velasquez
+|votes = 683
+|percentage = 3.1
+|change = -8.3
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Nic Owen
+|votes = 199
+|percentage = 0.9
+|change = +0.9
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Ashley Gaylor
+|votes = 178
+|percentage = 0.8 
+|change = +0.8
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Leo Demitriou
+|votes = 107
+|percentage = 0.5
+|change = +0.5
+}}
+{{Election box formal
+|votes = 22,240
+|percentage = 93.6
+|change = -2.2
+}}
+{{Election box informal
+|votes = 1,508
+|percentage = 6.4
+|change =2.2
+}}
+{{Election box turnout
+|votes = 23,748
+|percentage = 83.5
+|change = -0.3
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Zoe Bettison]]
+|votes = 13,996
+|percentage = 62.9
+|change = -7.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Ralph Chambers
+|votes = 8,244
+|percentage = 37.1
+|change = +37.1
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Reynell===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Reynell|Reynell]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/reyn|title=Reynell - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Katrine Hildyard]]
+|votes = 10,280
+|percentage = 44.1
+|change = -10.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Peter Heggie
+|votes = 6,457
+|percentage = 27.7
+|change = +27.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Miya Tait
+|votes = 2,535
+|percentage = 10.9
+|change = -0.1
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Haseen Zaman
+|votes = 1,903
+|percentage = 8.2
+|change = -16.5
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Adnan Krasniqi
+|votes = 1,118
+|percentage = 4.8
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Andy Farmer
+|votes = 783
+|percentage = 3.4
+|change = -6.4
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Aaron O'Rourke
+|votes = 222
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,298
+|percentage = 95.4
+|change = -0.8
+}}
+{{Election box informal
+|votes = 1,132
+|percentage = 4.6
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 24,430
+|percentage = 86.7
+|change = -0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Katrine Hildyard]]
+|votes = 14,013
+|percentage = 60.1
+|change = -6.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Peter Heggie
+|votes = 9,284
+|percentage = 39.9
+|change = +39.9
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Schubert===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Schubert|Schubert]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/schu|title=Schubert - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Ashton Hurn]]
+|votes = 12,515
+|percentage = 47.0
+|change = -4.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Bruce Preece
+|votes = 6,079
+|percentage = 22.8
+|change = +16.0
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = James Rothe
+|votes = 5,352
+|percentage = 20.1
+|change = -2.6
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Beverley Morris
+|votes = 1,855
+|percentage = 7.0
+|change = -3.2
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Alice Shore
+|votes = 420
+|percentage = 1.6
+|change = +1.6
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Matt Williams
+|votes = 297
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = David Duncan
+|votes = 108
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 26,626
+|percentage = 97.1
+|change = +0.9
+}}
+{{Election box informal
+|votes = 790
+|percentage = 2.9
+|change = -0.9
+}}
+{{Election box turnout
+|votes = 27,416
+|percentage = 93.4
+|change = +0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Ashton Hurn]]
+|votes = 17,946
+|percentage = 67.4
+|change = +5.5
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = James Rothe
+|votes = 8,681
+|percentage = 32.6
+|change = -5.5
+}}
+{{Election box hold AU party
+|winner = sa liberal
+|swing = +5.5
+}}
+{{Election box end}}
+
+===Stuart===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Stuart|Stuart]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/stua|title=Stuart - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Geoff Brock]]
+|votes = 8,603
+|percentage = 38.4
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Brandon Turton
+|votes = 6,236
+|percentage = 27.8
+|change = +21.3
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Leon Stephens
+|votes = 3,836
+|percentage = 17.1
+|change = -14.9
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = David Ewings
+|votes = 1,988
+|percentage = 8.9
+|change = -9.4
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Poppy Pilmore
+|votes = 875
+|percentage = 3.9
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Jessica McKinnon
+|votes = 473
+|percentage = 2.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Stephen Tonkin
+|votes = 219
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Robyn Parnell
+|votes = 180
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 22,410
+|percentage = 96.8
+|change = -0.8
+}}
+{{Election box informal
+|votes = 733
+|percentage = 3.2
+|change = +0.8
+}}
+{{Election box turnout
+|votes = 23,143
+|percentage = 81.4
+|change = -5.6
+}}
+{{Election box 2cp}}
+{{Election box candidate AU party
+|party = independent
+|candidate = [[Geoff Brock]]
+|votes = 12,757
+|percentage = 56.9
+|change = -10.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Brandon Turton
+|votes = 9,653
+|percentage = 43.1
+|change = +43.1
+}}
+{{Election box hold AU party
+|winner = independent
+|swing = -10.2
+}}
+{{Election box end}}
+
+===Taylor===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Taylor|Taylor]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/tayl|title=Taylor - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Nick Champion]]
+|votes = 9,201
+|percentage = 39.7
+|change = -13.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Peter Rentoulis
+|votes = 7,956
+|percentage = 34.3
+|change = +25.5
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Xander Osborne
+|votes = 1,890
+|percentage = 8.1
+|change = +2.1
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Ted Boul Hosn
+|votes = 1,870
+|percentage = 8.1
+|change = -13.0
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Kylie Evans
+|votes = 1,288
+|percentage = 5.6
+|change = -2.1
+}}
+{{Election box candidate AU party
+|party = legalise cannabis
+|candidate = Brett Stephens
+|votes = 725
+|percentage = 3.1
+|change = +3.1
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = John Attard
+|votes = 261
+|percentage = 1.1
+|change = +1.1
+}}
+{{Election box formal
+|votes = 23,191
+|percentage = 95.0
+|change = +0.2
+}}
+{{Election box informal
+|votes = 1,221
+|percentage = 5.0
+|change = -0.2
+}}
+{{Election box turnout
+|votes = 24,412
+|percentage = 82.6
+|change = -1.0
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Nick Champion]]
+|votes = 12,577
+|percentage = 54.2
+|change = -15.5
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Peter Rentoulis
+|votes = 10,611
+|percentage = 45.8
+|change = +45.8
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Torrens===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Torrens|Torrens]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/torr|title=Torrens - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Meagan Spencer]]
+|votes = 10,294
+|percentage = 43.4
+|change = -5.2
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = David Medlock
+|votes = 4,920
+|percentage = 20.7
+|change = +20.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Haritha Yara
+|votes = 3,781
+|percentage = 15.9
+|change = -17.7
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Stella Salvemini
+|votes = 3,430
+|percentage = 14.5
+|change = +3.9
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Mervin Joshua
+|votes = 786
+|percentage = 3.3
+|change = -3.9
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Bradley Warren
+|votes = 292
+|percentage = 1.2
+|change = +1.2
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Malcolm Reynolds
+|votes = 236
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box formal
+|votes = 23,739
+|percentage = 96.2
+|change = -0.7
+}}
+{{Election box informal
+|votes = 925
+|percentage = 3.8
+|change = +0.7
+}}
+{{Election box turnout
+|votes = 24,664
+|percentage = 87.7
+|change = -0.7
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Meagan Spencer]]
+|votes = 15,582
+|percentage = 65.6
+|change = +5.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = David Medlock
+|votes = 8,157
+|percentage = 34.4
+|change = +34.4
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = +5.6
+}}
+{{Election box end}}
+
+===Unley===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Unley|Unley]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/unle|title=Unley - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Alice Rolls]]
+|votes = 9,390
+|percentage = 38.4
+|change = +6.3
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Rosalie Rotolo
+|votes = 7,746
+|percentage = 31.7
+|change = -17.5
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Dylan Kiernan
+|votes = 3,344
+|percentage = 13.7
+|change = -5.0
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Jason Wilkinson
+|votes = 2,288
+|percentage = 9.4
+|change = +9.4
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Ryan Harrison
+|votes = 1,059
+|percentage = 4.3
+|change = +4.3
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Josip Ivka
+|votes = 314
+|percentage = 1.3
+|change = +1.3
+}}
+{{Election box candidate AU party
+|party = real change sa
+|candidate = Emma Paterson
+|votes = 183
+|percentage = 0.7
+|change = +0.7
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Peter Attard
+|votes = 142
+|percentage = 0.6
+|change = +0.6
+}}
+{{Election box formal
+|votes = 24,466
+|percentage = 97.2
+|change = -1.0
+}}
+{{Election box informal
+|votes = 695
+|percentage = 2.8
+|change = +1.0
+}}
+{{Election box turnout
+|votes = 25,161
+|percentage = 91.5
+|change = +1.4
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Alice Rolls]]
+|votes = 13,905
+|percentage = 56.8
+|change = +9.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Rosalie Rotolo
+|votes = 10,555
+|percentage = 43.2
+|change = -9.0
+}}
+{{Election box gain AU party
+|winner = sa labor
+|loser = sa liberal
+|swing = +9.0
+}}
+{{Election box end}}
+
+===Waite===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Waite|Waite]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/wait|title=Waite - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Catherine Hutchesson]]
+|votes = 12,742
+|percentage = 49.3
+|change = +22.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Frank Pangallo]]
+|votes = 4,769
+|percentage = 18.4
+|change = -7.4
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Declan Brumfield
+|votes = 4,199
+|percentage = 16.2
+|change = +4.8
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Aaron von Frattner
+|votes = 3,070
+|percentage = 11.9
+|change = +11.9
+}}
+{{Election box candidate AU party
+|party = independent
+|candidate = Alec Gargett
+|votes = 751
+|percentage = 2.9
+|change = +2.9
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Ross Pawley
+|votes = 259
+|percentage = 1.0
+|change = +1.0
+}}
+{{Election box candidate AU party
+|party = fair go
+|candidate = Mark Ruta
+|votes = 61
+|percentage = 0.2
+|change = +0.2
+}}
+{{Election box formal
+|votes = 25,851
+|percentage = 97.6
+|change = ±0.0
+}}
+{{Election box informal
+|votes = 633
+|percentage = 2.4
+|change = ±0.0
+}}
+{{Election box turnout
+|votes = 26,484
+|percentage = 92.8
+|change = +0.2
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Catherine Hutchesson]]
+|votes = 18,012
+|percentage = 69.7
+|change = +15.7
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = [[Frank Pangallo]]
+|votes = 7,839
+|percentage = 30.3
+|change = -15.7
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = +15.7
+}}
+{{Election box end}}
+
+===West Torrens===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of West Torrens|West Torrens]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/west|title=West Torrens - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Tom Koutsantonis]]
+|votes = 11,802
+|percentage = 52.6
+|change = -2.3
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Judith Aldridge
+|votes = 4,045
+|percentage = 18.0
+|change = +18.0
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Sam Bannon
+|votes = 3,854
+|percentage = 17.2
+|change = ±0.0
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Sarika Sharma
+|votes = 2,174
+|percentage = 9.7
+|change = -18.2
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Anna Wamayi
+|votes = 390
+|percentage = 1.7
+|change = +1.7
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Mathew Wilson
+|votes = 179
+|percentage = 0.8
+|change = +0.8
+}}
+{{Election box formal
+|votes = 22,444
+|percentage = 97.4
+|change = +0.4
+}}
+{{Election box informal
+|votes = 599
+|percentage = 2.6
+|change = -0.4
+}}
+{{Election box turnout
+|votes = 23,043
+|percentage = 88.6
+|change = -0.6
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Tom Koutsantonis]]
+|votes = 16,439
+|percentage = 73.2
+|change =  +4.4
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Judith Aldridge
+|votes = 6,005
+|percentage = 26.8
+|change = +26.8
+}}
+{{Election box hold AU party
+|winner = sa labor
+|swing = No
+}}
+{{Election box end}}
+
+===Wright===
+{{Election box begin
+|title = [[2026 South Australian state election]]: [[Electoral district of Wright|Wright]]<ref>{{cite web|url=https://www.abc.net.au/news/elections/sa/2026/guide/wrig|title=Wright - SA Election 2026|website=[[ABC News (Australia)|ABC News]]}}</ref>
+}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Blair Boyer]]
+|votes = 11,939
+|percentage = 48.1
+|change = -3.7
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Sean Porter
+|votes = 7,062
+|percentage = 28.5
+|change = +28.5
+}}
+{{Election box candidate AU party
+|party = sa liberal
+|candidate = Carston Woodhouse {{small|(disendorsed)}}
+|votes = 2,170
+|percentage = 8.8
+|change = -23.2
+}}
+{{Election box candidate AU party
+|party = sa greens
+|candidate = Samantha Skinner
+|votes = 2,145
+|percentage = 8.6
+|change = +0.3
+}}
+{{Election box candidate AU party
+|party = family first 2021
+|candidate = Sue Nancarrow
+|votes = 672
+|percentage = 2.7
+|change = -4.5
+}}
+{{Election box candidate AU party
+|party = animal justice
+|candidate = Deb Horley
+|votes = 373
+|percentage = 1.5
+|change = +1.5
+}}
+{{Election box candidate AU party
+|party = australian family
+|candidate = Robin Hill
+|votes = 352
+|percentage = 1.4
+|change = +1.4
+}}
+{{Election box candidate AU party
+|party = united voice australia
+|candidate = Rosalind Wilton
+|votes = 107
+|percentage = 0.4
+|change = +0.4
+}}
+{{Election box formal
+|votes = 24,820
+|percentage = 95.8
+|change = -1.4
+}}
+{{Election box informal
+|votes = 1,079
+|percentage = 4.2
+|change = +1.4
+}}
+{{Election box turnout
+|votes = 25,899
+|percentage = 90.6
+|change = -0.1
+}}
+{{Election box 2pp}}
+{{Election box candidate AU party
+|party = sa labor
+|candidate = [[Blair Boyer]]
+|votes = 15,512
+|percentage = 62.5
+|change = +0.6
+}}
+{{Election box candidate AU party
+|party = one nation
+|candidate = Sean Porter
+|votes = 9,308
+|percentage = 37.5
+|change = +37.5
+}}
+{{Election box hold AU party
+|winner = sa labor 
+|swing = +0.6
+}}
+{{Election box end}}
+
+==Distribution of preferences==
+===Final distribution===
+{| class="wikitable" style="text-align:center; margin-bottom:0"
+! rowspan="2" colspan="2" style="width:200px" |Party
+! style="width:55px" |ALP
+! style="width:55px" |LIB
+! style="width:55px" |ONP
+! rowspan="2" |Contests
+|-
+| {{Australian party style|Labor}} |
+| {{Australian party style|Liberal}} |
+| {{Australian party style|One Nation}} |
+|-
+| rowspan="2" {{Australian party style|Greens|width:1px}} |&nbsp;
+| rowspan="2" style="text-align:left;" |[[South Australian Greens|Greens]]
+| {{Australian party shading/Labor}} | 84.5
+| 15.5
+| {{N/A}}
+| 6
+|-
+| {{Australian party shading/Labor}} | 80.4
+| {{N/A}}
+| 19.6
+| 12
+|-
+| {{Australian party style|Liberal|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Liberal Party|Liberal]]
+| 34.5
+| {{N/A}}
+| {{Australian party shading/One Nation}} | 65.5
+| 10
+|-
+| {{Australian party style|One Nation|width:1px}} |&nbsp;
+| style="text-align:left;" |[[One Nation]]
+| 31.1
+| {{Australian party shading/Liberal}} | 68.9
+| {{N/A}}
+| 7
+|-
+| {{Australian party style|Labor|width:1px}} |&nbsp;
+| style="text-align:left;" |[[South Australian Labor Party|Labor]]
+| {{N/A}}
+| {{Australian party shading/Liberal}} | 71.5
+| 28.5
+| 2
+|}
+
+==See also==
+*[[2026 South Australian Legislative Council election]]
+*[[Candidates of the 2026 South Australian state election#House of Assembly|Candidates of the 2026 South Australian House of Assembly election]]
+*[[Members of the South Australian House of Assembly, 2026–2030]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{2026 South Australian state election}}
+
+[[Category:2026 South Australian state election|House of Assembly]]
+[[Category:Results of South Australian elections]]
