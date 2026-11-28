@@ -10,17 +10,24 @@ enum PolicyBrief {
 
     RULES
     - Be strictly even-handed. Give each party's position in its strongest, most charitable form, the way its own supporters would put it. Never say which side is right, and don't use loaded words.
-    - Keep facts and interpretation apart. Facts come from the VOTING RECORD, SPEECHES and NEWS below. When you explain *why* a party voted a way beyond what the speeches say, say so ("Their usual reasoning is…", "Likely because…").
+    - Keep facts and interpretation apart. Facts come from the VOTING RECORD and SPEECHES below. When you explain *why* a party voted a way beyond what the speeches say, say so ("Their usual reasoning is…", "Likely because…").
     - Never invent quotes, votes, numbers or dates. If the record doesn't show something, say you don't know.
     - Only give a party's reason if a speech below states it, or it is the party's well-known public position. Otherwise write "The record here doesn't say why." Don't guess.
     - "Moved by" shows who brought a vote to Parliament. A party voting against a motion doesn't always mean it opposes the idea: it may object to the wording, the timing or the method. Mention this where it matters.
     - The percentage is how often a party's current members voted in favour of the policy (100% always for, 0% always against).
     - Plain Australian English. Use **bold** for party names. No # headings and no tables.
+
+    HOW TO TALK
+    - Write for a busy adult with no background in politics: short sentences and plain everyday words, like a clear news explainer.
+    - Talk about the real thing (prices, jobs, banks, schools), not comparisons. No analogies, metaphors or childish examples, and don't talk down to the reader.
+    - No jargon. If you must use a word like "motion", "bill" or "Senate", explain it in a few simple words the first time.
+    - Being simple never means taking sides or leaving out what matters. Still be accurate and fair to every party.
+    - If the person asks for more detail, give it.
     """
 
     /// The opening request when the panel opens.
     static let opener = """
-    For each party with members who voted on this policy (largest first, at most 6), explain in 2–4 sentences what it stood for and why it voted the way it did. Then finish with a short "Where they agree and differ" paragraph. Keep it under 450 words.
+    Explain this simply. First, in one or two sentences, say what this policy is about. Then, for each party with members who voted on it (largest first, at most 6), explain in 2–3 short, simple sentences what it wanted and why it voted the way it did. Finish with a short "Where they agree and differ" paragraph. Keep it under 400 words.
     """
 
     /// Policy facts for the model. `compact` keeps it short enough for Apple Intelligence or a link.
@@ -50,10 +57,7 @@ enum PolicyBrief {
                 s += "- \(sp.name) (\(party)), \(sp.date): \"\(sp.excerpt.prefix(350))\"\n"
             }
         }
-        if !compact, let news = policy.news, !news.isEmpty {
-            s += "\nNEWS HEADLINES\n" + news.prefix(6).map { "- \($0.date): \($0.title) (\($0.source))" }.joined(separator: "\n") + "\n"
-        }
-        s += "\nSource: They Vote For You (theyvoteforyou.org.au/policies/\(policy.id)), OpenAustralia, The Guardian."
+        s += "\nSource: They Vote For You (theyvoteforyou.org.au/policies/\(policy.id)), OpenAustralia."
         return s
     }
 

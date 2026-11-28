@@ -497,30 +497,6 @@ def pick_speeches(policy_id):
     return out
 
 
-GUARDIAN_DIR = RAW / "guardian"
-MAX_NEWS = 5
-
-
-def pick_news(policy_id):
-    """Links to Guardian Australia articles whose headline mentions the topic (from tools/fetch_guardian.py)."""
-    path = GUARDIAN_DIR / f"{policy_id}.json"
-    if not path.exists():
-        return []
-    raw = json.loads(path.read_text())
-    stop = {"a", "an", "the", "of", "in", "on", "for", "to", "and", "or", "by", "with", "from", "at", "into"}
-    words = {w[:5] for w in re.findall(r"[a-z]+", (raw.get("search") or "").lower()) if w not in stop and len(w) > 2}
-    out = []
-    for a in raw.get("articles", []):  # already in relevance order
-        title_words = {w[:5] for w in re.findall(r"[a-z]+", a["webTitle"].lower())}
-        if words and not (words & title_words):
-            continue
-        out.append({"title": a["webTitle"].strip(), "url": a["webUrl"], "date": a["webPublicationDate"][:10],
-                    "section": a.get("sectionName", ""), "source": "The Guardian"})
-        if len(out) >= MAX_NEWS:
-            break
-    return sorted(out, key=lambda x: x["date"], reverse=True)
-
-
 _DIVISIONS = None
 
 
@@ -598,7 +574,7 @@ def build_policies():
         speeches = pick_speeches(d["id"])
         vote_list, movers = policy_votes(d)
         vote_dates = sorted(pd["division"]["date"] for pd in d.get("policy_divisions", []) if pd.get("division", {}).get("date"))
-        policies.append({"id": d["id"], "name": d["name"], "description": d["description"], "speeches": speeches, "news": pick_news(d["id"]),
+        policies.append({"id": d["id"], "name": d["name"], "description": d["description"], "speeches": speeches,
                          "divisions": len(d.get("policy_divisions", [])),
                          "firstVote": vote_dates[0] if vote_dates else "", "lastVote": vote_dates[-1] if vote_dates else "",
                          "voteYears": sorted({int(x[:4]) for x in vote_dates}), "updated": (d.get("last_edited_at") or "")[:10],

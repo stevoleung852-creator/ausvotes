@@ -52,7 +52,7 @@ struct AISettingsView: View {
             Section("What's sent") {
                 Text(provider == .appleIntelligence
                      ? "Nothing leaves this device."
-                     : "When you ask, the policy's public voting record, Hansard excerpts and news headlines are sent to \(provider.title) with your question. Nothing personal is sent.")
+                     : "When you ask, the policy's public voting record and Hansard excerpts are sent to \(provider.title) with your question. Nothing personal is sent.")
                     .font(.footnote)
             }
         }

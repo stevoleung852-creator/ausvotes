@@ -9,8 +9,8 @@ Historical results and boundaries stay bundled in the app.
   --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
   --fetch-econ       re-download RBA / ABS / ASIC figures first (tools/build_econ.py; needs openpyxl)
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
-  --fetch-policies   re-download They Vote For You, OpenAustralia and Guardian links first
-                     (needs TVFY_KEY / OA_KEY / GUARDIAN_KEY env vars, or the tools/.*_key files)
+  --fetch-policies   re-download They Vote For You and OpenAustralia first
+                     (needs TVFY_KEY / OA_KEY env vars, or the tools/.*_key files)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
 Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026 and data-raw/tvfy,
@@ -53,7 +53,6 @@ def main():
         run("fetch_tvfy.py")
         run("fetch_tvfy_divisions.py")  # who moved each vote; only new votes are downloaded
         run("fetch_oa.py")        # reads OA_KEY env var or tools/.oa_key
-        run("fetch_guardian.py")  # reads GUARDIAN_KEY env var or tools/.guardian_key
     if "--fetch-econ" in args:
         print("running build_econ.py --fetch…", flush=True)  # needs openpyxl in this Python
         subprocess.run([sys.executable, "-I", "-W", "ignore", str(ROOT / "tools" / "build_econ.py"), "--fetch"], check=True)

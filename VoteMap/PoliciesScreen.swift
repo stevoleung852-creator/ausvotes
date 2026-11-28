@@ -31,8 +31,6 @@ struct Policy: Codable, Identifiable {
     let parties: [PartyStance]
     /// Short excerpts from Hansard (OpenAustralia), most recent first. Optional for older data files.
     let speeches: [Speech]?
-    /// Links to news articles (headline, outlet, date). Optional for older data files.
-    let news: [NewsLink]?
     /// [person index, agreement 0–100] for current MPs/senators who voted on this policy.
     let votes: [[Double]]
     /// The parliamentary votes behind this policy, newest first, with who moved each one. Optional for older files.
@@ -72,15 +70,6 @@ struct Speech: Codable, Identifiable {
         let out = DateFormatter(); out.dateFormat = "d MMM yyyy"; out.locale = Locale(identifier: "en_AU")
         return out.string(from: d)
     }
-}
-
-struct NewsLink: Codable, Identifiable {
-    let title: String
-    let url: String
-    let date: String
-    let section: String
-    let source: String
-    var id: String { url }
 }
 
 /// One vote in Parliament that counts towards a policy.
@@ -460,16 +449,6 @@ struct PolicyDetailView: View {
                 }
             }
 
-            if let news = policy.news, !news.isEmpty {
-                Section {
-                    ForEach(news) { NewsRow(link: $0) }
-                } header: {
-                    Text("In the news")
-                } footer: {
-                    Text("Articles from The Guardian Australia that mention this topic. Tap to read on theguardian.com.")
-                }
-            }
-
             if let speeches = policy.speeches, !speeches.isEmpty {
                 Section {
                     ForEach(speeches) { SpeechRow(speech: $0) }
@@ -552,33 +531,6 @@ private struct PartyStanceRow: View {
         }
         .padding(.vertical, 2)
         .accessibilityElement(children: .combine)
-    }
-}
-
-private struct NewsRow: View {
-    let link: NewsLink
-    var body: some View {
-        Link(destination: URL(string: link.url) ?? URL(string: "https://www.theguardian.com/au")!) {
-            HStack(alignment: .top, spacing: 10) {
-                Image(systemName: "newspaper").foregroundStyle(.secondary).padding(.top, 2)
-                VStack(alignment: .leading, spacing: 3) {
-                    Text(link.title).font(.subheadline).foregroundStyle(.primary).multilineTextAlignment(.leading)
-                    Text([link.source, link.section, displayDate].filter { !$0.isEmpty }.joined(separator: " · "))
-                        .font(.caption).foregroundStyle(.secondary)
-                }
-                Spacer(minLength: 0)
-                Image(systemName: "arrow.up.right").font(.caption).foregroundStyle(.secondary)
-            }
-        }
-        .buttonStyle(.plain)  // normal text colours; still tappable
-        .accessibilityHint("Opens the article on \(link.source)")
-    }
-
-    private var displayDate: String {
-        let inF = DateFormatter(); inF.dateFormat = "yyyy-MM-dd"; inF.locale = Locale(identifier: "en_AU")
-        guard let d = inF.date(from: link.date) else { return link.date }
-        let out = DateFormatter(); out.dateFormat = "d MMM yyyy"; out.locale = Locale(identifier: "en_AU")
-        return out.string(from: d)
     }
 }
 

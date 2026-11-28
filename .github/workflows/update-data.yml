@@ -1,8 +1,8 @@
 # Rebuilds the VoteMap data site and publishes it to GitHub Pages.
 #  - every 10 minutes: re-check the RBA cash rate (one page) and, while a count is live, the Victorian count
 #    from the VEC (one fetch serves every app user)
-#  - daily (03:00 Melbourne time): also refresh voting records, Hansard, news and RBA/ABS/ASIC figures, and commit them
-# Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia), GUARDIAN_KEY (Guardian Open Platform).
+#  - daily (03:00 Melbourne time): also refresh voting records, Hansard and RBA/ABS/ASIC figures, and commit them
+# Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia).
 # When the live count is finished, stop polling the VEC (the RBA check keeps running):
 #   gh variable set LIVE_COUNT --body off
 name: Update data
@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       policies:
-        description: "Also refresh voting records, Hansard, news and economy figures"
+        description: "Also refresh voting records, Hansard and economy figures"
         type: boolean
         default: false
       econ:
@@ -61,7 +61,6 @@ jobs:
         env:
           TVFY_KEY: ${{ secrets.TVFY_KEY }}
           OA_KEY: ${{ secrets.OA_KEY }}
-          GUARDIAN_KEY: ${{ secrets.GUARDIAN_KEY }}
         run: python3 -I tools/publish.py --fetch-rba ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
 
       - name: Commit refreshed voting records
@@ -69,8 +68,8 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/tvfy data-raw/oa data-raw/guardian VoteMap/Resources/Data/economy.json
-          git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts and news links" && git push)
+          git add data-raw/tvfy data-raw/oa VoteMap/Resources/Data/economy.json
+          git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts" && git push)
 
       - uses: actions/upload-pages-artifact@v3
         with:
