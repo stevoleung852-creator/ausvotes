@@ -389,7 +389,11 @@ struct PolicyDetailView: View {
     var body: some View {
         List {
             Section {
-                Text("Supporters of this policy believe \(policy.description).")
+                // Full name here (the top bar truncates long names).
+                Text(title)
+                    .font(.title2.bold())
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("Supporters of this policy believe \(description).")
                     .font(.subheadline)
             }
 
@@ -492,8 +496,17 @@ struct PolicyDetailView: View {
             }
         }
         .sheet(isPresented: $showAssistant) { PolicyAssistantView(policy: policy) }
-        .navigationTitle(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
+        .navigationTitle(title)
+        .toolbar(removing: .title)
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var title: String { policy.name.prefix(1).uppercased() + policy.name.dropFirst() }
+    /// Without a trailing full stop, so the sentence doesn't end in "..".
+    private var description: String {
+        var d = policy.description.trimmingCharacters(in: .whitespaces)
+        while d.hasSuffix(".") { d.removeLast() }
+        return d
     }
 
     private func binding(for id: String) -> Binding<Bool> {
