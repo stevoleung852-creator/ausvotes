@@ -186,8 +186,10 @@ struct MapScreen: View {
                     .buttonStyle(.bordered)
                     .buttonBorderShape(.circle)
             }
-            .padding(.horizontal, 20).padding(.top, 16).padding(.bottom, 4)
+            .padding(.horizontal, 36).padding(.top, 16).padding(.bottom, 4)
+            // Breathing room between the cards and the map (the divider / Duo fold).
             SeatDetailView(seat: seat, election: election, setsNavigationTitle: false)
+                .padding(.horizontal, 16)
         }
         .id(seat.id)
         .background(Color(.systemGroupedBackground).ignoresSafeArea())
