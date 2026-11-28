@@ -35,6 +35,17 @@ struct SeatDetailView: View {
                 Section("Two-candidate preferred") { TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1]) }
             }
 
+            // Multi-member electorates have several candidates per party: add up each party's votes.
+            let totals = partyTotals
+            if totals.count < seat.candidates.count {
+                Section("Votes by party") {
+                    ForEach(totals, id: \.name) { t in
+                        VoteRow(title: t.name, subtitle: "\(t.candidates) candidate\(t.candidates == 1 ? "" : "s")",
+                                party: t.party, pct: t.pct, votes: t.votes, swing: nil)
+                    }
+                }
+            }
+
             Section("First preferences") {
                 ForEach(seat.candidates) { c in
                     VoteRow(title: c.name, subtitle: c.partyName, party: c.party, pct: c.pct,
@@ -92,6 +103,26 @@ struct SeatDetailView: View {
             }
         }
         .padding(.vertical, 4)
+    }
+
+    /// First-preference votes added up per party (by party name, so independents count together), largest first.
+    private struct PartyTotal {
+        let name: String
+        let party: Party
+        let votes: Int
+        let pct: Double
+        let candidates: Int
+    }
+
+    private var partyTotals: [PartyTotal] {
+        let groups: [String: [Candidate]] = Dictionary(grouping: seat.candidates, by: { $0.partyName })
+        var result: [PartyTotal] = []
+        for (name, list) in groups {
+            let votes: Int = list.reduce(0) { $0 + $1.votes }
+            let pct: Double = list.reduce(0) { $0 + $1.pct }
+            result.append(PartyTotal(name: name, party: list[0].party, votes: votes, pct: pct, candidates: list.count))
+        }
+        return result.sorted { $0.votes > $1.votes }
     }
 
     /// "Retained" / "Gained from Liberal" compared with the previous election for this seat.
@@ -169,10 +200,15 @@ struct VoteRow: View {
                 Spacer()
                 VStack(alignment: .trailing, spacing: 1) {
                     Text("\(pct, specifier: "%.1f")%").font(.subheadline.monospacedDigit().weight(.semibold))
-                    if let swing {
-                        Text("\(swing >= 0 ? "+" : "")\(swing, specifier: "%.1f")")
+                    HStack(spacing: 6) {
+                        Text("\(votes.formatted()) votes")
                             .font(.caption2.monospacedDigit())
-                            .foregroundStyle(swing >= 0 ? .green : .red)
+                            .foregroundStyle(.secondary)
+                        if let swing {
+                            Text("\(swing >= 0 ? "+" : "")\(swing, specifier: "%.1f")")
+                                .font(.caption2.monospacedDigit())
+                                .foregroundStyle(swing >= 0 ? .green : .red)
+                        }
                     }
                 }
             }
@@ -207,10 +243,16 @@ struct TwoCandidateBar: View {
                 .overlay { Rectangle().fill(.primary).frame(width: 1.5, height: 18) }
             }
             .frame(height: 14)
-            HStack {
-                Text("\(a.pct, specifier: "%.1f")% · \(a.partyName)")
+            HStack(alignment: .top) {
+                VStack(alignment: .leading, spacing: 1) {
+                    Text("\(a.pct, specifier: "%.1f")% · \(a.partyName)")
+                    Text("\(a.votes.formatted()) votes")
+                }
                 Spacer()
-                Text("\(b.partyName) · \(b.pct, specifier: "%.1f")%")
+                VStack(alignment: .trailing, spacing: 1) {
+                    Text("\(b.partyName) · \(b.pct, specifier: "%.1f")%")
+                    Text("\(b.votes.formatted()) votes")
+                }
             }
             .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
         }
