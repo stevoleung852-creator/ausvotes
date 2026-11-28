@@ -33,6 +33,17 @@ enum Jurisdiction: String, Codable, CaseIterable, Identifiable {
         }
     }
 
+    /// Fixed election dates still to come, soonest first (Federal and Tasmania have no fixed date).
+    static var upcoming: [(Jurisdiction, Date)] {
+        let dates: [Jurisdiction: String] = [.nsw: "2027-03-13", .qld: "2028-10-28", .wa: "2029-03-10",
+                                             .sa: "2030-03-16", .vic: "2030-11-30", .act: "2028-10-21", .nt: "2028-08-26"]
+        let f = DateFormatter(); f.dateFormat = "yyyy-MM-dd"; f.locale = Locale(identifier: "en_AU")
+        f.timeZone = TimeZone(identifier: "Australia/Sydney")
+        return dates.compactMap { j, s in f.date(from: s).map { (j, $0) } }
+            .filter { $0.1 >= Calendar.current.startOfDay(for: .now) }
+            .sorted { $0.1 < $1.1 }
+    }
+
     var shortLabel: String {
         switch self {
         case .federal: "Federal"
@@ -153,6 +164,37 @@ enum Party: String, Codable, CaseIterable, Identifiable {
         case .OTH: "Other"
         case .coalition: "Coalition"
         }
+    }
+
+    /// Official party website. Each address was checked by loading it (Nov 2026); nil where none was found.
+    var website: URL? {
+        let s: String? = switch self {
+        case .ALP: "https://www.alp.org.au"
+        case .LIB: "https://www.liberal.org.au"
+        case .NAT: "https://www.nationals.org.au"
+        case .LNP: "https://lnp.org.au"
+        case .CLP: "https://clp.org.au"
+        case .GRN: "https://greens.org.au"
+        case .ONP: "https://www.onenation.org.au"
+        case .KAP: "https://kattersaustralianparty.org.au"
+        case .UAP: "https://www.unitedaustraliaparty.org.au"
+        case .SFF: "https://www.shootersfishersandfarmers.org.au"
+        case .JLN: "https://lambienetwork.com.au"
+        case .CA, .IND, .OTH, .coalition: nil
+        }
+        return s.flatMap(URL.init(string:))
+    }
+
+    /// The party's own policies page, where it has an obvious one.
+    var policiesPage: URL? {
+        let s: String? = switch self {
+        case .ALP: "https://www.alp.org.au/policies"
+        case .LIB: "https://www.liberal.org.au/our-plan"
+        case .NAT: "https://www.nationals.org.au/plan"
+        case .GRN: "https://greens.org.au/policies"
+        default: nil
+        }
+        return s.flatMap(URL.init(string:))
     }
 
     /// Compact name for tight spaces (chips, small labels).

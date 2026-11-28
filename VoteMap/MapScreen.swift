@@ -58,6 +58,7 @@ private let statePlaces: [Jurisdiction: [Place]] = [
 ]
 
 struct MapScreen: View {
+    var embedded = false
     @Environment(DataStore.self) private var store
     @Environment(AppState.self) private var app
 
@@ -74,7 +75,7 @@ struct MapScreen: View {
         let seatsByMap = Dictionary((election?.seats ?? []).map { ($0.mapName, $0) }, uniquingKeysWith: { a, _ in a })
         let pieces = pieces(for: election)
 
-        NavigationStack {
+        StackRoot(embedded: embedded) {
             MapReader { proxy in
                 Map(position: $camera, interactionModes: [.pan, .zoom]) {
                     ForEach(pieces) { piece in

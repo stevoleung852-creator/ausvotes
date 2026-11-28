@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct ResultsScreen: View {
+    var embedded = false
     @Environment(DataStore.self) private var store
     @Environment(AppState.self) private var app
     @State private var search = ""
@@ -8,7 +9,7 @@ struct ResultsScreen: View {
 
     var body: some View {
         let election = app.electionID(in: store).flatMap(store.election)
-        NavigationSplitView {
+        SplitRoot(embedded: embedded) {
             List {
                 if let election {
                     Section(election.isProvisional ? "Seats leading (count in progress)" : "Seats won") {

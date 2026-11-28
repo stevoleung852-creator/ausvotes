@@ -33,6 +33,8 @@ struct RootView: View {
     @Environment(DataStore.self) private var store
     @Environment(AppState.self) private var app
     @Environment(\.scenePhase) private var scenePhase
+    @AppStorage(TabBarLayout.key) private var savedTabs = ""
+    @State private var selectedTab: AppModule? = nil
 
     /// The election on screen, if it's a live count the app can refresh.
     private var liveID: String? {
@@ -41,12 +43,17 @@ struct RootView: View {
     }
 
     var body: some View {
-        TabView {
-            Tab("Map", systemImage: "map") { MapScreen() }
-            Tab("Results", systemImage: "chart.bar.xaxis") { ResultsScreen() }
-            Tab("History", systemImage: "clock.arrow.circlepath") { HistoryScreen() }
-            Tab("Policies", systemImage: "checklist") { PoliciesScreen() }
-            Tab("Economy", systemImage: "chart.line.uptrend.xyaxis") { EconomyScreen() }
+        TabView(selection: $selectedTab) {
+            Tab("Home", systemImage: "house", value: AppModule?.none) { HomeScreen() }
+            ForEach(TabBarLayout.tabs(savedTabs)) { module in
+                Tab(module.title, systemImage: module.symbol, value: Optional(module)) {
+                    module.screen(embedded: false)
+                }
+            }
+        }
+        // If the open tab is removed in Customise Tab Bar, go back to Home.
+        .onChange(of: savedTabs) {
+            if let t = selectedTab, !TabBarLayout.tabs(savedTabs).contains(t) { selectedTab = nil }
         }
         // While a live count is on screen and the app is in the foreground, refresh it every few minutes.
         // Leaving the election, backgrounding the app, or the count finishing cancels the loop.

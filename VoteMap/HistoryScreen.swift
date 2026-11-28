@@ -2,6 +2,7 @@ import SwiftUI
 import Charts
 
 struct HistoryScreen: View {
+    var embedded = false
     @Environment(DataStore.self) private var store
     @Environment(AppState.self) private var app
     @State private var groupCoalition = true
@@ -44,7 +45,7 @@ struct HistoryScreen: View {
         let elections = store.elections(for: app.jurisdiction).compactMap { store.election($0.id) }
         let parties = partyOrder(elections)
 
-        NavigationStack {
+        StackRoot(embedded: embedded) {
             List {
                 Section {
                     Picker("Chart", selection: $chart) {

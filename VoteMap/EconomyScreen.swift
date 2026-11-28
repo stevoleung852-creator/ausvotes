@@ -52,6 +52,7 @@ private func compact(_ n: Int) -> String {
 // MARK: - Screen
 
 struct EconomyScreen: View {
+    var embedded = false
     @Environment(DataStore.self) private var store
     @State private var indicator: Indicator = .cashRate
 
@@ -61,7 +62,7 @@ struct EconomyScreen: View {
     }
 
     var body: some View {
-        NavigationStack {
+        StackRoot(embedded: embedded) {
             Group {
                 if let data = store.economyData {
                     List {

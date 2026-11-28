@@ -103,6 +103,7 @@ func agreementColor(_ a: Double) -> Color {
 // MARK: - List
 
 struct PoliciesScreen: View {
+    var embedded = false
     @Environment(DataStore.self) private var store
     @State private var search = ""
     @State private var focusParty: Party?
@@ -113,7 +114,7 @@ struct PoliciesScreen: View {
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
 
     var body: some View {
-        NavigationSplitView {
+        SplitRoot(embedded: embedded) {
             Group {
                 if let data {
                     List {
@@ -341,6 +342,12 @@ struct PolicyDetailView: View {
                     DisclosureGroup(isExpanded: binding(for: s.id)) {
                         ForEach(Array(members(of: s).enumerated()), id: \.offset) { _, row in
                             MemberRow(person: row.person, agreement: row.agreement)
+                        }
+                        if let url = s.party.policiesPage ?? s.party.website, s.partyName.isEmpty {
+                            Link(destination: url) {
+                                Label("\(s.party.name) policies on its own website", systemImage: "arrow.up.right.square")
+                                    .font(.subheadline)
+                            }
                         }
                     } label: {
                         PartyStanceRow(stance: s)
