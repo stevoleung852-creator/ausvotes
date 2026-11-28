@@ -81,6 +81,13 @@ struct MapScreen: View {
         StackRoot(embedded: embedded) {
             MapReader { proxy in
                 Map(position: $camera, interactionModes: [.pan, .zoom]) {
+                    // In "Party vote %" mode, grey out the base map so a green or blue party's
+                    // shading isn't lost against green land or blue sea. Town names stay on top.
+                    if colorMode == .strength {
+                        MapPolygon(coordinates: Self.greyWash)
+                            .foregroundStyle(Color(white: 0.9).opacity(0.88))
+                            .mapOverlayLevel(level: .aboveRoads)
+                    }
                     ForEach(pieces) { piece in
                         let seat = seatsByMap[piece.seatName]
                         let isSelected = selectedSeat?.mapName == piece.seatName
@@ -247,7 +254,7 @@ struct MapScreen: View {
             return (seat.winner?.party.color ?? .gray).opacity(0.8)
         case .strength:
             let share = seat.share(of: strengthParty)
-            if share <= 0 { return Color.gray.opacity(0.12) }
+            if share <= 0 { return Color.white.opacity(0.35) }
             return strengthParty.color.opacity(0.12 + 0.83 * min(share / 60, 1))
         }
     }
@@ -269,6 +276,12 @@ struct MapScreen: View {
             }
         }
     }
+
+    /// A rectangle covering Australia and its surrounding seas, for the grey wash.
+    private static let greyWash: [CLLocationCoordinate2D] = [
+        .init(latitude: 5, longitude: 90), .init(latitude: 5, longitude: 175),
+        .init(latitude: -55, longitude: 175), .init(latitude: -55, longitude: 90),
+    ]
 
     private static func region(_ p: Place) -> MKCoordinateRegion {
         MKCoordinateRegion(center: .init(latitude: p.lat, longitude: p.lon),
