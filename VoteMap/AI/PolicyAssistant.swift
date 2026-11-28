@@ -15,7 +15,7 @@ enum PolicyBrief {
     - Only give a party's reason if a speech below states it, or it is the party's well-known public position. Otherwise write "The record here doesn't say why." Don't guess.
     - "Moved by" shows who brought a vote to Parliament. A party voting against a motion doesn't always mean it opposes the idea: it may object to the wording, the timing or the method. Mention this where it matters.
     - The percentage is how often a party's current members voted in favour of the policy (100% always for, 0% always against).
-    - Plain Australian English. Use **bold** for party names. No # headings and no tables.
+    - Plain Australian English. Use **bold** for party names and key phrases. Use "## " headings and "- " bullet points where asked. No tables.
 
     HOW TO TALK
     - Write for a busy adult with no background in politics: short sentences and plain everyday words, like a clear news explainer.
@@ -27,7 +27,17 @@ enum PolicyBrief {
 
     /// The opening request when the panel opens.
     static let opener = """
-    Explain this simply. First, in one or two sentences, say what this policy is about. Then, for each party with members who voted on it (largest first, at most 6), explain in 2–3 short, simple sentences what it wanted and why it voted the way it did. Finish with a short "Where they agree and differ" paragraph. Keep it under 400 words.
+    Explain this simply, using exactly this structure:
+
+    1. Two or three short paragraphs (no heading) on what the policy is about: start with the background in plain words, then one bold sentence that sums up the question, e.g. **This policy is about whether…** If the votes or speeches give a real figure or proposal, add a short concrete example using it ("One proposal was a 25% tax on gas exports, so a company selling $100 of gas would pay $25"). Never make up figures.
+    2. ## The two main arguments
+    Then exactly two bullets: "- **For:** …" and "- **Against:** …", one or two sentences each.
+    3. ## How each party voted
+    One bullet per party with members who voted on it (largest first, at most 6): "- **Party** (N% in favour): …" in 1–2 sentences saying what it wanted and why.
+    4. ## Where they agree and differ
+    Two or three sentences.
+
+    Keep it under 450 words.
     """
 
     /// Policy facts for the model. `compact` keeps it short enough for Apple Intelligence or a link.
@@ -101,6 +111,10 @@ struct PolicyAssistantView: View {
                         }
                     }
 
+                    Section {
+                        PartyVoteChart(policy: policy)
+                    }
+
                     if ready {
                         ForEach(messages.filter { !$0.hidden && !$0.text.isEmpty }) { m in
                             MessageBubble(message: m).id(m.id)
@@ -142,7 +156,7 @@ struct PolicyAssistantView: View {
                     } header: {
                         Text("Continue in another app")
                     } footer: {
-                        Text("Opens the app with this policy's voting record and the question already filled in, using your own account. \"Copy\" includes the speeches and headlines too, for pasting into any assistant, including a work one.")
+                        Text("Opens the app with this policy's voting record and the question already filled in, using your own account. \"Copy\" includes the speeches too, for pasting into any assistant, including a work one.")
                     }
 
                     Section {
@@ -253,14 +267,84 @@ private struct MessageBubble: View {
             }
             .listRowBackground(Color.clear)
         } else {
-            Text(Self.render(message.text))
-                .textSelection(.enabled)
-                .padding(.vertical, 4)
+            VStack(alignment: .leading, spacing: 10) {
+                ForEach(Array(Self.blocks(message.text).enumerated()), id: \.offset) { _, block in
+                    switch block {
+                    case .heading(let t):
+                        Text(Self.render(t)).font(.headline).padding(.top, 6)
+                    case .bullet(let t):
+                        HStack(alignment: .firstTextBaseline, spacing: 8) {
+                            Text("•").foregroundStyle(.secondary)
+                            Text(Self.render(t))
+                        }
+                    case .paragraph(let t):
+                        Text(Self.render(t))
+                    }
+                }
+            }
+            .textSelection(.enabled)
+            .padding(.vertical, 4)
         }
+    }
+
+    enum Block { case heading(String), bullet(String), paragraph(String) }
+
+    /// Splits the answer into headings, bullet points and paragraphs (inline markdown is kept for each).
+    static func blocks(_ s: String) -> [Block] {
+        var out: [Block] = []
+        var para: [String] = []
+        func flush() { if !para.isEmpty { out.append(.paragraph(para.joined(separator: " "))); para = [] } }
+        for raw in s.components(separatedBy: "\n") {
+            let line = raw.trimmingCharacters(in: .whitespaces)
+            if line.isEmpty { flush(); continue }
+            if line.hasPrefix("#") {
+                flush(); out.append(.heading(line.drop(while: { $0 == "#" }).trimmingCharacters(in: .whitespaces)))
+            } else if line.hasPrefix("- ") || line.hasPrefix("* ") || line.hasPrefix("• ") {
+                flush(); out.append(.bullet(String(line.dropFirst(2))))
+            } else if line.hasPrefix("**"), line.hasSuffix("**"), line.count < 60, !line.dropFirst(2).dropLast(2).contains("**") {
+                flush(); out.append(.heading(String(line.dropFirst(2).dropLast(2))))   // a bold line on its own reads as a heading
+            } else {
+                para.append(line)
+            }
+        }
+        flush()
+        return out
     }
 
     static func render(_ s: String) -> AttributedString {
         (try? AttributedString(markdown: s, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace)))
             ?? AttributedString(s)
+    }
+}
+
+/// "How each party voted" as bars in party colours — drawn from the data, so it's always there and always accurate.
+struct PartyVoteChart: View {
+    let policy: Policy
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Text("Percentage of votes in favour of \(policy.name)")
+                .font(.subheadline).foregroundStyle(.secondary)
+            ForEach(policy.parties.prefix(6)) { p in
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(alignment: .firstTextBaseline) {
+                        Text(p.displayName).font(.headline)
+                        Spacer()
+                        Text("\(Int(p.agreement.rounded()))%").font(.headline).monospacedDigit()
+                    }
+                    GeometryReader { geo in
+                        ZStack(alignment: .leading) {
+                            Capsule().fill(.quaternary)
+                            Capsule().fill(p.party.color)
+                                .frame(width: max(p.agreement > 0 ? 10 : 0, geo.size.width * p.agreement / 100))
+                        }
+                    }
+                    .frame(height: 12)
+                }
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("\(p.displayName): \(Int(p.agreement.rounded())) percent in favour")
+            }
+        }
+        .padding(.vertical, 8)
     }
 }
