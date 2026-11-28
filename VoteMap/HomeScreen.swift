@@ -155,7 +155,7 @@ struct HomeScreen: View {
                 .padding()
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("VoteMap")
+            .navigationTitle("AusVotes")
             .navigationDestination(for: AppModule.self) { $0.screen(embedded: true) }
             .sheet(isPresented: $customizing) {
                 NavigationStack {

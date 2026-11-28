@@ -1,4 +1,4 @@
-# VoteMap
+# AusVotes (VoteMap project)
 
 SwiftUI iOS app (iOS 18+) for exploring Australian election results by electorate.
 
