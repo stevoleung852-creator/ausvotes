@@ -20,6 +20,8 @@ struct VoteMapApp: App {
 @Observable
 final class AppState {
     var jurisdiction: Jurisdiction = .federal
+    /// The open tab; nil is Home. Home's tiles switch tabs through this.
+    var selectedTab: AppModule? = nil
     private var selected: [Jurisdiction: String] = [:]
 
     func electionID(in store: DataStore) -> String? {
@@ -34,7 +36,6 @@ struct RootView: View {
     @Environment(AppState.self) private var app
     @Environment(\.scenePhase) private var scenePhase
     @AppStorage(TabBarLayout.key) private var savedTabs = ""
-    @State private var selectedTab: AppModule? = nil
 
     /// The election on screen, if it's a live count the app can refresh.
     private var liveID: String? {
@@ -43,7 +44,8 @@ struct RootView: View {
     }
 
     var body: some View {
-        TabView(selection: $selectedTab) {
+        @Bindable var app = app
+        TabView(selection: $app.selectedTab) {
             Tab("Home", systemImage: "house", value: AppModule?.none) { HomeScreen() }
             ForEach(TabBarLayout.tabs(savedTabs)) { module in
                 Tab(module.title, systemImage: module.symbol, value: Optional(module)) {
@@ -53,7 +55,7 @@ struct RootView: View {
         }
         // If the open tab is removed in Customise Tab Bar, go back to Home.
         .onChange(of: savedTabs) {
-            if let t = selectedTab, !TabBarLayout.tabs(savedTabs).contains(t) { selectedTab = nil }
+            if let t = app.selectedTab, !TabBarLayout.tabs(savedTabs).contains(t) { app.selectedTab = nil }
         }
         // While a live count is on screen and the app is in the foreground, refresh it every few minutes.
         // Leaving the election, backgrounding the app, or the count finishing cancels the loop.

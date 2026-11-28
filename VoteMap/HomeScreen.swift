@@ -118,6 +118,9 @@ struct HomeScreen: View {
     @Environment(AppState.self) private var app
     @AppStorage(HomeLayout.orderKey) private var tileOrder = ""
     @AppStorage(HomeLayout.hiddenKey) private var hiddenTiles = ""
+    @AppStorage(TabBarLayout.key) private var savedTabs = ""
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var fullScreen: AppModule?
     @State private var customizing = false
     @State private var path: [AppModule] = []
 
@@ -135,7 +138,18 @@ struct HomeScreen: View {
                     nextElectionCard
                     LazyVGrid(columns: columns, spacing: 12) {
                         ForEach(visible) { module in
-                            NavigationLink(value: module) {
+                            // A section that's in the tab bar opens its tab, so it looks exactly the same
+                            // (two columns on iPad); other sections open inside Home.
+                            Button {
+                                if TabBarLayout.tabs(savedTabs).contains(module) {
+                                    app.selectedTab = module
+                                } else if sizeClass == .regular, [.results, .policies].contains(module) {
+                                    // Two-column screens can't sit inside Home's stack; show them full screen.
+                                    fullScreen = module
+                                } else {
+                                    path.append(module)
+                                }
+                            } label: {
                                 ModuleTile(module: module, subtitle: subtitle(module))
                             }
                             .buttonStyle(.plain)
@@ -167,6 +181,14 @@ struct HomeScreen: View {
                         }
                 }
             }
+            .fullScreenCover(item: $fullScreen) { module in
+                module.screen(embedded: false)
+                    .overlay(alignment: .topTrailing) {
+                        Button("Done") { fullScreen = nil }
+                            .buttonStyle(.borderedProminent)
+                            .padding()
+                    }
+            }
             .animation(.snappy, value: visible)
         }
     }
@@ -179,7 +201,7 @@ struct HomeScreen: View {
             Button {
                 app.jurisdiction = live.jurisdiction
                 app.select(live.id)
-                path.append(.map)
+                if TabBarLayout.tabs(savedTabs).contains(.map) { app.selectedTab = .map } else { path.append(.map) }
             } label: {
                 HStack(spacing: 12) {
                     Text("LIVE").font(.caption.weight(.heavy))
