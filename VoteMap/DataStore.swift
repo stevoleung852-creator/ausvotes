@@ -115,6 +115,31 @@ final class DataStore {
         return try? JSONDecoder().decode(PolicyData.self, from: data)
     }
 
+    // MARK: Economy
+
+    /// RBA / ABS / ASIC indicators: the site's copy if newer, else the bundled one.
+    private(set) var economyData: EconomyData? = DataStore.loadNewest("economy.json", as: EconomyData.self)
+
+    func refreshEconomy() async {
+        if (try? await RemoteData.sync(["economy.json"]))?.isEmpty == false {
+            economyData = Self.loadNewest("economy.json", as: EconomyData.self)
+        }
+    }
+
+    /// Newer of the downloaded and bundled copies of a data file.
+    static func loadNewest<T: Decodable>(_ name: String, as: T.Type) -> T? {
+        let base = (name as NSString).deletingPathExtension
+        let candidates = [RemoteData.cachedFile(name),
+                          Bundle.main.url(forResource: base, withExtension: "json", subdirectory: "Data")].compactMap { $0 }
+        func modified(_ u: URL) -> Date {
+            (try? u.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast
+        }
+        for url in candidates.sorted(by: { modified($0) > modified($1) }) {
+            if let d = try? Data(contentsOf: url), let v = try? JSONDecoder().decode(T.self, from: d) { return v }
+        }
+        return nil
+    }
+
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
         if (try? await RemoteData.sync(["policies.json"]))?.isEmpty == false {

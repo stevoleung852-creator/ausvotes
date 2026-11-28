@@ -46,6 +46,7 @@ struct RootView: View {
             Tab("Results", systemImage: "chart.bar.xaxis") { ResultsScreen() }
             Tab("History", systemImage: "clock.arrow.circlepath") { HistoryScreen() }
             Tab("Policies", systemImage: "checklist") { PoliciesScreen() }
+            Tab("Economy", systemImage: "chart.line.uptrend.xyaxis") { EconomyScreen() }
         }
         // While a live count is on screen and the app is in the foreground, refresh it every few minutes.
         // Leaving the election, backgrounding the app, or the count finishing cancels the loop.

@@ -1,6 +1,6 @@
 # Rebuilds the VoteMap data site and publishes it to GitHub Pages.
 #  - every 10 minutes: re-download the live Victorian count from the VEC (one fetch serves every app user)
-#  - daily (03:00 Melbourne time): also re-download They Vote For You voting records and commit them
+#  - daily (03:00 Melbourne time): also refresh voting records, Hansard, news and RBA/ABS/ASIC figures, and commit them
 # Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia), GUARDIAN_KEY (Guardian Open Platform).
 # When the live count is finished, delete the */10 schedule line to stop polling the VEC.
 name: Update data
@@ -39,8 +39,11 @@ jobs:
         id: what
         run: |
           if [ "${{ github.event.schedule }}" = "0 16 * * *" ] || [ "${{ inputs.policies }}" = "true" ]; then
-            echo "policies=--fetch-policies" >> "$GITHUB_OUTPUT"
+            echo "policies=--fetch-policies --fetch-econ" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Install spreadsheet reader
+        run: python3 -m pip install --quiet openpyxl
 
       - name: Build site
         env:
@@ -54,7 +57,7 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/tvfy data-raw/oa data-raw/guardian
+          git add data-raw/tvfy data-raw/oa data-raw/guardian VoteMap/Resources/Data/economy.json
           git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts and news links" && git push)
 
       - uses: actions/upload-pages-artifact@v3

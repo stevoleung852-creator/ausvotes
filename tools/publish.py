@@ -4,9 +4,10 @@
 Only data that changes after the app ships goes here: live counts and voting records.
 Historical results and boundaries stay bundled in the app.
 
-    python3 -I tools/publish.py [--fetch-live] [--fetch-policies]
+    python3 -I tools/publish.py [--fetch-live] [--fetch-policies] [--fetch-econ]
 
   --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
+  --fetch-econ       re-download RBA / ABS / ASIC figures first (tools/build_econ.py; needs openpyxl)
   --fetch-policies   re-download They Vote For You, OpenAustralia and Guardian links first
                      (needs TVFY_KEY / OA_KEY / GUARDIAN_KEY env vars, or the tools/.*_key files)
 
@@ -51,6 +52,9 @@ def main():
         run("fetch_tvfy.py")
         run("fetch_oa.py")        # reads OA_KEY env var or tools/.oa_key
         run("fetch_guardian.py")  # reads GUARDIAN_KEY env var or tools/.guardian_key
+    if "--fetch-econ" in args:
+        print("running build_econ.py --fetch…", flush=True)  # needs openpyxl in this Python
+        subprocess.run([sys.executable, "-I", "-W", "ignore", str(ROOT / "tools" / "build_econ.py"), "--fetch"], check=True)
     if "--fetch-live" in args:
         for script, _ in LIVE.values():
             run(script)
@@ -76,6 +80,14 @@ def main():
         entry.update(kind="policies", updated=pol["fetched"])
         manifest["files"]["policies.json"] = entry
         print(f"policies: {len(pol['policies'])}")
+
+    econ = BUNDLED / "economy.json"
+    if econ.exists():
+        doc = json.loads(econ.read_text())
+        entry = write_json("economy.json", doc)
+        entry.update(kind="economy", updated=doc.get("built"))
+        manifest["files"]["economy.json"] = entry
+        print(f"economy: cash rate {doc['cashRate']['latest']}")
 
     (SITE / "manifest.json").write_text(json.dumps(manifest, indent=1))
     (SITE.parent / "index.html").write_text(
