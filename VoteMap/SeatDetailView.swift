@@ -5,6 +5,8 @@ struct SeatDetailView: View {
     @Environment(DataStore.self) private var store
     let seat: Seat
     let election: Election
+    /// Off in the map's side panel, which shows the name in its own header.
+    var setsNavigationTitle = true
 
     var body: some View {
         let history = store.history(of: seat.key, in: election.jurisdiction)
@@ -65,7 +67,7 @@ struct SeatDetailView: View {
                 }
             }
         }
-        .navigationTitle(seat.name)
+        .navigationTitle(setsNavigationTitle ? seat.name : "")
         .navigationBarTitleDisplayMode(.inline)
     }
 

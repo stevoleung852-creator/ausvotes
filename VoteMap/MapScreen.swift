@@ -65,6 +65,7 @@ struct MapScreen: View {
     @State private var colorMode: ColorMode = .winner
     @State private var strengthParty: Party = .ALP
     @State private var selectedSeat: Seat?
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var camera: MapCameraPosition = .region(Self.region(federalPlaces[0]))
     @State private var visibleRect: MKMapRect?
     /// Zoom to the selected jurisdiction the first time the map appears (e.g. opened from Home's LIVE card),
@@ -141,7 +142,31 @@ struct MapScreen: View {
                     placesMenu
                 }
             }
-            .sheet(item: $selectedSeat) { seat in
+            // Wide screens (iPad, unfolded iPhone Duo): a side panel next to the map, which stays
+            // usable and undimmed; tap another electorate to switch. Narrow screens: a half-height sheet.
+            .inspector(isPresented: Binding(get: { sizeClass == .regular && selectedSeat != nil },
+                                            set: { if !$0 { selectedSeat = nil } })) {
+                Group {
+                    if let seat = selectedSeat, let election {
+                        VStack(spacing: 0) {
+                            HStack {
+                                Text(seat.name).font(.title3.bold()).lineLimit(1)
+                                Spacer()
+                                Button("Close", systemImage: "xmark") { selectedSeat = nil }
+                                    .labelStyle(.iconOnly)
+                                    .buttonStyle(.bordered)
+                                    .buttonBorderShape(.circle)
+                            }
+                            .padding(.horizontal, 20).padding(.top, 16).padding(.bottom, 4)
+                            SeatDetailView(seat: seat, election: election, setsNavigationTitle: false)
+                        }
+                        .id(seat.id)
+                    }
+                }
+                .inspectorColumnWidth(min: 340, ideal: 400, max: 480)
+            }
+            .sheet(item: Binding(get: { sizeClass == .regular ? nil : selectedSeat },
+                                 set: { selectedSeat = $0 })) { seat in
                 if let election {
                     NavigationStack { SeatDetailView(seat: seat, election: election) }
                         .presentationDetents([.medium, .large])
