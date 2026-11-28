@@ -521,6 +521,44 @@ def pick_news(policy_id):
     return sorted(out, key=lambda x: x["date"], reverse=True)
 
 
+_DIVISIONS = None
+
+
+def _person_like(name):
+    words = name.split()
+    return 2 <= len(words) <= 4 and not re.search(r"\d", name) and all(w[:1].isupper() for w in words)
+
+
+def policy_votes(d, keep=40):
+    """The votes behind a policy (newest first, up to `keep`) with who moved each one,
+    and how many of all its votes each party moved. From data-raw/tvfy/divisions.json."""
+    global _DIVISIONS
+    if _DIVISIONS is None:
+        f = TVFY_DIR / "divisions.json"
+        _DIVISIONS = json.loads(f.read_text()) if f.exists() else {}
+    rows, counts = [], defaultdict(int)
+    for pd in d.get("policy_divisions", []):
+        div = pd.get("division", {})
+        info = _DIVISIONS.get(str(div.get("id"))) or {}
+        mover = info.get("mover") or {}
+        if mover and not mover.get("party") and not _person_like(mover.get("name", "")):
+            mover = {}   # older cache entries: a link that isn't a person
+        pname = mover.get("party") or ""
+        pkey = "" if pname in ("", "Government") else (TVFY_PARTY.get(pname) or party_key(pname))
+        if pname:
+            counts[(pkey, pname if pkey in ("", "OTH", "IND") else "")] += 1
+        title = re.sub(r"^(Motions|Matters of Urgency|Documents|Business) - ", "", div.get("name", ""))
+        rows.append({"date": div.get("date", ""), "title": title, "house": div.get("house", ""),
+                     "number": div.get("number", 0),
+                     "passed": (div.get("aye_votes") or 0) > (div.get("no_votes") or 0),
+                     "policyVote": pd.get("vote", ""),
+                     "mover": mover.get("name", ""), "moverParty": pkey, "moverPartyName": pname})
+    rows.sort(key=lambda r: r["date"], reverse=True)
+    movers = [{"party": k, "partyName": n, "count": c} for (k, n), c in counts.items()]
+    movers.sort(key=lambda m: -m["count"])
+    return rows[:keep], movers
+
+
 def build_policies():
     if not (TVFY_DIR / "people.json").exists():
         return None
@@ -558,12 +596,13 @@ def build_policies():
                    for (k, n), v in groups.items()]
         parties.sort(key=lambda x: -x["members"])
         speeches = pick_speeches(d["id"])
+        vote_list, movers = policy_votes(d)
         vote_dates = sorted(pd["division"]["date"] for pd in d.get("policy_divisions", []) if pd.get("division", {}).get("date"))
         policies.append({"id": d["id"], "name": d["name"], "description": d["description"], "speeches": speeches, "news": pick_news(d["id"]),
                          "divisions": len(d.get("policy_divisions", [])),
                          "firstVote": vote_dates[0] if vote_dates else "", "lastVote": vote_dates[-1] if vote_dates else "",
                          "voteYears": sorted({int(x[:4]) for x in vote_dates}), "updated": (d.get("last_edited_at") or "")[:10],
-                         "parties": parties, "votes": votes})
+                         "parties": parties, "votes": votes, "voteList": vote_list, "movers": movers})
     policies.sort(key=lambda p: p["name"].lower())
     fetched = max(f.stat().st_mtime for f in (TVFY_DIR / "policies").glob("*.json"))
     from datetime import datetime
@@ -622,7 +661,8 @@ def write(doc, index):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.json"):
-        old.unlink()
+        if old.name != "economy.json":   # built separately by build_econ.py
+            old.unlink()
     index, canonical, docs = [], set(), []
     for eid, ev, year, date, geo in FED_EVENTS:
         docs.append(build_federal(eid, ev, year, date, geo))

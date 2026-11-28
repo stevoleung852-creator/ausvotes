@@ -51,6 +51,7 @@ def main():
         if os.environ.get("TVFY_KEY"):
             (ROOT / "tools" / ".tvfy_key").write_text(os.environ["TVFY_KEY"])
         run("fetch_tvfy.py")
+        run("fetch_tvfy_divisions.py")  # who moved each vote; only new votes are downloaded
         run("fetch_oa.py")        # reads OA_KEY env var or tools/.oa_key
         run("fetch_guardian.py")  # reads GUARDIAN_KEY env var or tools/.guardian_key
     if "--fetch-econ" in args:

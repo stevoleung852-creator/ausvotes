@@ -35,6 +35,10 @@ struct Policy: Codable, Identifiable {
     let news: [NewsLink]?
     /// [person index, agreement 0–100] for current MPs/senators who voted on this policy.
     let votes: [[Double]]
+    /// The parliamentary votes behind this policy, newest first, with who moved each one. Optional for older files.
+    let voteList: [PolicyVote]?
+    /// How many of this policy's votes each party moved, most first.
+    let movers: [MoverCount]?
 
     /// How current members split: mostly for (60%+ agreement), mixed, mostly against (under 40%).
     var split: (forCount: Int, mixed: Int, against: Int) {
@@ -77,6 +81,49 @@ struct NewsLink: Codable, Identifiable {
     let section: String
     let source: String
     var id: String { url }
+}
+
+/// One vote in Parliament that counts towards a policy.
+struct PolicyVote: Codable, Identifiable {
+    let date: String
+    let title: String
+    let house: String
+    let number: Int
+    let passed: Bool
+    let mover: String
+    let moverParty: String
+    let moverPartyName: String
+    var id: String { "\(house)-\(date)-\(number)" }
+
+    var party: Party? { Party(rawValue: moverParty) }
+    /// "Labor", "Greens", "Australian Democrats", "the Government"…
+    var moverPartyLabel: String {
+        if moverPartyName == "Government" { return "the Government" }
+        if let p = party, p != .OTH, p != .IND { return p.name }
+        return moverPartyName
+    }
+    var url: URL? {
+        URL(string: "https://theyvoteforyou.org.au/divisions/\(house)/\(date)/\(number)")
+    }
+    var displayDate: String {
+        let inF = DateFormatter(); inF.dateFormat = "yyyy-MM-dd"; inF.locale = Locale(identifier: "en_AU")
+        guard let d = inF.date(from: date) else { return date }
+        let out = DateFormatter(); out.dateFormat = "d MMM yyyy"; out.locale = Locale(identifier: "en_AU")
+        return out.string(from: d)
+    }
+}
+
+struct MoverCount: Codable, Identifiable {
+    let party: String
+    let partyName: String
+    let count: Int
+    var id: String { party + partyName }
+    var label: String {
+        if partyName == "Government" { return "Government" }
+        if let p = Party(rawValue: party), p != .OTH, p != .IND, partyName.isEmpty { return p.shortName }
+        return partyName.isEmpty ? (Party(rawValue: party)?.shortName ?? "Other") : partyName
+    }
+    var color: Color { Party(rawValue: party)?.color ?? Party.OTH.color }
 }
 
 struct PartyStance: Codable, Identifiable {
@@ -336,6 +383,7 @@ struct PolicyDetailView: View {
     let policy: Policy
     let data: PolicyData
     @State private var expanded: Set<String> = []
+    @State private var showAllVotes = false
 
     var body: some View {
         List {
@@ -364,6 +412,25 @@ struct PolicyDetailView: View {
                 Text("How each party voted")
             } footer: {
                 Text("Tap a party to see its members.")
+            }
+
+            if let list = policy.voteList, !list.isEmpty {
+                Section {
+                    if let movers = policy.movers, !movers.isEmpty {
+                        MoversSummary(movers: movers)
+                    }
+                    ForEach(showAllVotes ? list : Array(list.prefix(5))) { PolicyVoteRow(vote: $0) }
+                    if list.count > 5 {
+                        Button(showAllVotes ? "Show fewer" : "Show all \(list.count) votes") {
+                            withAnimation { showAllVotes.toggle() }
+                        }
+                        .font(.subheadline)
+                    }
+                } header: {
+                    Text("Who brought these votes")
+                } footer: {
+                    Text("Who moved each motion, bill or amendment, with their party at the time. Some votes, like procedural ones, don't name anyone. Tap a vote to read it on They Vote For You.")
+                }
             }
 
             if let news = policy.news, !news.isEmpty {
@@ -541,5 +608,68 @@ private struct AgreementBar: View {
             }
         }
         .frame(height: 6)
+    }
+}
+
+
+/// "Moved by: Greens 12 · Labor 5 · Democrats 2" as coloured chips.
+private struct MoversSummary: View {
+    let movers: [MoverCount]
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("Moved by").font(.caption).foregroundStyle(.secondary)
+            FlowChips(items: movers)
+        }
+        .padding(.vertical, 2)
+    }
+}
+
+private struct FlowChips: View {
+    let items: [MoverCount]
+    var body: some View {
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 6) { chips }
+            VStack(alignment: .leading, spacing: 6) { chips }
+        }
+    }
+    @ViewBuilder private var chips: some View {
+        ForEach(items.prefix(6)) { m in
+            HStack(spacing: 5) {
+                Circle().fill(m.color).frame(width: 8, height: 8)
+                Text(m.label).lineLimit(1)
+                Text("\(m.count)").monospacedDigit().foregroundStyle(.secondary)
+            }
+            .font(.caption.weight(.medium))
+            .padding(.horizontal, 8).padding(.vertical, 4)
+            .background(.quaternary.opacity(0.6), in: .capsule)
+        }
+    }
+}
+
+private struct PolicyVoteRow: View {
+    let vote: PolicyVote
+    @Environment(\.openURL) private var openURL
+
+    var body: some View {
+        Button { if let u = vote.url { openURL(u) } } label: {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(vote.title).font(.subheadline).foregroundStyle(.primary).lineLimit(3)
+                Text("\(vote.displayDate) · \(vote.house == "senate" ? "Senate" : "House") · \(vote.passed ? "Passed" : "Failed")")
+                    .font(.caption).foregroundStyle(.secondary)
+                if !vote.mover.isEmpty || vote.moverPartyName == "Government" {
+                    HStack(spacing: 5) {
+                        Circle().fill(vote.party?.color ?? Party.OTH.color).frame(width: 7, height: 7)
+                        Text(vote.mover.isEmpty ? "Moved by the Government"
+                             : "Moved by \(vote.mover)\(vote.moverPartyLabel.isEmpty ? "" : " (\(vote.moverPartyLabel))")")
+                            .font(.caption.weight(.medium))
+                            .foregroundStyle(.primary)
+                    }
+                }
+            }
+            .padding(.vertical, 2)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
     }
 }
