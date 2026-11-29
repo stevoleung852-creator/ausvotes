@@ -134,7 +134,7 @@ struct ResultsScreen: View {
                 .contentShape(.rect)
             }
             .buttonStyle(.plain)
-            .listRowBackground(picked == id ? Color(.systemGray4) : Color(.secondarySystemGroupedBackground))
+            .listRowBackground(picked == id ? Color(.systemGray4) : nil)  // nil keeps the default card colour
             .accessibilityAddTraits(picked == id ? .isSelected : [])
         } else {
             NavigationLink { destination() } label: { label() }

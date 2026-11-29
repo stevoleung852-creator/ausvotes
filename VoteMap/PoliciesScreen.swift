@@ -228,7 +228,7 @@ struct PoliciesScreen: View {
                                         .contentShape(.rect)
                                     }
                                     .buttonStyle(.plain)
-                                    .listRowBackground(selectedPolicy == policy.id ? Color(.systemGray4) : Color(.secondarySystemGroupedBackground))
+                                    .listRowBackground(selectedPolicy == policy.id ? Color(.systemGray4) : nil)  // nil keeps the default card colour
                                     .accessibilityAddTraits(selectedPolicy == policy.id ? .isSelected : [])
                                 } else {
                                     NavigationLink { PolicyDetailView(policy: policy, data: data) } label: { row }
