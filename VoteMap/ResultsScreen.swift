@@ -72,13 +72,13 @@ struct ResultsScreen: View {
                             }
                         }
                         if matches.isEmpty {
-                            Text("No \(app.jurisdiction.seatWord)s or MPs match “\(search)”.").foregroundStyle(.secondary)
+                            Text("No \(app.jurisdiction.seatWord)s or candidates match “\(search)”.").foregroundStyle(.secondary)
                         }
                         ForEach(matches) { seat in
                             pickable(seat.name) {
                                 SeatDetailView(seat: seat, election: election)
                             } label: {
-                                SeatRow(seat: seat)
+                                SeatRow(seat: seat, candidate: matchedCandidate(seat))
                             }
                         }
                     }
@@ -86,7 +86,7 @@ struct ResultsScreen: View {
             }
             // Card style everywhere: on iPad the sidebar style fills the selected row with solid blue.
             .listStyle(.insetGrouped)
-            .searchable(text: $search, prompt: "Search electorate or MP")
+            .searchable(text: $search, prompt: "Search \(app.jurisdiction.seatWord) or candidate")
             .refreshable {
                 if let id = election?.id, store.isLive(id) { await store.refreshLive(id) }
             }
@@ -141,6 +141,14 @@ struct ResultsScreen: View {
         }
     }
 
+    /// A candidate (not the winner or leader) whose name matches the search, so searching for anyone who
+    /// stood finds their seat.
+    private func matchedCandidate(_ s: Seat) -> Candidate? {
+        guard !search.isEmpty, !s.name.localizedCaseInsensitiveContains(search),
+              !(s.winner?.name.localizedCaseInsensitiveContains(search) ?? false) else { return nil }
+        return (s.candidates + s.tcp).first { $0.name.localizedCaseInsensitiveContains(search) }
+    }
+
     private func regions(_ e: Election) -> [String] {
         Array(Set(e.seats.map(\.region))).sorted()
     }
@@ -149,13 +157,16 @@ struct ResultsScreen: View {
         e.seats.filter { s in
             (regionFilter == "All" || s.region == regionFilter) &&
             (search.isEmpty || s.name.localizedCaseInsensitiveContains(search) ||
-             (s.winner?.name.localizedCaseInsensitiveContains(search) ?? false))
+             (s.winner?.name.localizedCaseInsensitiveContains(search) ?? false) ||
+             matchedCandidate(s) != nil)
         }
     }
 }
 
 struct SeatRow: View {
     let seat: Seat
+    /// While searching: a candidate other than the leader whose name matched, shown under the seat.
+    var candidate: Candidate? = nil
     var body: some View {
         HStack {
             RoundedRectangle(cornerRadius: 3).fill(seat.isTooClose ? MapScreen.tooCloseColor : seat.winner?.party.color ?? .gray)
@@ -172,6 +183,13 @@ struct SeatRow: View {
                     }
                 }
                 .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                if let c = candidate {
+                    HStack(spacing: 5) {
+                        Circle().fill(c.party.color).frame(width: 7, height: 7)
+                        Text("\(c.name) · \(c.party == .OTH || c.party == .IND ? c.partyName : c.party.shortName) · \(c.pct, specifier: "%.1f")%")
+                    }
+                    .font(.caption.weight(.medium)).lineLimit(1)
+                }
             }
             Spacer()
             if let m = seat.margin {
