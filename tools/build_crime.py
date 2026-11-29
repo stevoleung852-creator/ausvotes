@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Crime figures for the Economy page, from the ABS's Recorded Crime – Victims (needs openpyxl).
+
+  - Homicide and sexual assault victims per 100,000 people (the ABS's own victimisation rates)
+  - Motor vehicle thefts per 100,000 people (ABS victim counts over its estimated resident population at June)
+
+Each is a calendar-year figure for Australia (an "indicator") with a by-state breakdown. Adds them to
+VoteMap/Resources/Data/economy.json, keeping everything else; build_indicators.py and build_breakdowns.py keep
+figures they didn't make, so these survive their runs. Downloads are kept in data-raw/econ/ so a failed
+download keeps the last good figures.
+
+    python3 -I tools/build_crime.py [--fetch]
+"""
+import csv
+import json
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW = ROOT / "data-raw" / "econ"
+OUT = ROOT / "VoteMap" / "Resources" / "Data" / "economy.json"
+UA = {"User-Agent": "VoteMap-data-builder/0.1"}
+PAGE = "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"
+ERP = ("https://data.api.abs.gov.au/rest/data/ABS,ERP_Q,1.0.0/1.3.TOT.AUS+1+2+3+4+5+6+7+8.Q"
+       "?startPeriod=2005-Q1&detail=dataonly")
+SINCE = 2006
+STATES = ["New South Wales", "Victoria", "Queensland", "South Australia", "Western Australia", "Tasmania",
+          "Northern Territory", "Australian Capital Territory"]
+ERP_CODES = {"AUS": "Australia", "1": "New South Wales", "2": "Victoria", "3": "Queensland", "4": "South Australia",
+             "5": "Western Australia", "6": "Tasmania", "7": "Northern Territory", "8": "Australian Capital Territory"}
+SOURCE = "Australian Bureau of Statistics, Recorded Crime – Victims"
+NOTE = ("Crimes recorded by police each calendar year. Changes in how much people report, police activity and "
+        "recording rules all affect the figures, not just how much crime happens.")
+
+
+def get(url, accept=None):
+    h = dict(UA, **({"Accept": accept} if accept else {}))
+    with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=120) as r:
+        return r.read()
+
+
+def fetch():
+    RAW.mkdir(parents=True, exist_ok=True)
+    try:
+        page = get(PAGE).decode("utf-8", "replace")
+        for n, name in (("1", "crime_aus.xlsx"), ("2", "crime_states.xlsx")):
+            m = re.search(r'href="(/statistics/people/crime-and-justice/recorded-crime-victims/[^"]+/' + n + r'\.[^"]+\.xlsx)"', page)
+            if not m:
+                raise ValueError(f"no table {n} link on the release page")
+            data = get("https://www.abs.gov.au" + m.group(1))
+            if data[:2] == b"PK":
+                (RAW / name).write_bytes(data)
+    except Exception as e:
+        print(f"crime download failed (keeping previous): {e}")
+    try:
+        data = get(ERP, "application/vnd.sdmx.data+csv")
+        if data.count(b"\n") > 20:
+            (RAW / "erp_state.csv").write_bytes(data)
+    except Exception as e:
+        print(f"population download failed (keeping previous): {e}")
+
+
+def clean(s):
+    return re.sub(r"\([a-z]{1,2}\)", "", str(s)).strip()
+
+
+def sheet(path, name):
+    """{(section, offence): {year: value}}. Sections are the one-cell rows ("Number", "New South Wales"...)."""
+    import openpyxl
+    rows = list(openpyxl.load_workbook(path, read_only=True, data_only=True)[name].iter_rows(values_only=True))
+    head = next(i for i, r in enumerate(rows) if r and r[0] and clean(r[0]) == "Offence")
+    years = {j: int(m.group()) for j, h in enumerate(rows[head]) if j and h and (m := re.match(r"\d{4}", str(h)))}
+    out, section = {}, ""
+    for r in rows[head + 1:]:
+        cells = [c for c in r if c is not None and str(c).strip()]
+        if not cells:
+            continue
+        if clean(cells[0]).startswith("Footnotes"):
+            break
+        if len(cells) == 1:
+            section = clean(cells[0])
+            continue
+        vals = {y: float(r[j]) for j, y in years.items() if j < len(r) and isinstance(r[j], (int, float))}
+        out[(section, clean(r[0]))] = vals
+    return out
+
+
+def population():
+    """{place: {year: people at 30 June}}."""
+    out = {}
+    for r in csv.DictReader(open(RAW / "erp_state.csv", encoding="utf-8-sig")):
+        if r["TIME_PERIOD"].endswith("-Q2") and r.get("OBS_VALUE"):
+            out.setdefault(ERP_CODES[r["REGION"]], {})[int(r["TIME_PERIOD"][:4])] = float(r["OBS_VALUE"])
+    return out
+
+
+def pts(by_year, decimals):
+    return [[f"{y}-12-31", round(v, decimals)] for y, v in sorted(by_year.items()) if y >= SINCE]
+
+
+def find(table, section, offence):
+    """A row, matching the section's start (the ABS adds footnotes and "(m)" markers)."""
+    for (s, o), v in table.items():
+        if s.startswith(section) and o == offence:
+            return v
+    raise KeyError(f"{section} / {offence}")
+
+
+def build():
+    aus, states = RAW / "crime_aus.xlsx", RAW / "crime_states.xlsx"
+    t1, t9, t10 = sheet(aus, "Table 1"), sheet(states, "Table 9"), sheet(states, "Table 10")
+    pop = population()
+
+    def per_100k(counts, place):
+        return {y: v / pop[place][y] * 100_000 for y, v in counts.items() if y in pop.get(place, {})}
+
+    figures = [
+        dict(id="homicide", title="Homicide rate", chip="Homicide", decimals=1,
+             subtitle="Victims of murder, attempted murder and manslaughter per 100,000 people, each calendar year.",
+             context="Homicide is rare in Australia and has roughly halved since the 1990s. Policing, gun laws, alcohol and drug use, and family violence all play a part. State governments run the police and courts, so a federal government has little direct effect.",
+             national=lambda: find(t1, "Victimisation rate", "Homicide"),
+             state=lambda s: find(t10, s, "Homicide")),
+        dict(id="sexualAssault", title="Sexual assault rate", chip="Sexual assault", decimals=0,
+             subtitle="Victims of sexual assault recorded by police per 100,000 people, each calendar year.",
+             context="Recorded sexual assault has risen for years, partly because more victims come forward and police record more historical offences, so a higher figure doesn't simply mean more assaults. State governments run the police and courts.",
+             national=lambda: find(t1, "Victimisation rate", "Sexual assault"),
+             state=lambda s: find(t10, s, "Sexual assault")),
+        dict(id="carTheft", title="Car theft", chip="Car theft", decimals=0,
+             subtitle="Motor vehicles stolen per 100,000 people, each calendar year (police-recorded thefts over the population at June).",
+             context="Car theft fell steeply from the early 2000s as engine immobilisers became standard, and has risen again in some states since 2022. State governments run the police; insurers and car makers also affect it.",
+             national=lambda: per_100k(find(t1, "Number", "Motor vehicle theft"), "Australia"),
+             state=lambda s: per_100k(find(t9, s, "Motor vehicle theft"), s)),
+    ]
+    indicators, breakdowns = [], {}
+    for f in figures:
+        try:
+            p = pts(f["national"](), f["decimals"] + 1)
+            if len(p) < 4:
+                raise ValueError("too few points")
+        except Exception as e:
+            print(f"skipped {f['id']}: {e}")
+            continue
+        indicators.append({"id": f["id"], "group": "Crime and safety", "title": f["title"], "chip": f["chip"],
+                           "suffix": " per 100k", "decimals": f["decimals"], "mode": "average", "freq": "Y",
+                           "subtitle": f["subtitle"], "context": f["context"] + " " + NOTE,
+                           "source": SOURCE + (", national victimisation rates" if f["id"] != "carTheft"
+                                               else ", motor vehicle theft, and estimated resident population"),
+                           "points": p})
+        rows = []
+        for s in STATES:
+            try:
+                sp = pts(f["state"](s), f["decimals"] + 1)
+                if len(sp) >= 3:
+                    rows.append({"name": s, "points": sp})
+            except KeyError:
+                pass   # e.g. not published for that state
+        if rows:
+            breakdowns[f["id"]] = [{"label": "State", "freq": "Y", "decimals": f["decimals"], "prefix": "",
+                                    "suffix": " per 100k", "change": "pct", "good": "down", "national": True,
+                                    "note": f["subtitle"] + " " + NOTE,
+                                    "source": SOURCE + ", by state", "rows": rows}]
+    return indicators, breakdowns
+
+
+def main():
+    if "--fetch" in sys.argv:
+        fetch()
+    doc = json.loads(OUT.read_text())
+    indicators, breakdowns = build()
+    ids = {i["id"] for i in indicators}
+    doc["indicators"] = [i for i in doc.get("indicators", []) if i["id"] not in ids] + indicators
+    doc.setdefault("breakdowns", {}).update(breakdowns)
+    OUT.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+    for i in indicators:
+        print(f"{i['id']:14} {len(i['points'])} years, latest {i['points'][-1]}, "
+              f"{len(breakdowns.get(i['id'], [{}])[0].get('rows', []))} states")
+
+
+if __name__ == "__main__":
+    main()

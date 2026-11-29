@@ -70,6 +70,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_breakdowns.py"), "--fetch"])
         if r.returncode:
             print("build_breakdowns.py failed; keeping the previous breakdowns")
+        # Crime (ABS Recorded Crime – Victims, yearly). Same again.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_crime.py"), "--fetch"])
+        if r.returncode:
+            print("build_crime.py failed; keeping the previous crime figures")
     if "--fetch-rba" in args and "--fetch-econ" not in args:
         print("running build_econ.py --rba-only…", flush=True)
         subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_econ.py"), "--rba-only"], check=True)

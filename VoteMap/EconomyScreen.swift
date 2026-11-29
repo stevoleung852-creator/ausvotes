@@ -95,7 +95,7 @@ struct EconomyData: Codable {
             }
         }
         let label: String
-        /// "M", "Q" or "FY".
+        /// "M", "Q", "FY" or "Y" (calendar year).
         let freq: String
         let decimals: Int
         let prefix: String
@@ -172,11 +172,12 @@ struct EconomyData: Codable {
         /// "2024–25", "Sep 2026", "Oct 2026".
         func label(_ p: Point) -> String {
             if freq == "FY", let y = Int(p.date.prefix(4)) { return "\(y - 1)–\(String(y).suffix(2))" }
+            if freq == "Y" { return String(p.date.prefix(4)) }
             return monthYear(p.date)
         }
-        /// When a point counts for: a financial year counts under whoever held office mid-year.
+        /// When a point counts for: a financial or calendar year counts under whoever held office mid-year.
         func when(_ p: Point) -> Date {
-            freq == "FY" ? isoDate(p.date).addingTimeInterval(-182 * 86_400) : isoDate(p.date)
+            freq == "FY" || freq == "Y" ? isoDate(p.date).addingTimeInterval(-182 * 86_400) : isoDate(p.date)
         }
     }
 }
@@ -223,9 +224,9 @@ enum EconomyLayout {
     ]
     static let defaultOrder = ["cashRate", "inflation", "wages", "unemployment", "mortgage", "rents", "homePrices",
                                "approvals", "employment", "participation", "underemployment", "gdp", "gdpPerPerson",
-                               "budget", "debt", "aud", "trade", "migration", "insolvencies"]
+                               "budget", "debt", "aud", "trade", "migration", "insolvencies", "homicide", "carTheft", "sexualAssault"]
     static let groupOrder = ["Topics", "Cost of living", "Housing", "Jobs and growth", "Government finances", "Money and trade",
-                             "Population and business"]
+                             "Population and business", "Crime and safety"]
 
     static func all(_ data: EconomyData) -> [EconomyItem] {
         var items = builtIns.filter { $0.id != "unemployment" || data.unemployment != nil }
@@ -957,14 +958,14 @@ private struct IndicatorByPM: View {
             }
         }
         Text(ind.mode == "average"
-             ? "Average of the \(ind.freq == "FY" ? "financial years" : ind.freq == "Q" ? "quarters" : "months") while each was prime minister\(ind.freq == "FY" ? " (each year counted under whoever was in office for most of it)" : "")."
+             ? "Average of the \(ind.freq == "FY" ? "financial years" : ind.freq == "Y" ? "calendar years" : ind.freq == "Q" ? "quarters" : "months") while each was prime minister\(ind.freq == "FY" || ind.freq == "Y" ? " (each year counted under whoever was in office for most of it)" : "")."
              : "At the start and end of each term, or the latest figure. Terms before \(ind.points.first.map { ind.label($0) } ?? "the data starts") use the first figure available.")
             .font(.caption).foregroundStyle(.secondary)
     }
 
     private func span(_ t: EconomyData.Term, _ pts: [EconomyData.Indicator.Point]) -> String {
-        guard ind.freq == "FY" else { return period(t) }
-        return "\(pts.count) financial \(pts.count == 1 ? "year" : "years")"
+        guard ind.freq == "FY" || ind.freq == "Y" else { return period(t) }
+        return "\(pts.count)\(ind.freq == "FY" ? " financial" : "") \(pts.count == 1 ? "year" : "years")"
     }
 }
 
@@ -1193,6 +1194,9 @@ enum EconomySources {
         "insolvencies": ("ASIC", "https://asic.gov.au/regulatory-resources/find-a-document/statistics/insolvency-statistics/"),
         "budget": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
         "debt": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
+        "homicide": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
+        "sexualAssault": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
+        "carTheft": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
     ]
     static func url(for id: String) -> URL? { links[id].flatMap { URL(string: $0.1) } }
     static func publisher(for id: String) -> String { links[id]?.0 ?? "Source" }
@@ -1215,7 +1219,7 @@ struct EconSeries: Identifiable {
     var freq: String = "M"
     /// Values to draw as bars: one per period (step series like the cash rate are sampled monthly).
     var bars: [(date: Date, value: Double)] = []
-    var barUnit: Calendar.Component { freq == "Q" ? .quarter : freq == "FY" ? .year : .month }
+    var barUnit: Calendar.Component { freq == "Q" ? .quarter : freq == "FY" || freq == "Y" ? .year : .month }
     var color: Color { EconSeries.palette[id] ?? .orange }
 
     fileprivate static func monthly(_ s: EconSeries) -> [(date: Date, value: Double)] {
@@ -1236,6 +1240,7 @@ struct EconSeries: Identifiable {
         let y = c.year ?? 0
         switch freq {
         case "FY": return "\(y - 1)–\(String(format: "%02d", y % 100))"
+        case "Y": return "\(y)"
         case "Q": return "\(monthYearFormatter.shortMonthSymbols[(c.month ?? 1) - 1]) quarter \(y)"
         default: return monthYear(iso)
         }
@@ -1247,6 +1252,7 @@ struct EconSeries: Identifiable {
         "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
         "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .orange, "approvals": .mint,
         "budget": .yellow, "debt": .orange, "aud": .yellow, "trade": .mint, "migration": .cyan, "insolvencies": .orange,
+        "homicide": .orange, "sexualAssault": .purple, "carTheft": .mint,
     ]
 
     func value(at d: Date) -> Double? { points.last { $0.date <= d }?.value }
@@ -1281,7 +1287,7 @@ struct EconSeries: Identifiable {
                                      points: ind.points.map { (ind.freq == "FY" ? isoDate($0.date) : isoDate($0.date), $0.value) },
                                      step: false, format: { ind.format($0) },
                                      latest: ind.points.last.map { period($0.date, freq: ind.freq) } ?? "",
-                                     freq: ind.freq == "FY" || ind.freq == "Q" ? ind.freq : "M")
+                                     freq: ["FY", "Q", "Y"].contains(ind.freq) ? ind.freq : "M")
         }
         for (k, v) in out { out[k]?.bars = monthly(v) }
         return out
@@ -1311,6 +1317,8 @@ struct EconomyCard: Identifiable, Hashable {
               series: ["aud", "trade"], defaultOn: ["aud"]),
         .init(id: "people", title: "Population and business", symbol: "person.3",
               series: ["migration", "insolvencies"], defaultOn: ["migration"]),
+        .init(id: "crime", title: "Crime and safety", symbol: "shield.lefthalf.filled",
+              series: ["homicide", "carTheft", "sexualAssault"], defaultOn: ["homicide"]),
     ]
     var item: EconomyItem { EconomyItem(id: id, chip: title, title: title, group: "Topics") }
 }
@@ -1897,6 +1905,7 @@ private struct EconomyHeadline: View {
 
     /// "Jun 2025", or "2024–25" for financial-year figures (dated at the end of June).
     private func when(_ date: Date) -> String {
+        if series.freq == "Y" { return date.formatted(.dateTime.year()) }
         guard series.freq == "FY" else { return date.formatted(.dateTime.month(.abbreviated).year()) }
         let y = Calendar.current.component(.year, from: date)
         return "\(y - 1)–\(String(format: "%02d", y % 100))"
@@ -2129,7 +2138,7 @@ private struct SplitTrend: View {
                     ForEach(points, id: \.date) { p in
                         LineMark(x: .value("Date", p.date), y: .value(title, p.value), series: .value("Series", row.name))
                             .foregroundStyle(Color.teal)
-                            .interpolationMethod(split.freq == "FY" ? .linear : .monotone)
+                            .interpolationMethod(split.freq == "FY" || split.freq == "Y" ? .linear : .monotone)
                     }
                     ForEach(nationalPoints, id: \.date) { p in
                         LineMark(x: .value("Date", p.date), y: .value(title, p.value), series: .value("Series", "Australia"))
