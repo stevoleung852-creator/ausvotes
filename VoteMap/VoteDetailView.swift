@@ -76,6 +76,7 @@ struct VoteDetailView: View {
                 }
             }
         }
+        .wideScreenMargins()
         .navigationTitle(vote.displayDate)
         .navigationBarTitleDisplayMode(.inline)
     }

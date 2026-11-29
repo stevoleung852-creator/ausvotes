@@ -523,6 +523,7 @@ struct PolicyDetailView: View {
                 Text("Current federal MPs and senators only. Data from \(data.source). Photos from Wikimedia Commons: touch and hold a photo for its credit.")
             }
         }
+        .wideScreenMargins()
         .sheet(isPresented: $showAssistant) { PolicyAssistantView(policy: policy) }
         .navigationTitle(title)
         .toolbar(removing: .title)

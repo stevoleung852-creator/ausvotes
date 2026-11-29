@@ -153,6 +153,7 @@ struct MemberProfileView: View {
                 Text("Voting records from \(data.source). Current federal members only.")
             }
         }
+        .wideScreenMargins()
         .navigationTitle(person.name)
         .navigationBarTitleDisplayMode(.inline)
     }

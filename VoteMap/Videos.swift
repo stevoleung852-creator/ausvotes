@@ -443,3 +443,18 @@ struct PolicyVideosSection: View {
         return String(format: "%d:%02d %@", h, parts[1], parts[0] < 12 ? "am" : "pm")
     }
 }
+
+// MARK: - Layout
+
+/// On wide screens (iPad, unfolded iPhone Duo) the detail column sits right next to the tab buttons on the
+/// right edge: keep its cards clear of them.
+private struct WideScreenMargins: ViewModifier {
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    func body(content: Content) -> some View {
+        content.safeAreaPadding(.trailing, sizeClass == .regular ? 24 : 0)
+    }
+}
+
+extension View {
+    func wideScreenMargins() -> some View { modifier(WideScreenMargins()) }
+}
