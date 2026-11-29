@@ -17,3 +17,4 @@ tools/.guardian_key
 tools/.venv/
 data-raw/econ/
 __pycache__/
+tools/.youtube_key

@@ -29,6 +29,7 @@ TVFY = ROOT / "data-raw" / "tvfy"
 CACHE = TVFY / "divisions.json"
 VOTES = TVFY / "division_votes.json"
 RECENT_PER_POLICY = 10
+VIDEO_SINCE = "2024-03-01"   # Parliament's YouTube archive starts March 2024: keep vote times from then on
 KEY_FILE = ROOT / "tools" / ".tvfy_key"
 API = "https://theyvoteforyou.org.au/api/v1/"
 
@@ -106,6 +107,19 @@ def keep_votes(store, div_id, votes):
     store.setdefault("divisions", {})[str(div_id)] = {"a": sorted(aye), "n": sorted(no), **({"pp": party_then} if party_then else {})}
 
 
+def clock24(raw):
+    """'4:30 PM' -> '16:30' (Canberra time); '' if missing."""
+    m = re.match(r"\s*(\d{1,2}):(\d{2})\s*([AP]M)?", raw or "", re.I)
+    if not m:
+        return ""
+    h, mi, ap = int(m.group(1)), m.group(2), (m.group(3) or "").upper()
+    if ap == "PM" and h != 12:
+        h += 12
+    if ap == "AM" and h == 12:
+        h = 0
+    return f"{h:02d}:{mi}"
+
+
 def main():
     key = os.environ.get("TVFY_KEY") or (KEY_FILE.read_text().strip() if KEY_FILE.exists() else "")
     if not key:
@@ -120,7 +134,10 @@ def main():
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     votes = json.loads(VOTES.read_text()) if VOTES.exists() else {}
     have_votes = set(votes.get("divisions", {}))
-    todo = sorted(i for i in wanted if str(i) not in cache or (i in recent and str(i) not in have_votes))
+    def needs_time(i):
+        rec = cache.get(str(i)) or {}
+        return rec.get("date", "") >= VIDEO_SINCE and "time" not in rec
+    todo = sorted(i for i in wanted if str(i) not in cache or (i in recent and str(i) not in have_votes) or needs_time(i))
     print(f"{len(wanted)} votes in policies ({len(recent)} recent), {len(todo)} to download")
     lock, failed, done = threading.Lock(), [], [0]
 
@@ -131,7 +148,8 @@ def main():
                    "ayes": d.get("aye_votes", 0), "noes": d.get("no_votes", 0),
                    "summary": plain(d.get("summary"))[:500],
                    "bills": [{"title": b.get("official_title") or "", "url": b.get("url") or ""} for b in d.get("bills") or []],
-                   "mover": find_mover(d.get("summary"), d.get("votes") or [])}
+                   "mover": find_mover(d.get("summary"), d.get("votes") or []),
+                   "time": clock24(d.get("clock_time"))}
             with lock:
                 cache[str(i)] = rec
                 if i in recent:

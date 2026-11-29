@@ -97,14 +97,20 @@ final class DataStore {
         async let photoData = Task.detached(priority: .utility) {
             DataStore.loadNewest("photos.json", as: PhotoData.self)
         }.value
+        async let videoData = Task.detached(priority: .utility) {
+            DataStore.loadNewest("videos.json", as: VideoData.self)
+        }.value
         if policyData == nil { policyData = await policies }
         policiesLoaded = true
         photos = MemberPhotos(await photoData)
+        videos = VideoLibrary(await videoData)
     }
 
     /// Photos of current federal MPs and senators (Wikimedia Commons), newest of downloaded and bundled.
     /// Read off the main thread so a large photo file doesn't hold up launch; views fill in when it's ready.
     private(set) var photos = MemberPhotos(nil)
+    /// Parliament House's YouTube recordings (since March 2024).
+    private(set) var videos = VideoLibrary(nil)
 
     private func loadPhotos() async {
         let data = await Task.detached(priority: .utility) {
@@ -165,11 +171,16 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "photos.json"])) ?? []
+        let updated = (try? await RemoteData.sync(["policies.json", "photos.json", "videos.json"])) ?? []
         if updated.contains("policies.json") {
             policyData = await Task.detached(priority: .userInitiated) { DataStore.loadPolicies() }.value
         }
         if updated.contains("photos.json") { await loadPhotos() }
+        if updated.contains("videos.json") {
+            videos = VideoLibrary(await Task.detached(priority: .utility) {
+                DataStore.loadNewest("videos.json", as: VideoData.self)
+            }.value)
+        }
     }
 
     /// Parses the electoral commission's "Saturday, 28 November 2026 23:20:16" timestamps.

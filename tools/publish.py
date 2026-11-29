@@ -9,6 +9,8 @@ Historical results and boundaries stay bundled in the app.
   --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
   --fetch-econ       re-download RBA / ABS / ASIC figures first (tools/build_econ.py; needs openpyxl)
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
+  --fetch-videos     check Parliament's YouTube channel for new recordings (tools/fetch_youtube.py; needs
+                     YOUTUBE_KEY or tools/.youtube_key; a couple of quota units when nothing is new)
   --fetch-policies   re-download They Vote For You and OpenAustralia first
                      (needs TVFY_KEY / OA_KEY env vars, or the tools/.*_key files),
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
@@ -63,6 +65,11 @@ def main():
     if "--fetch-live" in args:
         for script, _ in LIVE.values():
             run(script)
+    if "--fetch-videos" in args and (os.environ.get("YOUTUBE_KEY") or (ROOT / "tools" / ".youtube_key").exists()):
+        # Nice to have: if YouTube is unreachable, keep the last list rather than fail the update.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_youtube.py")])
+        if r.returncode:
+            print("fetch_youtube.py failed; keeping the previous video list")
 
     SITE.mkdir(parents=True, exist_ok=True)
     manifest = {"version": 1, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "files": {}}
@@ -91,6 +98,13 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_photos.py")])
         if r.returncode:
             print("fetch_photos.py failed; keeping the previous photos")
+    videos = BUNDLED / "videos.json"
+    if videos.exists():
+        data = videos.read_bytes()
+        (SITE / "videos.json").write_bytes(data)
+        manifest["files"]["videos.json"] = {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
+                                            "kind": "videos"}
+
     photos = BUNDLED / "photos.json"
     if photos.exists():
         data = photos.read_bytes()
@@ -111,7 +125,8 @@ def main():
         "<!doctype html><meta charset=utf-8><title>VoteMap data</title>"
         "<p>Data feed for the VoteMap app. See <a href=v1/manifest.json>v1/manifest.json</a>.</p>"
         "<p>Results: Victorian Electoral Commission. Voting records: They Vote For You (OpenAustralia Foundation). "
-        "MP photos: Wikimedia Commons, each under its own free licence (credits in photos.json).</p>")
+        "MP photos: Wikimedia Commons, each under its own free licence (credits in photos.json). "
+        "Videos: Australian Parliament House's YouTube channel.</p>")
     print(f"wrote {SITE}")
 
 

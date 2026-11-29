@@ -106,6 +106,8 @@ struct PolicyVote: Codable, Identifiable {
     let mover: String
     let moverParty: String
     let moverPartyName: String
+    /// Time of the vote, "HH:mm" Canberra time (votes since March 2024, when the video archive starts).
+    let time: String?
     var id: String { "\(house)-\(date)-\(number)" }
 
     var party: Party? { Party(rawValue: moverParty) }
@@ -441,6 +443,8 @@ struct PolicyDetailView: View {
                 .buttonStyle(.plain)
             }
 
+            PolicyVideosSection(policy: policy)
+
             Section {
                 ForEach(policy.parties) { s in
                     DisclosureGroup(isExpanded: binding(for: s.id)) {
@@ -582,6 +586,10 @@ private struct PartyStanceRow: View {
 struct SpeechRow: View {
     let speech: Speech
     var body: some View {
+        VStack(alignment: .leading, spacing: 6) { content }
+    }
+
+    @ViewBuilder private var content: some View {
         Link(destination: URL(string: speech.url) ?? URL(string: "https://www.openaustralia.org.au")!) {
             VStack(alignment: .leading, spacing: 6) {
                 HStack(alignment: .firstTextBaseline) {
@@ -607,8 +615,11 @@ struct SpeechRow: View {
             }
             .padding(.vertical, 3)
         }
-        .buttonStyle(.plain)
+        .buttonStyle(.borderless)
+        .foregroundStyle(.primary)
         .accessibilityHint("Opens the full debate on OpenAustralia")
+        // Own button (borderless) so it can be tapped separately from the rest of the row.
+        WatchSittingButton(speech: speech)
     }
 }
 

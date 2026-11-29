@@ -27,6 +27,8 @@ struct VoteDetailView: View {
                 .padding(.vertical, 4)
             }
 
+            Section { WatchVoteButton(vote: vote) }
+
             if !rebels.isEmpty || !(lists.x ?? []).isEmpty {
                 Section {
                     ForEach(rebels, id: \.self) { i in memberRow(i, rebel: true) }

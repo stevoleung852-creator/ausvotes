@@ -525,7 +525,7 @@ def policy_votes(d, keep=40):
             counts[(pkey, pname if pkey in ("", "OTH", "IND") else "")] += 1
         title = re.sub(r"^(Motions|Matters of Urgency|Documents|Business) - ", "", div.get("name", ""))
         rows.append({"date": div.get("date", ""), "title": title, "house": div.get("house", ""),
-                     "number": div.get("number", 0),
+                     "number": div.get("number", 0), "time": info.get("time", ""),
                      "passed": (div.get("aye_votes") or 0) > (div.get("no_votes") or 0),
                      "policyVote": pd.get("vote", ""),
                      "mover": mover.get("name", ""), "moverParty": pkey, "moverPartyName": pname})
@@ -698,7 +698,7 @@ def write(doc, index):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.json"):
-        if old.name not in ("economy.json", "photos.json"):   # built separately (build_econ.py, fetch_photos.py)
+        if old.name not in ("economy.json", "photos.json", "videos.json"):   # built separately (build_econ, fetch_photos, fetch_youtube)
             old.unlink()
     index, canonical, docs = [], set(), []
     for eid, ev, year, date, geo in FED_EVENTS:

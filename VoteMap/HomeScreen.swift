@@ -4,7 +4,7 @@ import SwiftUI
 
 /// Each section of the app: a Home tile, and optionally a tab.
 enum AppModule: String, CaseIterable, Identifiable, Hashable {
-    case map, results, history, policies, economy, parties
+    case map, results, history, policies, economy, parties, watch
     var id: String { rawValue }
 
     var title: String {
@@ -15,6 +15,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .policies: "Policies"
         case .economy: "Economy"
         case .parties: "Parties"
+        case .watch: "Watch"
         }
     }
 
@@ -26,6 +27,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .policies: "checklist"
         case .economy: "chart.line.uptrend.xyaxis"
         case .parties: "flag.2.crossed"
+        case .watch: "play.rectangle.fill"
         }
     }
 
@@ -37,6 +39,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .policies: .green
         case .economy: .orange
         case .parties: .pink
+        case .watch: .red
         }
     }
 
@@ -50,6 +53,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .policies: PoliciesScreen(embedded: embedded)
         case .economy: EconomyScreen(embedded: embedded)
         case .parties: PartiesScreen(embedded: embedded)
+        case .watch: WatchScreen(embedded: embedded)
         }
     }
 }
@@ -271,6 +275,8 @@ struct HomeScreen: View {
             return "Rates, migration, insolvencies"
         case .parties:
             return "Official websites"
+        case .watch:
+            return store.videos.isEmpty ? "Parliament on video" : "\(store.videos.videos.count.formatted()) videos"
         }
     }
 
