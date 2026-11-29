@@ -66,6 +66,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_indicators.py"), "--fetch"])
         if r.returncode:
             print("build_indicators.py failed; keeping the previous indicators")
+        # Each figure by state, industry or category (ABS, RBA). Same: keep the last ones if a download fails.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_breakdowns.py"), "--fetch"])
+        if r.returncode:
+            print("build_breakdowns.py failed; keeping the previous breakdowns")
     if "--fetch-rba" in args and "--fetch-econ" not in args:
         print("running build_econ.py --rba-only…", flush=True)
         subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_econ.py"), "--rba-only"], check=True)

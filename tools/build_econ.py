@@ -265,8 +265,11 @@ def main():
             "insolvencies": "ASIC Insolvency Statistics Series 1 (historical table Sept 2022 and current release)",
         },
     }
-    if OUT.exists():   # added by build_indicators.py; keep them
-        doc["indicators"] = json.loads(OUT.read_text()).get("indicators", [])
+    if OUT.exists():   # added by build_indicators.py and build_breakdowns.py; keep them
+        old = json.loads(OUT.read_text())
+        doc["indicators"] = old.get("indicators", [])
+        if "breakdowns" in old:
+            doc["breakdowns"] = old["breakdowns"]
     OUT.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
     cr, mi, ins = doc["cashRate"], doc["migration"]["years"], doc["insolvencies"]["years"]
     print(f"cash rate: {len(cr['points'])} points, latest {cr['latest']}")

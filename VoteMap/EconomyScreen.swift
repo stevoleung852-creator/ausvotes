@@ -71,6 +71,47 @@ struct EconomyData: Codable {
     /// Further indicators (inflation, wages, housing, jobs, GDP, budget, dollar, trade), built by
     /// tools/build_indicators.py. Optional so older data files still load.
     let indicators: [Indicator]?
+    /// Each figure by state, industry or category ({figure id: [split]}), built by tools/build_breakdowns.py.
+    /// Optional so older data files still load.
+    let breakdowns: [String: [Split]]?
+
+    /// One way of breaking a figure down (by state, industry...), with each row's history.
+    struct Split: Codable, Identifiable {
+        struct Row: Codable, Identifiable {
+            let name: String
+            let points: [Indicator.Point]
+            /// Overrides the split's suffix for this row (currencies: " CNY", " JPY"...).
+            let suffix: String?
+            var id: String { name }
+            var latest: Indicator.Point? { points.last }
+            /// The figure about a year before the latest one.
+            var yearEarlier: Indicator.Point? {
+                guard let last = points.last else { return nil }
+                let target = Calendar.current.date(byAdding: .day, value: -350, to: isoDate(last.date)) ?? .distantPast
+                return points.last { isoDate($0.date) <= target }
+            }
+        }
+        let label: String
+        /// "M", "Q" or "FY".
+        let freq: String
+        let decimals: Int
+        let prefix: String
+        let suffix: String
+        /// "pts": change on a year earlier in points (rates); "pct": percentage change (levels).
+        let change: String
+        /// Which way is better ("up" or "down") for colouring the change; nil when neither is.
+        let good: String?
+        let note: String
+        let source: String
+        /// Same unit as the national figure, so its trend can be drawn alongside.
+        let national: Bool
+        let rows: [Row]
+        var id: String { label }
+
+        func format(_ v: Double, row: Row) -> String {
+            prefix + v.formatted(.number.precision(.fractionLength(decimals))) + (row.suffix ?? suffix)
+        }
+    }
 
     func indicator(_ id: String?) -> Indicator? { id.flatMap { id in indicators?.first { $0.id == id } } }
 
@@ -298,6 +339,8 @@ struct EconomyDetailView: View {
     private func breakdownSection(_ data: EconomyData, _ item: EconomyItem) -> some View {
         if item.id == "insolvencies", let ind = data.insolvencies.byIndustry, let st = data.insolvencies.byState {
             BreakdownSection(industry: ind, state: st)
+        } else if let splits = data.breakdowns?[item.id], !splits.isEmpty {
+            SplitSection(splits: splits, national: store.econSeries[item.id], title: item.title)
         }
     }
 
@@ -1890,6 +1933,175 @@ private struct BreakdownTrend: View {
             .wideScreenMargins()
             .navigationTitle(row.name)
             .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+/// A figure by state, industry or category: one card, with a switch when there's more than one way to split it.
+private struct SplitSection: View {
+    let splits: [EconomyData.Split]
+    let national: EconSeries?
+    let title: String
+    @State private var choice = 0
+    @State private var showAll = false
+
+    var body: some View {
+        let split = splits[min(choice, splits.count - 1)]
+        let rows = split.rows.sorted { ($0.latest?.value ?? 0) > ($1.latest?.value ?? 0) }
+        let top = rows.map { abs($0.latest?.value ?? 0) }.max() ?? 1
+        let limit = 8
+        let newest = rows.compactMap { $0.latest?.date }.max() ?? ""
+        Section {
+            if splits.count > 1 {
+                Picker("Break down by", selection: $choice) {
+                    ForEach(Array(splits.enumerated()), id: \.offset) { i, s in Text(s.label).tag(i) }
+                }
+                .pickerStyle(.segmented)
+                .listRowSeparator(.hidden)
+            }
+            ForEach(showAll ? rows : Array(rows.prefix(limit))) { row in
+                NavigationLink { SplitTrend(split: split, row: row, national: split.national ? national : nil, title: title) } label: {
+                    SplitRow(split: split, row: row, top: top)
+                }
+            }
+            if rows.count > limit {
+                Button(showAll ? "Show fewer" : "Show all \(rows.count)") { withAnimation { showAll.toggle() } }
+                    .font(.subheadline)
+            }
+        } header: {
+            Text("By \(split.label.lowercased()), \(EconSeries.period(newest, freq: split.freq))")
+        } footer: {
+            Text("\(split.note) Change is on a year earlier. Tap one for its trend. Source: \(split.source).")
+        }
+        .onChange(of: choice) { showAll = false }
+    }
+}
+
+private struct SplitRow: View {
+    let split: EconomyData.Split
+    let row: EconomyData.Split.Row
+    let top: Double
+
+    private static let short = ["New South Wales": "NSW", "Victoria": "VIC", "Queensland": "QLD", "Western Australia": "WA",
+                                "South Australia": "SA", "Tasmania": "TAS", "Australian Capital Territory": "ACT",
+                                "Northern Territory": "NT"]
+
+    var body: some View {
+        let value = row.latest?.value ?? 0
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Text(Self.short[row.name] ?? row.name).font(.subheadline).lineLimit(1).truncationMode(.tail)
+                Spacer(minLength: 6)
+                Text(split.format(value, row: row)).font(.subheadline.monospacedDigit().weight(.semibold))
+                    .lineLimit(1).fixedSize()
+                SplitChange(split: split, row: row).frame(width: 66, alignment: .trailing)
+            }
+            GeometryReader { geo in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Color.secondary.opacity(0.15))
+                    Capsule().fill(value < 0 ? AnyShapeStyle(Color.red.gradient) : AnyShapeStyle(Color.teal.gradient))
+                        .frame(width: max(4, geo.size.width * abs(value) / max(top, 0.0001)))
+                }
+            }
+            .frame(height: 5)
+        }
+        .padding(.vertical, 2)
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// "▲0.4 pts" or "▼3%" on a year earlier, green or red by which way is better.
+private struct SplitChange: View {
+    let split: EconomyData.Split
+    let row: EconomyData.Split.Row
+
+    var body: some View {
+        if let now = row.latest?.value, let then = row.yearEarlier?.value {
+            let diff = split.change == "pct" ? (then == 0 ? 0 : (now / then - 1) * 100) : now - then
+            let shown = split.change == "pct" ? diff.rounded() : (diff * 10).rounded() / 10
+            let up = shown > 0
+            let color: Color = shown == 0 || split.good == nil ? .secondary
+                : (up == (split.good == "up")) ? .green : .red
+            let number = split.change == "pct" ? String(format: "%.0f%%", abs(shown)) : String(format: "%.1f pts", abs(shown))
+            Text(shown == 0 ? (split.change == "pct" ? "0%" : "0 pts") : (up ? "▲" : "▼") + number)
+                .font(.caption.monospacedDigit()).foregroundStyle(color).lineLimit(1)
+        }
+    }
+}
+
+/// One row's history, with the national figure dashed alongside where they share a unit.
+private struct SplitTrend: View {
+    let split: EconomyData.Split
+    let row: EconomyData.Split.Row
+    let national: EconSeries?
+    let title: String
+    @State private var selected: Date?
+
+    private var points: [(date: Date, value: Double)] { row.points.map { (isoDate($0.date), $0.value) } }
+    private var nationalPoints: [(date: Date, value: Double)] {
+        guard let national, let first = points.first?.date else { return [] }
+        return national.points.filter { $0.date >= first }
+    }
+
+    var body: some View {
+        List {
+            Section {
+                Chart {
+                    ForEach(points, id: \.date) { p in
+                        LineMark(x: .value("Date", p.date), y: .value(title, p.value), series: .value("Series", row.name))
+                            .foregroundStyle(Color.teal)
+                            .interpolationMethod(split.freq == "FY" ? .linear : .monotone)
+                    }
+                    ForEach(nationalPoints, id: \.date) { p in
+                        LineMark(x: .value("Date", p.date), y: .value(title, p.value), series: .value("Series", "Australia"))
+                            .foregroundStyle(Color.secondary)
+                            .lineStyle(StrokeStyle(lineWidth: 1.5, dash: [4, 3]))
+                    }
+                    if let d = selected, let p = points.last(where: { $0.date <= d }) {
+                        RuleMark(x: .value("Selected", p.date))
+                            .foregroundStyle(.secondary)
+                            .annotation(position: .top, overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                                ChartReadout {
+                                    Text(EconSeries.period(isoFormatter.string(from: p.date), freq: split.freq)).fontWeight(.semibold)
+                                    ReadoutRow(color: .teal, label: row.name, value: split.format(p.value, row: row))
+                                    if let n = nationalPoints.last(where: { $0.date <= p.date }), let national {
+                                        ReadoutRow(color: .secondary, label: "Australia", value: national.format(n.value))
+                                    }
+                                }
+                            }
+                    }
+                }
+                .chartYScale(domain: .automatic(includesZero: false))
+                .pressAndHoldSelection($selected)
+                .frame(height: 240)
+                .padding(.vertical, 6)
+                if national != nil && !nationalPoints.isEmpty {
+                    HStack(spacing: 14) {
+                        Label { Text(row.name) } icon: { Capsule().fill(Color.teal).frame(width: 14, height: 3) }
+                        Label { Text("Australia") } icon: { Capsule().fill(Color.secondary).frame(width: 14, height: 3) }
+                    }
+                    .font(.caption).foregroundStyle(.secondary)
+                }
+            } footer: {
+                Text(split.note)
+            }
+            Section {
+                if let p = row.latest {
+                    LabeledContent(EconSeries.period(p.date, freq: split.freq), value: split.format(p.value, row: row))
+                }
+                if let p = row.yearEarlier {
+                    LabeledContent(EconSeries.period(p.date, freq: split.freq), value: split.format(p.value, row: row))
+                }
+                LabeledContent("Change") { SplitChange(split: split, row: row) }
+            } header: {
+                Text("Latest and a year earlier")
+            } footer: {
+                Text("Source: \(split.source).")
+            }
+        }
+        .wideScreenMargins()
+        .navigationTitle(row.name)
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
