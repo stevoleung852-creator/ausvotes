@@ -89,6 +89,8 @@ struct HistoryScreen: View {
                     }
                 }
 
+                LeadersSection(jurisdiction: app.jurisdiction, leaders: store.leaders(of: app.jurisdiction))
+
                 Section {
                     ForEach(Array(zip(elections.dropFirst(), elections)).reversed(), id: \.0.id) { now, before in
                         let changes = changedSeats(now: now, before: before)

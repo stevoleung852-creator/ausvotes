@@ -103,6 +103,17 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_photos.py")])
         if r.returncode:
             print("fetch_photos.py failed; keeping the previous photos")
+    if "--fetch-policies" in args:   # daily: premiers and prime ministers (Wikidata); keep the last list if it fails
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_leaders.py")])
+        if r.returncode:
+            print("fetch_leaders.py failed; keeping the previous leaders")
+    leaders = BUNDLED / "leaders.json"
+    if leaders.exists():
+        data = leaders.read_bytes()
+        (SITE / "leaders.json").write_bytes(data)
+        manifest["files"]["leaders.json"] = {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
+                                             "kind": "leaders"}
+
     videos = BUNDLED / "videos.json"
     if videos.exists():
         data = videos.read_bytes()

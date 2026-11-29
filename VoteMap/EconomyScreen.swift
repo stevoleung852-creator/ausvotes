@@ -142,7 +142,7 @@ enum EconomyLayout {
     static let defaultOrder = ["cashRate", "inflation", "wages", "unemployment", "mortgage", "rents", "homePrices",
                                "approvals", "employment", "participation", "underemployment", "gdp", "gdpPerPerson",
                                "budget", "debt", "aud", "trade", "migration", "insolvencies"]
-    static let groupOrder = ["Cost of living", "Housing", "Jobs and growth", "Government finances", "Money and trade",
+    static let groupOrder = ["Topics", "Cost of living", "Housing", "Jobs and growth", "Government finances", "Money and trade",
                              "Population and business"]
 
     static func all(_ data: EconomyData) -> [EconomyItem] {
@@ -163,105 +163,51 @@ enum EconomyLayout {
     }
 }
 
-struct EconomyScreen: View {
-    var embedded = false
-    @Environment(DataStore.self) private var store
-    @AppStorage(EconomyLayout.orderKey) private var order = ""
-    @AppStorage(EconomyLayout.hiddenKey) private var hidden = ""
-    @State private var selected = "cashRate"
-    @State private var customising = false
+/// One indicator in depth: its chart, how it went under each prime minister, context and the official source.
+struct EconomyDetailView: View {
+    let data: EconomyData
+    let item: EconomyItem
     @State private var fullScreen: EconomyItem?
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
-        StackRoot(embedded: embedded) {
-            Group {
-                if let data = store.economyData {
-                    let items = EconomyLayout.visible(data, order: order, hidden: hidden)
-                    if let item = items.first(where: { $0.id == selected }) ?? items.first {
-                        if sizeClass == .regular {
-                            // Wide screens (iPad, unfolded iPhone Duo): chart on the left, the prime-minister
-                            // breakdown on the right, half each (on the Duo the split sits on the fold).
-                            GeometryReader { geo in
-                                let total = geo.size.width + geo.safeAreaInsets.leading + geo.safeAreaInsets.trailing
-                                HStack(spacing: 0) {
-                                    List {
-                                        chartSection(data, item, items)
-                                        keepInMindSection(data, item)
-                                    }
-                                    // Breathing room either side of the divider (the Duo's fold).
-                                    .contentMargins(.trailing, 24, for: .scrollContent)
-                                    List { byPMSection(data, item) }
-                                        .contentMargins(.leading, 24, for: .scrollContent)
-                                        .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
-                                        .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
-                                }
-                            }
-                        } else {
-                            List {
-                                chartSection(data, item, items)
-                                byPMSection(data, item)
-                                keepInMindSection(data, item)
-                            }
+        Group {
+            if sizeClass == .regular {
+                // Wide screens (iPad, unfolded iPhone Duo): chart on the left, the prime-minister
+                // breakdown on the right, half each (on the Duo the split sits on the fold).
+                GeometryReader { geo in
+                    let total = geo.size.width + geo.safeAreaInsets.leading + geo.safeAreaInsets.trailing
+                    HStack(spacing: 0) {
+                        List {
+                            chartSection(data, item)
+                            keepInMindSection(data, item)
                         }
-                    } else {
-                        ContentUnavailableView {
-                            Label("No indicators chosen", systemImage: "chart.line.uptrend.xyaxis")
-                        } actions: {
-                            Button("Choose indicators") { customising = true }
-                        }
+                        .contentMargins(.trailing, 24, for: .scrollContent)
+                        List { byPMSection(data, item) }
+                            .contentMargins(.leading, 24, for: .scrollContent)
+                            .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
+                            .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
                     }
-                } else {
-                    ContentUnavailableView("No economic data", systemImage: "chart.line.uptrend.xyaxis",
-                                           description: Text("Run tools/build_econ.py, then rebuild the app."))
                 }
-            }
-            .task { await store.refreshEconomy() }
-            .refreshable { await store.refreshEconomy() }
-            .navigationTitle("Economy")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .primaryAction) {
-                    Button { customising = true } label: { Label("Customise", systemImage: "slider.horizontal.3") }
-                        .disabled(store.economyData == nil)
-                }
-            }
-            .fullScreenCover(item: $fullScreen) { item in
-                if let data = store.economyData { EconomyFullScreen(data: data, item: item) }
-            }
-            .sheet(isPresented: $customising) {
-                if let data = store.economyData {
-                    CustomiseEconomyView(all: EconomyLayout.all(data), order: $order, hidden: $hidden)
+            } else {
+                List {
+                    chartSection(data, item)
+                    byPMSection(data, item)
+                    keepInMindSection(data, item)
                 }
             }
         }
+        .navigationTitle(item.title)
+        .navigationBarTitleDisplayMode(.inline)
+        .fullScreenCover(item: $fullScreen) { item in EconomyFullScreen(data: data, item: item) }
     }
 
     // MARK: Sections
 
     @ViewBuilder
-    private func chartSection(_ data: EconomyData, _ item: EconomyItem, _ items: [EconomyItem]) -> some View {
+    private func chartSection(_ data: EconomyData, _ item: EconomyItem) -> some View {
         Section {
-            ScrollViewReader { proxy in
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: 8) {
-                        ForEach(items) { i in
-                            Button { withAnimation { selected = i.id } } label: {
-                                Text(i.chip)
-                                    .font(.subheadline.weight(.medium))
-                                    .padding(.horizontal, 14).padding(.vertical, 7)
-                                    .background(i.id == item.id ? Color.accentColor : Color.secondary.opacity(0.15), in: .capsule)
-                                    .foregroundStyle(i.id == item.id ? .white : .primary)
-                            }
-                            .buttonStyle(.borderless)
-                            .id(i.id)
-                            .accessibilityAddTraits(i.id == item.id ? .isSelected : [])
-                        }
-                    }
-                }
-                .onAppear { proxy.scrollTo(item.id, anchor: .center) }
-            }
-            .listRowInsets(EdgeInsets(top: 8, leading: 12, bottom: 8, trailing: 12))
             economyChart(data, item)
             HStack {
                 PartyKey()
@@ -301,6 +247,11 @@ struct EconomyScreen: View {
         Section {
             Text(context(data, item)).font(.footnote)
             Text("Source: \(source(data, item))").font(.caption).foregroundStyle(.secondary)
+            if let url = EconomySources.url(for: item.id) {
+                Button { openURL(url) } label: {
+                    Label("Official data: \(EconomySources.publisher(for: item.id))", systemImage: "building.columns")
+                }
+            }
         } header: {
             Text("Keep in mind")
         }
@@ -930,7 +881,7 @@ private struct CustomiseEconomyView: View {
                 } header: {
                     Text("Shown")
                 } footer: {
-                    Text("Use the arrows to change the order. Tap the minus to hide one; hidden ones are listed below to add back.")
+                    Text("Use the arrows to change the order of the topics. Tap the minus to hide one; hidden ones are listed below to add back.")
                 }
                 ForEach(EconomyLayout.groupOrder, id: \.self) { group in
                     let items = others.filter { $0.group == group }
@@ -1072,6 +1023,424 @@ private struct EconomyFullScreen: View {
                 .padding(.horizontal)
             }
             .navigationTitle(item.title)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+        }
+    }
+}
+
+// MARK: - Official sources
+
+/// Where each figure is published, for the "Official data" links.
+enum EconomySources {
+    private static let links: [String: (String, String)] = [
+        "cashRate": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/cash-rate/"),
+        "mortgage": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/interest-rates/"),
+        "aud": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"),
+        "inflation": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"),
+        "rents": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"),
+        "wages": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release"),
+        "homePrices": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"),
+        "approvals": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release"),
+        "unemployment": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"),
+        "underemployment": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"),
+        "employment": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"),
+        "participation": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"),
+        "gdp": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"),
+        "gdpPerPerson": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"),
+        "trade": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/latest-release"),
+        "migration": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"),
+        "insolvencies": ("ASIC", "https://asic.gov.au/regulatory-resources/find-a-document/statistics/insolvency-statistics/"),
+        "budget": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
+        "debt": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
+    ]
+    static func url(for id: String) -> URL? { links[id].flatMap { URL(string: $0.1) } }
+    static func publisher(for id: String) -> String { links[id]?.0 ?? "Source" }
+}
+
+// MARK: - Series (any figure as dates and values, for the overlapping charts)
+
+struct EconSeries: Identifiable {
+    let id: String
+    let title: String
+    let chip: String
+    /// Series with the same unit can share an axis.
+    let unit: String
+    let points: [(date: Date, value: Double)]
+    let step: Bool
+    let format: (Double) -> String
+    var color: Color { EconSeries.palette[id] ?? .orange }
+
+    /// Fixed colours, kept clear of the Labor red and Coalition blue used for the shading.
+    static let palette: [String: Color] = [
+        "cashRate": .yellow, "mortgage": .orange, "inflation": .pink, "wages": .green, "rents": .purple,
+        "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
+        "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .orange, "approvals": .mint,
+        "budget": .yellow, "debt": .orange, "aud": .yellow, "trade": .mint, "migration": .yellow, "insolvencies": .orange,
+    ]
+
+    func value(at d: Date) -> Double? { points.last { $0.date <= d }?.value }
+
+    static func all(_ data: EconomyData) -> [String: EconSeries] {
+        var out: [String: EconSeries] = [:]
+        let cr = data.cashRate
+        out["cashRate"] = EconSeries(id: "cashRate", title: "RBA cash rate", chip: "Cash rate", unit: "%",
+                                     points: cr.points.map { (isoDate($0.date), $0.rate) } + [(Date.now, cr.latest.rate)],
+                                     step: true, format: { String(format: "%.2f%%", $0) })
+        if let u = data.unemployment {
+            out["unemployment"] = EconSeries(id: "unemployment", title: "Unemployment rate", chip: "Unemployment", unit: "%",
+                                             points: u.points.map { (isoDate($0.date), $0.rate) }, step: false,
+                                             format: { String(format: "%.1f%%", $0) })
+        }
+        func years(_ ys: [EconomyData.YearValue]) -> [(date: Date, value: Double)] {
+            ys.filter { $0.partialMonths == nil }.map { (isoDate("\($0.start + 1)-06-30"), Double($0.value)) }
+        }
+        out["migration"] = EconSeries(id: "migration", title: "Net overseas migration", chip: "Migration", unit: "people",
+                                      points: years(data.migration.years), step: false, format: { "\(compact(Int($0))) people" })
+        out["insolvencies"] = EconSeries(id: "insolvencies", title: "Company insolvencies", chip: "Insolvencies", unit: "companies",
+                                         points: years(data.insolvencies.years), step: false, format: { "\(compact(Int($0))) companies" })
+        for ind in data.indicators ?? [] {
+            out[ind.id] = EconSeries(id: ind.id, title: ind.title, chip: ind.chip, unit: (ind.prefix ?? "") + (ind.suffix ?? ""),
+                                     points: ind.points.map { (ind.freq == "FY" ? isoDate($0.date) : isoDate($0.date), $0.value) },
+                                     step: false, format: { ind.format($0) })
+        }
+        return out
+    }
+}
+
+/// A topic on the dashboard and the figures it can overlay.
+struct EconomyCard: Identifiable, Hashable {
+    let id: String
+    let title: String
+    let symbol: String
+    let series: [String]
+    let defaultOn: [String]
+
+    static let all: [EconomyCard] = [
+        .init(id: "living", title: "Cost of living", symbol: "cart",
+              series: ["cashRate", "mortgage", "inflation", "wages", "rents"], defaultOn: ["cashRate", "inflation", "wages"]),
+        .init(id: "jobs", title: "Jobs", symbol: "briefcase",
+              series: ["unemployment", "underemployment", "participation", "employment"], defaultOn: ["unemployment", "underemployment"]),
+        .init(id: "growth", title: "Economic growth", symbol: "chart.line.uptrend.xyaxis",
+              series: ["gdp", "gdpPerPerson"], defaultOn: ["gdp", "gdpPerPerson"]),
+        .init(id: "housing", title: "Housing", symbol: "house",
+              series: ["homePrices", "approvals"], defaultOn: ["homePrices"]),
+        .init(id: "budget", title: "Government finances", symbol: "building.columns",
+              series: ["budget", "debt"], defaultOn: ["budget", "debt"]),
+        .init(id: "money", title: "Money and trade", symbol: "dollarsign.circle",
+              series: ["aud", "trade"], defaultOn: ["aud"]),
+        .init(id: "people", title: "Population and business", symbol: "person.3",
+              series: ["migration", "insolvencies"], defaultOn: ["migration"]),
+    ]
+    var item: EconomyItem { EconomyItem(id: id, chip: title, title: title, group: "Topics") }
+}
+
+// MARK: - Overlapping chart
+
+/// Several figures on one time chart, shaded by the party in government. Figures with different units
+/// get a chart each, stacked, so nothing is drawn against the wrong scale.
+private struct MultiSeriesChart: View {
+    let series: [EconSeries]
+    let terms: [EconomyData.Term]
+    @Environment(\.econChartHeight) private var chartHeight
+    @Environment(\.econPMLabels) private var pmLabels
+    @Environment(\.econChartWidth) private var chartWidth
+    @State private var selected: Date?
+
+    var body: some View {
+        let groups = Dictionary(grouping: series, by: \.unit).sorted { a, b in
+            (series.firstIndex { $0.unit == a.key } ?? 0) < (series.firstIndex { $0.unit == b.key } ?? 0)
+        }
+        VStack(spacing: 14) {
+            ForEach(groups, id: \.key) { _, group in
+                chart(group, height: groups.count > 1 ? max(160, chartHeight / CGFloat(groups.count)) : chartHeight)
+            }
+        }
+    }
+
+    private func chart(_ group: [EconSeries], height: CGFloat) -> some View {
+        let start = group.compactMap { $0.points.first?.date }.min() ?? isoDate("2006-01-01")
+        let end = Date.now
+        let values = group.flatMap { $0.points.filter { $0.date >= start }.map(\.value) }
+        let lo = values.min() ?? 0, hi = values.max() ?? 1
+        let pad = max((hi - lo) * (pmLabels ? 0.14 : 0.08), 0.05)
+        let bottom = lo >= 0 && lo < (hi - lo) * 0.5 ? 0 : lo - pad
+        let step = niceStep((hi + pad - bottom) / 5)
+        let sample = group[0]
+        return Chart {
+            ForEach(terms) { t in
+                let s = max(isoDate(t.start), start), e = t.end.map(isoDate) ?? end
+                if e > s {
+                    RectangleMark(xStart: .value("From", s), xEnd: .value("To", e))
+                        .foregroundStyle(t.party.color.opacity(0.16))
+                        .annotation(position: .overlay, alignment: .top) {
+                            if pmLabels { PMLabel(name: t.pm, width: termWidth(t, from: start, to: end, chartWidth: chartWidth)) }
+                        }
+                }
+            }
+            if lo < 0 { RuleMark(y: .value("Zero", 0)).foregroundStyle(.secondary.opacity(0.6)) }
+            ForEach(group) { s in
+                ForEach(Array(s.points.enumerated()), id: \.offset) { _, p in
+                    LineMark(x: .value("Date", p.date), y: .value("Value", p.value), series: .value("Series", s.id))
+                        .interpolationMethod(s.step ? .stepEnd : .linear)
+                        .foregroundStyle(s.color)
+                        .lineStyle(StrokeStyle(lineWidth: 2))
+                }
+            }
+            if let d = selected {
+                RuleMark(x: .value("Selected", d))
+                    .foregroundStyle(.secondary)
+                    .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                    .annotation(position: .topTrailing, spacing: 6,
+                                overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                        ChartReadout {
+                            Text(d.formatted(.dateTime.month(.abbreviated).year())).fontWeight(.semibold)
+                            ForEach(group) { s in
+                                if let v = s.value(at: d) { ReadoutRow(color: s.color, label: s.chip, value: s.format(v)) }
+                            }
+                            if let t = terms.last(where: { isoDate($0.start) <= d }) {
+                                ReadoutRow(color: t.party.color, label: "PM", value: t.pm)
+                            }
+                        }
+                    }
+            }
+        }
+        .pressAndHoldSelection($selected)
+        .chartYScale(domain: bottom...(hi + pad))
+        .chartXScale(domain: start...end)
+        .chartYAxis { AxisMarks(values: .stride(by: step)) { v in
+            AxisGridLine(); AxisValueLabel { if let d = v.as(Double.self) { Text(axisLabel(sample, d, step: step)) } }
+        } }
+        .chartXAxis { AxisMarks(values: .stride(by: .year, count: 4)) { _ in
+            AxisGridLine(); AxisValueLabel(format: .dateTime.year())
+        } }
+        .frame(height: height)
+        .accessibilityLabel(group.map { s in "\(s.title) now \(s.points.last.map { s.format($0.value) } ?? "")" }.joined(separator: ", "))
+    }
+
+    private func axisLabel(_ s: EconSeries, _ v: Double, step: Double) -> String {
+        switch s.unit {
+        case "people", "companies": return compact(Int(v))
+        default:
+            let short = s.unit.replacingOccurrences(of: "% of GDP", with: "%").replacingOccurrences(of: " US¢", with: "¢")
+            let prefix = short.hasPrefix("$") ? "$" : ""
+            let suffix = prefix.isEmpty ? short : String(short.dropFirst())
+            let d = (v * 100).rounded() / 100 == v.rounded() ? 0 : ((v * 10).rounded() == v * 10 ? 1 : 2)
+            return (v < 0 ? "-" : "") + prefix + String(format: "%.\(d)f", abs(v)) + suffix
+        }
+    }
+}
+
+// MARK: - Dashboard
+
+/// The Economy page: a card per topic, each with one chart where figures can be switched on to compare.
+struct EconomyScreen: View {
+    var embedded = false
+    @Environment(DataStore.self) private var store
+    @AppStorage("economy.cards.order") private var order = ""
+    @AppStorage("economy.cards.hidden") private var hidden = ""
+    @AppStorage("economy.cards.on") private var onRaw = ""
+    @State private var customising = false
+    @State private var fullScreen: EconomyCard?
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    private var cards: [EconomyCard] {
+        let h = Set(HomeLayout.ids(hidden))
+        var list = HomeLayout.ids(order).compactMap { id in EconomyCard.all.first { $0.id == id } }
+        list += EconomyCard.all.filter { !list.contains($0) }
+        return list.filter { !h.contains($0.id) }
+    }
+
+    var body: some View {
+        StackRoot(embedded: embedded) {
+            Group {
+                if let data = store.economyData {
+                    let all = EconSeries.all(data)
+                    ScrollView {
+                        LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
+                                  spacing: 16) {
+                            ForEach(cards) { card in
+                                cardView(card, data: data, all: all)
+                            }
+                        }
+                        .padding(.horizontal, 16)
+                        Text("Shading shows the party in government: blue for the Coalition (Liberal–National), red for Labor. Tap a figure for how it went under each prime minister, what affects it, and the official data.")
+                            .font(.caption).foregroundStyle(.secondary)
+                            .padding(.horizontal, 20).padding(.vertical, 12)
+                    }
+                    .background(Color(.systemGroupedBackground))
+                    .fullScreenCover(item: $fullScreen) { card in
+                        CardFullScreen(card: card, data: data, all: all, on: binding(card))
+                    }
+                } else {
+                    ContentUnavailableView("No economic data", systemImage: "chart.line.uptrend.xyaxis",
+                                           description: Text("Run tools/build_econ.py, then rebuild the app."))
+                }
+            }
+            .task { await store.refreshEconomy() }
+            .refreshable { await store.refreshEconomy() }
+            .navigationTitle("Economy")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    Button { customising = true } label: { Label("Customise", systemImage: "slider.horizontal.3") }
+                }
+            }
+            .sheet(isPresented: $customising) {
+                CustomiseEconomyView(all: EconomyCard.all.map(\.item), order: $order, hidden: $hidden)
+            }
+        }
+    }
+
+    // Which figures are switched on in each card ("card:id,id;card:id").
+    private var onMap: [String: [String]] {
+        Dictionary(uniqueKeysWithValues: onRaw.split(separator: ";").compactMap { part -> (String, [String])? in
+            let kv = part.split(separator: ":", maxSplits: 1)
+            guard kv.count == 2 else { return nil }
+            return (String(kv[0]), kv[1].split(separator: ",").map(String.init))
+        })
+    }
+    private func binding(_ card: EconomyCard) -> Binding<[String]> {
+        Binding(get: { onMap[card.id] ?? card.defaultOn },
+                set: { new in
+                    var m = onMap; m[card.id] = new
+                    onRaw = m.map { "\($0.key):\($0.value.joined(separator: ","))" }.joined(separator: ";")
+                })
+    }
+
+    private func cardView(_ card: EconomyCard, data: EconomyData, all: [String: EconSeries]) -> some View {
+        let available = card.series.filter { all[$0] != nil }
+        let on = binding(card)
+        let shown = available.filter { on.wrappedValue.contains($0) }.compactMap { all[$0] }
+        return VStack(alignment: .leading, spacing: 12) {
+            HStack {
+                Label(card.title, systemImage: card.symbol).font(.headline)
+                Spacer()
+                Button { fullScreen = card } label: {
+                    Image(systemName: "arrow.up.left.and.arrow.down.right").font(.body.weight(.semibold))
+                }
+                .buttonStyle(.borderless)
+                .accessibilityLabel("Show \(card.title) full screen")
+            }
+            SeriesToggles(ids: available, all: all, on: on)
+            if shown.isEmpty {
+                Text("Switch on a figure above to see it.").font(.subheadline).foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity, minHeight: 120)
+            } else {
+                MultiSeriesChart(series: shown, terms: data.terms)
+                    .environment(\.econChartHeight, 200)
+            }
+            VStack(spacing: 0) {
+                ForEach(available, id: \.self) { id in
+                    if let s = all[id] {
+                        NavigationLink {
+                            EconomyDetailView(data: data, item: item(for: id, data: data))
+                        } label: {
+                            HStack {
+                                Circle().fill(s.color).frame(width: 8, height: 8)
+                                Text(s.title).font(.subheadline).foregroundStyle(.primary)
+                                Spacer()
+                                Text(s.points.last.map { s.format($0.value) } ?? "").font(.subheadline.monospacedDigit())
+                                    .foregroundStyle(.secondary)
+                                Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                            }
+                            .padding(.vertical, 8)
+                            .contentShape(.rect)
+                        }
+                        .buttonStyle(.plain)
+                        if id != available.last { Divider() }
+                    }
+                }
+            }
+            Menu {
+                ForEach(available, id: \.self) { id in
+                    if let url = EconomySources.url(for: id), let s = all[id] {
+                        Link(destination: url) { Label("\(s.title): \(EconomySources.publisher(for: id))", systemImage: "arrow.up.right.square") }
+                    }
+                }
+            } label: {
+                Label("Official data", systemImage: "building.columns").font(.subheadline)
+            }
+        }
+        .padding(16)
+        .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
+    }
+
+    private func item(for id: String, data: EconomyData) -> EconomyItem {
+        EconomyLayout.all(data).first { $0.id == id } ?? EconomyItem(id: id, chip: id, title: id, group: "")
+    }
+}
+
+/// Chips that switch figures on and off, each with its line colour.
+private struct SeriesToggles: View {
+    let ids: [String]
+    let all: [String: EconSeries]
+    @Binding var on: [String]
+
+    var body: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                ForEach(ids, id: \.self) { id in
+                    if let s = all[id] {
+                        let isOn = on.contains(id)
+                        Button {
+                            withAnimation { if isOn { on.removeAll { $0 == id } } else { on.append(id) } }
+                        } label: {
+                            HStack(spacing: 6) {
+                                Circle().fill(isOn ? s.color : .clear).overlay(Circle().strokeBorder(s.color, lineWidth: 1.5))
+                                    .frame(width: 10, height: 10)
+                                Text(s.chip).font(.subheadline.weight(.medium))
+                            }
+                            .padding(.horizontal, 12).padding(.vertical, 7)
+                            .background(isOn ? s.color.opacity(0.22) : Color.secondary.opacity(0.12), in: .capsule)
+                            .foregroundStyle(isOn ? .primary : .secondary)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel(s.title)
+                        .accessibilityValue(isOn ? "Shown" : "Hidden")
+                        .accessibilityAddTraits(.isToggle)
+                    }
+                }
+            }
+        }
+    }
+}
+
+/// A topic's chart filling the screen, with each prime minister's name on their time in office.
+private struct CardFullScreen: View {
+    let card: EconomyCard
+    let data: EconomyData
+    let all: [String: EconSeries]
+    @Binding var on: [String]
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        let available = card.series.filter { all[$0] != nil }
+        let shown = available.filter { on.contains($0) }.compactMap { all[$0] }
+        NavigationStack {
+            GeometryReader { geo in
+                VStack(alignment: .leading, spacing: 12) {
+                    SeriesToggles(ids: available, all: all, on: $on)
+                        .frame(height: 40)
+                        .padding(.top, 8)
+                    if shown.isEmpty {
+                        Text("Switch on a figure above to see it.").foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    } else {
+                        MultiSeriesChart(series: shown, terms: data.terms)
+                            .environment(\.econChartHeight, max(200, geo.size.height - 120))
+                            .environment(\.econChartWidth, geo.size.width - 60)
+                            .environment(\.econPMLabels, true)
+                    }
+                    HStack {
+                        PartyKey()
+                        Spacer()
+                        Text("Tap the chart for exact numbers").font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+                .padding(.horizontal)
+            }
+            .navigationTitle(card.title)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
         }

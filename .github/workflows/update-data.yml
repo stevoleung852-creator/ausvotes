@@ -71,7 +71,7 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/tvfy data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json
+          git add data-raw/tvfy data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/leaders.json
           git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts, MP photos, videos" && git push)
 
       - uses: actions/upload-pages-artifact@v3

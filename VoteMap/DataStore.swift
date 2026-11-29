@@ -111,6 +111,10 @@ final class DataStore {
     private(set) var photos = MemberPhotos(nil)
     /// Parliament House's YouTube recordings (since March 2024).
     private(set) var videos = VideoLibrary(nil)
+    /// Premiers, chief ministers and prime ministers since 2005, by jurisdiction id.
+    private(set) var leaders: [String: [Leader]] = DataStore.loadNewest("leaders.json", as: [String: [Leader]].self) ?? [:]
+
+    func leaders(of j: Jurisdiction) -> [Leader] { leaders[j.rawValue] ?? [] }
 
     private func loadPhotos() async {
         let data = await Task.detached(priority: .utility) {
@@ -171,7 +175,10 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "photos.json", "videos.json"])) ?? []
+        let updated = (try? await RemoteData.sync(["policies.json", "photos.json", "videos.json", "leaders.json"])) ?? []
+        if updated.contains("leaders.json") {
+            leaders = Self.loadNewest("leaders.json", as: [String: [Leader]].self) ?? leaders
+        }
         if updated.contains("policies.json") {
             policyData = await Task.detached(priority: .userInitiated) { DataStore.loadPolicies() }.value
         }

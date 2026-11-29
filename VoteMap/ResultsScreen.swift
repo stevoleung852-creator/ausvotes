@@ -11,6 +11,17 @@ struct ResultsScreen: View {
         let election = app.electionID(in: store).flatMap(store.election)
         SplitRoot(embedded: embedded) {
             List {
+                if let now = store.leaders(of: app.jurisdiction).last(where: \.isCurrent) {
+                    Section {
+                        NavigationLink {
+                            List { LeadersSection(jurisdiction: app.jurisdiction, leaders: store.leaders(of: app.jurisdiction)) }
+                                .navigationTitle(app.jurisdiction.leaderTitlePlural)
+                                .navigationBarTitleDisplayMode(.inline)
+                        } label: {
+                            CurrentLeaderRow(jurisdiction: app.jurisdiction, leader: now)
+                        }
+                    }
+                }
                 if let election {
                     Section(election.isProvisional ? "Seats leading (count in progress)" : "Seats won") {
                         SeatsBar(election: election)
