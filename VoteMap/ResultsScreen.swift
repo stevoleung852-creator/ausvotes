@@ -136,11 +136,14 @@ struct SeatRow: View {
     let seat: Seat
     var body: some View {
         HStack {
-            RoundedRectangle(cornerRadius: 3).fill(seat.winner?.party.color ?? .gray).frame(width: 6, height: 34)
+            RoundedRectangle(cornerRadius: 3).fill(seat.isTooClose ? MapScreen.tooCloseColor : seat.winner?.party.color ?? .gray)
+                .frame(width: 6, height: 34)
             VStack(alignment: .leading, spacing: 2) {
                 Text(seat.name).font(.subheadline.weight(.semibold))
                 Group {
-                    if seat.isInDoubt {
+                    if seat.isTooClose, let a = seat.tcp.first {
+                        Text("Too close · \(a.party.shortName) ahead by \(a.pct - 50, specifier: "%.1f") pts")
+                    } else if seat.isInDoubt {
                         Text("In doubt · \(seat.candidates.prefix(2).map { $0.party.shortName }.joined(separator: " v ")) on first preferences")
                     } else {
                         Text("\(seat.winner?.name ?? "—") · \(seat.winner?.partyName ?? "")\(seat.isLeadOnly ? " · leading" : "")")

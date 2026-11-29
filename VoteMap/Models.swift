@@ -115,6 +115,10 @@ struct Seat: Codable, Identifiable {
     var inDoubt: Bool? = nil
     var id: String { name }
     var isInDoubt: Bool { inDoubt == true }
+    /// Live counts only: too close to call (under a point ahead, or a narrow first-preference lead when
+    /// the two-candidate count is between the wrong pair). Nobody is shown as ahead.
+    var tooClose: Bool? = nil
+    var isTooClose: Bool { tooClose == true }
     /// Ahead in a count that isn't finished: show "leading" rather than "won".
     var isLeadOnly: Bool { declared == false }
 

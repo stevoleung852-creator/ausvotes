@@ -265,6 +265,13 @@ struct MapScreen: View {
                                     Text("In doubt \(doubt)").font(.caption.weight(.medium))
                                 }
                             }
+                            let close = election.seats.filter(\.isTooClose).count
+                            if close > 0 {
+                                HStack(spacing: 4) {
+                                    RoundedRectangle(cornerRadius: 2).fill(Self.tooCloseColor).frame(width: 12, height: 12)
+                                    Text("Too close \(close)").font(.caption.weight(.medium))
+                                }
+                            }
                         }
                         .padding(.horizontal, 12)
                     }
@@ -291,10 +298,14 @@ struct MapScreen: View {
 
     // MARK: Drawing
 
+    /// Lighter than the grey for seats in doubt, so the two read differently.
+    static let tooCloseColor = Color(white: 0.82).opacity(0.85)
+
     private func fill(for seat: Seat?) -> Color {
         guard let seat else { return Color.gray.opacity(0.2) }
         switch colorMode {
         case .winner:
+            if seat.isTooClose { return Self.tooCloseColor }
             return (seat.winner?.party.color ?? .gray).opacity(0.8)
         case .strength:
             let share = seat.share(of: strengthParty)

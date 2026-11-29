@@ -118,11 +118,18 @@ enum LiveResults {
         // The VEC picks the two finalists before polling day. If the count shows a different top two and
         // its two-candidate leader isn't ahead on first preferences either, the seat is in doubt.
         let byVotes = raw.sorted { $0.votes > $1.votes }
-        var inDoubt = false
-        if !declared, tcp.count == 2, byVotes.count >= 2,
-           Set(tcp.map(\.name)) != Set(byVotes.prefix(2).map(\.name)), tcp[0].name != byVotes[0].name {
-            leader = nil
-            inDoubt = true
+        var inDoubt = false, tooClose = false
+        if !declared, tcp.count == 2, byVotes.count >= 2 {
+            let wrongPair = Set(tcp.map(\.name)) != Set(byVotes.prefix(2).map(\.name))
+            let fpLead = pct(byVotes[0].votes, formal) - pct(byVotes[1].votes, formal)
+            if wrongPair, tcp[0].name != byVotes[0].name {
+                leader = nil
+                inDoubt = true
+            } else if tcp[0].pct - 50 < 1 || (wrongPair && fpLead < 5) {
+                // Too close to call: under a point ahead, or a narrow first-preference lead.
+                leader = nil
+                tooClose = true
+            }
         }
         if declared, let box = declaredBox.map(text) {
             leader = raw.first { box.localizedCaseInsensitiveContains($0.name) }?.name ?? leader
@@ -135,7 +142,7 @@ enum LiveResults {
             return Candidate(name: c.name, party: c.party, partyName: c.partyName, votes: c.votes,
                              pct: share, swing: swing, elected: declared && c.name == leader)
         }
-        let winner = (candidates.first { $0.name == leader } ?? (inDoubt ? nil : tcp.first)).map {
+        let winner = (candidates.first { $0.name == leader } ?? (inDoubt || tooClose ? nil : tcp.first)).map {
             Winner(name: $0.name, party: $0.party, partyName: $0.partyName)
         }
         let enrolled = number(stat(page, "Total enrolled voters:")) ?? 0
@@ -145,7 +152,7 @@ enum LiveResults {
             candidates: candidates, tcp: tcp, winner: winner, members: nil, formal: formal,
             margin: tcp.count == 2 && !inDoubt ? ((tcp[0].pct - 50) * 100).rounded() / 100 : nil,
             counted: enrolled > 0 ? (1000 * total / enrolled).rounded() / 10 : nil,
-            declared: declared, inDoubt: inDoubt ? true : nil)
+            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil)
         let updated = matches(#"Last updated:\s*([^<]+)"#, in: page).first.map { $0[1].trimmingCharacters(in: .whitespacesAndNewlines) }
         return (seat, updated)
     }

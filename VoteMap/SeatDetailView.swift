@@ -39,7 +39,8 @@ struct SeatDetailView: View {
             }
 
             if seat.tcp.count == 2 {
-                Section(seat.isInDoubt ? "Two-candidate count (not the leading pair)" : "Two-candidate preferred") {
+                Section(seat.isInDoubt || (seat.isTooClose && wrongPair) ? "Two-candidate count (not the leading pair)"
+                                                                       : "Two-candidate preferred") {
                     TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1])
                 }
             }
@@ -99,6 +100,25 @@ struct SeatDetailView: View {
             + "lead on first preferences. Preferences will decide it once the VEC counts the right two candidates."
     }
 
+    /// The VEC's two-candidate count isn't between the top two on first preferences.
+    private var wrongPair: Bool {
+        Set(seat.tcp.map(\.name)) != Set(seat.candidates.prefix(2).map(\.name))
+    }
+
+    /// Who's narrowly ahead, without calling the seat.
+    private var tooCloseNote: String {
+        guard seat.tcp.count == 2 else { return "Counting continues." }
+        let a = seat.tcp[0], b = seat.tcp[1]
+        let lead = String(format: "%.1f", a.pct - 50)
+        if !wrongPair {
+            return "\(a.name) (\(a.party.shortName)) is ahead of \(b.name) (\(b.party.shortName)) by \(lead) points "
+                + "with \(a.votes - b.votes) votes in it. Counting continues."
+        }
+        let c = seat.candidates.prefix(2).map { "\($0.name) (\($0.party.shortName))" }
+        return "\(c.joined(separator: " and ")) are close on first preferences, and the VEC's two-candidate count "
+            + "(\(a.party.shortName) v \(b.party.shortName)) isn't between them. Preferences will decide it."
+    }
+
     @ViewBuilder
     private func header(_ history: [(ElectionInfo, Seat)]) -> some View {
         VStack(alignment: .leading, spacing: 6) {
@@ -106,6 +126,9 @@ struct SeatDetailView: View {
             if seat.isInDoubt {
                 Text("In doubt").font(.title3.bold())
                 Text(inDoubtNote).font(.subheadline).foregroundStyle(.secondary)
+            } else if seat.isTooClose {
+                Text("Too close to call").font(.title3.bold())
+                Text(tooCloseNote).font(.subheadline).foregroundStyle(.secondary)
             }
             if let w = seat.winner {
                 // Photos are of federal members, so only look them up for federal elections.

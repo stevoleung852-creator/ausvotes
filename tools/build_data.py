@@ -404,6 +404,12 @@ def parse_vec_district(page, prev_shares):
             lead = None
             seat["inDoubt"] = True
             seat.pop("margin", None)
+        # Too close to call: under a point ahead in the two-candidate count, or (when that count is between
+        # the wrong pair) under 5 points ahead on first preferences.
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+            lead = None
+            seat["tooClose"] = True
     if declared:
         dname = _text(declared_box.group(1))
         lead = next((c for c in seat["candidates"] if c["name"].lower() in dname.lower()
