@@ -1023,6 +1023,89 @@ def build_qld_votes():
             "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
 
 
+SA_DIR = RAW / "sa"
+SA_PARTY = {"ALP": ("ALP", ""), "Liberal": ("LIB", ""), "Independent": ("IND", ""), "Greens SA": ("GRN", ""),
+            "Pauline Hanson's One Nation": ("ONP", ""), "Family First Party": ("OTH", "Family First")}
+
+
+def sa_split(raw):
+    """"Hon. Z L Bettison" / "Mr Agness" / "S Andrews" / "The Hon. D.G.E. Hood" -> (first initial, surname)."""
+    n = re.sub(r"^(?:The\s+)?Hon\.\s*", "", raw.strip())
+    n = re.sub(r"^(?:Mr|Mrs|Ms|Miss|Dr)\s+", "", n)
+    m = re.match(r"^((?:[A-Z](?:\.\s*|\s+))*)(.+)$", n)   # initials need a dot or space after them
+    initials, surname = (m.group(1), m.group(2)) if m else ("", n)
+    return (re.sub(r"[^A-Z]", "", initials)[:1], surname.strip())
+
+
+def build_sa_votes():
+    """Parliament of South Australia votes (data-raw/sa, saved by tools/fetch_sa_divisions.py), shaped like
+    policies.json (people, latestVotes, divisionVotes) so the app shows them with the same screens."""
+    f, mf = SA_DIR / "divisions.json", SA_DIR / "members.json"
+    if not f.exists() or not mf.exists():
+        return None
+    cache, members = json.loads(f.read_text()), json.loads(mf.read_text())
+    from datetime import date as _date, timedelta as _td
+    since = (_date.today() - _td(days=183)).isoformat()
+    by_house = defaultdict(list)
+    for m in members.values():
+        by_house[m["house"]].append(m)
+    people, index = [], {}
+
+    def person(raw, house):
+        key = (raw, house)
+        if key in index:
+            return index[key]
+        initial, surname = sa_split(raw)
+        same = lambda a, b: re.sub(r"(.)\1", r"\1", a.replace("’", "'").lower()) == re.sub(r"(.)\1", r"\1", b.replace("’", "'").lower())
+        options = [m for m in by_house[house] if same(m["last"], surname)]   # also forgives "Fullbrook" for Fulbrook
+        if len(options) > 1 and initial:
+            options = [m for m in options if m["first"][:1] == initial] or options
+        if len(options) == 1:
+            m = options[0]
+            pk, pname = SA_PARTY.get(m["party"], ("OTH", m["party"]))
+            entry = {"name": f"{m['first']} {m['last']}", "party": pk, "partyName": pname,
+                     "electorate": m["electorate"] or "South Australia", "house": house}
+        else:   # not in the current member list (left since) or ambiguous
+            entry = {"name": raw, "party": "OTH", "partyName": "Party not known", "electorate": "South Australia", "house": house}
+        index[key] = len(people)
+        people.append(entry)
+        return index[key]
+
+    rows, lists = [], {}
+    for paper in cache["papers"].values():
+        for d in paper["divisions"]:
+            if d["date"] < since:
+                continue
+            voters = []
+            for vote, names in (("a", d["ayes"]), ("n", d["noes"])):
+                for raw in names:
+                    i = person(raw, d["house"])
+                    p = people[i]
+                    grp = p["partyName"] if p["party"] == "OTH" else p["party"]
+                    voters.append((i, p["name"], p["party"], p["partyName"], p["electorate"], vote, grp))
+            if not voters:
+                continue
+            q = d["question"]
+            title = caps_title(d["title"] or ("Committee vote" if d.get("committee") else "Motion"))
+            if d.get("committee") and "committee" not in title.lower():
+                title += " — Committee of the whole"
+            question = re.sub(r"\s*[–-]\s*put\.?$", "", q).rstrip(":").strip()
+            passed = d["result"] == "affirmative" if d["result"] else d["ayeCount"] > d["noeCount"]
+            row = {"date": d["date"], "title": title, "house": d["house"], "number": d["number"], "time": "",
+                   "passed": passed, "mover": "", "moverParty": "", "moverPartyName": "",
+                   "summary": question, "policies": [], "source": "sa", "hansard": "",
+                   "kind": vote_kind(title + (" — committee of the whole" if d.get("committee") else ""), question)}
+            if row["kind"] == "motion" and " Bill" in title:
+                row["kind"] = "bill"
+            key = f"{d['house']}-{d['date']}-{d['number']}"
+            lists[key] = vote_lists(voters)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r["house"] == "council", r["number"]), reverse=True)
+    newest = rows[0]["date"] if rows else ""
+    return {"source": "Parliament of South Australia", "sourceURL": "https://www.parliament.sa.gov.au/en/House-of-Assembly/Votes-and-Proceedings",
+            "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
+
+
 APH_DIR = RAW / "aph"
 APH_PARTY = {   # Parliament's divisions service spells some parties differently from They Vote For You
     "Liberal Party of Australia": "LIB", "Liberal National Party of Queensland": "LNP", "The Nationals": "NAT",
@@ -1191,6 +1274,10 @@ def main():
     if qld:
         (OUT / "votes-qld.json").write_text(json.dumps(qld, separators=(",", ":"), ensure_ascii=False))
         print(f"Queensland votes: {len(qld['latestVotes'])} divisions, {len(qld['people'])} members")
+    sa = build_sa_votes()
+    if sa:
+        (OUT / "votes-sa.json").write_text(json.dumps(sa, separators=(",", ":"), ensure_ascii=False))
+        print(f"South Australian votes: {len(sa['latestVotes'])} divisions, {len(sa['people'])} members")
 
     # ---- sanity report
     ok = True

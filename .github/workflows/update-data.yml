@@ -6,7 +6,7 @@
 #    and RBA/ABS/ASIC figures, and commit them
 # Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia), YOUTUBE_KEY (YouTube Data API).
 #  - every run also downloads new House votes from Parliament's divisions service (divisions.aph.gov.au)
-#    and new NSW, Victorian and Queensland Parliament votes (NSW Hansard API; Victorian minutes; Queensland Record of Proceedings)
+#    and new NSW, Victorian, Queensland and SA Parliament votes (NSW Hansard API; Victorian and SA minutes; Queensland Record of Proceedings)
 #    and new Acts from the Federal Register of Legislation (which bills became law)
 #  - every run also checks Parliament's YouTube channel for new recordings (a couple of quota units)
 # When the live count is finished, stop polling the VEC (the RBA check keeps running):
@@ -85,7 +85,7 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld
+          git add data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa
           git diff --cached --quiet || (git commit -m "New House votes, state votes and Acts" && git pull --rebase --autostash && git push)
 
       - name: Commit refreshed voting records
@@ -93,7 +93,7 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/tvfy data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/leaders.json
+          git add data-raw/tvfy data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/debates.json VoteMap/Resources/Data/leaders.json
           git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts, MP photos, videos" && git push)
 
       - uses: actions/upload-pages-artifact@v3

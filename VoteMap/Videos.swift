@@ -120,6 +120,107 @@ struct VideoLibrary {
     }
 }
 
+// MARK: - Debates (built by tools/build_debates.py from official broadcaster uploads)
+
+struct DebateData: Codable { let debates: [Debate] }
+
+struct Debate: Codable, Identifiable, Hashable {
+    let election: String
+    let title: String
+    let date: String
+    let host: String
+    let note: String
+    let videos: [DebateVideo]
+    var id: String { election + title }
+    var dateLabel: String {
+        VideoLibrary.day.date(from: date)?.formatted(.dateTime.weekday(.wide).day().month(.wide).year()) ?? date
+    }
+}
+
+struct DebateVideo: Codable, Identifiable, Hashable {
+    let id: String
+    /// segment | closing | analysis | report
+    let part: String
+    let t: String
+    /// The channel that posted it ("News24", "ABC News (Australia)").
+    let ch: String
+    let d: String
+    let len: Int
+    var asVideo: ParliamentVideo { ParliamentVideo(id: id, t: t, k: "other", d: d, s: nil, len: len) }
+
+    static let parts: [(key: String, title: String)] = [
+        ("segment", "From the debate"), ("closing", "Closing statements"), ("analysis", "Analysis"), ("report", "News reports"),
+    ]
+}
+
+/// One debate's videos, grouped by part, as list sections.
+struct DebateSections: View {
+    let debate: Debate
+    @Binding var playing: VideoToPlay?
+    var showsHeading = true
+
+    var body: some View {
+        if showsHeading {
+            Section {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(debate.title).font(.headline)
+                    Text("\(debate.dateLabel) · hosted by \(debate.host)").font(.subheadline).foregroundStyle(.secondary)
+                    Text(debate.note).font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.vertical, 2)
+            }
+        }
+        ForEach(DebateVideo.parts, id: \.key) { part in
+            let videos = debate.videos.filter { $0.part == part.key }
+            if !videos.isEmpty {
+                Section(part.title) {
+                    ForEach(videos) { v in
+                        Button { playing = VideoToPlay(video: v.asVideo, seconds: 0, channel: v.ch) } label: { DebateVideoRow(video: v) }
+                            .buttonStyle(.plain)
+                    }
+                }
+            }
+        }
+    }
+}
+
+private struct DebateVideoRow: View {
+    let video: DebateVideo
+    var body: some View {
+        HStack(spacing: 12) {
+            AsyncImage(url: video.asVideo.thumbnail) { image in
+                image.resizable().scaledToFill()
+            } placeholder: {
+                Rectangle().fill(.quaternary).overlay { Image(systemName: "play.fill").foregroundStyle(.secondary) }
+            }
+            .frame(width: 112, height: 63)
+            .clipShape(.rect(cornerRadius: 8))
+            VStack(alignment: .leading, spacing: 3) {
+                Text(video.t).font(.subheadline.weight(.medium)).lineLimit(2)
+                Label("\(video.ch) · \(video.asVideo.lengthLabel)", systemImage: "tv")
+                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+            }
+            Spacer(minLength: 0)
+        }
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
+        .accessibilityHint("Plays the video")
+    }
+}
+
+/// A debate on its own page (opened from an election's results).
+struct DebateView: View {
+    let debate: Debate
+    @State private var playing: VideoToPlay?
+    var body: some View {
+        List { DebateSections(debate: debate, playing: $playing) }
+            .listStyle(.insetGrouped)
+            .navigationTitle("Leaders' debate")
+            .navigationBarTitleDisplayMode(.inline)
+            .sheet(item: $playing) { VideoPlayerSheet(item: $0) }
+    }
+}
+
 // MARK: - Watch page
 
 struct WatchScreen: View {
@@ -130,11 +231,12 @@ struct WatchScreen: View {
     @State private var playing: VideoToPlay?
 
     enum Filter: String, CaseIterable, Identifiable {
-        case all = "All", chambers = "Chambers", qt = "Question Time", committees = "Committees", press = "Press"
+        case all = "All", debates = "Debates", chambers = "Chambers", qt = "Question Time", committees = "Committees", press = "Press"
         var id: String { rawValue }
         func includes(_ v: ParliamentVideo) -> Bool {
             switch self {
             case .all: true
+            case .debates: false   // shown from the debates list instead
             case .chambers: ["house", "senate", "federation"].contains(v.k)
             case .qt: v.k == "qt"
             case .committees: v.k == "committee"
@@ -166,15 +268,21 @@ struct WatchScreen: View {
                     }
                     .listRowInsets(EdgeInsets(top: 8, leading: 12, bottom: 8, trailing: 12))
                 } footer: {
-                    Text("Recordings from Australian Parliament House's YouTube channel\(store.videos.oldestYear.map { ", since \($0)" } ?? ""). Videos and their pictures load from YouTube.")
+                    Text(filter == .debates ? "Election debates, from the broadcasters' own YouTube uploads. Videos and their pictures load from YouTube." : "Recordings from Australian Parliament House's YouTube channel\(store.videos.oldestYear.map { ", since \($0)" } ?? ""). Videos and their pictures load from YouTube.")
                 }
-                if store.videos.isEmpty {
+                if filter == .debates {
+                    if store.debates.isEmpty {
+                        ContentUnavailableView("No debates yet", systemImage: "person.2.wave.2",
+                                               description: Text("Election debates appear here when broadcasters post them."))
+                    }
+                    ForEach(store.debates) { d in DebateSections(debate: d, playing: $playing) }
+                } else if store.videos.isEmpty {
                     ContentUnavailableView("No videos yet", systemImage: "play.rectangle",
                                            description: Text("They'll appear after the next data update."))
                 } else if shown.isEmpty {
                     ContentUnavailableView.search(text: search)
                 }
-                ForEach(days.prefix(120), id: \.key) { day, videos in
+                ForEach(filter == .debates ? [] : Array(days.prefix(120)), id: \.key) { day, videos in
                     Section(videos[0].dateLabel) {
                         ForEach(videos) { v in
                             Button { playing = VideoToPlay(video: v, seconds: 0) } label: { VideoRow(video: v) }
@@ -234,6 +342,8 @@ struct VideoToPlay: Identifiable {
     let video: ParliamentVideo
     let seconds: Int
     var note: String?
+    /// The channel that posted it, when it isn't Parliament's own (debates).
+    var channel: String? = nil
     var id: String { "\(video.id)@\(seconds)" }
 }
 
@@ -254,7 +364,8 @@ struct VideoPlayerSheet: View {
                 Section {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(item.video.t).font(.headline)
-                        Text(item.video.t.hasPrefix(item.video.kind.label) ? item.video.dateLabel : "\(item.video.kind.label) · \(item.video.dateLabel)")
+                        Text(item.channel.map { "\($0) · \(item.video.dateLabel)" }
+                             ?? (item.video.t.hasPrefix(item.video.kind.label) ? item.video.dateLabel : "\(item.video.kind.label) · \(item.video.dateLabel)"))
                             .font(.subheadline).foregroundStyle(.secondary)
                         if let note = item.note { Text(note).font(.footnote).padding(.top, 2) }
                     }
@@ -262,7 +373,7 @@ struct VideoPlayerSheet: View {
                         Button { openURL(url) } label: { Label("Open in YouTube", systemImage: "arrow.up.right.square") }
                     }
                 } footer: {
-                    Text("From Australian Parliament House's YouTube channel. Playing a video connects to YouTube.")
+                    Text("From \(item.channel ?? "Australian Parliament House")'s YouTube channel. Playing a video connects to YouTube.")
                 }
             }
             .navigationTitle("Watch")

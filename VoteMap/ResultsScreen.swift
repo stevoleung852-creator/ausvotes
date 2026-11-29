@@ -61,6 +61,18 @@ struct ResultsScreen: View {
                         }
                         Text("Percentages are first-preference vote share.").font(.caption).foregroundStyle(.secondary)
                     }
+                    ForEach(store.debates(for: election.id)) { debate in
+                        Section {
+                            NavigationLink { DebateView(debate: debate) } label: {
+                                Label {
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(debate.title).font(.subheadline.weight(.semibold))
+                                        Text("\(debate.videos.count) videos · \(debate.host)").font(.caption).foregroundStyle(.secondary)
+                                    }
+                                } icon: { Image(systemName: "person.2.wave.2.fill").foregroundStyle(.red) }
+                            }
+                        }
+                    }
                 }
                 if let election {
                     let matches = filteredSeats(election)

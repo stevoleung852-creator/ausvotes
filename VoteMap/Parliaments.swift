@@ -58,7 +58,7 @@ struct ParliamentSeats: Identifiable {
     var votesNote: (text: String, icon: String, available: Bool) {
         switch jurisdiction {
         case .federal: ("Votes and policies", "checklist", true)
-        case .nsw, .vic, .qld: ("Latest votes", "list.bullet.rectangle", true)
+        case .nsw, .vic, .qld, .sa: ("Latest votes", "list.bullet.rectangle", true)
         default: ("Votes not available yet", "clock", false)
         }
     }
@@ -575,7 +575,7 @@ struct ParliamentsScreen: View {
                         }
                     }
                 }
-                Text("Seats from each parliament's latest election. Votes come from They Vote For You and Parliament House (Federal), the NSW Parliament's Hansard, the Parliament of Victoria's minutes and the Queensland Parliament's Record of Proceedings.")
+                Text("Seats from each parliament's latest election. Votes come from They Vote For You and Parliament House (Federal), the NSW Parliament's Hansard, the Parliament of Victoria's minutes, the Queensland Parliament's Record of Proceedings and the Parliament of South Australia's minutes.")
                     .font(.footnote).foregroundStyle(.secondary)
                     .padding(.top, 4)
             }

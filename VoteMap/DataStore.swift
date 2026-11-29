@@ -107,6 +107,9 @@ final class DataStore {
         if vicVotes == nil {
             vicVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-vic.json", as: PolicyData.self) }.value
         }
+        if saVotes == nil {
+            saVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-sa.json", as: PolicyData.self) }.value
+        }
         if qldVotes == nil {
             qldVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-qld.json", as: PolicyData.self) }.value
         }
@@ -120,6 +123,9 @@ final class DataStore {
     private(set) var photos = MemberPhotos(nil)
     /// Parliament House's YouTube recordings (since March 2024).
     private(set) var videos = VideoLibrary(nil)
+    /// Election debates (official broadcaster uploads), built by tools/build_debates.py.
+    private(set) var debates: [Debate] = DataStore.loadNewest("debates.json", as: DebateData.self)?.debates ?? []
+    func debates(for electionID: String) -> [Debate] { debates.filter { $0.election == electionID } }
     /// Premiers, chief ministers and prime ministers since 2005, by jurisdiction id.
     private(set) var leaders: [String: [Leader]] = DataStore.loadNewest("leaders.json", as: [String: [Leader]].self) ?? [:]
 
@@ -149,6 +155,8 @@ final class DataStore {
     private(set) var vicVotes: PolicyData?
     /// Queensland Parliament votes (its Record of Proceedings), in the same shape.
     private(set) var qldVotes: PolicyData?
+    /// South Australian Parliament votes (its official minutes), in the same shape.
+    private(set) var saVotes: PolicyData?
 
     /// A state parliament's votes, where the app has them.
     func stateVotes(_ j: Jurisdiction) -> PolicyData? {
@@ -156,6 +164,7 @@ final class DataStore {
         case .nsw: nswVotes
         case .vic: vicVotes
         case .qld: qldVotes
+        case .sa: saVotes
         default: nil
         }
     }
@@ -208,12 +217,15 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "photos.json", "videos.json", "leaders.json"])) ?? []
+        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "photos.json", "videos.json", "debates.json", "leaders.json"])) ?? []
         if updated.contains("votes-nsw.json") {
             nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value
         }
         if updated.contains("votes-vic.json") {
             vicVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-vic.json", as: PolicyData.self) }.value
+        }
+        if updated.contains("votes-sa.json") {
+            saVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-sa.json", as: PolicyData.self) }.value
         }
         if updated.contains("votes-qld.json") {
             qldVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-qld.json", as: PolicyData.self) }.value
@@ -225,6 +237,9 @@ final class DataStore {
             policyData = await Task.detached(priority: .userInitiated) { DataStore.loadPolicies() }.value
         }
         if updated.contains("photos.json") { await loadPhotos() }
+        if updated.contains("debates.json") {
+            debates = Self.loadNewest("debates.json", as: DebateData.self)?.debates ?? debates
+        }
         if updated.contains("videos.json") {
             videos = VideoLibrary(await Task.detached(priority: .utility) {
                 DataStore.loadNewest("videos.json", as: VideoData.self)

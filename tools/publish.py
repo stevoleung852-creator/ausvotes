@@ -94,6 +94,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_qld_divisions.py")])
         if r.returncode:
             print("fetch_qld_divisions.py failed; keeping the previous Queensland votes")
+        # South Australian Parliament votes (its official minutes). Same: keep the last copy if it's down.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_sa_divisions.py")])
+        if r.returncode:
+            print("fetch_sa_divisions.py failed; keeping the previous South Australian votes")
         # Which bills became law (Federal Register of Legislation). Same: keep the last list if it's down.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_acts.py")])
         if r.returncode:
@@ -103,6 +107,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_youtube.py")])
         if r.returncode:
             print("fetch_youtube.py failed; keeping the previous video list")
+        # Election debates from the hand-picked list in tools/debates.json (titles and lengths from YouTube).
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_debates.py")])
+        if r.returncode:
+            print("build_debates.py failed; keeping the previous debates")
 
     SITE.mkdir(parents=True, exist_ok=True)
     manifest = {"version": 1, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "files": {}}
@@ -143,6 +151,12 @@ def main():
         entry.update(kind="votes", updated=qld["fetched"])
         manifest["files"]["votes-qld.json"] = entry
         print(f"Queensland votes: {len(qld['latestVotes'])}")
+    sa = bd.build_sa_votes()
+    if sa:
+        entry = write_json("votes-sa.json", sa)
+        entry.update(kind="votes", updated=sa["fetched"])
+        manifest["files"]["votes-sa.json"] = entry
+        print(f"South Australian votes: {len(sa['latestVotes'])}")
 
     if "--fetch-policies" in args:   # leaders first: their photos are picked up just below
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_leaders.py")])
@@ -166,6 +180,13 @@ def main():
         (SITE / "videos.json").write_bytes(data)
         manifest["files"]["videos.json"] = {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
                                             "kind": "videos"}
+
+    debates = BUNDLED / "debates.json"
+    if debates.exists():
+        data = debates.read_bytes()
+        (SITE / "debates.json").write_bytes(data)
+        manifest["files"]["debates.json"] = {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
+                                             "kind": "debates"}
 
     photos = BUNDLED / "photos.json"
     if photos.exists():

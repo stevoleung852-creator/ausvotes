@@ -146,23 +146,29 @@ struct PolicyVote: Codable, Identifiable {
         switch house { case "senate": "Senate"; case "assembly": "Assembly"; case "council": "Council"; default: "House" }
     }
     var houseName: String {
-        let state = source == "vic" ? "Victorian " : source == "qld" ? "Queensland " : "NSW "
+        let state = source == "vic" ? "Victorian " : source == "qld" ? "Queensland " : source == "sa" ? "SA " : "NSW "
         switch house {
         case "senate": return "Senate"
-        case "assembly": return state + "Legislative Assembly"
+        case "assembly": return state + (source == "sa" ? "House of Assembly" : "Legislative Assembly")
         case "council": return state + "Legislative Council"
         default: return "House of Representatives"
         }
     }
-    var isState: Bool { source == "nsw" || source == "vic" || source == "qld" }
+    var isState: Bool { source == "nsw" || source == "vic" || source == "qld" || source == "sa" }
     /// The state parliament this vote was in, for wording ("NSW", "Victorian", "Queensland").
-    var stateAdjective: String { source == "vic" ? "Victorian" : source == "qld" ? "Queensland" : "NSW" }
+    var stateAdjective: String {
+        switch source { case "vic": "Victorian"; case "qld": "Queensland"; case "sa": "South Australian"; default: "NSW" }
+    }
 
     var url: URL? {
         if source == "nsw", let h = hansard {
             return URL(string: "https://www.parliament.nsw.gov.au/Hansard/Pages/HansardResult.aspx#/docid/'\(h)'")
         }
         if source == "vic" || source == "qld", let h = hansard { return URL(string: h) }   // the day's official record
+        if source == "sa" {   // the papers' listing pages (their files have no lasting address)
+            return URL(string: house == "council" ? "https://www.parliament.sa.gov.au/en/Legislative-Council/Minutes-of-the-Proceedings"
+                                                  : "https://www.parliament.sa.gov.au/en/House-of-Assembly/Votes-and-Proceedings")
+        }
         return isFromAPH ? URL(string: "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions")
                   : URL(string: "https://theyvoteforyou.org.au/divisions/\(house)/\(date)/\(number)")
     }
@@ -902,6 +908,9 @@ private struct StateVotesSections: View {
     @Binding var selected: Int?
 
     private var footer: String {
+        if parliament == .sa {
+            return "Every recorded vote in the House of Assembly and Legislative Council, from the Parliament of South Australia's official minutes (Votes and Proceedings, and Minutes of the Proceedings). Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally."
+        }
         if parliament == .qld {
             return "Every recorded vote in the Legislative Assembly (Queensland's only house of parliament), from the Queensland Parliament's Record of Proceedings. Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally."
         }
@@ -915,7 +924,7 @@ private struct StateVotesSections: View {
         if let data, let latest = data.latestVotes, let newest = latest.first {
             Section {
                 let label = LatestVotesRow(count: latest.count, newest: newest,
-                                           title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament == .qld ? "Queensland" : parliament.shortLabel) Parliament")
+                                           title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament == .qld ? "Queensland" : parliament == .sa ? "South Australian" : parliament.shortLabel) Parliament")
                 if wide {
                     Button { selected = LatestVotesView.selectionID } label: {
                         HStack {

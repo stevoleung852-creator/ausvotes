@@ -1,0 +1,66 @@
+{
+  "_about": "Election debates for the app's Watch page: official uploads by the broadcasters that aired them (or other news networks reporting on them). Add an election's videos here; tools/build_debates.py fills in titles, channels and lengths from YouTube.",
+  "debates": [
+    {
+      "election": "vic-2026",
+      "title": "Victorian leaders' debate (People's Forum)",
+      "date": "2026-11-17",
+      "host": "News24 and the Herald Sun",
+      "note": "Four-way debate between the Labor, Liberal, Greens and One Nation leaders. The broadcasters haven't posted the full debate on YouTube, so these are their official segments.",
+      "videos": [
+        {
+          "id": "XAqOrCcVWes",
+          "part": "segment"
+        },
+        {
+          "id": "DM2eoXENZ7E",
+          "part": "segment"
+        },
+        {
+          "id": "ECrtODA5mjA",
+          "part": "segment"
+        },
+        {
+          "id": "c8CEHab8FmY",
+          "part": "segment"
+        },
+        {
+          "id": "NRPp5OsqiLM",
+          "part": "segment"
+        },
+        {
+          "id": "LsC_-qyfyfQ",
+          "part": "closing"
+        },
+        {
+          "id": "2cYaUpN4Xl0",
+          "part": "closing"
+        },
+        {
+          "id": "n1507fT0QxY",
+          "part": "closing"
+        },
+        {
+          "id": "0wiIn0cuDAI",
+          "part": "closing"
+        },
+        {
+          "id": "g6GmuP0uO9g",
+          "part": "analysis"
+        },
+        {
+          "id": "CCNXxMJaoa8",
+          "part": "report"
+        },
+        {
+          "id": "fGtuz5K_T5s",
+          "part": "report"
+        },
+        {
+          "id": "SAo5Bvgj69s",
+          "part": "report"
+        }
+      ]
+    }
+  ]
+}
