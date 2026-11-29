@@ -1,4 +1,5 @@
 # Rebuilds the VoteMap data site and publishes it to GitHub Pages.
+#  - on every push of tools, data or this file (GitHub's schedule is often hours late)
 #  - every 10 minutes: re-check the RBA cash rate (one page) and, while a count is live, the Victorian count
 #    from the VEC (one fetch serves every app user)
 #  - daily (03:00 Melbourne time): also refresh voting records, Hansard, MP photos (Wikimedia Commons)
@@ -10,6 +11,15 @@
 name: Update data
 
 on:
+  # Rebuild straight away when code or data is pushed: GitHub's schedule below often runs hours late.
+  # (The bot's own commits below don't retrigger this: pushes made with the workflow token never do.)
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "data-raw/**"
+      - "VoteMap/Resources/Data/**"
+      - ".github/workflows/update-data.yml"
   schedule:
     - cron: "*/10 * * * *"
     - cron: "0 16 * * *"   # 16:00 UTC = 03:00 AEDT
