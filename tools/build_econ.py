@@ -201,7 +201,7 @@ def rba_only():
     if not doc["cashRate"]["points"]:
         sys.exit("RBA page parsed to nothing; leaving economy.json unchanged.")
     if doc["cashRate"]["latest"] != before:
-        OUT.write_text(json.dumps(doc, separators=(",", ":")))
+        OUT.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
         print(f"cash rate changed: {before} -> {doc['cashRate']['latest']}")
     else:
         print(f"cash rate unchanged: {before}")
@@ -227,7 +227,9 @@ def main():
             "insolvencies": "ASIC Insolvency Statistics Series 1 (historical table Sept 2022 and current release)",
         },
     }
-    OUT.write_text(json.dumps(doc, separators=(",", ":")))
+    if OUT.exists():   # added by build_indicators.py; keep them
+        doc["indicators"] = json.loads(OUT.read_text()).get("indicators", [])
+    OUT.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
     cr, mi, ins = doc["cashRate"], doc["migration"]["years"], doc["insolvencies"]["years"]
     print(f"cash rate: {len(cr['points'])} points, latest {cr['latest']}")
     print(f"unemployment: {len(doc['unemployment']['points'])} months, latest {doc['unemployment']['latest']}")

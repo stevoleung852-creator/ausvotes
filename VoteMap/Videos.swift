@@ -159,7 +159,7 @@ struct WatchScreen: View {
                                         .background(filter == f ? Color.accentColor : Color.secondary.opacity(0.15), in: .capsule)
                                         .foregroundStyle(filter == f ? .white : .primary)
                                 }
-                                .buttonStyle(.plain)
+                                .buttonStyle(.borderless)
                                 .accessibilityAddTraits(filter == f ? .isSelected : [])
                             }
                         }

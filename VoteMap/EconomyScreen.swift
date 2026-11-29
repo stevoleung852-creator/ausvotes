@@ -34,6 +34,73 @@ struct EconomyData: Codable {
     let insolvencies: Insolvencies
     let built: String
     let sources: [String: String]
+    /// Further indicators (inflation, wages, housing, jobs, GDP, budget, dollar, trade), built by
+    /// tools/build_indicators.py. Optional so older data files still load.
+    let indicators: [Indicator]?
+
+    func indicator(_ id: String?) -> Indicator? { id.flatMap { id in indicators?.first { $0.id == id } } }
+
+    /// A time series with what it means and where it's from.
+    struct Indicator: Codable, Identifiable {
+        struct Point: Codable {
+            let date: String
+            let value: Double
+            /// Second figure for the readout, e.g. the budget balance in $bn alongside % of GDP.
+            let extra: Double?
+            init(from decoder: Decoder) throws {
+                var c = try decoder.unkeyedContainer()
+                date = try c.decode(String.self)
+                value = try c.decode(Double.self)
+                extra = c.isAtEnd ? nil : try c.decodeIfPresent(Double.self)
+            }
+            func encode(to encoder: Encoder) throws {
+                var c = encoder.unkeyedContainer()
+                try c.encode(date); try c.encode(value)
+                if let extra { try c.encode(extra) }
+            }
+        }
+        let id: String
+        let group: String
+        let title: String
+        let chip: String
+        let prefix: String?
+        let suffix: String?
+        let decimals: Int
+        /// "average" over each PM's time, or "change" from the start to the end of it.
+        let mode: String
+        /// M, Q or FY.
+        let freq: String
+        /// "bars" for financial-year figures, otherwise a line.
+        let style: String?
+        /// Another indicator drawn as a dashed line for comparison (wages against inflation).
+        let compare: String?
+        let compareLabel: String?
+        let unitLabel: String?
+        let extraLabel: String?
+        let subtitle: String
+        let context: String
+        let source: String
+        let points: [Point]
+
+        func format(_ v: Double) -> String {
+            (v < 0 ? "-" : "") + (prefix ?? "") + String(format: "%.\(decimals)f", abs(v)) + (suffix ?? "")
+        }
+        /// Short form for the chart's axis.
+        func axis(_ v: Double, step: Double) -> String {
+            let short = (suffix ?? "").replacingOccurrences(of: "% of GDP", with: "%").replacingOccurrences(of: " US¢", with: "¢")
+            let d = (v * 100).rounded() / 100 == v.rounded() ? 0 : ((v * 10).rounded() == v * 10 ? 1 : 2)
+            return (v < 0 ? "-" : "") + (prefix ?? "") + String(format: "%.\(d)f", abs(v)) + short
+        }
+        /// "2024–25", "Sep 2026", "Oct 2026".
+        func label(_ p: Point) -> String {
+            if freq == "FY", let y = Int(p.date.prefix(4)) { return "\(y - 1)–\(String(y).suffix(2))" }
+            return monthYear(p.date)
+        }
+        /// When a point counts for: a financial year counts under whoever held office mid-year.
+        func when(_ p: Point) -> Date {
+            freq == "FY" ? isoDate(p.date).addingTimeInterval(-182 * 86_400) : isoDate(p.date)
+        }
+    }
 }
 
 private func isoDate(_ s: String) -> Date {
@@ -54,44 +121,94 @@ private func compact(_ n: Int) -> String {
 
 // MARK: - Screen
 
+/// One thing the Economy page can show: the original four, or any indicator in the data.
+struct EconomyItem: Identifiable, Hashable {
+    let id: String
+    let chip: String
+    let title: String
+    let group: String
+}
+
+/// Which indicators show, in what order (same idea as Customise Home). Comma-separated ids.
+enum EconomyLayout {
+    static let orderKey = "economy.order"
+    static let hiddenKey = "economy.hidden"
+    static let builtIns: [EconomyItem] = [
+        .init(id: "cashRate", chip: "Cash rate", title: "RBA cash rate", group: "Cost of living"),
+        .init(id: "unemployment", chip: "Unemployment", title: "Unemployment rate", group: "Jobs and growth"),
+        .init(id: "migration", chip: "Migration", title: "Net overseas migration", group: "Population and business"),
+        .init(id: "insolvencies", chip: "Insolvencies", title: "Company insolvencies", group: "Population and business"),
+    ]
+    static let defaultOrder = ["cashRate", "inflation", "wages", "unemployment", "mortgage", "rents", "homePrices",
+                               "approvals", "employment", "participation", "underemployment", "gdp", "gdpPerPerson",
+                               "budget", "debt", "aud", "trade", "migration", "insolvencies"]
+    static let groupOrder = ["Cost of living", "Housing", "Jobs and growth", "Government finances", "Money and trade",
+                             "Population and business"]
+
+    static func all(_ data: EconomyData) -> [EconomyItem] {
+        var items = builtIns.filter { $0.id != "unemployment" || data.unemployment != nil }
+        items += (data.indicators ?? []).map { EconomyItem(id: $0.id, chip: $0.chip, title: $0.title, group: $0.group) }
+        let rank = Dictionary(uniqueKeysWithValues: defaultOrder.enumerated().map { ($1, $0) })
+        return items.sorted { (rank[$0.id] ?? 999) < (rank[$1.id] ?? 999) }
+    }
+    static func ordered(_ data: EconomyData, order: String) -> [EconomyItem] {
+        let all = all(data)
+        var out = HomeLayout.ids(order).compactMap { id in all.first { $0.id == id } }
+        out += all.filter { !out.contains($0) }
+        return out
+    }
+    static func visible(_ data: EconomyData, order: String, hidden: String) -> [EconomyItem] {
+        let h = Set(HomeLayout.ids(hidden))
+        return ordered(data, order: order).filter { !h.contains($0.id) }
+    }
+}
+
 struct EconomyScreen: View {
     var embedded = false
     @Environment(DataStore.self) private var store
-    @State private var indicator: Indicator = .cashRate
+    @AppStorage(EconomyLayout.orderKey) private var order = ""
+    @AppStorage(EconomyLayout.hiddenKey) private var hidden = ""
+    @State private var selected = "cashRate"
+    @State private var customising = false
+    @State private var fullScreen: EconomyItem?
     @Environment(\.horizontalSizeClass) private var sizeClass
-
-    enum Indicator: String, CaseIterable, Identifiable {
-        case cashRate = "Rates", unemployment = "Jobs", migration = "Migration", insolvencies = "Insolvencies"
-        var id: String { rawValue }
-    }
 
     var body: some View {
         StackRoot(embedded: embedded) {
             Group {
                 if let data = store.economyData {
-                    if sizeClass == .regular {
-                        // Wide screens (iPad, unfolded iPhone Duo): chart on the left, the prime-minister
-                        // breakdown on the right, half each (on the Duo the split sits on the fold).
-                        GeometryReader { geo in
-                            let total = geo.size.width + geo.safeAreaInsets.leading + geo.safeAreaInsets.trailing
-                            HStack(spacing: 0) {
-                                List {
-                                    chartSection(data)
-                                    keepInMindSection(data)
+                    let items = EconomyLayout.visible(data, order: order, hidden: hidden)
+                    if let item = items.first(where: { $0.id == selected }) ?? items.first {
+                        if sizeClass == .regular {
+                            // Wide screens (iPad, unfolded iPhone Duo): chart on the left, the prime-minister
+                            // breakdown on the right, half each (on the Duo the split sits on the fold).
+                            GeometryReader { geo in
+                                let total = geo.size.width + geo.safeAreaInsets.leading + geo.safeAreaInsets.trailing
+                                HStack(spacing: 0) {
+                                    List {
+                                        chartSection(data, item, items)
+                                        keepInMindSection(data, item)
+                                    }
+                                    // Breathing room either side of the divider (the Duo's fold).
+                                    .contentMargins(.trailing, 24, for: .scrollContent)
+                                    List { byPMSection(data, item) }
+                                        .contentMargins(.leading, 24, for: .scrollContent)
+                                        .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
+                                        .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
                                 }
-                                // Breathing room either side of the divider (the Duo's fold).
-                                .contentMargins(.trailing, 24, for: .scrollContent)
-                                List { byPMSection(data) }
-                                    .contentMargins(.leading, 24, for: .scrollContent)
-                                    .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
-                                    .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
+                            }
+                        } else {
+                            List {
+                                chartSection(data, item, items)
+                                byPMSection(data, item)
+                                keepInMindSection(data, item)
                             }
                         }
                     } else {
-                        List {
-                            chartSection(data)
-                            byPMSection(data)
-                            keepInMindSection(data)
+                        ContentUnavailableView {
+                            Label("No indicators chosen", systemImage: "chart.line.uptrend.xyaxis")
+                        } actions: {
+                            Button("Choose indicators") { customising = true }
                         }
                     }
                 } else {
@@ -103,101 +220,128 @@ struct EconomyScreen: View {
             .refreshable { await store.refreshEconomy() }
             .navigationTitle("Economy")
             .navigationBarTitleDisplayMode(.inline)
-        }
-    }
-
-    @ViewBuilder
-    private func chartSection(_ data: EconomyData) -> some View {
-        Section {
-            Picker("Indicator", selection: $indicator) {
-                ForEach(Indicator.allCases.filter { $0 != .unemployment || data.unemployment != nil }) {
-                    Text($0.rawValue).tag($0)
+            .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    Button { customising = true } label: { Label("Customise", systemImage: "slider.horizontal.3") }
+                        .disabled(store.economyData == nil)
                 }
             }
-            .pickerStyle(.segmented)
-            switch indicator {
-            case .cashRate: CashRateChart(data: data)
-            case .unemployment:
-                if let u = data.unemployment { UnemploymentChart(data: u, terms: data.terms) }
-            case .migration: YearBars(years: data.migration.years, terms: data.terms, unit: "people")
-            case .insolvencies: YearBars(years: data.insolvencies.years, terms: data.terms, unit: "companies")
+            .fullScreenCover(item: $fullScreen) { item in
+                if let data = store.economyData { EconomyFullScreen(data: data, item: item) }
             }
-            PartyKey()
+            .sheet(isPresented: $customising) {
+                if let data = store.economyData {
+                    CustomiseEconomyView(all: EconomyLayout.all(data), order: $order, hidden: $hidden)
+                }
+            }
+        }
+    }
+
+    // MARK: Sections
+
+    @ViewBuilder
+    private func chartSection(_ data: EconomyData, _ item: EconomyItem, _ items: [EconomyItem]) -> some View {
+        Section {
+            ScrollViewReader { proxy in
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(items) { i in
+                            Button { withAnimation { selected = i.id } } label: {
+                                Text(i.chip)
+                                    .font(.subheadline.weight(.medium))
+                                    .padding(.horizontal, 14).padding(.vertical, 7)
+                                    .background(i.id == item.id ? Color.accentColor : Color.secondary.opacity(0.15), in: .capsule)
+                                    .foregroundStyle(i.id == item.id ? .white : .primary)
+                            }
+                            .buttonStyle(.borderless)
+                            .id(i.id)
+                            .accessibilityAddTraits(i.id == item.id ? .isSelected : [])
+                        }
+                    }
+                }
+                .onAppear { proxy.scrollTo(item.id, anchor: .center) }
+            }
+            .listRowInsets(EdgeInsets(top: 8, leading: 12, bottom: 8, trailing: 12))
+            economyChart(data, item)
+            HStack {
+                PartyKey()
+                Spacer(minLength: 8)
+                Button { fullScreen = item } label: {
+                    Label("Full screen", systemImage: "arrow.up.left.and.arrow.down.right")
+                        .labelStyle(.iconOnly).font(.body.weight(.semibold))
+                }
+                .buttonStyle(.borderless)
+                .accessibilityLabel("Show \(item.title) full screen")
+            }
             PressHint()
         } header: {
-            Text(title).textCase(nil).font(.headline).foregroundStyle(.primary)
+            Text(item.title).textCase(nil).font(.headline).foregroundStyle(.primary)
         } footer: {
-            Text(subtitle(data))
+            Text(subtitle(data, item))
         }
     }
 
     @ViewBuilder
-    private func byPMSection(_ data: EconomyData) -> some View {
+    private func byPMSection(_ data: EconomyData, _ item: EconomyItem) -> some View {
         Section("By prime minister") {
-            switch indicator {
-            case .cashRate: RateMovesByPM(data: data)
-            case .unemployment:
+            switch item.id {
+            case "cashRate": RateMovesByPM(data: data)
+            case "unemployment":
                 if let u = data.unemployment { UnemploymentByPM(data: u, terms: data.terms) }
-            case .migration: AveragesByPM(years: data.migration.years, terms: data.terms, perYear: "people a year")
-            case .insolvencies: AveragesByPM(years: data.insolvencies.years, terms: data.terms, perYear: "a year")
+            case "migration": AveragesByPM(years: data.migration.years, terms: data.terms, perYear: "people a year")
+            case "insolvencies": AveragesByPM(years: data.insolvencies.years, terms: data.terms, perYear: "a year")
+            default:
+                if let ind = data.indicator(item.id) { IndicatorByPM(ind: ind, terms: data.terms) }
             }
         }
     }
 
     @ViewBuilder
-    private func keepInMindSection(_ data: EconomyData) -> some View {
+    private func keepInMindSection(_ data: EconomyData, _ item: EconomyItem) -> some View {
         Section {
-            Text(context).font(.footnote)
-            Text("Source: \(source(data))").font(.caption).foregroundStyle(.secondary)
+            Text(context(data, item)).font(.footnote)
+            Text("Source: \(source(data, item))").font(.caption).foregroundStyle(.secondary)
         } header: {
             Text("Keep in mind")
         }
     }
 
-    private var title: String {
-        switch indicator {
-        case .cashRate: "RBA cash rate"
-        case .unemployment: "Unemployment rate"
-        case .migration: "Net overseas migration"
-        case .insolvencies: "Company insolvencies"
-        }
-    }
-
-    private func subtitle(_ d: EconomyData) -> String {
-        switch indicator {
-        case .cashRate:
+    private func subtitle(_ d: EconomyData, _ item: EconomyItem) -> String {
+        switch item.id {
+        case "cashRate":
             return "The Reserve Bank's official cash rate target since 2006, shaded by the party in government. Now \(String(format: "%.2f", d.cashRate.latest.rate))% (since \(monthYear(d.cashRate.latest.date)))."
-        case .unemployment:
+        case "unemployment":
             guard let u = d.unemployment else { return "" }
             return "Share of people in the labour force who are out of work and looking for a job, each month since 2006 (seasonally adjusted), shaded by the party in government. Now \(String(format: "%.1f", u.latest.rate))% (\(monthYear(u.latest.date)))."
-        case .migration:
+        case "migration":
             return "People arriving to live in Australia minus people leaving, per financial year (July–June). Latest 12 months to \(monthYear(d.migration.latest12m.to)): \(d.migration.latest12m.value.formatted())."
-        case .insolvencies:
+        case "insolvencies":
             let partial = d.insolvencies.years.last?.partialMonths.map { " The last bar is only \($0) months so far." } ?? ""
             return "Companies entering external administration for the first time, per financial year.\(partial)"
+        default:
+            guard let ind = d.indicator(item.id), let last = ind.points.last else { return "" }
+            return "\(ind.subtitle) Latest: \(ind.format(last.value))\(ind.unitLabel.map { " \($0)" } ?? "") (\(ind.label(last)))."
         }
     }
 
-    private var context: String {
-        switch indicator {
-        case .cashRate:
+    private func context(_ d: EconomyData, _ item: EconomyItem) -> String {
+        switch item.id {
+        case "cashRate":
             "The Reserve Bank sets interest rates independently of the government, responding to inflation, wages, jobs and world conditions. Government spending is one input among many, so a rise or cut under a prime minister doesn't mean they caused it."
-        case .unemployment:
+        case "unemployment":
             "Unemployment moves with the world economy, interest rates and events like the 2008 financial crisis and COVID, as well as government policy. The ABS updates it every month and revises recent months slightly. Someone counts as unemployed only if they have no paid work and are actively looking."
-        case .migration:
+        case "migration":
             "Much of net overseas migration — students, New Zealand citizens, returning Australians, visa processing times, and world events like COVID — sits outside the government's annual planning caps. Each year is shown under the party in office for most of it. Recent years are subject to ABS revision."
-        case .insolvencies:
+        case "insolvencies":
             "Insolvencies follow the economy, interest rates and tax enforcement. COVID support and a pause on tax-debt recovery held numbers down in 2020–22, so part of the later rise is catch-up. Australia also has far more registered companies now (about 3.5 million vs 2 million in 2012), so the share failing has not risen as much as the count."
+        default:
+            d.indicator(item.id)?.context ?? ""
         }
     }
 
-    private func source(_ d: EconomyData) -> String {
-        switch indicator {
-        case .cashRate: d.sources["cashRate"] ?? ""
-        case .unemployment: d.sources["unemployment"] ?? ""
-        case .migration: d.sources["migration"] ?? ""
-        case .insolvencies: d.sources["insolvencies"] ?? ""
-        }
+    private func source(_ d: EconomyData, _ item: EconomyItem) -> String {
+        if let ind = d.indicator(item.id) { return ind.source }
+        return d.sources[item.id] ?? ""
     }
 }
 
@@ -217,6 +361,9 @@ private struct PartyKey: View {
 // MARK: - Charts
 
 private struct CashRateChart: View {
+    @Environment(\.econChartHeight) private var chartHeight
+    @Environment(\.econPMLabels) private var pmLabels
+    @Environment(\.econChartWidth) private var chartWidth
     let data: EconomyData
     @State private var selected: Date?
 
@@ -235,6 +382,11 @@ private struct CashRateChart: View {
                 RectangleMark(xStart: .value("From", max(isoDate(t.start), isoDate("2006-01-01"))),
                               xEnd: .value("To", t.end.map(isoDate) ?? end))
                     .foregroundStyle(t.party.color.opacity(0.18))
+                    .annotation(position: .overlay, alignment: .top) {
+                        if pmLabels {
+                            PMLabel(name: t.pm, width: termWidth(t, from: isoDate("2006-01-01"), to: end, chartWidth: chartWidth))
+                        }
+                    }
             }
             ForEach(Array(points.enumerated()), id: \.offset) { _, p in
                 LineMark(x: .value("Date", p.0), y: .value("Cash rate", p.1))
@@ -269,13 +421,16 @@ private struct CashRateChart: View {
         .chartXAxis { AxisMarks(values: .stride(by: .year, count: 4)) { _ in
             AxisGridLine(); AxisValueLabel(format: .dateTime.year())
         } }
-        .frame(height: 240)
+        .frame(height: chartHeight)
         .padding(.top, 4)
         .accessibilityLabel("Cash rate from \(data.cashRate.points.first?.rate ?? 0)% in 2006 to \(data.cashRate.latest.rate)% now")
     }
 }
 
 private struct YearBars: View {
+    @Environment(\.econChartHeight) private var chartHeight
+    @Environment(\.econPMLabels) private var pmLabels
+    @Environment(\.econChartWidth) private var chartWidth
     let years: [EconomyData.YearValue]
     let terms: [EconomyData.Term]
     let unit: String
@@ -284,7 +439,7 @@ private struct YearBars: View {
     /// Fit the bars with a little headroom for the labels (and include negatives only if any).
     private var yDomain: ClosedRange<Int> {
         let lo = years.map(\.value).min() ?? 0, hi = years.map(\.value).max() ?? 1
-        return min(0, Int(Double(lo) * 1.3))...Int(Double(hi) * 1.12)
+        return min(0, Int(Double(lo) * 1.3))...Int(Double(hi) * (pmLabels ? 1.25 : 1.12))
     }
 
     var body: some View {
@@ -299,6 +454,16 @@ private struct YearBars: View {
                             Text(compact(y.value)).font(.system(size: 9, weight: .semibold)).foregroundStyle(.secondary)
                         }
                     }
+            }
+            if pmLabels {
+                let top = Int(Double(years.map(\.value).max() ?? 1) * 1.1)
+                ForEach(pmRuns(years.map { (label: $0.fy, pm: $0.pm) }), id: \.label) { run in
+                    PointMark(x: .value("Year", run.label), y: .value(unit, top))
+                        .opacity(0)
+                        .annotation(position: .overlay) {
+                            PMLabel(name: run.pm, width: chartWidth * CGFloat(run.count) / CGFloat(max(years.count, 1)))
+                        }
+                }
             }
             if let fy = selected, let y = years.first(where: { $0.fy == fy }) {
                 RuleMark(x: .value("Year", fy))
@@ -326,7 +491,7 @@ private struct YearBars: View {
             AxisGridLine(); AxisValueLabel { if let d = v.as(Int.self) { Text(compact(d)) } }
         } }
         .chartYScale(domain: yDomain)
-        .frame(height: 240)
+        .frame(height: chartHeight)
         .padding(.top, 4)
     }
 }
@@ -418,6 +583,9 @@ private struct AveragesByPM: View {
 // MARK: - Unemployment
 
 private struct UnemploymentChart: View {
+    @Environment(\.econChartHeight) private var chartHeight
+    @Environment(\.econPMLabels) private var pmLabels
+    @Environment(\.econChartWidth) private var chartWidth
     let data: EconomyData.Unemployment
     let terms: [EconomyData.Term]
     @State private var selected: Date?
@@ -433,6 +601,11 @@ private struct UnemploymentChart: View {
                 RectangleMark(xStart: .value("From", max(isoDate(t.start), isoDate("2006-01-01"))),
                               xEnd: .value("To", t.end.map(isoDate) ?? end))
                     .foregroundStyle(t.party.color.opacity(0.18))
+                    .annotation(position: .overlay, alignment: .top) {
+                        if pmLabels {
+                            PMLabel(name: t.pm, width: termWidth(t, from: isoDate("2006-01-01"), to: end, chartWidth: chartWidth))
+                        }
+                    }
             }
             ForEach(data.points, id: \.date) { p in
                 LineMark(x: .value("Month", isoDate(p.date)), y: .value("Unemployment", p.rate))
@@ -465,7 +638,7 @@ private struct UnemploymentChart: View {
         .chartXAxis { AxisMarks(values: .stride(by: .year, count: 4)) { _ in
             AxisGridLine(); AxisValueLabel(format: .dateTime.year())
         } }
-        .frame(height: 240)
+        .frame(height: chartHeight)
         .padding(.top, 4)
         .accessibilityLabel("Unemployment rate from \(data.points.first?.rate ?? 0)% in 2006 to \(data.latest.rate)% now")
     }
@@ -497,5 +670,410 @@ private struct UnemploymentByPM: View {
         }
         Text("Rate at the start and end of each term (or the latest month). Howard's covers 2006–07 only.")
             .font(.caption).foregroundStyle(.secondary)
+    }
+}
+
+
+// MARK: - Any indicator
+
+private struct IndicatorChart: View {
+    @Environment(\.econChartHeight) private var chartHeight
+    @Environment(\.econPMLabels) private var pmLabels
+    @Environment(\.econChartWidth) private var chartWidth
+    let ind: EconomyData.Indicator
+    let terms: [EconomyData.Term]
+    let compare: EconomyData.Indicator?
+    @State private var selected: Date?
+    @State private var selectedYear: String?
+
+    private func term(at d: Date) -> EconomyData.Term? { terms.last { isoDate($0.start) <= d } }
+
+    var body: some View {
+        if ind.style == "bars" { bars } else { line }
+    }
+
+    // A line over time, shaded by the party in government, with an optional dashed comparison line.
+    private var line: some View {
+        let pts = ind.points.map { (isoDate($0.date), $0.value) }
+        let start = pts.first?.0 ?? isoDate("2006-01-01"), end = pts.last?.0 ?? .now
+        let cmp = (compare?.points ?? []).map { (isoDate($0.date), $0.value) }.filter { $0.0 >= start }
+        let values = pts.map(\.1) + cmp.map(\.1)
+        let lo = values.min() ?? 0, hi = values.max() ?? 1
+        let pad = max((hi - lo) * 0.08, 0.05)
+        let bottom = lo >= 0 && lo < (hi - lo) * 0.5 ? 0 : lo - pad
+        let step = niceStep((hi + pad - bottom) / 4)
+        let years = Calendar.current.dateComponents([.year], from: start, to: end).year ?? 10
+        return Chart {
+            ForEach(terms) { t in
+                let s = max(isoDate(t.start), start), e = t.end.map(isoDate) ?? end
+                if e > s {
+                    RectangleMark(xStart: .value("From", s), xEnd: .value("To", e))
+                        .foregroundStyle(t.party.color.opacity(0.18))
+                        .annotation(position: .overlay, alignment: .top) {
+                            if pmLabels { PMLabel(name: t.pm, width: termWidth(t, from: start, to: end, chartWidth: chartWidth)) }
+                        }
+                }
+            }
+            if lo < 0 { RuleMark(y: .value("Zero", 0)).foregroundStyle(.secondary.opacity(0.6)) }
+            ForEach(Array(cmp.enumerated()), id: \.offset) { _, p in
+                LineMark(x: .value("Date", p.0), y: .value("Value", p.1), series: .value("Series", "compare"))
+                    .foregroundStyle(.secondary)
+                    .lineStyle(StrokeStyle(lineWidth: 1.5, dash: [4, 3]))
+            }
+            ForEach(Array(pts.enumerated()), id: \.offset) { _, p in
+                LineMark(x: .value("Date", p.0), y: .value("Value", p.1), series: .value("Series", "main"))
+                    .foregroundStyle(.primary)
+                    .lineStyle(StrokeStyle(lineWidth: 2))
+            }
+            if let d = selected, let p = ind.points.last(where: { isoDate($0.date) <= d }) ?? ind.points.first {
+                let when = isoDate(p.date)
+                RuleMark(x: .value("Selected", when))
+                    .foregroundStyle(.secondary)
+                    .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                    .annotation(position: .topTrailing, spacing: 6,
+                                overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                        ChartReadout {
+                            Text(ind.label(p)).fontWeight(.semibold)
+                            Text("\(ind.format(p.value))\(ind.unitLabel.map { " \($0)" } ?? "")").monospacedDigit()
+                            if let c = compare, let cp = c.points.last(where: { isoDate($0.date) <= when }) {
+                                Text("\(ind.compareLabel ?? c.title) \(c.format(cp.value))").foregroundStyle(.secondary)
+                            }
+                            if let t = term(at: when) { ReadoutRow(color: t.party.color, label: "PM", value: t.pm) }
+                        }
+                    }
+                PointMark(x: .value("Selected", when), y: .value("Value", p.value))
+                    .symbolSize(40).foregroundStyle(.primary)
+            }
+        }
+        .pressAndHoldSelection($selected)
+        .chartYScale(domain: bottom...(hi + pad))
+        .chartYAxis { AxisMarks(values: .stride(by: step)) { v in
+            AxisGridLine(); AxisValueLabel { if let d = v.as(Double.self) { Text(ind.axis(d, step: step)) } }
+        } }
+        .chartXAxis { AxisMarks(values: .stride(by: .year, count: years > 10 ? 4 : 2)) { _ in
+            AxisGridLine(); AxisValueLabel(format: .dateTime.year())
+        } }
+        .frame(height: chartHeight)
+        .padding(.top, 4)
+        .overlay(alignment: .topLeading) {
+            if let c = compare {
+                HStack(spacing: 10) {
+                    Label(ind.chip, systemImage: "line.diagonal").foregroundStyle(.primary)
+                    Label(ind.compareLabel ?? c.title, systemImage: "line.diagonal").foregroundStyle(.secondary)
+                }
+                .font(.caption2).labelStyle(.titleAndIcon).padding(4)
+                .background(.thinMaterial, in: .rect(cornerRadius: 6))
+                .allowsHitTesting(false)
+            }
+        }
+        .accessibilityLabel("\(ind.title) from \(ind.format(ind.points.first?.value ?? 0)) to \(ind.format(ind.points.last?.value ?? 0))")
+    }
+
+    // A bar per financial year, coloured by the party in office for most of it.
+    private var bars: some View {
+        let lo = min(0, ind.points.map(\.value).min() ?? 0), hi = max(0, ind.points.map(\.value).max() ?? 1)
+        let pad = max((hi - lo) * (pmLabels ? 0.25 : 0.1), 0.5)
+        let step = niceStep((hi - lo + 2 * pad) / 4)
+        return Chart {
+            ForEach(Array(ind.points.enumerated()), id: \.offset) { i, p in
+                let label = ind.label(p)
+                BarMark(x: .value("Year", label), y: .value("Value", p.value))
+                    .foregroundStyle((term(at: ind.when(p))?.party.color ?? .gray))
+                    .opacity(selectedYear == nil || selectedYear == label ? 1 : 0.4)
+            }
+            if pmLabels {
+                ForEach(pmRuns(ind.points.map { (label: ind.label($0), pm: term(at: ind.when($0))?.pm ?? "") }), id: \.label) { run in
+                    PointMark(x: .value("Year", run.label), y: .value("Value", hi + pad * 0.5))
+                        .opacity(0)
+                        .annotation(position: .overlay) {
+                            PMLabel(name: run.pm, width: chartWidth * CGFloat(run.count) / CGFloat(max(ind.points.count, 1)))
+                        }
+                }
+            }
+            if let fy = selectedYear, let p = ind.points.first(where: { ind.label($0) == fy }) {
+                RuleMark(x: .value("Year", fy))
+                    .foregroundStyle(.clear)
+                    .annotation(position: .topTrailing, spacing: 6,
+                                overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                        ChartReadout {
+                            Text(fy).fontWeight(.semibold)
+                            Text(ind.format(p.value)).monospacedDigit()
+                            if let x = p.extra, let unit = ind.extraLabel {
+                                Text("\(x < 0 ? "-" : "")$\(String(format: "%.1f", abs(x)))\(unit.replacingOccurrences(of: "$", with: ""))")
+                                    .foregroundStyle(.secondary)
+                            }
+                            if let t = term(at: ind.when(p)) { ReadoutRow(color: t.party.color, label: "PM", value: t.pm) }
+                        }
+                    }
+            }
+        }
+        .pressAndHoldSelection($selectedYear)
+        .chartYScale(domain: (lo - pad)...(hi + pad))
+        .chartXAxis { AxisMarks { v in
+            if let s = v.as(String.self), let i = ind.points.firstIndex(where: { ind.label($0) == s }), i % 4 == 0 {
+                AxisValueLabel { Text(s) }
+            }
+        } }
+        .chartYAxis { AxisMarks(values: .stride(by: step)) { v in
+            AxisGridLine(); AxisValueLabel { if let d = v.as(Double.self) { Text(ind.axis(d, step: step)) } }
+        } }
+        .frame(height: chartHeight)
+        .padding(.top, 4)
+    }
+}
+
+/// 1, 2, 2.5 or 5 times a power of ten: tidy gridlines for any range.
+private func niceStep(_ raw: Double) -> Double {
+    guard raw > 0 else { return 1 }
+    let p = pow(10, floor(log10(raw)))
+    for m in [1.0, 2, 5, 10] where raw <= m * p { return m * p }
+    return 10 * p
+}
+
+/// Each prime minister's average, or the change from the start to the end of their time, newest first.
+private struct IndicatorByPM: View {
+    let ind: EconomyData.Indicator
+    let terms: [EconomyData.Term]
+
+    private func held(_ t: EconomyData.Term, _ d: Date) -> Bool {
+        d >= isoDate(t.start) && (t.end == nil || d < isoDate(t.end!))
+    }
+
+    var body: some View {
+        let first = ind.points.first.map(ind.when) ?? .now
+        ForEach(terms.reversed()) { t in
+            let inTerm = ind.points.filter { held(t, ind.when($0)) }
+            if ind.mode == "average" {
+                if !inTerm.isEmpty {
+                    let avg = inTerm.map(\.value).reduce(0, +) / Double(inTerm.count)
+                    PMRow(pm: t.pm, party: t.party, period: span(t, inTerm)) {
+                        VStack(alignment: .trailing, spacing: 1) {
+                            Text(ind.format(avg)).font(.subheadline.monospacedDigit().weight(.semibold))
+                            Text("average\(ind.unitLabel.map { " \($0)" } ?? "")").font(.caption2).foregroundStyle(.secondary)
+                        }
+                    }
+                }
+            } else if t.end.map(isoDate).map({ $0 > first }) ?? true,
+                      let a = ind.points.last(where: { ind.when($0) <= max(isoDate(t.start), first) }) ?? ind.points.first,
+                      let b = (t.end.map { end in ind.points.last { ind.when($0) < isoDate(end) } } ?? ind.points.last) {
+                let change = b.value - a.value
+                PMRow(pm: t.pm, party: t.party, period: span(t, inTerm)) {
+                    VStack(alignment: .trailing, spacing: 1) {
+                        Text("\(ind.format(a.value)) → \(ind.format(b.value))")
+                            .font(.subheadline.monospacedDigit().weight(.semibold))
+                        Text(abs(change) < pow(10, -Double(ind.decimals)) / 2 ? "no change"
+                             : "\(change > 0 ? "up" : "down") \(ind.format(abs(change)))")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        Text(ind.mode == "average"
+             ? "Average of the \(ind.freq == "FY" ? "financial years" : ind.freq == "Q" ? "quarters" : "months") while each was prime minister\(ind.freq == "FY" ? " (each year counted under whoever was in office for most of it)" : "")."
+             : "At the start and end of each term, or the latest figure. Terms before \(ind.points.first.map { ind.label($0) } ?? "the data starts") use the first figure available.")
+            .font(.caption).foregroundStyle(.secondary)
+    }
+
+    private func span(_ t: EconomyData.Term, _ pts: [EconomyData.Indicator.Point]) -> String {
+        guard ind.freq == "FY" else { return period(t) }
+        return "\(pts.count) financial \(pts.count == 1 ? "year" : "years")"
+    }
+}
+
+// MARK: - Customise
+
+/// Choose which indicators the Economy page shows and in what order.
+private struct CustomiseEconomyView: View {
+    let all: [EconomyItem]
+    @Binding var order: String
+    @Binding var hidden: String
+    @Environment(\.dismiss) private var dismiss
+    @State private var shown: [EconomyItem] = []
+    @State private var others: [EconomyItem] = []
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section {
+                    ForEach(shown) { item in
+                        HStack(spacing: 12) {
+                            // Hides straight away (a list's own delete control would ask to "Delete").
+                            Button {
+                                withAnimation {
+                                    shown.removeAll { $0 == item }
+                                    others.append(item)
+                                    save()
+                                }
+                            } label: {
+                                Image(systemName: "minus.circle.fill").font(.title3).foregroundStyle(.white, .red)
+                            }
+                            .buttonStyle(.borderless)
+                            .accessibilityLabel("Hide \(item.title)")
+                            VStack(alignment: .leading, spacing: 1) {
+                                Text(item.title)
+                                Text(item.group).font(.caption).foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            let i = shown.firstIndex(of: item) ?? 0
+                            HStack(spacing: 14) {
+                                Button { move(item, by: -1) } label: { Image(systemName: "chevron.up") }
+                                    .disabled(i == 0)
+                                    .accessibilityLabel("Move \(item.title) up")
+                                Button { move(item, by: 1) } label: { Image(systemName: "chevron.down") }
+                                    .disabled(i == shown.count - 1)
+                                    .accessibilityLabel("Move \(item.title) down")
+                            }
+                            .buttonStyle(.borderless)
+                            .font(.body.weight(.semibold))
+                        }
+                    }
+                } header: {
+                    Text("Shown")
+                } footer: {
+                    Text("Use the arrows to change the order. Tap the minus to hide one; hidden ones are listed below to add back.")
+                }
+                ForEach(EconomyLayout.groupOrder, id: \.self) { group in
+                    let items = others.filter { $0.group == group }
+                    if !items.isEmpty {
+                        Section(group) {
+                            ForEach(items) { item in
+                                Button {
+                                    withAnimation {
+                                        others.removeAll { $0 == item }
+                                        shown.append(item)
+                                        save()
+                                    }
+                                } label: {
+                                    Label(item.title, systemImage: "plus.circle.fill")
+                                        .symbolRenderingMode(.multicolor)
+                                }
+                            }
+                        }
+                    }
+                }
+                Section {
+                    Button("Reset to default") {
+                        order = ""; hidden = ""
+                        load()
+                    }
+                }
+            }
+            .navigationTitle("Customise Economy")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+            .onAppear(perform: load)
+        }
+    }
+
+    private func load() {
+        let h = Set(HomeLayout.ids(hidden))
+        var ordered = HomeLayout.ids(order).compactMap { id in all.first { $0.id == id } }
+        ordered += all.filter { !ordered.contains($0) }
+        shown = ordered.filter { !h.contains($0.id) }
+        others = ordered.filter { h.contains($0.id) }
+    }
+
+    private func move(_ item: EconomyItem, by step: Int) {
+        guard let i = shown.firstIndex(of: item), shown.indices.contains(i + step) else { return }
+        withAnimation { shown.swapAt(i, i + step) }
+        save()
+    }
+
+    private func save() {
+        order = (shown + others).map(\.id).joined(separator: ",")
+        hidden = others.map(\.id).joined(separator: ",")
+    }
+}
+
+
+// MARK: - Full screen
+
+private struct ChartHeightKey: EnvironmentKey { static let defaultValue: CGFloat = 240 }
+private struct ChartWidthKey: EnvironmentKey { static let defaultValue: CGFloat = 320 }
+private struct PMLabelsKey: EnvironmentKey { static let defaultValue = false }
+extension EnvironmentValues {
+    var econChartHeight: CGFloat { get { self[ChartHeightKey.self] } set { self[ChartHeightKey.self] = newValue } }
+    var econChartWidth: CGFloat { get { self[ChartWidthKey.self] } set { self[ChartWidthKey.self] = newValue } }
+    var econPMLabels: Bool { get { self[PMLabelsKey.self] } set { self[PMLabelsKey.self] = newValue } }
+}
+
+/// The chart for any item on the Economy page.
+@ViewBuilder
+private func economyChart(_ data: EconomyData, _ item: EconomyItem) -> some View {
+    switch item.id {
+    case "cashRate": CashRateChart(data: data)
+    case "unemployment":
+        if let u = data.unemployment { UnemploymentChart(data: u, terms: data.terms) }
+    case "migration": YearBars(years: data.migration.years, terms: data.terms, unit: "people")
+    case "insolvencies": YearBars(years: data.insolvencies.years, terms: data.terms, unit: "companies")
+    default:
+        if let ind = data.indicator(item.id) {
+            IndicatorChart(ind: ind, terms: data.terms, compare: data.indicator(ind.compare))
+        }
+    }
+}
+
+/// How wide (in points) a PM's stretch of a time chart is, roughly, to choose how to print their name.
+private func termWidth(_ t: EconomyData.Term, from: Date, to: Date, chartWidth: CGFloat) -> CGFloat {
+    let s = max(isoDate(t.start), from), e = min(t.end.map(isoDate) ?? to, to)
+    let total = to.timeIntervalSince(from)
+    guard total > 0, e > s else { return 0 }
+    return chartWidth * 0.9 * CGFloat(e.timeIntervalSince(s) / total)
+}
+
+/// Consecutive bars under the same PM: the middle bar's label, the PM and how many bars.
+private func pmRuns(_ bars: [(label: String, pm: String)]) -> [(label: String, pm: String, count: Int)] {
+    var runs: [(start: Int, pm: String, count: Int)] = []
+    for (i, b) in bars.enumerated() {
+        if let last = runs.last, last.pm == b.pm { runs[runs.count - 1].count += 1 } else { runs.append((i, b.pm, 1)) }
+    }
+    return runs.filter { !$0.pm.isEmpty }.map { (bars[$0.start + $0.count / 2].label, $0.pm, $0.count) }
+}
+
+/// A prime minister's name on their part of the chart: across if there's room, otherwise up the side.
+private struct PMLabel: View {
+    let name: String
+    let width: CGFloat
+    var body: some View {
+        if width >= 3 {
+            let text = Text(name).font(.caption2.weight(.bold)).foregroundStyle(.primary.opacity(0.85))
+                .lineLimit(1).fixedSize()
+            if width >= CGFloat(name.count) * 7 + 10 {
+                text.padding(.top, 4)
+            } else {
+                text.rotationEffect(.degrees(-90)).fixedSize()
+                    .frame(width: 14, height: CGFloat(name.count) * 7 + 10, alignment: .top)
+                    .padding(.top, 4)
+            }
+        }
+    }
+}
+
+/// One Economy chart filling the screen, with each prime minister's name printed on their time in office.
+private struct EconomyFullScreen: View {
+    let data: EconomyData
+    let item: EconomyItem
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            GeometryReader { geo in
+                VStack(alignment: .leading, spacing: 12) {
+                    economyChart(data, item)
+                        .environment(\.econChartHeight, max(240, geo.size.height - 44))
+                        .environment(\.econChartWidth, geo.size.width - 60)
+                        .environment(\.econPMLabels, true)
+                    HStack {
+                        PartyKey()
+                        Spacer()
+                        Text("Tap the chart for exact numbers").font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+                .padding(.horizontal)
+            }
+            .navigationTitle(item.title)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+        }
     }
 }

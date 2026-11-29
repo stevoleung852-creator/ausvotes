@@ -7,7 +7,8 @@ Historical results and boundaries stay bundled in the app.
     python3 -I tools/publish.py [--fetch-live] [--fetch-policies] [--fetch-econ]
 
   --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
-  --fetch-econ       re-download RBA / ABS / ASIC figures first (tools/build_econ.py; needs openpyxl)
+  --fetch-econ       re-download RBA / ABS / ASIC / Treasury figures first (tools/build_econ.py, needs openpyxl;
+                     then tools/build_indicators.py for inflation, wages, housing, jobs, GDP, budget, dollar, trade)
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
   --fetch-videos     check Parliament's YouTube channel for new recordings (tools/fetch_youtube.py; needs
                      YOUTUBE_KEY or tools/.youtube_key; a couple of quota units when nothing is new)
@@ -59,6 +60,10 @@ def main():
     if "--fetch-econ" in args:
         print("running build_econ.py --fetch…", flush=True)  # needs openpyxl in this Python
         subprocess.run([sys.executable, "-I", "-W", "ignore", str(ROOT / "tools" / "build_econ.py"), "--fetch"], check=True)
+        # Inflation, wages, housing, jobs, GDP, budget, dollar, trade: keep going if a source is down.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_indicators.py"), "--fetch"])
+        if r.returncode:
+            print("build_indicators.py failed; keeping the previous indicators")
     if "--fetch-rba" in args and "--fetch-econ" not in args:
         print("running build_econ.py --rba-only…", flush=True)
         subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_econ.py"), "--rba-only"], check=True)
