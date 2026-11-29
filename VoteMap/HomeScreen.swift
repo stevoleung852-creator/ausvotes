@@ -139,21 +139,19 @@ struct HomeScreen: View {
                     Text(Date.now.formatted(.dateTime.weekday(.wide).day().month(.wide).year()))
                         .font(.subheadline).foregroundStyle(.secondary)
                     liveCard
-                    nextElectionCard
+                    governsStrip
+                    HStack(alignment: .top, spacing: 12) {
+                        nextElectionCard
+                        latestVoteCard
+                    }
+                    .fixedSize(horizontal: false, vertical: true)
+                    economyGlance
+                    SectionHeader(title: "Explore")
                     LazyVGrid(columns: columns, spacing: 12) {
                         ForEach(visible) { module in
                             // A section that's in the tab bar opens its tab, so it looks exactly the same
                             // (two columns on iPad); other sections open inside Home.
-                            Button {
-                                if TabBarLayout.tabs(savedTabs).contains(module) {
-                                    app.selectedTab = module
-                                } else if sizeClass == .regular, [.results, .policies].contains(module) {
-                                    // Two-column screens can't sit inside Home's stack; show them full screen.
-                                    fullScreen = module
-                                } else {
-                                    path.append(module)
-                                }
-                            } label: {
+                            Button { open(module) } label: {
                                 ModuleTile(module: module, subtitle: subtitle(module))
                             }
                             .buttonStyle(.plain)
@@ -197,27 +195,124 @@ struct HomeScreen: View {
         }
     }
 
+    /// Opens a section: its tab if it has one (so it looks the same), otherwise inside Home.
+    private func open(_ module: AppModule) {
+        if TabBarLayout.tabs(savedTabs).contains(module) {
+            app.selectedTab = module
+        } else if sizeClass == .regular, [.results, .policies].contains(module) {
+            // Two-column screens can't sit inside Home's stack; show them full screen.
+            fullScreen = module
+        } else {
+            path.append(module)
+        }
+    }
+
     // MARK: Cards
 
-    /// Shown while an election is being counted.
+    /// While an election is being counted: a big card with the seat bar and the leading parties.
     @ViewBuilder private var liveCard: some View {
-        if let live = store.elections.first(where: \.isProvisional) {
+        if let live = store.elections.first(where: \.isProvisional), let full = store.election(live.id) {
+            let top = full.summary.filter { $0.seats > 0 }.sorted { $0.seats > $1.seats }.prefix(4)
             Button {
                 app.jurisdiction = live.jurisdiction
                 app.select(live.id)
-                if TabBarLayout.tabs(savedTabs).contains(.map) { app.selectedTab = .map } else { path.append(.map) }
+                open(.map)
             } label: {
-                HStack(spacing: 12) {
-                    Text("LIVE").font(.caption.weight(.heavy))
-                        .padding(.horizontal, 6).padding(.vertical, 3)
-                        .background(.orange, in: .capsule).foregroundStyle(.white)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(live.title).font(.headline).foregroundStyle(.primary)
-                        Text(liveSubtitle(live)).font(.caption).foregroundStyle(.secondary)
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack(spacing: 8) {
+                        Text("LIVE").font(.caption.weight(.heavy))
+                            .padding(.horizontal, 7).padding(.vertical, 3)
+                            .background(.orange, in: .capsule).foregroundStyle(.white)
+                        Text(live.counted.map { "About \(Int($0.rounded()))% counted" } ?? "Counting in progress")
+                            .font(.caption.weight(.medium)).foregroundStyle(.secondary)
+                        Spacer()
+                        Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
                     }
-                    Spacer()
-                    Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                    Text(live.title).font(.title3.bold()).foregroundStyle(.primary).multilineTextAlignment(.leading)
+                    SeatsBar(election: full)
+                    HStack(spacing: 0) {
+                        ForEach(Array(top.enumerated()), id: \.offset) { i, t in
+                            if i > 0 { Divider().frame(height: 34) }
+                            VStack(spacing: 2) {
+                                Text("\(t.seats)").font(.system(.title2, design: .rounded).weight(.bold)).monospacedDigit()
+                                HStack(spacing: 4) {
+                                    Circle().fill(t.party.color).frame(width: 7, height: 7)
+                                    Text(t.party.shortName).font(.caption).lineLimit(1).minimumScaleFactor(0.7)
+                                }
+                                .foregroundStyle(.secondary)
+                            }
+                            .frame(maxWidth: .infinity)
+                        }
+                    }
+                    .foregroundStyle(.primary)
                 }
+                .padding()
+                .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 22, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(.orange.opacity(0.35), lineWidth: 1))
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("\(live.title), live. " + top.map { "\($0.party.name) \($0.seats)" }.joined(separator: ", "))
+        }
+    }
+
+    /// Who governs each parliament, in a strip you can scroll sideways (like a scores ticker).
+    @ViewBuilder private var governsStrip: some View {
+        let all = Jurisdiction.allCases.compactMap { ParliamentSeats.load($0, store: store) }
+        if !all.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                SectionHeader(title: "Who governs", action: "All parliaments") { open(.policies) }
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 10) {
+                        ForEach(all) { p in
+                            Button { open(.policies) } label: { GovernsChip(seats: p) }.buttonStyle(.plain)
+                        }
+                    }
+                    .padding(.horizontal, 1)
+                }
+                .scrollClipDisabled()
+            }
+        }
+    }
+
+    /// The soonest fixed-date election coming up, as a countdown.
+    @ViewBuilder private var nextElectionCard: some View {
+        if let (j, date) = Jurisdiction.upcoming.first {
+            let days = Calendar.current.dateComponents([.day], from: Calendar.current.startOfDay(for: .now),
+                                                       to: Calendar.current.startOfDay(for: date)).day ?? 0
+            VStack(alignment: .leading, spacing: 6) {
+                Label("Next election", systemImage: "calendar").font(.caption.weight(.semibold)).foregroundStyle(.blue)
+                HStack(alignment: .firstTextBaseline, spacing: 4) {
+                    Text("\(days)").font(.system(.largeTitle, design: .rounded).weight(.bold)).monospacedDigit()
+                    Text(days == 1 ? "day" : "days").font(.subheadline).foregroundStyle(.secondary)
+                }
+                Text(j.label).font(.subheadline.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.8)
+                Text(date.formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated).year()))
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+            .padding()
+            .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20, style: .continuous))
+            .accessibilityElement(children: .combine)
+        }
+    }
+
+    /// The newest recorded vote in federal Parliament.
+    @ViewBuilder private var latestVoteCard: some View {
+        if let vote = store.policyData?.latestVotes?.first {
+            Button { open(.policies) } label: {
+                VStack(alignment: .leading, spacing: 6) {
+                    Label("Latest vote", systemImage: "building.columns").font(.caption.weight(.semibold)).foregroundStyle(.green)
+                    Text(vote.title).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
+                        .lineLimit(3).multilineTextAlignment(.leading)
+                    Spacer(minLength: 0)
+                    Text(vote.passed ? "Passed" : "Didn't pass").font(.caption2.weight(.bold))
+                        .foregroundStyle(vote.passed ? .green : .red)
+                        .padding(.horizontal, 6).padding(.vertical, 2)
+                        .background((vote.passed ? Color.green : .red).opacity(0.15), in: .capsule)
+                        .fixedSize()
+                    Text("\(vote.houseShort) · \(vote.displayDate)").font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                 .padding()
                 .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20, style: .continuous))
             }
@@ -225,31 +320,23 @@ struct HomeScreen: View {
         }
     }
 
-    private func liveSubtitle(_ e: ElectionInfo) -> String {
-        var parts = ["Counting in progress"]
-        if let c = e.counted { parts.append("about \(Int(c.rounded()))% counted") }
-        if let full = store.election(e.id), let lead = full.summary.max(by: { $0.seats < $1.seats }) {
-            parts.append("\(lead.party.name) leading \(lead.seats)")
-        }
-        return parts.joined(separator: " · ")
-    }
-
-    /// The soonest fixed-date election coming up.
-    @ViewBuilder private var nextElectionCard: some View {
-        if let (j, date) = Jurisdiction.upcoming.first {
-            let days = Calendar.current.dateComponents([.day], from: Calendar.current.startOfDay(for: .now),
-                                                       to: Calendar.current.startOfDay(for: date)).day ?? 0
-            HStack(spacing: 12) {
-                Image(systemName: "calendar").font(.title3).foregroundStyle(.blue)
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Next election: \(j.label)").font(.headline)
-                    Text("\(date.formatted(.dateTime.weekday(.wide).day().month(.wide).year())) · in \(days) days")
-                        .font(.caption).foregroundStyle(.secondary)
+    /// Four headline economy figures with the direction on a year earlier.
+    @ViewBuilder private var economyGlance: some View {
+        let ids = ["cashRate", "inflation", "unemployment", "wages"]
+        let series = ids.compactMap { store.econSeries[$0] }
+        if !series.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                SectionHeader(title: "Economy", action: "See all") { open(.economy) }
+                Button { open(.economy) } label: {
+                    LazyVGrid(columns: sizeClass == .regular ? Array(repeating: GridItem(.flexible(), spacing: 0), count: series.count)
+                                                      : [GridItem(.adaptive(minimum: 140), spacing: 0)], spacing: 14) {
+                        ForEach(series) { s in GlanceFigure(series: s) }
+                    }
+                    .padding()
+                    .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20, style: .continuous))
                 }
-                Spacer()
+                .buttonStyle(.plain)
             }
-            .padding()
-            .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20, style: .continuous))
         }
     }
 
@@ -287,25 +374,99 @@ struct HomeScreen: View {
     }
 }
 
+/// A section title with an optional link on the right ("See all").
+private struct SectionHeader: View {
+    let title: String
+    var action: String? = nil
+    var perform: () -> Void = {}
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text(title).font(.title3.bold())
+            Spacer()
+            if let action {
+                Button(action, action: perform).font(.subheadline)
+            }
+        }
+        .padding(.top, 6)
+    }
+}
+
+/// One parliament in the "Who governs" strip.
+private struct GovernsChip: View {
+    let seats: ParliamentSeats
+
+    var body: some View {
+        let g = seats.governmentBloc
+        HStack(spacing: 10) {
+            Hemicycle(colors: seats.seatColors, majority: seats.majority)
+                .frame(width: 54)
+                .allowsHitTesting(false)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(seats.jurisdiction.shortLabel).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                HStack(spacing: 5) {
+                    Circle().fill(g.color).frame(width: 7, height: 7)
+                    Text(seats.isCounting ? "Counting" : g.name).font(.subheadline.weight(.semibold)).lineLimit(1)
+                }
+                Text(seats.isCounting ? "\(g.name) ahead \(g.seats)" : "\(g.seats) of \(seats.total)")
+                    .font(.caption).foregroundStyle(.secondary).monospacedDigit()
+            }
+        }
+        .padding(.horizontal, 12).padding(.vertical, 10)
+        .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16, style: .continuous))
+        .contentShape(.rect(cornerRadius: 16))
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// A headline economy figure: latest value and whether it's up or down on a year earlier.
+private struct GlanceFigure: View {
+    let series: EconSeries
+
+    var body: some View {
+        let last = series.points.last
+        let target = last.flatMap { Calendar.current.date(byAdding: .day, value: -350, to: $0.date) }
+        let then = target.flatMap { t in series.points.last { $0.date <= t } }
+        VStack(alignment: .leading, spacing: 3) {
+            HStack(spacing: 5) {
+                Circle().fill(series.color).frame(width: 7, height: 7)
+                Text(series.chip).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+            }
+            Text(last.map { series.format($0.value) } ?? "–")
+                .font(.system(.title2, design: .rounded).weight(.bold)).monospacedDigit()
+                .foregroundStyle(.primary).lineLimit(1).minimumScaleFactor(0.7)
+            if let last, let then {
+                let d = last.value - then.value
+                let arrow = abs(d) < 0.05 ? "arrow.right" : d > 0 ? "arrow.up.right" : "arrow.down.right"
+                Label("\(series.format(abs(d)).replacingOccurrences(of: "-", with: "")) on a year ago", systemImage: arrow)
+                    .font(.caption2).foregroundStyle(.secondary).lineLimit(1)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
+    }
+}
+
 private struct ModuleTile: View {
     let module: AppModule
     let subtitle: String
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        HStack(spacing: 10) {
             Image(systemName: module.symbol)
-                .font(.system(size: 18, weight: .semibold))
+                .font(.system(size: 16, weight: .semibold))
                 .foregroundStyle(.white)
-                .frame(width: 38, height: 38)
-                .background(module.color.gradient, in: .rect(cornerRadius: 10, style: .continuous))
-            VStack(alignment: .leading, spacing: 2) {
-                Text(module.title).font(.headline).foregroundStyle(.primary)
+                .frame(width: 34, height: 34)
+                .background(module.color.gradient, in: .rect(cornerRadius: 9, style: .continuous))
+            VStack(alignment: .leading, spacing: 1) {
+                Text(module.title).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
                     .lineLimit(1).minimumScaleFactor(0.85)
                 Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
             }
+            Spacer(minLength: 0)
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .padding()
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        .padding(12)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20, style: .continuous))
         .contentShape(.rect(cornerRadius: 20))
         .accessibilityElement(children: .combine)
