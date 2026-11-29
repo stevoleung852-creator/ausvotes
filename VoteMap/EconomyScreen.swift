@@ -4,7 +4,7 @@ import Charts
 // MARK: - Data (built by tools/build_econ.py from RBA, ABS and ASIC)
 
 struct EconomyData: Codable {
-    struct Term: Codable, Identifiable {
+    struct Term: Codable, Identifiable, Equatable {
         let pm: String, party: Party, start: String, end: String?
         var id: String { pm + start }
     }
@@ -402,16 +402,45 @@ struct EconomyDetailView: View {
 }
 
 private struct PartyKey: View {
+    /// A state's premiers (or chief ministers); nil for the federal Coalition and Labor key.
+    var terms: [EconomyData.Term]? = nil
+
+    /// Parties in government from 2006 (the charts' range), in the order they first governed.
+    private var parties: [Party] {
+        guard let terms else { return [.coalition, .ALP] }
+        var seen: [Party] = []
+        for t in terms where (t.end ?? "9999") >= "2006-01-01" && !seen.contains(t.party) { seen.append(t.party) }
+        return seen
+    }
+
     var body: some View {
+        let list = parties
         HStack(spacing: 14) {
-            ForEach([Party.coalition, .ALP]) { p in
+            ForEach(list) { p in
                 HStack(spacing: 5) {
                     RoundedRectangle(cornerRadius: 2).fill(p.color).frame(width: 12, height: 8)
-                    Text(p == .coalition ? "Coalition (Liberal–National)" : "Labor").font(.caption).foregroundStyle(.secondary)
+                    Text(label(p) + (list.count == 1 ? " in government throughout" : "")).font(.caption).foregroundStyle(.secondary)
                 }
             }
         }
     }
+
+    private func label(_ p: Party) -> String {
+        switch p {
+        case .coalition: "Coalition (Liberal–National)"
+        case .LIB: "Liberal"
+        case .LNP: "Liberal National"
+        case .CLP: "Country Liberal"
+        case .NAT: "Nationals"
+        default: p.name
+        }
+    }
+}
+
+/// What a state calls its head of government, for chart readouts ("PM", "Premier", "Chief Minister").
+private struct LeaderTitleKey: EnvironmentKey { static let defaultValue = "PM" }
+extension EnvironmentValues {
+    var econLeaderTitle: String { get { self[LeaderTitleKey.self] } set { self[LeaderTitleKey.self] = newValue } }
 }
 
 // MARK: - Charts
@@ -1297,6 +1326,7 @@ private struct MultiSeriesChart: View {
     @Environment(\.econPMLabels) private var pmLabels
     @Environment(\.econChartWidth) private var chartWidth
     @Environment(\.econBars) private var bars
+    @Environment(\.econLeaderTitle) private var leaderTitle
     @State private var selected: Date?
 
     var body: some View {
@@ -1374,7 +1404,7 @@ private struct MultiSeriesChart: View {
                                 if let v = s.value(at: d) { ReadoutRow(color: s.color, label: s.chip, value: s.format(v)) }
                             }
                             if let t = terms.last(where: { isoDate($0.start) <= d }) {
-                                ReadoutRow(color: t.party.color, label: "PM", value: t.pm)
+                                ReadoutRow(color: t.party.color, label: leaderTitle, value: t.pm)
                             }
                         }
                     }
@@ -1459,6 +1489,10 @@ struct EconomyScreen: View {
                     let rows = region.map { StateEconomy.rows(data, $0) } ?? [:]
                     ScrollView {
                         regionPicker.padding(.horizontal, 16).padding(.bottom, 4)
+                        if region != nil {
+                            PartyKey(terms: terms).frame(maxWidth: .infinity, alignment: .leading)
+                                .padding(.horizontal, 20).padding(.bottom, 4)
+                        }
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
                                   spacing: 16) {
                             ForEach(cards.filter { c in c.series.contains { all[$0] != nil } }) { card in
@@ -1486,6 +1520,7 @@ struct EconomyScreen: View {
             }
             .task { await store.refreshEconomy() }
             .refreshable { await store.refreshEconomy() }
+            .environment(\.econLeaderTitle, region.map { [.act, .nt].contains($0) ? "Chief Minister" : "Premier" } ?? "PM")
             .navigationTitle(region.map { "Economy · \($0.shortLabel)" } ?? "Economy")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -1726,7 +1761,7 @@ private struct CardFullScreen: View {
                             .environment(\.econBars, bars)
                     }
                     HStack {
-                        PartyKey()
+                        PartyKey(terms: terms == data.terms ? nil : terms)
                         Spacer()
                         Text("Tap or slide across the chart for exact numbers").font(.caption).foregroundStyle(.secondary)
                     }
@@ -2169,15 +2204,16 @@ enum StateEconomy {
         switch j { case .act: "Australian Capital Territory"; default: j.label }
     }
     /// Figures that aren't published by state (set nationally, or the ABS doesn't split them).
-    static let nationalOnly = "The cash rate, mortgage rates, rents, the budget, net debt, the dollar and trade are national figures, so they aren't shown for a state."
+    static let nationalOnly = "The cash rate, mortgage rates, the budget, net debt, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city."
 
     /// Each figure's state history as a breakdown row, keyed by figure id.
     static func rows(_ data: EconomyData, _ j: Jurisdiction) -> [String: (split: EconomyData.Split, row: EconomyData.Split.Row)] {
         guard j != .federal else { return [:] }
         var out: [String: (EconomyData.Split, EconomyData.Split.Row)] = [:]
         for (id, splits) in data.breakdowns ?? [:] {
-            let label = id == "inflation" ? "City" : "State"
-            let want = id == "inflation" ? capital[j] : name(j)
+            let byCity = id == "inflation" || id == "rents"
+            let label = byCity ? "City" : "State"
+            let want = byCity ? capital[j] : name(j)
             if let split = splits.first(where: { $0.label == label }), let row = split.rows.first(where: { $0.name == want }) {
                 out[id] = (split, row)
             }
@@ -2206,6 +2242,7 @@ enum StateEconomy {
             var title = base?.title ?? id
             var chip = base?.chip ?? id
             if id == "inflation" { title = "Inflation (\(row.name))"; chip = "Inflation" }
+            if id == "rents" { title = "Rent increases (\(row.name))"; chip = "Rents" }
             if id == "gdp" { title = "Spending growth (state final demand)"; chip = "State spending" }
             if id == "homePrices" { title = "Average home price" }
             if row.isTrend { title += " (trend)" }

@@ -64,7 +64,69 @@ ABS_FILES = {   # file -> (dataflow/key, start)
 }
 
 
+CPI_PAGE = "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
+# The last quarterly CPI (September quarter 2025): rents by capital city back to 1972. The monthly CPI that
+# replaced it has rents by city only from July 2022, so the two are joined.
+CPI_QUARTERLY_T9 = "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/sep-quarter-2025/640107.xlsx"
+
+
+def fetch_rents():
+    import re
+    try:
+        get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA["User-Agent"]}), timeout=120).read()
+        if not (RAW / "cpi_q_table9.xlsx").exists():
+            (RAW / "cpi_q_table9.xlsx").write_bytes(get(CPI_QUARTERLY_T9))
+        page = get(CPI_PAGE).decode("utf-8", "replace")
+        m = re.search(r'href="([^"]+/6401010\.xlsx)"', page)
+        if m:
+            (RAW / "cpi_m_table10.xlsx").write_bytes(get("https://www.abs.gov.au" + m.group(1)))
+    except Exception as e:
+        print(f"download failed (keeping previous): CPI rents tables: {e}")
+
+
+def rents_by_city():
+    """{city: [(quarter end, % change on a year earlier)]}: the quarterly CPI to Sep 2025, then the monthly CPI's
+    quarter-end months."""
+    import openpyxl
+    def read(path):
+        out = {}
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        for sh in wb.sheetnames:
+            if not sh.startswith("Data"):
+                continue
+            rows = list(wb[sh].iter_rows(values_only=True))
+            for i, h in enumerate(rows[0]):
+                if h and "Index Numbers" in str(h) and ";  Rents ;" in str(h):
+                    city = str(h).split(";")[2].strip()
+                    if city in out:
+                        continue
+                    out[city] = [(r[0].date(), float(r[i])) for r in rows[10:] if r[i] is not None and r[0] is not None]
+        return out
+    q = read(RAW / "cpi_q_table9.xlsx")
+    m = read(RAW / "cpi_m_table10.xlsx") if (RAW / "cpi_m_table10.xlsx").exists() else {}
+    res = {}
+    for city, pts in q.items():
+        if city == "Australia":
+            continue
+        by = {d: v for d, v in pts}
+        series = []
+        for d, v in pts:
+            prev = by.get(date(d.year - 1, d.month, 1))
+            if prev:
+                series.append((period_end(f"{d.year}-{d.month:02d}"), round((v / prev - 1) * 100, 1)))
+        last = max(d for d, _ in pts)
+        mon = {d: v for d, v in m.get(city, [])}
+        for d in sorted(mon):
+            if d > last and d.month in (3, 6, 9, 12):
+                prev = mon.get(date(d.year - 1, d.month, 1))
+                if prev:
+                    series.append((period_end(f"{d.year}-{d.month:02d}"), round((mon[d] / prev - 1) * 100, 1)))
+        res[city] = series
+    return res
+
+
 def fetch():
+    fetch_rents()
     RAW.mkdir(parents=True, exist_ok=True)
     for name, (key, start) in ABS_FILES.items():
         try:
@@ -172,6 +234,10 @@ def build():
         decimals=1, suffix="%", good="down", national=True,
         note="How much prices rose over the past year for each group of things households buy, across the eight capitals.",
         source="Australian Bureau of Statistics, Consumer Price Index, expenditure groups"))
+    # Rents (ABS CPI spreadsheets; needs openpyxl)
+    add("rents", lambda: split("City", sorted(rents_by_city().items()), decimals=1, suffix="%", good="down", national=True,
+        note="How much rents rose over the past year in each capital city. Quarterly CPI to September 2025, then the ABS's monthly CPI at each quarter's end.",
+        source="Australian Bureau of Statistics, Consumer Price Index, rents by capital city (Table 9, Sep quarter 2025; monthly Table 10)"))
     # Wages
     add("wages", lambda: split("State", [(STATE_NAMES[c], p) for c, p in sorted(abs_rows("bd_wpi_state.csv", "REGION").items())],
         decimals=1, suffix="%", good="up", national=True,
