@@ -29,6 +29,32 @@ struct VoteDetailView: View {
 
             Section { WatchVoteButton(vote: vote) }
 
+            if let summary = vote.summary, !summary.isEmpty {
+                Section("What it was about") {
+                    Text(summary).font(.subheadline).fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            if let policies = vote.policies {
+                Section {
+                    if policies.isEmpty {
+                        Text("Not linked to a policy yet. Volunteers at They Vote For You link votes to policies by hand, which can take weeks.")
+                            .font(.subheadline).foregroundStyle(.secondary)
+                    } else {
+                        ForEach(policies, id: \.self) { name in
+                            if let policy = data.policies.first(where: { $0.name == name }) {
+                                NavigationLink { PolicyDetailView(policy: policy, data: data) } label: {
+                                    Text(name).font(.subheadline)
+                                }
+                            } else {
+                                Text(name).font(.subheadline)
+                            }
+                        }
+                    }
+                } header: {
+                    Text("Counts towards")
+                }
+            }
+
             if !rebels.isEmpty || !(lists.x ?? []).isEmpty {
                 Section {
                     ForEach(rebels, id: \.self) { i in memberRow(i, rebel: true) }

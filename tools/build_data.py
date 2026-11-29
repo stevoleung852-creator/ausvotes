@@ -658,11 +658,48 @@ def build_policies():
                          "voteYears": sorted({int(x[:4]) for x in vote_dates}), "updated": (d.get("last_edited_at") or "")[:10],
                          "parties": parties, "votes": votes, "voteList": vote_list, "movers": movers})
     policies.sort(key=lambda p: p["name"].lower())
+    latest = latest_votes(index, people, division_lists)
     fetched = max(f.stat().st_mtime for f in (TVFY_DIR / "policies").glob("*.json"))
     from datetime import datetime
     return {"source": "They Vote For You (OpenAustralia Foundation)", "sourceURL": "https://theyvoteforyou.org.au",
             "fetched": datetime.fromtimestamp(fetched).strftime("%-d %b %Y"), "people": people, "policies": policies,
-            "divisionVotes": division_lists}
+            "divisionVotes": division_lists, "latestVotes": latest}
+
+
+def latest_votes(index, people, division_lists, keep=250):
+    """Every vote in Parliament over the last six months (data-raw/tvfy/latest.json), newest first, whether or
+    not They Vote For You has linked it to a policy yet. Adds each vote's Yes/No lists to division_lists."""
+    f = TVFY_DIR / "latest.json"
+    if not f.exists():
+        return []
+    cache = json.loads((TVFY_DIR / "divisions.json").read_text())
+    linked = defaultdict(list)   # division id -> names of policies it counts towards
+    for meta in json.loads((TVFY_DIR / "policies.json").read_text()):
+        path = TVFY_DIR / "policies" / f"{meta['id']}.json"
+        if path.exists() and not meta.get("provisional"):
+            for pd in json.loads(path.read_text()).get("policy_divisions", []):
+                linked[pd["division"]["id"]].append(meta["name"])
+    rows = []
+    for div_id in json.loads(f.read_text()):
+        info = cache.get(str(div_id))
+        if not info or "number" not in info:
+            continue
+        mover = info.get("mover") or {}
+        pname = mover.get("party") or ""
+        pkey = "" if pname in ("", "Government") else (TVFY_PARTY.get(pname) or party_key(pname))
+        title = re.sub(r"^(Motions|Matters of Urgency|Documents|Business) - ", "", info.get("name", ""))
+        row = {"date": info["date"], "title": title, "house": info["house"], "number": info["number"],
+               "time": info.get("time", ""), "passed": (info.get("ayes") or 0) > (info.get("noes") or 0),
+               "mover": mover.get("name", ""), "moverParty": pkey, "moverPartyName": pname,
+               "summary": info.get("summary", ""), "policies": sorted(linked.get(div_id, []))}
+        vid = f"{row['house']}-{row['date']}-{row['number']}"
+        if vid not in division_lists:
+            dv = division_votes(div_id, index, people)
+            if dv:
+                division_lists[vid] = dv
+        rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r.get("time") or "", r["number"]), reverse=True)
+    return rows[:keep]
 
 
 # ---------------------------------------------------------------- assembly

@@ -21,6 +21,8 @@ struct PolicyData: Codable {
     let policies: [Policy]
     /// How everyone voted in each policy's newest votes, keyed by `PolicyVote.id`. Optional for older files.
     let divisionVotes: [String: DivisionVotes]?
+    /// Every vote in Parliament over the last six months, newest first, linked to a policy yet or not.
+    let latestVotes: [PolicyVote]?
 }
 
 /// Yes/No lists for one vote in Parliament (built by tools/build_data.py from They Vote For You).
@@ -119,6 +121,9 @@ struct PolicyVote: Codable, Identifiable {
     let moverPartyName: String
     /// Time of the vote, "HH:mm" Canberra time (votes since March 2024, when the video archive starts).
     let time: String?
+    /// Latest votes only: They Vote For You's plain-text summary, and the policies the vote counts towards.
+    var summary: String? = nil
+    var policies: [String]? = nil
     var id: String { "\(house)-\(date)-\(number)" }
 
     var party: Party? { Party(rawValue: moverParty) }
@@ -212,6 +217,25 @@ struct PoliciesScreen: View {
                                 }
                             }
                         }
+                        if search.isEmpty, focusParty == nil, year == nil, let latest = data.latestVotes, let newest = latest.first {
+                            Section {
+                                let label = LatestVotesRow(count: latest.count, newest: newest)
+                                if sizeClass == .regular && !embedded {
+                                    Button { selectedPolicy = LatestVotesView.selectionID } label: {
+                                        HStack {
+                                            label
+                                            Image(systemName: "chevron.right").font(.caption.weight(.semibold))
+                                                .foregroundStyle(.tertiary)
+                                        }
+                                        .contentShape(.rect)
+                                    }
+                                    .buttonStyle(.plain)
+                                    .listRowBackground(selectedPolicy == LatestVotesView.selectionID ? Color(.systemGray4) : nil)
+                                } else {
+                                    NavigationLink { LatestVotesView(data: data) } label: { label }
+                                }
+                            }
+                        }
                         Section {
                             ForEach(filtered(data)) { policy in
                                 let row = PolicyRow(policy: policy, focusParty: focusParty,
@@ -295,7 +319,10 @@ struct PoliciesScreen: View {
         } detail: {
             // Right-hand column on wide screens (iPhone Duo open, iPad). Its own stack, so a member's profile
             // opens on top of the policy (with Back) instead of replacing it.
-            if let data, let id = selectedPolicy, let policy = data.policies.first(where: { $0.id == id }) {
+            if let data, selectedPolicy == LatestVotesView.selectionID {
+                NavigationStack { LatestVotesView(data: data) }
+                    .id(LatestVotesView.selectionID)
+            } else if let data, let id = selectedPolicy, let policy = data.policies.first(where: { $0.id == id }) {
                 NavigationStack { PolicyDetailView(policy: policy, data: data) }
                     .id(id)
             } else {
