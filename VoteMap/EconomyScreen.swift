@@ -1196,6 +1196,7 @@ enum EconomySources {
         "debt": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
         "homicide": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
         "sexualAssault": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
+        "assault": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
         "carTheft": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
     ]
     static func url(for id: String) -> URL? { links[id].flatMap { URL(string: $0.1) } }
@@ -1252,7 +1253,7 @@ struct EconSeries: Identifiable {
         "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
         "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .orange, "approvals": .mint,
         "budget": .yellow, "debt": .orange, "aud": .yellow, "trade": .mint, "migration": .cyan, "insolvencies": .orange,
-        "homicide": .orange, "sexualAssault": .purple, "carTheft": .mint,
+        "homicide": .orange, "sexualAssault": .purple, "carTheft": .mint, "assault": .yellow,
     ]
 
     func value(at d: Date) -> Double? { points.last { $0.date <= d }?.value }
@@ -1318,7 +1319,7 @@ struct EconomyCard: Identifiable, Hashable {
         .init(id: "people", title: "Population and business", symbol: "person.3",
               series: ["migration", "insolvencies"], defaultOn: ["migration"]),
         .init(id: "crime", title: "Crime and safety", symbol: "shield.lefthalf.filled",
-              series: ["homicide", "carTheft", "sexualAssault"], defaultOn: ["homicide"]),
+              series: ["homicide", "assault", "carTheft", "sexualAssault"], defaultOn: ["homicide"]),
     ]
     var item: EconomyItem { EconomyItem(id: id, chip: title, title: title, group: "Topics") }
 }
@@ -2213,7 +2214,7 @@ enum StateEconomy {
         switch j { case .act: "Australian Capital Territory"; default: j.label }
     }
     /// Figures that aren't published by state (set nationally, or the ABS doesn't split them).
-    static let nationalOnly = "The cash rate, mortgage rates, the budget, net debt, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city."
+    static let nationalOnly = "The cash rate, mortgage rates, the budget, net debt, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city. Assault rates are only shown for a state, and not for Victoria, which doesn't release them."
 
     /// Each figure's state history as a breakdown row, keyed by figure id.
     static func rows(_ data: EconomyData, _ j: Jurisdiction) -> [String: (split: EconomyData.Split, row: EconomyData.Split.Row)] {
@@ -2254,6 +2255,7 @@ enum StateEconomy {
             if id == "rents" { title = "Rent increases (\(row.name))"; chip = "Rents" }
             if id == "gdp" { title = "Spending growth (state final demand)"; chip = "State spending" }
             if id == "homePrices" { title = "Average home price" }
+            if id == "assault" { title = "Assault rate"; chip = "Assault" }
             if row.isTrend { title += " (trend)" }
             var s = EconSeries(id: id, title: title, chip: chip, unit: split.prefix + (row.suffix ?? split.suffix),
                                points: row.points.map { (isoDate($0.date), $0.value) }, step: false,

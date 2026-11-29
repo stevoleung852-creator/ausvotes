@@ -3,6 +3,7 @@
 
   - Homicide and sexual assault victims per 100,000 people (the ABS's own victimisation rates)
   - Motor vehicle thefts per 100,000 people (ABS victim counts over its estimated resident population at June)
+  - Assault victims per 100,000 people, by state only (no national or Victorian figure is published)
 
 Each is a calendar-year figure for Australia (an "indicator") with a by-state breakdown. Adds them to
 VoteMap/Resources/Data/economy.json, keeping everything else; build_indicators.py and build_breakdowns.py keep
@@ -31,8 +32,8 @@ STATES = ["New South Wales", "Victoria", "Queensland", "South Australia", "Weste
 ERP_CODES = {"AUS": "Australia", "1": "New South Wales", "2": "Victoria", "3": "Queensland", "4": "South Australia",
              "5": "Western Australia", "6": "Tasmania", "7": "Northern Territory", "8": "Australian Capital Territory"}
 SOURCE = "Australian Bureau of Statistics, Recorded Crime – Victims"
-NOTE = ("Crimes recorded by police each calendar year. Changes in how much people report, police activity and "
-        "recording rules all affect the figures, not just how much crime happens.")
+NOTE = ("These are crimes recorded by police: changes in how much people report, police activity and recording "
+        "rules all affect them, not just how much crime happens.")
 
 
 def get(url, accept=None):
@@ -161,6 +162,24 @@ def build():
                                     "suffix": " per 100k", "change": "pct", "good": "down", "national": True,
                                     "note": f["subtitle"] + " " + NOTE,
                                     "source": SOURCE + ", by state", "rows": rows}]
+    # Assault: by state only. The ABS publishes no national rate because Victoria's assault figures aren't
+    # released, and Queensland's start in 2022.
+    rows = []
+    for st in STATES:
+        try:
+            sp = pts(find(t10, st, "Assault"), 1)
+            if len(sp) >= 3:
+                rows.append({"name": st, "points": sp})
+        except KeyError:
+            pass
+    if rows:
+        breakdowns["assault"] = [{"label": "State", "freq": "Y", "decimals": 0, "prefix": "", "suffix": " per 100k",
+                                  "change": "pct", "good": "down", "national": False,
+                                  "note": ("Victims of assault recorded by police per 100,000 people, each calendar year. The ABS "
+                                           "doesn't publish Victoria's assault figures or a national total, and Queensland's start "
+                                           "in 2022. States record assault differently, so compare a state with itself over time "
+                                           "rather than with other states. " + NOTE),
+                                  "source": SOURCE + ", assault victimisation rates by state", "rows": rows}]
     return indicators, breakdowns
 
 
