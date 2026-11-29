@@ -264,7 +264,9 @@ struct HomeScreen: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 10) {
                         ForEach(all) { p in
-                            Button { open(.policies) } label: { GovernsChip(seats: p) }.buttonStyle(.plain)
+                            // Straight to that parliament, as its tile in Policies does.
+                            NavigationLink { PoliciesScreen(embedded: true, parliament: p.id) } label: { GovernsChip(seats: p) }
+                                .buttonStyle(.plain)
                         }
                     }
                     .padding(.horizontal, 1)
