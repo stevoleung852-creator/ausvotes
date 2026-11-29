@@ -851,6 +851,109 @@ def build_nsw_votes():
             "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
 
 
+VIC_DIR = RAW / "vic"
+VIC_PARTY = {   # parliament.vic.gov.au party names -> (key, name for minor parties)
+    "Australian Labor Party": ("ALP", ""), "Liberal Party": ("LIB", ""), "The Nationals": ("NAT", ""),
+    "The Australian Greens - Victoria": ("GRN", ""), "Independent": ("IND", ""), "One Nation Victoria": ("ONP", ""),
+    "Shooters, Fishers and Farmers Party Victoria": ("SFF", ""), "Animal Justice Party": ("OTH", "Animal Justice"),
+    "Legalise Cannabis Victoria": ("OTH", "Legalise Cannabis"), "Libertarian Party": ("OTH", "Libertarian"),
+    "Family First Victoria": ("OTH", "Family First"),
+}
+SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "into", "of", "on", "or", "the", "to", "with"}
+
+
+def caps_title(t):
+    """"FIREARMS AMENDMENT (POLICE POWERS) BILL 2026" -> "Firearms Amendment (Police Powers) Bill 2026"."""
+    if t != t.upper():
+        return t
+    words = t.lower().split(" ")
+    out = []
+    for i, w in enumerate(words):
+        if i and w in SMALL_WORDS:
+            out.append(w)
+        else:
+            out.append(re.sub(r"(^|[(\-’'/])([a-z])", lambda m: m.group(1) + m.group(2).upper(), w))
+    return " ".join(out).replace("’S ", "’s ").replace("'S ", "'s ")
+
+
+def vic_norm(name):
+    return re.sub(r"\s+", " ", name.replace("’", "'").replace("‘", "'")).strip().lower()
+
+
+def build_vic_votes():
+    """Parliament of Victoria votes (data-raw/vic, saved by tools/fetch_vic_divisions.py), shaped like
+    policies.json (people, latestVotes, divisionVotes) so the app shows them with the same screens."""
+    f, mf = VIC_DIR / "divisions.json", VIC_DIR / "members.json"
+    if not f.exists() or not mf.exists():
+        return None
+    cache, members = json.loads(f.read_text()), json.loads(mf.read_text())
+    # Members who left before the app first saw them: the party they won their seat for in 2022.
+    won = {}
+    vic22 = OUT / "vic-2022.json"
+    if vic22.exists():
+        for seat in json.loads(vic22.read_text())["seats"]:
+            if seat.get("winner"):
+                w = seat["winner"]
+                won[vic_norm(w["name"])] = (w["party"], w["partyName"], seat["name"])
+    voters_seen = {}
+    for p in cache["papers"].values():
+        for d in p["divisions"]:
+            for n in d["ayes"] + d["noes"]:
+                voters_seen.setdefault(vic_norm(n), (n, d["house"]))
+    people, index = [], {}
+    for key, (raw, house) in sorted(voters_seen.items(), key=lambda kv: kv[1][0].split(" ")[-1] + kv[1][0]):
+        m = members.get(key)
+        if m:
+            pk, pname = VIC_PARTY.get(m.get("party", ""), ("OTH", m.get("party", "")))
+            name, electorate, house = m["name"], m.get("electorate") or "Victoria", m.get("house", house)
+        elif key in won:
+            pk, pname, electorate = won[key]
+            pname = pname if pk == "OTH" else ""
+            name = raw
+        else:
+            pk, pname, name, electorate = "OTH", "Party not known", raw, "Victoria"
+        index[key] = len(people)
+        people.append({"name": name, "party": pk, "partyName": pname, "electorate": electorate, "house": house})
+    rows, lists = [], {}
+    for p in cache["papers"].values():
+        per_day = defaultdict(int)
+        for d in p["divisions"]:
+            per_day[d["date"]] += 1
+            number = per_day[d["date"]]
+            title = caps_title(d["title"]) or "Vote"
+            if d.get("committee") and "committee" not in title.lower():
+                title += " — Committee of the whole"
+            question = d["question"]
+            if not question and "business program" in title.lower():
+                question = "That the Government's program of business for the week be agreed to"
+            voters = []
+            for vote, names in (("a", d["ayes"]), ("n", d["noes"])):
+                for n in names:
+                    i = index.get(vic_norm(n))
+                    if i is None:
+                        continue
+                    pp = people[i]
+                    group = pp["partyName"] if pp["party"] == "OTH" else pp["party"]
+                    voters.append((i, pp["name"], pp["party"], pp["partyName"], pp["electorate"], vote, group))
+            if not voters:
+                continue
+            mover = members.get(vic_norm(d.get("mover") or ""))
+            mk, mname = VIC_PARTY.get(mover.get("party", ""), ("", "")) if mover else ("", "")
+            row = {"date": d["date"], "title": title, "house": d["house"], "number": number, "time": "",
+                   "passed": d["ayeCount"] > d["noeCount"],
+                   "mover": mover["name"] if mover else "", "moverParty": mk, "moverPartyName": mname,
+                   "summary": question, "policies": [], "source": "vic", "hansard": p["link"],
+                   "kind": vote_kind(title + (" — committee of the whole" if d.get("committee") else ""), question)}
+            if row["kind"] == "motion" and " Bill " in f" {title} ":
+                row["kind"] = "bill"
+            lists[f"{d['house']}-{d['date']}-{number}"] = vote_lists(voters)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r["house"] == "council", r["number"]), reverse=True)
+    newest = rows[0]["date"] if rows else ""
+    return {"source": "Parliament of Victoria", "sourceURL": "https://www.parliament.vic.gov.au/parliamentary-activity/house-documents/",
+            "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
+
+
 APH_DIR = RAW / "aph"
 APH_PARTY = {   # Parliament's divisions service spells some parties differently from They Vote For You
     "Liberal Party of Australia": "LIB", "Liberal National Party of Queensland": "LNP", "The Nationals": "NAT",
@@ -1011,6 +1114,10 @@ def main():
     if nsw:
         (OUT / "votes-nsw.json").write_text(json.dumps(nsw, separators=(",", ":"), ensure_ascii=False))
         print(f"NSW votes: {len(nsw['latestVotes'])} divisions, {len(nsw['people'])} members")
+    vic = build_vic_votes()
+    if vic:
+        (OUT / "votes-vic.json").write_text(json.dumps(vic, separators=(",", ":"), ensure_ascii=False))
+        print(f"Victorian votes: {len(vic['latestVotes'])} divisions, {len(vic['people'])} members")
 
     # ---- sanity report
     ok = True

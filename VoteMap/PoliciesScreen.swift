@@ -146,19 +146,23 @@ struct PolicyVote: Codable, Identifiable {
         switch house { case "senate": "Senate"; case "assembly": "Assembly"; case "council": "Council"; default: "House" }
     }
     var houseName: String {
+        let state = source == "vic" ? "Victorian " : "NSW "
         switch house {
-        case "senate": "Senate"
-        case "assembly": "NSW Legislative Assembly"
-        case "council": "NSW Legislative Council"
-        default: "House of Representatives"
+        case "senate": return "Senate"
+        case "assembly": return state + "Legislative Assembly"
+        case "council": return state + "Legislative Council"
+        default: return "House of Representatives"
         }
     }
-    var isState: Bool { source == "nsw" }
+    var isState: Bool { source == "nsw" || source == "vic" }
+    /// The state parliament this vote was in, for wording ("NSW", "Victorian").
+    var stateAdjective: String { source == "vic" ? "Victorian" : "NSW" }
 
     var url: URL? {
         if source == "nsw", let h = hansard {
             return URL(string: "https://www.parliament.nsw.gov.au/Hansard/Pages/HansardResult.aspx#/docid/'\(h)'")
         }
+        if source == "vic", let h = hansard { return URL(string: h) }   // the day's official minutes
         return isFromAPH ? URL(string: "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions")
                   : URL(string: "https://theyvoteforyou.org.au/divisions/\(house)/\(date)/\(number)")
     }
@@ -223,7 +227,7 @@ struct PoliciesScreen: View {
     /// Wide screens: goes back to the parliament tiles (narrow screens use the normal Back button).
     var onBack: (() -> Void)? = nil
     /// Data for the "Latest votes" list of the chosen parliament.
-    private var votesData: PolicyData? { parliament == .nsw ? store.nswVotes : data }
+    private var votesData: PolicyData? { parliament == .federal ? data : store.stateVotes(parliament) }
 
     private var data: PolicyData? { store.policyData }
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
@@ -254,7 +258,7 @@ struct PoliciesScreen: View {
                             }
                         }
                         if parliament != .federal {
-                            StateVotesSections(parliament: parliament, data: store.nswVotes, embedded: embedded,
+                            StateVotesSections(parliament: parliament, data: store.stateVotes(parliament), embedded: embedded,
                                                selected: $selectedPolicy)
                         }
                         if parliament == .federal, focusParty != nil || year != nil {
@@ -896,10 +900,18 @@ private struct StateVotesSections: View {
     @Binding var selected: Int?
     @Environment(\.horizontalSizeClass) private var sizeClass
 
+    private var footer: String {
+        let source = parliament == .vic
+            ? "from the Parliament of Victoria's official minutes. These are votes of the parliament elected in 2022; the one elected in November 2026 hasn't sat yet"
+            : "from the NSW Parliament's Hansard"
+        return "Every recorded vote in the Legislative Assembly and Legislative Council, \(source). Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally."
+    }
+
     var body: some View {
-        if parliament == .nsw, let data, let latest = data.latestVotes, let newest = latest.first {
+        if let data, let latest = data.latestVotes, let newest = latest.first {
             Section {
-                let label = LatestVotesRow(count: latest.count, newest: newest, title: "Latest votes in NSW Parliament")
+                let label = LatestVotesRow(count: latest.count, newest: newest,
+                                           title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament.shortLabel) Parliament")
                 if sizeClass == .regular && !embedded {
                     Button { selected = LatestVotesView.selectionID } label: {
                         HStack {
@@ -914,7 +926,7 @@ private struct StateVotesSections: View {
                     NavigationLink { LatestVotesView(data: data) } label: { label }
                 }
             } footer: {
-                Text("Every recorded vote in the Legislative Assembly and Legislative Council, from the NSW Parliament's Hansard. Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally.")
+                Text(footer)
             }
         } else {
             Section {

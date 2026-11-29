@@ -58,7 +58,7 @@ struct ParliamentSeats: Identifiable {
     var votesNote: (text: String, icon: String, available: Bool) {
         switch jurisdiction {
         case .federal: ("Votes and policies", "checklist", true)
-        case .nsw: ("Latest votes", "list.bullet.rectangle", true)
+        case .nsw, .vic: ("Latest votes", "list.bullet.rectangle", true)
         default: ("Votes not available yet", "clock", false)
         }
     }
@@ -237,6 +237,10 @@ extension ParliamentSeats {
         let name: String
         let color: Color
         let seats: Int
+        /// How a combined total is made up ("Liberal 45 + Nationals 10"); empty for a single party.
+        var breakdown = ""
+        /// The same, abbreviated for narrow spaces ("Lib 45 + Nat 10").
+        var breakdownShort = ""
     }
 
     /// The Coalition parties count together; everyone else on their own.
@@ -245,7 +249,10 @@ extension ParliamentSeats {
         let set = members(p)
         let parts = election.summary.filter { set.contains($0.party) && $0.seats > 0 }.sorted { $0.seats > $1.seats }
         let name = set.count > 1 && parts.count > 1 ? "Coalition" : (parts.first?.party ?? p).shortName
-        return Bloc(name: name, color: (parts.first?.party ?? p).color, seats: parts.reduce(0) { $0 + $1.seats })
+        let short: [Party: String] = [.LIB: "Lib", .NAT: "Nat", .LNP: "LNP", .CLP: "CLP"]
+        return Bloc(name: name, color: (parts.first?.party ?? p).color, seats: parts.reduce(0) { $0 + $1.seats },
+                    breakdown: parts.count > 1 ? parts.map { "\($0.party.name) \($0.seats)" }.joined(separator: " + ") : "",
+                    breakdownShort: parts.count > 1 ? parts.map { "\(short[$0.party] ?? $0.party.shortName) \($0.seats)" }.joined(separator: " + ") : "")
     }
 
     /// Whoever governs; while counting, whichever of Labor and the Coalition is ahead.
@@ -340,15 +347,17 @@ struct ParliamentOverview: View {
     @ViewBuilder private var metrics: some View {
         let g = seats.governmentBloc, o = seats.oppositionBloc
         if sizeClass == .regular {
-            HStack(spacing: 12) { metricCards(g, o) }
+            HStack(alignment: .top, spacing: 12) { metricCards(g, o) }
+                .fixedSize(horizontal: false, vertical: true)   // cards the same height
         } else {
             card {
                 HStack(alignment: .top, spacing: 0) {
                     MetricColumn(value: g.seats, name: g.name, color: g.color,
-                                 role: seats.isCounting ? "Ahead" : (seats.hasMajority ? "Govt · majority" : "Govt · minority"))
+                                 role: seats.isCounting ? "Ahead" : (seats.hasMajority ? "Govt · majority" : "Govt · minority"),
+                                 detail: g.breakdownShort)
                     Divider()
                     MetricColumn(value: o.seats, name: o.name, color: o.color,
-                                 role: seats.isCounting ? "Behind" : "Opposition")
+                                 role: seats.isCounting ? "Behind" : "Opposition", detail: o.breakdownShort)
                     Divider()
                     if seats.isCounting {
                         MetricColumn(value: seats.uncalled, name: "Not called", color: Hemicycle.uncalledColor, role: "Still counting")
@@ -362,9 +371,10 @@ struct ParliamentOverview: View {
 
     @ViewBuilder private func metricCards(_ g: ParliamentSeats.Bloc, _ o: ParliamentSeats.Bloc) -> some View {
         MetricCard(title: seats.isCounting ? "Ahead" : "Government", value: g.seats, caption: g.name, color: g.color,
-                   badge: seats.isCounting ? nil : (seats.hasMajority ? "Majority" : "Minority"),
+                   detail: g.breakdown, badge: seats.isCounting ? nil : (seats.hasMajority ? "Majority" : "Minority"),
                    badgeGood: seats.hasMajority)
-        MetricCard(title: seats.isCounting ? "Behind" : "Opposition", value: o.seats, caption: o.name, color: o.color)
+        MetricCard(title: seats.isCounting ? "Behind" : "Opposition", value: o.seats, caption: o.name, color: o.color,
+                   detail: o.breakdown)
         if seats.isCounting {
             MetricCard(title: "Not called", value: seats.uncalled, caption: "\(seats.crossbench) crossbench",
                        color: Hemicycle.uncalledColor)
@@ -392,12 +402,16 @@ private struct MetricColumn: View {
     let name: String
     let color: Color
     let role: String
+    var detail = ""
     var body: some View {
         VStack(spacing: 4) {
             Text("\(value)").font(.system(.title, design: .rounded).weight(.bold)).monospacedDigit()
             HStack(spacing: 5) {
                 Circle().fill(color).frame(width: 7, height: 7)
                 Text(name).font(.subheadline.weight(.medium)).lineLimit(1).minimumScaleFactor(0.7)
+            }
+            if !detail.isEmpty {
+                Text(detail).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7)
             }
             Text(role).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7)
         }
@@ -412,6 +426,8 @@ private struct MetricCard: View {
     let value: Int
     let caption: String
     let color: Color
+    /// What a combined number is made up of, e.g. "Liberal 45 + Nationals 10".
+    var detail = ""
     var badge: String? = nil
     var badgeGood = true
 
@@ -432,9 +448,12 @@ private struct MetricCard: View {
                 Circle().fill(color).frame(width: 8, height: 8)
                 Text(caption).font(.subheadline).lineLimit(1).minimumScaleFactor(0.8)
             }
+            if !detail.isEmpty {
+                Text(detail).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
+            }
         }
         .padding(14)
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
         .accessibilityElement(children: .combine)
     }
@@ -481,7 +500,7 @@ struct ParliamentSummaryRow: View {
             VStack(alignment: .leading, spacing: 3) {
                 Text(seats.isCounting ? "Results not final" : "\(g.name) government")
                     .font(.headline)
-                Text(seats.isCounting ? "\(g.name) ahead with \(g.seats) of \(seats.total)"
+                Text(seats.isCounting ? "\(g.name) ahead with \(g.seats) of \(seats.total)\(g.breakdownShort.isEmpty ? "" : " (\(g.breakdownShort))")"
                                       : "\(g.seats) of \(seats.total) seats · \(seats.hasMajority ? "majority" : "minority")")
                     .font(.subheadline).foregroundStyle(.secondary)
                 Text("Seats by party").font(.caption.weight(.medium)).foregroundStyle(Color.accentColor)
@@ -556,7 +575,7 @@ struct ParliamentsScreen: View {
                         }
                     }
                 }
-                Text("Seats from each parliament's latest election. Votes come from They Vote For You and Parliament House (Federal) and the NSW Parliament's Hansard.")
+                Text("Seats from each parliament's latest election. Votes come from They Vote For You and Parliament House (Federal), the NSW Parliament's Hansard and the Parliament of Victoria's minutes.")
                     .font(.footnote).foregroundStyle(.secondary)
                     .padding(.top, 4)
             }

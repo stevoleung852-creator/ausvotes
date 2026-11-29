@@ -82,6 +82,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw_divisions.py")])
         if r.returncode:
             print("fetch_nsw_divisions.py failed; keeping the previous NSW votes")
+        # Victorian Parliament votes (its official minutes). Same: keep the last copy if it's down.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_vic_divisions.py")])
+        if r.returncode:
+            print("fetch_vic_divisions.py failed; keeping the previous Victorian votes")
         # Which bills became law (Federal Register of Legislation). Same: keep the last list if it's down.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_acts.py")])
         if r.returncode:
@@ -119,6 +123,12 @@ def main():
         entry.update(kind="votes", updated=nsw["fetched"])
         manifest["files"]["votes-nsw.json"] = entry
         print(f"NSW votes: {len(nsw['latestVotes'])}")
+    vic = bd.build_vic_votes()
+    if vic:
+        entry = write_json("votes-vic.json", vic)
+        entry.update(kind="votes", updated=vic["fetched"])
+        manifest["files"]["votes-vic.json"] = entry
+        print(f"Victorian votes: {len(vic['latestVotes'])}")
 
     if "--fetch-policies" in args:   # leaders first: their photos are picked up just below
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_leaders.py")])

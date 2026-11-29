@@ -104,6 +104,9 @@ final class DataStore {
         if nswVotes == nil {
             nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value
         }
+        if vicVotes == nil {
+            vicVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-vic.json", as: PolicyData.self) }.value
+        }
         policiesLoaded = true
         photos = MemberPhotos(await photoData)
         videos = VideoLibrary(await videoData)
@@ -139,6 +142,17 @@ final class DataStore {
     private(set) var policiesLoaded = false
     /// NSW Parliament votes (its Hansard), in the same shape as the federal data.
     private(set) var nswVotes: PolicyData?
+    /// Victorian Parliament votes (its official minutes), in the same shape.
+    private(set) var vicVotes: PolicyData?
+
+    /// A state parliament's votes, where the app has them.
+    func stateVotes(_ j: Jurisdiction) -> PolicyData? {
+        switch j {
+        case .nsw: nswVotes
+        case .vic: vicVotes
+        default: nil
+        }
+    }
 
     nonisolated private static func loadPolicies() -> PolicyData? {
         // Whichever copy is newer (the one downloaded from the data site, or the one shipped in the app),
@@ -188,9 +202,12 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "photos.json", "videos.json", "leaders.json"])) ?? []
+        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "photos.json", "videos.json", "leaders.json"])) ?? []
         if updated.contains("votes-nsw.json") {
             nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value
+        }
+        if updated.contains("votes-vic.json") {
+            vicVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-vic.json", as: PolicyData.self) }.value
         }
         if updated.contains("leaders.json") {
             leaders = Self.loadNewest("leaders.json", as: [String: [Leader]].self) ?? leaders

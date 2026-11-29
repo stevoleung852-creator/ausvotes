@@ -108,11 +108,12 @@ struct VoteDetailView: View {
             if let url = vote.url {
                 Section {
                     Link(destination: url) {
-                        Label(vote.isState ? "Read the Hansard for this day" : vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
+                        Label(vote.source == "vic" ? "Read the minutes for this day" : vote.isState ? "Read the Hansard for this day" : vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
                               systemImage: "arrow.up.right.square")
                     }
                 } footer: {
-                    Text(vote.isState ? "From the NSW Parliament's Hansard (CC BY 4.0)."
+                    Text(vote.source == "vic" ? "From the Parliament of Victoria's official minutes."
+                         : vote.isState ? "From the NSW Parliament's Hansard (CC BY 4.0)."
                          : vote.isFromAPH ? "From the House of Representatives' division records (Parliament of Australia)."
                                         : "Votes from \(data.source).")
                 }

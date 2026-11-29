@@ -29,7 +29,8 @@ struct LatestVotesView: View {
     static let selectionID = -1
     let data: PolicyData
     @State private var house: House = .both
-    private var isNSW: Bool { (data.latestVotes ?? []).contains { $0.isState } }
+    private var isNSW: Bool { (data.latestVotes ?? []).contains { $0.isState } }   // any state parliament
+    private var stateName: String { data.latestVotes?.first?.stateAdjective ?? "NSW" }
     @State private var search = ""
     @AppStorage("latestVotes.lawsOnly") private var lawsOnly = false
 
@@ -88,13 +89,15 @@ struct LatestVotesView: View {
             Section {
             } footer: {
                 Text(isNSW
-                     ? "From the NSW Parliament's Hansard, usually within a day or two of each sitting. Parties come from Wikidata and the 2023 election; a few members' parties aren't known."
+                     ? (stateName == "Victorian"
+                        ? "From the Parliament of Victoria's official minutes (Votes and Proceedings, and Minutes of the Proceedings), usually within a day or two of each sitting. Parties come from the Parliament's member list."
+                        : "From the NSW Parliament's Hansard, usually within a day or two of each sitting. Parties come from Wikidata and the 2023 election; a few members' parties aren't known.")
                      : "House votes come from Parliament's division records, usually within a day of each sitting. Senate votes come from \(data.source) once it has them, which can take a week or more.")
             }
         }
         .listStyle(.insetGrouped)
         .searchable(text: $search, prompt: "Search votes")
-        .navigationTitle(isNSW ? "NSW votes" : "Latest votes")
+        .navigationTitle(isNSW ? "\(stateName) votes" : "Latest votes")
         .navigationBarTitleDisplayMode(.inline)
     }
 }
