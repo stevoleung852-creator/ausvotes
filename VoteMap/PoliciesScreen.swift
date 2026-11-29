@@ -258,8 +258,8 @@ struct PoliciesScreen: View {
                             }
                         }
                         if parliament != .federal {
-                            StateVotesSections(parliament: parliament, data: store.stateVotes(parliament), embedded: embedded,
-                                               selected: $selectedPolicy)
+                            StateVotesSections(parliament: parliament, data: store.stateVotes(parliament),
+                                               wide: sizeClass == .regular && !embedded, selected: $selectedPolicy)
                         }
                         if parliament == .federal, focusParty != nil || year != nil {
                             Section {
@@ -896,9 +896,10 @@ extension Color {
 private struct StateVotesSections: View {
     let parliament: Jurisdiction
     let data: PolicyData?
-    let embedded: Bool
+    /// Side by side (iPad, unfolded Duo). Passed in, not read here: inside the left-hand column the size
+    /// class reads compact, which pushed the votes over the right-hand column where nothing could replace them.
+    let wide: Bool
     @Binding var selected: Int?
-    @Environment(\.horizontalSizeClass) private var sizeClass
 
     private var footer: String {
         let source = parliament == .vic
@@ -912,7 +913,7 @@ private struct StateVotesSections: View {
             Section {
                 let label = LatestVotesRow(count: latest.count, newest: newest,
                                            title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament.shortLabel) Parliament")
-                if sizeClass == .regular && !embedded {
+                if wide {
                     Button { selected = LatestVotesView.selectionID } label: {
                         HStack {
                             label
