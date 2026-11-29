@@ -71,33 +71,32 @@ enum PolicyBrief {
         return s
     }
 
-    /// One self-contained message to paste into, or open in, any AI chat.
+    /// What "Ask in Claude / ChatGPT" and "Copy for any AI" hand over: only the information, with no
+    /// instructions about tone or structure, so the person decides what to ask.
     static func handoff(_ policy: Policy, compact: Bool) -> String {
-        "\(rules)\n\n\(facts(policy, compact: compact))\n\n\(opener)"
+        "Voting record for this Australian federal policy, from They Vote For You:\n\n\(facts(policy, compact: compact))"
     }
 }
 
 // MARK: - Panel
 
-/// "Hear each side": the AI explains each party's position on a policy, then you can ask follow-ups.
+/// "Hear each side": the AI explains each party's position on a policy.
 struct PolicyAssistantView: View {
     let policy: Policy
     @Environment(\.dismiss) private var dismiss
     @AppStorage(AISettings.providerKey) private var providerRaw = AISettings.provider.rawValue
     @State private var messages: [ChatMessage] = []
-    @State private var input = ""
     @State private var busy = false
     @State private var error: String?
     @State private var client = AIClient()
     @State private var copied = false
-    @FocusState private var focused: Bool
 
     private var provider: AIProvider { AIProvider(rawValue: providerRaw) ?? .anthropic }
     private var ready: Bool { AISettings.isReady(provider) }
 
     var body: some View {
         NavigationStack {
-            ScrollViewReader { proxy in
+            ScrollViewReader { _ in
                 List {
                     Section {
                         Text(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
@@ -162,7 +161,7 @@ struct PolicyAssistantView: View {
                     } header: {
                         Text("Continue in another app")
                     } footer: {
-                        Text("Opens the app with this policy's voting record and the question already filled in, using your own account. \"Copy\" includes the speeches too, for pasting into any assistant, including a work one.")
+                        Text("Opens the app with this policy's voting record filled in, using your own account, so you can ask whatever you like. \"Copy\" includes the speeches too, for pasting into any assistant, including a work one.")
                     }
 
                     Section {
@@ -170,42 +169,6 @@ struct PolicyAssistantView: View {
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     Color.clear.frame(height: 1).id("bottom").listRowBackground(Color.clear)
-                }
-                // When a follow-up is sent, bring it to the top so the answer reads from its start.
-                .onChange(of: messages.count) { _, _ in
-                    if let q = messages.last(where: { $0.role == .user && !$0.hidden }) {
-                        withAnimation { proxy.scrollTo(q.id, anchor: .top) }
-                    }
-                }
-            }
-            .safeAreaInset(edge: .bottom) {
-                if ready {
-                    HStack(spacing: 8) {
-                        TextField("Ask a follow-up…", text: $input, axis: .vertical)
-                            .lineLimit(1...4)
-                            .focused($focused)
-                            .submitLabel(.send)
-                            // Return sends (Shift-Return adds a line) on a hardware keyboard, e.g. an iPad's.
-                            .onKeyPress(.return, phases: .down) { press in
-                                if press.modifiers.contains(.shift) { return .ignored }
-                                Task { await sendInput() }
-                                return .handled
-                            }
-                            // On the on-screen keyboard, Return types a line break into a multi-line field: send instead.
-                            .onChange(of: input) { old, new in
-                                guard new.hasSuffix("\n"), new.count == old.count + 1 else { return }
-                                input = String(new.dropLast())
-                                Task { await sendInput() }
-                            }
-                            .padding(.horizontal, 12).padding(.vertical, 8)
-                            .background(.quaternary.opacity(0.6), in: .rect(cornerRadius: 18))
-                        Button { Task { await sendInput() } } label: {
-                            Image(systemName: "arrow.up.circle.fill").font(.title)
-                        }
-                        .disabled(busy || input.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                    }
-                    .padding(.horizontal).padding(.vertical, 8)
-                    .background(.bar)
                 }
             }
             .navigationTitle("Hear each side")
@@ -230,14 +193,6 @@ struct PolicyAssistantView: View {
     private func start() async {
         guard messages.isEmpty, !busy else { return }
         messages = [ChatMessage(role: .user, text: PolicyBrief.opener, hidden: true)]
-        await respond()
-    }
-
-    private func sendInput() async {
-        let text = input.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !text.isEmpty, !busy else { return }
-        input = ""
-        messages.append(ChatMessage(role: .user, text: text))
         await respond()
     }
 
