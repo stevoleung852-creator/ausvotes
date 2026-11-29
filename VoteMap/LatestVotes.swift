@@ -65,11 +65,9 @@ struct LatestVotesView: View {
                 }
                 .pickerStyle(.segmented)
                 Toggle("Votes on laws only", isOn: $lawsOnly)
-                NavigationLink { LawGuideView() } label: {
-                    Label("How voting works", systemImage: "questionmark.circle")
-                }
+                LawGuideButton(title: "How voting works")
             } footer: {
-                Text("Every recorded vote (division) in the House and Senate. \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant and whether its bill became law.")
+                Text("Every recorded vote (division) in the \(isNSW ? "Legislative Assembly and Legislative Council" : "House and Senate"). \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant\(isNSW ? "" : " and whether its bill became law").")
             }
             if days.isEmpty {
                 Text("No votes match.").foregroundStyle(.secondary)

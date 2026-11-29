@@ -7,6 +7,7 @@ struct VoteDetailView: View {
     let lists: DivisionVotes
     let data: PolicyData
     @State private var expanded: Set<String> = []
+    @Environment(\.dismiss) private var dismiss
     /// The summary starts at five lines: unedited ones are long stretches of Hansard.
     @State private var showFullSummary = false
 
@@ -120,6 +121,15 @@ struct VoteDetailView: View {
         .wideScreenMargins()
         .navigationTitle(vote.displayDate)
         .navigationBarTitleDisplayMode(.inline)
+        // Our own Back button: in the iPad's right-hand column the system one sometimes doesn't appear
+        // (seen with NSW votes), which left no way back to the list.
+        .navigationBarBackButtonHidden(true)
+        .toolbar {
+            ToolbarItem(placement: .topBarLeading) {
+                Button { dismiss() } label: { Image(systemName: "chevron.backward") }
+                    .accessibilityLabel("Back")
+            }
+        }
     }
 
     private var rebels: [Int] { (lists.r ?? []).filter { $0 < data.people.count } }

@@ -50,7 +50,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .map: MapScreen(embedded: embedded)
         case .results: ResultsScreen(embedded: embedded)
         case .history: HistoryScreen(embedded: embedded)
-        case .policies: PoliciesScreen(embedded: embedded)
+        case .policies: ParliamentsScreen(embedded: embedded)
         case .economy: EconomyScreen(embedded: embedded)
         case .parties: PartiesScreen(embedded: embedded)
         case .watch: WatchScreen(embedded: embedded)

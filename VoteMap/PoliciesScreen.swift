@@ -218,9 +218,10 @@ struct PoliciesScreen: View {
     @AppStorage("policies.hideRead") private var hideRead = false
     /// The policy open in the right-hand column on wide screens.
     @State private var selectedPolicy: Int?
-    /// Which parliament's votes to show (Jurisdiction raw value).
-    @AppStorage("policies.parliament") private var parliamentRaw = Jurisdiction.federal.rawValue
-    private var parliament: Jurisdiction { Jurisdiction(rawValue: parliamentRaw) ?? .federal }
+    /// Which parliament's votes to show, chosen from its tile.
+    var parliament: Jurisdiction = .federal
+    /// Wide screens: goes back to the parliament tiles (narrow screens use the normal Back button).
+    var onBack: (() -> Void)? = nil
     /// Data for the "Latest votes" list of the chosen parliament.
     private var votesData: PolicyData? { parliament == .nsw ? store.nswVotes : data }
 
@@ -232,7 +233,26 @@ struct PoliciesScreen: View {
             Group {
                 if let data {
                     List {
-                        ParliamentPicker(selection: $parliamentRaw)
+                        if search.isEmpty, let seats = ParliamentSeats.load(parliament, store: store) {
+                            Section {
+                                if sizeClass == .regular && !embedded {
+                                    // Wide screens: the overview fills the right-hand column until a policy is picked.
+                                    Button { selectedPolicy = nil } label: {
+                                        HStack {
+                                            ParliamentSummaryRow(seats: seats)
+                                            Spacer(minLength: 0)
+                                            Image(systemName: "chevron.right").font(.caption.weight(.semibold))
+                                                .foregroundStyle(.tertiary)
+                                        }
+                                        .contentShape(.rect)
+                                    }
+                                    .buttonStyle(.plain)
+                                    .listRowBackground(selectedPolicy == nil ? Color.selectedRow : nil)
+                                } else {
+                                    NavigationLink { ParliamentOverview(seats: seats) } label: { ParliamentSummaryRow(seats: seats) }
+                                }
+                            }
+                        }
                         if parliament != .federal {
                             StateVotesSections(parliament: parliament, data: store.nswVotes, embedded: embedded,
                                                selected: $selectedPolicy)
@@ -315,13 +335,18 @@ struct PoliciesScreen: View {
             }
             .task { await store.refreshPolicies() }
             .refreshable { await store.refreshPolicies() }
-            .navigationTitle("Policies")
+            .navigationTitle(parliament.shortLabel)
             .navigationBarTitleDisplayMode(.inline)
             .onChange(of: focusParty) { _, p in if p == nil && sort == .support { sort = .recent } }
-            .onChange(of: parliamentRaw) { selectedPolicy = nil; search = "" }
             // Wide enough on big screens (iPhone Duo open, iPad) for the title and both buttons.
             .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
             .toolbar {
+                if let onBack {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button(action: onBack) { Image(systemName: "chevron.backward") }
+                            .accessibilityLabel("All parliaments")
+                    }
+                }
                 if parliament == .federal {
                 ToolbarItem(placement: .topBarLeading) {
                     Menu {
@@ -362,10 +387,12 @@ struct PoliciesScreen: View {
             // opens on top of the policy (with Back) instead of replacing it.
             if let votesData, selectedPolicy == LatestVotesView.selectionID {
                 NavigationStack { LatestVotesView(data: votesData) }
-                    .id("\(LatestVotesView.selectionID)-\(parliamentRaw)")
+                    .id("\(LatestVotesView.selectionID)-\(parliament.rawValue)")
             } else if let data, let id = selectedPolicy, let policy = data.policies.first(where: { $0.id == id }) {
                 NavigationStack { PolicyDetailView(policy: policy, data: data) }
                     .id(id)
+            } else if let seats = ParliamentSeats.load(parliament, store: store) {
+                NavigationStack { ParliamentOverview(seats: seats, showsTitle: false) }
             } else {
                 ContentUnavailableView("Pick a policy", systemImage: "checklist",
                                        description: Text("See how each party and member voted."))
@@ -860,23 +887,6 @@ extension Color {
 }
 
 // MARK: - Parliaments
-
-/// Choose which parliament's votes to show: Federal, or a state or territory.
-private struct ParliamentPicker: View {
-    @Binding var selection: String
-    var body: some View {
-        Section {
-            Picker(selection: $selection) {
-                ForEach(Jurisdiction.allCases) { j in
-                    Text(j.label).tag(j.rawValue)
-                }
-            } label: {
-                Label("Parliament", systemImage: "building.columns")
-            }
-            .pickerStyle(.menu)
-        }
-    }
-}
 
 /// A state or territory parliament: NSW's latest votes, or for the others why there's nothing yet.
 private struct StateVotesSections: View {

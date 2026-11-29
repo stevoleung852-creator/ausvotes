@@ -1,0 +1,587 @@
+import SwiftUI
+
+// The Policies tab starts with a tile for every parliament, each with a half-circle chart of its lower house.
+// Tapping one opens that parliament's votes and policies.
+
+/// Who holds the seats in one parliament's lower house, from its latest election.
+struct ParliamentSeats: Identifiable {
+    let jurisdiction: Jurisdiction
+    let election: Election
+    let previous: Election?
+    /// Party of whoever leads the government now.
+    let government: Party?
+    var id: Jurisdiction { jurisdiction }
+
+    struct Row: Identifiable {
+        let party: Party
+        let seats: Int
+        let change: Int?
+        var id: Party { party }
+    }
+
+    var total: Int { election.seatCount }
+    var majority: Int { total / 2 + 1 }
+    var isCounting: Bool { election.isProvisional }
+
+    /// Parties with seats, most seats first, with the change since the election before.
+    var rows: [Row] {
+        election.summary.filter { $0.seats > 0 }.sorted { $0.seats > $1.seats }.map { t in
+            Row(party: t.party, seats: t.seats,
+                change: previous.map { p in t.seats - (p.summary.first { $0.party == t.party }?.seats ?? 0) })
+        }
+    }
+    /// Seats nobody has won yet (still counting).
+    var uncalled: Int { max(0, total - election.summary.reduce(0) { $0 + $1.seats }) }
+
+    /// One colour per seat, left to right: Labor, Greens, crossbench, seats not called yet, then the Coalition.
+    var seatColors: [Color] {
+        let order: [Party] = [.ALP, .GRN, .IND, .JLN, .KAP, .CA, .SFF, .ONP, .UAP, .OTH, .CLP, .NAT, .LNP, .LIB]
+        let rank = { (p: Party) in order.firstIndex(of: p) ?? 9 }
+        let won = election.summary.filter { $0.seats > 0 }.sorted { rank($0.party) < rank($1.party) }
+        var colors: [Color] = []
+        for t in won where rank(t.party) < rank(.CLP) { colors += Array(repeating: t.party.color, count: t.seats) }
+        colors += Array(repeating: Hemicycle.uncalledColor, count: uncalled)
+        for t in won where rank(t.party) >= rank(.CLP) { colors += Array(repeating: t.party.color, count: t.seats) }
+        return Array(colors.prefix(total))
+    }
+
+    /// The chamber that decides who governs.
+    var houseName: String {
+        switch jurisdiction {
+        case .federal: "House of Representatives"
+        case .sa, .tas: "House of Assembly"
+        default: "Legislative Assembly"
+        }
+    }
+
+    /// What the app can show for this parliament's votes.
+    var votesNote: (text: String, icon: String, available: Bool) {
+        switch jurisdiction {
+        case .federal: ("Votes and policies", "checklist", true)
+        case .nsw: ("Latest votes", "list.bullet.rectangle", true)
+        default: ("Votes not available yet", "clock", false)
+        }
+    }
+
+    @MainActor
+    static func load(_ j: Jurisdiction, store: DataStore) -> ParliamentSeats? {
+        let list = store.elections(for: j)
+        guard let latest = list.last, let e = store.election(latest.id) else { return nil }
+        let previous = list.dropLast().last.flatMap { store.election($0.id) }
+        let leader = store.leaders(of: j).last { $0.isCurrent }
+        return ParliamentSeats(jurisdiction: j, election: e, previous: previous, government: leader?.party)
+    }
+}
+
+/// Seats drawn as dots in a half circle, like a parliament seen from above, with a dashed line where a
+/// majority is reached.
+struct Hemicycle: View {
+    let colors: [Color]
+    let majority: Int
+    static let uncalledColor = Color(.systemGray4)
+
+    var body: some View {
+        Canvas { ctx, size in
+            let (dots, rows, r) = Self.layout(count: colors.count)
+            guard !dots.isEmpty else { return }
+            let scale = min(size.width / (2 + 2 * r), size.height / (1 + 2 * r))
+            let center = CGPoint(x: size.width / 2, y: (size.height - (1 + 2 * r) * scale) / 2 + (1 + r) * scale)
+            func point(_ radius: Double, _ angle: Double) -> CGPoint {
+                CGPoint(x: center.x + cos(angle) * radius * scale, y: center.y - sin(angle) * radius * scale)
+            }
+            for (i, d) in dots.enumerated() {
+                let p = point(d.radius, d.angle), size = r * scale
+                ctx.fill(Path(ellipseIn: CGRect(x: p.x - size, y: p.y - size, width: size * 2, height: size * 2)),
+                         with: .color(colors[i]))
+            }
+            // Majority line: in each row, between the last seat before a majority and the first after it.
+            guard majority > 0, majority < dots.count else { return }
+            let gap = rows.count > 1 ? (rows[1] - rows[0]) / 2 : r * 1.5
+            var line = Path()
+            for (j, radius) in rows.enumerated() {
+                let inRow = dots.enumerated().filter { abs($0.element.radius - radius) < 1e-9 }
+                let left = inRow.filter { $0.offset < majority }.map(\.element.angle)
+                let right = inRow.filter { $0.offset >= majority }.map(\.element.angle)
+                let angle: Double
+                switch (left.min(), right.max()) {
+                case let (l?, rr?): angle = (l + rr) / 2
+                case (nil, _): angle = .pi
+                case (_, nil): angle = 0
+                }
+                let a = point(radius - gap, angle), b = point(radius + gap, angle)
+                if j == 0 { line.move(to: a) } else { line.addLine(to: a) }
+                line.addLine(to: b)
+            }
+            ctx.stroke(line, with: .color(.primary.opacity(0.75)),
+                       style: StrokeStyle(lineWidth: max(1, scale * 0.012), lineCap: .round, dash: [3, 2.5]))
+        }
+        .aspectRatio(2, contentMode: .fit)
+        .accessibilityHidden(true)
+    }
+
+    /// Dot centres (radius and angle, outer radius 1) sorted left to right, the row radii, and the dot size.
+    static func layout(count n: Int) -> (dots: [(radius: Double, angle: Double)], rows: [Double], dot: Double) {
+        guard n > 0 else { return ([], [], 0) }
+        let inner = 0.38
+        // Choose how many rows so that seats are as far apart along a row as the rows are from each other.
+        var best: (rows: [Double], spacing: Double, score: Double)?
+        for count in 1...16 {
+            let radii = (0..<count).map { count == 1 ? 1.0 : inner + (1 - inner) * Double($0) / Double(count - 1) }
+            let spacing = radii.reduce(0, +) * .pi / Double(n)
+            let rowGap = (1 - inner) / Double(max(count - 1, 1))
+            let score = abs(log(spacing / rowGap))
+            if best == nil || score < best!.score { best = (radii, spacing, score) }
+        }
+        let (radii, spacing, _) = best!
+        // Share the seats between rows by length, giving the leftovers to the rows that lost most to rounding.
+        let exact = radii.map { $0 * .pi / spacing }
+        var counts = exact.map { Int($0) }
+        let order = exact.indices.sorted { exact[$0] - Double(counts[$0]) > exact[$1] - Double(counts[$1]) }
+        var left = n - counts.reduce(0, +), k = 0
+        while left > 0 { counts[order[k % order.count]] += 1; left -= 1; k += 1 }
+        while counts.reduce(0, +) > n, let i = counts.indices.max(by: { counts[$0] < counts[$1] }) { counts[i] -= 1 }
+
+        var dots: [(radius: Double, angle: Double)] = []
+        for (radius, c) in zip(radii, counts) where c > 0 {
+            for i in 0..<c {
+                dots.append((radius, c == 1 ? .pi / 2 : .pi - Double(i) * .pi / Double(c - 1)))
+            }
+        }
+        dots.sort { abs($0.angle - $1.angle) > 1e-9 ? $0.angle > $1.angle : $0.radius < $1.radius }
+        let rowGap = radii.count > 1 ? (1 - inner) / Double(radii.count - 1) : spacing
+        return (dots, radii, min(spacing, rowGap) * 0.42)
+    }
+}
+
+/// One parliament on the Policies screen.
+struct ParliamentTile: View {
+    let seats: ParliamentSeats
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(seats.jurisdiction.label).font(.headline).lineLimit(1).minimumScaleFactor(0.8)
+                Spacer(minLength: 4)
+                if seats.isCounting {
+                    Text("Counting").font(.caption2.weight(.semibold)).foregroundStyle(.orange)
+                        .padding(.horizontal, 6).padding(.vertical, 2)
+                        .background(.orange.opacity(0.15), in: .capsule)
+                }
+            }
+            Text("\(seats.jurisdiction == .federal ? "House of Reps" : seats.houseName) · \(seats.total) seats").font(.caption).foregroundStyle(.secondary)
+                .lineLimit(1).minimumScaleFactor(0.8)
+            Hemicycle(colors: seats.seatColors, majority: seats.majority)
+                .allowsHitTesting(false)   // taps on the chart open the parliament, like the rest of the tile
+                .padding(.vertical, 6)
+            if seats.isCounting {
+                Text("Results not final").font(.subheadline.weight(.semibold))
+            } else if let g = seats.government {
+                HStack(spacing: 6) {
+                    Circle().fill(g.color).frame(width: 9, height: 9)
+                    Text("\(g.shortName) government").font(.subheadline.weight(.semibold))
+                }
+            }
+            VStack(alignment: .leading, spacing: 3) {
+                ForEach(seats.rows.prefix(3)) { row in
+                    HStack(spacing: 6) {
+                        RoundedRectangle(cornerRadius: 2).fill(row.party.color).frame(width: 8, height: 8)
+                        Text(row.party.shortName).lineLimit(1)
+                        Spacer(minLength: 4)
+                        Text("\(row.seats)").monospacedDigit().fontWeight(.semibold)
+                    }
+                }
+                if seats.uncalled > 0 {
+                    HStack(spacing: 6) {
+                        RoundedRectangle(cornerRadius: 2).fill(Hemicycle.uncalledColor).frame(width: 8, height: 8)
+                        Text("Not called yet").lineLimit(1)
+                        Spacer(minLength: 4)
+                        Text("\(seats.uncalled)").monospacedDigit().fontWeight(.semibold)
+                    }
+                }
+            }
+            .font(.caption)
+            Spacer(minLength: 0)
+            Divider().padding(.vertical, 2)
+            let note = seats.votesNote
+            HStack {
+                Label(note.text, systemImage: note.icon).lineLimit(1).minimumScaleFactor(0.8)
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right").font(.caption2.weight(.semibold)).foregroundStyle(.tertiary)
+            }
+            .font(.caption.weight(.medium))
+            .foregroundStyle(note.available ? Color.accentColor : .secondary)
+        }
+        .padding(14)
+        .frame(maxHeight: .infinity, alignment: .top)
+        .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
+        .contentShape(.rect(cornerRadius: 16))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(accessibilityText)
+        .accessibilityAddTraits(.isButton)
+    }
+
+    private var accessibilityText: String {
+        var parts = ["\(seats.jurisdiction.label) Parliament", "\(seats.total) seats"]
+        if seats.isCounting { parts.append("votes still being counted") }
+        else if let g = seats.government { parts.append("\(g.name) government") }
+        parts += seats.rows.prefix(3).map { "\($0.party.name) \($0.seats)" }
+        parts.append(seats.votesNote.text)
+        return parts.joined(separator: ", ")
+    }
+}
+
+// MARK: - Blocs (government, opposition, crossbench)
+
+extension ParliamentSeats {
+    struct Bloc {
+        let name: String
+        let color: Color
+        let seats: Int
+    }
+
+    /// The Coalition parties count together; everyone else on their own.
+    private func members(_ p: Party) -> Set<Party> { Party.coalitionMembers.contains(p) ? Party.coalitionMembers : [p] }
+    private func bloc(_ p: Party) -> Bloc {
+        let set = members(p)
+        let parts = election.summary.filter { set.contains($0.party) && $0.seats > 0 }.sorted { $0.seats > $1.seats }
+        let name = set.count > 1 && parts.count > 1 ? "Coalition" : (parts.first?.party ?? p).shortName
+        return Bloc(name: name, color: (parts.first?.party ?? p).color, seats: parts.reduce(0) { $0 + $1.seats })
+    }
+
+    /// Whoever governs; while counting, whichever of Labor and the Coalition is ahead.
+    var governmentBloc: Bloc {
+        if isCounting || government == nil {
+            let labor = bloc(.ALP), coalition = bloc(.LIB)
+            return labor.seats >= coalition.seats ? labor : coalition
+        }
+        return bloc(government!)
+    }
+    /// The larger of Labor and the Coalition that isn't in government.
+    var oppositionBloc: Bloc {
+        let g = governmentBloc
+        let labor = bloc(.ALP), coalition = bloc(.LIB)
+        return g.name == labor.name ? coalition : labor
+    }
+    var crossbench: Int { max(0, total - governmentBloc.seats - oppositionBloc.seats - uncalled) }
+    var hasMajority: Bool { governmentBloc.seats >= majority }
+}
+
+// MARK: - Overview
+
+/// A parliament at a glance: who governs, the seat chart, and every party's seats. Fills the right-hand
+/// column on wide screens, or its own page on narrow ones.
+struct ParliamentOverview: View {
+    let seats: ParliamentSeats
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    /// Off in the right-hand column, where the large heading already names the parliament.
+    var showsTitle = true
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(spacing: 8) {
+                        Text(seats.jurisdiction == .federal ? "Federal Parliament" : "\(seats.jurisdiction.label) Parliament")
+                            .font(.title2.bold())
+                        if seats.isCounting {
+                            Text("Counting").font(.caption.weight(.semibold)).foregroundStyle(.orange)
+                                .padding(.horizontal, 8).padding(.vertical, 3)
+                                .background(.orange.opacity(0.15), in: .capsule)
+                        }
+                    }
+                    Text("\(seats.houseName) · \(seats.total) seats · \(String(seats.election.year)) election")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                }
+                metrics
+                card {
+                    VStack(spacing: 10) {
+                        Hemicycle(colors: seats.seatColors, majority: seats.majority)
+                            .frame(maxWidth: 520)
+                        HStack(spacing: 6) {
+                            Image(systemName: "line.diagonal").rotationEffect(.degrees(45)).font(.caption2)
+                            Text("\(seats.majority) seats needed to govern alone")
+                        }
+                        .font(.caption).foregroundStyle(.secondary)
+                    }
+                    .frame(maxWidth: .infinity)
+                }
+                card {
+                    VStack(alignment: .leading, spacing: 12) {
+                        HStack {
+                            Text("Seats by party").font(.headline)
+                            Spacer()
+                            if let p = seats.previous {
+                                Text("Change since \(String(p.year))").font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                        ForEach(seats.rows) { row in
+                            PartySeatRow(name: row.party.name, color: row.party.color, seats: row.seats,
+                                         total: seats.total, change: seats.previous == nil ? nil : row.change ?? 0)
+                        }
+                        if seats.uncalled > 0 {
+                            PartySeatRow(name: "Not called yet", color: Hemicycle.uncalledColor, seats: seats.uncalled,
+                                         total: seats.total, change: nil)
+                        }
+                    }
+                }
+                Text(footer).font(.footnote).foregroundStyle(.secondary)
+            }
+            .padding(20)
+            .frame(maxWidth: 760)
+            .frame(maxWidth: .infinity)
+        }
+        .background(Color(.systemGroupedBackground))
+        .navigationTitle(showsTitle ? seats.jurisdiction.shortLabel : "")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Three headline numbers: government, opposition, crossbench. Separate cards when there's room, one card
+    /// with three columns on a phone.
+    @ViewBuilder private var metrics: some View {
+        let g = seats.governmentBloc, o = seats.oppositionBloc
+        if sizeClass == .regular {
+            HStack(spacing: 12) { metricCards(g, o) }
+        } else {
+            card {
+                HStack(alignment: .top, spacing: 0) {
+                    MetricColumn(value: g.seats, name: g.name, color: g.color,
+                                 role: seats.isCounting ? "Ahead" : (seats.hasMajority ? "Govt · majority" : "Govt · minority"))
+                    Divider()
+                    MetricColumn(value: o.seats, name: o.name, color: o.color,
+                                 role: seats.isCounting ? "Behind" : "Opposition")
+                    Divider()
+                    if seats.isCounting {
+                        MetricColumn(value: seats.uncalled, name: "Not called", color: Hemicycle.uncalledColor, role: "Still counting")
+                    } else {
+                        MetricColumn(value: seats.crossbench, name: "Crossbench", color: Party.IND.color, role: "Minor & Ind.")
+                    }
+                }
+            }
+        }
+    }
+
+    @ViewBuilder private func metricCards(_ g: ParliamentSeats.Bloc, _ o: ParliamentSeats.Bloc) -> some View {
+        MetricCard(title: seats.isCounting ? "Ahead" : "Government", value: g.seats, caption: g.name, color: g.color,
+                   badge: seats.isCounting ? nil : (seats.hasMajority ? "Majority" : "Minority"),
+                   badgeGood: seats.hasMajority)
+        MetricCard(title: seats.isCounting ? "Behind" : "Opposition", value: o.seats, caption: o.name, color: o.color)
+        if seats.isCounting {
+            MetricCard(title: "Not called", value: seats.uncalled, caption: "\(seats.crossbench) crossbench",
+                       color: Hemicycle.uncalledColor)
+        } else {
+            MetricCard(title: "Crossbench", value: seats.crossbench, caption: "Minor parties & independents",
+                       color: Party.IND.color)
+        }
+    }
+
+    private func card<C: View>(@ViewBuilder _ content: () -> C) -> some View {
+        content()
+            .padding(16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
+    }
+
+    private var footer: String {
+        let won = seats.isCounting ? "Seats leading in the count so far" : "Seats won at the \(seats.election.year) election"
+        return "\(won), from the electoral commission's results. Members can change between elections, through by-elections or leaving their party."
+    }
+}
+
+private struct MetricColumn: View {
+    let value: Int
+    let name: String
+    let color: Color
+    let role: String
+    var body: some View {
+        VStack(spacing: 4) {
+            Text("\(value)").font(.system(.title, design: .rounded).weight(.bold)).monospacedDigit()
+            HStack(spacing: 5) {
+                Circle().fill(color).frame(width: 7, height: 7)
+                Text(name).font(.subheadline.weight(.medium)).lineLimit(1).minimumScaleFactor(0.7)
+            }
+            Text(role).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.horizontal, 4)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+private struct MetricCard: View {
+    let title: String
+    let value: Int
+    let caption: String
+    let color: Color
+    var badge: String? = nil
+    var badgeGood = true
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Text(title).font(.caption.weight(.semibold)).foregroundStyle(.secondary).textCase(.uppercase)
+                Spacer(minLength: 4)
+                if let badge {
+                    Text(badge).font(.caption2.weight(.semibold))
+                        .foregroundStyle(badgeGood ? .green : .orange)
+                        .padding(.horizontal, 6).padding(.vertical, 2)
+                        .background((badgeGood ? Color.green : .orange).opacity(0.15), in: .capsule)
+                }
+            }
+            Text("\(value)").font(.system(.largeTitle, design: .rounded).weight(.bold)).monospacedDigit()
+            HStack(spacing: 6) {
+                Circle().fill(color).frame(width: 8, height: 8)
+                Text(caption).font(.subheadline).lineLimit(1).minimumScaleFactor(0.8)
+            }
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// A party's seats with a bar for its share of the chamber.
+private struct PartySeatRow: View {
+    let name: String
+    let color: Color
+    let seats: Int
+    let total: Int
+    let change: Int?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 5) {
+            HStack(spacing: 8) {
+                Text(name).font(.subheadline.weight(.medium))
+                Spacer(minLength: 8)
+                Text("\(seats)").font(.subheadline.weight(.semibold)).monospacedDigit()
+                if let change { ChangeLabel(change: change).font(.caption).frame(minWidth: 38, alignment: .trailing) }
+            }
+            GeometryReader { geo in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Color(.tertiarySystemFill))
+                    Capsule().fill(color).frame(width: max(4, geo.size.width * Double(seats) / Double(max(total, 1))))
+                }
+            }
+            .frame(height: 6)
+        }
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// The first row of a parliament's list: a small chart and who governs. Opens the overview.
+struct ParliamentSummaryRow: View {
+    let seats: ParliamentSeats
+
+    var body: some View {
+        let g = seats.governmentBloc
+        HStack(spacing: 14) {
+            Hemicycle(colors: seats.seatColors, majority: seats.majority)
+                .frame(width: 96)
+                .allowsHitTesting(false)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(seats.isCounting ? "Results not final" : "\(g.name) government")
+                    .font(.headline)
+                Text(seats.isCounting ? "\(g.name) ahead with \(g.seats) of \(seats.total)"
+                                      : "\(g.seats) of \(seats.total) seats · \(seats.hasMajority ? "majority" : "minority")")
+                    .font(.subheadline).foregroundStyle(.secondary)
+                Text("Seats by party").font(.caption.weight(.medium)).foregroundStyle(Color.accentColor)
+            }
+        }
+        .padding(.vertical, 4)
+    }
+}
+
+private struct ChangeLabel: View {
+    let change: Int
+    var body: some View {
+        Group {
+            if change > 0 {
+                Label("\(change)", systemImage: "arrowtriangle.up.fill").foregroundStyle(.green)
+            } else if change < 0 {
+                Label("\(-change)", systemImage: "arrowtriangle.down.fill").foregroundStyle(.red)
+            } else {
+                Text("–").foregroundStyle(.secondary)
+            }
+        }
+        .labelStyle(ChangeLabelStyle())
+        .monospacedDigit()
+        .accessibilityLabel(change == 0 ? "no change" : change > 0 ? "up \(change)" : "down \(-change)")
+    }
+}
+
+private struct ChangeLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(spacing: 3) { configuration.icon.font(.caption2); configuration.title }
+    }
+}
+
+/// The Policies tab: a tile per parliament. On wide screens a tile opens that parliament's policies side by
+/// side with their details; on narrow screens it pushes them on with a normal Back button.
+struct ParliamentsScreen: View {
+    var embedded = false
+    @Environment(DataStore.self) private var store
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var open: Jurisdiction?
+    @State private var path: [Jurisdiction] = []
+
+    private var wide: Bool { sizeClass == .regular && !embedded }
+
+    var body: some View {
+        if wide, let open {
+            PoliciesScreen(parliament: open, onBack: { withAnimation(.snappy) { self.open = nil } })
+                .id(open)
+                .transition(.move(edge: .trailing))
+        } else if embedded {
+            grid
+        } else {
+            NavigationStack(path: $path) { grid }
+        }
+    }
+
+    private var grid: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 12) {
+                Text("Who holds the seats in each parliament. Tap one to see what it's been voting on.")
+                    .font(.subheadline).foregroundStyle(.secondary)
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: wide ? 230 : 160), spacing: 12)], spacing: 12) {
+                    ForEach(Jurisdiction.allCases) { j in
+                        if let seats = ParliamentSeats.load(j, store: store) {
+                            if wide {
+                                Button { withAnimation(.snappy) { open = j } } label: { ParliamentTile(seats: seats) }
+                                    .buttonStyle(TilePressStyle())
+                            } else {
+                                NavigationLink(value: j) { ParliamentTile(seats: seats) }
+                                    .buttonStyle(TilePressStyle())
+                            }
+                        }
+                    }
+                }
+                Text("Seats from each parliament's latest election. Votes come from They Vote For You and Parliament House (Federal) and the NSW Parliament's Hansard.")
+                    .font(.footnote).foregroundStyle(.secondary)
+                    .padding(.top, 4)
+            }
+            .padding(16)
+        }
+        .background(Color(.systemGroupedBackground))
+        .navigationTitle("Policies")
+        .navigationBarTitleDisplayMode(.inline)
+        .navigationDestination(for: Jurisdiction.self) { j in
+            PoliciesScreen(embedded: true, parliament: j)
+        }
+        .task {
+            // Elections still being counted (Victoria in late 2026) get their latest count.
+            for j in Jurisdiction.allCases {
+                if let id = store.elections(for: j).last?.id, store.isLive(id) { await store.refreshLive(id) }
+            }
+        }
+    }
+}
+
+/// Tiles shrink a little while pressed.
+private struct TilePressStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed ? 0.97 : 1)
+            .animation(.snappy(duration: 0.15), value: configuration.isPressed)
+    }
+}

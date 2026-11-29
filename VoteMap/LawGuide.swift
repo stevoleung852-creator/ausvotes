@@ -108,9 +108,7 @@ struct VoteKindSection: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             .padding(.vertical, 2)
-            NavigationLink { LawGuideView() } label: {
-                Label("How a law is made", systemImage: "questionmark.circle").font(.subheadline)
-            }
+            LawGuideButton(title: "How a law is made")
         } header: {
             Text("What this vote was")
         }
@@ -147,6 +145,31 @@ struct BillStatusSection: View {
             Text(bills.count == 1 ? "Did the bill become law?" : "Did the bills become law?")
         } footer: {
             Text("From the Federal Register of Legislation, updated daily.")
+        }
+    }
+}
+
+/// Opens the guide as its own sheet with a Done button, so it works the same wherever it's tapped from
+/// (inside the iPad's side-by-side columns a pushed page can lose its way back).
+struct LawGuideButton: View {
+    let title: String
+    @State private var showing = false
+    var body: some View {
+        Button { showing = true } label: {
+            HStack {
+                Label(title, systemImage: "questionmark.circle").font(.subheadline)
+                Spacer()
+                Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+            }
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(.primary)
+        .sheet(isPresented: $showing) {
+            NavigationStack {
+                LawGuideView()
+                    .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { showing = false } } }
+            }
         }
     }
 }
