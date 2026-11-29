@@ -32,7 +32,18 @@ struct EconomyData: Codable {
     let unemployment: Unemployment?
     let migration: Migration
     let insolvencies: Insolvencies
+    /// When the figures were last downloaded: "2026-11-28T03:04:00+11:00" (older files: just the date).
     let built: String
+
+    /// "Sat 28 Nov 2026, 3:04 am" (or just the day for older files).
+    static func builtText(_ built: String) -> String? {
+        let full = ISO8601DateFormatter(); full.formatOptions = [.withInternetDateTime]
+        if let d = full.date(from: built) {
+            return d.formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated).year().hour().minute())
+        }
+        let day = ISO8601DateFormatter(); day.formatOptions = [.withFullDate]
+        return day.date(from: built).map { $0.formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated).year()) }
+    }
     let sources: [String: String]
     /// Further indicators (inflation, wages, housing, jobs, GDP, budget, dollar, trade), built by
     /// tools/build_indicators.py. Optional so older data files still load.
@@ -103,16 +114,20 @@ struct EconomyData: Codable {
     }
 }
 
-private func isoDate(_ s: String) -> Date {
+// Formatters are slow to create, so make each once (charts parse thousands of dates per redraw).
+nonisolated(unsafe) private let isoFormatter: DateFormatter = {
     let f = DateFormatter(); f.dateFormat = "yyyy-MM-dd"; f.locale = Locale(identifier: "en_AU")
     f.timeZone = TimeZone(identifier: "Australia/Sydney")
-    return f.date(from: s) ?? .now
-}
-
-private func monthYear(_ s: String) -> String {
+    return f
+}()
+nonisolated(unsafe) private let monthYearFormatter: DateFormatter = {
     let f = DateFormatter(); f.dateFormat = "MMM yyyy"; f.locale = Locale(identifier: "en_AU")
-    return f.string(from: isoDate(s))
-}
+    return f
+}()
+
+private func isoDate(_ s: String) -> Date { isoFormatter.date(from: s) ?? .now }
+
+private func monthYear(_ s: String) -> String { monthYearFormatter.string(from: isoDate(s)) }
 
 private func compact(_ n: Int) -> String {
     abs(n) >= 100_000 ? "\(Int((Double(n) / 1000).rounded()))k"
@@ -1069,7 +1084,20 @@ struct EconSeries: Identifiable {
     let points: [(date: Date, value: Double)]
     let step: Bool
     let format: (Double) -> String
+    /// The period the newest figure covers, e.g. "Sep quarter 2026", "Oct 2026", "2024–25".
+    var latest: String = ""
     var color: Color { EconSeries.palette[id] ?? .orange }
+
+    static func period(_ iso: String, freq: String) -> String {
+        let d = isoDate(iso)
+        let c = Calendar(identifier: .gregorian).dateComponents(in: TimeZone(identifier: "Australia/Sydney")!, from: d)
+        let y = c.year ?? 0
+        switch freq {
+        case "FY": return "\(y - 1)–\(String(format: "%02d", y % 100))"
+        case "Q": return "\(monthYearFormatter.shortMonthSymbols[(c.month ?? 1) - 1]) quarter \(y)"
+        default: return monthYear(iso)
+        }
+    }
 
     /// Fixed colours, kept clear of the Labor red and Coalition blue used for the shading.
     static let palette: [String: Color] = [
@@ -1086,23 +1114,31 @@ struct EconSeries: Identifiable {
         let cr = data.cashRate
         out["cashRate"] = EconSeries(id: "cashRate", title: "RBA cash rate", chip: "Cash rate", unit: "%",
                                      points: cr.points.map { (isoDate($0.date), $0.rate) } + [(Date.now, cr.latest.rate)],
-                                     step: true, format: { String(format: "%.2f%%", $0) })
+                                     step: true, format: { String(format: "%.2f%%", $0) },
+                                     latest: "set \(isoDate(cr.latest.date).formatted(.dateTime.day().month(.abbreviated).year()))")
         if let u = data.unemployment {
             out["unemployment"] = EconSeries(id: "unemployment", title: "Unemployment rate", chip: "Unemployment", unit: "%",
                                              points: u.points.map { (isoDate($0.date), $0.rate) }, step: false,
-                                             format: { String(format: "%.1f%%", $0) })
+                                             format: { String(format: "%.1f%%", $0) },
+                                             latest: u.points.last.map { period($0.date, freq: "M") } ?? "")
+        }
+        func lastFY(_ ys: [EconomyData.YearValue]) -> String {
+            ys.last { $0.partialMonths == nil }.map { "\($0.start)–\(String(format: "%02d", ($0.start + 1) % 100))" } ?? ""
         }
         func years(_ ys: [EconomyData.YearValue]) -> [(date: Date, value: Double)] {
             ys.filter { $0.partialMonths == nil }.map { (isoDate("\($0.start + 1)-06-30"), Double($0.value)) }
         }
         out["migration"] = EconSeries(id: "migration", title: "Net overseas migration", chip: "Migration", unit: "people",
-                                      points: years(data.migration.years), step: false, format: { "\(compact(Int($0))) people" })
+                                      points: years(data.migration.years), step: false, format: { "\(compact(Int($0))) people" },
+                                      latest: lastFY(data.migration.years))
         out["insolvencies"] = EconSeries(id: "insolvencies", title: "Company insolvencies", chip: "Insolvencies", unit: "companies",
-                                         points: years(data.insolvencies.years), step: false, format: { "\(compact(Int($0))) companies" })
+                                         points: years(data.insolvencies.years), step: false, format: { "\(compact(Int($0))) companies" },
+                                         latest: lastFY(data.insolvencies.years))
         for ind in data.indicators ?? [] {
             out[ind.id] = EconSeries(id: ind.id, title: ind.title, chip: ind.chip, unit: (ind.prefix ?? "") + (ind.suffix ?? ""),
                                      points: ind.points.map { (ind.freq == "FY" ? isoDate($0.date) : isoDate($0.date), $0.value) },
-                                     step: false, format: { ind.format($0) })
+                                     step: false, format: { ind.format($0) },
+                                     latest: ind.points.last.map { period($0.date, freq: ind.freq) } ?? "")
         }
         return out
     }
@@ -1239,7 +1275,7 @@ struct EconomyScreen: View {
     @Environment(DataStore.self) private var store
     @AppStorage("economy.cards.order") private var order = ""
     @AppStorage("economy.cards.hidden") private var hidden = ""
-    @AppStorage("economy.cards.on") private var onRaw = ""
+    @State private var toggles = EconomyToggles()
     @State private var customising = false
     @State private var fullScreen: EconomyCard?
     @Environment(\.horizontalSizeClass) private var sizeClass
@@ -1255,12 +1291,14 @@ struct EconomyScreen: View {
         StackRoot(embedded: embedded) {
             Group {
                 if let data = store.economyData {
-                    let all = EconSeries.all(data)
+                    let all = store.econSeries
                     ScrollView {
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
                                   spacing: 16) {
                             ForEach(cards) { card in
-                                cardView(card, data: data, all: all)
+                                EconomyCardView(card: card, data: data, all: all, toggles: toggles.box(for: card)) {
+                                    fullScreen = card
+                                }
                             }
                         }
                         .padding(.horizontal, 16)
@@ -1270,7 +1308,7 @@ struct EconomyScreen: View {
                     }
                     .background(Color(.systemGroupedBackground))
                     .fullScreenCover(item: $fullScreen) { card in
-                        CardFullScreen(card: card, data: data, all: all, on: binding(card))
+                        CardFullScreen(card: card, data: data, all: all, on: Bindable(toggles.box(for: card)).on)
                     }
                 } else {
                     ContentUnavailableView("No economic data", systemImage: "chart.line.uptrend.xyaxis",
@@ -1292,37 +1330,71 @@ struct EconomyScreen: View {
         }
     }
 
-    // Which figures are switched on in each card ("card:id,id;card:id").
-    private var onMap: [String: [String]] {
-        Dictionary(uniqueKeysWithValues: onRaw.split(separator: ";").compactMap { part -> (String, [String])? in
+    private func item(for id: String, data: EconomyData) -> EconomyItem {
+        EconomyLayout.all(data).first { $0.id == id } ?? EconomyItem(id: id, chip: id, title: id, group: "")
+    }
+}
+
+
+/// Which figures are switched on in each dashboard card, saved between launches. Each card has its own
+/// observable box, so tapping a chip redraws only that card rather than the whole dashboard.
+@MainActor @Observable
+final class EconomyToggles {
+    @MainActor @Observable
+    final class Box {
+        let cardID: String
+        var on: [String] { didSet { EconomyToggles.save(cardID, on) } }
+        init(cardID: String, on: [String]) { self.cardID = cardID; self.on = on }
+    }
+
+    private static let key = "economy.cards.on"   // "card:id,id;card:id"
+    @ObservationIgnored private var boxes: [String: Box] = [:]
+    @ObservationIgnored private lazy var saved = EconomyToggles.load()
+
+    func box(for card: EconomyCard) -> Box {
+        if let b = boxes[card.id] { return b }
+        let b = Box(cardID: card.id, on: saved[card.id] ?? card.defaultOn)
+        boxes[card.id] = b
+        return b
+    }
+
+    private static func load() -> [String: [String]] {
+        let raw = UserDefaults.standard.string(forKey: key) ?? ""
+        return Dictionary(raw.split(separator: ";").compactMap { part -> (String, [String])? in
             let kv = part.split(separator: ":", maxSplits: 1)
             guard kv.count == 2 else { return nil }
             return (String(kv[0]), kv[1].split(separator: ",").map(String.init))
-        })
-    }
-    private func binding(_ card: EconomyCard) -> Binding<[String]> {
-        Binding(get: { onMap[card.id] ?? card.defaultOn },
-                set: { new in
-                    var m = onMap; m[card.id] = new
-                    onRaw = m.map { "\($0.key):\($0.value.joined(separator: ","))" }.joined(separator: ";")
-                })
+        }, uniquingKeysWith: { a, _ in a })
     }
 
-    private func cardView(_ card: EconomyCard, data: EconomyData, all: [String: EconSeries]) -> some View {
+    private static func save(_ cardID: String, _ on: [String]) {
+        var m = load(); m[cardID] = on
+        UserDefaults.standard.set(m.map { "\($0.key):\($0.value.joined(separator: ","))" }.joined(separator: ";"), forKey: key)
+    }
+}
+
+/// One topic on the dashboard: figure chips, the chart, the latest values and official sources.
+private struct EconomyCardView: View {
+    let card: EconomyCard
+    let data: EconomyData
+    let all: [String: EconSeries]
+    @Bindable var toggles: EconomyToggles.Box
+    let onExpand: () -> Void
+
+    var body: some View {
         let available = card.series.filter { all[$0] != nil }
-        let on = binding(card)
-        let shown = available.filter { on.wrappedValue.contains($0) }.compactMap { all[$0] }
-        return VStack(alignment: .leading, spacing: 12) {
+        let shown = available.filter { toggles.on.contains($0) }.compactMap { all[$0] }
+        VStack(alignment: .leading, spacing: 12) {
             HStack {
                 Label(card.title, systemImage: card.symbol).font(.headline)
                 Spacer()
-                Button { fullScreen = card } label: {
+                Button { onExpand() } label: {
                     Image(systemName: "arrow.up.left.and.arrow.down.right").font(.body.weight(.semibold))
                 }
                 .buttonStyle(.borderless)
                 .accessibilityLabel("Show \(card.title) full screen")
             }
-            SeriesToggles(ids: available, all: all, on: on)
+            SeriesToggles(ids: available, all: all, on: $toggles.on)
             if shown.isEmpty {
                 Text("Switch on a figure above to see it.").font(.subheadline).foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, minHeight: 120)
@@ -1334,11 +1406,16 @@ struct EconomyScreen: View {
                 ForEach(available, id: \.self) { id in
                     if let s = all[id] {
                         NavigationLink {
-                            EconomyDetailView(data: data, item: item(for: id, data: data))
+                            EconomyDetailView(data: data, item: EconomyLayout.all(data).first { $0.id == id } ?? EconomyItem(id: id, chip: id, title: id, group: ""))
                         } label: {
                             HStack {
                                 Circle().fill(s.color).frame(width: 8, height: 8)
-                                Text(s.title).font(.subheadline).foregroundStyle(.primary)
+                                VStack(alignment: .leading, spacing: 1) {
+                                    Text(s.title).font(.subheadline).foregroundStyle(.primary)
+                                    if !s.latest.isEmpty {
+                                        Text(s.latest).font(.caption2).foregroundStyle(.secondary)
+                                    }
+                                }
                                 Spacer()
                                 Text(s.points.last.map { s.format($0.value) } ?? "").font(.subheadline.monospacedDigit())
                                     .foregroundStyle(.secondary)
@@ -1361,13 +1438,13 @@ struct EconomyScreen: View {
             } label: {
                 Label("Official data", systemImage: "building.columns").font(.subheadline)
             }
+            if let checked = EconomyData.builtText(data.built) {
+                Label("Last updated \(checked)", systemImage: "clock")
+                    .font(.caption).foregroundStyle(.secondary)
+            }
         }
         .padding(16)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
-    }
-
-    private func item(for id: String, data: EconomyData) -> EconomyItem {
-        EconomyLayout.all(data).first { $0.id == id } ?? EconomyItem(id: id, chip: id, title: id, group: "")
     }
 }
 
@@ -1384,7 +1461,8 @@ private struct SeriesToggles: View {
                     if let s = all[id] {
                         let isOn = on.contains(id)
                         Button {
-                            withAnimation { if isOn { on.removeAll { $0 == id } } else { on.append(id) } }
+                            // No animation: morphing charts with hundreds of points makes the tap feel slow.
+                            if isOn { on.removeAll { $0 == id } } else { on.append(id) }
                         } label: {
                             HStack(spacing: 6) {
                                 Circle().fill(isOn ? s.color : .clear).overlay(Circle().strokeBorder(s.color, lineWidth: 1.5))

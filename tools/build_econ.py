@@ -19,6 +19,7 @@ import re
 import sys
 import urllib.request
 from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 
@@ -219,7 +220,8 @@ def main():
         "unemployment": unemployment(),
         "migration": migration(),
         "insolvencies": insolvencies(),
-        "built": date.today().isoformat(),
+        # When these figures were last downloaded, in Melbourne time (shown on each card in the app).
+        "built": datetime.now(ZoneInfo("Australia/Melbourne")).isoformat(timespec="seconds"),
         "sources": {
             "cashRate": "Reserve Bank of Australia, cash rate target decisions (rba.gov.au/statistics/cash-rate)",
             "unemployment": "Australian Bureau of Statistics, Labour Force, Australia, Table 1 (unemployment rate, persons, seasonally adjusted)",

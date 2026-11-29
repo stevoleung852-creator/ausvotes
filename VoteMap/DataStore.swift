@@ -151,7 +151,17 @@ final class DataStore {
     // MARK: Economy
 
     /// RBA / ABS / ASIC indicators: the site's copy if newer, else the bundled one.
-    private(set) var economyData: EconomyData? = DataStore.loadNewest("economy.json", as: EconomyData.self)
+    private(set) var economyData: EconomyData? = DataStore.loadNewest("economy.json", as: EconomyData.self) {
+        didSet { econSeriesCache = nil }
+    }
+    /// Every figure as dates and values, built once per data load (the charts redraw on every toggle).
+    @ObservationIgnored private var econSeriesCache: [String: EconSeries]?
+    var econSeries: [String: EconSeries] {
+        if let c = econSeriesCache { return c }
+        let built = economyData.map(EconSeries.all) ?? [:]
+        econSeriesCache = built
+        return built
+    }
 
     func refreshEconomy() async {
         if (try? await RemoteData.sync(["economy.json"]))?.isEmpty == false {

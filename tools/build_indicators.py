@@ -15,6 +15,7 @@ Downloads are kept in data-raw/econ/ so a failed download keeps the last good fi
 import csv
 import io
 import json
+from zoneinfo import ZoneInfo
 import re
 import sys
 import urllib.request
@@ -321,6 +322,7 @@ def main():
     ids = {i["id"] for i in new}
     keep = [old[k] for k in old if k not in ids]   # a source failed this time: keep last good copy
     doc["indicators"] = new + keep
+    doc["built"] = datetime.now(ZoneInfo("Australia/Melbourne")).isoformat(timespec="seconds")
     OUT.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
     for i in doc["indicators"]:
         p = i["points"]
