@@ -10,6 +10,7 @@ struct VoteDetailView: View {
     @Environment(\.dismiss) private var dismiss
     /// The summary starts at five lines: unedited ones are long stretches of Hansard.
     @State private var showFullSummary = false
+    @State private var showAssistant = false
 
     var body: some View {
         let ayes = lists.p.reduce(0) { $0 + $1.a }
@@ -30,7 +31,11 @@ struct VoteDetailView: View {
                 .padding(.vertical, 4)
             }
 
-            Section { WatchVoteButton(vote: vote) }
+            Section {
+                Button { showAssistant = true } label: { HearEachSideRow(subtitle: "AI explains what this vote was about and why each party voted the way it did") }
+                    .buttonStyle(.plain)
+                WatchVoteButton(vote: vote)
+            }
 
             if let kind = vote.voteKind { VoteKindSection(kind: kind, oneHouse: vote.source == "qld") }
             if let bills = vote.bills, !bills.isEmpty { BillStatusSection(bills: bills) }
@@ -121,6 +126,7 @@ struct VoteDetailView: View {
                 }
             }
         }
+        .sheet(isPresented: $showAssistant) { PolicyAssistantView(vote: vote, lists: lists, data: data) }
         .wideScreenMargins()
         .navigationTitle(vote.displayDate)
         .navigationBarTitleDisplayMode(.inline)
@@ -238,5 +244,28 @@ private struct ResultBar: View {
             }
             .font(.subheadline.monospacedDigit())
         }
+    }
+}
+
+
+/// The "Hear each side" button row (policy and vote pages).
+struct HearEachSideRow: View {
+    var subtitle = "AI explains what each party stood for and why it voted that way"
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(systemName: "sparkles")
+                .font(.title3.weight(.semibold))
+                .foregroundStyle(.white)
+                .frame(width: 36, height: 36)
+                .background(LinearGradient(colors: [.indigo, .purple], startPoint: .topLeading, endPoint: .bottomTrailing),
+                            in: .rect(cornerRadius: 9))
+            VStack(alignment: .leading, spacing: 2) {
+                Text("Hear each side").font(.headline).foregroundStyle(.primary)
+                Text(subtitle).font(.caption).foregroundStyle(.secondary)
+            }
+            Spacer()
+            Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+        }
+        .contentShape(.rect)
     }
 }

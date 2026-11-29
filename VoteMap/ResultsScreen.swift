@@ -63,13 +63,14 @@ struct ResultsScreen: View {
                     }
                     ForEach(store.debates(for: election.id)) { debate in
                         Section {
-                            NavigationLink { DebateView(debate: debate) } label: {
+                            pickable("debate:" + debate.id) { DebateView(debate: debate) } label: {
                                 Label {
                                     VStack(alignment: .leading, spacing: 2) {
                                         Text(debate.title).font(.subheadline.weight(.semibold))
-                                        Text("\(debate.videos.count) videos · \(debate.host)").font(.caption).foregroundStyle(.secondary)
+                                        Text("\(debate.contentsLabel) · \(debate.host)").font(.caption).foregroundStyle(.secondary)
                                     }
                                 } icon: { Image(systemName: "person.2.wave.2.fill").foregroundStyle(.red) }
+                                .frame(maxWidth: .infinity, alignment: .leading)
                             }
                         }
                     }
@@ -112,12 +113,14 @@ struct ResultsScreen: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .topBarLeading) { JurisdictionMenu() } }
             .onChange(of: app.jurisdiction) { regionFilter = "All"; picked = nil }
-            .onChange(of: election?.id) { if picked != "leaders" { picked = nil } }
+            .onChange(of: election?.id) { if picked != "leaders" { picked = nil } }   // debates belong to one election too
             .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
         } detail: {
             // Right-hand column on wide screens (iPhone Duo open, iPad).
             if picked == "leaders" {
                 NavigationStack { leadersList }
+            } else if let id = picked, id.hasPrefix("debate:"), let debate = store.debates.first(where: { "debate:" + $0.id == id }) {
+                NavigationStack { DebateView(debate: debate) }.id(id)
             } else if let election, let name = picked, let seat = election.seats.first(where: { $0.name == name }) {
                 NavigationStack { SeatDetailView(seat: seat, election: election) }.id("\(election.id)-\(name)")
             } else {

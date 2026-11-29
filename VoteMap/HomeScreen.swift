@@ -298,8 +298,14 @@ struct HomeScreen: View {
 
     /// The newest recorded vote in federal Parliament.
     @ViewBuilder private var latestVoteCard: some View {
-        if let vote = store.policyData?.latestVotes?.first {
-            Button { open(.policies) } label: {
+        if let data = store.policyData, let vote = data.latestVotes?.first {
+            NavigationLink {
+                if let lists = data.divisionVotes?[vote.id] {
+                    VoteDetailView(vote: vote, lists: lists, data: data)
+                } else {
+                    LatestVotesView(data: data)
+                }
+            } label: {
                 VStack(alignment: .leading, spacing: 6) {
                     Label("Latest vote", systemImage: "building.columns").font(.caption.weight(.semibold)).foregroundStyle(.green)
                     Text(vote.title).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)

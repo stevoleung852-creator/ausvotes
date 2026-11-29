@@ -78,11 +78,95 @@ enum PolicyBrief {
     }
 }
 
+/// The same for one recorded vote, for any parliament (state parliaments have votes but no policy report cards).
+enum VoteBrief {
+    static let rules = PolicyBrief.rules
+        .replacingOccurrences(of: "You help Australians understand how federal parties voted on a policy", with: "You help Australians understand how parties voted on one question in an Australian parliament")
+        .replacingOccurrences(of: "- The percentage is how often a party's current members voted in favour of the policy (100% always for, 0% always against).\n", with: "- The counts are how many of each party's members voted Yes and No on this one question. Members not listed didn't vote (absent, paired or presiding).\n")
+        + """
+
+    THIS IS A SINGLE VOTE
+    - It is one question on one day, not a party's whole record on the topic. A Yes or No may be about wording, timing or procedure.
+    - Only describe what this question decided. If it's a step in passing a bill (second reading, an amendment, the third reading), say which step and what Yes meant.
+    - State parliaments: name the parliament and house. Don't bring in federal politics unless the record does.
+    """
+
+    static let opener = """
+    Explain this vote simply, using exactly this structure:
+
+    1. One or two short paragraphs (no heading): what the bill or motion is about in plain words, then one bold sentence on what this particular vote decided, e.g. **This vote decided whether…** Say whether it passed. Don't say the same thing twice.
+    2. ## The two main arguments
+    Exactly two bullets: "- **For:** …" and "- **Against:** …", one or two sentences each.
+    3. ## How each party voted
+    One bullet per named party that voted (largest first, at most 6; never "Party not known"): "- **Party** (Yes N, No N): …" in 1–2 sentences on what it wanted and why. Each party appears exactly once. If the record doesn't show why, say so.
+    4. ## What happens next
+    One or two sentences (for example, the bill still has to pass the other house), only if the record supports it.
+
+    Keep it under 400 words.
+    """
+
+    static func facts(_ vote: PolicyVote, lists: DivisionVotes, data: PolicyData, compact: Bool = false) -> String {
+        let parliament = vote.isState ? "\(vote.stateAdjective) Parliament" : "Federal Parliament"
+        var s = "PARLIAMENT: \(parliament), \(vote.houseName)\nDATE: \(vote.date)\nVOTE: \(vote.title)\n"
+        if let q = vote.summary, !q.isEmpty { s += "QUESTION PUT: \(String(q.prefix(compact ? 400 : 1200)))\n" }
+        if let k = vote.voteKind { s += "KIND OF VOTE: \(k.label). \(k.yesMeans)\n" }
+        if !vote.mover.isEmpty { s += "MOVED BY: \(vote.mover)\(vote.moverPartyLabel.isEmpty ? "" : " (\(vote.moverPartyLabel))")\n" }
+        let ayes = lists.p.reduce(0) { $0 + $1.a }, noes = lists.p.reduce(0) { $0 + $1.n }
+        s += "RESULT: \(vote.passed ? "passed" : "did not pass"), \(ayes) Yes to \(noes) No\n\nHOW EACH PARTY VOTED\n"
+        // Members we couldn't match to a party aren't a party: list them apart so the AI doesn't give them a position.
+        let unknown = lists.p.filter { $0.name == "Party not known" }
+        for t in lists.p.filter({ $0.name != "Party not known" }).sorted(by: { $0.a + $0.n > $1.a + $1.n }).prefix(compact ? 6 : 12) {
+            s += "- \(t.displayName): \(t.a) Yes, \(t.n) No\n"
+        }
+        let ua = unknown.reduce(0) { $0 + $1.a }, un = unknown.reduce(0) { $0 + $1.n }
+        if ua + un > 0 { s += "(Also \(ua) Yes and \(un) No from members whose party isn't in our record. They are not a party: don't describe them or give them a position.)\n" }
+        let rebels = (lists.r ?? []).count
+        if rebels > 0 { s += "\(rebels) members voted against most of their party.\n" }
+        for b in vote.bills ?? [] {
+            s += "\nBILL: \(b.title) — " + (b.isLaw ? "became law (\(b.act ?? ""), Royal Assent \(b.assent ?? ""))" : "not law yet") + "\n"
+        }
+        s += "\nSource: \(data.source)."
+        return s
+    }
+
+    static func handoff(_ vote: PolicyVote, lists: DivisionVotes, data: PolicyData, compact: Bool) -> String {
+        "Record of this vote in an Australian parliament:\n\n\(facts(vote, lists: lists, data: data, compact: compact))"
+    }
+}
+
 // MARK: - Panel
 
-/// "Hear each side": the AI explains each party's position on a policy.
+/// "Hear each side": the AI explains each party's position on a policy or a single vote.
 struct PolicyAssistantView: View {
-    let policy: Policy
+    let title: String
+    let rules: String
+    let opener: String
+    let factsFor: (Bool) -> String
+    let handoffFor: (Bool) -> String
+    /// The policy's party chart, shown inside the first answer (policies only).
+    let policy: Policy?
+    var footerNote = "Opens the app with this policy's voting record filled in, using your own account, so you can ask whatever you like. \"Copy\" includes the speeches too, for pasting into any assistant, including a work one."
+    var checkNote = "Check the votes and speeches on the policy page, and the parties' own websites."
+
+    init(policy: Policy) {
+        title = policy.name.prefix(1).uppercased() + policy.name.dropFirst()
+        rules = PolicyBrief.rules
+        opener = PolicyBrief.opener
+        factsFor = { PolicyBrief.facts(policy, compact: $0) }
+        handoffFor = { PolicyBrief.handoff(policy, compact: $0) }
+        self.policy = policy
+    }
+
+    init(vote: PolicyVote, lists: DivisionVotes, data: PolicyData) {
+        title = vote.title
+        rules = VoteBrief.rules
+        opener = VoteBrief.opener
+        factsFor = { VoteBrief.facts(vote, lists: lists, data: data, compact: $0) }
+        handoffFor = { VoteBrief.handoff(vote, lists: lists, data: data, compact: $0) }
+        policy = nil
+        footerNote = "Opens the app with this vote's record filled in, using your own account, so you can ask whatever you like."
+        checkNote = "Check the vote page and the parliament's own record."
+    }
     @Environment(\.dismiss) private var dismiss
     @AppStorage(AISettings.providerKey) private var providerRaw = AISettings.provider.rawValue
     @State private var messages: [ChatMessage] = []
@@ -99,8 +183,7 @@ struct PolicyAssistantView: View {
             ScrollViewReader { _ in
                 List {
                     Section {
-                        Text(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
-                            .font(.headline)
+                        Text(title).font(.headline)
                         Label(ready ? "Answers from \(provider.title)" : "Set up an AI to get answers here",
                               systemImage: provider.symbol)
                             .font(.caption).foregroundStyle(.secondary)
@@ -113,7 +196,7 @@ struct PolicyAssistantView: View {
                     // The chart normally sits inside the first answer (under "How each party voted");
                     // on its own only when there's no answer to put it in.
                     let firstAnswer = messages.first { $0.role == .assistant && !$0.text.isEmpty }?.id
-                    if !ready || (firstAnswer == nil && error != nil) {
+                    if let policy, !ready || (firstAnswer == nil && error != nil) {
                         Section { PartyVoteChart(policy: policy) }
                     }
 
@@ -153,7 +236,7 @@ struct PolicyAssistantView: View {
                             Label("Ask in ChatGPT", systemImage: "bubble.left.and.text.bubble.right")
                         }
                         Button {
-                            UIPasteboard.general.string = PolicyBrief.handoff(policy, compact: false)
+                            UIPasteboard.general.string = handoffFor(false)
                             copied = true
                         } label: {
                             Label(copied ? "Copied" : "Copy for any AI", systemImage: copied ? "checkmark" : "doc.on.doc")
@@ -161,11 +244,11 @@ struct PolicyAssistantView: View {
                     } header: {
                         Text("Continue in another app")
                     } footer: {
-                        Text("Opens the app with this policy's voting record filled in, using your own account, so you can ask whatever you like. \"Copy\" includes the speeches too, for pasting into any assistant, including a work one.")
+                        Text(footerNote)
                     }
 
                     Section {
-                        Text("AI can make mistakes and may describe a party's reasoning imperfectly. Check the votes and speeches on the policy page, and the parties' own websites.")
+                        Text("AI can make mistakes and may describe a party's reasoning imperfectly. \(checkNote)")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     Color.clear.frame(height: 1).id("bottom").listRowBackground(Color.clear)
@@ -187,12 +270,12 @@ struct PolicyAssistantView: View {
     }
 
     private var system: String {
-        "\(PolicyBrief.rules)\n\n\(PolicyBrief.facts(policy, compact: provider == .appleIntelligence))"
+        "\(rules)\n\n\(factsFor(provider == .appleIntelligence))"
     }
 
     private func start() async {
         guard messages.isEmpty, !busy else { return }
-        messages = [ChatMessage(role: .user, text: PolicyBrief.opener, hidden: true)]
+        messages = [ChatMessage(role: .user, text: opener, hidden: true)]
         await respond()
     }
 
@@ -221,7 +304,7 @@ struct PolicyAssistantView: View {
 
     /// Opens Claude or ChatGPT (the app if installed, otherwise the website) with the question filled in.
     private func open(_ base: String) {
-        let text = PolicyBrief.handoff(policy, compact: true)
+        let text = handoffFor(true)
         var allowed = CharacterSet.urlQueryAllowed
         allowed.remove(charactersIn: "&+=?#")
         guard let q = text.addingPercentEncoding(withAllowedCharacters: allowed), let url = URL(string: base + q) else { return }
