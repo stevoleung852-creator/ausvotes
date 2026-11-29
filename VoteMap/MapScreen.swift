@@ -71,6 +71,10 @@ struct MapScreen: View {
     /// Zoom to the selected jurisdiction the first time the map appears (e.g. opened from Home's LIVE card),
     /// but keep the user's own zoom when they come back to it.
     @State private var didFrameInitially = false
+    /// Share of the screen the electorate panel takes on wide screens (drag the divider to change it).
+    @AppStorage("map.panelShare") private var panelShare = 0.5
+    /// The share while the divider is being dragged.
+    @State private var dragShare: Double?
 
     private var election: Election? { app.electionID(in: store).flatMap(store.election) }
 
@@ -141,8 +145,10 @@ struct MapScreen: View {
                     }
                     .safeAreaInset(edge: .bottom) { legend(election).padding(.bottom, 4) }
                     if sizeClass == .regular, let seat = selectedSeat, let election {
+                        let share = dragShare ?? panelShare
                         sidePanel(seat, election)
-                            .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
+                            .frame(width: max(300, total * share - geo.safeAreaInsets.trailing))
+                            .overlay(alignment: .leading) { PanelDivider(total: total, share: share, dragShare: $dragShare, saved: $panelShare) }
                             .transition(.move(edge: .trailing))
                     }
                 }
@@ -193,7 +199,7 @@ struct MapScreen: View {
         }
         .id(seat.id)
         .background(Color(.systemGroupedBackground).ignoresSafeArea())
-        .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
+        .overlay(alignment: .leading) { Divider().ignoresSafeArea() }   // the grab handle sits on top (PanelDivider)
     }
 
     // MARK: Controls
@@ -337,5 +343,52 @@ struct MapScreen: View {
     private static func region(_ p: Place) -> MKCoordinateRegion {
         MKCoordinateRegion(center: .init(latitude: p.lat, longitude: p.lon),
                            span: .init(latitudeDelta: p.span, longitudeDelta: p.span * 1.2))
+    }
+}
+
+
+/// The line between the map and the electorate panel: drag it to make the panel wider or narrower.
+/// Snaps back to half (on the iPhone Duo, the fold) when released close to it.
+private struct PanelDivider: View {
+    let total: CGFloat
+    let share: Double
+    @Binding var dragShare: Double?
+    @Binding var saved: Double
+    @State private var startShare: Double?
+
+    static let range = 0.3...0.7
+
+    var body: some View {
+        Capsule()
+            .fill(dragShare == nil ? Color.secondary.opacity(0.6) : Color.accentColor)
+            .frame(width: 5, height: 44)
+            .frame(width: 28, alignment: .leading)  // easier to grab than the line itself
+            .frame(maxHeight: .infinity)
+            .contentShape(.rect)
+            .offset(x: -2)                          // over the panel: the map takes touches on its side
+            .gesture(
+                DragGesture(minimumDistance: 2, coordinateSpace: .global)
+                    .onChanged { g in
+                        let start = startShare ?? share
+                        startShare = start
+                        dragShare = min(max(start - g.translation.width / max(total, 1), Self.range.lowerBound), Self.range.upperBound)
+                    }
+                    .onEnded { _ in
+                        var final = dragShare ?? share
+                        if abs(final - 0.5) < 0.03 { final = 0.5 }
+                        saved = final
+                        dragShare = nil
+                        startShare = nil
+                    }
+            )
+            .onTapGesture(count: 2) { withAnimation(.snappy) { saved = 0.5 } }
+            .accessibilityElement()
+            .accessibilityLabel("Panel width")
+            .accessibilityValue("\(Int((share * 100).rounded())) percent of the screen")
+            .accessibilityAdjustableAction { dir in
+                let step = dir == .increment ? 0.05 : -0.05
+                saved = min(max(saved + step, Self.range.lowerBound), Self.range.upperBound)
+            }
+            .hoverEffect(.highlight)
     }
 }
