@@ -282,6 +282,10 @@ struct ParliamentOverview: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     /// Off in the right-hand column, where the large heading already names the parliament.
     var showsTitle = true
+    /// Opened on its own (from Home): also show the newest votes, so the page answers "who's in charge and
+    /// what are they voting on" without another tap.
+    var showsVotes = false
+    @Environment(DataStore.self) private var store
 
     var body: some View {
         ScrollView {
@@ -300,6 +304,7 @@ struct ParliamentOverview: View {
                         .font(.subheadline).foregroundStyle(.secondary)
                 }
                 metrics
+                if showsVotes && hasVotes { latestVotes }
                 card {
                     VStack(spacing: 10) {
                         Hemicycle(colors: seats.seatColors, majority: seats.majority)
@@ -331,6 +336,8 @@ struct ParliamentOverview: View {
                         }
                     }
                 }
+                // No votes to show: the note goes last, after the seats, rather than ahead of them.
+                if showsVotes && !hasVotes { latestVotes }
                 Text(footer).font(.footnote).foregroundStyle(.secondary)
             }
             .padding(20)
@@ -340,6 +347,86 @@ struct ParliamentOverview: View {
         .background(Color(.systemGroupedBackground))
         .navigationTitle(showsTitle ? seats.jurisdiction.shortLabel : "")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var hasVotes: Bool {
+        let j = seats.jurisdiction
+        return !((j == .federal ? store.policyData : store.stateVotes(j))?.latestVotes ?? []).isEmpty
+    }
+
+    /// The newest few votes, with a link to them all (and, federally, to the policy report cards).
+    @ViewBuilder private var latestVotes: some View {
+        let j = seats.jurisdiction
+        let data = j == .federal ? store.policyData : store.stateVotes(j)
+        card {
+            VStack(alignment: .leading, spacing: 0) {
+                HStack(alignment: .firstTextBaseline) {
+                    Text("Latest votes").font(.headline)
+                    Spacer()
+                    if let data, let all = data.latestVotes, !all.isEmpty {
+                        NavigationLink { LatestVotesView(data: data) } label: {
+                            Text("See all \(all.count)").font(.subheadline)
+                        }
+                    }
+                }
+                .padding(.bottom, 6)
+                if j == .vic && seats.election.year > 2022 {
+                    Text("Votes of the parliament elected in 2022. The one elected in \(String(seats.election.year)) hasn't sat yet.")
+                        .font(.caption).foregroundStyle(.secondary)
+                        .padding(.bottom, 4)
+                }
+                if let data, let all = data.latestVotes, !all.isEmpty {
+                    ForEach(Array(all.prefix(sizeClass == .regular ? 5 : 4).enumerated()), id: \.element.id) { i, vote in
+                        if i > 0 { Divider() }
+                        let lists = data.divisionVotes?[vote.id]
+                        Group {
+                            if let lists {
+                                NavigationLink { VoteDetailView(vote: vote, lists: lists, data: data) } label: {
+                                    HStack(alignment: .center) {
+                                        VStack(alignment: .leading, spacing: 2) {
+                                            Text(vote.displayDate).font(.caption).foregroundStyle(.secondary)
+                                            LatestVoteRow(vote: vote, lists: lists)
+                                        }
+                                        Spacer(minLength: 8)
+                                        Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                                    }
+                                    .contentShape(.rect)
+                                }
+                                .buttonStyle(.plain)
+                            } else {
+                                LatestVoteRow(vote: vote, lists: nil)
+                            }
+                        }
+                        .padding(.vertical, 10)
+                    }
+                    if j == .federal {
+                        Divider()
+                        NavigationLink { PoliciesScreen(embedded: true, parliament: .federal) } label: {
+                            HStack {
+                                Label("Policies and how each party votes on them", systemImage: "list.bullet.rectangle")
+                                    .font(.subheadline)
+                                Spacer()
+                                Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                            }
+                            .contentShape(.rect)
+                        }
+                        .buttonStyle(.plain)
+                        .padding(.top, 10)
+                    }
+                } else {
+                    Text("The \(j.label) Parliament doesn't publish its votes in a form the app can read automatically yet, so they can't be shown here.")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if let url = j.parliamentURL {
+                        Link(destination: url) {
+                            Label("Read its records on the \(j.label) Parliament website", systemImage: "arrow.up.right.square")
+                                .font(.subheadline)
+                        }
+                        .padding(.top, 8)
+                    }
+                }
+            }
+        }
     }
 
     /// Three headline numbers: government, opposition, crossbench. Separate cards when there's room, one card

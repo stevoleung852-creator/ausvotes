@@ -124,6 +124,8 @@ struct HomeScreen: View {
     @AppStorage(HomeLayout.hiddenKey) private var hiddenTiles = ""
     @AppStorage(TabBarLayout.key) private var savedTabs = ""
     @Environment(\.horizontalSizeClass) private var sizeClass
+    /// Australia ("") or a state, shared with the Economy page so both show the same place.
+    @AppStorage("economy.region") private var econRegion = ""
     @State private var fullScreen: AppModule?
     @State private var customizing = false
     @State private var path: [AppModule] = []
@@ -264,8 +266,8 @@ struct HomeScreen: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 10) {
                         ForEach(all) { p in
-                            // Straight to that parliament, as its tile in Policies does.
-                            NavigationLink { PoliciesScreen(embedded: true, parliament: p.id) } label: { GovernsChip(seats: p) }
+                            // Straight to that parliament: its seats and newest votes on one page.
+                            NavigationLink { ParliamentOverview(seats: p, showsVotes: true) } label: { GovernsChip(seats: p) }
                                 .buttonStyle(.plain)
                         }
                     }
@@ -328,17 +330,29 @@ struct HomeScreen: View {
         }
     }
 
-    /// Four headline economy figures with the direction on a year earlier.
+    /// Headline economy figures (and two crime rates) with the direction on a year earlier, for Australia or
+    /// the state picked here or on the Economy page.
     @ViewBuilder private var economyGlance: some View {
-        let ids = ["cashRate", "inflation", "unemployment", "wages"]
-        let series = ids.compactMap { store.econSeries[$0] }
-        if !series.isEmpty {
+        let ids = ["cashRate", "inflation", "unemployment", "wages", "homicide", "carTheft"]
+        let national = store.econSeries
+        let region = Jurisdiction(rawValue: econRegion).flatMap { $0 == .federal ? nil : $0 }
+        let local = region.flatMap { j in store.economyData.map { StateEconomy.series($0, j, national: national) } }
+        // In a state: its own figures, plus the cash rate (set nationally). Figures a state doesn't publish drop out.
+        let series = ids.compactMap { id in local.map { $0[id] ?? (id == "cashRate" ? national[id] : nil) } ?? national[id] }
+        if !national.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 SectionHeader(title: "Economy", action: "See all") { open(.economy) }
+                glanceRegionPicker(region)
                 Button { open(.economy) } label: {
-                    LazyVGrid(columns: sizeClass == .regular ? Array(repeating: GridItem(.flexible(), spacing: 0), count: series.count)
-                                                      : [GridItem(.adaptive(minimum: 140), spacing: 0)], spacing: 14) {
-                        ForEach(series) { s in GlanceFigure(series: s) }
+                    VStack(alignment: .leading, spacing: 12) {
+                        LazyVGrid(columns: sizeClass == .regular ? Array(repeating: GridItem(.flexible(), spacing: 0), count: max(series.count, 1))
+                                                          : [GridItem(.adaptive(minimum: 140), spacing: 0)], spacing: 14) {
+                            ForEach(series) { s in GlanceFigure(series: s) }
+                        }
+                        if let region {
+                            Text("Cash rate is national; inflation is for \(StateEconomy.capital[region] ?? "the capital city").")
+                                .font(.caption2).foregroundStyle(.secondary)
+                        }
                     }
                     .padding()
                     .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20, style: .continuous))
@@ -346,6 +360,28 @@ struct HomeScreen: View {
                 .buttonStyle(.plain)
             }
         }
+    }
+
+    /// Australia or one state, as small chips.
+    private func glanceRegionPicker(_ region: Jurisdiction?) -> some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 6) {
+                ForEach([Jurisdiction.federal] + Jurisdiction.allCases.filter { $0 != .federal }) { j in
+                    let selected = (region ?? .federal) == j
+                    Button { withAnimation(.snappy) { econRegion = j == .federal ? "" : j.rawValue } } label: {
+                        Text(j == .federal ? "Australia" : j.shortLabel)
+                            .font(.caption.weight(.medium))
+                            .padding(.horizontal, 11).padding(.vertical, 5)
+                            .background(selected ? Color.accentColor : Color(.secondarySystemGroupedBackground), in: .capsule)
+                            .foregroundStyle(selected ? .white : .primary)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(j == .federal ? "Australia" : j.label)
+                    .accessibilityAddTraits(selected ? .isSelected : [])
+                }
+            }
+        }
+        .scrollClipDisabled()
     }
 
     // MARK: Tiles
@@ -445,8 +481,9 @@ private struct GlanceFigure: View {
                 .foregroundStyle(.primary).lineLimit(1).minimumScaleFactor(0.7)
             if let last, let then {
                 let d = last.value - then.value
-                let arrow = abs(d) < 0.05 ? "arrow.right" : d > 0 ? "arrow.up.right" : "arrow.down.right"
-                Label("\(series.format(abs(d)).replacingOccurrences(of: "-", with: "")) on a year ago", systemImage: arrow)
+                let same = series.format(last.value) == series.format(then.value)
+                let arrow = same || abs(d) < 0.05 ? "arrow.right" : d > 0 ? "arrow.up.right" : "arrow.down.right"
+                Label(same ? "No change on a year ago" : "\(series.format(abs(d)).replacingOccurrences(of: "-", with: "")) on a year ago", systemImage: arrow)
                     .font(.caption2).foregroundStyle(.secondary).lineLimit(1)
             }
         }

@@ -111,7 +111,7 @@ struct LatestVotesView: View {
 }
 
 /// One vote: title, house and result, and a strip showing how the biggest parties voted.
-private struct LatestVoteRow: View {
+struct LatestVoteRow: View {
     let vote: PolicyVote
     let lists: DivisionVotes?
 
