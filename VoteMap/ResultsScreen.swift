@@ -44,6 +44,21 @@ struct ResultsScreen: View {
                             }
                             .font(.subheadline)
                         }
+                        let doubt = election.seats.filter(\.isInDoubt).count
+                        let close = election.seats.filter(\.isTooClose).count
+                        ForEach([("In doubt", doubt, Color.gray), ("Too close", close, MapScreen.tooCloseColor)], id: \.0) { label, n, color in
+                            if n > 0 {
+                                HStack {
+                                    Circle().fill(color).frame(width: 10, height: 10)
+                                    Text(label)
+                                    Spacer()
+                                    Text("\(n) \(n == 1 ? "seat" : "seats")").monospacedDigit().frame(minWidth: 70, alignment: .trailing)
+                                    Text("").frame(width: 56)
+                                }
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                            }
+                        }
                         Text("Percentages are first-preference vote share.").font(.caption).foregroundStyle(.secondary)
                     }
                 }
@@ -172,12 +187,19 @@ struct SeatsBar: View {
     var body: some View {
         let won = election.summary.filter { $0.seats > 0 }.sorted { order($0.party) < order($1.party) }
         let total = max(election.seatCount, 1)
+        let doubt = election.seats.filter(\.isInDoubt).count
+        let close = election.seats.filter(\.isTooClose).count
+        // Seats not yet called sit between the crossbench and the Coalition, so whoever's block
+        // crosses the middle line has a majority.
+        let left = won.filter { order($0.party) < order(.CLP) }, right = won.filter { order($0.party) >= order(.CLP) }
         VStack(alignment: .leading, spacing: 4) {
             GeometryReader { geo in
+                let w = { (n: Int) in max(geo.size.width * Double(n) / Double(total) - 1, 1) }
                 HStack(spacing: 1) {
-                    ForEach(won) { t in
-                        t.party.color.frame(width: max(geo.size.width * Double(t.seats) / Double(total) - 1, 1))
-                    }
+                    ForEach(left) { t in t.party.color.frame(width: w(t.seats)) }
+                    if doubt > 0 { Color.gray.frame(width: w(doubt)) }
+                    if close > 0 { MapScreen.tooCloseColor.frame(width: w(close)) }
+                    ForEach(right) { t in t.party.color.frame(width: w(t.seats)) }
                 }
                 .clipShape(.rect(cornerRadius: 4))
                 .overlay {
