@@ -146,7 +146,7 @@ struct PolicyVote: Codable, Identifiable {
         switch house { case "senate": "Senate"; case "assembly": "Assembly"; case "council": "Council"; default: "House" }
     }
     var houseName: String {
-        let state = source == "vic" ? "Victorian " : "NSW "
+        let state = source == "vic" ? "Victorian " : source == "qld" ? "Queensland " : "NSW "
         switch house {
         case "senate": return "Senate"
         case "assembly": return state + "Legislative Assembly"
@@ -154,15 +154,15 @@ struct PolicyVote: Codable, Identifiable {
         default: return "House of Representatives"
         }
     }
-    var isState: Bool { source == "nsw" || source == "vic" }
-    /// The state parliament this vote was in, for wording ("NSW", "Victorian").
-    var stateAdjective: String { source == "vic" ? "Victorian" : "NSW" }
+    var isState: Bool { source == "nsw" || source == "vic" || source == "qld" }
+    /// The state parliament this vote was in, for wording ("NSW", "Victorian", "Queensland").
+    var stateAdjective: String { source == "vic" ? "Victorian" : source == "qld" ? "Queensland" : "NSW" }
 
     var url: URL? {
         if source == "nsw", let h = hansard {
             return URL(string: "https://www.parliament.nsw.gov.au/Hansard/Pages/HansardResult.aspx#/docid/'\(h)'")
         }
-        if source == "vic", let h = hansard { return URL(string: h) }   // the day's official minutes
+        if source == "vic" || source == "qld", let h = hansard { return URL(string: h) }   // the day's official record
         return isFromAPH ? URL(string: "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions")
                   : URL(string: "https://theyvoteforyou.org.au/divisions/\(house)/\(date)/\(number)")
     }
@@ -902,6 +902,9 @@ private struct StateVotesSections: View {
     @Binding var selected: Int?
 
     private var footer: String {
+        if parliament == .qld {
+            return "Every recorded vote in the Legislative Assembly (Queensland's only house of parliament), from the Queensland Parliament's Record of Proceedings. Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally."
+        }
         let source = parliament == .vic
             ? "from the Parliament of Victoria's official minutes. These are votes of the parliament elected in 2022; the one elected in November 2026 hasn't sat yet"
             : "from the NSW Parliament's Hansard"
@@ -912,7 +915,7 @@ private struct StateVotesSections: View {
         if let data, let latest = data.latestVotes, let newest = latest.first {
             Section {
                 let label = LatestVotesRow(count: latest.count, newest: newest,
-                                           title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament.shortLabel) Parliament")
+                                           title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament == .qld ? "Queensland" : parliament.shortLabel) Parliament")
                 if wide {
                     Button { selected = LatestVotesView.selectionID } label: {
                         HStack {

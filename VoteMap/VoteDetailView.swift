@@ -32,7 +32,7 @@ struct VoteDetailView: View {
 
             Section { WatchVoteButton(vote: vote) }
 
-            if let kind = vote.voteKind { VoteKindSection(kind: kind) }
+            if let kind = vote.voteKind { VoteKindSection(kind: kind, oneHouse: vote.source == "qld") }
             if let bills = vote.bills, !bills.isEmpty { BillStatusSection(bills: bills) }
 
             if let summary = vote.summary, !summary.isEmpty {
@@ -108,11 +108,12 @@ struct VoteDetailView: View {
             if let url = vote.url {
                 Section {
                     Link(destination: url) {
-                        Label(vote.source == "vic" ? "Read the minutes for this day" : vote.isState ? "Read the Hansard for this day" : vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
+                        Label(vote.source == "vic" ? "Read the minutes for this day" : vote.source == "qld" ? "Read the Record of Proceedings for this day" : vote.isState ? "Read the Hansard for this day" : vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
                               systemImage: "arrow.up.right.square")
                     }
                 } footer: {
                     Text(vote.source == "vic" ? "From the Parliament of Victoria's official minutes."
+                         : vote.source == "qld" ? "From the Queensland Parliament's Record of Proceedings."
                          : vote.isState ? "From the NSW Parliament's Hansard (CC BY 4.0)."
                          : vote.isFromAPH ? "From the House of Representatives' division records (Parliament of Australia)."
                                         : "Votes from \(data.source).")
@@ -164,7 +165,9 @@ struct VoteDetailView: View {
                     Text(person.name).font(.subheadline)
                     Text(person.house == "senate" ? "Senator for \(person.electorate)"
                          : person.house == "council" ? "Legislative Council · \(person.partyName.isEmpty ? person.party.name : person.partyName)"
-                         : "Member for \(person.electorate)")
+                         : ["Queensland", "Victoria", "New South Wales"].contains(person.electorate)   // electorate not known
+                            ? "Legislative Assembly · \(person.partyName.isEmpty ? person.party.name : person.partyName)"
+                            : "Member for \(person.electorate)")
                         .font(.caption).foregroundStyle(.secondary).lineLimit(1)
                 }
                 Spacer()

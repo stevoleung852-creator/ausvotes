@@ -31,6 +31,8 @@ struct LatestVotesView: View {
     @State private var house: House = .both
     private var isNSW: Bool { (data.latestVotes ?? []).contains { $0.isState } }   // any state parliament
     private var stateName: String { data.latestVotes?.first?.stateAdjective ?? "NSW" }
+    /// Queensland has one house, so there's nothing to switch between.
+    private var hasTwoHouses: Bool { Set((data.latestVotes ?? []).map(\.house)).count > 1 }
     @State private var search = ""
     @AppStorage("latestVotes.lawsOnly") private var lawsOnly = false
 
@@ -59,16 +61,18 @@ struct LatestVotesView: View {
         let days = Dictionary(grouping: votes, by: \.date).sorted { $0.key > $1.key }
         List {
             Section {
+                if hasTwoHouses {
                 Picker("House", selection: $house) {
                     ForEach(House.allCases) { h in
                         Text(isNSW ? (h == .both ? "Both" : h == .representatives ? "Assembly" : "Council") : h.rawValue).tag(h)
                     }
                 }
                 .pickerStyle(.segmented)
+                }
                 Toggle("Votes on laws only", isOn: $lawsOnly)
                 LawGuideButton(title: "How voting works")
             } footer: {
-                Text("Every recorded vote (division) in the \(isNSW ? "Legislative Assembly and Legislative Council" : "House and Senate"). \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant\(isNSW ? "" : " and whether its bill became law").")
+                Text("Every recorded vote (division) in the \(isNSW ? (hasTwoHouses ? "Legislative Assembly and Legislative Council" : "Legislative Assembly") : "House and Senate"). \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant\(isNSW ? "" : " and whether its bill became law").")
             }
             if days.isEmpty {
                 Text("No votes match.").foregroundStyle(.secondary)
@@ -89,7 +93,9 @@ struct LatestVotesView: View {
             Section {
             } footer: {
                 Text(isNSW
-                     ? (stateName == "Victorian"
+                     ? (stateName == "Queensland"
+                        ? "From the Queensland Parliament's Record of Proceedings (Hansard), usually within a few days of each sitting. Hansard names members by surname; full names and electorates come from the 2024 election."
+                        : stateName == "Victorian"
                         ? "From the Parliament of Victoria's official minutes (Votes and Proceedings, and Minutes of the Proceedings), usually within a day or two of each sitting. Parties come from the Parliament's member list."
                         : "From the NSW Parliament's Hansard, usually within a day or two of each sitting. Parties come from Wikidata and the 2023 election; a few members' parties aren't known.")
                      : "House votes come from Parliament's division records, usually within a day of each sitting. Senate votes come from \(data.source) once it has them, which can take a week or more.")

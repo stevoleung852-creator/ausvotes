@@ -954,6 +954,75 @@ def build_vic_votes():
             "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
 
 
+QLD_DIR = RAW / "qld"
+QLD_PARTY = {"LNP": ("LNP", ""), "ALP": ("ALP", ""), "Grn": ("GRN", ""), "KAP": ("KAP", ""), "Ind": ("IND", ""),
+             "PHON": ("ONP", ""), "ONP": ("ONP", "")}
+
+
+def build_qld_votes():
+    """Queensland Parliament votes (data-raw/qld, saved by tools/fetch_qld_divisions.py), shaped like
+    policies.json (people, latestVotes, divisionVotes). Hansard names members by surname, with an initial where
+    two share one, and gives each one's party; full names and electorates come from the 2024 election."""
+    f = QLD_DIR / "divisions.json"
+    if not f.exists():
+        return None
+    cache = json.loads(f.read_text())
+    by_surname = defaultdict(list)
+    qld24 = OUT / "qld-2024.json"
+    if qld24.exists():
+        for seat in json.loads(qld24.read_text())["seats"]:
+            w = seat.get("winner")
+            if w:
+                by_surname[w["name"].split(" ")[-1].replace("’", "'").lower()].append((w["name"], seat["name"]))
+                by_surname[" ".join(w["name"].split(" ")[-2:]).replace("’", "'").lower()].append((w["name"], seat["name"]))
+    people, index = [], {}
+
+    def person(raw, group):
+        key = (raw, group)
+        if key in index:
+            return index[key]
+        initial, _, surname = raw.rpartition(". ") if re.match(r"^[A-Z]\. ", raw) else ("", "", raw)
+        options = by_surname.get(surname.replace("’", "'").lower(), [])
+        if initial:
+            options = [o for o in options if o[0].startswith(initial)] or options
+        name, electorate = options[0] if len(options) == 1 else (raw, "Queensland")
+        pk, pname = QLD_PARTY.get(group, ("OTH", group))
+        index[key] = len(people)
+        people.append({"name": name, "party": pk, "partyName": pname, "electorate": electorate, "house": "assembly"})
+        return index[key]
+
+    rows, lists = [], {}
+    for day in cache["days"].values():
+        for d in day["divisions"]:
+            voters = []
+            for vote, side in (("a", d["ayes"]), ("n", d["noes"])):
+                for g in side["groups"]:
+                    for raw in g["names"]:
+                        i = person(raw, g["party"])
+                        p = people[i]
+                        grp = p["partyName"] if p["party"] == "OTH" else p["party"]
+                        voters.append((i, p["name"], p["party"], p["partyName"], p["electorate"], vote, grp))
+            if not voters:
+                continue
+            title = caps_title(d["title"]) or "Vote"
+            if d["stage"]:
+                title += f" — {d['stage']}"
+            question = re.split(r"\.\s", d["question"], maxsplit=1)[0]   # Hansard runs on after the question
+            passed = d["result"] == "affirmative" if d["result"] else d["ayes"]["count"] > d["noes"]["count"]
+            row = {"date": d["date"], "title": title, "house": "assembly", "number": d["number"], "time": "",
+                   "passed": passed, "mover": "", "moverParty": "", "moverPartyName": "",
+                   "summary": question, "policies": [], "source": "qld", "hansard": day["link"],
+                   "kind": vote_kind(title, question)}
+            if row["kind"] == "motion" and " Bill" in title:
+                row["kind"] = "bill"
+            lists[f"assembly-{d['date']}-{d['number']}"] = vote_lists(voters)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r["number"]), reverse=True)
+    newest = rows[0]["date"] if rows else ""
+    return {"source": "Queensland Parliament Record of Proceedings", "sourceURL": "https://documents.parliament.qld.gov.au/events/han/",
+            "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
+
+
 APH_DIR = RAW / "aph"
 APH_PARTY = {   # Parliament's divisions service spells some parties differently from They Vote For You
     "Liberal Party of Australia": "LIB", "Liberal National Party of Queensland": "LNP", "The Nationals": "NAT",
@@ -1118,6 +1187,10 @@ def main():
     if vic:
         (OUT / "votes-vic.json").write_text(json.dumps(vic, separators=(",", ":"), ensure_ascii=False))
         print(f"Victorian votes: {len(vic['latestVotes'])} divisions, {len(vic['people'])} members")
+    qld = build_qld_votes()
+    if qld:
+        (OUT / "votes-qld.json").write_text(json.dumps(qld, separators=(",", ":"), ensure_ascii=False))
+        print(f"Queensland votes: {len(qld['latestVotes'])} divisions, {len(qld['people'])} members")
 
     # ---- sanity report
     ok = True
