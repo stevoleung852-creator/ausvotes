@@ -27,7 +27,7 @@ RAW = ROOT / "data-raw" / "econ"
 OUT = ROOT / "VoteMap" / "Resources" / "Data" / "economy.json"
 UA = {"User-Agent": "VoteMap-data-builder/0.1", "Accept": "application/vnd.sdmx.data+csv"}
 ABS = "https://data.api.abs.gov.au/rest/data/ABS,{}?startPeriod={}&detail=dataonly"
-SINCE = "2015-01-01"   # history kept for each row's trend chart
+SINCE = "2006-01-01"   # history kept for each row (the state view of Economy charts it from 2006)
 
 STATES = "1+2+3+4+5+6+7+8"
 STATE_NAMES = {"1": "New South Wales", "2": "Victoria", "3": "Queensland", "4": "South Australia",
@@ -47,17 +47,20 @@ INDUSTRIES = {"A": "Agriculture, forestry and fishing", "B": "Mining", "C": "Man
 DIVS = "+".join(INDUSTRIES)
 
 ABS_FILES = {   # file -> (dataflow/key, start)
-    "bd_cpi_city.csv": (f"CPI,2.0.0/1.10001.10.{STATES}.Q", "2014-Q1"),
-    "bd_cpi_group.csv": (f"CPI,2.0.0/1.{'+'.join(CPI_GROUPS)}.10.50.Q", "2014-Q1"),
-    "bd_wpi_state.csv": (f"WPI,1.2.0/3.THRPEB.7.TOT.10.{STATES}.Q", "2015-Q1"),
-    "bd_wpi_industry.csv": (f"WPI,1.2.0/3.THRPEB.7.{DIVS}.10.AUS.Q", "2015-Q1"),
-    "bd_lf_state.csv": (f"LF,1.0.0/M3+M12+M13.3.1599.20.{STATES}.M", "2015-01"),
-    "bd_under_state.csv": (f"LF_UNDER,1.0.1/M23.3.1599.20.{STATES}.M", "2015-01"),
-    "bd_dwell_state.csv": (f"RES_DWELL_ST,1.0.0/5.{STATES}.Q", "2015-Q1"),
-    "bd_approvals_state.csv": (f"BA_GCCSA,1.0.0/1.1.1.1.100.10.{STATES}.M", "2013-01"),
+    "bd_cpi_city.csv": (f"CPI,2.0.0/1.10001.10.{STATES}.Q", "2005-Q1"),
+    "bd_cpi_group.csv": (f"CPI,2.0.0/1.{'+'.join(CPI_GROUPS)}.10.50.Q", "2005-Q1"),
+    "bd_wpi_state.csv": (f"WPI,1.2.0/3.THRPEB.7.TOT.10.{STATES}.Q", "2005-Q1"),
+    "bd_wpi_industry.csv": (f"WPI,1.2.0/3.THRPEB.7.{DIVS}.10.AUS.Q", "2005-Q1"),
+    "bd_lf_state.csv": (f"LF,1.0.0/M3+M12+M13.3.1599.20.{STATES}.M", "2005-01"),
+    "bd_under_state.csv": (f"LF_UNDER,1.0.1/M23.3.1599.20.{STATES}.M", "2005-01"),
+    # The ABS doesn't seasonally adjust the territories' monthly jobs figures; trend is the closest.
+    "bd_lf_terr.csv": ("LF,1.0.0/M3+M12+M13.3.1599.30.7+8.M", "2005-01"),
+    "bd_under_terr.csv": ("LF_UNDER,1.0.1/M23.3.1599.30.7+8.M", "2005-01"),
+    "bd_dwell_state.csv": (f"RES_DWELL_ST,1.0.0/5.{STATES}.Q", "2005-Q1"),
+    "bd_approvals_state.csv": (f"BA_GCCSA,1.0.0/1.1.1.1.100.10.{STATES}.M", "2004-01"),
     "bd_nom_state.csv": (f"NOM_FY,1.0.0/3.TOT.3.{STATES}.A", "2006"),
-    "bd_gva_industry.csv": (f"ANA_IND_GVA,1.0.0/VCH.GPM.SSS.20.{DIVS}.AUS.Q", "2014-Q1"),
-    "bd_sfd_state.csv": (f"ANA_SFD,1.0.0/VCH.SFD.SSS.20.{STATES}.Q", "2014-Q1"),
+    "bd_gva_industry.csv": (f"ANA_IND_GVA,1.0.0/VCH.GPM.SSS.20.{DIVS}.AUS.Q", "2005-Q1"),
+    "bd_sfd_state.csv": (f"ANA_SFD,1.0.0/VCH.SFD.SSS.20.{STATES}.Q", "2005-Q1"),
 }
 
 
@@ -138,6 +141,8 @@ def split(label, rows, *, decimals, suffix="", prefix="", change="pts", good=Non
         row = {"name": name, "points": pts}
         if extra and extra[0]:
             row["suffix"] = extra[0]
+        if len(extra) > 1 and extra[1]:
+            row["trend"] = True
         out_rows.append(row)
     if not out_rows:
         raise ValueError(f"no rows for {label}")
@@ -154,8 +159,8 @@ def build():
         except Exception as e:
             print(f"skipped a {fig} breakdown: {e}")
 
-    lf_note = ("Seasonally adjusted. The ABS doesn't seasonally adjust the territories' monthly figures, so they're left out; "
-               "Tasmania's swing more from month to month because its survey sample is small.")
+    lf_note = ("Seasonally adjusted for the states. The ABS doesn't seasonally adjust the territories' monthly figures, so the ACT "
+               "and NT use its trend (smoothed) series instead. Tasmania's figures swing more because its survey sample is small.")
     lf_src = "Australian Bureau of Statistics, Labour Force, Australia (states and territories)"
 
     # Inflation
@@ -178,14 +183,28 @@ def build():
         source="Australian Bureau of Statistics, Wage Price Index, by industry"))
     # Jobs
     lf = abs_rows("bd_lf_state.csv", ("MEASURE", "REGION"))
-    add("unemployment", lambda: split("State", [(STATE_NAMES[r], p) for (m, r), p in sorted(lf.items()) if m == "M13"],
+    try:
+        lf_t = abs_rows("bd_lf_terr.csv", ("MEASURE", "REGION"))
+    except FileNotFoundError:
+        lf_t = {}
+    try:
+        under_t = abs_rows("bd_under_terr.csv", "REGION")
+    except FileNotFoundError:
+        under_t = {}
+
+    def with_terr(rows, measure, scale=1.0):
+        """State rows plus the territories' trend rows for one Labour Force measure."""
+        return rows + [(STATE_NAMES[r], [(d, v * scale) for d, v in p], None, True)
+                       for (m, r), p in sorted(lf_t.items()) if m == measure]
+    add("unemployment", lambda: split("State", with_terr([(STATE_NAMES[r], p) for (m, r), p in sorted(lf.items()) if m == "M13"], "M13"),
         decimals=1, suffix="%", good="down", national=True, note=lf_note, source=lf_src + ", unemployment rate", freq="M"))
-    add("participation", lambda: split("State", [(STATE_NAMES[r], p) for (m, r), p in sorted(lf.items()) if m == "M12"],
+    add("participation", lambda: split("State", with_terr([(STATE_NAMES[r], p) for (m, r), p in sorted(lf.items()) if m == "M12"], "M12"),
         decimals=1, suffix="%", good="up", national=True, note=lf_note, source=lf_src + ", participation rate", freq="M"))
-    add("employment", lambda: split("State", [(STATE_NAMES[r], [(d, v / 1000) for d, v in p]) for (m, r), p in sorted(lf.items()) if m == "M3"],
+    add("employment", lambda: split("State", with_terr([(STATE_NAMES[r], [(d, v / 1000) for d, v in p]) for (m, r), p in sorted(lf.items()) if m == "M3"], "M3", 1 / 1000),
         decimals=2, suffix="m", change="pct", good="up", note=lf_note + " Change is on a year earlier.",
         source=lf_src + ", employed persons", rnd=3, freq="M"))
-    add("underemployment", lambda: split("State", [(STATE_NAMES[c], p) for c, p in sorted(abs_rows("bd_under_state.csv", "REGION").items())],
+    add("underemployment", lambda: split("State", [(STATE_NAMES[c], p) for c, p in sorted(abs_rows("bd_under_state.csv", "REGION").items())]
+                                       + [(STATE_NAMES[c], p, None, True) for c, p in sorted(under_t.items())],
         decimals=1, suffix="%", good="down", national=True,
         note=lf_note,
         source="Australian Bureau of Statistics, Labour Force, underemployment rate (states)", freq="M"))

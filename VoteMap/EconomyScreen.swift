@@ -82,6 +82,9 @@ struct EconomyData: Codable {
             let points: [Indicator.Point]
             /// Overrides the split's suffix for this row (currencies: " CNY", " JPY"...).
             let suffix: String?
+            /// The ABS's trend (smoothed) series, where it doesn't publish seasonally adjusted (the territories' jobs).
+            var trend: Bool? = nil
+            var isTrend: Bool { trend == true }
             var id: String { name }
             var latest: Indicator.Point? { points.last }
             /// The figure about a year before the latest one.
@@ -1435,6 +1438,9 @@ struct EconomyScreen: View {
     @State private var customising = false
     @State private var fullScreen: EconomyCard?
     @Environment(\.horizontalSizeClass) private var sizeClass
+    /// "" for Australia, or a state's Jurisdiction raw value.
+    @AppStorage("economy.region") private var regionRaw = ""
+    private var region: Jurisdiction? { Jurisdiction(rawValue: regionRaw).flatMap { $0 == .federal ? nil : $0 } }
 
     private var cards: [EconomyCard] {
         let h = Set(HomeLayout.ids(hidden))
@@ -1447,24 +1453,30 @@ struct EconomyScreen: View {
         StackRoot(embedded: embedded) {
             Group {
                 if let data = store.economyData {
-                    let all = store.econSeries
+                    let national = store.econSeries
+                    let all = region.map { StateEconomy.series(data, $0, national: national) } ?? national
+                    let terms = region.map { StateEconomy.terms(store.leaders(of: $0)) } ?? data.terms
+                    let rows = region.map { StateEconomy.rows(data, $0) } ?? [:]
                     ScrollView {
+                        regionPicker.padding(.horizontal, 16).padding(.bottom, 4)
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
                                   spacing: 16) {
-                            ForEach(cards) { card in
-                                EconomyCardView(card: card, data: data, all: all, toggles: toggles.box(for: card)) {
+                            ForEach(cards.filter { c in c.series.contains { all[$0] != nil } }) { card in
+                                EconomyCardView(card: card, data: data, all: all, terms: terms, stateRows: rows, national: national,
+                                                toggles: toggles.box(for: card)) {
                                     fullScreen = card
                                 }
                             }
                         }
                         .padding(.horizontal, 16)
-                        Text("Shading shows the party in government: blue for the Coalition (Liberal–National), red for Labor. Tap a figure for how it went under each prime minister, what affects it, and the official data.")
+                        Text(region.map { r in "\(r.label): shading shows the party in government in the state: blue for the Liberals or Coalition, red for Labor. \(StateEconomy.nationalOnly) Tap a figure for its trend against Australia's." }
+                             ?? "Shading shows the party in government: blue for the Coalition (Liberal–National), red for Labor. Tap a figure for how it went under each prime minister, what affects it, and the official data.")
                             .font(.caption).foregroundStyle(.secondary)
                             .padding(.horizontal, 20).padding(.vertical, 12)
                     }
                     .background(Color(.systemGroupedBackground))
                     .fullScreenCover(item: $fullScreen) { card in
-                        CardFullScreen(card: card, data: data, all: all, on: Bindable(toggles.box(for: card)).on,
+                        CardFullScreen(card: card, data: data, all: all, terms: terms, on: Bindable(toggles.box(for: card)).on,
                                        bars: Bindable(toggles.box(for: card)).bars)
                     }
                 } else {
@@ -1474,7 +1486,7 @@ struct EconomyScreen: View {
             }
             .task { await store.refreshEconomy() }
             .refreshable { await store.refreshEconomy() }
-            .navigationTitle("Economy")
+            .navigationTitle(region.map { "Economy · \($0.shortLabel)" } ?? "Economy")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
@@ -1485,6 +1497,29 @@ struct EconomyScreen: View {
                 CustomiseEconomyView(all: EconomyCard.all.map(\.item), order: $order, hidden: $hidden)
             }
         }
+    }
+
+    /// Australia or one state, as a row of chips.
+    private var regionPicker: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                ForEach([Jurisdiction.federal] + Jurisdiction.allCases.filter { $0 != .federal }) { j in
+                    let selected = (region ?? .federal) == j
+                    Button { withAnimation(.snappy) { regionRaw = j == .federal ? "" : j.rawValue } } label: {
+                        Text(j == .federal ? "Australia" : j.shortLabel)
+                            .font(.subheadline.weight(.medium))
+                            .padding(.horizontal, 14).padding(.vertical, 7)
+                            .background(selected ? Color.accentColor : Color(.secondarySystemGroupedBackground), in: .capsule)
+                            .foregroundStyle(selected ? .white : .primary)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(j == .federal ? "Australia" : j.label)
+                    .accessibilityAddTraits(selected ? .isSelected : [])
+                }
+            }
+            .padding(.vertical, 4)
+        }
+        .scrollClipDisabled()
     }
 
     private func item(for id: String, data: EconomyData) -> EconomyItem {
@@ -1545,6 +1580,10 @@ private struct EconomyCardView: View {
     let card: EconomyCard
     let data: EconomyData
     let all: [String: EconSeries]
+    let terms: [EconomyData.Term]
+    /// A state's rows (empty for Australia): a figure opens its trend against Australia's instead.
+    let stateRows: [String: (split: EconomyData.Split, row: EconomyData.Split.Row)]
+    let national: [String: EconSeries]
     @Bindable var toggles: EconomyToggles.Box
     let onExpand: () -> Void
 
@@ -1567,7 +1606,7 @@ private struct EconomyCardView: View {
                 Text("Switch on a figure above to see it.").font(.subheadline).foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, minHeight: 120)
             } else {
-                MultiSeriesChart(series: shown, terms: data.terms)
+                MultiSeriesChart(series: shown, terms: terms)
                     .environment(\.econChartHeight, 200)
                     .environment(\.econBars, toggles.bars)
             }
@@ -1575,7 +1614,11 @@ private struct EconomyCardView: View {
                 ForEach(available, id: \.self) { id in
                     if let s = all[id] {
                         NavigationLink {
-                            EconomyDetailView(data: data, item: EconomyLayout.all(data).first { $0.id == id } ?? EconomyItem(id: id, chip: id, title: id, group: ""))
+                            if let pair = stateRows[id] {
+                                SplitTrend(split: pair.split, row: pair.row, national: pair.split.national ? national[id] : nil, title: s.title)
+                            } else {
+                                EconomyDetailView(data: data, item: EconomyLayout.all(data).first { $0.id == id } ?? EconomyItem(id: id, chip: id, title: id, group: ""))
+                            }
                         } label: {
                             HStack {
                                 Circle().fill(s.color).frame(width: 8, height: 8)
@@ -1658,6 +1701,7 @@ private struct CardFullScreen: View {
     let card: EconomyCard
     let data: EconomyData
     let all: [String: EconSeries]
+    let terms: [EconomyData.Term]
     @Binding var on: [String]
     @Binding var bars: Bool
     @Environment(\.dismiss) private var dismiss
@@ -1675,7 +1719,7 @@ private struct CardFullScreen: View {
                         Text("Switch on a figure above to see it.").foregroundStyle(.secondary)
                             .frame(maxWidth: .infinity, maxHeight: .infinity)
                     } else {
-                        MultiSeriesChart(series: shown, terms: data.terms)
+                        MultiSeriesChart(series: shown, terms: terms)
                             .environment(\.econChartHeight, max(200, geo.size.height - 120))
                             .environment(\.econChartWidth, geo.size.width - 60)
                             .environment(\.econPMLabels, true)
@@ -1989,7 +2033,7 @@ private struct SplitRow: View {
         let value = row.latest?.value ?? 0
         VStack(alignment: .leading, spacing: 6) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
-                Text(Self.short[row.name] ?? row.name).font(.subheadline).lineLimit(1).truncationMode(.tail)
+                Text((Self.short[row.name] ?? row.name) + (row.isTrend ? " (trend)" : "")).font(.subheadline).lineLimit(1).truncationMode(.tail)
                 Spacer(minLength: 6)
                 Text(split.format(value, row: row)).font(.subheadline.monospacedDigit().weight(.semibold))
                     .lineLimit(1).fixedSize()
@@ -2100,11 +2144,85 @@ private struct SplitTrend: View {
             }
         }
         .wideScreenMargins()
-        .navigationTitle(row.name)
+        .navigationTitle(row.name + (row.isTrend ? " (trend)" : ""))
         .navigationBarTitleDisplayMode(.inline)
     }
 }
 
 private extension Array {
     subscript(safe i: Int) -> Element? { indices.contains(i) ? self[i] : nil }
+}
+
+
+// MARK: - One state's figures
+
+extension EconomyData.Indicator.Point {
+    init(date: String, value: Double) { self.date = date; self.value = value; self.extra = nil }
+}
+
+/// Which breakdown row stands for a state in each figure (inflation is measured in the capital city).
+enum StateEconomy {
+    static let capital: [Jurisdiction: String] = [.nsw: "Sydney", .vic: "Melbourne", .qld: "Brisbane", .wa: "Perth", .sa: "Adelaide",
+                                                  .tas: "Hobart", .act: "Canberra", .nt: "Darwin"]
+    /// "New South Wales", but the ABS's "Australian Capital Territory" for the ACT.
+    static func name(_ j: Jurisdiction) -> String {
+        switch j { case .act: "Australian Capital Territory"; default: j.label }
+    }
+    /// Figures that aren't published by state (set nationally, or the ABS doesn't split them).
+    static let nationalOnly = "The cash rate, mortgage rates, rents, the budget, net debt, the dollar and trade are national figures, so they aren't shown for a state."
+
+    /// Each figure's state history as a breakdown row, keyed by figure id.
+    static func rows(_ data: EconomyData, _ j: Jurisdiction) -> [String: (split: EconomyData.Split, row: EconomyData.Split.Row)] {
+        guard j != .federal else { return [:] }
+        var out: [String: (EconomyData.Split, EconomyData.Split.Row)] = [:]
+        for (id, splits) in data.breakdowns ?? [:] {
+            let label = id == "inflation" ? "City" : "State"
+            let want = id == "inflation" ? capital[j] : name(j)
+            if let split = splits.first(where: { $0.label == label }), let row = split.rows.first(where: { $0.name == want }) {
+                out[id] = (split, row)
+            }
+        }
+        // Company insolvencies by state (ASIC), per complete financial year.
+        if let st = data.insolvencies.byState, let r = st.rows.first(where: { $0.name == name(j) }) {
+            let pts = st.fys.prefix(st.completeFYs).enumerated().compactMap { i, fy -> EconomyData.Indicator.Point? in
+                guard let v = r.fy[safe: i], let end = Int(fy.suffix(2)) else { return nil }
+                return EconomyData.Indicator.Point(date: "20\(String(format: "%02d", end))-06-30", value: Double(v))
+            }
+            let split = EconomyData.Split(label: "State", freq: "FY", decimals: 0, prefix: "", suffix: " companies", change: "pct",
+                                          good: "down", note: "Companies entering external administration for the first time each financial year, by where they mainly did business. ASIC publishes this from July 2021.",
+                                          source: "ASIC Insolvency Statistics, Series 1, table 1.3", national: false,
+                                          rows: [.init(name: r.name, points: pts, suffix: nil)])
+            out["insolvencies"] = (split, split.rows[0])
+        }
+        return out
+    }
+
+    /// The state's figures as chart series (same ids, so colours and cards match the national view).
+    static func series(_ data: EconomyData, _ j: Jurisdiction, national: [String: EconSeries]) -> [String: EconSeries] {
+        var out: [String: EconSeries] = [:]
+        for (id, pair) in rows(data, j) {
+            let (split, row) = pair
+            let base = national[id]
+            var title = base?.title ?? id
+            var chip = base?.chip ?? id
+            if id == "inflation" { title = "Inflation (\(row.name))"; chip = "Inflation" }
+            if id == "gdp" { title = "Spending growth (state final demand)"; chip = "State spending" }
+            if id == "homePrices" { title = "Average home price" }
+            if row.isTrend { title += " (trend)" }
+            var s = EconSeries(id: id, title: title, chip: chip, unit: split.prefix + (row.suffix ?? split.suffix),
+                               points: row.points.map { (isoDate($0.date), $0.value) }, step: false,
+                               format: { split.format($0, row: row) + (id == "migration" ? " people" : "") },
+                               latest: row.points.last.map { EconSeries.period($0.date, freq: split.freq) } ?? "",
+                               freq: split.freq)
+            s.bars = s.points
+            out[id] = s
+        }
+        return out
+    }
+
+    /// Premiers (or chief ministers) since 2006, for the shading.
+    static func terms(_ leaders: [Leader]) -> [EconomyData.Term] {
+        leaders.map { EconomyData.Term(pm: String($0.name.split(separator: " ").last ?? ""), party: $0.party, start: $0.start,
+                                       end: $0.end.isEmpty ? nil : $0.end) }
+    }
 }

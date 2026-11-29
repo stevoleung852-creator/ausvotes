@@ -49,7 +49,8 @@ def main():
                 continue
             s = y["snippet"]
             videos.append({"id": v["id"], "part": v["part"], "t": s["title"], "ch": s["channelTitle"],
-                           "d": s["publishedAt"][:10], "len": seconds(y["contentDetails"]["duration"])})
+                           "d": s["publishedAt"][:10], "len": seconds(y["contentDetails"]["duration"]),
+                           **({"viewer": True} if v.get("viewer") else {})})
         if videos:
             out.append({k: d[k] for k in ("election", "title", "date", "host", "note")} | {"videos": videos})
     OUT.write_text(json.dumps({"debates": out}, separators=(",", ":"), ensure_ascii=False))

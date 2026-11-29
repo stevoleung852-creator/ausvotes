@@ -1,13 +1,18 @@
 {
-  "_about": "Election debates for the app's Watch page: official uploads by the broadcasters that aired them (or other news networks reporting on them). Add an election's videos here; tools/build_debates.py fills in titles, channels and lengths from YouTube.",
+  "_about": "Election debates for the app's Watch page: official uploads by the broadcasters that aired them or news networks reporting on them, plus a full recording where the broadcasters haven't posted one (marked \"full\"). tools/build_debates.py fills in titles, channels and lengths from YouTube.",
   "debates": [
     {
       "election": "vic-2026",
       "title": "Victorian leaders' debate (People's Forum)",
       "date": "2026-11-17",
       "host": "News24 and the Herald Sun",
-      "note": "Four-way debate between the Labor, Liberal, Greens and One Nation leaders. The broadcasters haven't posted the full debate on YouTube, so these are their official segments.",
+      "note": "Four-way debate between the Labor, Liberal, Greens and One Nation leaders. The broadcasters haven't posted the full debate on YouTube; the full recording here was uploaded by a viewer, and the rest are the broadcasters' official segments.",
       "videos": [
+        {
+          "id": "E6ZXTl74Z-I",
+          "part": "full",
+          "viewer": true
+        },
         {
           "id": "XAqOrCcVWes",
           "part": "segment"
@@ -59,6 +64,378 @@
         {
           "id": "SAo5Bvgj69s",
           "part": "report"
+        }
+      ]
+    },
+    {
+      "election": "sa-2026",
+      "title": "Sky News and Advertiser leaders' debate",
+      "date": "2026-03-18",
+      "host": "Sky News and the Advertiser",
+      "note": "Leaders' debate between Premier Peter Malinauskas (Labor) and Opposition Leader Ashton Hurn (Liberal).",
+      "videos": [
+        {
+          "id": "qyuwDhjBlrU",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "sa-2026",
+      "title": "ABC leaders' debate",
+      "date": "2026-03-13",
+      "host": "ABC",
+      "note": "Leaders' debate between Premier Peter Malinauskas (Labor) and Opposition Leader Ashton Hurn (Liberal).",
+      "videos": [
+        {
+          "id": "5hc4IZMaC-U",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2025",
+      "title": "Seven's final leaders' debate",
+      "date": "2025-04-27",
+      "host": "Seven",
+      "note": "Leaders' debate between Prime Minister Anthony Albanese (Labor) and Opposition Leader Peter Dutton (Liberal).",
+      "videos": [
+        {
+          "id": "xT0t6zdAknk",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2025",
+      "title": "Nine's Great Debate",
+      "date": "2025-04-22",
+      "host": "Nine",
+      "note": "Leaders' debate between Prime Minister Anthony Albanese (Labor) and Opposition Leader Peter Dutton (Liberal).",
+      "videos": [
+        {
+          "id": "G_9wWI5kONs",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "fed-2025",
+      "title": "ABC News leaders' debate",
+      "date": "2025-04-16",
+      "host": "ABC",
+      "note": "Leaders' debate between Prime Minister Anthony Albanese (Labor) and Opposition Leader Peter Dutton (Liberal).",
+      "videos": [
+        {
+          "id": "_VfkVB2eX7U",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2025",
+      "title": "Sky News People's Forum",
+      "date": "2025-04-08",
+      "host": "Sky News",
+      "note": "Leaders' debate between Prime Minister Anthony Albanese (Labor) and Opposition Leader Peter Dutton (Liberal).",
+      "videos": [
+        {
+          "id": "q90uP_Rv1tI",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "wa-2025",
+      "title": "Seven's leaders' debate",
+      "date": "2025-02-24",
+      "host": "Seven",
+      "note": "Leaders' debate between Premier Roger Cook (Labor) and Opposition Leader Libby Mettam (Liberal).",
+      "videos": [
+        {
+          "id": "bXc0DrGIYYk",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "qld-2024",
+      "title": "Queensland Media Club leaders' debate",
+      "date": "2024-10-16",
+      "host": "Queensland Media Club",
+      "note": "Leaders' debate between Premier Steven Miles (Labor) and Opposition Leader David Crisafulli (LNP), ten days before the election.",
+      "videos": [
+        {
+          "id": "oa6DTQptiqk",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "act-2024",
+      "title": "ABC leaders' debate",
+      "date": "2024-10-09",
+      "host": "ABC",
+      "note": "Debate between Chief Minister Andrew Barr (Labor) and Canberra Liberals leader Elizabeth Lee.",
+      "videos": [
+        {
+          "id": "R_JNjxHknLg",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "nsw-2023",
+      "title": "Sky News People's Forum",
+      "date": "2023-03-22",
+      "host": "Sky News",
+      "note": "Leaders' debate between Premier Dominic Perrottet (Liberal) and Opposition Leader Chris Minns (Labor).",
+      "videos": [
+        {
+          "id": "oiA8ZlIl-eI",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "nsw-2023",
+      "title": "Seven's leaders' debate",
+      "date": "2023-03-08",
+      "host": "Seven",
+      "note": "Leaders' debate between Premier Dominic Perrottet (Liberal) and Opposition Leader Chris Minns (Labor).",
+      "videos": [
+        {
+          "id": "An7po8FCa1U",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "vic-2022",
+      "title": "Sky News People's Forum",
+      "date": "2022-11-22",
+      "host": "Sky News",
+      "note": "Leaders' debate between Premier Daniel Andrews (Labor) and Opposition Leader Matthew Guy (Liberal), answering questions from undecided voters.",
+      "videos": [
+        {
+          "id": "xxS7GpvQTuE",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2022",
+      "title": "Seven's final leaders' debate",
+      "date": "2022-05-11",
+      "host": "Seven",
+      "note": "Leaders' debate between Prime Minister Scott Morrison (Liberal) and Opposition Leader Anthony Albanese (Labor).",
+      "videos": [
+        {
+          "id": "iVWGk6IbyJo",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "fed-2022",
+      "title": "Nine's Great Debate",
+      "date": "2022-05-08",
+      "host": "Nine",
+      "note": "Leaders' debate between Prime Minister Scott Morrison (Liberal) and Opposition Leader Anthony Albanese (Labor).",
+      "videos": [
+        {
+          "id": "OoljutCn48s",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2022",
+      "title": "Sky News and Courier-Mail People's Forum",
+      "date": "2022-04-20",
+      "host": "Sky News and the Courier-Mail",
+      "note": "Leaders' debate between Prime Minister Scott Morrison (Liberal) and Opposition Leader Anthony Albanese (Labor).",
+      "videos": [
+        {
+          "id": "z74A3OY_GnU",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "qld-2020",
+      "title": "Sky News and Courier-Mail People's Forum",
+      "date": "2020-10-28",
+      "host": "Sky News and the Courier-Mail",
+      "note": "Leaders' debate between Premier Annastacia Palaszczuk (Labor) and Opposition Leader Deb Frecklington (LNP).",
+      "videos": [
+        {
+          "id": "9YaUAi59E2c",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2019",
+      "title": "National Press Club leaders' debate",
+      "date": "2019-05-15",
+      "host": "National Press Club",
+      "note": "Leaders' debate between Prime Minister Scott Morrison (Liberal) and Opposition Leader Bill Shorten (Labor).",
+      "videos": [
+        {
+          "id": "K_Laf2uKHvQ",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "fed-2019",
+      "title": "Sky News and Courier-Mail People's Forum",
+      "date": "2019-05-03",
+      "host": "Sky News and the Courier-Mail",
+      "note": "Leaders' debate between Prime Minister Scott Morrison (Liberal) and Opposition Leader Bill Shorten (Labor).",
+      "videos": [
+        {
+          "id": "N8jTEryJnkA",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "fed-2019",
+      "title": "Seven's leaders' debate",
+      "date": "2019-04-29",
+      "host": "Seven",
+      "note": "Leaders' debate between Prime Minister Scott Morrison (Liberal) and Opposition Leader Bill Shorten (Labor).",
+      "videos": [
+        {
+          "id": "cAO86qcgang",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "nsw-2019",
+      "title": "Sky News People's Forum",
+      "date": "2019-03-20",
+      "host": "Sky News",
+      "note": "Leaders' debate between Premier Gladys Berejiklian (Liberal) and Opposition Leader Michael Daley (Labor).",
+      "videos": [
+        {
+          "id": "qUmwffOBaII",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "fed-2013",
+      "title": "Rooty Hill People's Forum",
+      "date": "2013-08-28",
+      "host": "Sky News",
+      "note": "Leaders' debate between Prime Minister Kevin Rudd (Labor) and Opposition Leader Tony Abbott (Liberal) at Rooty Hill RSL in Sydney. Channel 10's recording, in three parts.",
+      "videos": [
+        {
+          "id": "OjVjYRbWjyo",
+          "part": "full"
+        },
+        {
+          "id": "SBGozcc8Jok",
+          "part": "full"
+        },
+        {
+          "id": "Hq_yt_sxt_I",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2013",
+      "title": "National Press Club leaders' debate",
+      "date": "2013-08-11",
+      "host": "National Press Club",
+      "note": "Leaders' debate between Prime Minister Kevin Rudd (Labor) and Opposition Leader Tony Abbott (Liberal). Channel 10's recording, in three parts.",
+      "videos": [
+        {
+          "id": "h0iCLNNXK84",
+          "part": "full"
+        },
+        {
+          "id": "Ntv3ygB3smk",
+          "part": "full"
+        },
+        {
+          "id": "Yu7IWedlc6Q",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "nt-2012",
+      "title": "ABC Territory election debate",
+      "date": "2012-08-24",
+      "host": "ABC",
+      "note": "Debate between Chief Minister Paul Henderson (Labor) and Opposition Leader Terry Mills (CLP). In three parts.",
+      "videos": [
+        {
+          "id": "DdfXL-FWpIM",
+          "part": "full"
+        },
+        {
+          "id": "-PD9EMahoLg",
+          "part": "full"
+        },
+        {
+          "id": "nNf3GE9CBP8",
+          "part": "full"
+        }
+      ]
+    },
+    {
+      "election": "fed-2010",
+      "title": "National Press Club leaders' debate",
+      "date": "2010-07-25",
+      "host": "National Press Club",
+      "note": "Leaders' debate between Prime Minister Julia Gillard (Labor) and Opposition Leader Tony Abbott (Liberal).",
+      "videos": [
+        {
+          "id": "msKyq_4B0mQ",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "nt-2008",
+      "title": "ABC Territory election debate",
+      "date": "2008-07-25",
+      "host": "ABC",
+      "note": "Debate between Chief Minister Paul Henderson (Labor) and Opposition Leader Terry Mills (CLP).",
+      "videos": [
+        {
+          "id": "DUlns9GUZAs",
+          "part": "full",
+          "viewer": true
+        }
+      ]
+    },
+    {
+      "election": "fed-2007",
+      "title": "National Press Club leaders' debate",
+      "date": "2007-10-21",
+      "host": "National Press Club",
+      "note": "Leaders' debate between Prime Minister John Howard (Liberal) and Opposition Leader Kevin Rudd (Labor).",
+      "videos": [
+        {
+          "id": "JBZXwKEMuUg",
+          "part": "full",
+          "viewer": true
         }
       ]
     }
