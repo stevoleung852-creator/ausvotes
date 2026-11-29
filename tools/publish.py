@@ -12,6 +12,8 @@ Historical results and boundaries stay bundled in the app.
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
   --fetch-videos     check Parliament's YouTube channel for new recordings (tools/fetch_youtube.py; needs
                      YOUTUBE_KEY or tools/.youtube_key; a couple of quota units when nothing is new)
+  --fetch-house-votes  download new House votes from Parliament's divisions service (tools/fetch_aph_divisions.py)
+                     and new Acts from the Federal Register of Legislation (tools/fetch_acts.py)
   --fetch-policies   re-download They Vote For You and OpenAustralia first
                      (needs TVFY_KEY / OA_KEY env vars, or the tools/.*_key files),
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
@@ -70,6 +72,16 @@ def main():
     if "--fetch-live" in args:
         for script, _ in LIVE.values():
             run(script)
+    if "--fetch-house-votes" in args:
+        # House votes from Parliament's own divisions service (a day after each sitting, vs weeks for They
+        # Vote For You). Nice to have: if it's unreachable, keep the last copy rather than fail the update.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_aph_divisions.py")])
+        if r.returncode:
+            print("fetch_aph_divisions.py failed; keeping the previous House votes")
+        # Which bills became law (Federal Register of Legislation). Same: keep the last list if it's down.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_acts.py")])
+        if r.returncode:
+            print("fetch_acts.py failed; keeping the previous list of Acts")
     if "--fetch-videos" in args and (os.environ.get("YOUTUBE_KEY") or (ROOT / "tools" / ".youtube_key").exists()):
         # Nice to have: if YouTube is unreachable, keep the last list rather than fail the update.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_youtube.py")])

@@ -35,6 +35,7 @@
 		CC8BD451AECD28F022DEBD7C /* MemberProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9621BACC121309995D6CC731 /* MemberProfileView.swift */; };
 		D6D6EF8AA68F6564232140FE /* VoteMapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 910CCAADAD66037C93FE0150 /* VoteMapApp.swift */; };
 		EB38936E8E446372AF426159 /* AISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 984F694254D02B7CEFBC7050 /* AISettingsView.swift */; };
+		F88A51530F97A8F05EB59321 /* LawGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCB1E18D8C235C6E6FA554CC /* LawGuide.swift */; };
 		F92E5F8CD643EDAF651B8730 /* ChartSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */; };
 		FCE6F2C7AF29BAE393A6C537 /* PoliciesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */; };
 /* End PBXBuildFile section */
@@ -72,6 +73,7 @@
 		D5EA2C326E71E6AF3E382AC9 /* SeatStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatStatus.swift; sourceTree = "<group>"; };
 		E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartSelection.swift; sourceTree = "<group>"; };
 		EEB0D9D4F0F2AAAAF6721059 /* AIProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIProvider.swift; sourceTree = "<group>"; };
+		FCB1E18D8C235C6E6FA554CC /* LawGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LawGuide.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -95,6 +97,7 @@
 				B266C3B25F2A7182A2CD5414 /* InAppBrowser.swift */,
 				61B9740972D05BD357554EE8 /* Info.plist */,
 				3E3261EC20662721A09F459F /* LatestVotes.swift */,
+				FCB1E18D8C235C6E6FA554CC /* LawGuide.swift */,
 				B7740169F7CBE3425D9B1DE4 /* Leaders.swift */,
 				389C258A3C7D29AF8BD32FAA /* LiveResults.swift */,
 				74C89A7890D672AA4B0020DE /* MapScreen.swift */,
@@ -228,6 +231,7 @@
 				0E7128F1F26FACE58999323E /* HomeScreen.swift in Sources */,
 				9E8C926BF754EF42D12A8288 /* InAppBrowser.swift in Sources */,
 				79E33ACE0FFCBFE68CC76817 /* LatestVotes.swift in Sources */,
+				F88A51530F97A8F05EB59321 /* LawGuide.swift in Sources */,
 				3472BA59FE30BB0E503F40C2 /* Leaders.swift in Sources */,
 				7FEA82BC695CC84BED04CDA2 /* LiveResults.swift in Sources */,
 				6FB5C92556653FC27AD46899 /* MapScreen.swift in Sources */,
@@ -285,7 +289,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 24;
+				CURRENT_PROJECT_VERSION = 25;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -405,7 +409,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 24;
+				CURRENT_PROJECT_VERSION = 25;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_NS_ASSERTIONS = NO;

@@ -7,6 +7,8 @@ struct VoteDetailView: View {
     let lists: DivisionVotes
     let data: PolicyData
     @State private var expanded: Set<String> = []
+    /// The summary starts at five lines: unedited ones are long stretches of Hansard.
+    @State private var showFullSummary = false
 
     var body: some View {
         let ayes = lists.p.reduce(0) { $0 + $1.a }
@@ -29,32 +31,25 @@ struct VoteDetailView: View {
 
             Section { WatchVoteButton(vote: vote) }
 
+            if let kind = vote.voteKind { VoteKindSection(kind: kind) }
+            if let bills = vote.bills, !bills.isEmpty { BillStatusSection(bills: bills) }
+
             if let summary = vote.summary, !summary.isEmpty {
                 Section("What it was about") {
-                    Text(summary).font(.subheadline).fixedSize(horizontal: false, vertical: true)
-                }
-            }
-            if let policies = vote.policies {
-                Section {
-                    if policies.isEmpty {
-                        Text("Not linked to a policy yet. Volunteers at They Vote For You link votes to policies by hand, which can take weeks.")
-                            .font(.subheadline).foregroundStyle(.secondary)
-                    } else {
-                        ForEach(policies, id: \.self) { name in
-                            if let policy = data.policies.first(where: { $0.name == name }) {
-                                NavigationLink { PolicyDetailView(policy: policy, data: data) } label: {
-                                    Text(name).font(.subheadline)
-                                }
-                            } else {
-                                Text(name).font(.subheadline)
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(summary).font(.subheadline)
+                            .lineLimit(showFullSummary ? nil : 5)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if summary.count > 260 {
+                            Button(showFullSummary ? "Show less" : "Show more") {
+                                withAnimation { showFullSummary.toggle() }
                             }
+                            .font(.subheadline)
+                            .buttonStyle(.borderless)
                         }
                     }
-                } header: {
-                    Text("Counts towards")
                 }
             }
-
             if !rebels.isEmpty || !(lists.x ?? []).isEmpty {
                 Section {
                     ForEach(rebels, id: \.self) { i in memberRow(i, rebel: true) }
@@ -94,11 +89,30 @@ struct VoteDetailView: View {
                 Text("Party at the time of the vote. Tap a party to see its members; members still in Parliament open their profile.")
             }
 
+            // The policies this vote counts towards, when They Vote For You has linked it to any.
+            if let policies = vote.policies, !policies.isEmpty {
+                Section("Counts towards") {
+                    ForEach(policies, id: \.self) { name in
+                        if let policy = data.policies.first(where: { $0.name == name }) {
+                            NavigationLink { PolicyDetailView(policy: policy, data: data) } label: {
+                                Text(name).font(.subheadline)
+                            }
+                        } else {
+                            Text(name).font(.subheadline)
+                        }
+                    }
+                }
+            }
+
             if let url = vote.url {
                 Section {
-                    Link(destination: url) { Label("See this vote on They Vote For You", systemImage: "arrow.up.right.square") }
+                    Link(destination: url) {
+                        Label(vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
+                              systemImage: "arrow.up.right.square")
+                    }
                 } footer: {
-                    Text("Votes from \(data.source).")
+                    Text(vote.isFromAPH ? "From the House of Representatives' division records (Parliament of Australia)."
+                                        : "Votes from \(data.source).")
                 }
             }
         }

@@ -580,16 +580,21 @@ def division_votes(div_id, index, people):
             party = PRESIDING_NAMES.get(party, party)   # "PRES" -> "President"
             key = TVFY_PARTY.get(party) or party_key(party)
             group = party if key == "OTH" else key
-            voters.append((pid, name, key, party, electorate, vote, group))
+            voters.append((index.get(pid), name, key, party, electorate, vote, group))
+    return vote_lists(voters)
+
+
+def vote_lists(voters):
+    """voters: (index into people or None, name, party key, party name, electorate, "a"|"n", group).
+    Returns the app's Yes/No structure (see division_votes)."""
     tally = defaultdict(lambda: [0, 0])
     for v in voters:
         tally[(v[2], v[6])][0 if v[5] == "a" else 1] += 1
     majority = {g: ("a" if t[0] > t[1] else "n" if t[1] > t[0] else None) for (_, g), t in tally.items()}
     size = {g: sum(t) for (_, g), t in tally.items()}
     out = {"a": [], "n": [], "r": [], "x": []}
-    for pid, name, key, party, electorate, vote, group in voters:
+    for i, name, key, party, electorate, vote, group in voters:
         rebel = key != "IND" and size[group] >= 2 and majority[group] not in (None, vote)
-        i = index.get(pid)
         if i is not None:
             out[vote].append(i)
             if rebel:
@@ -692,14 +697,159 @@ def latest_votes(index, people, division_lists, keep=250):
                "time": info.get("time", ""), "passed": (info.get("ayes") or 0) > (info.get("noes") or 0),
                "mover": mover.get("name", ""), "moverParty": pkey, "moverPartyName": pname,
                "summary": info.get("summary", ""), "policies": sorted(linked.get(div_id, []))}
+        bills = [(re.search(r"billhome/(\w+)", b.get("url") or "") or [None, ""])[1].lower() for b in info.get("bills") or []]
+        add_kind_and_bills(row, info.get("name", ""), info.get("summary", ""),
+                           [(b, title_from_division(info.get("name", ""))) for b in bills if b])
         vid = f"{row['house']}-{row['date']}-{row['number']}"
         if vid not in division_lists:
             dv = division_votes(div_id, index, people)
             if dv:
                 division_lists[vid] = dv
         rows.append(row)
+    rows += aph_house_votes(index, people, division_lists, have={(r["house"], r["date"], r["number"]) for r in rows})
     rows.sort(key=lambda r: (r["date"], r.get("time") or "", r["number"]), reverse=True)
     return rows[:keep]
+
+
+ACTS_FILE = RAW / "legislation" / "acts.json"
+_ACTS = None
+
+
+def title_from_division(name):
+    """'Bills — Domestic Gas Reservation Bill 2026 — Second Reading' -> 'Domestic Gas Reservation Bill 2026'."""
+    parts = [x.strip() for x in re.split(r"\s[—–-]\s", name)]
+    return next((x for x in parts if " Bill" in x), parts[1] if len(parts) > 1 else name)
+
+
+def vote_kind(title, question):
+    """What kind of vote this is, for a plain-English label in the app. Bill names are ignored ("... Amendment
+    Bill 2026" says nothing about the vote), and "second reading" is split by what was actually put."""
+    def clean(x):
+        return re.sub(r"\bAmendments?\b(?=[^—;]*\bBills?\b)", "", x or "").lower()
+    t, q = clean(title), clean(question)[:400]
+    both = f"{t} {q}"
+    if "disallow" in both:
+        return "disallowance"
+    if "matter of urgency" in both or "matters of urgency" in both:
+        return "opinion"
+    if "production of documents" in both or t.startswith("documents"):
+        return "documents"
+    if t.startswith("committees") or ("be referred to" in q and "committee" in q):
+        return "committee"
+    if any(k in both for k in ("closure", "suspension of standing", "be now put", "rearrangement", "adjourn")):
+        return "procedure"
+    if "third reading" in both or "3rd reading" in both or "read a third time" in both:
+        return "thirdReading"
+    if "second reading" in both or "2nd reading" in both or "read a second time" in both:
+        if re.search(r"second reading amendment|amendment[^.]{0,60}be agreed to|at the end of the motion", q):
+            return "readingAmendment"
+        if re.search(r"be (now )?read a second time", q):
+            return "secondReading"
+        return "bill"   # can't tell from the record which question was put
+    if re.search(r"\bamendments?\b|in detail|committee of the whole|\bin committee\b", both):
+        return "amendment"
+    if " bill" in both:
+        return "bill"
+    return "motion"
+
+
+def add_kind_and_bills(row, title, question, bills):
+    """Adds the vote's kind and its bills, each with the Act it became (Federal Register of Legislation)."""
+    global _ACTS
+    if _ACTS is None:
+        _ACTS = json.loads(ACTS_FILE.read_text()) if ACTS_FILE.exists() else {}
+    row["kind"] = vote_kind(title, question)
+    out, seen = [], set()
+    for bid, btitle in bills:
+        if bid in seen:
+            continue
+        seen.add(bid)
+        act = _ACTS.get(bid)
+        out.append({"id": bid, "title": btitle,
+                    **({"act": act["name"], "actId": act["id"], "assent": act["assent"]} if act else {})})
+    if out:
+        row["bills"] = out
+
+
+APH_DIR = RAW / "aph"
+APH_PARTY = {   # Parliament's divisions service spells some parties differently from They Vote For You
+    "Liberal Party of Australia": "LIB", "Liberal National Party of Queensland": "LNP", "The Nationals": "NAT",
+    "One Nation": "ONP", "Australian Greens": "GRN", "Independent": "IND", "Australian Labor Party": "ALP",
+}
+
+
+def aph_party(name):
+    return APH_PARTY.get(name) or TVFY_PARTY.get(name) or party_key(name)
+
+
+def aph_house_votes(index, people, division_lists, have):
+    """House votes from Parliament's divisions service (data-raw/aph/divisions.json, saved by
+    tools/fetch_aph_divisions.py) that They Vote For You doesn't have yet. Numbered within each sitting day
+    like They Vote For You, so the same vote gets the same id from either source."""
+    f = APH_DIR / "divisions.json"
+    if not f.exists():
+        return []
+    divs = sorted(json.loads(f.read_text()).values(), key=lambda d: d["parlNumber"])
+    # Current House members by surname, to match "Mr Albanese" (with party) to the app's people.
+    by_surname = defaultdict(list)
+    for i, p in enumerate(people):
+        if p["house"] == "representatives":
+            by_surname[p["name"].split(" ", 1)[-1].lower()].append(i)
+            by_surname[p["name"].split()[-1].lower()].append(i)
+
+    def person(name, key):
+        """'Mr Albanese', or with initials or a first name when members share a surname ('Ms T Cook',
+        'Mr Ted O'Brien'). The title ('Mr', 'Dr', 'Ms') is dropped."""
+        words = name.split()[1:] or name.split()
+        surname, given = words[-1], words[:-1]
+        for n in range(len(words) - 1, 0, -1):   # multi-word surnames ("van Manen")
+            if by_surname.get(" ".join(words[-n:]).lower()):
+                surname, given = " ".join(words[-n:]), words[:-n]
+                break
+        found = by_surname.get(surname.lower(), [])
+        cands = {i for i in found if people[i]["party"] == key} or set(found)
+        if len(cands) > 1 and given:
+            first = given[0].rstrip(".").lower()
+            cands = {i for i in cands if people[i]["name"].lower().startswith(first)}
+        return cands.pop() if len(cands) == 1 else None
+
+    seq, rows = defaultdict(int), []
+    for d in divs:
+        day = d["when"][:10]
+        seq[day] += 1
+        number = seq[day]
+        if ("representatives", day, number) in have:
+            continue
+        voters, mover_party = [], ""
+        for pid, name, pname, result in d["votes"]:
+            if result not in (1, 2):
+                continue
+            key = aph_party(pname)
+            i = person(name, key)
+            group = pname if key == "OTH" else key
+            full = people[i]["name"] if i is not None else name
+            voters.append((i, full, key, pname, people[i]["electorate"] if i is not None else "", "a" if result == 1 else "n", group))
+            if pid == d["moverId"]:
+                mover_party = pname
+        if not voters:
+            continue
+        mover = d["mover"]
+        if mover:
+            i = person(mover, aph_party(mover_party))
+            mover = people[i]["name"] if i is not None else mover
+        hhmm = d["when"][11:16]
+        stage = d["question"].split("—", 1)[0].strip() if "—" in d["question"] else ""
+        title = d["title"] + (f" — {stage}" if stage and len(stage) < 60 else "")
+        row = {"date": day, "title": title, "house": "representatives", "number": number,
+               "time": hhmm if hhmm >= "09:00" else "",   # a few records carry when they were set up, not voted
+               "passed": d["ayes"] > d["noes"], "mover": mover,
+               "moverParty": aph_party(mover_party) if mover_party else "",
+               "moverPartyName": mover_party, "summary": d["question"], "policies": [], "source": "aph"}
+        add_kind_and_bills(row, d["title"], d["question"],
+                           [tuple(b) for b in d.get("bills", []) if isinstance(b, list) and b[0]])
+        division_lists[f"representatives-{day}-{number}"] = vote_lists(voters)
+        rows.append(row)
+    return rows
 
 
 # ---------------------------------------------------------------- assembly

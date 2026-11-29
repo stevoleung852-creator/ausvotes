@@ -124,7 +124,13 @@ struct PolicyVote: Codable, Identifiable {
     /// Latest votes only: They Vote For You's plain-text summary, and the policies the vote counts towards.
     var summary: String? = nil
     var policies: [String]? = nil
+    /// "aph" for House votes taken from Parliament's own divisions service before They Vote For You has them.
+    var source: String? = nil
+    /// Latest votes only: what kind of vote it was (see VoteKind) and the bills it was about.
+    var kind: String? = nil
+    var bills: [VoteBill]? = nil
     var id: String { "\(house)-\(date)-\(number)" }
+    var isFromAPH: Bool { source == "aph" }
 
     var party: Party? { Party(rawValue: moverParty) }
     /// "Labor", "Greens", "Australian Democrats", "the Government"…
@@ -134,7 +140,8 @@ struct PolicyVote: Codable, Identifiable {
         return moverPartyName
     }
     var url: URL? {
-        URL(string: "https://theyvoteforyou.org.au/divisions/\(house)/\(date)/\(number)")
+        isFromAPH ? URL(string: "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions")
+                  : URL(string: "https://theyvoteforyou.org.au/divisions/\(house)/\(date)/\(number)")
     }
     var displayDate: String {
         let inF = DateFormatter(); inF.dateFormat = "yyyy-MM-dd"; inF.locale = Locale(identifier: "en_AU")
@@ -230,7 +237,7 @@ struct PoliciesScreen: View {
                                         .contentShape(.rect)
                                     }
                                     .buttonStyle(.plain)
-                                    .listRowBackground(selectedPolicy == LatestVotesView.selectionID ? Color(.systemGray4) : nil)
+                                    .listRowBackground(selectedPolicy == LatestVotesView.selectionID ? Color.selectedRow : nil)
                                 } else {
                                     NavigationLink { LatestVotesView(data: data) } label: { label }
                                 }
@@ -252,7 +259,7 @@ struct PoliciesScreen: View {
                                         .contentShape(.rect)
                                     }
                                     .buttonStyle(.plain)
-                                    .listRowBackground(selectedPolicy == policy.id ? Color(.systemGray4) : nil)  // nil keeps the default card colour
+                                    .listRowBackground(selectedPolicy == policy.id ? Color.selectedRow : nil)  // nil keeps the default card colour
                                     .accessibilityAddTraits(selectedPolicy == policy.id ? .isSelected : [])
                                 } else {
                                     NavigationLink { PolicyDetailView(policy: policy, data: data) } label: { row }
@@ -810,4 +817,10 @@ private struct PolicyVoteRow: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .contentShape(Rectangle())
     }
+}
+
+extension Color {
+    /// Background for the row whose page is open beside the list (iPad, open Duo). Lighter than the card in
+    /// dark mode and darker in light mode, so it always stands out instead of sinking into the sidebar.
+    static let selectedRow = Color(UIColor { $0.userInterfaceStyle == .dark ? .systemGray2 : .systemGray4 })
 }

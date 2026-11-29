@@ -5,6 +5,8 @@
 #  - daily (03:00 Melbourne time): also refresh voting records, Hansard, MP photos (Wikimedia Commons)
 #    and RBA/ABS/ASIC figures, and commit them
 # Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia), YOUTUBE_KEY (YouTube Data API).
+#  - every run also downloads new House votes from Parliament's divisions service (divisions.aph.gov.au)
+#    and new Acts from the Federal Register of Legislation (which bills became law)
 #  - every run also checks Parliament's YouTube channel for new recordings (a couple of quota units)
 # When the live count is finished, stop polling the VEC (the RBA check keeps running):
 #   gh variable set LIVE_COUNT --body off
@@ -74,14 +76,23 @@ jobs:
           TVFY_KEY: ${{ secrets.TVFY_KEY }}
           OA_KEY: ${{ secrets.OA_KEY }}
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
-        run: python3 -I tools/publish.py --fetch-rba --fetch-videos ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
+        run: python3 -I tools/publish.py --fetch-rba --fetch-videos --fetch-house-votes ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
+
+      - name: Save new House votes and Acts
+        # Every run, so the next one only downloads votes it hasn't seen (nothing to commit most of the time).
+        if: steps.what.outputs.policies == '' && steps.what.outputs.econ == ''
+        run: |
+          git config user.name "votemap-bot"
+          git config user.email "votemap-bot@users.noreply.github.com"
+          git add data-raw/aph data-raw/legislation
+          git diff --cached --quiet || (git commit -m "New House votes and Acts" && git pull --rebase && git push)
 
       - name: Commit refreshed voting records
         if: steps.what.outputs.policies != '' || steps.what.outputs.econ != ''
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/tvfy data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/leaders.json
+          git add data-raw/tvfy data-raw/aph data-raw/legislation data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/leaders.json
           git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts, MP photos, videos" && git push)
 
       - uses: actions/upload-pages-artifact@v3

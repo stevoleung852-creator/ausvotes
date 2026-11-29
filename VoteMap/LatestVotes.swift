@@ -29,6 +29,7 @@ struct LatestVotesView: View {
     let data: PolicyData
     @State private var house: House = .both
     @State private var search = ""
+    @AppStorage("latestVotes.lawsOnly") private var lawsOnly = false
 
     enum House: String, CaseIterable, Identifiable {
         case both = "Both", representatives = "House", senate = "Senate"
@@ -38,6 +39,7 @@ struct LatestVotesView: View {
     private var votes: [PolicyVote] {
         (data.latestVotes ?? []).filter { v in
             (house == .both || v.house == (house == .senate ? "senate" : "representatives"))
+                && (!lawsOnly || (v.voteKind?.isAboutLaw ?? false))
                 && (search.isEmpty || v.title.localizedCaseInsensitiveContains(search)
                     || (v.summary ?? "").localizedCaseInsensitiveContains(search))
         }
@@ -51,8 +53,12 @@ struct LatestVotesView: View {
                     ForEach(House.allCases) { Text($0.rawValue).tag($0) }
                 }
                 .pickerStyle(.segmented)
+                Toggle("Votes on laws only", isOn: $lawsOnly)
+                NavigationLink { LawGuideView() } label: {
+                    Label("How voting works", systemImage: "questionmark.circle")
+                }
             } footer: {
-                Text("Every recorded vote (division) in the House and Senate. Tap one to see what it was about and how each party and member voted.")
+                Text("Every recorded vote (division) in the House and Senate. \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant and whether its bill became law.")
             }
             if days.isEmpty {
                 Text("No votes match.").foregroundStyle(.secondary)
@@ -72,7 +78,7 @@ struct LatestVotesView: View {
             }
             Section {
             } footer: {
-                Text("From \(data.source), updated daily. Votes appear here straight away; volunteers then link them to policies, which can take weeks.")
+                Text("House votes come from Parliament's division records, usually within a day of each sitting. Senate votes come from \(data.source) once it has them, which can take a week or more.")
             }
         }
         .listStyle(.insetGrouped)
@@ -90,6 +96,13 @@ private struct LatestVoteRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             Text(vote.title).font(.subheadline.weight(.medium)).lineLimit(3)
+            if let kind = vote.voteKind {
+                HStack(spacing: 5) {
+                    Image(systemName: kind.symbol)
+                    Text(kind.label)
+                }
+                .font(.caption.weight(.medium)).foregroundStyle(.secondary)
+            }
             HStack(spacing: 6) {
                 Text(vote.passed ? "Passed" : "Didn't pass")
                     .font(.caption2.weight(.bold))
@@ -97,6 +110,13 @@ private struct LatestVoteRow: View {
                     .background((vote.passed ? Color.green : Color.red).opacity(0.2), in: .capsule)
                     .foregroundStyle(vote.passed ? .green : .red)
                 Text(vote.house == "senate" ? "Senate" : "House").font(.caption).foregroundStyle(.secondary)
+                if vote.becameLaw {
+                    HStack(spacing: 3) {
+                        Image(systemName: "checkmark.seal.fill")
+                        Text("Now law")
+                    }
+                    .font(.caption.weight(.semibold)).foregroundStyle(.green)
+                }
                 if let p = vote.policies, !p.isEmpty {
                     Text("· \(p.count) \(p.count == 1 ? "policy" : "policies")").font(.caption).foregroundStyle(.secondary)
                 }

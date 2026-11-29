@@ -28,6 +28,14 @@ enum RemoteData {
     private static var dir: URL { URL.cachesDirectory.appending(path: "remote", directoryHint: .isDirectory) }
     private static var appliedManifestURL: URL { dir.appending(path: "manifest.json") }
 
+    /// When the site built the downloaded copy of a file (the manifest it came with), so it can be compared
+    /// with the copy bundled in the app by build time rather than by when it was downloaded.
+    static func builtDate(_ name: String) -> Date? {
+        guard let d = try? Data(contentsOf: appliedManifestURL),
+              let m = try? JSONDecoder().decode(Manifest.self, from: d), m.files[name] != nil else { return nil }
+        return ISO8601DateFormatter().date(from: m.generated)
+    }
+
     /// Local copy of a file downloaded from the site, if any.
     static func cachedFile(_ name: String) -> URL? {
         let url = dir.appending(path: name)

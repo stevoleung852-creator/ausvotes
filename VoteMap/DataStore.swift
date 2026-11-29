@@ -136,16 +136,9 @@ final class DataStore {
     private(set) var policiesLoaded = false
 
     nonisolated private static func loadPolicies() -> PolicyData? {
-        // Use whichever copy is newer: one downloaded from the data site, or the one shipped in the app.
-        let candidates = [RemoteData.cachedFile("policies.json"),
-                          Bundle.main.url(forResource: "policies", withExtension: "json", subdirectory: "Data")]
-            .compactMap { $0 }
-        func modified(_ u: URL) -> Date {
-            (try? u.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast
-        }
-        guard let url = candidates.max(by: { modified($0) < modified($1) }),
-              let data = try? Data(contentsOf: url) else { return nil }
-        return try? JSONDecoder().decode(PolicyData.self, from: data)
+        // Whichever copy is newer (the one downloaded from the data site, or the one shipped in the app),
+        // judged by when each was built.
+        loadNewest("policies.json", as: PolicyData.self)
     }
 
     // MARK: Economy
@@ -172,10 +165,15 @@ final class DataStore {
     /// Newer of the downloaded and bundled copies of a data file.
     nonisolated static func loadNewest<T: Decodable>(_ name: String, as: T.Type) -> T? {
         let base = (name as NSString).deletingPathExtension
-        let candidates = [RemoteData.cachedFile(name),
+        let remote = RemoteData.cachedFile(name)
+        let candidates = [remote,
                           Bundle.main.url(forResource: base, withExtension: "json", subdirectory: "Data")].compactMap { $0 }
+        // The downloaded copy counts from when the site built it, not when it was downloaded: otherwise a copy
+        // downloaded after an app update would win over newer data bundled in the update.
+        let remoteBuilt = RemoteData.builtDate(name)
         func modified(_ u: URL) -> Date {
-            (try? u.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast
+            if u == remote, let d = remoteBuilt { return d }
+            return (try? u.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast
         }
         for url in candidates.sorted(by: { modified($0) > modified($1) }) {
             if let d = try? Data(contentsOf: url), let v = try? JSONDecoder().decode(T.self, from: d) { return v }
