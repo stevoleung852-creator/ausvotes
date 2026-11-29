@@ -390,6 +390,8 @@ def parse_vec_district(page, prev_shares):
     enrolled = to_num(_stat(page, "Total enrolled voters:")) or 0
     total = to_num(_stat(page, "Total votes:").split("(")[0]) or 0
     seat["counted"] = round(100 * total / enrolled, 1) if enrolled else None
+    if enrolled and total:  # for "30,949 of 57,294 enrolled voters counted"
+        seat["enrolled"], seat["totalVotes"] = int(enrolled), int(total)
     declared_box = re.search(r"Successful candidate</h3>(.*?)</div>", page, re.S)
     declared = declared_box and "will display here" not in declared_box.group(1)
     seat["declared"] = bool(declared)
@@ -678,7 +680,7 @@ def election_doc(eid, jurisdiction, title, year, date, geo, seats):
     seats.sort(key=lambda s: s["name"])
     return {
         "id": eid, "jurisdiction": jurisdiction, "title": title, "year": year, "date": date,
-        "boundarySet": geo, "seatCount": sum(won.values()),
+        "boundarySet": geo, "seatCount": sum(won.values()) + sum(1 for s in seats if not s.get("members") and not s["winner"]),  # + seats not yet called
         "summary": [{"party": p, "votes": v, "pct": pct(v, total), "seats": won.get(p, 0)}
                     for p, v in sorted(fp.items(), key=lambda kv: -kv[1])],
         "seats": seats,

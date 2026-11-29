@@ -152,7 +152,8 @@ enum LiveResults {
             candidates: candidates, tcp: tcp, winner: winner, members: nil, formal: formal,
             margin: tcp.count == 2 && !inDoubt ? ((tcp[0].pct - 50) * 100).rounded() / 100 : nil,
             counted: enrolled > 0 ? (1000 * total / enrolled).rounded() / 10 : nil,
-            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil)
+            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil,
+            enrolled: enrolled > 0 ? Int(enrolled) : nil, totalVotes: total > 0 ? Int(total) : nil)
         let updated = matches(#"Last updated:\s*([^<]+)"#, in: page).first.map { $0[1].trimmingCharacters(in: .whitespacesAndNewlines) }
         return (seat, updated)
     }
@@ -171,7 +172,7 @@ enum LiveResults {
         let counted = seats.compactMap(\.counted)
         return Election(
             id: base.id, jurisdiction: base.jurisdiction, title: base.title, year: base.year, date: base.date,
-            boundarySet: base.boundarySet, seatCount: won.values.reduce(0, +), summary: summary, seats: seats,
+            boundarySet: base.boundarySet, seatCount: won.values.reduce(0, +) + seats.filter { $0.winner == nil && $0.members == nil }.count, summary: summary, seats: seats,
             provisional: seats.contains { $0.declared != true },
             updated: updated ?? base.updated,
             counted: counted.isEmpty ? nil : (10 * counted.reduce(0, +) / Double(counted.count)).rounded() / 10)

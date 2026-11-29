@@ -159,7 +159,7 @@ struct MapScreen: View {
             .sheet(item: Binding(get: { sizeClass == .regular ? nil : selectedSeat },
                                  set: { selectedSeat = $0 })) { seat in
                 if let election {
-                    NavigationStack { SeatDetailView(seat: seat, election: election) }
+                    NavigationStack { SeatDetailView(seat: seat, election: election, showsMiniMap: false) }
                         .presentationDetents([.medium, .large])
                 }
             }
@@ -188,7 +188,7 @@ struct MapScreen: View {
             }
             .padding(.horizontal, 36).padding(.top, 16).padding(.bottom, 4)
             // Breathing room between the cards and the map (the divider / Duo fold).
-            SeatDetailView(seat: seat, election: election, setsNavigationTitle: false)
+            SeatDetailView(seat: seat, election: election, setsNavigationTitle: false, showsMiniMap: false)
                 .padding(.horizontal, 16)
         }
         .id(seat.id)
@@ -260,17 +260,13 @@ struct MapScreen: View {
                             }
                             let doubt = election.seats.filter(\.isInDoubt).count
                             if doubt > 0 {
-                                HStack(spacing: 4) {
-                                    RoundedRectangle(cornerRadius: 2).fill(.gray).frame(width: 12, height: 12)
-                                    Text("In doubt \(doubt)").font(.caption.weight(.medium))
-                                }
+                                SeatStatusLegendItem(title: "In doubt", count: doubt, color: .gray,
+                                                     explanation: SeatStatusLegendItem.inDoubtText)
                             }
                             let close = election.seats.filter(\.isTooClose).count
                             if close > 0 {
-                                HStack(spacing: 4) {
-                                    RoundedRectangle(cornerRadius: 2).fill(Self.tooCloseColor).frame(width: 12, height: 12)
-                                    Text("Too close \(close)").font(.caption.weight(.medium))
-                                }
+                                SeatStatusLegendItem(title: "Too close", count: close, color: Self.tooCloseColor,
+                                                     explanation: SeatStatusLegendItem.tooCloseText)
                             }
                         }
                         .padding(.horizontal, 12)

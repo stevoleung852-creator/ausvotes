@@ -16,7 +16,8 @@ struct ResultsScreen: View {
         SplitRoot(embedded: embedded) {
             List {
                 let leaders = store.leaders(of: app.jurisdiction)
-                if let election, let shown = leaders.after(election: election.id, date: election.date, provisional: election.isProvisional) {
+                // While searching, show only the matching electorates.
+                if search.isEmpty, let election, let shown = leaders.after(election: election.id, date: election.date, provisional: election.isProvisional) {
                     let now = leaders.last(where: \.isCurrent)
                     let isLatest = election.isProvisional || shown == now
                     Section {
@@ -29,7 +30,7 @@ struct ResultsScreen: View {
                         }
                     }
                 }
-                if let election {
+                if let election, search.isEmpty {
                     Section(election.isProvisional ? "Seats leading (count in progress)" : "Seats won") {
                         SeatsBar(election: election)
                         ForEach(election.summary.filter { $0.seats > 0 || $0.pct >= 1 }) { t in
@@ -45,14 +46,20 @@ struct ResultsScreen: View {
                         }
                         Text("Percentages are first-preference vote share.").font(.caption).foregroundStyle(.secondary)
                     }
-
-                    Section("\(app.jurisdiction.seatWord.capitalized)s") {
+                }
+                if let election {
+                    let matches = filteredSeats(election)
+                    Section(search.isEmpty ? "\(app.jurisdiction.seatWord.capitalized)s"
+                                           : "\(matches.count) \(matches.count == 1 ? "match" : "matches") for “\(search)”") {
                         if election.jurisdiction == .federal {
                             Picker("State", selection: $regionFilter) {
                                 ForEach(["All"] + regions(election), id: \.self) { Text($0) }
                             }
                         }
-                        ForEach(filteredSeats(election)) { seat in
+                        if matches.isEmpty {
+                            Text("No \(app.jurisdiction.seatWord)s or MPs match “\(search)”.").foregroundStyle(.secondary)
+                        }
+                        ForEach(matches) { seat in
                             pickable(seat.name) {
                                 SeatDetailView(seat: seat, election: election)
                             } label: {

@@ -119,6 +119,9 @@ struct Seat: Codable, Identifiable {
     /// the two-candidate count is between the wrong pair). Nobody is shown as ahead.
     var tooClose: Bool? = nil
     var isTooClose: Bool { tooClose == true }
+    /// Live counts only: enrolled voters and votes counted so far (formal and informal).
+    var enrolled: Int? = nil
+    var totalVotes: Int? = nil
     /// Ahead in a count that isn't finished: show "leading" rather than "won".
     var isLeadOnly: Bool { declared == false }
 
