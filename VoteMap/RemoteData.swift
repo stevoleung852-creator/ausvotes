@@ -22,6 +22,9 @@ enum RemoteData {
 
     static var isConfigured: Bool { baseURL != nil }
 
+    /// When the site was last rebuilt, from the most recent manifest fetched.
+    nonisolated(unsafe) private(set) static var lastGenerated: Date?
+
     private static var dir: URL { URL.cachesDirectory.appending(path: "remote", directoryHint: .isDirectory) }
     private static var appliedManifestURL: URL { dir.appending(path: "manifest.json") }
 
@@ -38,6 +41,7 @@ enum RemoteData {
         guard let base = baseURL else { return [] }
         try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         let remote = try JSONDecoder().decode(Manifest.self, from: try await get(base.appending(path: "manifest.json")))
+        lastGenerated = ISO8601DateFormatter().date(from: remote.generated)
         var applied = (try? JSONDecoder().decode(Manifest.self, from: Data(contentsOf: appliedManifestURL)))?.files ?? [:]
 
         var updated: [String] = []

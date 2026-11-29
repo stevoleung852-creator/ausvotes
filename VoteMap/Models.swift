@@ -110,7 +110,11 @@ struct Seat: Codable, Identifiable {
     /// Live counts only: share of enrolled voters counted, and whether the result is declared.
     let counted: Double?
     let declared: Bool?
+    /// Live counts only: the commission's two-candidate count is between the wrong pair (its leader
+    /// doesn't lead on first preferences either), so nobody is shown as ahead yet.
+    var inDoubt: Bool? = nil
     var id: String { name }
+    var isInDoubt: Bool { inDoubt == true }
     /// Ahead in a count that isn't finished: show "leading" rather than "won".
     var isLeadOnly: Bool { declared == false }
 

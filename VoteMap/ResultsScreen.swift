@@ -6,6 +6,10 @@ struct ResultsScreen: View {
     @Environment(AppState.self) private var app
     @State private var search = ""
     @State private var regionFilter = "All"
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    /// What's open in the right-hand column on wide screens: a seat's name, or "leaders".
+    @State private var picked: String?
+    private var sideBySide: Bool { sizeClass == .regular && !embedded }
 
     var body: some View {
         let election = app.electionID(in: store).flatMap(store.election)
@@ -16,10 +20,8 @@ struct ResultsScreen: View {
                     let now = leaders.last(where: \.isCurrent)
                     let isLatest = election.isProvisional || shown == now
                     Section {
-                        NavigationLink {
-                            List { LeadersSection(jurisdiction: app.jurisdiction, leaders: store.leaders(of: app.jurisdiction)) }
-                                .navigationTitle(app.jurisdiction.leaderTitlePlural)
-                                .navigationBarTitleDisplayMode(.inline)
+                        pickable("leaders") {
+                            leadersList
                         } label: {
                             CurrentLeaderRow(jurisdiction: app.jurisdiction, leader: shown,
                                              context: isLatest ? nil : "after the \(String(election.year)) election",
@@ -51,7 +53,7 @@ struct ResultsScreen: View {
                             }
                         }
                         ForEach(filteredSeats(election)) { seat in
-                            NavigationLink {
+                            pickable(seat.name) {
                                 SeatDetailView(seat: seat, election: election)
                             } label: {
                                 SeatRow(seat: seat)
@@ -75,12 +77,45 @@ struct ResultsScreen: View {
             }
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .topBarLeading) { JurisdictionMenu() } }
-            .onChange(of: app.jurisdiction) { regionFilter = "All" }
+            .onChange(of: app.jurisdiction) { regionFilter = "All"; picked = nil }
+            .onChange(of: election?.id) { if picked != "leaders" { picked = nil } }
             .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
         } detail: {
-            // Shown in the right-hand column on wide screens (iPhone Duo open, iPad) until a seat is picked.
-            ContentUnavailableView("Pick an electorate", systemImage: "list.bullet.rectangle",
-                                   description: Text("Candidates, preferences and history appear here."))
+            // Right-hand column on wide screens (iPhone Duo open, iPad).
+            if picked == "leaders" {
+                NavigationStack { leadersList }
+            } else if let election, let name = picked, let seat = election.seats.first(where: { $0.name == name }) {
+                NavigationStack { SeatDetailView(seat: seat, election: election) }.id("\(election.id)-\(name)")
+            } else {
+                ContentUnavailableView("Pick an electorate", systemImage: "list.bullet.rectangle",
+                                       description: Text("Candidates, preferences and history appear here."))
+            }
+        }
+    }
+
+    private var leadersList: some View {
+        List { LeadersSection(jurisdiction: app.jurisdiction, leaders: store.leaders(of: app.jurisdiction)) }
+            .navigationTitle(app.jurisdiction.leaderTitlePlural)
+            .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Side by side: a row that opens in the right-hand column, marked in soft grey (the system's selection is
+    /// solid blue on iPad). Otherwise an ordinary link that pushes.
+    @ViewBuilder
+    private func pickable<D: View, L: View>(_ id: String, @ViewBuilder destination: () -> D, @ViewBuilder label: () -> L) -> some View {
+        if sideBySide {
+            Button { picked = id } label: {
+                HStack {
+                    label()
+                    Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                }
+                .contentShape(.rect)
+            }
+            .buttonStyle(.plain)
+            .listRowBackground(picked == id ? Color(.systemGray4) : Color(.secondarySystemGroupedBackground))
+            .accessibilityAddTraits(picked == id ? .isSelected : [])
+        } else {
+            NavigationLink { destination() } label: { label() }
         }
     }
 
@@ -104,8 +139,14 @@ struct SeatRow: View {
             RoundedRectangle(cornerRadius: 3).fill(seat.winner?.party.color ?? .gray).frame(width: 6, height: 34)
             VStack(alignment: .leading, spacing: 2) {
                 Text(seat.name).font(.subheadline.weight(.semibold))
-                Text("\(seat.winner?.name ?? "—") · \(seat.winner?.partyName ?? "")\(seat.isLeadOnly ? " · leading" : "")")
-                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                Group {
+                    if seat.isInDoubt {
+                        Text("In doubt · \(seat.candidates.prefix(2).map { $0.party.shortName }.joined(separator: " v ")) on first preferences")
+                    } else {
+                        Text("\(seat.winner?.name ?? "—") · \(seat.winner?.partyName ?? "")\(seat.isLeadOnly ? " · leading" : "")")
+                    }
+                }
+                .font(.caption).foregroundStyle(.secondary).lineLimit(1)
             }
             Spacer()
             if let m = seat.margin {

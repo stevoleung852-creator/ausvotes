@@ -39,7 +39,9 @@ struct SeatDetailView: View {
             }
 
             if seat.tcp.count == 2 {
-                Section("Two-candidate preferred") { TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1]) }
+                Section(seat.isInDoubt ? "Two-candidate count (not the leading pair)" : "Two-candidate preferred") {
+                    TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1])
+                }
             }
 
             // Multi-member electorates have several candidates per party: add up each party's votes.
@@ -89,10 +91,22 @@ struct SeatDetailView: View {
         .navigationBarTitleDisplayMode(.inline)
     }
 
+    /// Why nobody is shown as ahead: the commission's two-candidate count is between the wrong pair.
+    private var inDoubtNote: String {
+        let top = seat.candidates.prefix(2).map { "\($0.name) (\($0.party.shortName))" }
+        let pair = seat.tcp.map { $0.party.shortName }.joined(separator: " v ")
+        return "The VEC chose its two-candidate count (\(pair)) before polling day, but \(top.joined(separator: " and ")) "
+            + "lead on first preferences. Preferences will decide it once the VEC counts the right two candidates."
+    }
+
     @ViewBuilder
     private func header(_ history: [(ElectionInfo, Seat)]) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             Text("\(seat.region) · \(election.title)").font(.caption).foregroundStyle(.secondary)
+            if seat.isInDoubt {
+                Text("In doubt").font(.title3.bold())
+                Text(inDoubtNote).font(.subheadline).foregroundStyle(.secondary)
+            }
             if let w = seat.winner {
                 // Photos are of federal members, so only look them up for federal elections.
                 let photo = election.jurisdiction == .federal ? store.photos.photo(for: w.name) : nil

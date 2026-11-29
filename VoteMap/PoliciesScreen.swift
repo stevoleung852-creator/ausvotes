@@ -185,6 +185,8 @@ struct PoliciesScreen: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     @AppStorage(ReadPolicies.key) private var readRaw = ""
     @AppStorage("policies.hideRead") private var hideRead = false
+    /// The policy open in the right-hand column on wide screens.
+    @State private var selectedPolicy: Int?
 
     private var data: PolicyData? { store.policyData }
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
@@ -212,17 +214,24 @@ struct PoliciesScreen: View {
                         }
                         Section {
                             ForEach(filtered(data)) { policy in
-                                NavigationLink {
-                                    // Side by side, the detail column needs its own stack so a member's
-                                    // profile opens on top of the policy (with Back) instead of replacing it.
-                                    if sizeClass == .regular && !embedded {
-                                        NavigationStack { PolicyDetailView(policy: policy, data: data) }
-                                    } else {
-                                        PolicyDetailView(policy: policy, data: data)
+                                let row = PolicyRow(policy: policy, focusParty: focusParty,
+                                                    isRead: ReadPolicies.ids(readRaw).contains(policy.id))
+                                if sizeClass == .regular && !embedded {
+                                    // Side by side (iPad, unfolded Duo): open it in the right-hand column and mark
+                                    // the row in soft grey ourselves; the system's selection is solid blue on iPad.
+                                    Button { selectedPolicy = policy.id } label: {
+                                        HStack {
+                                            row
+                                            Image(systemName: "chevron.right").font(.caption.weight(.semibold))
+                                                .foregroundStyle(.tertiary)
+                                        }
+                                        .contentShape(.rect)
                                     }
-                                } label: {
-                                    PolicyRow(policy: policy, focusParty: focusParty,
-                                              isRead: ReadPolicies.ids(readRaw).contains(policy.id))
+                                    .buttonStyle(.plain)
+                                    .listRowBackground(selectedPolicy == policy.id ? Color(.systemGray4) : Color(.secondarySystemGroupedBackground))
+                                    .accessibilityAddTraits(selectedPolicy == policy.id ? .isSelected : [])
+                                } else {
+                                    NavigationLink { PolicyDetailView(policy: policy, data: data) } label: { row }
                                 }
                             }
                         } header: {
@@ -284,9 +293,15 @@ struct PoliciesScreen: View {
                 }
             }
         } detail: {
-            // Shown in the right-hand column on wide screens (iPhone Duo open, iPad) until a policy is picked.
-            ContentUnavailableView("Pick a policy", systemImage: "checklist",
-                                   description: Text("See how each party and member voted."))
+            // Right-hand column on wide screens (iPhone Duo open, iPad). Its own stack, so a member's profile
+            // opens on top of the policy (with Back) instead of replacing it.
+            if let data, let id = selectedPolicy, let policy = data.policies.first(where: { $0.id == id }) {
+                NavigationStack { PolicyDetailView(policy: policy, data: data) }
+                    .id(id)
+            } else {
+                ContentUnavailableView("Pick a policy", systemImage: "checklist",
+                                       description: Text("See how each party and member voted."))
+            }
         }
     }
 

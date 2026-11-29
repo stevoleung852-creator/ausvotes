@@ -394,6 +394,16 @@ def parse_vec_district(page, prev_shares):
     declared = declared_box and "will display here" not in declared_box.group(1)
     seat["declared"] = bool(declared)
     lead = seat["tcp"][0] if seat["tcp"] else (seat["candidates"][0] if seat["candidates"] else None)
+    # The VEC picks each district's two finalists before polling day. When the count shows a different
+    # top two, its two-candidate count is between the wrong pair: trust it only if its leader also leads
+    # on first preferences; otherwise the seat is in doubt until the VEC recounts the right pair.
+    if not declared and len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
+        pair = {c["name"] for c in seat["tcp"]}
+        top2 = {c["name"] for c in seat["candidates"][:2]}
+        if pair != top2 and seat["tcp"][0]["name"] != seat["candidates"][0]["name"]:
+            lead = None
+            seat["inDoubt"] = True
+            seat.pop("margin", None)
     if declared:
         dname = _text(declared_box.group(1))
         lead = next((c for c in seat["candidates"] if c["name"].lower() in dname.lower()

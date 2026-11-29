@@ -244,11 +244,19 @@ final class DataStore {
         defer { liveLog.info("refresh end \(id, privacy: .public) status=\(String(describing: self.liveStatus[id]), privacy: .public)") }
         do {
             let fresh: Election
+            // One server fetch from the VEC serves every user; the app just downloads the result.
+            // GitHub sometimes delays the scheduled rebuild by hours, so when the server's copy is more
+            // than 25 minutes old the app reads the VEC itself.
+            var serverCopy: Election?
             if RemoteData.isConfigured {
-                // One server fetch from the VEC serves every user; the app just downloads the result.
-                try await RemoteData.sync(["\(id).json"])
-                guard let url = RemoteData.cachedFile("\(id).json") else { throw LiveResultsError.unavailable }
-                fresh = try JSONDecoder().decode(Election.self, from: Data(contentsOf: url))
+                try? await RemoteData.sync(["\(id).json"])
+                if let generated = RemoteData.lastGenerated, Date.now.timeIntervalSince(generated) < 25 * 60,
+                   let url = RemoteData.cachedFile("\(id).json") {
+                    serverCopy = try? JSONDecoder().decode(Election.self, from: Data(contentsOf: url))
+                }
+            }
+            if let serverCopy {
+                fresh = serverCopy
             } else {
                 fresh = try await LiveResults.fetch(source, base: base, previous: election(source.previousElectionID))
             }

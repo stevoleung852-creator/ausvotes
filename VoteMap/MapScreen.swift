@@ -258,6 +258,13 @@ struct MapScreen: View {
                                     Text("\(t.party.name) \(t.seats)").font(.caption.weight(.medium))
                                 }
                             }
+                            let doubt = election.seats.filter(\.isInDoubt).count
+                            if doubt > 0 {
+                                HStack(spacing: 4) {
+                                    RoundedRectangle(cornerRadius: 2).fill(.gray).frame(width: 12, height: 12)
+                                    Text("In doubt \(doubt)").font(.caption.weight(.medium))
+                                }
+                            }
                         }
                         .padding(.horizontal, 12)
                     }
