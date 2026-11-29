@@ -8,12 +8,31 @@ struct PressAndHoldSelection<X: Plottable>: ViewModifier {
     @Binding var selection: X?
     /// Where the current selection was made, so a second tap on the same spot can clear it.
     @State private var lastX: CGFloat?
+    /// True while the readout follows a mouse or trackpad pointer (iPad), so it can hide when the pointer leaves.
+    @State private var fromHover = false
 
     func body(content: Content) -> some View {
         content.chartOverlay { proxy in
             GeometryReader { geo in
                 Rectangle().fill(.clear).contentShape(Rectangle())
+                    // Mouse or trackpad (iPad): the readout follows the pointer; a click pins it.
+                    .onContinuousHover(coordinateSpace: .local) { phase in
+                        switch phase {
+                        case .active(let location):
+                            if selection == nil || fromHover {
+                                fromHover = true
+                                select(at: location, proxy: proxy, geo: geo)
+                            }
+                        case .ended:
+                            if fromHover { selection = nil; lastX = nil; fromHover = false }
+                        }
+                    }
                     .onTapGesture(coordinateSpace: .local) { location in
+                        if fromHover {   // click while hovering: keep this point shown
+                            fromHover = false
+                            select(at: location, proxy: proxy, geo: geo)
+                            return
+                        }
                         if selection != nil, let last = lastX, abs(location.x - last) < 14 {
                             selection = nil
                             lastX = nil
@@ -26,12 +45,13 @@ struct PressAndHoldSelection<X: Plottable>: ViewModifier {
                             .sequenced(before: DragGesture(minimumDistance: 0, coordinateSpace: .local))
                             .onChanged { value in
                                 guard case .second(true, let drag?) = value else { return }
+                                fromHover = false
                                 select(at: drag.location, proxy: proxy, geo: geo)
                             }
                     )
             }
         }
-        .sensoryFeedback(.selection, trigger: selection.map { "\($0)" })
+        .sensoryFeedback(.selection, trigger: fromHover ? nil : selection.map { "\($0)" })
     }
 
     private func select(at location: CGPoint, proxy: ChartProxy, geo: GeometryProxy) {
@@ -83,7 +103,7 @@ struct ReadoutRow: View {
 /// Hint line under charts that support press-and-hold.
 struct PressHint: View {
     var body: some View {
-        Label("Tap the chart for exact numbers, or press and slide", systemImage: "hand.point.up.left")
+        Label("Tap or point at the chart for exact numbers, or press and slide", systemImage: "hand.point.up.left")
             .font(.caption2).foregroundStyle(.secondary)
     }
 }

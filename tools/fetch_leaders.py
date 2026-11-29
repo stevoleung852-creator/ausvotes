@@ -25,10 +25,11 @@ OFFICES = {   # Wikidata item(s) for each office
     "sa": ["Q27230596", "Q676357"], "tas": ["Q13527933", "Q572852"], "act": ["Q493649"], "nt": ["Q1072341"],
 }
 QUERY = """
-SELECT ?office ?person ?personLabel ?start ?end ?party ?partyLabel ?pStart ?pEnd WHERE {
+SELECT ?office ?person ?personLabel ?start ?end ?party ?partyLabel ?pStart ?pEnd ?img WHERE {
   VALUES ?office { %s }
   ?person p:P39 ?st . ?st ps:P39 ?office .
   OPTIONAL { ?st pq:P580 ?start } OPTIONAL { ?st pq:P582 ?end }
+  OPTIONAL { ?person wdt:P18 ?img }
   OPTIONAL { ?person p:P102 ?ps . ?ps ps:P102 ?party .
              OPTIONAL { ?ps pq:P580 ?pStart } OPTIONAL { ?ps pq:P582 ?pEnd } }
   FILTER(!BOUND(?end) || ?end >= "%sT00:00:00Z"^^xsd:dateTime)
@@ -73,7 +74,10 @@ def main():
         start, end = g("start")[:10], g("end")[:10]
         if not start:
             continue
-        t = terms.setdefault((j, g("person"), start), {"name": g("personLabel"), "start": start, "end": end, "parties": []})
+        t = terms.setdefault((j, g("person"), start), {"name": g("personLabel"), "start": start, "end": end, "parties": [],
+                                                       "qid": g("person").rsplit("/", 1)[1], "img": ""})
+        if g("img") and not t["img"]:
+            t["img"] = urllib.parse.unquote(g("img").rsplit("/", 1)[1])
         if g("partyLabel") and party_key(g("partyLabel")):
             t["parties"].append((g("partyLabel"), g("pStart")[:10], g("pEnd")[:10]))
 
@@ -85,7 +89,7 @@ def main():
         # Prefer a state division's name ("Liberal Party of Australia (Victorian Division)") over the federal one.
         label = max(fits, key=lambda p: len(p[0]))[0] if fits else ""
         doc[j].append({"name": t["name"], "party": party_key(label) or "OTH", "partyName": label,
-                       "start": t["start"], "end": t["end"]})
+                       "start": t["start"], "end": t["end"], "qid": t["qid"], "img": t["img"]})
     for j in doc:
         doc[j].sort(key=lambda t: t["start"])
         # A few people hold the office twice (Rudd): keep both terms, drop exact duplicates.

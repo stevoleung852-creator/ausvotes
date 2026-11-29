@@ -2,6 +2,17 @@ import SwiftUI
 
 // MARK: - Data (built by tools/build_data.py from They Vote For You)
 
+/// Policies the person has marked as read, kept on this device ("12,45,301").
+enum ReadPolicies {
+    static let key = "policies.read"
+    static func ids(_ raw: String) -> Set<Int> { Set(raw.split(separator: ",").compactMap { Int($0) }) }
+    static func toggle(_ id: Int, in raw: String) -> String {
+        var s = ids(raw)
+        if s.contains(id) { s.remove(id) } else { s.insert(id) }
+        return s.sorted().map(String.init).joined(separator: ",")
+    }
+}
+
 struct PolicyData: Codable {
     let source: String
     let sourceURL: String
@@ -172,6 +183,8 @@ struct PoliciesScreen: View {
     @State private var sort: PolicySort = .recent
     @State private var year: Int?
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @AppStorage(ReadPolicies.key) private var readRaw = ""
+    @AppStorage("policies.hideRead") private var hideRead = false
 
     private var data: PolicyData? { store.policyData }
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
@@ -208,7 +221,8 @@ struct PoliciesScreen: View {
                                         PolicyDetailView(policy: policy, data: data)
                                     }
                                 } label: {
-                                    PolicyRow(policy: policy, focusParty: focusParty)
+                                    PolicyRow(policy: policy, focusParty: focusParty,
+                                              isRead: ReadPolicies.ids(readRaw).contains(policy.id))
                                 }
                             }
                         } header: {
@@ -218,6 +232,8 @@ struct PoliciesScreen: View {
                             Text("Federal Parliament voting records from \(data.source), updated \(data.fetched). Current members only.")
                         }
                     }
+                    // Card style everywhere: on iPad the sidebar style fills the selected row with solid blue.
+                    .listStyle(.insetGrouped)
                     .searchable(text: $search, prompt: "Search policies")
                 } else if !store.policiesLoaded {
                     ProgressView("Loading voting records…")
@@ -246,6 +262,7 @@ struct PoliciesScreen: View {
                             ForEach(years, id: \.self) { Text(String($0)).tag(Int?.some($0)) }
                         }
                         .pickerStyle(.menu)
+                        Toggle("Hide policies I've read", isOn: $hideRead)
                     } label: {
                         Label(year.map { "Sort · \(String($0))" } ?? "Sort", systemImage: "arrow.up.arrow.down")
                             .labelStyle(.titleAndIcon)
@@ -284,6 +301,10 @@ struct PoliciesScreen: View {
         }
         if let y = year {
             list = list.filter { $0.voteYears?.contains(y) ?? false }
+        }
+        if hideRead {
+            let read = ReadPolicies.ids(readRaw)
+            list = list.filter { !read.contains($0.id) }
         }
         switch sort {
         case .recent: list.sort { ($0.lastVote ?? "", $1.name) > ($1.lastVote ?? "", $0.name) }
@@ -365,6 +386,7 @@ struct SplitBar: View {
 private struct PolicyRow: View {
     let policy: Policy
     let focusParty: Party?
+    var isRead = false
 
     /// "Voted on 2011–2021 · last 18 Mar 2021"
     private var voteRange: String {
@@ -379,8 +401,15 @@ private struct PolicyRow: View {
     var body: some View {
         HStack(alignment: .center, spacing: 10) {
             VStack(alignment: .leading, spacing: 3) {
-                Text(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
-                    .font(.subheadline.weight(.semibold))
+                HStack(alignment: .firstTextBaseline, spacing: 5) {
+                    if isRead {
+                        Image(systemName: "checkmark.circle.fill").foregroundStyle(.green).font(.caption)
+                            .accessibilityLabel("Read")
+                    }
+                    Text(policy.name.prefix(1).uppercased() + policy.name.dropFirst())
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(isRead ? .secondary : .primary)
+                }
                 if let last = policy.lastVote, !last.isEmpty {
                     Text(voteRange)
                         .font(.caption2).foregroundStyle(.secondary)
@@ -409,6 +438,8 @@ struct PolicyDetailView: View {
     @State private var expanded: Set<String> = []
     @State private var showAllVotes = false
     @State private var showAssistant = false
+    @AppStorage(ReadPolicies.key) private var readRaw = ""
+    private var isRead: Bool { ReadPolicies.ids(readRaw).contains(policy.id) }
 
     var body: some View {
         List {
@@ -527,6 +558,16 @@ struct PolicyDetailView: View {
         .sheet(isPresented: $showAssistant) { PolicyAssistantView(policy: policy) }
         .navigationTitle(title)
         .toolbar(removing: .title)
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                Button { withAnimation { readRaw = ReadPolicies.toggle(policy.id, in: readRaw) } } label: {
+                    Label(isRead ? "Read" : "Mark as read", systemImage: isRead ? "checkmark.circle.fill" : "checkmark.circle")
+                        .labelStyle(.titleAndIcon)
+                }
+                .tint(isRead ? .green : nil)
+                .accessibilityHint(isRead ? "Marks this policy as not read" : "Marks this policy as read")
+            }
+        }
         .navigationBarTitleDisplayMode(.inline)
     }
 

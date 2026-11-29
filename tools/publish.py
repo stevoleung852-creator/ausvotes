@@ -98,15 +98,15 @@ def main():
         manifest["files"]["policies.json"] = entry
         print(f"policies: {len(pol['policies'])}")
 
+    if "--fetch-policies" in args:   # leaders first: their photos are picked up just below
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_leaders.py")])
+        if r.returncode:
+            print("fetch_leaders.py failed; keeping the previous leaders")
     if "--fetch-policies" in args:
         # Photos are a nice-to-have: if Wikidata or Commons is down, keep the last set rather than fail.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_photos.py")])
         if r.returncode:
             print("fetch_photos.py failed; keeping the previous photos")
-    if "--fetch-policies" in args:   # daily: premiers and prime ministers (Wikidata); keep the last list if it fails
-        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_leaders.py")])
-        if r.returncode:
-            print("fetch_leaders.py failed; keeping the previous leaders")
     leaders = BUNDLED / "leaders.json"
     if leaders.exists():
         data = leaders.read_bytes()

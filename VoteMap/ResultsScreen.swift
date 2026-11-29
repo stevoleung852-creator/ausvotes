@@ -11,14 +11,19 @@ struct ResultsScreen: View {
         let election = app.electionID(in: store).flatMap(store.election)
         SplitRoot(embedded: embedded) {
             List {
-                if let now = store.leaders(of: app.jurisdiction).last(where: \.isCurrent) {
+                let leaders = store.leaders(of: app.jurisdiction)
+                if let election, let shown = leaders.after(election: election.id, date: election.date, provisional: election.isProvisional) {
+                    let now = leaders.last(where: \.isCurrent)
+                    let isLatest = election.isProvisional || shown == now
                     Section {
                         NavigationLink {
                             List { LeadersSection(jurisdiction: app.jurisdiction, leaders: store.leaders(of: app.jurisdiction)) }
                                 .navigationTitle(app.jurisdiction.leaderTitlePlural)
                                 .navigationBarTitleDisplayMode(.inline)
                         } label: {
-                            CurrentLeaderRow(jurisdiction: app.jurisdiction, leader: now)
+                            CurrentLeaderRow(jurisdiction: app.jurisdiction, leader: shown,
+                                             context: isLatest ? nil : "after the \(String(election.year)) election",
+                                             now: isLatest ? nil : now)
                         }
                     }
                 }
@@ -55,6 +60,8 @@ struct ResultsScreen: View {
                     }
                 }
             }
+            // Card style everywhere: on iPad the sidebar style fills the selected row with solid blue.
+            .listStyle(.insetGrouped)
             .searchable(text: $search, prompt: "Search electorate or MP")
             .refreshable {
                 if let id = election?.id, store.isLive(id) { await store.refreshLive(id) }

@@ -1076,7 +1076,7 @@ struct EconSeries: Identifiable {
         "cashRate": .yellow, "mortgage": .orange, "inflation": .pink, "wages": .green, "rents": .purple,
         "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
         "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .orange, "approvals": .mint,
-        "budget": .yellow, "debt": .orange, "aud": .yellow, "trade": .mint, "migration": .yellow, "insolvencies": .orange,
+        "budget": .yellow, "debt": .orange, "aud": .yellow, "trade": .mint, "migration": .cyan, "insolvencies": .orange,
     ]
 
     func value(at d: Date) -> Double? { points.last { $0.date <= d }?.value }
@@ -1118,7 +1118,7 @@ struct EconomyCard: Identifiable, Hashable {
 
     static let all: [EconomyCard] = [
         .init(id: "living", title: "Cost of living", symbol: "cart",
-              series: ["cashRate", "mortgage", "inflation", "wages", "rents"], defaultOn: ["cashRate", "inflation", "wages"]),
+              series: ["cashRate", "mortgage", "inflation", "wages", "rents", "migration"], defaultOn: ["cashRate", "inflation", "wages"]),
         .init(id: "jobs", title: "Jobs", symbol: "briefcase",
               series: ["unemployment", "underemployment", "participation", "employment"], defaultOn: ["unemployment", "underemployment"]),
         .init(id: "growth", title: "Economic growth", symbol: "chart.line.uptrend.xyaxis",

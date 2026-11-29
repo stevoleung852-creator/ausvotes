@@ -189,6 +189,15 @@ def main():
         else:
             matched.setdefault(c["qid"], (c, set()))[1].add(person[0])
 
+    # Premiers, chief ministers and prime ministers since 2005 (leaders.json, from fetch_leaders.py).
+    leaders_file = DATA / "leaders.json"
+    if leaders_file.exists():
+        for terms in json.loads(leaders_file.read_text()).values():
+            for t in terms:
+                if t.get("img") and t.get("qid"):
+                    c = {"qid": t["qid"], "img": t["img"], "label": t["name"]}
+                    matched.setdefault(t["qid"], (c, set()))[1].add(t["name"])
+
     CACHE.mkdir(parents=True, exist_ok=True)
     index_file = CACHE / "index.json"
     cache = json.loads(index_file.read_text()) if index_file.exists() else {}
