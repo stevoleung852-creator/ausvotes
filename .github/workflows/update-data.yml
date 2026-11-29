@@ -84,15 +84,15 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/aph data-raw/legislation
-          git diff --cached --quiet || (git commit -m "New House votes and Acts" && git pull --rebase && git push)
+          git add data-raw/aph data-raw/legislation data-raw/nsw
+          git diff --cached --quiet || (git commit -m "New House votes, NSW votes and Acts" && git pull --rebase && git push)
 
       - name: Commit refreshed voting records
         if: steps.what.outputs.policies != '' || steps.what.outputs.econ != ''
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/tvfy data-raw/aph data-raw/legislation data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/leaders.json
+          git add data-raw/tvfy data-raw/aph data-raw/legislation data-raw/nsw data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/leaders.json
           git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts, MP photos, videos" && git push)
 
       - uses: actions/upload-pages-artifact@v3

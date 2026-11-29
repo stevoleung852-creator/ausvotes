@@ -4,6 +4,7 @@ import SwiftUI
 struct LatestVotesRow: View {
     let count: Int
     let newest: PolicyVote
+    var title = "Latest votes in Parliament"
 
     var body: some View {
         HStack(spacing: 12) {
@@ -12,7 +13,7 @@ struct LatestVotesRow: View {
                 .frame(width: 40, height: 40)
                 .background(Color.indigo.gradient, in: .rect(cornerRadius: 10))
             VStack(alignment: .leading, spacing: 2) {
-                Text("Latest votes in Parliament").font(.headline)
+                Text(title).font(.headline)
                 Text("\(count) votes over six months · newest \(newest.displayDate)")
                     .font(.caption).foregroundStyle(.secondary)
             }
@@ -28,6 +29,7 @@ struct LatestVotesView: View {
     static let selectionID = -1
     let data: PolicyData
     @State private var house: House = .both
+    private var isNSW: Bool { (data.latestVotes ?? []).contains { $0.isState } }
     @State private var search = ""
     @AppStorage("latestVotes.lawsOnly") private var lawsOnly = false
 
@@ -36,9 +38,16 @@ struct LatestVotesView: View {
         var id: String { rawValue }
     }
 
+    private func houseKey(_ h: House) -> String {
+        switch h {
+        case .senate: isNSW ? "council" : "senate"
+        default: isNSW ? "assembly" : "representatives"
+        }
+    }
+
     private var votes: [PolicyVote] {
         (data.latestVotes ?? []).filter { v in
-            (house == .both || v.house == (house == .senate ? "senate" : "representatives"))
+            (house == .both || v.house == houseKey(house))
                 && (!lawsOnly || (v.voteKind?.isAboutLaw ?? false))
                 && (search.isEmpty || v.title.localizedCaseInsensitiveContains(search)
                     || (v.summary ?? "").localizedCaseInsensitiveContains(search))
@@ -50,7 +59,9 @@ struct LatestVotesView: View {
         List {
             Section {
                 Picker("House", selection: $house) {
-                    ForEach(House.allCases) { Text($0.rawValue).tag($0) }
+                    ForEach(House.allCases) { h in
+                        Text(isNSW ? (h == .both ? "Both" : h == .representatives ? "Assembly" : "Council") : h.rawValue).tag(h)
+                    }
                 }
                 .pickerStyle(.segmented)
                 Toggle("Votes on laws only", isOn: $lawsOnly)
@@ -78,12 +89,14 @@ struct LatestVotesView: View {
             }
             Section {
             } footer: {
-                Text("House votes come from Parliament's division records, usually within a day of each sitting. Senate votes come from \(data.source) once it has them, which can take a week or more.")
+                Text(isNSW
+                     ? "From the NSW Parliament's Hansard, usually within a day or two of each sitting. Parties come from Wikidata and the 2023 election; a few members' parties aren't known."
+                     : "House votes come from Parliament's division records, usually within a day of each sitting. Senate votes come from \(data.source) once it has them, which can take a week or more.")
             }
         }
         .listStyle(.insetGrouped)
         .searchable(text: $search, prompt: "Search votes")
-        .navigationTitle("Latest votes")
+        .navigationTitle(isNSW ? "NSW votes" : "Latest votes")
         .navigationBarTitleDisplayMode(.inline)
     }
 }
@@ -109,7 +122,7 @@ private struct LatestVoteRow: View {
                     .padding(.horizontal, 6).padding(.vertical, 2)
                     .background((vote.passed ? Color.green : Color.red).opacity(0.2), in: .capsule)
                     .foregroundStyle(vote.passed ? .green : .red)
-                Text(vote.house == "senate" ? "Senate" : "House").font(.caption).foregroundStyle(.secondary)
+                Text(vote.houseShort).font(.caption).foregroundStyle(.secondary)
                 if vote.becameLaw {
                     HStack(spacing: 3) {
                         Image(systemName: "checkmark.seal.fill")

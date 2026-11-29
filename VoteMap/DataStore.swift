@@ -101,6 +101,9 @@ final class DataStore {
             DataStore.loadNewest("videos.json", as: VideoData.self)
         }.value
         if policyData == nil { policyData = await policies }
+        if nswVotes == nil {
+            nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value
+        }
         policiesLoaded = true
         photos = MemberPhotos(await photoData)
         videos = VideoLibrary(await videoData)
@@ -134,6 +137,8 @@ final class DataStore {
     private(set) var policyData: PolicyData?
     /// False until the bundled voting records have been read (screens show a spinner meanwhile).
     private(set) var policiesLoaded = false
+    /// NSW Parliament votes (its Hansard), in the same shape as the federal data.
+    private(set) var nswVotes: PolicyData?
 
     nonisolated private static func loadPolicies() -> PolicyData? {
         // Whichever copy is newer (the one downloaded from the data site, or the one shipped in the app),
@@ -183,7 +188,10 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "photos.json", "videos.json", "leaders.json"])) ?? []
+        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "photos.json", "videos.json", "leaders.json"])) ?? []
+        if updated.contains("votes-nsw.json") {
+            nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value
+        }
         if updated.contains("leaders.json") {
             leaders = Self.loadNewest("leaders.json", as: [String: [Leader]].self) ?? leaders
         }

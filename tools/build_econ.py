@@ -164,7 +164,8 @@ def insolvencies():
             out[int(r[0][:4])] = int(r[9])
         if r and isinstance(r[0], str) and r[0].startswith("QUARTERLY"):
             break
-    ws = openpyxl.load_workbook(RAW / "asic_series1.xlsx", read_only=True, data_only=True)["1"]
+    wb_current = openpyxl.load_workbook(RAW / "asic_series1.xlsx", read_only=True, data_only=True)
+    ws = wb_current["1"]
     # Drop leading empty columns so each row starts with its label.
     raw = [r for r in ws.iter_rows(values_only=True) if r and any(c is not None for c in r)]
     first = min(next(i for i, c in enumerate(r) if c is not None) for r in raw)
@@ -190,7 +191,42 @@ def insolvencies():
         if partial and partial[0] == y:
             item["partialMonths"] = partial[1]
         years.append(item)
-    return {"years": years}
+    return {"years": years, "byIndustry": breakdown(wb_current, "1.2"), "byState": breakdown(wb_current, "1.3")}
+
+
+MONTHS = ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"]
+
+
+def breakdown(wb, sheet):
+    """ASIC table 1.2 (industry) or 1.3 (state): companies entering external administration for the first time,
+    per category, by financial year and by month (published from July 2021). The newest month is dropped when
+    it's only part-way through (ASIC publishes to a day like the 8th)."""
+    rows = [r for r in wb[sheet].iter_rows(values_only=True) if r and any(c is not None for c in r)]
+    hdr = next(r for r in rows if len(r) > 5 and isinstance(r[4], str) and "month" in r[4].lower()
+               and isinstance(r[5], str))
+    cols = [(i, re.sub(r"\s+", " ", c).strip()) for i, c in enumerate(hdr) if i >= 5 and isinstance(c, str)
+            and c.strip() not in ("Total", "Grand Total", "Unknown", "Australia")]
+    fys, months = [], []
+    for r in rows:
+        label = r[1] if isinstance(r[1], str) else ""
+        if re.fullmatch(r"\d{4}-\d{4} Total", label):
+            fys.append((label[:9], {name: int(r[i] or 0) for i, name in cols}))
+        elif re.fullmatch(r"\d{4}-\d{4}", label) and r[4] in MONTHS:
+            y = int(label[:4]) + (1 if MONTHS.index(r[4]) >= 6 else 0)
+            months.append((f"{y}-{MONTHS.index(r[4]) % 12 + 7 if MONTHS.index(r[4]) < 6 else MONTHS.index(r[4]) - 5:02d}",
+                           {name: int(r[i] or 0) for i, name in cols}))
+    data_to = next((c for r in rows[:4] for c in r if isinstance(c, str) and "published to" in c), "")
+    m = re.search(r"published to (\d+) (\w+) (\d{4})", data_to)
+    if m and int(m.group(1)) < 28 and months:
+        months = months[:-1]
+    full = [fy for fy in fys if not (months and fy is fys[-1] and not months[-1][0].endswith("-06"))]
+    return {
+        "fys": [f"{fy[2:4]}-{fy[7:9]}" for fy, _ in fys],
+        "completeFYs": len(full),
+        "months": [mo for mo, _ in months],
+        "rows": sorted(({"name": name, "fy": [v[name] for _, v in fys], "monthly": [v[name] for _, v in months]}
+                        for _, name in cols), key=lambda row: -row["fy"][len(full) - 1] if full else 0),
+    }
 
 
 def rba_only():

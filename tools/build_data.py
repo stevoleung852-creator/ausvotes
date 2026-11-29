@@ -72,7 +72,7 @@ def title_name(given, surname):
     sur = " ".join(p.capitalize() if not p.startswith("MC") else "Mc" + p[2:].capitalize()
                    for p in surname.split(" "))
     sur = "-".join(w[:1].upper() + w[1:] for w in sur.split("-"))
-    sur = re.sub(r"O'(\w)", lambda m: "O'" + m.group(1).upper(), sur)
+    sur = re.sub(r"([A-Z])'(\w)", lambda m: m.group(1) + "'" + m.group(2).upper(), sur)
     return f"{given} {sur}".strip()
 
 
@@ -771,6 +771,86 @@ def add_kind_and_bills(row, title, question, bills):
         row["bills"] = out
 
 
+NSW_DIR = RAW / "nsw"
+
+
+def nsw_party(label):
+    """Wikidata party label -> (key, name), e.g. 'Greens New South Wales' -> ('GRN', 'Greens')."""
+    l = (label or "").lower()
+    if not l:
+        return "", ""
+    if "independent" in l:
+        return "IND", "Independent"
+    for word, key in (("labor", "ALP"), ("green", "GRN"), ("one nation", "ONP"), ("national party", "NAT"),
+                      ("nationals", "NAT"), ("liberal", "LIB")):
+        if word in l:
+            return key, ""
+    return "OTH", re.sub(r"\s*\(.*\)$", "", label)
+
+
+def build_nsw_votes():
+    """NSW Parliament votes (data-raw/nsw, saved by tools/fetch_nsw_divisions.py), shaped like policies.json
+    (people, latestVotes, divisionVotes) so the app shows them with the same screens."""
+    f, mf = NSW_DIR / "divisions.json", NSW_DIR / "members.json"
+    if not f.exists() or not mf.exists():
+        return None
+    cache, members = json.loads(f.read_text()), json.loads(mf.read_text())
+    # Assembly members without a party on Wikidata: the party that won their electorate in 2023.
+    seat_party = {}
+    nsw23 = OUT / "nsw-2023.json"
+    if nsw23.exists():
+        for s in json.loads(nsw23.read_text())["seats"]:
+            if s.get("winner"):
+                seat_party[s["name"].lower()] = (s["winner"]["party"], s["winner"]["partyName"])
+    people, index = [], {}
+    for mid, m in sorted(members.items(), key=lambda kv: kv[1]["name"]):
+        key, pname = nsw_party(m.get("party"))
+        if not key and m["house"] == "assembly":
+            key, pname = seat_party.get(m["electorate"].lower(), ("", ""))
+            if key not in ("OTH",):
+                pname = ""
+        raw = re.sub(r"^The Hon\.\s*", "", m["name"])
+        title, _, rest = raw.partition(" ") if re.match(r"^(Mr|Mrs|Ms|Miss|Dr)\b", raw) else ("", "", raw)
+        rest = re.sub(r"^Dr\s+", "", rest)
+        given, _, surname = rest.rpartition(" ")
+        name = title_name(given.title(), surname.upper()) if given else rest.title()
+        index[mid] = len(people)
+        people.append({"name": name, "party": key or "OTH", "partyName": pname if key else "Party not known",
+                       "electorate": m["electorate"] or "New South Wales",
+                       "house": "assembly" if m["house"] == "assembly" else "council"})
+    rows, lists = [], {}
+    for day in cache["days"].values():
+        for d in day["divisions"]:
+            house = "assembly" if d["chamber"] == "Legislative Assembly" else "council"
+            title = d["title"] + (f" — {d['stage']}" if d["stage"] and d["stage"] not in d["title"] else "")
+            if d["section"] and d["section"] not in ("Bills",) and d["section"] != d["title"]:
+                title = f"{d['section']} — {title}"
+            question = d["question"]
+            voters = []
+            for vote, ids in (("a", d["ayes"]), ("n", d["noes"])):
+                for mid in ids:
+                    i = index.get(mid)
+                    if i is None:
+                        continue
+                    p = people[i]
+                    group = p["partyName"] if p["party"] == "OTH" else p["party"]
+                    voters.append((i, p["name"], p["party"], p["partyName"], p["electorate"], vote, group))
+            if not voters:
+                continue
+            row = {"date": d["date"], "title": title, "house": house, "number": d["number"], "time": "",
+                   "passed": len(d["ayes"]) > len(d["noes"]), "mover": "", "moverParty": "", "moverPartyName": "",
+                   "summary": question, "policies": [], "source": "nsw", "hansard": day["toc"],
+                   "kind": vote_kind(f"{d['section']} — {d['title']} — {d['stage']}", question)}
+            if d["section"] == "Bills" and row["kind"] == "motion":
+                row["kind"] = "bill"
+            lists[f"{house}-{d['date']}-{d['number']}"] = vote_lists(voters)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r["number"]), reverse=True)
+    newest = rows[0]["date"] if rows else ""
+    return {"source": "NSW Parliament Hansard (CC BY 4.0)", "sourceURL": "https://www.parliament.nsw.gov.au/hansard",
+            "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
+
+
 APH_DIR = RAW / "aph"
 APH_PARTY = {   # Parliament's divisions service spells some parties differently from They Vote For You
     "Liberal Party of Australia": "LIB", "Liberal National Party of Queensland": "LNP", "The Nationals": "NAT",
@@ -927,6 +1007,10 @@ def main():
     if pol:
         (OUT / "policies.json").write_text(json.dumps(pol, separators=(",", ":"), ensure_ascii=False))
         print(f"policies: {len(pol['policies'])} policies, {len(pol['people'])} MPs and senators")
+    nsw = build_nsw_votes()
+    if nsw:
+        (OUT / "votes-nsw.json").write_text(json.dumps(nsw, separators=(",", ":"), ensure_ascii=False))
+        print(f"NSW votes: {len(nsw['latestVotes'])} divisions, {len(nsw['people'])} members")
 
     # ---- sanity report
     ok = True

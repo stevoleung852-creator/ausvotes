@@ -129,6 +129,8 @@ struct PolicyVote: Codable, Identifiable {
     /// Latest votes only: what kind of vote it was (see VoteKind) and the bills it was about.
     var kind: String? = nil
     var bills: [VoteBill]? = nil
+    /// NSW votes: the Hansard document for that sitting day.
+    var hansard: String? = nil
     var id: String { "\(house)-\(date)-\(number)" }
     var isFromAPH: Bool { source == "aph" }
 
@@ -139,8 +141,25 @@ struct PolicyVote: Codable, Identifiable {
         if let p = party, p != .OTH, p != .IND { return p.name }
         return moverPartyName
     }
+    /// "House", "Senate", "Assembly", "Council".
+    var houseShort: String {
+        switch house { case "senate": "Senate"; case "assembly": "Assembly"; case "council": "Council"; default: "House" }
+    }
+    var houseName: String {
+        switch house {
+        case "senate": "Senate"
+        case "assembly": "NSW Legislative Assembly"
+        case "council": "NSW Legislative Council"
+        default: "House of Representatives"
+        }
+    }
+    var isState: Bool { source == "nsw" }
+
     var url: URL? {
-        isFromAPH ? URL(string: "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions")
+        if source == "nsw", let h = hansard {
+            return URL(string: "https://www.parliament.nsw.gov.au/Hansard/Pages/HansardResult.aspx#/docid/'\(h)'")
+        }
+        return isFromAPH ? URL(string: "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions")
                   : URL(string: "https://theyvoteforyou.org.au/divisions/\(house)/\(date)/\(number)")
     }
     var displayDate: String {
@@ -199,6 +218,11 @@ struct PoliciesScreen: View {
     @AppStorage("policies.hideRead") private var hideRead = false
     /// The policy open in the right-hand column on wide screens.
     @State private var selectedPolicy: Int?
+    /// Which parliament's votes to show (Jurisdiction raw value).
+    @AppStorage("policies.parliament") private var parliamentRaw = Jurisdiction.federal.rawValue
+    private var parliament: Jurisdiction { Jurisdiction(rawValue: parliamentRaw) ?? .federal }
+    /// Data for the "Latest votes" list of the chosen parliament.
+    private var votesData: PolicyData? { parliament == .nsw ? store.nswVotes : data }
 
     private var data: PolicyData? { store.policyData }
     private let partyChoices: [Party] = [.ALP, .LIB, .NAT, .LNP, .GRN, .IND, .ONP]
@@ -208,7 +232,12 @@ struct PoliciesScreen: View {
             Group {
                 if let data {
                     List {
-                        if focusParty != nil || year != nil {
+                        ParliamentPicker(selection: $parliamentRaw)
+                        if parliament != .federal {
+                            StateVotesSections(parliament: parliament, data: store.nswVotes, embedded: embedded,
+                                               selected: $selectedPolicy)
+                        }
+                        if parliament == .federal, focusParty != nil || year != nil {
                             Section {
                                 if let p = focusParty {
                                     Text("How \(p.name) MPs and senators voted on each policy. Green means mostly for, red mostly against.")
@@ -224,7 +253,7 @@ struct PoliciesScreen: View {
                                 }
                             }
                         }
-                        if search.isEmpty, focusParty == nil, year == nil, let latest = data.latestVotes, let newest = latest.first {
+                        if parliament == .federal, search.isEmpty, focusParty == nil, year == nil, let latest = data.latestVotes, let newest = latest.first {
                             Section {
                                 let label = LatestVotesRow(count: latest.count, newest: newest)
                                 if sizeClass == .regular && !embedded {
@@ -243,6 +272,7 @@ struct PoliciesScreen: View {
                                 }
                             }
                         }
+                        if parliament == .federal {
                         Section {
                             ForEach(filtered(data)) { policy in
                                 let row = PolicyRow(policy: policy, focusParty: focusParty,
@@ -271,6 +301,7 @@ struct PoliciesScreen: View {
                         } footer: {
                             Text("Federal Parliament voting records from \(data.source), updated \(data.fetched). Current members only.")
                         }
+                        }
                     }
                     // Card style everywhere: on iPad the sidebar style fills the selected row with solid blue.
                     .listStyle(.insetGrouped)
@@ -287,9 +318,11 @@ struct PoliciesScreen: View {
             .navigationTitle("Policies")
             .navigationBarTitleDisplayMode(.inline)
             .onChange(of: focusParty) { _, p in if p == nil && sort == .support { sort = .recent } }
+            .onChange(of: parliamentRaw) { selectedPolicy = nil; search = "" }
             // Wide enough on big screens (iPhone Duo open, iPad) for the title and both buttons.
             .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
             .toolbar {
+                if parliament == .federal {
                 ToolbarItem(placement: .topBarLeading) {
                     Menu {
                         Picker("Sort", selection: $sort) {
@@ -322,13 +355,14 @@ struct PoliciesScreen: View {
                         }
                     }
                 }
+                }
             }
         } detail: {
             // Right-hand column on wide screens (iPhone Duo open, iPad). Its own stack, so a member's profile
             // opens on top of the policy (with Back) instead of replacing it.
-            if let data, selectedPolicy == LatestVotesView.selectionID {
-                NavigationStack { LatestVotesView(data: data) }
-                    .id(LatestVotesView.selectionID)
+            if let votesData, selectedPolicy == LatestVotesView.selectionID {
+                NavigationStack { LatestVotesView(data: votesData) }
+                    .id("\(LatestVotesView.selectionID)-\(parliamentRaw)")
             } else if let data, let id = selectedPolicy, let policy = data.policies.first(where: { $0.id == id }) {
                 NavigationStack { PolicyDetailView(policy: policy, data: data) }
                     .id(id)
@@ -801,7 +835,7 @@ private struct PolicyVoteRow: View {
     private var content: some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(vote.title).font(.subheadline).foregroundStyle(.primary).lineLimit(3)
-            Text("\(vote.displayDate) · \(vote.house == "senate" ? "Senate" : "House") · \(vote.passed ? "Passed" : "Failed")")
+            Text("\(vote.displayDate) · \(vote.houseShort) · \(vote.passed ? "Passed" : "Failed")")
                 .font(.caption).foregroundStyle(.secondary)
             if !vote.mover.isEmpty || vote.moverPartyName == "Government" {
                 HStack(spacing: 5) {
@@ -823,4 +857,87 @@ extension Color {
     /// Background for the row whose page is open beside the list (iPad, open Duo). Lighter than the card in
     /// dark mode and darker in light mode, so it always stands out instead of sinking into the sidebar.
     static let selectedRow = Color(UIColor { $0.userInterfaceStyle == .dark ? .systemGray2 : .systemGray4 })
+}
+
+// MARK: - Parliaments
+
+/// Choose which parliament's votes to show: Federal, or a state or territory.
+private struct ParliamentPicker: View {
+    @Binding var selection: String
+    var body: some View {
+        Section {
+            Picker(selection: $selection) {
+                ForEach(Jurisdiction.allCases) { j in
+                    Text(j.label).tag(j.rawValue)
+                }
+            } label: {
+                Label("Parliament", systemImage: "building.columns")
+            }
+            .pickerStyle(.menu)
+        }
+    }
+}
+
+/// A state or territory parliament: NSW's latest votes, or for the others why there's nothing yet.
+private struct StateVotesSections: View {
+    let parliament: Jurisdiction
+    let data: PolicyData?
+    let embedded: Bool
+    @Binding var selected: Int?
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    var body: some View {
+        if parliament == .nsw, let data, let latest = data.latestVotes, let newest = latest.first {
+            Section {
+                let label = LatestVotesRow(count: latest.count, newest: newest, title: "Latest votes in NSW Parliament")
+                if sizeClass == .regular && !embedded {
+                    Button { selected = LatestVotesView.selectionID } label: {
+                        HStack {
+                            label
+                            Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                        }
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .listRowBackground(selected == LatestVotesView.selectionID ? Color.selectedRow : nil)
+                } else {
+                    NavigationLink { LatestVotesView(data: data) } label: { label }
+                }
+            } footer: {
+                Text("Every recorded vote in the Legislative Assembly and Legislative Council, from the NSW Parliament's Hansard. Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally.")
+            }
+        } else {
+            Section {
+                VStack(alignment: .leading, spacing: 8) {
+                    Label("Not available yet", systemImage: "clock").font(.headline)
+                    Text("The \(parliament.label) Parliament doesn't publish its votes in a form the app can read automatically yet, so they can't be shown here. You can read its records on its own website.")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.vertical, 4)
+                if let url = parliament.parliamentURL {
+                    Link(destination: url) {
+                        Label("\(parliament.label) Parliament Hansard", systemImage: "arrow.up.right.square")
+                    }
+                }
+            }
+        }
+    }
+}
+
+extension Jurisdiction {
+    /// Where each parliament publishes its debates and votes.
+    var parliamentURL: URL? {
+        switch self {
+        case .federal: URL(string: "https://www.aph.gov.au/Parliamentary_Business/Hansard")
+        case .nsw: URL(string: "https://www.parliament.nsw.gov.au/hansard")
+        case .vic: URL(string: "https://www.parliament.vic.gov.au/parliamentary-activity/hansard")
+        case .qld: URL(string: "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Hansard")
+        case .wa: URL(string: "https://www.parliament.wa.gov.au/hansard")
+        case .sa: URL(string: "https://hansardsearch.parliament.sa.gov.au")
+        case .tas: URL(string: "https://www.parliament.tas.gov.au/hansard")
+        case .act: URL(string: "https://www.hansard.act.gov.au")
+        case .nt: URL(string: "https://parliament.nt.gov.au/business/hansard")
+        }
+    }
 }

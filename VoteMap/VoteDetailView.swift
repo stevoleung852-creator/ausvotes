@@ -17,7 +17,7 @@ struct VoteDetailView: View {
             Section {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(vote.title).font(.title3.bold()).fixedSize(horizontal: false, vertical: true)
-                    Text("\(vote.displayDate) · \(vote.house == "senate" ? "Senate" : "House of Representatives")")
+                    Text("\(vote.displayDate) · \(vote.houseName)")
                         .font(.subheadline).foregroundStyle(.secondary)
                     if !vote.mover.isEmpty {
                         Text("Moved by \(vote.mover)\(vote.moverPartyLabel.isEmpty ? "" : " (\(vote.moverPartyLabel))")")
@@ -86,7 +86,7 @@ struct VoteDetailView: View {
             } header: {
                 Text("How each party voted")
             } footer: {
-                Text("Party at the time of the vote. Tap a party to see its members; members still in Parliament open their profile.")
+                Text(vote.isState ? "Tap a party to see its members." : "Party at the time of the vote. Tap a party to see its members; members still in Parliament open their profile.")
             }
 
             // The policies this vote counts towards, when They Vote For You has linked it to any.
@@ -107,11 +107,12 @@ struct VoteDetailView: View {
             if let url = vote.url {
                 Section {
                     Link(destination: url) {
-                        Label(vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
+                        Label(vote.isState ? "Read the Hansard for this day" : vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
                               systemImage: "arrow.up.right.square")
                     }
                 } footer: {
-                    Text(vote.isFromAPH ? "From the House of Representatives' division records (Parliament of Australia)."
+                    Text(vote.isState ? "From the NSW Parliament's Hansard (CC BY 4.0)."
+                         : vote.isFromAPH ? "From the House of Representatives' division records (Parliament of Australia)."
                                         : "Votes from \(data.source).")
                 }
             }
@@ -134,16 +135,25 @@ struct VoteDetailView: View {
         }
     }
 
+    @ViewBuilder
     private func memberRow(_ i: Int, rebel: Bool) -> some View {
+        if vote.isState {
+            memberLabel(i, rebel: rebel)   // state members have no profile page yet
+        } else {
+            NavigationLink { MemberProfileView(person: data.people[i]) } label: { memberLabel(i, rebel: rebel) }
+        }
+    }
+
+    private func memberLabel(_ i: Int, rebel: Bool) -> some View {
         let person = data.people[i]
-        return NavigationLink {
-            MemberProfileView(person: person)
-        } label: {
+        return Group {
             HStack(spacing: 12) {
                 MemberAvatar(name: person.name, party: person.party)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(person.name).font(.subheadline)
-                    Text(person.house == "senate" ? "Senator for \(person.electorate)" : "Member for \(person.electorate)")
+                    Text(person.house == "senate" ? "Senator for \(person.electorate)"
+                         : person.house == "council" ? "Legislative Council · \(person.partyName.isEmpty ? person.party.name : person.partyName)"
+                         : "Member for \(person.electorate)")
                         .font(.caption).foregroundStyle(.secondary).lineLimit(1)
                 }
                 Spacer()

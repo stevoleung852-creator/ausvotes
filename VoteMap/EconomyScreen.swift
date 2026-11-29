@@ -23,7 +23,30 @@ struct EconomyData: Codable {
         struct Latest: Codable { let to: String, value: Int }
         let years: [YearValue], latest12m: Latest
     }
-    struct Insolvencies: Codable { let years: [YearValue] }
+    struct Insolvencies: Codable {
+        let years: [YearValue]
+        /// By industry and by state, from July 2021 (ASIC tables 1.2 and 1.3). Optional for older files.
+        let byIndustry: Breakdown?
+        let byState: Breakdown?
+    }
+    /// Companies entering external administration per category: per financial year and per month.
+    struct Breakdown: Codable {
+        struct Row: Codable, Identifiable, Hashable {
+            let name: String
+            /// One value per `fys`.
+            let fy: [Int]
+            /// One value per `months`.
+            let monthly: [Int]
+            var id: String { name }
+        }
+        /// "21-22" … ; the last may be part-way through.
+        let fys: [String]
+        /// How many of `fys` are complete.
+        let completeFYs: Int
+        /// "2021-07" …
+        let months: [String]
+        let rows: [Row]
+    }
     struct Unemployment: Codable { let points: [RatePoint], latest: RatePoint }
 
     let terms: [Term]
@@ -185,6 +208,7 @@ struct EconomyDetailView: View {
     @State private var fullScreen: EconomyItem?
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.openURL) private var openURL
+    @Environment(DataStore.self) private var store
 
     var body: some View {
         Group {
@@ -195,11 +219,15 @@ struct EconomyDetailView: View {
                     let total = geo.size.width + geo.safeAreaInsets.leading + geo.safeAreaInsets.trailing
                     HStack(spacing: 0) {
                         List {
+                            headlineSection(item)
                             chartSection(data, item)
                             keepInMindSection(data, item)
                         }
                         .contentMargins(.trailing, 24, for: .scrollContent)
-                        List { byPMSection(data, item) }
+                        List {
+                            breakdownSection(data, item)
+                            byPMSection(data, item)
+                        }
                             .contentMargins(.leading, 24, for: .scrollContent)
                             .frame(width: max(300, total / 2 - geo.safeAreaInsets.trailing))
                             .overlay(alignment: .leading) { Divider().ignoresSafeArea() }
@@ -207,13 +235,15 @@ struct EconomyDetailView: View {
                 }
             } else {
                 List {
+                    headlineSection(item)
                     chartSection(data, item)
+                    breakdownSection(data, item)
                     byPMSection(data, item)
                     keepInMindSection(data, item)
                 }
             }
         }
-        .navigationTitle(item.title)
+        // No title in the bar: the chart's own heading already names the figure.
         .navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(item: $fullScreen) { item in EconomyFullScreen(data: data, item: item) }
     }
@@ -236,10 +266,16 @@ struct EconomyDetailView: View {
             }
             PressHint()
         } header: {
-            Text(item.title).textCase(nil).font(.headline).foregroundStyle(.primary)
+            Text("Since 2006")
         } footer: {
             Text(subtitle(data, item))
         }
+    }
+
+    /// The headline: the latest figure, how it changed on a year earlier, and the high and low since 2006.
+    @ViewBuilder
+    private func headlineSection(_ item: EconomyItem) -> some View {
+        if let s = store.econSeries[item.id] { Section { EconomyHeadline(series: s, title: item.title) } }
     }
 
     @ViewBuilder
@@ -254,6 +290,14 @@ struct EconomyDetailView: View {
             default:
                 if let ind = data.indicator(item.id) { IndicatorByPM(ind: ind, terms: data.terms) }
             }
+        }
+    }
+
+    /// Insolvencies by industry or by state, in one card with a switch.
+    @ViewBuilder
+    private func breakdownSection(_ data: EconomyData, _ item: EconomyItem) -> some View {
+        if item.id == "insolvencies", let ind = data.insolvencies.byIndustry, let st = data.insolvencies.byState {
+            BreakdownSection(industry: ind, state: st)
         }
     }
 
@@ -1641,4 +1685,214 @@ private struct CovidBand: ChartContent {
                     .padding(.top, detailed ? 26 : 4)   // below the prime ministers' names in full screen
             }
     }
+}
+
+// MARK: - Insolvencies by industry / state
+
+/// Where the latest complete financial year's insolvencies were, by industry or by state, biggest first,
+/// with each one's share and change on the year before. Tap one for its monthly trend since July 2021.
+private struct BreakdownSection: View {
+    let industry: EconomyData.Breakdown
+    let state: EconomyData.Breakdown
+    @State private var byState = false
+    @State private var showAll = false
+
+    var body: some View {
+        let breakdown = byState ? state : industry
+        let year = breakdown.completeFYs - 1
+        let rows = breakdown.rows.sorted { $0.fy[safe: year] ?? 0 > $1.fy[safe: year] ?? 0 }
+        let top = rows.first?.fy[safe: year] ?? 1
+        let total = rows.reduce(0) { $0 + ($1.fy[safe: year] ?? 0) }
+        let limit = byState ? rows.count : 8
+        Section {
+            Picker("Break down by", selection: $byState) {
+                Text("Industry").tag(false)
+                Text("State").tag(true)
+            }
+            .pickerStyle(.segmented)
+            .listRowSeparator(.hidden)
+            ForEach(showAll ? rows : Array(rows.prefix(limit))) { row in
+                NavigationLink { BreakdownTrend(row: row, breakdown: breakdown) } label: {
+                    BreakdownRow(row: row, year: year, top: top, total: total, shortNames: byState)
+                }
+            }
+            if rows.count > limit {
+                Button(showAll ? "Show fewer" : "Show all \(rows.count) industries") { withAnimation { showAll.toggle() } }
+                    .font(.subheadline)
+            }
+        } header: {
+            Text("Where, 20\(breakdown.fys[safe: year]?.replacingOccurrences(of: "-", with: "–") ?? "")")
+        } footer: {
+            Text(byState ? "By where each company mainly did business. Share of the year's total, and change on the year before. Tap one for its monthly trend."
+                         : "Share of the year's total, and change on the year before. ASIC publishes this from July 2021. Tap one for its monthly trend.")
+        }
+        .onChange(of: byState) { showAll = false }
+    }
+}
+
+/// Big latest number, its change on a year earlier, and the high and low points.
+private struct EconomyHeadline: View {
+    let series: EconSeries
+    let title: String
+
+    var body: some View {
+        let pts = series.points
+        if let last = pts.last {
+            let yearAgo = pts.last { $0.date <= Calendar.current.date(byAdding: .month, value: -11, to: last.date)! }
+            let hi = pts.max { $0.value < $1.value }, lo = pts.min { $0.value < $1.value }
+            VStack(alignment: .leading, spacing: 12) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.subheadline.weight(.medium)).foregroundStyle(.secondary)
+                    HStack(alignment: .firstTextBaseline, spacing: 10) {
+                        Text(series.format(last.value)).font(.system(.largeTitle, design: .rounded).weight(.bold))
+                            .minimumScaleFactor(0.6).lineLimit(1)
+                        if let prev = yearAgo, prev.date != last.date {
+                            change(last.value, prev.value)
+                        }
+                    }
+                    Text(series.latest.isEmpty ? "" : "Latest: \(series.latest)")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+                Divider()
+                HStack(spacing: 0) {
+                    if let hi { metric("Highest", series.format(hi.value), hi.date) }
+                    if let lo { metric("Lowest", series.format(lo.value), lo.date) }
+                }
+            }
+            .padding(.vertical, 6)
+        }
+    }
+
+    @ViewBuilder
+    private func change(_ now: Double, _ before: Double) -> some View {
+        let up = now > before
+        let pct = before != 0 && !["%", "% of GDP"].contains(series.unit) ? abs((now - before) / before * 100) : nil
+        let text = pct.map { String(format: "%.0f%%", $0) } ?? series.format(abs(now - before)).replacingOccurrences(of: "-", with: "")
+        Label("\(text) on a year ago", systemImage: up ? "arrow.up.right" : "arrow.down.right")
+            .font(.subheadline.weight(.semibold))
+            .foregroundStyle(now == before ? Color.secondary : Color.primary.opacity(0.75))
+    }
+
+    /// "Jun 2025", or "2024–25" for financial-year figures (dated at the end of June).
+    private func when(_ date: Date) -> String {
+        guard series.freq == "FY" else { return date.formatted(.dateTime.month(.abbreviated).year()) }
+        let y = Calendar.current.component(.year, from: date)
+        return "\(y - 1)–\(String(format: "%02d", y % 100))"
+    }
+
+    private func metric(_ label: String, _ value: String, _ date: Date) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(label).font(.caption).foregroundStyle(.secondary)
+            Text(value).font(.subheadline.weight(.semibold).monospacedDigit())
+            Text(when(date)).font(.caption2).foregroundStyle(.secondary)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
+private struct BreakdownRow: View {
+    let row: EconomyData.Breakdown.Row
+    let year: Int
+    let top: Int
+    let total: Int
+    var shortNames = false
+
+    private static let short = ["New South Wales": "NSW", "Victoria": "VIC", "Queensland": "QLD", "Western Australia": "WA",
+                                "South Australia": "SA", "Tasmania": "TAS", "Australian Capital Territory": "ACT",
+                                "Northern Territory": "NT"]
+
+    var body: some View {
+        let value = row.fy[safe: year] ?? 0
+        let prev = row.fy[safe: year - 1]
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Text(shortNames ? (Self.short[row.name] ?? row.name) : row.name)
+                    .font(.subheadline).lineLimit(1).truncationMode(.tail)
+                Spacer(minLength: 6)
+                Text(value.formatted()).font(.subheadline.monospacedDigit().weight(.semibold))
+                if total > 0 {
+                    Text("\(Int((Double(value) / Double(total) * 100).rounded()))%")
+                        .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                        .frame(width: 34, alignment: .trailing)
+                }
+                if let prev, prev > 0 {
+                    let change = (Double(value - prev) / Double(prev) * 100).rounded()
+                    Text(change == 0 ? "0%" : String(format: "%@%.0f%%", change > 0 ? "▲" : "▼", abs(change)))
+                        .font(.caption.monospacedDigit())
+                        .foregroundStyle(change == 0 ? .secondary : change > 0 ? Color.red : Color.green)
+                        .frame(width: 48, alignment: .trailing)
+                }
+            }
+            GeometryReader { geo in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Color.secondary.opacity(0.15))
+                    Capsule().fill(Color.orange.gradient)
+                        .frame(width: max(4, geo.size.width * Double(value) / Double(max(top, 1))))
+                }
+            }
+            .frame(height: 5)
+        }
+        .padding(.vertical, 2)
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// Monthly companies entering administration for one industry or state.
+private struct BreakdownTrend: View {
+    let row: EconomyData.Breakdown.Row
+    let breakdown: EconomyData.Breakdown
+    @State private var selected: Date?
+
+    private var points: [(date: Date, value: Int)] {
+        zip(breakdown.months, row.monthly).compactMap { m, v in isoDate(m + "-15") == .now ? nil : (isoDate(m + "-15"), v) }
+    }
+
+    var body: some View {
+            List {
+                Section {
+                    Chart {
+                        ForEach(points, id: \.date) { p in
+                            BarMark(x: .value("Month", p.date, unit: .month), y: .value("Companies", p.value))
+                                .foregroundStyle(Color.orange.gradient)
+                        }
+                        if let d = selected, let p = points.last(where: { $0.date <= d }) {
+                            RuleMark(x: .value("Selected", p.date, unit: .month))
+                                .foregroundStyle(.secondary)
+                                .annotation(position: .top, overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                                    ChartReadout {
+                                        Text(p.date.formatted(.dateTime.month(.wide).year())).fontWeight(.semibold)
+                                        ReadoutRow(color: .orange, label: "Companies", value: p.value.formatted())
+                                    }
+                                }
+                        }
+                    }
+                    .pressAndHoldSelection($selected)
+                    .frame(height: 240)
+                    .padding(.vertical, 6)
+                } footer: {
+                    Text("Companies entering external administration for the first time each month. One large group of related companies can make a single month spike.")
+                }
+                Section("By financial year") {
+                    ForEach(Array(breakdown.fys.enumerated()), id: \.offset) { i, fy in
+                        HStack {
+                            Text("20" + fy.replacingOccurrences(of: "-", with: "–"))
+                            if i >= breakdown.completeFYs {
+                                Text("so far").font(.caption).foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            Text((row.fy[safe: i] ?? 0).formatted()).monospacedDigit()
+                        }
+                        .font(.subheadline)
+                    }
+                }
+            }
+            .wideScreenMargins()
+            .navigationTitle(row.name)
+            .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+private extension Array {
+    subscript(safe i: Int) -> Element? { indices.contains(i) ? self[i] : nil }
 }
