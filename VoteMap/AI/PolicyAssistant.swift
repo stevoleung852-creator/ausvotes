@@ -33,7 +33,7 @@ enum PolicyBrief {
     2. ## The two main arguments
     Then exactly two bullets: "- **For:** …" and "- **Against:** …", one or two sentences each.
     3. ## How each party voted
-    One bullet per party with members who voted on it (largest first, at most 6): "- **Party** (N% in favour): …" in 1–2 sentences saying what it wanted and why.
+    One bullet per party with members who voted on it (largest first, at most 6): "- **Party** (N% in favour): …" in 1–2 sentences saying what it wanted and why. Each party appears exactly once: never repeat a party.
     4. ## Where they agree and differ
     Two or three sentences.
 
@@ -184,6 +184,19 @@ struct PolicyAssistantView: View {
                         TextField("Ask a follow-up…", text: $input, axis: .vertical)
                             .lineLimit(1...4)
                             .focused($focused)
+                            .submitLabel(.send)
+                            // Return sends (Shift-Return adds a line) on a hardware keyboard, e.g. an iPad's.
+                            .onKeyPress(.return, phases: .down) { press in
+                                if press.modifiers.contains(.shift) { return .ignored }
+                                Task { await sendInput() }
+                                return .handled
+                            }
+                            // On the on-screen keyboard, Return types a line break into a multi-line field: send instead.
+                            .onChange(of: input) { old, new in
+                                guard new.hasSuffix("\n"), new.count == old.count + 1 else { return }
+                                input = String(new.dropLast())
+                                Task { await sendInput() }
+                            }
                             .padding(.horizontal, 12).padding(.vertical, 8)
                             .background(.quaternary.opacity(0.6), in: .rect(cornerRadius: 18))
                         Button { Task { await sendInput() } } label: {
@@ -361,6 +374,9 @@ struct PartyVoteChart: View {
             Text("Percentage of votes in favour of \(policy.name)")
                 .font(.subheadline).foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
+            // One column on a phone; two side by side when there's room (iPad, unfolded iPhone Duo).
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 220), spacing: 28, alignment: .top)],
+                      alignment: .leading, spacing: 14) {
             ForEach(policy.parties.prefix(6)) { p in
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(alignment: .firstTextBaseline) {
@@ -379,6 +395,7 @@ struct PartyVoteChart: View {
                 }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("\(p.displayName): \(Int(p.agreement.rounded())) percent in favour")
+            }
             }
         }
         .padding(.vertical, 8)
