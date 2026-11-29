@@ -2,10 +2,13 @@ import SwiftUI
 import Charts
 
 /// Tap a chart to show the exact figures for that point (tap the same spot again to hide them),
-/// or press, hold and slide to sweep across it. The readout stays after you lift your finger.
-/// A plain swipe still scrolls the page.
+/// or press, hold and slide to sweep across it (full-screen charts: just slide). The readout stays
+/// after you lift your finger. A plain swipe still scrolls the page.
 struct PressAndHoldSelection<X: Plottable>: ViewModifier {
     @Binding var selection: X?
+    /// Sweep on any sideways slide, no hold needed. Only for charts not inside a scrolling page
+    /// (full screen), since there it would stop the page scrolling.
+    var slideImmediately = false
     /// Where the current selection was made, so a second tap on the same spot can clear it.
     @State private var lastX: CGFloat?
     /// True while the readout follows a mouse or trackpad pointer (iPad), so it can hide when the pointer leaves.
@@ -40,8 +43,16 @@ struct PressAndHoldSelection<X: Plottable>: ViewModifier {
                             select(at: location, proxy: proxy, geo: geo)
                         }
                     }
-                    .gesture(
-                        LongPressGesture(minimumDuration: 0.25)
+                    // Slide sideways to sweep across the chart straight away. Only sideways moves count,
+                    // so an up-or-down swipe still scrolls the page.
+                    .modifier(SlideToSelect(enabled: slideImmediately) { location in
+                        fromHover = false
+                        select(at: location, proxy: proxy, geo: geo)
+                    })
+                    // On a scrolling page: hold briefly, then slide. Runs alongside the page's own scrolling,
+                    // so a swipe that starts on the chart still scrolls the page.
+                    .simultaneousGesture(
+                        LongPressGesture(minimumDuration: 0.18)
                             .sequenced(before: DragGesture(minimumDistance: 0, coordinateSpace: .local))
                             .onChanged { value in
                                 guard case .second(true, let drag?) = value else { return }
@@ -66,8 +77,8 @@ struct PressAndHoldSelection<X: Plottable>: ViewModifier {
 }
 
 extension View {
-    func pressAndHoldSelection<X: Plottable>(_ selection: Binding<X?>) -> some View {
-        modifier(PressAndHoldSelection(selection: selection))
+    func pressAndHoldSelection<X: Plottable>(_ selection: Binding<X?>, slideImmediately: Bool = false) -> some View {
+        modifier(PressAndHoldSelection(selection: selection, slideImmediately: slideImmediately))
     }
 }
 
@@ -105,5 +116,20 @@ struct PressHint: View {
     var body: some View {
         Label("Tap or point at the chart for exact numbers, or press and slide", systemImage: "hand.point.up.left")
             .font(.caption2).foregroundStyle(.secondary)
+    }
+}
+
+/// Full-screen charts: any slide sweeps the readout, no hold needed. Not attached at all on scrolling
+/// pages, where it would take the swipe away from the page.
+private struct SlideToSelect: ViewModifier {
+    let enabled: Bool
+    let onSlide: (CGPoint) -> Void
+    func body(content: Content) -> some View {
+        if enabled {
+            content.simultaneousGesture(
+                DragGesture(minimumDistance: 6, coordinateSpace: .local).onChanged { onSlide($0.location) })
+        } else {
+            content
+        }
     }
 }

@@ -354,6 +354,7 @@ private struct CashRateChart: View {
                         }
                     }
             }
+            CovidBand()
             ForEach(Array(points.enumerated()), id: \.offset) { _, p in
                 LineMark(x: .value("Date", p.0), y: .value("Cash rate", p.1))
                     .interpolationMethod(.stepEnd)
@@ -573,6 +574,7 @@ private struct UnemploymentChart: View {
                         }
                     }
             }
+            CovidBand()
             ForEach(data.points, id: \.date) { p in
                 LineMark(x: .value("Month", isoDate(p.date)), y: .value("Unemployment", p.rate))
                     .foregroundStyle(.primary)
@@ -681,6 +683,7 @@ private struct IndicatorChart: View {
                 }
             }
             if lo < 0 { RuleMark(y: .value("Zero", 0)).foregroundStyle(.secondary.opacity(0.6)) }
+            CovidBand()
             ForEach(Array(cmp.enumerated()), id: \.offset) { _, p in
                 LineMark(x: .value("Date", p.0), y: .value("Value", p.1), series: .value("Series", "compare"))
                     .foregroundStyle(.secondary)
@@ -957,10 +960,13 @@ private struct CustomiseEconomyView: View {
 private struct ChartHeightKey: EnvironmentKey { static let defaultValue: CGFloat = 240 }
 private struct ChartWidthKey: EnvironmentKey { static let defaultValue: CGFloat = 320 }
 private struct PMLabelsKey: EnvironmentKey { static let defaultValue = false }
+private struct BarsKey: EnvironmentKey { static let defaultValue = false }
 extension EnvironmentValues {
     var econChartHeight: CGFloat { get { self[ChartHeightKey.self] } set { self[ChartHeightKey.self] = newValue } }
     var econChartWidth: CGFloat { get { self[ChartWidthKey.self] } set { self[ChartWidthKey.self] = newValue } }
     var econPMLabels: Bool { get { self[PMLabelsKey.self] } set { self[PMLabelsKey.self] = newValue } }
+    /// Draw the dashboard charts as bars instead of lines.
+    var econBars: Bool { get { self[BarsKey.self] } set { self[BarsKey.self] = newValue } }
 }
 
 /// The chart for any item on the Economy page.
@@ -1032,7 +1038,7 @@ private struct EconomyFullScreen: View {
                     HStack {
                         PartyKey()
                         Spacer()
-                        Text("Tap the chart for exact numbers").font(.caption).foregroundStyle(.secondary)
+                        Text("Tap or slide across the chart for exact numbers").font(.caption).foregroundStyle(.secondary)
                     }
                 }
                 .padding(.horizontal)
@@ -1086,7 +1092,24 @@ struct EconSeries: Identifiable {
     let format: (Double) -> String
     /// The period the newest figure covers, e.g. "Sep quarter 2026", "Oct 2026", "2024–25".
     var latest: String = ""
+    /// "M", "Q" or "FY": how often the figure is published (sets the bar width).
+    var freq: String = "M"
+    /// Values to draw as bars: one per period (step series like the cash rate are sampled monthly).
+    var bars: [(date: Date, value: Double)] = []
+    var barUnit: Calendar.Component { freq == "Q" ? .quarter : freq == "FY" ? .year : .month }
     var color: Color { EconSeries.palette[id] ?? .orange }
+
+    fileprivate static func monthly(_ s: EconSeries) -> [(date: Date, value: Double)] {
+        guard s.step, let first = s.points.first?.date else { return s.points }
+        let cal = Calendar(identifier: .gregorian)
+        var d = cal.date(from: cal.dateComponents([.year, .month], from: first)) ?? first
+        var out: [(date: Date, value: Double)] = []
+        while d <= .now {
+            if let v = s.value(at: d) { out.append((d, v)) }
+            d = cal.date(byAdding: .month, value: 1, to: d) ?? .distantFuture
+        }
+        return out
+    }
 
     static func period(_ iso: String, freq: String) -> String {
         let d = isoDate(iso)
@@ -1130,16 +1153,18 @@ struct EconSeries: Identifiable {
         }
         out["migration"] = EconSeries(id: "migration", title: "Net overseas migration", chip: "Migration", unit: "people",
                                       points: years(data.migration.years), step: false, format: { "\(compact(Int($0))) people" },
-                                      latest: lastFY(data.migration.years))
+                                      latest: lastFY(data.migration.years), freq: "FY")
         out["insolvencies"] = EconSeries(id: "insolvencies", title: "Company insolvencies", chip: "Insolvencies", unit: "companies",
                                          points: years(data.insolvencies.years), step: false, format: { "\(compact(Int($0))) companies" },
-                                         latest: lastFY(data.insolvencies.years))
+                                         latest: lastFY(data.insolvencies.years), freq: "FY")
         for ind in data.indicators ?? [] {
             out[ind.id] = EconSeries(id: ind.id, title: ind.title, chip: ind.chip, unit: (ind.prefix ?? "") + (ind.suffix ?? ""),
                                      points: ind.points.map { (ind.freq == "FY" ? isoDate($0.date) : isoDate($0.date), $0.value) },
                                      step: false, format: { ind.format($0) },
-                                     latest: ind.points.last.map { period($0.date, freq: ind.freq) } ?? "")
+                                     latest: ind.points.last.map { period($0.date, freq: ind.freq) } ?? "",
+                                     freq: ind.freq == "FY" || ind.freq == "Q" ? ind.freq : "M")
         }
+        for (k, v) in out { out[k]?.bars = monthly(v) }
         return out
     }
 }
@@ -1181,6 +1206,7 @@ private struct MultiSeriesChart: View {
     @Environment(\.econChartHeight) private var chartHeight
     @Environment(\.econPMLabels) private var pmLabels
     @Environment(\.econChartWidth) private var chartWidth
+    @Environment(\.econBars) private var bars
     @State private var selected: Date?
 
     var body: some View {
@@ -1200,7 +1226,8 @@ private struct MultiSeriesChart: View {
         let values = group.flatMap { $0.points.filter { $0.date >= start }.map(\.value) }
         let lo = values.min() ?? 0, hi = values.max() ?? 1
         let pad = max((hi - lo) * (pmLabels ? 0.14 : 0.08), 0.05)
-        let bottom = lo >= 0 && lo < (hi - lo) * 0.5 ? 0 : lo - pad
+        // Bars always start from zero.
+        let bottom = bars ? min(0, lo - (lo < 0 ? pad : 0)) : (lo >= 0 && lo < (hi - lo) * 0.5 ? 0 : lo - pad)
         let step = niceStep((hi + pad - bottom) / 5)
         let sample = group[0]
         return Chart {
@@ -1214,13 +1241,35 @@ private struct MultiSeriesChart: View {
                         }
                 }
             }
+            CovidBand(detailed: pmLabels)
             if lo < 0 { RuleMark(y: .value("Zero", 0)).foregroundStyle(.secondary.opacity(0.6)) }
-            ForEach(group) { s in
-                ForEach(Array(s.points.enumerated()), id: \.offset) { _, p in
-                    LineMark(x: .value("Date", p.date), y: .value("Value", p.value), series: .value("Series", s.id))
-                        .interpolationMethod(s.step ? .stepEnd : .linear)
-                        .foregroundStyle(s.color)
-                        .lineStyle(StrokeStyle(lineWidth: 2))
+            if bars {
+                ForEach(group) { s in
+                    let labelled = Self.labelledBars(s, all: pmLabels)
+                    ForEach(Array(s.bars.enumerated()), id: \.offset) { i, p in
+                        if labelled.contains(i) {
+                            BarMark(x: .value("Date", p.date, unit: s.barUnit), y: .value("Value", p.value))
+                                .foregroundStyle(s.color)
+                                .position(by: .value("Series", s.id))
+                                .annotation(position: p.value >= 0 ? .top : .bottom, spacing: 2) {
+                                    Text(barLabel(s, p.value)).font(.system(size: 9, weight: .semibold))
+                                        .foregroundStyle(.primary).fixedSize()
+                                }
+                        } else {
+                            BarMark(x: .value("Date", p.date, unit: s.barUnit), y: .value("Value", p.value))
+                                .foregroundStyle(s.color)
+                                .position(by: .value("Series", s.id))
+                        }
+                    }
+                }
+            } else {
+                ForEach(group) { s in
+                    ForEach(Array(s.points.enumerated()), id: \.offset) { _, p in
+                        LineMark(x: .value("Date", p.date), y: .value("Value", p.value), series: .value("Series", s.id))
+                            .interpolationMethod(s.step ? .stepEnd : .linear)
+                            .foregroundStyle(s.color)
+                            .lineStyle(StrokeStyle(lineWidth: 2))
+                    }
                 }
             }
             if let d = selected {
@@ -1241,7 +1290,7 @@ private struct MultiSeriesChart: View {
                     }
             }
         }
-        .pressAndHoldSelection($selected)
+        .pressAndHoldSelection($selected, slideImmediately: pmLabels)   // pmLabels: full screen
         .chartYScale(domain: bottom...(hi + pad))
         .chartXScale(domain: start...end)
         .chartYAxis { AxisMarks(values: .stride(by: step)) { v in
@@ -1252,6 +1301,26 @@ private struct MultiSeriesChart: View {
         } }
         .frame(height: height)
         .accessibilityLabel(group.map { s in "\(s.title) now \(s.points.last.map { s.format($0.value) } ?? "")" }.joined(separator: ", "))
+    }
+
+    /// Which bars carry their number: in full screen, all of them for yearly figures (about 20 bars);
+    /// otherwise just the highest, lowest and latest so the labels don't collide.
+    static func labelledBars(_ s: EconSeries, all: Bool) -> Set<Int> {
+        let b = s.bars
+        guard !b.isEmpty else { return [] }
+        if all && b.count <= 30 { return Set(b.indices) }
+        var out: Set<Int> = [b.count - 1]
+        if let hi = b.indices.max(by: { b[$0].value < b[$1].value }) { out.insert(hi) }
+        if let lo = b.indices.min(by: { b[$0].value < b[$1].value }) { out.insert(lo) }
+        return out
+    }
+
+    /// Short number for a bar: "302k", "-85k", "3.6%".
+    private func barLabel(_ s: EconSeries, _ v: Double) -> String {
+        switch s.unit {
+        case "people", "companies": return (v < 0 ? "-" : "") + compact(Int(abs(v)))
+        default: return s.format(v)
+        }
     }
 
     private func axisLabel(_ s: EconSeries, _ v: Double, step: Double) -> String {
@@ -1308,7 +1377,8 @@ struct EconomyScreen: View {
                     }
                     .background(Color(.systemGroupedBackground))
                     .fullScreenCover(item: $fullScreen) { card in
-                        CardFullScreen(card: card, data: data, all: all, on: Bindable(toggles.box(for: card)).on)
+                        CardFullScreen(card: card, data: data, all: all, on: Bindable(toggles.box(for: card)).on,
+                                       bars: Bindable(toggles.box(for: card)).bars)
                     }
                 } else {
                     ContentUnavailableView("No economic data", systemImage: "chart.line.uptrend.xyaxis",
@@ -1344,8 +1414,11 @@ final class EconomyToggles {
     final class Box {
         let cardID: String
         var on: [String] { didSet { EconomyToggles.save(cardID, on) } }
-        init(cardID: String, on: [String]) { self.cardID = cardID; self.on = on }
+        /// Bars instead of lines.
+        var bars: Bool { didSet { EconomyToggles.saveBars(cardID, bars) } }
+        init(cardID: String, on: [String], bars: Bool) { self.cardID = cardID; self.on = on; self.bars = bars }
     }
+    private static let barsKey = "economy.cards.bars"   // card ids drawn as bars, comma-separated
 
     private static let key = "economy.cards.on"   // "card:id,id;card:id"
     @ObservationIgnored private var boxes: [String: Box] = [:]
@@ -1353,7 +1426,8 @@ final class EconomyToggles {
 
     func box(for card: EconomyCard) -> Box {
         if let b = boxes[card.id] { return b }
-        let b = Box(cardID: card.id, on: saved[card.id] ?? card.defaultOn)
+        let barCards = Set((UserDefaults.standard.string(forKey: Self.barsKey) ?? "").split(separator: ",").map(String.init))
+        let b = Box(cardID: card.id, on: saved[card.id] ?? card.defaultOn, bars: barCards.contains(card.id))
         boxes[card.id] = b
         return b
     }
@@ -1365,6 +1439,12 @@ final class EconomyToggles {
             guard kv.count == 2 else { return nil }
             return (String(kv[0]), kv[1].split(separator: ",").map(String.init))
         }, uniquingKeysWith: { a, _ in a })
+    }
+
+    private static func saveBars(_ cardID: String, _ bars: Bool) {
+        var ids = Set((UserDefaults.standard.string(forKey: barsKey) ?? "").split(separator: ",").map(String.init))
+        if bars { ids.insert(cardID) } else { ids.remove(cardID) }
+        UserDefaults.standard.set(ids.sorted().joined(separator: ","), forKey: barsKey)
     }
 
     private static func save(_ cardID: String, _ on: [String]) {
@@ -1388,6 +1468,7 @@ private struct EconomyCardView: View {
             HStack {
                 Label(card.title, systemImage: card.symbol).font(.headline)
                 Spacer()
+                ChartStyleButton(bars: $toggles.bars)
                 Button { onExpand() } label: {
                     Image(systemName: "arrow.up.left.and.arrow.down.right").font(.body.weight(.semibold))
                 }
@@ -1401,6 +1482,7 @@ private struct EconomyCardView: View {
             } else {
                 MultiSeriesChart(series: shown, terms: data.terms)
                     .environment(\.econChartHeight, 200)
+                    .environment(\.econBars, toggles.bars)
             }
             VStack(spacing: 0) {
                 ForEach(available, id: \.self) { id in
@@ -1490,6 +1572,7 @@ private struct CardFullScreen: View {
     let data: EconomyData
     let all: [String: EconSeries]
     @Binding var on: [String]
+    @Binding var bars: Bool
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -1509,18 +1592,53 @@ private struct CardFullScreen: View {
                             .environment(\.econChartHeight, max(200, geo.size.height - 120))
                             .environment(\.econChartWidth, geo.size.width - 60)
                             .environment(\.econPMLabels, true)
+                            .environment(\.econBars, bars)
                     }
                     HStack {
                         PartyKey()
                         Spacer()
-                        Text("Tap the chart for exact numbers").font(.caption).foregroundStyle(.secondary)
+                        Text("Tap or slide across the chart for exact numbers").font(.caption).foregroundStyle(.secondary)
                     }
                 }
                 .padding(.horizontal)
             }
             .navigationTitle(card.title)
             .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+            .toolbar {
+                ToolbarItem(placement: .primaryAction) { ChartStyleButton(bars: $bars) }
+                ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } }
+            }
         }
+    }
+}
+
+/// Switches a chart between lines and bars.
+private struct ChartStyleButton: View {
+    @Binding var bars: Bool
+    var body: some View {
+        Button { bars.toggle() } label: {
+            Image(systemName: bars ? "chart.xyaxis.line" : "chart.bar.xaxis").font(.body.weight(.semibold))
+        }
+        .buttonStyle(.borderless)
+        .accessibilityLabel(bars ? "Show as lines" : "Show as bars")
+    }
+}
+
+/// Australia's COVID period on the economy charts: from the border closure and first lockdowns
+/// (20 March 2020) to the international border reopening (21 February 2022).
+private struct CovidBand: ChartContent {
+    static let start = isoDate("2020-03-20"), end = isoDate("2022-02-21")
+    /// Full-screen charts have room to say why the figures jump.
+    var detailed = false
+    var body: some ChartContent {
+        RectangleMark(xStart: .value("COVID from", Self.start), xEnd: .value("COVID to", Self.end))
+            .foregroundStyle(Color.primary.opacity(0.09))
+            .annotation(position: .overlay, alignment: .top) {
+                Text(detailed ? "COVID · border closed" : "COVID").font(.system(size: 9, weight: .bold)).foregroundStyle(.secondary)
+                    .fixedSize()
+                    .padding(.horizontal, 4).padding(.vertical, 1)
+                    .background(.background.opacity(0.75), in: .capsule)
+                    .padding(.top, detailed ? 26 : 4)   // below the prime ministers' names in full screen
+            }
     }
 }
