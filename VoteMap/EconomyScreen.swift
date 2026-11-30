@@ -80,6 +80,26 @@ struct EconomyData: Codable {
     /// Spending by category under Labor and the Coalition, built by tools/build_spending.py. Optional so older
     /// data files still load.
     let spendingCompare: SpendingCompare?
+    /// The dashboard's sections, figures, colours and links, from tools/data/economy_layout.json, so they can change
+    /// without an app update. Optional: the app falls back to its built-in layout.
+    let layout: Layout?
+
+    struct Layout: Codable {
+        struct Card: Codable {
+            let id: String
+            let title: String
+            let symbol: String
+            let series: [String]
+            let defaultOn: [String]
+        }
+        let cards: [Card]?
+        /// Figure id -> hex colour ("#FF9F0A").
+        let colors: [String: String]?
+        /// Figure id -> [publisher, url].
+        let links: [String: [String]]?
+        let linesWithBars: [String]?
+        let ownScale: [String]?
+    }
 
     /// One way of breaking a figure down (by state, industry...), with each row's history.
     struct Split: Codable, Identifiable {
@@ -1179,7 +1199,7 @@ private struct EconomyFullScreen: View {
 
 /// Where each figure is published, for the "Official data" links.
 enum EconomySources {
-    private static let links: [String: (String, String)] = [
+    private static let builtInLinks: [String: (String, String)] = [
         "underlyingInflation": ("Reserve Bank of Australia", "https://www.rba.gov.au/inflation/measures-cpi.html"),
         "realWages": ("Reserve Bank of Australia (calculated)", "https://www.rba.gov.au/statistics/tables/"),
         "householdIncome": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
@@ -1232,7 +1252,12 @@ enum EconomySources {
     static func url(for id: String) -> URL? { link(id).flatMap { URL(string: $0.1) } }
     static func publisher(for id: String) -> String { link(id)?.0 ?? "Source" }
     private static func link(_ id: String) -> (String, String)? {
-        links[id] ?? (SpendingCompare.categoryIDs.contains(id) ? links["spendingCategories"] : nil)
+        let remote = RemoteLayout.current?.links ?? [:]
+        func find(_ k: String) -> (String, String)? {
+            if let r = remote[k], r.count == 2 { return (r[0], r[1]) }
+            return builtInLinks[k]
+        }
+        return find(id) ?? (SpendingCompare.categoryIDs.contains(id) ? find("spendingCategories") : nil)
     }
 }
 
@@ -1257,9 +1282,11 @@ struct EconSeries: Identifiable {
     var color: Color { EconSeries.palette[id] ?? .orange }
     /// Shown as lines even when the card shows bars: spending and tax sit beside the budget and debt bars
     /// without crowding them.
-    static let linesWithBars: Set<String> = ["spending", "tax"]
+    static var linesWithBars: Set<String> { RemoteLayout.current?.linesWithBars.map(Set.init) ?? ["spending", "tax"] }
     /// Levels far from the rates beside them, drawn on a chart of their own.
-    static let ownScale: Set<String> = ["participation", "householdDebt", "profitShare"]
+    static var ownScale: Set<String> {
+        RemoteLayout.current?.ownScale.map(Set.init) ?? ["participation", "householdDebt", "profitShare"]
+    }
 
     fileprivate static func monthly(_ s: EconSeries) -> [(date: Date, value: Double)] {
         guard s.step, let first = s.points.first?.date else { return s.points }
@@ -1286,7 +1313,12 @@ struct EconSeries: Identifiable {
     }
 
     /// Fixed colours, kept clear of the Labor red and Coalition blue used for the shading.
-    static let palette: [String: Color] = [
+    /// Built-in colours, with any from the downloaded layout on top.
+    static var palette: [String: Color] {
+        guard let remote = RemoteLayout.current?.colors, !remote.isEmpty else { return builtInPalette }
+        return builtInPalette.merging(remote.compactMapValues(Color.init(hexString:))) { _, new in new }
+    }
+    private static let builtInPalette: [String: Color] = [
         "cashRate": .yellow, "mortgage": .orange, "inflation": .pink, "wages": .green, "rents": .purple,
         "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
         "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .orange, "approvals": .mint,
@@ -1358,7 +1390,14 @@ struct EconomyCard: Identifiable, Hashable {
 
     /// Grouped the way the RBA and ABS group them (prices, incomes, interest rates, jobs, growth, housing, business,
     /// government, trade, population), starting with what households feel most.
-    static let all: [EconomyCard] = [
+    /// The downloaded layout's cards when there are any, else the built-in ones.
+    static var all: [EconomyCard] {
+        if let cards = RemoteLayout.current?.cards, !cards.isEmpty {
+            return cards.map { EconomyCard(id: $0.id, title: $0.title, symbol: $0.symbol, series: $0.series, defaultOn: $0.defaultOn) }
+        }
+        return builtIn
+    }
+    static let builtIn: [EconomyCard] = [
         .init(id: "prices", title: "Prices", symbol: "cart",
               series: ["inflation", "underlyingInflation", "rents", "migration", "electricity", "gas"], defaultOn: ["inflation", "underlyingInflation", "rents", "migration"]),
         .init(id: "incomes", title: "Incomes", symbol: "banknote",
@@ -2395,5 +2434,20 @@ enum StateEconomy {
     static func terms(_ leaders: [Leader]) -> [EconomyData.Term] {
         leaders.map { EconomyData.Term(pm: String($0.name.split(separator: " ").last ?? ""), party: $0.party, start: $0.start,
                                        end: $0.end.isEmpty ? nil : $0.end) }
+    }
+}
+
+
+/// The layout from the newest economy.json, set when it loads (DataStore). Read while drawing the Economy page.
+enum RemoteLayout {
+    nonisolated(unsafe) static var current: EconomyData.Layout?
+}
+
+extension Color {
+    /// "#RRGGBB" or "RRGGBB".
+    init?(hexString hex: String) {
+        let h = hex.trimmingCharacters(in: CharacterSet(charactersIn: "#"))
+        guard h.count == 6, let v = UInt32(h, radix: 16) else { return nil }
+        self.init(red: Double((v >> 16) & 0xFF) / 255, green: Double((v >> 8) & 0xFF) / 255, blue: Double(v & 0xFF) / 255)
     }
 }

@@ -76,6 +76,7 @@ final class DataStore {
     var loadError: String?
 
     init() {
+        RemoteLayout.current = economyData?.layout
         do {
             elections = try Self.decode([ElectionInfo].self, file: "elections")
         } catch {
@@ -197,7 +198,7 @@ final class DataStore {
 
     /// RBA / ABS / ASIC indicators: the site's copy if newer, else the bundled one.
     private(set) var economyData: EconomyData? = DataStore.loadNewest("economy.json", as: EconomyData.self) {
-        didSet { econSeriesCache = nil }
+        didSet { econSeriesCache = nil; RemoteLayout.current = economyData?.layout }
     }
     /// Every figure as dates and values, built once per data load (the charts redraw on every toggle).
     @ObservationIgnored private var econSeriesCache: [String: EconSeries]?

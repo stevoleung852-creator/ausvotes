@@ -1,0 +1,209 @@
+{
+  "_about": "The Economy page's sections (cards), which figures each shows and which are on by default, plus extra colours (hex) and source links for figures, and chart rules. publish.py adds this to economy.json on every data update, so edits reach the app within minutes, without an app update. Figure ids are indicator ids in economy.json (built by tools/build_*.py) or cashRate, unemployment, migration, insolvencies. symbol is an SF Symbol name. colors/links add to or replace the app's built-in ones; a new figure needs a colour and link here.",
+  "cards": [
+    {
+      "id": "prices",
+      "title": "Prices",
+      "symbol": "cart",
+      "series": [
+        "inflation",
+        "underlyingInflation",
+        "rents",
+        "migration",
+        "electricity",
+        "gas"
+      ],
+      "defaultOn": [
+        "inflation",
+        "underlyingInflation",
+        "rents",
+        "migration"
+      ]
+    },
+    {
+      "id": "incomes",
+      "title": "Incomes",
+      "symbol": "banknote",
+      "series": [
+        "wages",
+        "realWages",
+        "minimumWage",
+        "householdIncome"
+      ],
+      "defaultOn": [
+        "wages",
+        "realWages"
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Interest rates",
+      "symbol": "percent",
+      "series": [
+        "cashRate",
+        "mortgage",
+        "mortgagePaid",
+        "bizLoanRate",
+        "bizLoanPaid"
+      ],
+      "defaultOn": [
+        "cashRate",
+        "mortgagePaid"
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs",
+      "symbol": "briefcase",
+      "series": [
+        "unemployment",
+        "underemployment",
+        "participation",
+        "employment",
+        "vacancies",
+        "unemployedPerVacancy"
+      ],
+      "defaultOn": [
+        "unemployment",
+        "underemployment"
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Economic growth",
+      "symbol": "chart.line.uptrend.xyaxis",
+      "series": [
+        "gdpPerPerson",
+        "gdp",
+        "householdSpending",
+        "productivity"
+      ],
+      "defaultOn": [
+        "gdpPerPerson",
+        "gdp"
+      ]
+    },
+    {
+      "id": "housing",
+      "title": "Housing",
+      "symbol": "house",
+      "series": [
+        "homePrices",
+        "priceToIncome",
+        "approvals",
+        "completions",
+        "householdDebt"
+      ],
+      "defaultOn": [
+        "homePrices"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "symbol": "storefront",
+      "series": [
+        "insolvencies",
+        "businessInvestment",
+        "profitShare",
+        "bizElectricity"
+      ],
+      "defaultOn": [
+        "insolvencies"
+      ]
+    },
+    {
+      "id": "budget",
+      "title": "Government finances",
+      "symbol": "building.columns",
+      "series": [
+        "budget",
+        "debt",
+        "spending",
+        "tax"
+      ],
+      "defaultOn": [
+        "budget",
+        "debt",
+        "spending",
+        "tax"
+      ]
+    },
+    {
+      "id": "spendingCats",
+      "title": "Spending by category",
+      "symbol": "chart.pie",
+      "series": [
+        "spendWelfare",
+        "spendHealth",
+        "spendStates",
+        "spendEducation",
+        "spendDefence",
+        "spendInterest",
+        "spendEconomy",
+        "spendTransport",
+        "spendSafety",
+        "spendEnvironment",
+        "spendHousing",
+        "spendCulture"
+      ],
+      "defaultOn": [
+        "spendWelfare",
+        "spendHealth",
+        "spendEducation",
+        "spendDefence"
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Trade and the dollar",
+      "symbol": "dollarsign.circle",
+      "series": [
+        "aud",
+        "trade",
+        "commodityPrices",
+        "termsOfTrade"
+      ],
+      "defaultOn": [
+        "aud"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Population",
+      "symbol": "person.3",
+      "series": [
+        "migration",
+        "populationGrowth"
+      ],
+      "defaultOn": [
+        "migration"
+      ]
+    },
+    {
+      "id": "crime",
+      "title": "Crime and safety",
+      "symbol": "shield.lefthalf.filled",
+      "series": [
+        "homicide",
+        "assault",
+        "carTheft",
+        "sexualAssault"
+      ],
+      "defaultOn": [
+        "homicide"
+      ]
+    }
+  ],
+  "colors": {},
+  "links": {},
+  "linesWithBars": [
+    "spending",
+    "tax"
+  ],
+  "ownScale": [
+    "participation",
+    "householdDebt",
+    "profitShare"
+  ]
+}

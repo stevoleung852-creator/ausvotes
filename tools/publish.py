@@ -237,6 +237,15 @@ def main():
     econ = BUNDLED / "economy.json"
     if econ.exists():
         doc = json.loads(econ.read_text())
+        # The Economy page's sections, colours and links (tools/data/economy_layout.json): editing that file changes
+        # the page on the next data update, without an app update. Also written into the bundled copy (committed by
+        # the workflow), so the next build starts with the same layout.
+        layout_file = ROOT / "tools" / "data" / "economy_layout.json"
+        if layout_file.exists():
+            layout = {k: v for k, v in json.loads(layout_file.read_text()).items() if not k.startswith("_")}
+            if doc.get("layout") != layout:
+                doc["layout"] = layout
+                econ.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
         entry = write_json("economy.json", doc)
         entry.update(kind="economy", updated=doc.get("built"))
         manifest["files"]["economy.json"] = entry
