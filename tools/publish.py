@@ -74,6 +74,11 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_crime.py"), "--fetch"])
         if r.returncode:
             print("build_crime.py failed; keeping the previous crime figures")
+        # Spending by category and Labor vs Coalition (ABS Government Finance Statistics). After
+        # build_indicators.py, whose Treasury and RBA downloads it reuses.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_spending.py"), "--fetch"])
+        if r.returncode:
+            print("build_spending.py failed; keeping the previous spending figures")
     if "--fetch-rba" in args and "--fetch-econ" not in args:
         print("running build_econ.py --rba-only…", flush=True)
         subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_econ.py"), "--rba-only"], check=True)

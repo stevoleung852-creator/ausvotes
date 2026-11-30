@@ -74,6 +74,9 @@ struct EconomyData: Codable {
     /// Each figure by state, industry or category ({figure id: [split]}), built by tools/build_breakdowns.py.
     /// Optional so older data files still load.
     let breakdowns: [String: [Split]]?
+    /// Spending by category under Labor and the Coalition, built by tools/build_spending.py. Optional so older
+    /// data files still load.
+    let spendingCompare: SpendingCompare?
 
     /// One way of breaking a figure down (by state, industry...), with each row's history.
     struct Split: Codable, Identifiable {
@@ -217,20 +220,19 @@ enum EconomyLayout {
     static let orderKey = "economy.order"
     static let hiddenKey = "economy.hidden"
     static let builtIns: [EconomyItem] = [
-        .init(id: "cashRate", chip: "Cash rate", title: "RBA cash rate", group: "Cost of living"),
-        .init(id: "unemployment", chip: "Unemployment", title: "Unemployment rate", group: "Jobs and growth"),
-        .init(id: "migration", chip: "Migration", title: "Net overseas migration", group: "Population and business"),
-        .init(id: "insolvencies", chip: "Insolvencies", title: "Company insolvencies", group: "Population and business"),
+        .init(id: "cashRate", chip: "Cash rate", title: "RBA cash rate", group: "Interest rates"),
+        .init(id: "unemployment", chip: "Unemployment", title: "Unemployment rate", group: "Jobs"),
+        .init(id: "migration", chip: "Migration", title: "Net overseas migration", group: "Population"),
+        .init(id: "insolvencies", chip: "Insolvencies", title: "Company insolvencies", group: "Business"),
     ]
-    static let defaultOrder = ["cashRate", "inflation", "wages", "unemployment", "mortgage", "rents", "homePrices",
-                               "approvals", "employment", "participation", "underemployment", "gdp", "gdpPerPerson",
-                               "budget", "debt", "aud", "trade", "migration", "insolvencies", "homicide", "carTheft", "sexualAssault"]
-    static let groupOrder = ["Topics", "Cost of living", "Housing", "Jobs and growth", "Government finances", "Money and trade",
-                             "Population and business", "Crime and safety"]
+    /// Every figure in the order of the dashboard's sections.
+    static var defaultOrder: [String] { EconomyCard.all.flatMap(\.series).reduce(into: []) { if !$0.contains($1) { $0.append($1) } } }
+    static var groupOrder: [String] { ["Topics"] + EconomyCard.all.map(\.title) }
 
     static func all(_ data: EconomyData) -> [EconomyItem] {
         var items = builtIns.filter { $0.id != "unemployment" || data.unemployment != nil }
         items += (data.indicators ?? []).map { EconomyItem(id: $0.id, chip: $0.chip, title: $0.title, group: $0.group) }
+        items = items.map { EconomyItem(id: $0.id, chip: $0.chip, title: $0.title, group: EconomyCard.section(of: $0.id) ?? $0.group) }
         let rank = Dictionary(uniqueKeysWithValues: defaultOrder.enumerated().map { ($1, $0) })
         return items.sorted { (rank[$0.id] ?? 999) < (rank[$1.id] ?? 999) }
     }
@@ -390,7 +392,7 @@ struct EconomyDetailView: View {
         case "migration":
             "Much of net overseas migration — students, New Zealand citizens, returning Australians, visa processing times, and world events like COVID — sits outside the government's annual planning caps. Each year is shown under the party in office for most of it. Recent years are subject to ABS revision."
         case "insolvencies":
-            "Insolvencies follow the economy, interest rates and tax enforcement. COVID support and a pause on tax-debt recovery held numbers down in 2020–22, so part of the later rise is catch-up. Australia also has far more registered companies now (about 3.5 million vs 2 million in 2012), so the share failing has not risen as much as the count."
+            "Insolvencies follow the economy, interest rates and tax enforcement. COVID support and a pause on tax-debt recovery held numbers down in 2020–22, so part of the later rise is catch-up. Australia also has far more registered companies now (about 3.5 million vs 2 million in 2012), so the share failing has not risen as much as the count. Business costs rose at the same time (see the Interest rates and Incomes sections). Over the past 20 years, insolvencies have tracked business loan rates most closely, rising and falling with borrowing costs. Bigger minimum wage rises have often come a year before more insolvencies, though over few years. Business electricity prices don't line up with insolvencies. None of this shows how much each one caused."
         default:
             d.indicator(item.id)?.context ?? ""
         }
@@ -1175,11 +1177,30 @@ private struct EconomyFullScreen: View {
 /// Where each figure is published, for the "Official data" links.
 enum EconomySources {
     private static let links: [String: (String, String)] = [
+        "underlyingInflation": ("Reserve Bank of Australia", "https://www.rba.gov.au/inflation/measures-cpi.html"),
+        "realWages": ("Reserve Bank of Australia (calculated)", "https://www.rba.gov.au/statistics/tables/"),
+        "householdIncome": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
+        "mortgagePaid": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/#interest-rates"),
+        "bizLoanPaid": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/#interest-rates"),
+        "vacancies": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/latest-release"),
+        "unemployedPerVacancy": ("Australian Bureau of Statistics (calculated)", "https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/latest-release"),
+        "householdSpending": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
+        "productivity": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
+        "completions": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release"),
+        "priceToIncome": ("Australian Bureau of Statistics (calculated)", "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/latest-release"),
+        "householdDebt": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
+        "businessInvestment": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
+        "profitShare": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
+        "commodityPrices": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/frequency/commodity-prices/"),
+        "termsOfTrade": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/"),
+        "populationGrowth": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"),
         "cashRate": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/cash-rate/"),
         "mortgage": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/interest-rates/"),
         "aud": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"),
         "inflation": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"),
         "rents": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"),
+        "electricity": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"),
+        "gas": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"),
         "wages": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release"),
         "homePrices": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"),
         "approvals": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release"),
@@ -1191,16 +1212,25 @@ enum EconomySources {
         "gdpPerPerson": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"),
         "trade": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/latest-release"),
         "migration": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"),
+        "minimumWage": ("Fair Work Ombudsman", "https://www.fairwork.gov.au/pay-and-wages/minimum-wages"),
+        "bizElectricity": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/producer-price-indexes-australia/latest-release"),
+        "bizLoanRate": ("Reserve Bank of Australia", "https://www.rba.gov.au/statistics/tables/#interest-rates"),
         "insolvencies": ("ASIC", "https://asic.gov.au/regulatory-resources/find-a-document/statistics/insolvency-statistics/"),
         "budget": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
         "debt": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
+        "spending": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
+        "tax": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
+        "spendingCategories": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/government/government-finance-statistics-annual/latest-release"),
         "homicide": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
         "sexualAssault": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
         "assault": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
         "carTheft": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
     ]
-    static func url(for id: String) -> URL? { links[id].flatMap { URL(string: $0.1) } }
-    static func publisher(for id: String) -> String { links[id]?.0 ?? "Source" }
+    static func url(for id: String) -> URL? { link(id).flatMap { URL(string: $0.1) } }
+    static func publisher(for id: String) -> String { link(id)?.0 ?? "Source" }
+    private static func link(_ id: String) -> (String, String)? {
+        links[id] ?? (SpendingCompare.categoryIDs.contains(id) ? links["spendingCategories"] : nil)
+    }
 }
 
 // MARK: - Series (any figure as dates and values, for the overlapping charts)
@@ -1222,6 +1252,11 @@ struct EconSeries: Identifiable {
     var bars: [(date: Date, value: Double)] = []
     var barUnit: Calendar.Component { freq == "Q" ? .quarter : freq == "FY" || freq == "Y" ? .year : .month }
     var color: Color { EconSeries.palette[id] ?? .orange }
+    /// Shown as lines even when the card shows bars: spending and tax sit beside the budget and debt bars
+    /// without crowding them.
+    static let linesWithBars: Set<String> = ["spending", "tax"]
+    /// Levels far from the rates beside them, drawn on a chart of their own.
+    static let ownScale: Set<String> = ["participation", "householdDebt", "profitShare"]
 
     fileprivate static func monthly(_ s: EconSeries) -> [(date: Date, value: Double)] {
         guard s.step, let first = s.points.first?.date else { return s.points }
@@ -1252,8 +1287,19 @@ struct EconSeries: Identifiable {
         "cashRate": .yellow, "mortgage": .orange, "inflation": .pink, "wages": .green, "rents": .purple,
         "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
         "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .orange, "approvals": .mint,
-        "budget": .yellow, "debt": .orange, "aud": .yellow, "trade": .mint, "migration": .cyan, "insolvencies": .orange,
+        "electricity": Color(red: 0.6, green: 0.55, blue: 1.0), "gas": Color(red: 0.85, green: 0.6, blue: 0.35), "minimumWage": .yellow, "bizElectricity": Color(red: 0.6, green: 0.55, blue: 1.0), "bizLoanRate": .pink, "budget": .yellow, "debt": .orange, "spending": .purple, "tax": .mint, "aud": .yellow, "trade": .mint, "migration": .cyan, "insolvencies": .orange,
         "homicide": .orange, "sexualAssault": .purple, "carTheft": .mint, "assault": .yellow,
+        "spendWelfare": .yellow, "spendHealth": .pink, "spendStates": .gray, "spendEducation": .cyan,
+        "spendDefence": .green, "spendInterest": .orange, "spendEconomy": .purple, "spendTransport": .mint,
+        "spendSafety": .indigo, "spendEnvironment": Color(red: 0.45, green: 0.8, blue: 0.3), "spendHousing": .brown,
+        "spendCulture": .teal,
+        // Build 46 sections
+        "underlyingInflation": .orange, "realWages": .mint, "householdIncome": .cyan,
+        "mortgagePaid": Color(red: 1.0, green: 0.82, blue: 0.5), "bizLoanPaid": Color(red: 1.0, green: 0.62, blue: 0.82),
+        "vacancies": .cyan, "unemployedPerVacancy": .purple, "householdSpending": .cyan, "productivity": .purple,
+        "priceToIncome": .pink, "completions": .cyan, "householdDebt": .purple,
+        "businessInvestment": .cyan, "profitShare": .mint, "commodityPrices": .orange, "termsOfTrade": .cyan,
+        "populationGrowth": .mint,
     ]
 
     func value(at d: Date) -> Double? { points.last { $0.date <= d }?.value }
@@ -1284,7 +1330,11 @@ struct EconSeries: Identifiable {
                                          points: years(data.insolvencies.years), step: false, format: { "\(compact(Int($0))) companies" },
                                          latest: lastFY(data.insolvencies.years), freq: "FY")
         for ind in data.indicators ?? [] {
-            out[ind.id] = EconSeries(id: ind.id, title: ind.title, chip: ind.chip, unit: (ind.prefix ?? "") + (ind.suffix ?? ""),
+            // Levels far from the rates beside them get their own chart, so they don't flatten the others
+            // (participation at 66% next to unemployment at 4%).
+            let own = EconSeries.ownScale.contains(ind.id)
+            out[ind.id] = EconSeries(id: ind.id, title: ind.title, chip: ind.chip,
+                                     unit: (ind.prefix ?? "") + (ind.suffix ?? "") + (own ? " " + ind.id : ""),
                                      points: ind.points.map { (ind.freq == "FY" ? isoDate($0.date) : isoDate($0.date), $0.value) },
                                      step: false, format: { ind.format($0) },
                                      latest: ind.points.last.map { period($0.date, freq: ind.freq) } ?? "",
@@ -1303,32 +1353,46 @@ struct EconomyCard: Identifiable, Hashable {
     let series: [String]
     let defaultOn: [String]
 
+    /// Grouped the way the RBA and ABS group them (prices, incomes, interest rates, jobs, growth, housing, business,
+    /// government, trade, population), starting with what households feel most.
     static let all: [EconomyCard] = [
-        .init(id: "living", title: "Cost of living", symbol: "cart",
-              series: ["cashRate", "mortgage", "inflation", "wages", "rents", "migration"], defaultOn: ["cashRate", "inflation", "wages"]),
+        .init(id: "prices", title: "Prices", symbol: "cart",
+              series: ["inflation", "underlyingInflation", "rents", "migration", "electricity", "gas"], defaultOn: ["inflation", "underlyingInflation", "rents", "migration"]),
+        .init(id: "incomes", title: "Incomes", symbol: "banknote",
+              series: ["wages", "realWages", "minimumWage", "householdIncome"], defaultOn: ["wages", "realWages"]),
+        .init(id: "rates", title: "Interest rates", symbol: "percent",
+              series: ["cashRate", "mortgage", "mortgagePaid", "bizLoanRate", "bizLoanPaid"], defaultOn: ["cashRate", "mortgagePaid"]),
         .init(id: "jobs", title: "Jobs", symbol: "briefcase",
-              series: ["unemployment", "underemployment", "participation", "employment"], defaultOn: ["unemployment", "underemployment"]),
+              series: ["unemployment", "underemployment", "participation", "employment", "vacancies", "unemployedPerVacancy"],
+              defaultOn: ["unemployment", "underemployment"]),
         .init(id: "growth", title: "Economic growth", symbol: "chart.line.uptrend.xyaxis",
-              series: ["gdp", "gdpPerPerson"], defaultOn: ["gdp", "gdpPerPerson"]),
+              series: ["gdpPerPerson", "gdp", "householdSpending", "productivity"], defaultOn: ["gdpPerPerson", "gdp"]),
         .init(id: "housing", title: "Housing", symbol: "house",
-              series: ["homePrices", "approvals"], defaultOn: ["homePrices"]),
+              series: ["homePrices", "priceToIncome", "approvals", "completions", "householdDebt"], defaultOn: ["homePrices"]),
+        .init(id: "business", title: "Business", symbol: "storefront",
+              series: ["insolvencies", "businessInvestment", "profitShare", "bizElectricity"], defaultOn: ["insolvencies"]),
         .init(id: "budget", title: "Government finances", symbol: "building.columns",
-              series: ["budget", "debt"], defaultOn: ["budget", "debt"]),
-        .init(id: "money", title: "Money and trade", symbol: "dollarsign.circle",
-              series: ["aud", "trade"], defaultOn: ["aud"]),
-        .init(id: "people", title: "Population and business", symbol: "person.3",
-              series: ["migration", "insolvencies"], defaultOn: ["migration"]),
+              series: ["budget", "debt", "spending", "tax"], defaultOn: ["budget", "debt", "spending", "tax"]),
+        .init(id: "spendingCats", title: "Spending by category", symbol: "chart.pie",
+              series: SpendingCompare.categoryIDs, defaultOn: ["spendWelfare", "spendHealth", "spendEducation", "spendDefence"]),
+        .init(id: "money", title: "Trade and the dollar", symbol: "dollarsign.circle",
+              series: ["aud", "trade", "commodityPrices", "termsOfTrade"], defaultOn: ["aud"]),
+        .init(id: "people", title: "Population", symbol: "person.3",
+              series: ["migration", "populationGrowth"], defaultOn: ["migration"]),
         .init(id: "crime", title: "Crime and safety", symbol: "shield.lefthalf.filled",
               series: ["homicide", "assault", "carTheft", "sexualAssault"], defaultOn: ["homicide"]),
     ]
     var item: EconomyItem { EconomyItem(id: id, chip: title, title: title, group: "Topics") }
+    /// The section a figure belongs to. Migration also sits in Prices beside rents, but its home is Population
+    /// (the last card that shows it).
+    static func section(of id: String) -> String? { all.last { $0.series.contains(id) }?.title }
 }
 
 // MARK: - Overlapping chart
 
 /// Several figures on one time chart, shaded by the party in government. Figures with different units
 /// get a chart each, stacked, so nothing is drawn against the wrong scale.
-private struct MultiSeriesChart: View {
+struct MultiSeriesChart: View {
     let series: [EconSeries]
     let terms: [EconomyData.Term]
     @Environment(\.econChartHeight) private var chartHeight
@@ -1373,7 +1437,15 @@ private struct MultiSeriesChart: View {
             CovidBand(detailed: pmLabels)
             if lo < 0 { RuleMark(y: .value("Zero", 0)).foregroundStyle(.secondary.opacity(0.6)) }
             if bars {
-                ForEach(group) { s in
+                ForEach(group.filter { EconSeries.linesWithBars.contains($0.id) }) { s in
+                    ForEach(Array(s.points.enumerated()), id: \.offset) { _, p in
+                        LineMark(x: .value("Date", p.date), y: .value("Value", p.value), series: .value("Series", s.id))
+                            .foregroundStyle(s.color)
+                            .lineStyle(StrokeStyle(lineWidth: 2))
+                            .symbol { Circle().fill(s.color).frame(width: 5, height: 5) }
+                    }
+                }
+                ForEach(group.filter { !EconSeries.linesWithBars.contains($0.id) }) { s in
                     let labelled = Self.labelledBars(s, all: pmLabels)
                     ForEach(Array(s.bars.enumerated()), id: \.offset) { i, p in
                         if labelled.contains(i) {
@@ -1455,8 +1527,11 @@ private struct MultiSeriesChart: View {
     private func axisLabel(_ s: EconSeries, _ v: Double, step: Double) -> String {
         switch s.unit {
         case "people", "companies": return compact(Int(v))
+        case "scaled 0–100": return String(Int(v.rounded()))
         default:
-            let short = s.unit.replacingOccurrences(of: "% of GDP", with: "%").replacingOccurrences(of: " US¢", with: "¢")
+            // A unit marked for its own chart ("% participation") labels its axis with just the unit.
+            let base = EconSeries.ownScale.contains(s.id) ? String(s.unit.dropLast(s.id.count + 1)) : s.unit
+            let short = base.replacingOccurrences(of: "% of GDP", with: "%").replacingOccurrences(of: " US¢", with: "¢")
             let prefix = short.hasPrefix("$") ? "$" : ""
             let suffix = prefix.isEmpty ? short : String(short.dropFirst())
             let d = (v * 100).rounded() / 100 == v.rounded() ? 0 : ((v * 10).rounded() == v * 10 ? 1 : 2)
@@ -1471,11 +1546,15 @@ private struct MultiSeriesChart: View {
 struct EconomyScreen: View {
     var embedded = false
     @Environment(DataStore.self) private var store
-    @AppStorage("economy.cards.order") private var order = ""
-    @AppStorage("economy.cards.hidden") private var hidden = ""
+    @AppStorage("economy.cards.order.v2") private var order = ""   // v2: sections regrouped in build 46
+    @AppStorage("economy.cards.hidden.v2") private var hidden = ""
     @State private var toggles = EconomyToggles()
     @State private var customising = false
     @State private var fullScreen: EconomyCard?
+    /// Charts people made themselves, saved on the device.
+    @AppStorage(CustomChartStore.key) private var customRaw = ""
+    @State private var editing: CustomChart?
+    private var customCharts: [CustomChart] { CustomChartStore.decode(customRaw) }
     @Environment(\.horizontalSizeClass) private var sizeClass
     /// "" for Australia, or a state's Jurisdiction raw value.
     @AppStorage("economy.region") private var regionRaw = ""
@@ -1504,12 +1583,18 @@ struct EconomyScreen: View {
                         }
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
                                   spacing: 16) {
+                            ForEach(customCharts) { chart in
+                                CustomChartCard(chart: chart, all: all, terms: terms,
+                                                onEdit: { editing = chart },
+                                                onDelete: { customRaw = CustomChartStore.encode(customCharts.filter { $0.id != chart.id }) })
+                            }
                             ForEach(cards.filter { c in c.series.contains { all[$0] != nil } }) { card in
                                 EconomyCardView(card: card, data: data, all: all, terms: terms, stateRows: rows, national: national,
                                                 toggles: toggles.box(for: card)) {
                                     fullScreen = card
                                 }
                             }
+                            CreateChartTile { editing = CustomChart(name: "", series: [], fromYear: nil, scaled: false) }
                         }
                         .padding(.horizontal, 16)
                         Text(region.map { r in "\(r.label): shading shows the party in government in the state: blue for the Liberals or Coalition, red for Labor. \(StateEconomy.nationalOnly) Tap a figure for its trend against Australia's." }
@@ -1518,6 +1603,14 @@ struct EconomyScreen: View {
                             .padding(.horizontal, 20).padding(.vertical, 12)
                     }
                     .background(Color(.systemGroupedBackground))
+                    .sheet(item: $editing) { chart in
+                        CustomChartEditor(chart: chart, all: all, terms: terms) { saved in
+                            var list = customCharts
+                            if let i = list.firstIndex(where: { $0.id == saved.id }) { list[i] = saved } else { list.insert(saved, at: 0) }
+                            customRaw = CustomChartStore.encode(list)
+                        }
+                        .presentationSizing(.page)
+                    }
                     .fullScreenCover(item: $fullScreen) { card in
                         CardFullScreen(card: card, data: data, all: all, terms: terms, on: Bindable(toggles.box(for: card)).on,
                                        bars: Bindable(toggles.box(for: card)).bars)
@@ -1533,6 +1626,11 @@ struct EconomyScreen: View {
             .navigationTitle(region.map { "Economy · \($0.shortLabel)" } ?? "Economy")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    Button { editing = CustomChart(name: "", series: [], fromYear: nil, scaled: false) } label: {
+                        Label("Create a chart", systemImage: "plus")
+                    }
+                }
                 ToolbarItem(placement: .primaryAction) {
                     Button { customising = true } label: { Label("Customise", systemImage: "slider.horizontal.3") }
                 }
@@ -1684,6 +1782,20 @@ private struct EconomyCardView: View {
                         if id != available.last { Divider() }
                     }
                 }
+            }
+            if card.id == "spendingCats", let compare = data.spendingCompare {
+                NavigationLink { SpendingCompareView(compare: compare) } label: {
+                    HStack {
+                        Label("Labor vs Coalition: what grew, what shrank", systemImage: "arrow.left.arrow.right")
+                            .font(.subheadline.weight(.medium))
+                        Spacer()
+                        Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                    }
+                    .padding(12)
+                    .background(Color.accentColor.opacity(0.12), in: .rect(cornerRadius: 12))
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
             }
             Menu {
                 ForEach(available, id: \.self) { id in
@@ -2214,7 +2326,7 @@ enum StateEconomy {
         switch j { case .act: "Australian Capital Territory"; default: j.label }
     }
     /// Figures that aren't published by state (set nationally, or the ABS doesn't split them).
-    static let nationalOnly = "The cash rate, mortgage rates, the budget, net debt, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city. Assault rates are only shown for a state, and not for Victoria, which doesn't release them."
+    static let nationalOnly = "The cash rate, mortgage rates, the minimum wage, business power and loan rates, the budget, net debt, federal spending and tax, spending by category, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city; electricity and gas prices are national. Assault rates are only shown for a state, and not for Victoria, which doesn't release them."
 
     /// Each figure's state history as a breakdown row, keyed by figure id.
     static func rows(_ data: EconomyData, _ j: Jurisdiction) -> [String: (split: EconomyData.Split, row: EconomyData.Split.Row)] {
@@ -2257,7 +2369,8 @@ enum StateEconomy {
             if id == "homePrices" { title = "Average home price" }
             if id == "assault" { title = "Assault rate"; chip = "Assault" }
             if row.isTrend { title += " (trend)" }
-            var s = EconSeries(id: id, title: title, chip: chip, unit: split.prefix + (row.suffix ?? split.suffix),
+            var s = EconSeries(id: id, title: title, chip: chip,
+                               unit: split.prefix + (row.suffix ?? split.suffix) + (EconSeries.ownScale.contains(id) ? " " + id : ""),
                                points: row.points.map { (isoDate($0.date), $0.value) }, step: false,
                                format: { split.format($0, row: row) + (id == "migration" ? " people" : "") },
                                latest: row.points.last.map { EconSeries.period($0.date, freq: split.freq) } ?? "",
