@@ -146,7 +146,7 @@ struct PolicyVote: Codable, Identifiable {
         switch house { case "senate": "Senate"; case "assembly": "Assembly"; case "council": "Council"; default: "House" }
     }
     var houseName: String {
-        let state = source == "vic" ? "Victorian " : source == "qld" ? "Queensland " : source == "sa" ? "SA " : source == "tas" ? "Tasmanian " : source == "act" ? "ACT " : "NSW "
+        let state = source == "vic" ? "Victorian " : source == "qld" ? "Queensland " : source == "sa" ? "SA " : source == "tas" ? "Tasmanian " : source == "act" ? "ACT " : source == "nt" ? "NT " : "NSW "
         switch house {
         case "senate": return "Senate"
         case "assembly": return state + (source == "sa" || source == "tas" ? "House of Assembly" : "Legislative Assembly")
@@ -154,17 +154,17 @@ struct PolicyVote: Codable, Identifiable {
         default: return "House of Representatives"
         }
     }
-    var isState: Bool { source == "nsw" || source == "vic" || source == "qld" || source == "sa" || source == "tas" || source == "act" }
+    var isState: Bool { source == "nsw" || source == "vic" || source == "qld" || source == "sa" || source == "tas" || source == "act" || source == "nt" }
     /// The state parliament this vote was in, for wording ("NSW", "Victorian", "Queensland").
     var stateAdjective: String {
-        switch source { case "vic": "Victorian"; case "qld": "Queensland"; case "sa": "South Australian"; case "tas": "Tasmanian"; case "act": "ACT"; default: "NSW" }
+        switch source { case "vic": "Victorian"; case "qld": "Queensland"; case "sa": "South Australian"; case "tas": "Tasmanian"; case "act": "ACT"; case "nt": "NT"; default: "NSW" }
     }
 
     var url: URL? {
         if source == "nsw", let h = hansard {
             return URL(string: "https://www.parliament.nsw.gov.au/Hansard/Pages/HansardResult.aspx#/docid/'\(h)'")
         }
-        if source == "vic" || source == "qld" || source == "tas" || source == "act", let h = hansard, !h.isEmpty { return URL(string: h) }   // the day's official record
+        if source == "vic" || source == "qld" || source == "tas" || source == "act" || source == "nt", let h = hansard, !h.isEmpty { return URL(string: h) }   // the day's official record
         if source == "sa" {   // the papers' listing pages (their files have no lasting address)
             return URL(string: house == "council" ? "https://www.parliament.sa.gov.au/en/Legislative-Council/Minutes-of-the-Proceedings"
                                                   : "https://www.parliament.sa.gov.au/en/House-of-Assembly/Votes-and-Proceedings")
@@ -228,6 +228,9 @@ struct PoliciesScreen: View {
     @AppStorage("policies.hideRead") private var hideRead = false
     /// The policy open in the right-hand column on wide screens.
     @State private var selectedPolicy: Int?
+    /// A state vote open in the right-hand column (wide screens).
+    @State private var selectedVote: String?
+    private static let voteSelection = -2
     /// Which parliament's votes to show, chosen from its tile.
     var parliament: Jurisdiction = .federal
     /// Wide screens: goes back to the parliament tiles (narrow screens use the normal Back button).
@@ -264,8 +267,11 @@ struct PoliciesScreen: View {
                             }
                         }
                         if parliament != .federal {
-                            StateVotesSections(parliament: parliament, data: store.stateVotes(parliament),
-                                               wide: sizeClass == .regular && !embedded, selected: $selectedPolicy)
+                            if search.isEmpty {
+                                StateVotesSections(parliament: parliament, data: store.stateVotes(parliament),
+                                                   wide: sizeClass == .regular && !embedded, selected: $selectedPolicy)
+                            }
+                            stateVoteRows
                         }
                         if parliament == .federal, focusParty != nil || year != nil {
                             Section {
@@ -335,7 +341,7 @@ struct PoliciesScreen: View {
                     }
                     // Card style everywhere: on iPad the sidebar style fills the selected row with solid blue.
                     .listStyle(.insetGrouped)
-                    .searchable(text: $search, prompt: "Search policies")
+                    .searchable(text: $search, prompt: parliament == .federal ? "Search policies" : "Search votes")
                 } else if !store.policiesLoaded {
                     ProgressView("Loading voting records…")
                 } else {
@@ -347,6 +353,7 @@ struct PoliciesScreen: View {
             .refreshable { await store.refreshPolicies() }
             .navigationTitle(parliament.shortLabel)
             .navigationBarTitleDisplayMode(.inline)
+            .onChange(of: selectedPolicy) { _, p in if p != Self.voteSelection { selectedVote = nil } }
             .onChange(of: focusParty) { _, p in if p == nil && sort == .support { sort = .recent } }
             // Wide enough on big screens (iPhone Duo open, iPad) for the title and both buttons.
             .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
@@ -395,7 +402,11 @@ struct PoliciesScreen: View {
         } detail: {
             // Right-hand column on wide screens (iPhone Duo open, iPad). Its own stack, so a member's profile
             // opens on top of the policy (with Back) instead of replacing it.
-            if let votesData, selectedPolicy == LatestVotesView.selectionID {
+            if let votesData, selectedPolicy == Self.voteSelection, let id = selectedVote,
+               let vote = votesData.latestVotes?.first(where: { $0.id == id }), let lists = votesData.divisionVotes?[id] {
+                NavigationStack { VoteDetailView(vote: vote, lists: lists, data: votesData, showsBack: false) }
+                    .id(id)
+            } else if let votesData, selectedPolicy == LatestVotesView.selectionID {
                 NavigationStack { LatestVotesView(data: votesData) }
                     .id("\(LatestVotesView.selectionID)-\(parliament.rawValue)")
             } else if let data, let id = selectedPolicy, let policy = data.policies.first(where: { $0.id == id }) {
@@ -406,6 +417,49 @@ struct PoliciesScreen: View {
             } else {
                 ContentUnavailableView("Pick a policy", systemImage: "checklist",
                                        description: Text("See how each party and member voted."))
+            }
+        }
+    }
+
+    /// A state parliament's newest votes right in the list (or the ones matching the search), each opening
+    /// in the right-hand column on wide screens.
+    @ViewBuilder private var stateVoteRows: some View {
+        if let data = store.stateVotes(parliament), let all = data.latestVotes, !all.isEmpty {
+            let shown = search.isEmpty ? Array(all.prefix(12))
+                : Array(all.filter { $0.title.localizedCaseInsensitiveContains(search)
+                    || ($0.summary ?? "").localizedCaseInsensitiveContains(search) }.prefix(60))
+            Section {
+                if shown.isEmpty {
+                    Text("No votes match “\(search)”.").foregroundStyle(.secondary)
+                }
+                ForEach(shown) { vote in
+                    let lists = data.divisionVotes?[vote.id]
+                    let row = VStack(alignment: .leading, spacing: 2) {
+                        Text(vote.displayDate).font(.caption).foregroundStyle(.secondary)
+                        LatestVoteRow(vote: vote, lists: lists)
+                    }
+                    if let lists {
+                        if sizeClass == .regular && !embedded {
+                            Button { selectedVote = vote.id; selectedPolicy = Self.voteSelection } label: {
+                                HStack {
+                                    row
+                                    Spacer(minLength: 0)
+                                    Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                                }
+                                .contentShape(.rect)
+                            }
+                            .buttonStyle(.plain)
+                            .listRowBackground(selectedVote == vote.id ? Color.selectedRow : nil)
+                            .accessibilityAddTraits(selectedVote == vote.id ? .isSelected : [])
+                        } else {
+                            NavigationLink { VoteDetailView(vote: vote, lists: lists, data: data) } label: { row }
+                        }
+                    } else {
+                        row
+                    }
+                }
+            } header: {
+                Text(search.isEmpty ? "Newest votes" : "\(shown.count) \(shown.count == 1 ? "vote" : "votes") matching “\(search)”")
             }
         }
     }
@@ -911,6 +965,9 @@ private struct StateVotesSections: View {
         if parliament == .sa {
             return "Every recorded vote in the House of Assembly and Legislative Council, from the Parliament of South Australia's official minutes (Votes and Proceedings, and Minutes of the Proceedings). Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally."
         }
+        if parliament == .nt {
+            return "Every recorded vote in the Legislative Assembly (the NT's only house of parliament), from its Minutes of Proceedings as kept by the NT Library. Some older minutes are scanned pages whose names can't be read reliably, so a few votes may be missing. Policy report cards like the federal ones aren't available for state and territory parliaments."
+        }
         if parliament == .act {
             return "Every recorded vote in the Legislative Assembly (the ACT's only house of parliament), from its Hansard. Most questions are decided on the voices, so recorded votes are fewer than in other parliaments. Policy report cards like the federal ones aren't available for state and territory parliaments."
         }
@@ -930,7 +987,7 @@ private struct StateVotesSections: View {
         if let data, let latest = data.latestVotes, let newest = latest.first {
             Section {
                 let label = LatestVotesRow(count: latest.count, newest: newest,
-                                           title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament == .qld ? "Queensland" : parliament == .sa ? "South Australian" : parliament == .tas ? "Tasmanian" : parliament == .act ? "ACT" : parliament.shortLabel) \(parliament == .act ? "Assembly" : "Parliament")")
+                                           title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament == .qld ? "Queensland" : parliament == .sa ? "South Australian" : parliament == .tas ? "Tasmanian" : parliament == .act ? "ACT" : parliament == .nt ? "NT" : parliament.shortLabel) \(parliament == .act || parliament == .nt ? "Assembly" : "Parliament")")
                 if wide {
                     Button { selected = LatestVotesView.selectionID } label: {
                         HStack {

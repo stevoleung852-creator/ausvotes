@@ -1023,6 +1023,95 @@ def build_qld_votes():
             "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
 
 
+NT_DIR = RAW / "nt"
+# Members elected at by-elections since 2024 (NT Electoral Commission), with the day they were sworn in.
+NT_LATER = [{"name": "Ed Smelt", "party": "ALP", "electorate": "Nightcliff", "from": "2026-05-05", "replaces": "Kat McNamara"},
+            {"name": "Stuart Yiwarr McGrath", "party": "ALP", "electorate": "Mulka", "from": "2026-10-13",
+             "replaces": "Yingiya Mark Guyula"}]
+
+
+def build_nt_votes():
+    """NT Legislative Assembly votes (data-raw/nt, saved by tools/fetch_nt_divisions.py), shaped like
+    policies.json. The minutes name members by title and surname ("Mr Yan", "J Davis"); full names, parties
+    and electorates come from the 2024 election and the by-elections since."""
+    f = NT_DIR / "divisions.json"
+    if not f.exists():
+        return None
+    cache = json.loads(f.read_text())
+    norm = lambda x: re.sub(r"[^a-z]", "", x.replace("’", "'").lower())
+    members = []   # (surname key, full name, party, electorate)
+    nt = OUT / "nt-2024.json"
+    if nt.exists():
+        for seat in json.loads(nt.read_text())["seats"]:
+            w = seat.get("winner") or {}
+            if w.get("name"):
+                members.append((w["name"], w["party"], seat["name"]))
+    # Members who left still voted before they went, so they stay on the list.
+    members += [(m["name"], m["party"], m["electorate"]) for m in NT_LATER]
+    people, index = [], {}
+
+    def person(raw):
+        if raw in index:
+            return index[raw]
+        parts = raw.split(" ")
+        initial = parts[0] if len(parts[0]) == 1 else ""
+        surname = parts[-1]
+        options = [m for m in members if norm(m[0].split(" ")[-1]) == norm(surname)]
+        if initial:
+            options = [m for m in options if m[0].startswith(initial)] or options
+        if len(options) == 1:
+            name, pk, seat = options[0]
+            entry = {"name": name, "party": pk, "partyName": "", "electorate": seat, "house": "assembly"}
+        else:
+            entry = {"name": raw, "party": "OTH", "partyName": "Party not known", "electorate": "NT", "house": "assembly"}
+        index[raw] = len(people)
+        people.append(entry)
+        return index[raw]
+
+    rows, lists = [], {}
+    for day in cache["days"].values():
+        for d in day["divisions"]:
+            voters = []
+            for vote, names in (("a", d["ayes"]), ("n", d["noes"])):
+                for raw in names:
+                    i = person(raw)
+                    p = people[i]
+                    grp = p["partyName"] if p["party"] == "OTH" else p["party"]
+                    voters.append((i, p["name"], p["party"], p["partyName"], p["electorate"], vote, grp))
+            if not voters:
+                continue
+            raw_title = re.sub(r"^MOTION:\s*", "", d["title"])
+            title = caps_title(raw_title) if raw_title.isupper() else raw_title
+            title = re.sub(r"\(Serial (\d+)\)", r"(Serial \1)", re.sub(r"\bAi\b", "AI", title))
+            q, ql = d["question"], d["question"].lower()
+            stage = ""
+            if "read a second time" in ql:
+                kind, stage = "secondReading", "Second reading"
+            elif "read a third time" in ql:
+                kind, stage = "thirdReading", "Third reading"
+            elif "stand as printed" in ql or ("amendment" in ql and " Bill" in title):
+                kind, stage = "amendment", "Consideration in detail"
+            else:
+                kind = vote_kind(title, q)
+                if kind == "amendment" and " Bill" not in title:
+                    kind = "motion"
+            if stage:
+                title += f" — {stage}"
+            passed = d["result"] == "affirmative" if d["result"] else len(d["ayes"]) > len(d["noes"])
+            row = {"date": d["date"], "title": title, "house": "assembly", "number": d["number"], "time": "",
+                   "passed": passed, "mover": "", "moverParty": "", "moverPartyName": "",
+                   "summary": q, "policies": [], "source": "nt", "hansard": day.get("link", ""), "kind": kind}
+            if row["kind"] == "motion" and " Bill" in title:
+                row["kind"] = "bill"
+            lists[f"assembly-{d['date']}-{d['number']}"] = vote_lists(voters)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r["number"]), reverse=True)
+    newest = rows[0]["date"] if rows else ""
+    return {"source": "NT Legislative Assembly Minutes of Proceedings (via Territory Stories)",
+            "sourceURL": "https://territorystories.nt.gov.au", "fetched": newest, "people": people, "policies": [],
+            "divisionVotes": lists, "latestVotes": rows}
+
+
 ACT_DIR = RAW / "act"
 ACT_PARTY = {"labor": ("ALP", ""), "liberal": ("LIB", ""), "liberals": ("LIB", ""), "greens": ("GRN", ""), "green": ("GRN", ""),
              "independent": ("IND", "")}
@@ -1464,6 +1553,10 @@ def main():
     if sa:
         (OUT / "votes-sa.json").write_text(json.dumps(sa, separators=(",", ":"), ensure_ascii=False))
         print(f"South Australian votes: {len(sa['latestVotes'])} divisions, {len(sa['people'])} members")
+    ntv = build_nt_votes()
+    if ntv:
+        (OUT / "votes-nt.json").write_text(json.dumps(ntv, separators=(",", ":"), ensure_ascii=False))
+        print(f"NT votes: {len(ntv['latestVotes'])} divisions, {len(ntv['people'])} members")
     act = build_act_votes()
     if act:
         (OUT / "votes-act.json").write_text(json.dumps(act, separators=(",", ":"), ensure_ascii=False))

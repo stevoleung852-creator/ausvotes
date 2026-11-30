@@ -108,6 +108,8 @@ struct VoteKindSection: View {
         oneHouse && kind == .thirdReading
             ? (place == "The ACT"
                ? "Yes means passing the bill. The ACT has only one house of parliament, so once passed it becomes law when it's notified."
+               : place == "The Northern Territory"
+               ? "Yes means passing the bill. The NT has only one house of parliament, so it then needs only the Administrator's assent to become law."
                : "Yes means passing the bill. \(place) has only one house of parliament, so it then needs only Royal Assent to become law.")
             : kind.yesMeans
     }

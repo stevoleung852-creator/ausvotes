@@ -127,6 +127,8 @@ struct HomeScreen: View {
     /// Australia ("") or a state, shared with the Economy page so both show the same place.
     @AppStorage("economy.region") private var econRegion = ""
     @State private var fullScreen: AppModule?
+    /// A parliament (seats and votes, and policies federally) opened from "Who governs" on a wide screen.
+    @State private var openParliament: Jurisdiction?
     @State private var customizing = false
     @State private var path: [AppModule] = []
 
@@ -193,6 +195,9 @@ struct HomeScreen: View {
                             .padding()
                     }
             }
+            .fullScreenCover(item: $openParliament) { j in
+                PoliciesScreen(parliament: j, onBack: { openParliament = nil })
+            }
             .animation(.snappy, value: visible)
         }
     }
@@ -214,7 +219,11 @@ struct HomeScreen: View {
     /// While an election is being counted: a big card with the seat bar and the leading parties.
     @ViewBuilder private var liveCard: some View {
         if let live = store.elections.first(where: \.isProvisional), let full = store.election(live.id) {
-            let top = full.summary.filter { $0.seats > 0 }.sorted { $0.seats > $1.seats }.prefix(4)
+            // Every party with a seat so far (no one left off for being small); on a phone, the smallest share a cell.
+            let all = full.summary.filter { $0.seats > 0 }.sorted { $0.seats > $1.seats }
+            let room = sizeClass == .regular ? 7 : 5
+            let top = all.count > room ? Array(all.prefix(room - 1)) : all
+            let others = all.count > room ? all.dropFirst(room - 1).reduce(0) { $0 + $1.seats } : 0
             Button {
                 app.jurisdiction = live.jurisdiction
                 app.select(live.id)
@@ -245,6 +254,15 @@ struct HomeScreen: View {
                             }
                             .frame(maxWidth: .infinity)
                         }
+                        if others > 0 {
+                            Divider().frame(height: 34)
+                            VStack(spacing: 2) {
+                                Text("\(others)").font(.system(.title2, design: .rounded).weight(.bold)).monospacedDigit()
+                                Text("+\(all.count - top.count) others").font(.caption).lineLimit(1).minimumScaleFactor(0.7)
+                                    .foregroundStyle(.secondary)
+                            }
+                            .frame(maxWidth: .infinity)
+                        }
                     }
                     .foregroundStyle(.primary)
                 }
@@ -253,7 +271,7 @@ struct HomeScreen: View {
                 .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(.orange.opacity(0.35), lineWidth: 1))
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("\(live.title), live. " + top.map { "\($0.party.name) \($0.seats)" }.joined(separator: ", "))
+            .accessibilityLabel("\(live.title), live. " + all.map { "\($0.party.name) \($0.seats)" }.joined(separator: ", "))
         }
     }
 
@@ -266,9 +284,14 @@ struct HomeScreen: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 10) {
                         ForEach(all) { p in
-                            if p.id == .federal {
-                                // Federal has policy report cards too: open it in Policies, as from its tile there.
-                                Button { app.openParliament = .federal; open(.policies) } label: { GovernsChip(seats: p) }
+                            if sizeClass == .regular {
+                                // Wide screens: the parliament in two columns (votes on the left, seats on the right),
+                                // as from its tile in Policies. Two columns can't sit inside Home's stack, so it shows
+                                // over Home, and Back comes straight back here.
+                                Button { openParliament = p.id } label: { GovernsChip(seats: p) }
+                                    .buttonStyle(.plain)
+                            } else if p.id == .federal {
+                                NavigationLink { PoliciesScreen(embedded: true, parliament: .federal) } label: { GovernsChip(seats: p) }
                                     .buttonStyle(.plain)
                             } else {
                                 // A state: its seats and newest votes on one page.

@@ -102,6 +102,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_sa_divisions.py")])
         if r.returncode:
             print("fetch_sa_divisions.py failed; keeping the previous South Australian votes")
+        # NT Legislative Assembly votes (its minutes, from the NT Library's archive). Same again.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nt_divisions.py")])
+        if r.returncode:
+            print("fetch_nt_divisions.py failed; keeping the previous NT votes")
         # ACT Legislative Assembly votes (its Hansard). Same again.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_act_divisions.py")])
         if r.returncode:
@@ -169,6 +173,12 @@ def main():
         entry.update(kind="votes", updated=sa["fetched"])
         manifest["files"]["votes-sa.json"] = entry
         print(f"South Australian votes: {len(sa['latestVotes'])}")
+    ntv = bd.build_nt_votes()
+    if ntv:
+        entry = write_json("votes-nt.json", ntv)
+        entry.update(kind="votes", updated=ntv["fetched"])
+        manifest["files"]["votes-nt.json"] = entry
+        print(f"NT votes: {len(ntv['latestVotes'])}")
     act = bd.build_act_votes()
     if act:
         entry = write_json("votes-act.json", act)

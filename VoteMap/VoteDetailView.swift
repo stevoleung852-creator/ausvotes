@@ -6,6 +6,8 @@ struct VoteDetailView: View {
     let vote: PolicyVote
     let lists: DivisionVotes
     let data: PolicyData
+    /// Off at the root of the iPad's right-hand column, where there's nothing to go back to.
+    var showsBack = true
     @State private var expanded: Set<String> = []
     @Environment(\.dismiss) private var dismiss
     /// The summary starts at five lines: unedited ones are long stretches of Hansard.
@@ -37,7 +39,7 @@ struct VoteDetailView: View {
                 WatchVoteButton(vote: vote)
             }
 
-            if let kind = vote.voteKind { VoteKindSection(kind: kind, oneHouse: vote.source == "qld" || vote.source == "act", place: vote.source == "act" ? "The ACT" : "Queensland") }
+            if let kind = vote.voteKind { VoteKindSection(kind: kind, oneHouse: ["qld", "act", "nt"].contains(vote.source), place: vote.source == "act" ? "The ACT" : vote.source == "nt" ? "The Northern Territory" : "Queensland") }
             if let bills = vote.bills, !bills.isEmpty { BillStatusSection(bills: bills) }
 
             if let summary = vote.summary, !summary.isEmpty {
@@ -113,7 +115,7 @@ struct VoteDetailView: View {
             if let url = vote.url {
                 Section {
                     Link(destination: url) {
-                        Label(vote.source == "vic" ? "Read the minutes for this day" : vote.source == "qld" ? "Read the Record of Proceedings for this day" : vote.source == "sa" ? "Find this day's minutes" : vote.source == "tas" ? "Read the Votes and Proceedings for this day" : vote.source == "act" ? "Read the Hansard for this day" : vote.isState ? "Read the Hansard for this day" : vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
+                        Label(vote.source == "vic" ? "Read the minutes for this day" : vote.source == "qld" ? "Read the Record of Proceedings for this day" : vote.source == "sa" ? "Find this day's minutes" : vote.source == "tas" ? "Read the Votes and Proceedings for this day" : vote.source == "act" ? "Read the Hansard for this day" : vote.source == "nt" ? "Read the minutes for this day" : vote.isState ? "Read the Hansard for this day" : vote.isFromAPH ? "See House votes on aph.gov.au" : "See this vote on They Vote For You",
                               systemImage: "arrow.up.right.square")
                     }
                 } footer: {
@@ -122,6 +124,7 @@ struct VoteDetailView: View {
                          : vote.source == "sa" ? "From the Parliament of South Australia's official minutes."
                          : vote.source == "tas" ? "From the Tasmanian House of Assembly's Votes and Proceedings."
                          : vote.source == "act" ? "From the ACT Legislative Assembly's Hansard."
+                         : vote.source == "nt" ? "From the NT Legislative Assembly's Minutes of Proceedings, kept by the Library & Archives NT (Territory Stories)."
                          : vote.isState ? "From the NSW Parliament's Hansard (CC BY 4.0)."
                          : vote.isFromAPH ? "From the House of Representatives' division records (Parliament of Australia)."
                                         : "Votes from \(data.source).")
@@ -136,9 +139,11 @@ struct VoteDetailView: View {
         // (seen with NSW votes), which left no way back to the list.
         .navigationBarBackButtonHidden(true)
         .toolbar {
+            if showsBack {
             ToolbarItem(placement: .topBarLeading) {
                 Button { dismiss() } label: { Image(systemName: "chevron.backward") }
                     .accessibilityLabel("Back")
+            }
             }
         }
     }
@@ -174,7 +179,7 @@ struct VoteDetailView: View {
                     Text(person.name).font(.subheadline)
                     Text(person.house == "senate" ? "Senator for \(person.electorate)"
                          : person.house == "council" ? "Legislative Council · \(person.partyName.isEmpty ? person.party.name : person.partyName)"
-                         : ["Queensland", "Victoria", "New South Wales", "South Australia", "Tasmania", "ACT"].contains(person.electorate)   // electorate not known
+                         : ["Queensland", "Victoria", "New South Wales", "South Australia", "Tasmania", "ACT", "NT"].contains(person.electorate)   // electorate not known
                             ? "Legislative Assembly · \(person.partyName.isEmpty ? person.party.name : person.partyName)"
                             : "Member for \(person.electorate)")
                         .font(.caption).foregroundStyle(.secondary).lineLimit(1)
