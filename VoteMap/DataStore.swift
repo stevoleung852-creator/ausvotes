@@ -113,6 +113,9 @@ final class DataStore {
         if qldVotes == nil {
             qldVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-qld.json", as: PolicyData.self) }.value
         }
+        if actVotes == nil {
+            actVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-act.json", as: PolicyData.self) }.value
+        }
         if tasVotes == nil {
             tasVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-tas.json", as: PolicyData.self) }.value
         }
@@ -162,6 +165,8 @@ final class DataStore {
     private(set) var saVotes: PolicyData?
     /// Tasmanian House of Assembly votes (its Votes and Proceedings), in the same shape.
     private(set) var tasVotes: PolicyData?
+    /// ACT Legislative Assembly votes (its Hansard), in the same shape.
+    private(set) var actVotes: PolicyData?
 
     /// A state parliament's votes, where the app has them.
     func stateVotes(_ j: Jurisdiction) -> PolicyData? {
@@ -171,6 +176,7 @@ final class DataStore {
         case .qld: qldVotes
         case .sa: saVotes
         case .tas: tasVotes
+        case .act: actVotes
         default: nil
         }
     }
@@ -223,7 +229,7 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "votes-tas.json", "photos.json", "videos.json", "debates.json", "leaders.json"])) ?? []
+        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "votes-tas.json", "votes-act.json", "photos.json", "videos.json", "debates.json", "leaders.json"])) ?? []
         if updated.contains("votes-nsw.json") {
             nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value
         }
@@ -235,6 +241,9 @@ final class DataStore {
         }
         if updated.contains("votes-qld.json") {
             qldVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-qld.json", as: PolicyData.self) }.value
+        }
+        if updated.contains("votes-act.json") {
+            actVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-act.json", as: PolicyData.self) }.value
         }
         if updated.contains("votes-tas.json") {
             tasVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-tas.json", as: PolicyData.self) }.value

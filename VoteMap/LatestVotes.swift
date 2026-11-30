@@ -95,6 +95,8 @@ struct LatestVotesView: View {
                 Text(isNSW
                      ? (stateName == "South Australian"
                         ? "From the Parliament of South Australia's official minutes. The Legislative Council's minutes are published later than the Assembly's, so its newest votes can lag. Parties come from the Parliament's member list."
+                        : stateName == "ACT"
+                        ? "From the ACT Legislative Assembly's Hansard, usually within a few days of each sitting. Most questions are decided on the voices, so only some are recorded votes. Parties come from the Assembly's member list, including members who changed party."
                         : stateName == "Tasmanian"
                         ? "From the Tasmanian House of Assembly's Votes and Proceedings, usually within a few days of each sitting. They name members by surname; full names, parties and electorates come from the 2025 election."
                         : stateName == "Queensland"

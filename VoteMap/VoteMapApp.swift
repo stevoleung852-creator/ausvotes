@@ -23,6 +23,8 @@ final class AppState {
     var jurisdiction: Jurisdiction = .federal
     /// The open tab; nil is Home. Home's tiles switch tabs through this.
     var selectedTab: AppModule? = nil
+    /// A parliament to open in Policies when it next appears (Home's "Who governs" strip sets it).
+    var openParliament: Jurisdiction? = nil
     private var selected: [Jurisdiction: String] = [:]
 
     func electionID(in store: DataStore) -> String? {

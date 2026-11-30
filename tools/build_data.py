@@ -1023,6 +1023,101 @@ def build_qld_votes():
             "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
 
 
+ACT_DIR = RAW / "act"
+ACT_PARTY = {"labor": ("ALP", ""), "liberal": ("LIB", ""), "liberals": ("LIB", ""), "greens": ("GRN", ""), "green": ("GRN", ""),
+             "independent": ("IND", "")}
+
+
+def build_act_votes():
+    """ACT Legislative Assembly votes (data-raw/act, saved by tools/fetch_act_divisions.py), shaped like
+    policies.json. Hansard names members in full; parties and electorates come from the Assembly's members page,
+    with each listed change of party applied from its date."""
+    f, mf = ACT_DIR / "divisions.json", ACT_DIR / "members.json"
+    if not f.exists() or not mf.exists():
+        return None
+    cache, mem = json.loads(f.read_text()), json.loads(mf.read_text())
+    norm = lambda x: re.sub(r"\s+", " ", x.replace("’", "'")).strip().lower()
+    by_name = {norm(m["name"]): m for m in mem["members"]}
+    changes = defaultdict(list)
+    for c in mem.get("changes", []):
+        changes[norm(c["name"])].append(c)
+    people, index = [], {}
+
+    def member(name):
+        m = by_name.get(norm(name))
+        if not m and norm(name).endswith("-"):   # a name the table wrapped ("Rachel Stephen-" / "Smith")
+            opts = [v for k, v in by_name.items() if k.startswith(norm(name))]
+            m = opts[0] if len(opts) == 1 else None
+        return m
+
+    def party_on(name, day):
+        m = member(name)
+        if not m:
+            return None
+        party = m["party"]
+        for c in sorted(changes.get(norm(name), []), key=lambda c: c["date"], reverse=True):
+            if day < c["date"]:
+                party = c["from"]
+        return party, m["electorate"]
+
+    def person(name, day):
+        info = party_on(name, day)
+        if info:   # the members page has the odd stray space ("I ndependent")
+            info = (re.sub(r"\b([A-Z]) (?=[a-z])", r"\1", info[0]).strip(), info[1])
+            name = member(name)["name"]
+        key = (name, info[0] if info else "")
+        if key in index:
+            return index[key]
+        if info:
+            pk, pname = ACT_PARTY.get(info[0].lower(), ("OTH", info[0]))
+            entry = {"name": name, "party": pk, "partyName": pname, "electorate": info[1], "house": "assembly"}
+        else:   # no longer a member
+            entry = {"name": name, "party": "OTH", "partyName": "Party not known", "electorate": "ACT", "house": "assembly"}
+        index[key] = len(people)
+        people.append(entry)
+        return index[key]
+
+    rows, lists = [], {}
+    for day in cache["days"].values():
+        for d in day["divisions"]:
+            voters = []
+            for vote, names in (("a", d["ayes"]), ("n", d["noes"])):
+                for name in names:
+                    i = person(name, d["date"])
+                    p = people[i]
+                    grp = p["partyName"] if p["party"] == "OTH" else p["party"]
+                    voters.append((i, p["name"], p["party"], p["partyName"], p["electorate"], vote, grp))
+            if not voters:
+                continue
+            q = d["question"]
+            title = d["title"] or "Vote"
+            ql = q.lower()
+            if "agreed to in principle" in ql:
+                kind, stage = "secondReading", "Agreement in principle"
+            elif re.match(r"that (the|this) bill be agreed to\.?$", ql):
+                kind, stage = "thirdReading", "Final vote"
+            else:
+                kind, stage = vote_kind(title, q), ""
+                if "amendment" in ql:
+                    kind = "amendment"
+            if stage:
+                title += f" — {stage}"
+            passed = d["result"] == "affirmative" if d["result"] else len(d["ayes"]) > len(d["noes"])
+            row = {"date": d["date"], "title": title, "house": "assembly", "number": d["number"], "time": "",
+                   "passed": passed, "mover": "", "moverParty": "", "moverPartyName": "",
+                   "summary": q, "policies": [], "source": "act", "hansard": day["link"], "kind": kind}
+            if row["kind"] == "motion" and " Bill" in title:
+                row["kind"] = "bill"
+            if row["kind"] == "amendment" and " Bill" not in title:
+                row["kind"] = "motion"   # amending a motion (or a regulation), not a bill
+            lists[f"assembly-{d['date']}-{d['number']}"] = vote_lists(voters)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r["number"]), reverse=True)
+    newest = rows[0]["date"] if rows else ""
+    return {"source": "ACT Legislative Assembly Hansard", "sourceURL": "https://www.hansard.act.gov.au",
+            "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
+
+
 TAS_DIR = RAW / "tas"
 TAS_TITLES = re.compile(r"^(?:Mr|Mrs|Ms|Miss|Dr|Prof|Professor|Hon\.?)\s+")
 
@@ -1099,6 +1194,8 @@ def build_tas_votes():
                 row["kind"] = "bill"
             if d.get("committee") and row["kind"] in ("secondReading", "bill", "motion", "thirdReading"):
                 row["kind"] = "amendment"   # in committee: changing the bill, not passing it
+            elif row["kind"] == "amendment" and " Bill" not in title:
+                row["kind"] = "motion"   # amending a motion, not a bill
             elif d["stage"] == "Second reading":
                 row["kind"] = "secondReading"
             elif d["stage"] == "Third reading":
@@ -1367,6 +1464,10 @@ def main():
     if sa:
         (OUT / "votes-sa.json").write_text(json.dumps(sa, separators=(",", ":"), ensure_ascii=False))
         print(f"South Australian votes: {len(sa['latestVotes'])} divisions, {len(sa['people'])} members")
+    act = build_act_votes()
+    if act:
+        (OUT / "votes-act.json").write_text(json.dumps(act, separators=(",", ":"), ensure_ascii=False))
+        print(f"ACT votes: {len(act['latestVotes'])} divisions, {len(act['people'])} members")
     tas = build_tas_votes()
     if tas:
         (OUT / "votes-tas.json").write_text(json.dumps(tas, separators=(",", ":"), ensure_ascii=False))

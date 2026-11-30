@@ -266,9 +266,15 @@ struct HomeScreen: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 10) {
                         ForEach(all) { p in
-                            // Straight to that parliament: its seats and newest votes on one page.
-                            NavigationLink { ParliamentOverview(seats: p, showsVotes: true) } label: { GovernsChip(seats: p) }
-                                .buttonStyle(.plain)
+                            if p.id == .federal {
+                                // Federal has policy report cards too: open it in Policies, as from its tile there.
+                                Button { app.openParliament = .federal; open(.policies) } label: { GovernsChip(seats: p) }
+                                    .buttonStyle(.plain)
+                            } else {
+                                // A state: its seats and newest votes on one page.
+                                NavigationLink { ParliamentOverview(seats: p, showsVotes: true) } label: { GovernsChip(seats: p) }
+                                    .buttonStyle(.plain)
+                            }
                         }
                     }
                     .padding(.horizontal, 1)

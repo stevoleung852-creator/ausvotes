@@ -100,11 +100,15 @@ extension PolicyVote {
 /// Vote page: what kind of vote it was and what Yes meant.
 struct VoteKindSection: View {
     let kind: VoteKind
-    /// Queensland has one house, so a passed bill goes straight to Royal Assent.
+    /// Queensland and the ACT have one house, so a passed bill goes straight to Royal Assent (in the ACT,
+    /// notification).
     var oneHouse = false
+    var place = "Queensland"
     private var yesMeans: String {
         oneHouse && kind == .thirdReading
-            ? "Yes means passing the bill. Queensland has only one house of parliament, so it then needs only Royal Assent to become law."
+            ? (place == "The ACT"
+               ? "Yes means passing the bill. The ACT has only one house of parliament, so once passed it becomes law when it's notified."
+               : "Yes means passing the bill. \(place) has only one house of parliament, so it then needs only Royal Assent to become law.")
             : kind.yesMeans
     }
     var body: some View {

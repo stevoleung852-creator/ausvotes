@@ -1,0 +1,143 @@
+{
+ "members": [
+  {
+   "name": "Andrew Barr",
+   "electorate": "Kurrajong",
+   "party": "Labor"
+  },
+  {
+   "name": "Chiaka Barry",
+   "electorate": "Ginninderra",
+   "party": "Liberal"
+  },
+  {
+   "name": "Yvette Berry",
+   "electorate": "Ginninderra",
+   "party": "Labor"
+  },
+  {
+   "name": "Andrew Braddock",
+   "electorate": "Yerrabi",
+   "party": "Green"
+  },
+  {
+   "name": "Peter Cain",
+   "electorate": "Ginninderra",
+   "party": "Independent"
+  },
+  {
+   "name": "Fiona Carrick",
+   "electorate": "Murrumbidgee",
+   "party": "Independent"
+  },
+  {
+   "name": "Leanne Castley",
+   "electorate": "Yerrabi",
+   "party": "Independent"
+  },
+  {
+   "name": "Tara Cheyne",
+   "electorate": "Ginninderra",
+   "party": "Labor"
+  },
+  {
+   "name": "Jo Clay",
+   "electorate": "Ginninderra",
+   "party": "Green"
+  },
+  {
+   "name": "Ed Cocks",
+   "electorate": "Murrumbidgee",
+   "party": "Liberals"
+  },
+  {
+   "name": "Thomas Emerson",
+   "electorate": "Kurrajong",
+   "party": "I ndependent"
+  },
+  {
+   "name": "Jeremy Hanson",
+   "electorate": "Murrumbidgee",
+   "party": "Liberal"
+  },
+  {
+   "name": "Elizabeth Lee",
+   "electorate": "Kurrajong",
+   "party": "Liberal"
+  },
+  {
+   "name": "James Milligan",
+   "electorate": "Yerrabi",
+   "party": "Liberal"
+  },
+  {
+   "name": "Deborah Morris",
+   "electorate": "Brindabella",
+   "party": "Liberal"
+  },
+  {
+   "name": "Laura Nuttall",
+   "electorate": "Brindabella",
+   "party": "Green"
+  },
+  {
+   "name": "Suzanne Orr",
+   "electorate": "Yerrabi",
+   "party": "Labor"
+  },
+  {
+   "name": "Mark Parton",
+   "electorate": "Brindabella",
+   "party": "Liberal"
+  },
+  {
+   "name": "Marisa Paterson",
+   "electorate": "Murrumbidgee",
+   "party": "Labor"
+  },
+  {
+   "name": "Michael Pettersson",
+   "electorate": "Yerrabi",
+   "party": "Labor"
+  },
+  {
+   "name": "Chris Steel",
+   "electorate": "Murrumbidgee",
+   "party": "Labor"
+  },
+  {
+   "name": "Rachel Stephen-Smith",
+   "electorate": "Kurrajong",
+   "party": "Labor"
+  },
+  {
+   "name": "Caitlin Tough",
+   "electorate": "Brindabella",
+   "party": "Labor"
+  },
+  {
+   "name": "Rebecca Vassarotti",
+   "electorate": "Kurrajong",
+   "party": "Green"
+  },
+  {
+   "name": "Taimus Werner-Gibbings",
+   "electorate": "Brindabella",
+   "party": "Labor"
+  }
+ ],
+ "changes": [
+  {
+   "name": "Leanne Castley",
+   "from": "Liberal",
+   "to": "independent",
+   "date": "2026-06-03"
+  },
+  {
+   "name": "Peter Cain",
+   "from": "Liberal",
+   "to": "independent",
+   "date": "2026-11-28"
+  }
+ ]
+}

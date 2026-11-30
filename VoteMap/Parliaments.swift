@@ -58,7 +58,7 @@ struct ParliamentSeats: Identifiable {
     var votesNote: (text: String, icon: String, available: Bool) {
         switch jurisdiction {
         case .federal: ("Votes and policies", "checklist", true)
-        case .nsw, .vic, .qld, .sa, .tas: ("Latest votes", "list.bullet.rectangle", true)
+        case .nsw, .vic, .qld, .sa, .tas, .act: ("Latest votes", "list.bullet.rectangle", true)
         default: ("Votes not available yet", "clock", false)
         }
     }
@@ -286,6 +286,8 @@ struct ParliamentOverview: View {
     /// what are they voting on" without another tap.
     var showsVotes = false
     @Environment(DataStore.self) private var store
+    /// The width the headline numbers have, to choose between three cards and one.
+    @State private var contentWidth: CGFloat = 0
 
     var body: some View {
         ScrollView {
@@ -434,9 +436,24 @@ struct ParliamentOverview: View {
     @ViewBuilder private var metrics: some View {
         let g = seats.governmentBloc, o = seats.oppositionBloc
         if sizeClass == .regular {
-            HStack(alignment: .top, spacing: 12) { metricCards(g, o) }
-                .fixedSize(horizontal: false, vertical: true)   // cards the same height
+            // Separate cards need room: in a narrow column (the open Duo's right-hand side) their labels would
+            // break mid-word ("GOV-ERN-MENT"), so fall back to the one card with three columns.
+            Group {
+                if contentWidth == 0 || contentWidth >= 560 {
+                    HStack(alignment: .top, spacing: 12) { metricCards(g, o) }
+                        .fixedSize(horizontal: false, vertical: true)   // cards the same height
+                } else {
+                    compactMetrics(g, o)
+                }
+            }
+            .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { contentWidth = $0 }
         } else {
+            compactMetrics(g, o)
+        }
+    }
+
+    private func compactMetrics(_ g: ParliamentSeats.Bloc, _ o: ParliamentSeats.Bloc) -> some View {
+        Group {
             card {
                 HStack(alignment: .top, spacing: 0) {
                     MetricColumn(value: g.seats, name: g.name, color: g.color,
@@ -626,6 +643,7 @@ private struct ChangeLabelStyle: LabelStyle {
 struct ParliamentsScreen: View {
     var embedded = false
     @Environment(DataStore.self) private var store
+    @Environment(AppState.self) private var app
     @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var open: Jurisdiction?
     @State private var path: [Jurisdiction] = []
@@ -633,14 +651,42 @@ struct ParliamentsScreen: View {
     private var wide: Bool { sizeClass == .regular && !embedded }
 
     var body: some View {
-        if wide, let open {
-            PoliciesScreen(parliament: open, onBack: { withAnimation(.snappy) { self.open = nil } })
-                .id(open)
-                .transition(.move(edge: .trailing))
-        } else if embedded {
-            grid
-        } else {
-            NavigationStack(path: $path) { grid }
+        Group {
+            if wide, let open {
+                PoliciesScreen(parliament: open, onBack: { withAnimation(.snappy) { self.open = nil } })
+                    .id(open)
+                    .transition(.move(edge: .trailing))
+            } else if embedded {
+                grid
+            } else {
+                NavigationStack(path: $path) { grid }
+            }
+        }
+        .onAppear { openRequested() }
+        .onChange(of: app.openParliament) { openRequested() }
+        // Folding or unfolding the Duo switches between the two layouts: keep the same parliament open.
+        .onChange(of: wide) { _, isWide in
+            if isWide, let j = path.last { path = []; open = j }
+            else if !isWide, let j = open, !embedded {
+                open = nil
+                // Push once the stack exists, or it shows the parliament with no Back button.
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(80))
+                    path = [j]
+                }
+            }
+        }
+    }
+
+    /// Open the parliament Home asked for, if any.
+    private func openRequested() {
+        guard let j = app.openParliament else { return }
+        app.openParliament = nil
+        // Let the tab finish appearing first: swapping in the two-column screen in the same instant leaves the
+        // iPad's tab bar inset doubled at the top.
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(80))
+            if wide { withAnimation(.snappy) { open = j } } else if !embedded { path = [j] }
         }
     }
 
