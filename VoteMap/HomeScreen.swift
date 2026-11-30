@@ -241,6 +241,19 @@ struct HomeScreen: View {
                     }
                     Text(live.title).font(.title3.bold()).foregroundStyle(.primary).multilineTextAlignment(.leading)
                     SeatsBar(election: full)
+                    if sizeClass == .compact {
+                        // Phones: three columns, two rows, so names have room. Past six parties, the smallest share a cell.
+                        let cells = all.count > 6 ? Array(all.prefix(5)) : all
+                        let rest = all.count > 6 ? all.dropFirst(5).reduce(0) { $0 + $1.seats } : 0
+                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 3), spacing: 12) {
+                            ForEach(Array(cells.enumerated()), id: \.offset) { _, t in
+                                SeatCell(color: t.party.color, seats: t.seats, name: t.party.shortName)
+                            }
+                            if rest > 0 {
+                                SeatCell(color: .gray, seats: rest, name: "\(all.count - cells.count) others")
+                            }
+                        }
+                    } else {
                     HStack(spacing: 0) {
                         ForEach(Array(top.enumerated()), id: \.offset) { i, t in
                             if i > 0 { Divider().frame(height: 34) }
@@ -265,6 +278,7 @@ struct HomeScreen: View {
                         }
                     }
                     .foregroundStyle(.primary)
+                    }
                 }
                 .padding()
                 .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 22, style: .continuous))
@@ -702,4 +716,20 @@ struct TabBarCustomizeView: View {
     }
 
     private func save() { saved = HomeLayout.encode(tabs) }
+}
+
+
+/// One party's seats on the live card, on one line: "● 51 Liberal".
+private struct SeatCell: View {
+    let color: Color
+    let seats: Int
+    let name: String
+    var body: some View {
+        HStack(spacing: 5) {
+            Circle().fill(color).frame(width: 8, height: 8)
+            Text("\(seats)").font(.subheadline.weight(.semibold)).monospacedDigit().foregroundStyle(.primary)
+            Text(name).font(.subheadline).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.75)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
 }
