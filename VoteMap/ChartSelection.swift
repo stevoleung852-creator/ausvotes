@@ -1,8 +1,9 @@
 import SwiftUI
 import Charts
+import UIKit
 
 /// Tap a chart to show the exact figures for that point (tap the same spot again to hide them),
-/// or press, hold and slide to sweep across it (full-screen charts: just slide). The readout stays
+/// or press, hold still, and slide to sweep across it (full-screen charts: just slide). The readout stays
 /// after you lift your finger. A plain swipe still scrolls the page.
 struct PressAndHoldSelection<X: Plottable>: ViewModifier {
     @Binding var selection: X?
@@ -49,17 +50,12 @@ struct PressAndHoldSelection<X: Plottable>: ViewModifier {
                         fromHover = false
                         select(at: location, proxy: proxy, geo: geo)
                     })
-                    // On a scrolling page: hold briefly, then slide. Runs alongside the page's own scrolling,
-                    // so a swipe that starts on the chart still scrolls the page.
-                    .simultaneousGesture(
-                        LongPressGesture(minimumDuration: 0.18)
-                            .sequenced(before: DragGesture(minimumDistance: 0, coordinateSpace: .local))
-                            .onChanged { value in
-                                guard case .second(true, let drag?) = value else { return }
-                                fromHover = false
-                                select(at: drag.location, proxy: proxy, geo: geo)
-                            }
-                    )
+                    // On a scrolling page: hold still, then slide. A UIKit long press that gives up as soon as the
+                    // finger moves, so any swipe (even one that rests a moment first) scrolls the page instead.
+                    .gesture(HoldToSlide { location in
+                        fromHover = false
+                        select(at: location, proxy: proxy, geo: geo)
+                    })
             }
         }
         .sensoryFeedback(.selection, trigger: fromHover ? nil : selection.map { "\($0)" })
@@ -131,5 +127,33 @@ private struct SlideToSelect: ViewModifier {
         } else {
             content
         }
+    }
+}
+
+
+/// Press and hold still (about a third of a second), then slide: reports where the finger is. Fails as soon as the finger
+/// moves before then, and never blocks the page's own scrolling, so swipes that start on a chart still scroll.
+private struct HoldToSlide: UIGestureRecognizerRepresentable {
+    let onChange: (CGPoint) -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> UILongPressGestureRecognizer {
+        let g = UILongPressGestureRecognizer()
+        g.minimumPressDuration = 0.35
+        g.allowableMovement = 8
+        g.delegate = context.coordinator
+        return g
+    }
+
+    func handleUIGestureRecognizerAction(_ recognizer: UILongPressGestureRecognizer, context: Context) {
+        switch recognizer.state {
+        case .began, .changed: onChange(context.converter.localLocation)
+        default: break
+        }
+    }
+
+    func makeCoordinator(converter: CoordinateSpaceConverter) -> Coordinator { Coordinator() }
+
+    final class Coordinator: NSObject, UIGestureRecognizerDelegate {
+        func gestureRecognizer(_ g: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith other: UIGestureRecognizer) -> Bool { true }
     }
 }
