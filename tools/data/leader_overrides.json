@@ -1,0 +1,14 @@
+{
+  "_about": "Leaders sworn in before Wikidata records it. fetch_leaders.py adds an entry only while Wikidata's current leader for that place started before it, so each entry stops mattering once Wikidata catches up and can then be deleted. Check the date against an official or news source.",
+  "vic": [
+    {
+      "name": "Jess Wilson",
+      "party": "LIB",
+      "partyName": "Liberal Party of Australia (Victorian Division)",
+      "start": "2026-11-30",
+      "qid": "Q115453704",
+      "img": "Jess Wilson 0026 (cropped).png",
+      "source": "Sworn in at Government House, 30 November 2026 (ABC News, SBS News)"
+    }
+  ]
+}

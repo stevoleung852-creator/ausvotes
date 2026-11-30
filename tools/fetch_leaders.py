@@ -99,6 +99,7 @@ def main():
                 seen.add((t["name"], t["start"]))
                 out.append(t)
         doc[j] = out
+    apply_overrides(doc)
     missing = [j for j, ts in doc.items() if not ts or ts[-1]["end"]]
     if missing:
         sys.exit(f"No current leader found for {missing}; keeping the previous leaders.json")
@@ -108,6 +109,28 @@ def main():
         unknown = [t["name"] for t in ts if t["party"] == "OTH"]
         print(f"{j:8} {len(ts):2} leaders; now {now['name']} ({now['party']}) since {now['start']}"
               + (f"; party unknown: {unknown}" if unknown else ""))
+
+
+def apply_overrides(doc):
+    """Leaders sworn in before Wikidata has them (tools/data/leader_overrides.json). Each is added only while
+    Wikidata's current leader started earlier, so Wikidata's own record wins as soon as it exists."""
+    f = ROOT / "tools" / "data" / "leader_overrides.json"
+    if not f.exists():
+        return
+    for j, entries in json.loads(f.read_text()).items():
+        if j.startswith("_") or j not in doc:
+            continue
+        for e in entries:
+            terms = doc[j]
+            if any(t["qid"] == e["qid"] and t["start"] >= e["start"][:7] for t in terms):
+                continue   # Wikidata has caught up
+            cur = terms[-1] if terms else None
+            if cur and cur["start"] >= e["start"]:
+                continue   # someone newer is already recorded
+            if cur and not cur["end"]:
+                cur["end"] = e["start"]
+            terms.append({k: e[k] for k in ("name", "party", "partyName", "start", "qid", "img")} | {"end": ""})
+            print(f"{j}: added {e['name']} from {e['start']} (not yet in Wikidata)")
 
 
 if __name__ == "__main__":
