@@ -72,7 +72,7 @@ struct LatestVotesView: View {
                 Toggle("Votes on laws only", isOn: $lawsOnly)
                 LawGuideButton(title: "How voting works")
             } footer: {
-                Text("Every recorded vote (division) in the \(isNSW ? (hasTwoHouses ? "\(stateName == "South Australian" ? "House of Assembly" : "Legislative Assembly") and Legislative Council" : "Legislative Assembly") : "House and Senate"). \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant\(isNSW ? "" : " and whether its bill became law").")
+                Text("Every recorded vote (division) in the \(isNSW ? (hasTwoHouses ? "\(stateName == "South Australian" || stateName == "Tasmanian" ? "House of Assembly" : "Legislative Assembly") and Legislative Council" : (stateName == "Tasmanian" ? "House of Assembly" : "Legislative Assembly")) : "House and Senate"). \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant\(isNSW ? "" : " and whether its bill became law").")
             }
             if days.isEmpty {
                 Text("No votes match.").foregroundStyle(.secondary)
@@ -95,6 +95,8 @@ struct LatestVotesView: View {
                 Text(isNSW
                      ? (stateName == "South Australian"
                         ? "From the Parliament of South Australia's official minutes. The Legislative Council's minutes are published later than the Assembly's, so its newest votes can lag. Parties come from the Parliament's member list."
+                        : stateName == "Tasmanian"
+                        ? "From the Tasmanian House of Assembly's Votes and Proceedings, usually within a few days of each sitting. They name members by surname; full names, parties and electorates come from the 2025 election."
                         : stateName == "Queensland"
                         ? "From the Queensland Parliament's Record of Proceedings (Hansard), usually within a few days of each sitting. Hansard names members by surname; full names and electorates come from the 2024 election."
                         : stateName == "Victorian"

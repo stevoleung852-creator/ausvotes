@@ -102,6 +102,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_sa_divisions.py")])
         if r.returncode:
             print("fetch_sa_divisions.py failed; keeping the previous South Australian votes")
+        # Tasmanian House of Assembly votes (its Votes and Proceedings). Same again.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_tas_divisions.py")])
+        if r.returncode:
+            print("fetch_tas_divisions.py failed; keeping the previous Tasmanian votes")
         # Which bills became law (Federal Register of Legislation). Same: keep the last list if it's down.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_acts.py")])
         if r.returncode:
@@ -161,6 +165,12 @@ def main():
         entry.update(kind="votes", updated=sa["fetched"])
         manifest["files"]["votes-sa.json"] = entry
         print(f"South Australian votes: {len(sa['latestVotes'])}")
+    tas = bd.build_tas_votes()
+    if tas:
+        entry = write_json("votes-tas.json", tas)
+        entry.update(kind="votes", updated=tas["fetched"])
+        manifest["files"]["votes-tas.json"] = entry
+        print(f"Tasmanian votes: {len(tas['latestVotes'])}")
 
     if "--fetch-policies" in args:   # leaders first: their photos are picked up just below
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_leaders.py")])

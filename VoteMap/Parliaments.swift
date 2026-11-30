@@ -58,7 +58,7 @@ struct ParliamentSeats: Identifiable {
     var votesNote: (text: String, icon: String, available: Bool) {
         switch jurisdiction {
         case .federal: ("Votes and policies", "checklist", true)
-        case .nsw, .vic, .qld, .sa: ("Latest votes", "list.bullet.rectangle", true)
+        case .nsw, .vic, .qld, .sa, .tas: ("Latest votes", "list.bullet.rectangle", true)
         default: ("Votes not available yet", "clock", false)
         }
     }

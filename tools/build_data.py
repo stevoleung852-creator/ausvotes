@@ -1023,6 +1023,95 @@ def build_qld_votes():
             "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
 
 
+TAS_DIR = RAW / "tas"
+TAS_TITLES = re.compile(r"^(?:Mr|Mrs|Ms|Miss|Dr|Prof|Professor|Hon\.?)\s+")
+
+
+def build_tas_votes():
+    """Tasmanian House of Assembly votes (data-raw/tas, saved by tools/fetch_tas_divisions.py), shaped like
+    policies.json (people, latestVotes, divisionVotes). The Votes and Proceedings name members by title and
+    surname ("Mr Abetz"); full names and parties come from the members elected in 2025."""
+    f = TAS_DIR / "divisions.json"
+    if not f.exists():
+        return None
+    cache = json.loads(f.read_text())
+    norm = lambda x: x.replace("’", "'").lower()
+    members = defaultdict(list)   # surname -> [(full name, party, party name, electorate)]
+    tas = OUT / "tas-2025.json"
+    if tas.exists():
+        for seat in json.loads(tas.read_text())["seats"]:
+            for m in seat.get("members") or []:
+                parts = m["name"].split(" ")
+                for k in (1, 2):   # "Di Falco", "O'Byrne"
+                    members[norm(" ".join(parts[-k:]))].append((m["name"], m["party"], m.get("partyName", ""), seat["name"]))
+    bills_seen = {}
+    for day in cache["days"].values():
+        for k, v in (day.get("bills") or {}).items():
+            bills_seen.setdefault(int(k), v)
+    listed = cache.get("billList", {})
+    people, index = [], {}
+
+    def person(raw):
+        if raw in index:
+            return index[raw]
+        surname = TAS_TITLES.sub("", raw).strip()
+        options = members.get(norm(surname), [])
+        if len(options) == 1:
+            name, pk, pname, seat = options[0]
+            entry = {"name": name, "party": pk, "partyName": "" if pk != "OTH" else pname, "electorate": seat, "house": "assembly"}
+        else:   # elected since 2025 (a recount) or two members share the surname
+            entry = {"name": raw, "party": "OTH", "partyName": "Party not known", "electorate": "Tasmania", "house": "assembly"}
+        index[raw] = len(people)
+        people.append(entry)
+        return index[raw]
+
+    def bill_title(d):
+        if not d.get("bill") or not d["title"].startswith("Bill No."):
+            return d["title"]
+        y = d["date"][:4]
+        return (bills_seen.get(d["bill"]) or listed.get(y, {}).get(str(d["bill"]))
+                or listed.get(str(int(y) - 1), {}).get(str(d["bill"])) or d["title"])
+
+    rows, lists = [], {}
+    for day in cache["days"].values():
+        for d in day["divisions"]:
+            voters = []
+            for vote, side in (("a", d["ayes"]), ("n", d["noes"])):
+                for raw in side["names"]:
+                    i = person(raw)
+                    p = people[i]
+                    grp = p["partyName"] if p["party"] == "OTH" else p["party"]
+                    voters.append((i, p["name"], p["party"], p["partyName"], p["electorate"], vote, grp))
+            if not voters:
+                continue
+            title = bill_title(d)
+            title = caps_title(title) if title.isupper() else title
+            title = re.sub(r"\bAi\b", "AI", title)
+            if d["stage"]:
+                title += f" — {d['stage']}"
+            question = d["question"]
+            passed = d["result"] == "affirmative" if d["result"] else d["ayes"]["count"] > d["noes"]["count"]
+            row = {"date": d["date"], "title": title, "house": "assembly", "number": d["number"], "time": "",
+                   "passed": passed, "mover": d.get("mover", ""), "moverParty": "", "moverPartyName": "",
+                   "summary": question, "policies": [], "source": "tas", "hansard": day.get("page", ""),
+                   "kind": vote_kind(title + (" — committee of the whole" if d.get("committee") else ""), question)}
+            if row["kind"] == "motion" and " Bill" in title:
+                row["kind"] = "bill"
+            if d.get("committee") and row["kind"] in ("secondReading", "bill", "motion", "thirdReading"):
+                row["kind"] = "amendment"   # in committee: changing the bill, not passing it
+            elif d["stage"] == "Second reading":
+                row["kind"] = "secondReading"
+            elif d["stage"] == "Third reading":
+                row["kind"] = "thirdReading"
+            lists[f"assembly-{d['date']}-{d['number']}"] = vote_lists(voters)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["date"], r["number"]), reverse=True)
+    newest = rows[0]["date"] if rows else ""
+    return {"source": "Tasmanian House of Assembly Votes and Proceedings",
+            "sourceURL": "https://www.parliament.tas.gov.au/house-of-assembly/chamber-proceedings",
+            "fetched": newest, "people": people, "policies": [], "divisionVotes": lists, "latestVotes": rows}
+
+
 SA_DIR = RAW / "sa"
 SA_PARTY = {"ALP": ("ALP", ""), "Liberal": ("LIB", ""), "Independent": ("IND", ""), "Greens SA": ("GRN", ""),
             "Pauline Hanson's One Nation": ("ONP", ""), "Family First Party": ("OTH", "Family First")}
@@ -1278,6 +1367,10 @@ def main():
     if sa:
         (OUT / "votes-sa.json").write_text(json.dumps(sa, separators=(",", ":"), ensure_ascii=False))
         print(f"South Australian votes: {len(sa['latestVotes'])} divisions, {len(sa['people'])} members")
+    tas = build_tas_votes()
+    if tas:
+        (OUT / "votes-tas.json").write_text(json.dumps(tas, separators=(",", ":"), ensure_ascii=False))
+        print(f"Tasmanian votes: {len(tas['latestVotes'])} divisions, {len(tas['people'])} members")
 
     # ---- sanity report
     ok = True
