@@ -158,10 +158,17 @@ def migration():
 def insolvencies():
     import openpyxl
     out = {}
+    # Each state by financial year, 1999-2000 to 2021-22 (historical table 1.1, columns NSW...ACT then Australia).
+    state_names = ["New South Wales", "Victoria", "Queensland", "South Australia", "Western Australia", "Tasmania",
+                   "Northern Territory", "Australian Capital Territory"]
+    by_state = {n: {} for n in state_names}
     ws = openpyxl.load_workbook(RAW / "asic_series1_hist.xlsx", read_only=True, data_only=True)["1.1"]
     for r in ws.iter_rows(values_only=True):
         if r and isinstance(r[0], str) and re.fullmatch(r"\d{4}-\d{4}", r[0]) and r[9] is not None:
             out[int(r[0][:4])] = int(r[9])
+            for i, n in enumerate(state_names):
+                if isinstance(r[1 + i], (int, float)):
+                    by_state[n][int(r[0][:4])] = int(r[1 + i])
         if r and isinstance(r[0], str) and r[0].startswith("QUARTERLY"):
             break
     wb_current = openpyxl.load_workbook(RAW / "asic_series1.xlsx", read_only=True, data_only=True)
@@ -191,7 +198,16 @@ def insolvencies():
         if partial and partial[0] == y:
             item["partialMonths"] = partial[1]
         years.append(item)
-    return {"years": years, "byIndustry": breakdown(wb_current, "1.2"), "byState": breakdown(wb_current, "1.3")}
+    states = breakdown(wb_current, "1.3")
+    # The current release (from 2021-22) supersedes the historical table where they overlap.
+    if states:
+        for row in states["rows"]:
+            if row["name"] in by_state:
+                for i, fy in enumerate(states["fys"][:states["completeFYs"]]):
+                    if i < len(row["fy"]):
+                        by_state[row["name"]][2000 + int(fy[:2])] = row["fy"][i]
+    state_years = {n: [[y, v] for y, v in sorted(ys.items()) if y >= 2005] for n, ys in by_state.items() if ys}
+    return {"years": years, "byIndustry": breakdown(wb_current, "1.2"), "byState": states, "stateYears": state_years}
 
 
 MONTHS = ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"]

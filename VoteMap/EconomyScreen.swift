@@ -28,6 +28,9 @@ struct EconomyData: Codable {
         /// By industry and by state, from July 2021 (ASIC tables 1.2 and 1.3). Optional for older files.
         let byIndustry: Breakdown?
         let byState: Breakdown?
+        /// Each state's yearly count from 2005–06 ([financial year start, companies]), ASIC's historical and current
+        /// tables joined. Optional for older files.
+        let stateYears: [String: [[Int]]]?
     }
     /// Companies entering external administration per category: per financial year and per month.
     struct Breakdown: Codable {
@@ -1511,7 +1514,8 @@ struct MultiSeriesChart: View {
         guard !b.isEmpty else { return [] }
         if all && b.count <= 30 { return Set(b.indices) }
         var out: Set<Int> = [b.count - 1]
-        if let hi = b.indices.max(by: { b[$0].value < b[$1].value }) { out.insert(hi) }
+        // The highest, unless it's right next to the latest (their labels would overlap).
+        if let hi = b.indices.max(by: { b[$0].value < b[$1].value }), abs(hi - (b.count - 1)) != 1 { out.insert(hi) }
         if let lo = b.indices.min(by: { b[$0].value < b[$1].value }) { out.insert(lo) }
         return out
     }
@@ -1519,14 +1523,14 @@ struct MultiSeriesChart: View {
     /// Short number for a bar: "302k", "-85k", "3.6%".
     private func barLabel(_ s: EconSeries, _ v: Double) -> String {
         switch s.unit {
-        case "people", "companies": return (v < 0 ? "-" : "") + compact(Int(abs(v)))
+        case "people", "companies", " people", " companies": return (v < 0 ? "-" : "") + compact(Int(abs(v)))
         default: return s.format(v)
         }
     }
 
     private func axisLabel(_ s: EconSeries, _ v: Double, step: Double) -> String {
         switch s.unit {
-        case "people", "companies": return compact(Int(v))
+        case "people", "companies", " people", " companies": return compact(Int(v))
         case "scaled 0–100": return String(Int(v.rounded()))
         default:
             // A unit marked for its own chart ("% participation") labels its axis with just the unit.
@@ -2342,13 +2346,19 @@ enum StateEconomy {
         }
         // Company insolvencies by state (ASIC), per complete financial year.
         if let st = data.insolvencies.byState, let r = st.rows.first(where: { $0.name == name(j) }) {
-            let pts = st.fys.prefix(st.completeFYs).enumerated().compactMap { i, fy -> EconomyData.Indicator.Point? in
+            var pts = st.fys.prefix(st.completeFYs).enumerated().compactMap { i, fy -> EconomyData.Indicator.Point? in
                 guard let v = r.fy[safe: i], let end = Int(fy.suffix(2)) else { return nil }
                 return EconomyData.Indicator.Point(date: "20\(String(format: "%02d", end))-06-30", value: Double(v))
             }
+            // The full history from 2005–06, where the data file has it.
+            if let hist = data.insolvencies.stateYears?[r.name], hist.count > pts.count {
+                pts = hist.compactMap { yv in
+                    yv.count == 2 ? EconomyData.Indicator.Point(date: "\(yv[0] + 1)-06-30", value: Double(yv[1])) : nil
+                }
+            }
             let split = EconomyData.Split(label: "State", freq: "FY", decimals: 0, prefix: "", suffix: " companies", change: "pct",
-                                          good: "down", note: "Companies entering external administration for the first time each financial year, by where they mainly did business. ASIC publishes this from July 2021.",
-                                          source: "ASIC Insolvency Statistics, Series 1, table 1.3", national: false,
+                                          good: "down", note: "Companies entering external administration for the first time each financial year, by where they mainly did business. From 2005–06 (ASIC's historical table to 2021–22, then its current release).",
+                                          source: "ASIC Insolvency Statistics, Series 1 (tables 1.1 and 1.3)", national: false,
                                           rows: [.init(name: r.name, points: pts, suffix: nil)])
             out["insolvencies"] = (split, split.rows[0])
         }
