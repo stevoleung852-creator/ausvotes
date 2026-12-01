@@ -9,6 +9,8 @@ struct ResultsScreen: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     /// What's open in the right-hand column on wide screens: a seat's name, or "leaders".
     @State private var picked: String?
+    /// Lower house (0) or upper house (1), where the election has an upper house count.
+    @State private var house = 0
     private var sideBySide: Bool { sizeClass == .regular && !embedded }
 
     var body: some View {
@@ -30,12 +32,41 @@ struct ResultsScreen: View {
                         }
                     }
                 }
-                if let election, search.isEmpty {
+                let council = election.flatMap { store.councils[$0.id] }
+                if let election, let council, search.isEmpty {
+                    Section {
+                        Picker("House", selection: $house) {
+                            Text(VotingGuide.for(election.jurisdiction).lower.name).tag(0)
+                            Text(council.house).tag(1)
+                        }
+                        .pickerStyle(.segmented)
+                        .listRowBackground(Color.clear)
+                        .listRowInsets(EdgeInsets())
+                    } footer: {
+                        Text(house == 0 ? "Lower house: where government is formed." : "Upper house: reviews laws, elected by region.")
+                    }
+                }
+                if let election, let council, house == 1, search.isEmpty {
+                    UpperHouseSummary(council: council)
+                    Section { VotingGuideButton(jurisdiction: election.jurisdiction) }
+                    Section("Regions") {
+                        ForEach(council.regions) { r in
+                            pickable("region:" + r.name) {
+                                UpperHouseRegionView(region: r, house: council.house)
+                            } label: {
+                                UpperHouseRegionRow(region: r)
+                            }
+                        }
+                    }
+                }
+                if let election, search.isEmpty, house == 0 || council == nil {
                     Section(election.isProvisional ? "Seats leading (count in progress)" : "Seats won") {
-                        SeatsBar(election: election)
+                        // One row with tight lines (no list dividers) so the card stays short.
+                        VStack(alignment: .leading, spacing: 7) {
+                        SeatsBar(election: election).padding(.bottom, 4)
                         ForEach(election.summary.filter { $0.seats > 0 || $0.pct >= 1 }) { t in
                             HStack {
-                                Circle().fill(t.party.color).frame(width: 10, height: 10)
+                                Circle().fill(t.party.color).frame(width: 8, height: 8)
                                 Text(t.party.name)
                                 Spacer()
                                 Text("\(t.seats) \(t.seats == 1 ? "seat" : "seats")").monospacedDigit().frame(minWidth: 70, alignment: .trailing)
@@ -49,7 +80,7 @@ struct ResultsScreen: View {
                         ForEach([("In doubt", doubt, Color.gray), ("Too close", close, MapScreen.tooCloseColor)], id: \.0) { label, n, color in
                             if n > 0 {
                                 HStack {
-                                    Circle().fill(color).frame(width: 10, height: 10)
+                                    Circle().fill(color).frame(width: 8, height: 8)
                                     Text(label)
                                     Spacer()
                                     Text("\(n) \(n == 1 ? "seat" : "seats")").monospacedDigit().frame(minWidth: 70, alignment: .trailing)
@@ -60,7 +91,11 @@ struct ResultsScreen: View {
                             }
                         }
                         Text("Percentages are first-preference vote share.").font(.caption).foregroundStyle(.secondary)
+                            .padding(.top, 2)
+                        }
+                        .padding(.vertical, 4)
                     }
+                    Section { VotingGuideButton(jurisdiction: election.jurisdiction) }
                     ForEach(store.debates(for: election.id)) { debate in
                         Section {
                             pickable("debate:" + debate.id) { DebateView(debate: debate) } label: {
@@ -75,7 +110,7 @@ struct ResultsScreen: View {
                         }
                     }
                 }
-                if let election {
+                if let election, house == 0 || council == nil || !search.isEmpty {
                     let matches = filteredSeats(election)
                     Section(search.isEmpty ? "\(app.jurisdiction.seatWord.capitalized)s"
                                            : "\(matches.count) \(matches.count == 1 ? "match" : "matches") for “\(search)”") {
@@ -121,6 +156,9 @@ struct ResultsScreen: View {
                 NavigationStack { leadersList }
             } else if let id = picked, id.hasPrefix("debate:"), let debate = store.debates.first(where: { "debate:" + $0.id == id }) {
                 NavigationStack { DebateView(debate: debate) }.id(id)
+            } else if let id = picked, id.hasPrefix("region:"), let council = election.flatMap({ store.councils[$0.id] }),
+                      let region = council.regions.first(where: { "region:" + $0.name == id }) {
+                NavigationStack { UpperHouseRegionView(region: region, house: council.house) }.id(id)
             } else if let election, let name = picked, let seat = election.seats.first(where: { $0.name == name }) {
                 NavigationStack { SeatDetailView(seat: seat, election: election) }.id("\(election.id)-\(name)")
             } else {
@@ -189,8 +227,12 @@ struct SeatRow: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(seat.name).font(.subheadline.weight(.semibold))
                 Group {
-                    if seat.isTooClose, let a = seat.tcp.first {
+                    if seat.isTooClose, seat.tcpIsWrongPair {
+                        Text("Too close · \(seat.candidates.prefix(2).map { $0.party.shortName }.joined(separator: " v ")) on first preferences")
+                    } else if seat.isTooClose, let a = seat.tcp.first {
                         Text("Too close · \(a.party.shortName) ahead by \(a.pct - 50, specifier: "%.1f") pts")
+                    } else if seat.isInDoubt, seat.tcp.count >= 3 {
+                        Text("In doubt · three-way: \(seat.tcp.map { $0.party.shortName }.joined(separator: " v "))")
                     } else if seat.isInDoubt {
                         Text("In doubt · \(seat.candidates.prefix(2).map { $0.party.shortName }.joined(separator: " v ")) on first preferences")
                     } else {
@@ -207,7 +249,8 @@ struct SeatRow: View {
                 }
             }
             Spacer()
-            if let m = seat.margin {
+            // Not when the VEC's count is against someone outside the top two (data built before that rule).
+            if let m = seat.margin, !seat.tcpIsWrongPair {
                 Text("+\(m, specifier: "%.1f")").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
             }
         }

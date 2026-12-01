@@ -321,6 +321,10 @@ final class DataStore {
     }
 
     /// Fetch the latest count. On failure the previous results stay on screen and the status says why.
+    /// Upper house counts by election id (Victoria's Legislative Council for vic-2026), from council-<id>.json.
+    private(set) var councils: [String: UpperHouse] = ["vic-2026": DataStore.loadNewest("council-vic-2026.json", as: UpperHouse.self)]
+        .compactMapValues { $0 }
+
     func refreshLive(_ id: String) async {
         guard let source = LiveSource.byElectionID[id], let base = election(id),
               liveStatus[id] != .updating else { return }
@@ -334,7 +338,10 @@ final class DataStore {
             // than 25 minutes old the app reads the VEC itself.
             var serverCopy: Election?
             if RemoteData.isConfigured {
-                try? await RemoteData.sync(["\(id).json"])
+                if (try? await RemoteData.sync(["\(id).json", "council-\(id).json"]))?.contains("council-\(id).json") == true,
+                   let c = Self.loadNewest("council-\(id).json", as: UpperHouse.self) {
+                    councils[id] = c
+                }
                 if let generated = RemoteData.lastGenerated, Date.now.timeIntervalSince(generated) < 25 * 60,
                    let url = RemoteData.cachedFile("\(id).json") {
                     serverCopy = try? JSONDecoder().decode(Election.self, from: Data(contentsOf: url))

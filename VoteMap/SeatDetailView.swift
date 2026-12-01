@@ -49,16 +49,32 @@ struct SeatDetailView: View {
                 }
             }
 
-            if seat.tcp.count == 2 {
+            if seat.tcp.count >= 3 {
+                Section {
+                    ForEach(seat.tcp) { c in
+                        VoteRow(title: c.name, subtitle: c.partyName, party: c.party, pct: c.pct, votes: c.votes, swing: nil)
+                    }
+                } header: {
+                    Text("Three-candidate count")
+                } footer: {
+                    Text("The VEC's early count between the likely final three. It doesn't decide the result: whoever is knocked out third has their preferences passed on to the other two.")
+                }
+            } else if seat.tcp.count == 2 {
                 if seat.isTCPPending {
                     Section("Two-candidate preferred") {
                         Text("The VEC is redoing this count between \(seat.tcp[0].name) (\(seat.tcp[0].party.name)) and \(seat.tcp[1].name) (\(seat.tcp[1].party.name)). Totals will appear as it rechecks the votes.")
                             .font(.subheadline).foregroundStyle(.secondary)
                     }
                 } else {
-                Section(seat.isInDoubt || (seat.isTooClose && seat.tcpIsWrongPair) ? "Two-candidate count (not the leading pair)"
-                                                                       : "Two-candidate preferred") {
+                Section {
                     TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1])
+                } header: {
+                    Text(seat.isInDoubt || seat.tcpIsWrongPair ? "Two-candidate count (not the leading pair)" : "Two-candidate preferred")
+                } footer: {
+                    if seat.tcpIsWrongPair, seat.candidates.count >= 2 {
+                        let a = seat.candidates[0], b = seat.candidates[1]
+                        Text("The VEC picked this pair before polling day. On first preferences the top two are \(a.name) (\(a.party.name)) and \(b.name) (\(b.party.name)), so the real contest is between them and the lead may be much smaller than this count shows.")
+                    }
                 }
                 }
             }
@@ -74,6 +90,11 @@ struct SeatDetailView: View {
                 }
             }
 
+            Section {
+                VotingGuideButton(jurisdiction: election.jurisdiction)
+            } footer: {
+                Text("This is a \(VotingGuide.for(election.jurisdiction).lower.name) seat\(VotingGuide.for(election.jurisdiction).upper == nil ? "" : ", the lower house, where government is formed").")
+            }
             Section("First preferences") {
                 ForEach(seat.candidates) { c in
                     VoteRow(title: c.name, subtitle: c.partyName, party: c.party, pct: c.pct,
@@ -129,7 +150,7 @@ struct SeatDetailView: View {
                 }
                 HStack(spacing: 12) {
                     if let status = status(history) { Text(status).font(.subheadline.weight(.semibold)) }
-                    if let m = seat.margin {
+                    if let m = seat.margin, !seat.tcpIsWrongPair {
                         Text(seat.isLeadOnly ? "Ahead by \(m, specifier: "%.1f") pts"
                                              : "Margin \(m, specifier: "%.1f") pts (\(marginLabel(m)))")
                             .font(.subheadline).foregroundStyle(.secondary)

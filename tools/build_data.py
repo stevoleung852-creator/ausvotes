@@ -339,6 +339,7 @@ def build_state(st, year):
 VIC2026_DIR = RAW / "vic2026"
 ROW_RE = re.compile(r"<tr>(.*?)</tr>", re.S)
 CELL_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
+HEAD_CELL_RE = re.compile(r"<t[hd][^>]*>(.*?)</t[hd]>", re.S)   # header and data cells (the 3CP table's headings are <th>)
 
 
 def _text(s):
@@ -365,23 +366,37 @@ def parse_vec_district(page, prev_shares):
     name = _text(name.group(1))
     tables = re.findall(r"<table.*?</table>", page, re.S)
     seat = {"name": name, "region": "VIC", "mapName": name, "key": name, "candidates": [], "tcp": [], "winner": None}
+    raw_names = []   # the VEC's "SURNAME, First" for each candidate, to match the 3CP table's column headings
     if tables:
         for row in ROW_RE.findall(tables[0]):
             cells = [_text(c) for c in CELL_RE.findall(row)]
             if len(cells) < 3 or to_num(cells[2]) is None:
                 continue
+            raw_names.append(cells[0])
             party = party_key(cells[1]) if cells[1] else "IND"
             seat["candidates"].append({"name": _vec_name(cells[0]), "party": party,
                                        "partyName": clean_party(cells[1]) or "Independent",
                                        "votes": int(to_num(cells[2])), "swing": None, "elected": False})
     if len(tables) > 1:
-        for row in ROW_RE.findall(tables[1]):
-            cells = [_text(c) for c in CELL_RE.findall(row)]
-            if len(cells) < 3 or to_num(cells[2]) is None:
-                continue
-            seat["tcp"].append({"name": _vec_name(cells[1]), "party": party_key(cells[0]),
-                                "partyName": clean_party(cells[0]) or "Independent",
-                                "votes": int(to_num(cells[2])), "swing": None})
+        rows = [[_text(c) for c in HEAD_CELL_RE.findall(r)] for r in ROW_RE.findall(tables[1])]
+        totals = next((r for r in rows if r and r[0].upper() in ("3CP", "2CP")), None)
+        if rows and totals and rows[0] and not rows[0][0]:
+            # A 3-candidate (or sideways 2-candidate) count: candidates across the top ("CARBINES, Anthony
+            # Australian Labor Party"), counts down the side, totals in the "3CP" row.
+            for head, value in zip(rows[0][1:], totals[1:]):
+                if to_num(value) is None:
+                    continue
+                cand = next((c for c, rn in zip(seat["candidates"], raw_names) if head.upper().startswith(rn.upper())), None)
+                if cand:
+                    seat["tcp"].append({"name": cand["name"], "party": cand["party"], "partyName": cand["partyName"],
+                                        "votes": int(to_num(value)), "swing": None})
+        else:
+            for cells in ([_text(c) for c in CELL_RE.findall(r)] for r in ROW_RE.findall(tables[1])):
+                if len(cells) < 3 or to_num(cells[2]) is None:
+                    continue
+                seat["tcp"].append({"name": _vec_name(cells[1]), "party": party_key(cells[0]),
+                                    "partyName": clean_party(cells[0]) or "Independent",
+                                    "votes": int(to_num(cells[2])), "swing": None})
     finish_seat(seat)
     # Swing vs this district's 2022 result for the same party (main parties only).
     for c in seat["candidates"]:
@@ -406,9 +421,17 @@ def parse_vec_district(page, prev_shares):
         seat["inDoubt"] = True
         seat["tcpPending"] = True
         seat.pop("margin", None)
+    elif not declared and len(seat["tcp"]) >= 3:
+        # A three-way count: whoever is knocked out third decides it on preferences, so nobody is shown ahead.
+        lead = None
+        seat["inDoubt"] = True
+        seat.pop("margin", None)
     elif not declared and len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
         pair = {c["name"] for c in seat["tcp"]}
         top2 = {c["name"] for c in seat["candidates"][:2]}
+        if pair != top2:
+            # The VEC's count is against someone outside the top two, so its margin overstates the lead.
+            seat.pop("margin", None)
         if pair != top2 and seat["tcp"][0]["name"] != seat["candidates"][0]["name"]:
             lead = None
             seat["inDoubt"] = True
@@ -429,6 +452,53 @@ def parse_vec_district(page, prev_shares):
             c["elected"] = bool(declared) and c["name"] == lead["name"]
     upd = re.search(r"Last updated:\s*([^<]+)", page)
     return seat, (upd.group(1).strip() if upd else None)
+
+
+VIC2026_COUNCIL_DIR = RAW / "vic2026_council"
+
+
+def build_vic2026_council():
+    """The 2026 Legislative Council (upper house) count from the VEC's region pages: each region's groups with
+    first-preference votes, share and quotas, plus the elected members once declared. None if there are no pages."""
+    pages = sorted(VIC2026_COUNCIL_DIR.glob("*.html")) if VIC2026_COUNCIL_DIR.exists() else []
+    regions, updated = [], None
+    for f in pages:
+        page = f.read_text()
+        m = re.search(r"<h1[^>]*>\s*(.*?)\s+results", page, re.S | re.I)
+        tables = re.findall(r"<table.*?</table>", page, re.S)
+        if not m or not tables:
+            continue
+        groups = []
+        for row in ROW_RE.findall(tables[0]):
+            cells = [_text(c) for c in CELL_RE.findall(row)]
+            if len(cells) < 7 or to_num(cells[4]) is None:
+                continue
+            name = cells[1]
+            # Unnamed groups ("Group J") and ungrouped candidates ("SMITH, Jo") are independents.
+            ungrouped = re.fullmatch(r"(Group [A-Z]+|Ungrouped.*)", name) is not None or re.fullmatch(r"[A-Z'’ -]+, .+", name)
+            joint = re.search(r"liberal\s*/\s*the nationals|liberal.*national", name, re.I)
+            groups.append({"code": cells[0], "name": name,
+                           "party": "IND" if ungrouped else "COAL" if joint else party_key(name),
+                           "votes": int(to_num(cells[4])), "pct": to_num(cells[5].rstrip("%")) or 0.0,
+                           "quotas": to_num(cells[6]) or 0.0})
+        groups.sort(key=lambda g: -g["votes"])
+        declared_box = re.search(r"(?:Successful|Elected) candidates?</h3>(.*?)</div>", page, re.S)
+        elected = []
+        if declared_box and "will display" not in declared_box.group(1):
+            elected = [n for n in (_text(x) for x in re.findall(r"<li[^>]*>(.*?)</li>", declared_box.group(1), re.S)) if n]
+        enrolled = to_num(_stat(page, "Total enrolled voters:")) or 0
+        total = to_num(_stat(page, "Total votes:").split("(")[0]) or 0
+        upd = re.search(r"Last updated:\s*([^<]+)", page)
+        if upd:
+            updated = max(updated or "", upd.group(1).strip())
+        regions.append({"name": re.sub(r"\s+Region$", "", _text(m.group(1))) , "seats": 5, "groups": groups,
+                        "formal": int(to_num(_stat(page, "Formal votes:")) or 0),
+                        "counted": round(100 * total / enrolled, 1) if enrolled else None,
+                        "declared": bool(elected), "elected": elected})
+    if not regions:
+        return None
+    return {"id": "vic-2026", "house": "Legislative Council", "regions": regions, "updated": updated,
+            "seats": sum(r["seats"] for r in regions)}
 
 
 def build_vic2026(prev_doc, geo=None):

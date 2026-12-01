@@ -85,6 +85,10 @@ def main():
     if "--fetch-live" in args:
         for script, _ in LIVE.values():
             run(script)
+        # The upper house (Legislative Council) count. Nice to have: keep the last pages if it fails.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_vic2026_council.py")])
+        if r.returncode:
+            print("fetch_vic2026_council.py failed; keeping the previous upper house pages")
     if "--fetch-house-votes" in args:
         # House votes from Parliament's own divisions service (a day after each sitting, vs weeks for They
         # Vote For You). Nice to have: if it's unreachable, keep the last copy rather than fail the update.
@@ -147,6 +151,13 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"][f"{eid}.json"] = entry
         print(f"{eid}: {doc['seatCount']} seats, counted {doc.get('counted')}%, VEC update {doc.get('updated')}")
+
+    council = bd.build_vic2026_council()
+    if council:
+        entry = write_json("council-vic-2026.json", council)
+        entry.update(kind="council", updated=council.get("updated"))
+        manifest["files"]["council-vic-2026.json"] = entry
+        print(f"council-vic-2026: {len(council['regions'])} regions, VEC update {council.get('updated')}")
 
     pol = bd.build_policies()
     if pol:

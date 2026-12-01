@@ -183,12 +183,15 @@ private struct LeaderTimeline: View {
         VStack(alignment: .leading, spacing: 4) {
             GeometryReader { geo in
                 ZStack(alignment: .leading) {
-                    ForEach(leaders) { l in
+                    // The current leader is drawn last with a minimum width, so a leader only weeks into the job
+                    // still shows as a visible block at the "Now" end instead of a sliver hidden by the rounded end.
+                    ForEach(leaders.filter { !$0.isCurrent } + leaders.filter(\.isCurrent)) { l in
                         let s = max(date(l.start), Self.from), e = date(l.end)
-                        let x = geo.size.width * s.timeIntervalSince(Self.from) / total
-                        let w = max(1, geo.size.width * e.timeIntervalSince(s) / total)
+                        let minW: CGFloat = l.isCurrent ? 14 : 1
+                        let w = max(minW, geo.size.width * e.timeIntervalSince(s) / total)
+                        let x = min(geo.size.width * s.timeIntervalSince(Self.from) / total, geo.size.width - w)
                         Rectangle().fill(l.party.color.opacity(l.isCurrent ? 1 : 0.8))
-                            .frame(width: w - 1)
+                            .frame(width: l.isCurrent ? w : w - 1)
                             .offset(x: x)
                     }
                 }

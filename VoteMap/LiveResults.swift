@@ -90,19 +90,33 @@ enum LiveResults {
         let tables = matches(#"<table.*?</table>"#, in: page, options: .dotMatchesLineSeparators).map { $0[0] }
 
         var raw: [(name: String, party: Party, partyName: String, votes: Int)] = []
+        var rawNames: [String] = []   // the VEC's "SURNAME, First", to match the 3CP table's column headings
         if let t = tables.first {
             for row in rows(t) where row.count >= 3 {
                 guard let v = number(row[2]) else { continue }
+                rawNames.append(row[0])
                 let pn = PartyMatcher.clean(row[1])
                 raw.append((vecName(row[0]), row[1].isEmpty ? .IND : PartyMatcher.party(row[1]), pn.isEmpty ? "Independent" : pn, Int(v)))
             }
         }
         var tcpRaw: [(name: String, party: Party, partyName: String, votes: Int)] = []
         if tables.count > 1 {
-            for row in rows(tables[1]) where row.count >= 3 {
-                guard let v = number(row[2]) else { continue }
-                let pn = PartyMatcher.clean(row[0])
-                tcpRaw.append((vecName(row[1]), PartyMatcher.party(row[0]), pn.isEmpty ? "Independent" : pn, Int(v)))
+            let tcpRows = rows(tables[1], headers: true)
+            if let header = tcpRows.first, header.count > 1, header.first?.isEmpty == true,
+               let totals = tcpRows.first(where: { ["3CP", "2CP"].contains($0.first?.uppercased() ?? "") }) {
+                // A 3-candidate count: candidates across the top, totals in the "3CP" row.
+                for (head, value) in zip(header.dropFirst(), totals.dropFirst()) {
+                    guard let v = number(value),
+                          let i = rawNames.firstIndex(where: { head.uppercased().hasPrefix($0.uppercased()) }) else { continue }
+                    let c = raw[i]
+                    tcpRaw.append((c.name, c.party, c.partyName, Int(v)))
+                }
+            } else {
+                for row in rows(tables[1]) where row.count >= 3 {
+                    guard let v = number(row[2]) else { continue }
+                    let pn = PartyMatcher.clean(row[0])
+                    tcpRaw.append((vecName(row[1]), PartyMatcher.party(row[0]), pn.isEmpty ? "Independent" : pn, Int(v)))
+                }
             }
         }
         let formal = raw.reduce(0) { $0 + $1.votes }
@@ -124,6 +138,10 @@ enum LiveResults {
             leader = nil
             inDoubt = true
             tcpPending = true
+        } else if !declared, tcp.count >= 3 {
+            // A three-way count: whoever is knocked out third decides it on preferences.
+            leader = nil
+            inDoubt = true
         } else if !declared, tcp.count == 2, byVotes.count >= 2 {
             let wrongPair = Set(tcp.map(\.name)) != Set(byVotes.prefix(2).map(\.name))
             let fpLead = pct(byVotes[0].votes, formal) - pct(byVotes[1].votes, formal)
@@ -155,7 +173,9 @@ enum LiveResults {
         let seat = Seat(
             name: name, region: "VIC", mapName: name, key: name,
             candidates: candidates, tcp: tcp, winner: winner, members: nil, formal: formal,
-            margin: tcp.count == 2 && !inDoubt ? ((tcp[0].pct - 50) * 100).rounded() / 100 : nil,
+            // No margin when the VEC's count is against someone outside the top two: it would overstate the lead.
+            margin: tcp.count == 2 && !inDoubt && Set(tcp.map(\.name)) == Set(byVotes.prefix(2).map(\.name))
+                ? ((tcp[0].pct - 50) * 100).rounded() / 100 : nil,
             counted: enrolled > 0 ? (1000 * total / enrolled).rounded() / 10 : nil,
             declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil,
             tcpPending: tcpPending ? true : nil,
@@ -209,9 +229,11 @@ enum LiveResults {
         return LiveResultsError.unavailable
     }
 
-    private static func rows(_ table: String) -> [[String]] {
-        matches(#"<tr>(.*?)</tr>"#, in: table, options: .dotMatchesLineSeparators).map { row in
-            matches(#"<td[^>]*>(.*?)</td>"#, in: row[1], options: .dotMatchesLineSeparators).map { text($0[1]) }
+    private static func rows(_ table: String, headers: Bool = false) -> [[String]] {
+        // `headers` also reads <th> cells (the 3CP table's candidate headings).
+        let cell = headers ? #"<t[hd][^>]*>(.*?)</t[hd]>"# : #"<td[^>]*>(.*?)</td>"#
+        return matches(#"<tr>(.*?)</tr>"#, in: table, options: .dotMatchesLineSeparators).map { row in
+            matches(cell, in: row[1], options: .dotMatchesLineSeparators).map { text($0[1]) }
         }
     }
 
