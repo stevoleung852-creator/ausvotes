@@ -1234,6 +1234,8 @@ enum EconomySources {
         "gas": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"),
         "wages": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release"),
         "homePrices": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"),
+        "housePrice": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"),
+        "unitPrice": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"),
         "approvals": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release"),
         "unemployment": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"),
         "underemployment": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"),
@@ -1329,7 +1331,7 @@ struct EconSeries: Identifiable {
     private static let builtInPalette: [String: Color] = [
         "cashRate": .yellow, "mortgage": .orange, "inflation": .pink, "wages": .green, "rents": .purple,
         "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
-        "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .orange, "approvals": .mint,
+        "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .brown, "housePrice": .orange, "unitPrice": .indigo, "approvals": .mint,
         "electricity": Color(red: 0.6, green: 0.55, blue: 1.0), "gas": Color(red: 0.85, green: 0.6, blue: 0.35), "minimumWage": .yellow, "bizElectricity": Color(red: 0.6, green: 0.55, blue: 1.0), "bizLoanRate": .pink, "budget": .yellow, "debt": .orange, "spending": .purple, "tax": .mint, "aud": .yellow, "trade": .mint, "migration": .cyan, "insolvencies": .orange,
         "homicide": .orange, "sexualAssault": .purple, "carTheft": .mint, "assault": .yellow,
         "spendWelfare": .yellow, "spendHealth": .pink, "spendStates": .gray, "spendEducation": .cyan,
@@ -1418,7 +1420,7 @@ struct EconomyCard: Identifiable, Hashable {
         .init(id: "growth", title: "Economic growth", symbol: "chart.line.uptrend.xyaxis",
               series: ["gdpPerPerson", "gdp", "householdSpending", "productivity"], defaultOn: ["gdpPerPerson", "gdp"]),
         .init(id: "housing", title: "Housing", symbol: "house",
-              series: ["homePrices", "priceToIncome", "approvals", "completions", "householdDebt"], defaultOn: ["homePrices"]),
+              series: ["housePrice", "unitPrice", "homePrices", "priceToIncome", "approvals", "completions", "householdDebt"], defaultOn: ["housePrice", "unitPrice"]),
         .init(id: "business", title: "Business", symbol: "storefront",
               series: ["insolvencies", "businessInvestment", "profitShare", "bizElectricity"], defaultOn: ["insolvencies"]),
         .init(id: "budget", title: "Government finances", symbol: "building.columns",
@@ -2408,14 +2410,14 @@ enum StateEconomy {
         switch j { case .act: "Australian Capital Territory"; default: j.label }
     }
     /// Figures that aren't published by state (set nationally, or the ABS doesn't split them).
-    static let nationalOnly = "The cash rate, mortgage rates, the minimum wage, business power and loan rates, federal spending and tax, spending by category, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city; electricity and gas prices are national. Assault rates are only shown for a state, and not for Victoria, which doesn't release them."
+    static let nationalOnly = "The cash rate, mortgage rates, the minimum wage, business power and loan rates, federal spending and tax, spending by category, the dollar and trade are national figures, so they aren't shown for a state. Inflation, rents and median house and unit prices are for the capital city; electricity and gas prices are national. Assault rates are only shown for a state, and not for Victoria, which doesn't release them."
 
     /// Each figure's state history as a breakdown row, keyed by figure id.
     static func rows(_ data: EconomyData, _ j: Jurisdiction) -> [String: (split: EconomyData.Split, row: EconomyData.Split.Row)] {
         guard j != .federal else { return [:] }
         var out: [String: (EconomyData.Split, EconomyData.Split.Row)] = [:]
         for (id, splits) in data.breakdowns ?? [:] {
-            let byCity = id == "inflation" || id == "rents"
+            let byCity = ["inflation", "rents", "housePrice", "unitPrice"].contains(id)
             let label = byCity ? "City" : "State"
             let want = byCity ? capital[j] : name(j)
             if let split = splits.first(where: { $0.label == label }), let row = split.rows.first(where: { $0.name == want }) {
@@ -2455,6 +2457,8 @@ enum StateEconomy {
             if id == "rents" { title = "Rent increases (\(row.name))"; chip = "Rents" }
             if id == "gdp" { title = "Spending growth (state final demand)"; chip = "State spending" }
             if id == "homePrices" { title = "Average home price" }
+            if id == "housePrice" { title = "Median house price (\(row.name))" }
+            if id == "unitPrice" { title = "Median unit price (\(row.name))" }
             if id == "assault" { title = "Assault rate"; chip = "Assault" }
             if row.isTrend { title += " (trend)" }
             var s = EconSeries(id: id, title: title, chip: chip,

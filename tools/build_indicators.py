@@ -43,6 +43,8 @@ ABS_SERIES = {   # file -> (dataflow/key, start)
     "abs_awe.csv": ("AWE,1.0.0/3.1.3.7.TOT.20.AUS.S", "2004"),                 # full-time adult ordinary earnings, half-yearly
     "abs_erp.csv": ("ERP_Q,1.0.0/1.3.TOT.AUS.Q", "2004-Q1"),                    # estimated resident population
     "abs_dwelling_price.csv": ("RES_DWELL_ST,1.0.0/5.AUS.Q", "2005-Q1"),
+    # Median sale prices of established houses (3) and attached dwellings (4), and how many sold (1, 2), per capital city
+    "abs_capital_medians.csv": ("RES_DWELL,1.0.0/1+2+3+4.1GSYD+2GMEL+3GBRI+4GADE+5GPER+6GHOB+7GDAR+8ACTE.Q", "2005-Q1"),
     "abs_underemployment.csv": ("LF_UNDER,1.0.1/M23.3.1599.20.AUS.M", "2006-01"),
 }
 BUDGET_DOCS = ["https://budget.gov.au/content/bp1/download/bp1_bs-11.docx",
@@ -246,6 +248,23 @@ def price_to_income():
     return [(d, homes[d] * 1000 / (w * 52)) for d, w in sorted(awe.items()) if d in homes]
 
 
+def capital_median(price_measure, count_measure):
+    """Each capital city's median sale price ($ thousands), averaged across the eight capitals weighted by how many
+    sold that quarter; only quarters with all eight."""
+    by = {}
+    for r in csv.DictReader(open(RAW / "abs_capital_medians.csv", encoding="utf-8-sig")):
+        if r.get("OBS_VALUE"):
+            by.setdefault((r["MEASURE"], r["TIME_PERIOD"]), {})[r["REGION"]] = float(r["OBS_VALUE"])
+    out = []
+    for (m, period), prices in by.items():
+        counts = by.get((count_measure, period), {})
+        if m != price_measure or len(prices) < 8 or any(c not in counts for c in prices):
+            continue
+        total = sum(counts[c] for c in prices)
+        out.append((period_end(period), sum(prices[c] * counts[c] for c in prices) / total))
+    return sorted(out)
+
+
 def aud_points():
     """End-of-month A$ in US cents (F11, from 2010), then the latest daily rate (F11.1) if it's newer."""
     monthly = [(d, v * 100) for d, v in rba("f11", "FXRUSD")]
@@ -328,6 +347,19 @@ def build():
              context="Home prices depend on interest rates, population growth, how many homes are built, incomes and tax settings. State governments control most planning and stamp duty; the federal government sets tax rules and migration.",
              source="Australian Bureau of Statistics, Total Value of Dwellings (mean price of residential dwellings)"),
         lambda: [(d, v / 1000) for d, v in abs_series("abs_dwelling_price.csv")])
+    capital_context = "Houses are detached homes; units are flats, apartments and townhouses. The gap between them shows how much more buyers pay for land and space. Prices depend on interest rates, population growth, how many homes are built, incomes and tax settings."
+    add(dict(id="housePrice", group="Housing", title="Median house price", chip="Houses", prefix="$", suffix="m",
+             decimals=2, mode="change", freq="Q", round=3,
+             subtitle="The median sale price of an established house in the capital cities each quarter: each city's median, weighted by how many houses sold there. The latest quarter counts only sales registered so far, so it is often revised.",
+             context=capital_context,
+             source="Australian Bureau of Statistics, Residential Dwellings: median price of established house transfers, by capital city (weighted by number of transfers; calculated)"),
+        lambda: [(d, v / 1000) for d, v in capital_median("3", "1")])
+    add(dict(id="unitPrice", group="Housing", title="Median unit price", chip="Units", prefix="$", suffix="m",
+             decimals=2, mode="change", freq="Q", round=3,
+             subtitle="The median sale price of a unit, flat or townhouse in the capital cities each quarter: each city's median, weighted by how many sold there. The latest quarter counts only sales registered so far, so it is often revised.",
+             context=capital_context,
+             source="Australian Bureau of Statistics, Residential Dwellings: median price of attached dwelling transfers, by capital city (weighted by number of transfers; calculated)"),
+        lambda: [(d, v / 1000) for d, v in capital_median("4", "2")])
     add(dict(id="approvals", group="Housing", title="Home building approvals", chip="Building approvals", suffix="k",
              decimals=1, mode="average", freq="M", round=1, unitLabel="a month",
              subtitle="Private homes approved for building each month, in thousands (seasonally adjusted).",

@@ -600,8 +600,10 @@ private struct ModuleTile: View {
                 .background(module.color.gradient, in: .rect(cornerRadius: 9, style: .continuous))
             VStack(alignment: .leading, spacing: 1) {
                 Text(module.title).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
-                    .lineLimit(1).minimumScaleFactor(0.85)
-                Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                    .fixedSize(horizontal: false, vertical: true)
+                // Wraps rather than cutting off with "…" (the tiles in a row stay the same height).
+                Text(subtitle).font(.caption).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             Spacer(minLength: 0)
         }

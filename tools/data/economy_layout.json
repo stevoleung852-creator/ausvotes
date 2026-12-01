@@ -88,6 +88,8 @@
       "title": "Housing",
       "symbol": "house",
       "series": [
+        "housePrice",
+        "unitPrice",
         "homePrices",
         "priceToIncome",
         "approvals",
@@ -95,7 +97,8 @@
         "householdDebt"
       ],
       "defaultOn": [
-        "homePrices"
+        "housePrice",
+        "unitPrice"
       ]
     },
     {
@@ -195,8 +198,21 @@
       ]
     }
   ],
-  "colors": {},
-  "links": {},
+  "colors": {
+    "housePrice": "#FF9F0A",
+    "unitPrice": "#5E5CE6",
+    "homePrices": "#AC8E68"
+  },
+  "links": {
+    "housePrice": [
+      "Australian Bureau of Statistics",
+      "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"
+    ],
+    "unitPrice": [
+      "Australian Bureau of Statistics",
+      "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"
+    ]
+  },
   "linesWithBars": [
     "spending",
     "tax"

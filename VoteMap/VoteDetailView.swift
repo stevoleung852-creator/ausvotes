@@ -51,9 +51,9 @@ struct VoteDetailView: View {
             }
 
             Section {
-                AskAIRow(prompt: askPrompt,
-                         subtitle: "What this vote was about, why each party voted the way it did, and what happens to the bill next",
-                         inApp: { showAssistant = true })
+                // Same as policy pages: the assistant, which also offers Claude, ChatGPT and copying inside it.
+                Button { showAssistant = true } label: { HearEachSideRow(subtitle: "AI explains what this vote was about and why each party voted the way it did") }
+                    .buttonStyle(.plain)
                 WatchVoteButton(vote: vote)
             }
 

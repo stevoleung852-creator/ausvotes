@@ -530,6 +530,8 @@ private struct StatusPill: View {
             .padding(.horizontal, 7).padding(.vertical, 3)
             .background(status.color.opacity(0.18), in: .capsule)
             .foregroundStyle(status.color)
+            .lineLimit(1)
+            .fixedSize()   // never truncated: the title beside it wraps instead
     }
 }
 
@@ -576,12 +578,14 @@ private struct PromiseRow: View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(alignment: .firstTextBaseline) {
                 Text(promise.title).font(.subheadline.weight(.semibold))
-                Spacer(minLength: 8)
+                    .fixedSize(horizontal: false, vertical: true)   // wraps onto more lines, never "…"
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 StatusPill(status: check.status)
             }
             if check.progress != nil { PromiseProgressBar(check: check) }
             Text("\(check.latest) · target \(check.target)\(promise.deadline.map { " by " + PromiseChecker.dateLabel(PromiseChecker.date($0)) } ?? "")")
                 .font(.caption).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
         }
         .padding(.vertical, 3)
         .accessibilityElement(children: .combine)

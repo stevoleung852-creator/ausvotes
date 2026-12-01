@@ -57,6 +57,7 @@ ABS_FILES = {   # file -> (dataflow/key, start)
     "bd_lf_terr.csv": ("LF,1.0.0/M3+M12+M13.3.1599.30.7+8.M", "2005-01"),
     "bd_under_terr.csv": ("LF_UNDER,1.0.1/M23.3.1599.30.7+8.M", "2005-01"),
     "bd_dwell_state.csv": (f"RES_DWELL_ST,1.0.0/5.{STATES}.Q", "2005-Q1"),
+    "bd_capital_medians.csv": ("RES_DWELL,1.0.0/3+4.1GSYD+2GMEL+3GBRI+4GADE+5GPER+6GHOB+7GDAR+8ACTE.Q", "2005-Q1"),
     "bd_approvals_state.csv": (f"BA_GCCSA,1.0.0/1.1.1.1.100.10.{STATES}.M", "2004-01"),
     "bd_nom_state.csv": (f"NOM_FY,1.0.0/3.TOT.3.{STATES}.A", "2006"),
     "bd_gva_industry.csv": (f"ANA_IND_GVA,1.0.0/VCH.GPM.SSS.20.{DIVS}.AUS.Q", "2005-Q1"),
@@ -353,6 +354,15 @@ def build():
         decimals=2, prefix="$", suffix="m", change="pct",
         note="The mean price of a residential dwelling in each state and territory. Change is on a year earlier.",
         source="Australian Bureau of Statistics, Total Value of Dwellings, mean price by state", rnd=3))
+    def capital(measure):
+        rows = abs_rows("bd_capital_medians.csv", ("MEASURE", "REGION"))
+        return [(CITY_NAMES[r[0]], [(d, v / 1000) for d, v in p]) for (m, r), p in sorted(rows.items()) if m == measure]
+    add("housePrice", lambda: split("City", capital("3"), decimals=2, prefix="$", suffix="m", change="pct", national=True,
+        note="The median sale price of an established house in each capital city. Change is on a year earlier. The latest quarter counts only sales registered so far, so it is often revised.",
+        source="Australian Bureau of Statistics, Residential Dwellings: median price of established house transfers, Greater Capital City areas", rnd=3))
+    add("unitPrice", lambda: split("City", capital("4"), decimals=2, prefix="$", suffix="m", change="pct", national=True,
+        note="The median sale price of a unit, flat or townhouse in each capital city. Change is on a year earlier. The latest quarter counts only sales registered so far, so it is often revised.",
+        source="Australian Bureau of Statistics, Residential Dwellings: median price of attached dwelling transfers, Greater Capital City areas", rnd=3))
     add("approvals", lambda: split("State", [(STATE_NAMES[c], [(d, v / 1000) for d, v in rolling_mean(p, 12)]) for c, p in sorted(abs_rows("bd_approvals_state.csv", "REGION").items())],
         decimals=2, suffix="k", change="pct", good="up",
         note="Private homes approved for building each month, in thousands, averaged over the past 12 months (monthly figures for states jump around). Change is on a year earlier.",
