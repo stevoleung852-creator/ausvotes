@@ -104,19 +104,18 @@ private struct TaxChangeRow: View {
                 if !compact {
                     Text(change.detail).font(.footnote).foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
-                    HStack(alignment: .firstTextBaseline, spacing: 14) {
-                        if let s = change.url, let url = URL(string: s) {
-                            Link(destination: url) {
-                                HStack(alignment: .firstTextBaseline, spacing: 4) {
-                                    Image(systemName: "building.columns")
-                                    Text(change.source).multilineTextAlignment(.leading)
-                                }
-                                .font(.caption)
+                    if let s = change.url, let url = URL(string: s) {
+                        Link(destination: url) {
+                            HStack(alignment: .firstTextBaseline, spacing: 4) {
+                                Image(systemName: "building.columns")
+                                Text(change.source).multilineTextAlignment(.leading)
                             }
+                            .font(.caption)
                         }
-                        AskAIButton(prompt: askPrompt, showsTitle: true)
+                        .padding(.top, 2)
                     }
-                    .padding(.top, 2)
+                    AskAIButton(prompt: askPrompt, showsTitle: true)
+                        .padding(.top, 4)
                 }
             }
             Spacer(minLength: 0)

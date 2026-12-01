@@ -108,7 +108,15 @@ struct AskAIButton: View {
     var body: some View {
         AskAIMenu(prompt: prompt) {
             if showsTitle {
-                SwiftUI.Label("Ask AI", systemImage: "sparkles").font(.caption.weight(.medium))
+                // A small pill with the icon right beside the word (a Label in a List gets a wide icon column).
+                HStack(spacing: 4) {
+                    Image(systemName: "sparkles")
+                    Text("Ask AI")
+                }
+                .font(.caption.weight(.semibold))
+                .padding(.horizontal, 10).padding(.vertical, 5)
+                .background(Color.accentColor.opacity(0.15), in: .capsule)
+                .fixedSize()
             } else {
                 Image(systemName: "sparkles").font(.body.weight(.semibold))
             }
