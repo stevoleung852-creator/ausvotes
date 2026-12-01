@@ -1,0 +1,3476 @@
+{
+  "nsw": [
+    {
+      "name": "Workplace Protection Orders Act 2026",
+      "assent": "2026-11-19",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172374"
+    },
+    {
+      "name": "Health Legislation Amendment (Miscellaneous Provisions) Act 2026",
+      "assent": "2026-11-19",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172374"
+    },
+    {
+      "name": "Electricity Supply Amendment (Renewable Fuel Scheme) Act 2026",
+      "assent": "2026-11-19",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172374"
+    },
+    {
+      "name": "Electoral Funding Amendment (Advance Payments) Act 2026",
+      "assent": "2026-11-19",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172374"
+    },
+    {
+      "name": "Criminal Procedure and Other Legislation Amendment (Victim Experience Reforms) Act 2026",
+      "assent": "2026-11-19",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172374"
+    },
+    {
+      "name": "Crimes Amendment (Serious Road Crimes) Act 2026",
+      "assent": "2026-11-19",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172374"
+    },
+    {
+      "name": "Crimes Amendment (Prohibited Organisation Symbols) Act 2026",
+      "assent": "2026-11-19",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172374"
+    },
+    {
+      "name": "Electoral Legislation Amendment (Miscellaneous) Act 2026",
+      "assent": "2026-11-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-172111"
+    },
+    {
+      "name": "Strata Schemes Legislation Amendment (Miscellaneous) Act 2025",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Rural Fires Amendment (Fire Fighting Fleet) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Public Health Amendment (Terramation) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Parliamentary Budget Officer Amendment Act (No 2) 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "National Park Estate (Great Koala National Park Reservations) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Law Enforcement (Powers and Responsibilities) Amendment (Knife Scanning) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Justices of the Peace Amendment Act 2025",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Justice Legislation Amendment (Miscellaneous) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Future Jobs and Investment Act 2025",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Environmental Legislation Amendment (Plastic Reduction and Container Recycling) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Electricity Infrastructure Investment Amendment Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Crimes Amendment (Breaking and Entering Offences) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Crimes (Domestic and Personal Violence) and Other Legislation Amendment Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Coroners Amendment (Senior Next of Kin) Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Contract Cleaning Industry (Portable Long Service Leave Scheme) Amendment Act 2026",
+      "assent": "2026-11-10",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-106220"
+    },
+    {
+      "name": "Local Jobs First Act 2026",
+      "assent": "2026-10-20",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-170430"
+    },
+    {
+      "name": "Residential Tenancies Amendment (Protection of Personal Information) Act 2025",
+      "assent": "2026-10-13",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169722"
+    },
+    {
+      "name": "Justice Legislation Amendment (Miscellaneous) Act (No 2) 2026",
+      "assent": "2026-10-13",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169722"
+    },
+    {
+      "name": "Crimes and Other Legislation Amendment (Further Organised Crimes Reforms) Act 2026",
+      "assent": "2026-10-13",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169722"
+    },
+    {
+      "name": "Contemporary Music Act 2026",
+      "assent": "2026-10-13",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169722"
+    },
+    {
+      "name": "Sydney Olympic Park Authority Amendment (Millennium Parklands) Act 2026",
+      "assent": "2026-09-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169474"
+    },
+    {
+      "name": "Road Transport Legislation Amendment (Medical Cannabis and Driving Offences) Act 2026",
+      "assent": "2026-09-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169474"
+    },
+    {
+      "name": "Greater Sydney Parklands Trust Amendment (Review) Act 2026",
+      "assent": "2026-09-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169474"
+    },
+    {
+      "name": "Crown Land Management Amendment (Statutory Review) Act 2026",
+      "assent": "2026-09-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-169474"
+    },
+    {
+      "name": "Roads Legislation Amendment (NSW Motorways) Act 2025",
+      "assent": "2026-09-15",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-168281"
+    },
+    {
+      "name": "Law Enforcement (Powers and Responsibilities) and Other Legislation Amendment (Body-Worn Video and Other Matters) Act 2026",
+      "assent": "2026-09-15",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-168281"
+    },
+    {
+      "name": "Fair Trading and Building Legislation Amendment Act 2026",
+      "assent": "2026-09-15",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-168281"
+    },
+    {
+      "name": "Children’s Guardian and Other Legislation Amendment Act 2026",
+      "assent": "2026-09-15",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-168281"
+    },
+    {
+      "name": "Building (Approvals and Practitioners) Act 2026",
+      "assent": "2026-09-15",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-168281"
+    },
+    {
+      "name": "Revenue and Other Legislation Amendment Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Property and Stock Agents Amendment (Underquoting and Other Agent Conduct) Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Parliamentary Budget Officer Amendment Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Energy and Utilities Administration Amendment Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Crimes and Summary Offences Amendment Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Crimes Legislation Amendment (Hate Crimes) Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Appropriation Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Appropriation (Parliament) Act 2026",
+      "assent": "2026-08-04",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-167507"
+    },
+    {
+      "name": "Statute Law (Miscellaneous Provisions) Act 2026",
+      "assent": "2026-06-23",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-104438"
+    },
+    {
+      "name": "Crimes Legislation Amendment (Organised and Gang-related Crime Reforms) Act 2026",
+      "assent": "2026-06-23",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-104438"
+    },
+    {
+      "name": "Crimes (Sentencing Procedure) Amendment (Good Character) Act 2026",
+      "assent": "2026-06-23",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-104438"
+    },
+    {
+      "name": "Road Transport Amendment (Non-Registrable Motor Vehicles) Act 2026",
+      "assent": "2026-06-02",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-104247"
+    },
+    {
+      "name": "Library Amendment Act 2026",
+      "assent": "2026-06-02",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-104247"
+    },
+    {
+      "name": "Fair Trading Amendment (Fuelcheck) Act 2026",
+      "assent": "2026-06-02",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-104247"
+    },
+    {
+      "name": "Water Management Amendment (Easements for Inundation) Act 2026",
+      "assent": "2026-05-26",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-103961"
+    },
+    {
+      "name": "Public Health (Tobacco) Amendment (Landlord Offences) Act 2026",
+      "assent": "2026-05-26",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-103961"
+    },
+    {
+      "name": "Crimes (Sentencing Procedure) Amendment (Good Character at Sentencing) Act 2026",
+      "assent": "2026-05-26",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-103961"
+    },
+    {
+      "name": "Public Health (Tobacco) Amendment (Landlord Offences) Act 2025",
+      "assent": "2026-05-14",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-165139"
+    },
+    {
+      "name": "Local Government and Other Legislation Amendment (Places of Public Worship) Act 2026",
+      "assent": "2026-05-14",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-165139"
+    },
+    {
+      "name": "Surveillance Devices Amendment (Public Interest Exceptions) Act 2026",
+      "assent": "2026-05-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-163883"
+    },
+    {
+      "name": "Electoral Legislation Amendment (Elections) Act 2026",
+      "assent": "2026-05-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-163883"
+    },
+    {
+      "name": "Work Health and Safety Amendment (Digital Work Systems) Act 2025",
+      "assent": "2026-03-17",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-162382"
+    },
+    {
+      "name": "Statute Law (Miscellaneous Provisions) Act (No 2) 2025",
+      "assent": "2026-03-17",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-162382"
+    },
+    {
+      "name": "Forestry Amendment (Bungabbee State Forest Revocation) Act 2025",
+      "assent": "2026-03-17",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-162382"
+    },
+    {
+      "name": "Fines Legislation Amendment Act 2025",
+      "assent": "2026-03-17",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-162382"
+    },
+    {
+      "name": "Workers Compensation Legislation Amendment (Reform and Modernisation) Act 2025",
+      "assent": "2026-02-12",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-162176"
+    },
+    {
+      "name": "Terrorism and Other Legislation Amendment Act 2025",
+      "assent": "2026-02-03",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-102613"
+    },
+    {
+      "name": "Law Enforcement (Powers and Responsibilities) Amendment (Places of Worship) Act 2025",
+      "assent": "2025-12-22",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160757"
+    },
+    {
+      "name": "Kosciuszko Wild Horse Heritage Repeal Act 2025",
+      "assent": "2025-12-22",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160757"
+    },
+    {
+      "name": "Children (Criminal Proceedings) and Young Offenders Legislation Amendment Act 2025",
+      "assent": "2025-12-22",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160757"
+    },
+    {
+      "name": "Workers Compensation Legislation Amendment Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Workers Compensation Legislation Amendment (Firefighters) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Water Management Legislation Amendment (Stronger Enforcement and Penalties) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Road Transport and Other Legislation Amendment (Micromobility Vehicles and Smartcards) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Liquor Amendment (Airports) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Industrial Relations Amendment (De-Amalgamation) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Environmental Planning and Assessment Amendment (Planning System Reforms) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Energy Legislation Amendment Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Criminal Procedure and Other Legislation Amendment (Criminal Proceedings) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Criminal Assets Recovery Amendment (Organised Crime Reforms) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Crimes Legislation Amendment (Domestic Violence and Sexual Offences) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Crimes (Administration of Sentences) Amendment (Standard of Proof) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Anzac Memorial Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "24-Hour Economy Legislation Amendment (Vibrancy Reforms) Act 2025",
+      "assent": "2025-11-21",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-160635"
+    },
+    {
+      "name": "Victims Rights and Victims of Crime Commissioner Act 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Transport Legislation Amendment Act 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Residential Tenancies Amendment (Domestic Violence Reform) Act 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Local Court and Bail Legislation Amendment Act 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Justice Legislation Amendment (Miscellaneous) Act (No 2) 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Crimes Legislation Amendment (War Memorial Offences) Act 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Crimes Amendment (Animal Sexual Abuse) Act 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Children (Education and Care Services National Law Application) Amendment Act 2025",
+      "assent": "2025-11-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-101735"
+    },
+    {
+      "name": "Police Legislation Amendment (Miscellaneous) Act 2025",
+      "assent": "2025-10-14",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157797"
+    },
+    {
+      "name": "Land Tax (Build-To-Rent Concessions) Amendment Act 2025",
+      "assent": "2025-10-14",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157797"
+    },
+    {
+      "name": "Environmental Legislation Amendment Act 2025",
+      "assent": "2025-10-14",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157797"
+    },
+    {
+      "name": "Crimes Amendment (Intimate Image and Audio Material) Act 2025",
+      "assent": "2025-10-14",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157797"
+    },
+    {
+      "name": "Child Protection (Working with Children) and Other Legislation Amendment Act 2025",
+      "assent": "2025-10-14",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157797"
+    },
+    {
+      "name": "Suicide Prevention Act 2025",
+      "assent": "2025-09-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157554"
+    },
+    {
+      "name": "District Court Legislation Amendment Act 2025",
+      "assent": "2025-09-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157554"
+    },
+    {
+      "name": "Crimes Amendment (Sexual Offences and Female Genital Mutilation) Act 2025",
+      "assent": "2025-09-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157554"
+    },
+    {
+      "name": "Crimes (Sentencing Procedure) Amendment Act 2025",
+      "assent": "2025-09-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157554"
+    },
+    {
+      "name": "Tobacco Legislation (Closure Orders) Amendment Act 2025",
+      "assent": "2025-09-16",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-157094"
+    },
+    {
+      "name": "Statute Law (Miscellaneous Provisions) Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Parliamentary Remuneration Amendment (Basic Salary) Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Local Court Amendment (Jurisdiction) Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Identity Protection and Recovery Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Electricity Infrastructure Investment Amendment (Priority Network Projects) Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Conveyancing and Real Property Amendment Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Community Housing Providers (Adoption of National Law) Amendment Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Children's Guardian Amendment Act 2025",
+      "assent": "2025-09-09",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-156374"
+    },
+    {
+      "name": "Statute Law Amendment (Administrative Appeals Tribunal) Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Revenue and Other Legislation Amendment Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Industrial Relations and Other Legislation Amendment (Workplace Protections) Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Health Services Amendment (Northern Beaches Hospital Deed Termination) Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Government Sector Audit Amendment (Performance Audit Reports) Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Evidence (Audio and Audio Visual Links) Amendment (Local Court Bail Division) Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Cultural Institutions Legislation Amendment Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Appropriation Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Appropriation (Parliament) Act 2025",
+      "assent": "2025-08-05",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100334"
+    },
+    {
+      "name": "Victims Legislation Amendment (Victims Registers) Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Help to Buy (Commonwealth Powers) Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Health Services Amendment (Ppp Prohibition) Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Health Legislation Amendment (Miscellaneous) Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Electoral Funding Amendment Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Cemeteries and Crematoria Amendment Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Bail Amendment (Ban on Private Electronic Monitoring) Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Abortion Law Reform Amendment (Health Care Access) Act 2025",
+      "assent": "2025-06-24",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-100050"
+    },
+    {
+      "name": "Screen and Digital Games Industries Act 2025",
+      "assent": "2025-05-27",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-153336"
+    },
+    {
+      "name": "Environmental Planning and Assessment Amendment Act 2025",
+      "assent": "2025-05-27",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-153336"
+    },
+    {
+      "name": "Community Improvement Districts Act 2025",
+      "assent": "2025-05-27",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-153336"
+    },
+    {
+      "name": "Work Health and Safety Amendment (Standalone Regulator) Act 2025",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-99262"
+    },
+    {
+      "name": "Product Lifecycle Responsibility Act 2025",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-99262"
+    },
+    {
+      "name": "Industrial Relations Amendment (Transport Sector Gig Workers and Others) Act 2025",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-99262"
+    },
+    {
+      "name": "Energy Amendment (Pipelines and Gas Safety) Act 2024",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-99262"
+    },
+    {
+      "name": "Claim Farming Practices Prohibition Act 2025",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-99262"
+    },
+    {
+      "name": "Bail Amendment (Extension of Limitation on Bail in Certain Circumstances) Act 2025",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-99262"
+    },
+    {
+      "name": "Bail Amendment (Extension of Limitation on Bail In Certain Circumstances) Act 2025",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-151960"
+    },
+    {
+      "name": "Automatic Mutual Recognition Legislation Amendment Act 2024",
+      "assent": "2025-05-06",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-99262"
+    },
+    {
+      "name": "Strata Schemes Legislation Amendment Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Sound NSW Advisory Board Act 2025",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Protection of the Environment Legislation Amendment (FOGO Recycling) Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Mental Health Legislation Amendment Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Marine Safety Amendment Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Justice Legislation Amendment (Miscellaneous) Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Justice Legislation Amendment (Civil) Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Inspector of Custodial Services Amendment Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Industrial Relations Amendment Act 2025",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Housing Amendment Act 2025",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Crimes Legislation Amendment (Racial and Religious Hatred) Act 2025",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Crimes Amendment (Places of Worship) Act 2025",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Crimes Amendment (Inciting Racial Hatred) Act 2025",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Crimes (Administration of Sentences) Amendment Act 2024",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Creative Statement to Parliament Act 2025",
+      "assent": "2025-03-18",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1323879322-150425"
+    },
+    {
+      "name": "Witness Protection Amendment Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Water Legislation Amendment Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Victims Rights and Support Amendment (Victims Support Counselling) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Transport Administration Amendment (NSW Motorways) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Statute Law (Miscellaneous Provisions) Act (No 2) 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "State Insurance and Care Governance Amendment (Governance Arrangements) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Royal Botanic Gardens and Domain Trust Amendment Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Revenue Legislation Further Amendment Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Public Health (Tobacco) Amendment Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Public Health (Tobacco) Amendment Act (No 2) 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Prevention of Cruelty to Animals Amendment (Puppy Farming) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Portable Long Service Leave Legislation Amendment Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Justice Legislation Amendment (Children) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Fines Amendment (Parking Fines) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Environmental Planning and Assessment Amendment (State Significant Development) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Energy Amendment (Long Duration Storage and Investment) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Crimes Amendment (Obstructing A Railway) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    },
+    {
+      "name": "Biodiversity Conservation Amendment (Biodiversity Offsets Scheme) Act 2024",
+      "assent": "2025-02-11",
+      "approx": true,
+      "url": "https://api.parliament.nsw.gov.au/api/hansard/search/daily/fragment/html/HANSARD-1820781676-98221"
+    }
+  ],
+  "vic": [
+    {
+      "name": "Workplace Legislation Amendment (Accident Compensation and Other Matters) Act 2026",
+      "assent": "2026-10-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/workplace-legislation-amendment-accident-compensation-and-other-matters-act-2026",
+      "bill": "Workplace Legislation Amendment (Accident Compensation and Other Matters) Bill 2026"
+    },
+    {
+      "name": "Inquiries Amendment (Special Prosecutor) Act 2026",
+      "assent": "2026-10-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/inquiries-amendment-special-prosecutor-act-2026",
+      "bill": "Inquiries Amendment (Special Prosecutor) Bill 2026"
+    },
+    {
+      "name": "Independent Broad-based Anti-corruption Commission Amendment Act 2026",
+      "assent": "2026-10-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/independent-broad-based-anti-corruption-commission-amendment-act-2026",
+      "bill": "Independent Broad-based Anti-corruption Commission Amendment Bill 2026"
+    },
+    {
+      "name": "Local Government Legislation Amendment (Stronger Communities) Act 2026",
+      "assent": "2026-09-29",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/local-government-legislation-amendment-stronger-communities-act-2026",
+      "bill": "Local Government Legislation Amendment (Stronger Communities) Bill 2026"
+    },
+    {
+      "name": "Justice Legislation Amendment (Family Violence, Coercive Control, Good Character, Risk Assessment and Other Matters) Act 2026",
+      "assent": "2026-09-22",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-family-violence-coercive-control-good-character-risk-assessment-and",
+      "bill": "Justice Legislation Amendment (Family Violence, Coercive Control, Good Character, Risk Assessment and Other Matters) Bill 2026"
+    },
+    {
+      "name": "Multicultural Victoria Amendment (Multicultural and Multifaith Victoria) Act 2026",
+      "assent": "2026-09-15",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/multicultural-victoria-amendment-multicultural-and-multifaith-victoria-act-2026",
+      "bill": "Multicultural Victoria Amendment Bill 2026"
+    },
+    {
+      "name": "Fair Work (Commonwealth Powers) Amendment Act 2026",
+      "assent": "2026-09-15",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/fair-work-commonwealth-powers-amendment-act-2026",
+      "bill": "Fair Work (Commonwealth Powers) Amendment Bill 2026"
+    },
+    {
+      "name": "Education and Training Reform Amendment (Apprenticeships, Traineeships, Schools and Other Matters) Act 2026",
+      "assent": "2026-09-15",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/education-and-training-reform-amendment-apprenticeships-traineeships-schools-and-other-matters-act",
+      "bill": "Education and Training Reform Amendment (Apprenticeships, Traineeships, Schools and Other Matters) Bill 2026"
+    },
+    {
+      "name": "Energy and Resources Legislation Amendment (VEET Strategic Review and Other Matters) Act 2026",
+      "assent": "2026-09-08",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/energy-and-resources-legislation-amendment-veet-strategic-review-and-other-matters-act-2026",
+      "bill": "Energy and Resources Legislation Amendment (VEET Strategic Review and Other Matters) Bill 2026"
+    },
+    {
+      "name": "Consumer Legislation Amendment Act 2026",
+      "assent": "2026-09-08",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/consumer-legislation-amendment-act-2026",
+      "bill": "Consumer Legislation Amendment Bill 2026"
+    },
+    {
+      "name": "Workplace Protection Orders Act 2026",
+      "assent": "2026-09-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/workplace-protection-orders-act-2026",
+      "bill": "Workplace Protection Orders Bill 2026"
+    },
+    {
+      "name": "Safe Patient Care (Nurse to Patient and Midwife to Patient Ratios) Amendment Act 2026",
+      "assent": "2026-09-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/safe-patient-care-nurse-patient-and-midwife-patient-ratios-amendment-act-2026",
+      "bill": "Safe Patient Care (Nurse to Patient and Midwife to Patient Ratios) Amendment Bill 2026"
+    },
+    {
+      "name": "Racing Legislation Amendment (Entity Governance and Other Matters) Act 2026",
+      "assent": "2026-09-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/racing-legislation-amendment-entity-governance-and-other-matters-act-2026",
+      "bill": "Racing Legislation Amendment (Entity Governance and Other Matters) Bill 2026"
+    },
+    {
+      "name": "Crimes Amendment (Recruitment of Children for Criminal Activity and Production Notices) Act 2026",
+      "assent": "2026-09-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/crimes-amendment-recruitment-children-criminal-activity-and-production-notices-act-2026",
+      "bill": "Crimes Amendment (Recruitment of Children for Criminal Activity) Bill 2026"
+    },
+    {
+      "name": "Corrections Amendment Act 2026",
+      "assent": "2026-09-01",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/corrections-amendment-act-2026",
+      "bill": "Corrections Amendment Bill 2026"
+    },
+    {
+      "name": "Fishing, Hunting and Outdoor Victoria Act 2026",
+      "assent": "2026-08-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/fishing-hunting-and-outdoor-victoria-act-2026",
+      "bill": "Outdoor Recreation Victoria Bill 2026"
+    },
+    {
+      "name": "Firearms Amendment Act 2026",
+      "assent": "2026-08-18",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/firearms-amendment-act-2026",
+      "bill": "Firearms Amendment Bill 2026"
+    },
+    {
+      "name": "Electoral Amendment (Miscellaneous Matters) Act 2026",
+      "assent": "2026-08-18",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/electoral-amendment-miscellaneous-matters-act-2026",
+      "bill": "Electoral Amendment (Miscellaneous Matters) Bill 2026"
+    },
+    {
+      "name": "Occupational Health and Safety Amendment (Dangerous Goods) Act 2026",
+      "assent": "2026-08-04",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/occupational-health-and-safety-amendment-dangerous-goods-act-2026",
+      "bill": "Occupational Health and Safety Amendment (Dangerous Goods) Bill 2026"
+    },
+    {
+      "name": "Health Legislation Amendment (Regulatory Reform) Act 2026",
+      "assent": "2026-08-04",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/health-legislation-amendment-regulatory-reform-act-2026",
+      "bill": "Health Legislation Amendment (Regulatory Reform) Bill 2026"
+    },
+    {
+      "name": "Education and Training Reform Amendment Act 2026",
+      "assent": "2026-08-04",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/education-and-training-reform-amendment-act-2026",
+      "bill": "Education and Training Reform Amendment Bill 2026"
+    },
+    {
+      "name": "Dangerous Goods Transport Act 2026",
+      "assent": "2026-08-04",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/dangerous-goods-transport-act-2026",
+      "bill": "Dangerous Goods Transport Bill 2026"
+    },
+    {
+      "name": "Victoria Police Amendment (Police Reservists) Act 2026",
+      "assent": "2026-06-23",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/victoria-police-amendment-police-reservists-act-2026",
+      "bill": "Victoria Police Amendment (Police Reservists) Bill 2026"
+    },
+    {
+      "name": "Building Legislation and Treasury Legislation (Tax Relief) Amendment Act 2026",
+      "assent": "2026-06-23",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/building-legislation-and-treasury-legislation-tax-relief-amendment-act-2026",
+      "bill": "Building Legislation and Treasury Legislation (Tax Relief) Amendment Bill 2026"
+    },
+    {
+      "name": "Appropriation (Parliament 2026-2027) Act 2026",
+      "assent": "2026-06-23",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/appropriation-parliament-2026-2027-act-2026",
+      "bill": "Appropriation (Parliament 2026-2027) Bill 2026"
+    },
+    {
+      "name": "Appropriation (2026-2027) Act 2026",
+      "assent": "2026-06-10",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/appropriation-2026-2027-act-2026",
+      "bill": "Appropriation (2026-2027) Bill 2026"
+    },
+    {
+      "name": "Electoral Further Amendment Act 2026",
+      "assent": "2026-06-09",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/electoral-further-amendment-act-2026",
+      "bill": "Electoral Further Amendment Bill 2026"
+    },
+    {
+      "name": "Cladding Safety Victoria Repeal Act 2026",
+      "assent": "2026-05-19",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/cladding-safety-victoria-repeal-act-2026",
+      "bill": "Cladding Safety Victoria Repeal Bill 2026"
+    },
+    {
+      "name": "Building and Plumbing Administration and Enforcement Act 2026",
+      "assent": "2026-05-19",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/building-and-plumbing-administration-and-enforcement-act-2026",
+      "bill": "Building and Plumbing Administration and Enforcement Bill 2026"
+    },
+    {
+      "name": "Safe Food Victoria Act 2026",
+      "assent": "2026-04-14",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/safe-food-victoria-act-2026",
+      "bill": "Safe Food Victoria Bill 2026"
+    },
+    {
+      "name": "Regulatory Legislation Amendment (Reform) Act 2026",
+      "assent": "2026-04-14",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/regulatory-legislation-amendment-reform-act-2026",
+      "bill": "Regulatory Legislation Amendment (Reform) Bill 2026"
+    },
+    {
+      "name": "Justice Legislation Further Amendment (Miscellaneous) Act 2026",
+      "assent": "2026-04-14",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-further-amendment-miscellaneous-act-2026",
+      "bill": "Justice Legislation Further Amendment (Miscellaneous) Bill 2025"
+    },
+    {
+      "name": "Electoral Amendment Act 2026",
+      "assent": "2026-04-14",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/electoral-amendment-act-2026",
+      "bill": "Electoral Amendment Bill 2025"
+    },
+    {
+      "name": "Education and Training Reform Amendment (Free TAFE Guarantee) Act 2026",
+      "assent": "2026-04-14",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/education-and-training-reform-amendment-free-tafe-guarantee-act-2026",
+      "bill": "Education and Training Reform Amendment (Free TAFE Guarantee) Bill 2026"
+    },
+    {
+      "name": "Entities Legislation Amendment (Consolidation and Other Matters) Act 2026",
+      "assent": "2026-03-31",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/entities-legislation-amendment-consolidation-and-other-matters-act-2026",
+      "bill": "Entities Legislation Amendment (Consolidation and Other Matters) Bill 2025"
+    },
+    {
+      "name": "National Gas (Victoria) Amendment Act 2026",
+      "assent": "2026-03-24",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/national-gas-victoria-amendment-act-2026",
+      "bill": "National Gas (Victoria) Amendment Bill 2025"
+    },
+    {
+      "name": "Energy and Other Legislation Amendment (Resilience Reforms and Other Matters) Act 2026",
+      "assent": "2026-03-11",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/energy-and-other-legislation-amendment-resilience-reforms-and-other-matters-act-2026",
+      "bill": "Energy and Other Legislation Amendment (Resilience Reforms and Other Matters) Bill 2026"
+    },
+    {
+      "name": "Crimes Amendment Act 2026",
+      "assent": "2026-03-11",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/crimes-amendment-act-2026",
+      "bill": "Crimes Amendment Bill 2026"
+    },
+    {
+      "name": "Children, Youth and Families Amendment (Supporting Stable and Strong Families) Act 2026",
+      "assent": "2026-03-11",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/children-youth-and-families-amendment-supporting-stable-and-strong-families-act-2026",
+      "bill": "Children, Youth and Families Amendment (Supporting Stable and Strong Families) Bill 2025"
+    },
+    {
+      "name": "Children, Youth and Families Amendment (Stability) Act 2026",
+      "assent": "2026-03-11",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/children-youth-and-families-amendment-stability-act-2026",
+      "bill": "Children, Youth and Families Amendment (Stability) Bill 2025"
+    },
+    {
+      "name": "Justice Legislation Amendment (Vicarious Liability for Child Abuse) Act 2026",
+      "assent": "2026-02-24",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-vicarious-liability-child-abuse-act-2026",
+      "bill": "Justice Legislation Amendment (Vicarious Liability for Child Abuse) Bill 2025"
+    },
+    {
+      "name": "Health Safeguards for People Born with Variations in Sex Characteristics Act 2026",
+      "assent": "2026-02-24",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/health-safeguards-people-born-variations-sex-characteristics-act-2026",
+      "bill": "Health Safeguards for People Born with Variations in Sex Characteristics Bill 2025"
+    },
+    {
+      "name": "Planning Amendment (Better Decisions Made Faster) Act 2026",
+      "assent": "2026-02-17",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/planning-amendment-better-decisions-made-faster-act-2026",
+      "bill": "Planning Amendment (Better Decisions Made Faster) Bill 2025"
+    },
+    {
+      "name": "Mineral Resources (Sustainable Development) Amendment (Financial Assurance) Act 2026",
+      "assent": "2026-02-10",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/mineral-resources-sustainable-development-amendment-financial-assurance-act-2026",
+      "bill": "Mineral Resources (Sustainable Development) Amendment (Financial Assurance) Bill 2025"
+    },
+    {
+      "name": "Justice Legislation Amendment (Family Violence, Stalking and Other Matters) Act 2026",
+      "assent": "2026-02-10",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-family-violence-stalking-and-other-matters-act-2026",
+      "bill": "Justice Legislation Amendment (Family Violence, Stalking and Other Matters) Bill 2025"
+    },
+    {
+      "name": "Social Services Regulation Amendment (Child Safety, Complaints and Worker Regulation) Act 2025",
+      "assent": "2025-12-16",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/social-services-regulation-amendment-child-safety-complaints-and-worker-regulation-act-2025",
+      "bill": "Social Services Regulation Amendment (Child Safety, Complaints and Worker Regulation) Bill 2025"
+    },
+    {
+      "name": "Labour Hire Legislation Amendment (Licensing) Act 2025",
+      "assent": "2025-12-16",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/labour-hire-legislation-amendment-licensing-act-2025",
+      "bill": "Labour Hire Legislation Amendment (Licensing) Bill 2025"
+    },
+    {
+      "name": "Transport Legislation Amendment Act 2025",
+      "assent": "2025-12-09",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/transport-legislation-amendment-act-2025",
+      "bill": "Transport Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Justice Legislation Amendment (Police and Other Matters) Act 2025",
+      "assent": "2025-12-09",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-police-and-other-matters-act-2025",
+      "bill": "Justice Legislation Amendment (Police and Other Matters) Bill 2025"
+    },
+    {
+      "name": "Justice Legislation Amendment (Community Safety) Act 2025",
+      "assent": "2025-12-09",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-community-safety-act-2025",
+      "bill": "Justice Legislation Amendment (Community Safety) Bill 2025"
+    },
+    {
+      "name": "Early Childhood Legislation Amendment (Child Safety) Act 2025",
+      "assent": "2025-12-09",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/early-childhood-legislation-amendment-child-safety-act-2025",
+      "bill": "Early Childhood Legislation Amendment (Child Safety) Bill 2025"
+    },
+    {
+      "name": "Crimes Amendment (Retail, Fast Food, Hospitality and Transport Worker Harm) Act 2025",
+      "assent": "2025-12-09",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/crimes-amendment-retail-fast-food-hospitality-and-transport-worker-harm-act-2025",
+      "bill": "Crimes Amendment (Retail, Fast Food, Hospitality and Transport Worker Harm) Bill 2025"
+    },
+    {
+      "name": "Restricting Non-disclosure Agreements (Sexual Harassment at Work) Act 2025",
+      "assent": "2025-12-02",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/restricting-non-disclosure-agreements-sexual-harassment-work-act-2025",
+      "bill": "Restricting Non-disclosure Agreements (Sexual Harassment at Work) Bill 2025"
+    },
+    {
+      "name": "Voluntary Assisted Dying Amendment Act 2025",
+      "assent": "2025-11-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/voluntary-assisted-dying-amendment-act-2025",
+      "bill": "Voluntary Assisted Dying Amendment Bill 2025"
+    },
+    {
+      "name": "Victorian Early Childhood Regulatory Authority Act 2025",
+      "assent": "2025-11-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/victorian-early-childhood-regulatory-authority-act-2025",
+      "bill": "Victorian Early Childhood Regulatory Authority Bill 2025"
+    },
+    {
+      "name": "State Taxation Further Amendment Act 2025",
+      "assent": "2025-11-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/state-taxation-further-amendment-act-2025",
+      "bill": "State Taxation Further Amendment Bill 2025"
+    },
+    {
+      "name": "Parks and Public Land Legislation Amendment (Central West and Other Matters) Act 2025",
+      "assent": "2025-11-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/parks-and-public-land-legislation-amendment-central-west-and-other-matters-act-2025",
+      "bill": "Parks and Public Land Legislation Amendment (Central West and Other Matters) Bill 2025"
+    },
+    {
+      "name": "Consumer Legislation Amendment Act 2025",
+      "assent": "2025-11-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/consumer-legislation-amendment-act-2025",
+      "bill": "Consumer Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Statewide Treaty Act 2025",
+      "assent": "2025-11-13",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/statewide-treaty-act-2025",
+      "bill": "Statewide Treaty Bill 2025"
+    },
+    {
+      "name": "Mental Health Legislation Amendment Act 2025",
+      "assent": "2025-11-13",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/mental-health-legislation-amendment-act-2025",
+      "bill": "Mental Health Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Building Legislation Amendment (Fairer Payments on Jobsites and Other Matters) Act 2025",
+      "assent": "2025-11-13",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/building-legislation-amendment-fairer-payments-jobsites-and-other-matters-act-2025",
+      "bill": "Building Legislation Amendment (Fairer Payments on Jobsites and Other Matters) Bill 2025"
+    },
+    {
+      "name": "Domestic Animals Amendment (Rehoming Cats and Dogs and Other Matters) Act 2025",
+      "assent": "2025-11-05",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/domestic-animals-amendment-rehoming-cats-and-dogs-and-other-matters-act-2025",
+      "bill": "Domestic Animals Amendment (Rehoming Cats and Dogs and Other Matters) Bill 2025"
+    },
+    {
+      "name": "Statute Law Revision Act 2025",
+      "assent": "2025-10-21",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/statute-law-revision-act-2025",
+      "bill": "Statute Law Revision Bill 2025"
+    },
+    {
+      "name": "Casino and Gambling Legislation Amendment Act 2025",
+      "assent": "2025-10-21",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/casino-and-gambling-legislation-amendment-act-2025",
+      "bill": "Casino and Gambling Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Australian Grands Prix Amendment Act 2025",
+      "assent": "2025-10-21",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/australian-grands-prix-amendment-act-2025",
+      "bill": "Australian Grands Prix Amendment Bill 2025"
+    },
+    {
+      "name": "National Electricity (Victoria) Amendment (VicGrid Stage 2 Reform) Act 2025",
+      "assent": "2025-09-16",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/national-electricity-victoria-amendment-vicgrid-stage-2-reform-act-2025",
+      "bill": "National Electricity (Victoria) Amendment (VicGrid Stage 2 Reform) Bill 2025"
+    },
+    {
+      "name": "Drugs, Poisons and Controlled Substances Amendment (Medication Administration in Residential Aged Care) Act 2025",
+      "assent": "2025-09-16",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/drugs-poisons-and-controlled-substances-amendment-medication-administration-residential-aged-care",
+      "bill": "Drugs, Poisons and Controlled Substances Amendment (Medication Administration in Residential Aged Care) Bill 2025"
+    },
+    {
+      "name": "Domestic Building Contracts Amendment Act 2025",
+      "assent": "2025-09-16",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/domestic-building-contracts-amendment-act-2025",
+      "bill": "Domestic Building Contracts Amendment Bill 2025"
+    },
+    {
+      "name": "Wage Theft Amendment Act 2025",
+      "assent": "2025-09-02",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/wage-theft-amendment-act-2025",
+      "bill": "Wage Theft Amendment Bill 2025"
+    },
+    {
+      "name": "Bail Further Amendment Act 2025",
+      "assent": "2025-09-02",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/bail-further-amendment-act-2025",
+      "bill": "Bail Further Amendment Bill 2025"
+    },
+    {
+      "name": "Worker Screening Amendment (Strengthening the Working with Children Check) Act 2025",
+      "assent": "2025-08-27",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/worker-screening-amendment-strengthening-working-children-check-act-2025",
+      "bill": "Worker Screening Amendment (Strengthening the Working with Children Check) Bill 2025"
+    },
+    {
+      "name": "Superannuation Legislation Amendment Act 2025",
+      "assent": "2025-08-19",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/superannuation-legislation-amendment-act-2025",
+      "bill": "Superannuation Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Local Jobs First Amendment Act 2025",
+      "assent": "2025-08-19",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/local-jobs-first-amendment-act-2025",
+      "bill": "Local Jobs First Amendment Bill 2025"
+    },
+    {
+      "name": "Financial Management Legislation Amendment Act 2025",
+      "assent": "2025-08-19",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/financial-management-legislation-amendment-act-2025",
+      "bill": "Financial Management Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Crimes Amendment (Performance Crime) Act 2025",
+      "assent": "2025-08-19",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/crimes-amendment-performance-crime-act-2025",
+      "bill": "Crimes Amendment (Performance Crime) Bill 2025"
+    },
+    {
+      "name": "Corrections Legislation Amendment Act 2025",
+      "assent": "2025-08-19",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/corrections-legislation-amendment-act-2025",
+      "bill": "Corrections Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Workplace Injury Rehabilitation and Compensation Amendment Act 2025",
+      "assent": "2025-08-05",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/workplace-injury-rehabilitation-and-compensation-amendment-act-2025",
+      "bill": "Workplace Injury Rehabilitation and Compensation Amendment Bill 2025"
+    },
+    {
+      "name": "Transport Legislation Amendment (Vehicle Sharing Scheme Safety and Standards) Act 2025",
+      "assent": "2025-08-05",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/transport-legislation-amendment-vehicle-sharing-scheme-safety-and-standards-act-2025",
+      "bill": "Transport Legislation Amendment (Vehicle Sharing Scheme Safety and Standards) Bill 2025"
+    },
+    {
+      "name": "Roads and Ports Legislation Amendment (Road Safety and Other Matters) Act 2025",
+      "assent": "2025-08-05",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/roads-and-ports-legislation-amendment-road-safety-and-other-matters-act-2025",
+      "bill": "Roads and Ports Legislation Amendment (Road Safety and Other Matters) Bill 2025"
+    },
+    {
+      "name": "State Taxation Acts Amendment Act 2025",
+      "assent": "2025-06-24",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/state-taxation-acts-amendment-act-2025",
+      "bill": "State Taxation Acts Amendment Bill 2025"
+    },
+    {
+      "name": "Gambling Legislation Amendment Act 2025",
+      "assent": "2025-06-24",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/gambling-legislation-amendment-act-2025",
+      "bill": "Gambling Legislation Amendment Bill 2025"
+    },
+    {
+      "name": "Appropriation (Parliament 2025-2026) Act 2025",
+      "assent": "2025-06-24",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/appropriation-parliament-2025-2026-act-2025",
+      "bill": "Appropriation (Parliament 2025-2026) Bill 2025"
+    },
+    {
+      "name": "Appropriation (2025-2026) Act 2025",
+      "assent": "2025-06-24",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/appropriation-2025-2026-act-2025",
+      "bill": "Appropriation (2025-2026) Bill 2025"
+    },
+    {
+      "name": "Justice Legislation Amendment (Miscellaneous) Act 2025",
+      "assent": "2025-06-18",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-miscellaneous-act-2025",
+      "approx": true
+    },
+    {
+      "name": "Retirement Villages Amendment Act 2025",
+      "assent": "2025-06-03",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/retirement-villages-amendment-act-2025",
+      "bill": "Retirement Villages Amendment Bill 2024"
+    },
+    {
+      "name": "Gambling Legislation Amendment (Pre-commitment and Carded Play) Act 2025",
+      "assent": "2025-06-03",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/gambling-legislation-amendment-pre-commitment-and-carded-play-act-2025",
+      "bill": "Gambling Legislation Amendment (Pre-commitment and Carded Play) Bill 2024"
+    },
+    {
+      "name": "Building Legislation Amendment (Buyer Protections) Act 2025",
+      "assent": "2025-06-03",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/building-legislation-amendment-buyer-protections-act-2025",
+      "bill": "Building Legislation Amendment (Buyer Protections) Bill 2025"
+    },
+    {
+      "name": "Fire Services Property Amendment (Emergency Services and Volunteers Fund) Act 2025",
+      "assent": "2025-05-27",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/fire-services-property-amendment-emergency-services-and-volunteers-fund-act-2025",
+      "bill": "Fire Services Property Amendment (Emergency Services and Volunteers Fund) Bill 2025"
+    },
+    {
+      "name": "Victorian Energy Efficiency Target Amendment (Energy Upgrades for the Future) Act 2025",
+      "assent": "2025-05-20",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/victorian-energy-efficiency-target-amendment-energy-upgrades-future-act-2025",
+      "bill": "Victorian Energy Efficiency Target Amendment (Energy Upgrades for the Future) Bill 2025"
+    },
+    {
+      "name": "Regulatory Legislation Amendment (Reform) Act 2025",
+      "assent": "2025-05-20",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/regulatory-legislation-amendment-reform-act-2025",
+      "bill": "Regulatory Legislation Amendment (Reform) Bill 2025"
+    },
+    {
+      "name": "Energy and Land Legislation Amendment (Energy Safety) Act 2025",
+      "assent": "2025-05-20",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/energy-and-land-legislation-amendment-energy-safety-act-2025",
+      "bill": "Energy and Land Legislation Amendment (Energy Safety) Bill 2025"
+    },
+    {
+      "name": "Safe Patient Care (Nurse to Patient and Midwife to Patient Ratios) Amendment Act 2025",
+      "assent": "2025-04-08",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/safe-patient-care-nurse-patient-and-midwife-patient-ratios-amendment-act-2025",
+      "bill": "Safe Patient Care (Nurse to Patient and Midwife to Patient Ratios) Amendment Bill 2025"
+    },
+    {
+      "name": "Justice Legislation Amendment (Anti-vilification and Social Cohesion) Act 2025",
+      "assent": "2025-04-08",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-anti-vilification-and-social-cohesion-act-2025",
+      "bill": "Justice Legislation Amendment (Anti-vilification and Social Cohesion) Bill 2024"
+    },
+    {
+      "name": "Help to Buy (Commonwealth Powers) Act 2025",
+      "assent": "2025-04-08",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/help-buy-commonwealth-powers-act-2025",
+      "bill": "Help to Buy (Commonwealth Powers) Bill 2025"
+    },
+    {
+      "name": "Terrorism (Community Protection) and Control of Weapons Amendment Act 2025",
+      "assent": "2025-03-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/terrorism-community-protection-and-control-weapons-amendment-act-2025",
+      "bill": "Terrorism (Community Protection) and Control of Weapons Amendment Bill 2024"
+    },
+    {
+      "name": "Bail Amendment Act 2025",
+      "assent": "2025-03-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/bail-amendment-act-2025",
+      "bill": "Bail Amendment Bill 2025"
+    },
+    {
+      "name": "Family Violence Protection Amendment Act 2025",
+      "assent": "2025-03-18",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/family-violence-protection-amendment-act-2025",
+      "bill": "Family Violence Protection Amendment Bill 2025"
+    },
+    {
+      "name": "Consumer and Planning Legislation Amendment (Housing Statement Reform) Act 2025",
+      "assent": "2025-03-18",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/consumer-and-planning-legislation-amendment-housing-statement-reform-act-2025",
+      "bill": "Consumer and Planning Legislation Amendment (Housing Statement Reform) Bill 2024"
+    },
+    {
+      "name": "Justice Legislation Amendment (Committals) Act 2025",
+      "assent": "2025-02-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/justice-legislation-amendment-committals-act-2025",
+      "bill": "Justice Legislation Amendment (Committals) Bill 2024"
+    },
+    {
+      "name": "Inquiries Amendment (Yoorrook Justice Commission Records and Other Matters) Act 2025",
+      "assent": "2025-02-25",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/inquiries-amendment-yoorrook-justice-commission-records-and-other-matters-act-2025",
+      "bill": "Inquiries Amendment (Yoorrook Justice Commission Records and Other Matters) Bill 2024"
+    },
+    {
+      "name": "Statute Law Repeals Act 2025",
+      "assent": "2025-02-11",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/statute-law-repeals-act-2025",
+      "bill": "Statute Law Repeals Bill 2024"
+    },
+    {
+      "name": "Education and Training Reform Amendment Act 2025",
+      "assent": "2025-02-11",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/education-and-training-reform-amendment-act-2025",
+      "bill": "Education and Training Reform Amendment Bill 2024"
+    },
+    {
+      "name": "Drugs, Poisons and Controlled Substances Amendment (Paramedic Practitioners) Act 2025",
+      "assent": "2025-02-11",
+      "url": "https://www.legislation.vic.gov.au/as-made/acts/drugs-poisons-and-controlled-substances-amendment-paramedic-practitioners-act-2025",
+      "bill": "Drugs, Poisons and Controlled Substances Amendment (Paramedic Practitioners) Bill 2024"
+    }
+  ],
+  "qld": [
+    {
+      "name": "Legal Profession (Strengthening Disciplinary Matters) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-032",
+      "assent": "2026-11-25",
+      "approx": true
+    },
+    {
+      "name": "Domestic and Family Violence Protection and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-031",
+      "assent": "2026-11-25",
+      "approx": true
+    },
+    {
+      "name": "Victims of Crime Assistance (Victims' Advocate Service) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-030",
+      "assent": "2026-11-25",
+      "approx": true
+    },
+    {
+      "name": "Justice Legislation (Strengthening Victims’ Rights) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-029",
+      "assent": "2026-11-25",
+      "approx": true
+    },
+    {
+      "name": "Breach Bail, Go to Jail and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-028",
+      "assent": "2026-11-05",
+      "approx": true
+    },
+    {
+      "name": "Justice and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-027",
+      "assent": "2026-10-22",
+      "approx": true
+    },
+    {
+      "name": "Queensland Protection Commission Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-026",
+      "assent": "2026-10-22",
+      "approx": true
+    },
+    {
+      "name": "Home Ownership and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-025",
+      "assent": "2026-10-22",
+      "approx": true
+    },
+    {
+      "name": "Criminal Code (Dangerous Driving) and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-024",
+      "assent": "2026-09-21",
+      "approx": true
+    },
+    {
+      "name": "Transport and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-023",
+      "assent": "2026-09-21",
+      "approx": true
+    },
+    {
+      "name": "Youth Justice (Circuit Breaker) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-022",
+      "assent": "2026-09-21",
+      "approx": true
+    },
+    {
+      "name": "Waste Reduction and Recycling (Strengthening the Container Refund Scheme) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-021",
+      "assent": "2026-09-21",
+      "approx": true
+    },
+    {
+      "name": "Health Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-020",
+      "assent": "2026-09-03",
+      "approx": true
+    },
+    {
+      "name": "State Development and Public Works Organisation (Critical Minerals) and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-019",
+      "assent": "2026-09-03",
+      "approx": true
+    },
+    {
+      "name": "Appropriation Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-018",
+      "assent": "2026-09-03",
+      "approx": true
+    },
+    {
+      "name": "Appropriation (Parliament) Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-017",
+      "assent": "2026-09-03",
+      "approx": true
+    },
+    {
+      "name": "Revenue (Cost of Living Relief Locked-in Law) and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-016",
+      "assent": "2026-06-29",
+      "approx": true
+    },
+    {
+      "name": "Regional Planning Interests (Condamine Alluvium) and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-015",
+      "assent": "2026-06-29",
+      "approx": true
+    },
+    {
+      "name": "Education and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-014",
+      "assent": "2026-06-29",
+      "approx": true
+    },
+    {
+      "name": "Transport and Other Legislation (Managing E-mobility Use and Protecting Our Communities) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-013",
+      "assent": "2026-06-16",
+      "approx": true
+    },
+    {
+      "name": "Environmental Protection (Efficiency and Streamlining) and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-012",
+      "assent": "2026-06-16",
+      "approx": true
+    },
+    {
+      "name": "Sunshine Coast Waterways Authority Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-011",
+      "assent": "2026-05-26",
+      "approx": true
+    },
+    {
+      "name": "Resources Safety and Health Queensland and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-010",
+      "assent": "2026-05-26",
+      "approx": true
+    },
+    {
+      "name": "Appropriation (Supplementary 2024–2025) Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-009",
+      "assent": "2026-04-30",
+      "approx": true
+    },
+    {
+      "name": "Appropriation (Parliament) (Supplementary 2024–2025) Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-008",
+      "assent": "2026-04-30",
+      "approx": true
+    },
+    {
+      "name": "Expanding Adult Crime, Adult Time and Taking a Strong Stance on Drugs and Anti-Social Behaviour Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-007",
+      "assent": "2026-04-30",
+      "approx": true
+    },
+    {
+      "name": "Electrical Safety and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-006",
+      "assent": "2026-03-27",
+      "approx": true
+    },
+    {
+      "name": "Local Government (Empowering Councils) and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-005",
+      "assent": "2026-03-11",
+      "approx": true
+    },
+    {
+      "name": "Fighting Antisemitism and Keeping Guns out of the Hands of Terrorists and Criminals Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-004",
+      "assent": "2026-03-11",
+      "approx": true
+    },
+    {
+      "name": "Major Sports Facilities and Other Legislation Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-003",
+      "assent": "2026-02-19",
+      "approx": true
+    },
+    {
+      "name": "Youth Justice (Electronic Monitoring) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-002",
+      "assent": "2026-02-19",
+      "approx": true
+    },
+    {
+      "name": "Electoral Laws (Restoring Electoral Fairness) Amendment Act 2026",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2026-001",
+      "assent": "2026-02-19",
+      "approx": true
+    },
+    {
+      "name": "Defamation and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-032",
+      "assent": "2025-12-19"
+    },
+    {
+      "name": "Greenhouse Gas Storage Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-031",
+      "assent": "2025-12-19"
+    },
+    {
+      "name": "Energy Roadmap Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-030",
+      "assent": "2025-12-19"
+    },
+    {
+      "name": "Health Legislation Amendment Act (No. 3) 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-029",
+      "assent": "2025-12-19"
+    },
+    {
+      "name": "Queensland Building and Construction Commission and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-028",
+      "assent": "2025-11-24"
+    },
+    {
+      "name": "Tobacco and Other Smoking Products (Dismantling Illegal Trade) and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-027",
+      "assent": "2025-11-24"
+    },
+    {
+      "name": "Heavy Vehicle National Law Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-026",
+      "assent": "2025-11-24"
+    },
+    {
+      "name": "Community Protection and Public Child Sex Offender Register (Daniel’s Law) Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-025",
+      "assent": "2025-11-06"
+    },
+    {
+      "name": "Education (General Provisions) Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-024",
+      "assent": "2025-10-24",
+      "approx": true
+    },
+    {
+      "name": "Queensland Institute of Medical Research Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-023",
+      "assent": "2025-10-24",
+      "approx": true
+    },
+    {
+      "name": "Coroners (Mining and Resources Coroner) Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-022",
+      "assent": "2025-10-20",
+      "approx": true
+    },
+    {
+      "name": "Health Legislation Amendment Act (No. 2) 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-021",
+      "assent": "2025-09-23",
+      "approx": true
+    },
+    {
+      "name": "Penalties and Sentences (Sexual Offences) and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-020",
+      "assent": "2025-09-19",
+      "approx": true
+    },
+    {
+      "name": "Nature Conservation and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-019",
+      "assent": "2025-09-04",
+      "approx": true
+    },
+    {
+      "name": "Domestic and Family Violence Protection and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-018",
+      "assent": "2025-09-04",
+      "approx": true
+    },
+    {
+      "name": "Appropriation Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-017",
+      "assent": "2025-09-04",
+      "approx": true
+    },
+    {
+      "name": "Appropriation (Parliament) Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-016",
+      "assent": "2025-09-04",
+      "approx": true
+    },
+    {
+      "name": "Revenue and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-015",
+      "assent": "2025-06-30",
+      "approx": true
+    },
+    {
+      "name": "Planning (Social Impact and Community Benefit) and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-014",
+      "assent": "2025-06-30",
+      "approx": true
+    },
+    {
+      "name": "Health Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-013",
+      "assent": "2025-06-16",
+      "approx": true
+    },
+    {
+      "name": "Corrective Services (Parole Board) and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-012",
+      "assent": "2025-06-16",
+      "approx": true
+    },
+    {
+      "name": "Police Powers and Responsibilities (Making Jack’s Law Permanent) and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-011",
+      "assent": "2025-06-16",
+      "approx": true
+    },
+    {
+      "name": "Making Queensland Safer (Adult Crime, Adult Time) Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-010",
+      "assent": "2025-05-23",
+      "approx": true
+    },
+    {
+      "name": "Queensland Academy of Sport Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-009",
+      "assent": "2025-05-19"
+    },
+    {
+      "name": "Trusts Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-008",
+      "assent": "2025-05-19"
+    },
+    {
+      "name": "Crime and Corruption (Restoring Reporting Powers) and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-007",
+      "assent": "2025-05-19"
+    },
+    {
+      "name": "Health Practitioner Regulation National Law and Other Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-006",
+      "assent": "2025-04-09"
+    },
+    {
+      "name": "Youth Justice (Monitoring Devices) Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-005",
+      "assent": "2025-04-09"
+    },
+    {
+      "name": "Appropriation (Supplementary 2023–2024) Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-004",
+      "assent": "2025-03-26"
+    },
+    {
+      "name": "Appropriation (Parliament) (Supplementary 2023–2024) Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-003",
+      "assent": "2025-03-26"
+    },
+    {
+      "name": "Queensland Productivity Commission Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-002",
+      "assent": "2025-03-17",
+      "approx": true
+    },
+    {
+      "name": "Revenue Legislation Amendment Act 2025",
+      "url": "https://www.legislation.qld.gov.au/view/html/asmade/act-2025-001",
+      "assent": "2025-02-28",
+      "approx": true
+    }
+  ],
+  "sa": [
+    {
+      "name": "Statutes Amendment (Industrial Relations Portfolio) (No 2) Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/statutes%20amendment%20(industrial%20relations%20portfolio)%20(no%202)%20act%202026_21",
+      "assent": "2026-11-18"
+    },
+    {
+      "name": "Statutes Amendment (Attorney-General's Portfolio and Related Matters) Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/statutes%20amendment%20(attorney-generals%20portfolio%20and%20related%20matters)%20act%202026_20",
+      "assent": "2026-11-18"
+    },
+    {
+      "name": "Work Health and Safety (Health and Safety Fund) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/work%20health%20and%20safety%20(health%20and%20safety%20fund)%20amendment%20act%202026_19",
+      "assent": "2026-11-18"
+    },
+    {
+      "name": "Statutes Amendment (Attorney-General's Portfolio) Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/statutes%20amendment%20(attorney-generals%20portfolio)%20act%202026_18",
+      "assent": "2026-11-18"
+    },
+    {
+      "name": "Local Government (Transition Out of Administration) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/local%20government%20(transition%20out%20of%20administration)%20amendment%20act%202026_17",
+      "assent": "2026-11-05"
+    },
+    {
+      "name": "Supreme Court (Vexatious Litigants) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/supreme%20court%20(vexatious%20litigants)%20amendment%20act%202026_16",
+      "assent": "2026-10-22"
+    },
+    {
+      "name": "Burial and Cremation (Interment Rights) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/burial%20and%20cremation%20(interment%20rights)%20amendment%20act%202026_15",
+      "assent": "2026-10-22"
+    },
+    {
+      "name": "Northern Water Project (Land and Infrastructure) Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/northern%20water%20project%20(land%20and%20infrastructure)%20act%202026_14",
+      "assent": "2026-09-24"
+    },
+    {
+      "name": "Employment Agents Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/employment%20agents%20act%202026_13",
+      "assent": "2026-09-24"
+    },
+    {
+      "name": "National Gas (South Australia) (Application of Rules) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/national%20gas%20(south%20australia)%20(application%20of%20rules)%20amendment%20act%202026_12",
+      "assent": "2026-09-24"
+    },
+    {
+      "name": "Liquor Licensing (Royal Commission Recommendations) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/liquor%20licensing%20(royal%20commission%20recommendations)%20amendment%20act%202026_11",
+      "assent": "2026-09-24"
+    },
+    {
+      "name": "Stamp Duties (Residential Purposes and Residential Land) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/stamp%20duties%20(residential%20purposes%20and%20residential%20land)%20amendment%20act%202026_10",
+      "assent": "2026-09-22"
+    },
+    {
+      "name": "Statutes Amendment (Industrial Relations Portfolio) Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/statutes%20amendment%20(industrial%20relations%20portfolio)%20act%202026_9",
+      "assent": "2026-09-10"
+    },
+    {
+      "name": "Appropriation Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/appropriation%20act%202026_8",
+      "assent": "2026-09-10"
+    },
+    {
+      "name": "Return to Work (Presumptive Firefighter Injuries) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/return%20to%20work%20(presumptive%20firefighter%20injuries)%20amendment%20act%202026_7",
+      "assent": "2026-07-02"
+    },
+    {
+      "name": "Local Government (Elections) (Periodic Elections) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/local%20government%20(elections)%20(periodic%20elections)%20amendment%20act%202026_6",
+      "assent": "2026-07-02"
+    },
+    {
+      "name": "Births, Deaths and Marriages Registration (Birth Certificates) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/births%20deaths%20and%20marriages%20registration%20(birth%20certificates)%20amendment%20act%202026_5",
+      "assent": "2026-06-25"
+    },
+    {
+      "name": "Supply Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/supply%20act%202026_4",
+      "assent": "2026-06-25"
+    },
+    {
+      "name": "Roxby Downs (Indenture Ratification) (Amendment of Indenture) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/roxby%20downs%20(indenture%20ratification)%20(amendment%20of%20indenture)%20amendment%20act%202026_3",
+      "assent": "2026-06-25"
+    },
+    {
+      "name": "Fair Trading (Fuel Pricing Information Penalties) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/fair%20trading%20(fuel%20pricing%20information%20penalties)%20amendment%20act%202026_2",
+      "assent": "2026-06-11"
+    },
+    {
+      "name": "Petroleum Products Regulation (Emergencies and Other Matters) Amendment Act 2026",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2026/petroleum%20products%20regulation%20(emergencies%20and%20other%20matters)%20amendment%20act%202026_1",
+      "assent": "2026-06-11"
+    },
+    {
+      "name": "Statutes Amendment (Superannuation and Other Payments) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(superannuation%20and%20other%20payments)%20act%202025_79",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Summary Offences (High Risk Missing Persons) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/summary%20offences%20(high%20risk%20missing%20persons)%20amendment%20act%202025_78",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Unclaimed Goods (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/unclaimed%20goods%20(miscellaneous)%20amendment%20act%202025_77",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Workplace Protection (Personal Violence) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/workplace%20protection%20(personal%20violence)%20act%202025_76",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Return to Work (Presumptive Firefighter Injuries) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/return%20to%20work%20(presumptive%20firefighter%20injuries)%20amendment%20act%202025_75",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Fisheries Management (Cuttlefish—Northern Spencer Gulf) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/fisheries%20management%20(cuttlefish%20-%20northern%20spencer%20gulf)%20amendment%20act%202025_74",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Carers Recognition (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/carers%20recognition%20(miscellaneous)%20amendment%20act%202025_73",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Labour Hire Licensing (Scope of Act) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/labour%20hire%20licensing%20(scope%20of%20act)%20amendment%20act%202025_72",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Scrap Metal Dealers Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/scrap%20metal%20dealers%20act%202025_71",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Residential Tenancies (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/residential%20tenancies%20(miscellaneous)%20amendment%20act%202025_70",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Statutes Amendment (Health and Wellbeing) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(health%20and%20wellbeing)%20act%202025_69",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Statutes Amendment (Building and Construction Industry Review—Penalties) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(building%20and%20construction%20industry%20review%20-%20penalties)%20act%202025_68",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Waite Trust (Activities on and Use of Certain Trust Land) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/waite%20trust%20(activities%20on%20and%20use%20of%20certain%20trust%20land)%20act%202025_67",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Help to Buy (Commonwealth Powers) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/help%20to%20buy%20(commonwealth%20powers)%20act%202025_66",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Education and Children's Services (Enrolment and Attendance) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/education%20and%20childrens%20services%20(enrolment%20and%20attendance)%20amendment%20bill%202025_65",
+      "assent": "2025-12-04"
+    },
+    {
+      "name": "Statutes Amendment (Planning, Infrastructure and Other Matters) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(planning%20infrastructure%20and%20other%20matters)%20act%202025_64",
+      "assent": "2025-11-27"
+    },
+    {
+      "name": "Statutes Amendment (Local Government Elections Review) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(local%20government%20elections%20review)%20act%202025_63",
+      "assent": "2025-11-27"
+    },
+    {
+      "name": "TAFE SA Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/tafe%20sa%20act%202025_62",
+      "assent": "2025-11-27"
+    },
+    {
+      "name": "National Energy Retail Law (Retailer of Last Resort) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/national%20energy%20retail%20law%20(retailer%20of%20last%20resort)%20amendment%20act%202025_61",
+      "assent": "2025-11-27"
+    },
+    {
+      "name": "Firearms (Digital Blueprints for 3D Printing) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/firearms%20(digital%20blueprints%20for%203d%20printing)%20amendment%20act%202025_60",
+      "assent": "2025-11-27"
+    },
+    {
+      "name": "Education and Children's Services (Inclusive Education) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/education%20and%20childrens%20services%20(inclusive%20education)%20amendment%20act%202025_59",
+      "assent": "2025-11-27"
+    },
+    {
+      "name": "Fines Enforcement and Debt Recovery (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/fines%20enforcement%20and%20debt%20recovery%20(miscellaneous)%20amendment%20act%202025_58",
+      "assent": "2025-11-27"
+    },
+    {
+      "name": "Child Sex Offenders Registration (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/child%20sex%20offenders%20registration%20(miscellaneous)%20amendment%20act%202025_57",
+      "assent": "2025-11-20"
+    },
+    {
+      "name": "Spicer Cottages Trust (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/spicer%20cottages%20trust%20(miscellaneous)%20amendment%20act%202025_56",
+      "assent": "2025-11-20"
+    },
+    {
+      "name": "Statutes Amendment (Attorney-General's Portfolio) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(attorney-generals%20portfolio)%20act%202025_55",
+      "assent": "2025-11-20"
+    },
+    {
+      "name": "Statutes Amendment (Administrative Review Tribunal) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(administrative%20review%20tribunal)%20act%202025_54",
+      "assent": "2025-11-20"
+    },
+    {
+      "name": "Guardianship and Administration (Tribunal Proceedings) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/guardianship%20and%20administration%20(tribunal%20proceedings)%20amendment%20act%202025_53",
+      "assent": "2025-11-20"
+    },
+    {
+      "name": "Statutes Amendment (Recidivist Young Offenders) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(recidivist%20young%20offenders)%20act%202025_52",
+      "assent": "2025-11-20"
+    },
+    {
+      "name": "Legal Practitioners (Disciplinary Matters and Fidelity Fund) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/legal%20practitioners%20(disciplinary%20matters%20and%20fidelity%20fund)%20amendment%20act%202025_51",
+      "assent": "2025-11-20"
+    },
+    {
+      "name": "Preventive Health SA (Council Governance) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/preventive%20health%20sa%20(council%20governance)%20amendment%20act%202025_50",
+      "assent": "2025-11-05"
+    },
+    {
+      "name": "Harbors and Navigation (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/harbors%20and%20navigation%20(miscellaneous)%20amendment%20act%202025_49",
+      "assent": "2025-11-05"
+    },
+    {
+      "name": "Local Nuisance and Litter Control (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/local%20nuisance%20and%20litter%20control%20(miscellaneous)%20amendment%20act%202025_48",
+      "assent": "2025-11-05"
+    },
+    {
+      "name": "Highways (Works for Residential Developments) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/highways%20(works%20for%20residential%20developments)%20amendment%20act%202025_47",
+      "assent": "2025-11-05"
+    },
+    {
+      "name": "Radiation Protection and Control (Commencement of Proceedings) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/radiation%20protection%20and%20control%20(commencement%20of%20proceedings)%20amendment%20act%202025_46",
+      "assent": "2025-11-05"
+    },
+    {
+      "name": "Criminal Law Consolidation (Street Gangs) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/criminal%20law%20consolidation%20(street%20gangs)%20amendment%20act%202025_45",
+      "assent": "2025-11-05"
+    },
+    {
+      "name": "Nurse and Midwife to Patient Ratios Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/nurse%20and%20midwife%20to%20patient%20ratios%20act%202025_44",
+      "assent": "2025-11-05"
+    },
+    {
+      "name": "Fair Work (Worker Entitlements) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/fair%20work%20(worker%20entitlements)%20amendment%20act%202025_43",
+      "assent": "2025-10-30"
+    },
+    {
+      "name": "Statutes Amendment (Claim Farming) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(claim%20farming)%20act%202025_42",
+      "assent": "2025-10-30"
+    },
+    {
+      "name": "Northern Parklands Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/northern%20parklands%20act%202025_41",
+      "assent": "2025-10-23"
+    },
+    {
+      "name": "Summary Offences (Prohibition of Publication of Certain Material) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/summary%20offences%20(prohibition%20of%20publication%20of%20certain%20material)%20amendment%20act%202025_40",
+      "assent": "2025-09-25"
+    },
+    {
+      "name": "Return to Work Corporation of South Australia (Constitution of Board of Management) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/return%20to%20work%20corporation%20of%20south%20australia%20(constitution%20of%20board%20of%20management)%20amendment%20act%202025_39",
+      "assent": "2025-09-11"
+    },
+    {
+      "name": "Ageing and Adult Safeguarding (Review Recommendations) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/ageing%20and%20adult%20safeguarding%20(review%20recommendations)%20amendment%20act%202025_38",
+      "assent": "2025-09-11"
+    },
+    {
+      "name": "Mental Health (Community Visitor Scheme) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/mental%20health%20(community%20visitor%20scheme)%20amendment%20act%202025_37",
+      "assent": "2025-09-11"
+    },
+    {
+      "name": "Emergency Management (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/emergency%20management%20(miscellaneous)%20amendment%20act%202025_36",
+      "assent": "2025-09-11"
+    },
+    {
+      "name": "Criminal Law Consolidation (Coercive Control) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/criminal%20law%20consolidation%20(coercive%20control)%20amendment%20act%202025_35",
+      "assent": "2025-09-11"
+    },
+    {
+      "name": "Appropriation Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/appropriation%20act%202025_34",
+      "assent": "2025-09-11"
+    },
+    {
+      "name": "Criminal Law (Forensic Procedures) (Blood Testing) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/criminal%20law%20(forensic%20procedures)%20(blood%20testing)%20amendment%20act%202025_33",
+      "assent": "2025-08-28"
+    },
+    {
+      "name": "Defamation (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/defamation%20(miscellaneous)%20amendment%20act%202025_32",
+      "assent": "2025-08-28"
+    },
+    {
+      "name": "Criminal Law Consolidation (Defences—Intoxication) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/criminal%20law%20consolidation%20(defences%20-%20intoxication)%20amendment%20act%202025_31",
+      "assent": "2025-07-03"
+    },
+    {
+      "name": "North Adelaide Public Golf Course Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/north%20adelaide%20public%20golf%20course%20act%202025_30",
+      "assent": "2025-07-03"
+    },
+    {
+      "name": "Biodiversity Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/biodiversity%20act%202025_29",
+      "assent": "2025-06-26"
+    },
+    {
+      "name": "Dog and Cat Management (Breeder Reforms) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/dog%20and%20cat%20management%20(breeder%20reforms)%20amendment%20act%202025_28",
+      "assent": "2025-06-26"
+    },
+    {
+      "name": "Statutes Amendment (Heritage) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(heritage)%20act%202025_27",
+      "assent": "2025-06-26"
+    },
+    {
+      "name": "Social Workers Registration (Commencement of Act) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/social%20workers%20registration%20(commencement%20of%20act)%20amendment%20act%202025_26",
+      "assent": "2025-06-26"
+    },
+    {
+      "name": "Children and Young People (Safety and Support) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/children%20and%20young%20people%20(safety%20and%20support)%20act%202025_25",
+      "assent": "2025-06-12"
+    },
+    {
+      "name": "Supply Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/supply%20act%202025_24",
+      "assent": "2025-06-12"
+    },
+    {
+      "name": "State Development Coordination and Facilitation Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/state%20development%20coordination%20and%20facilitation%20act%202025_23",
+      "assent": "2025-05-22"
+    },
+    {
+      "name": "Education and Children's Services (Barring Notices and Other Protections) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/education%20and%20childrens%20services%20(barring%20notices%20and%20other%20protections)%20amendment%20act%202025_22",
+      "assent": "2025-05-22"
+    },
+    {
+      "name": "Whyalla Steel Works (Port of Whyalla) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/whyalla%20steel%20works%20(port%20of%20whyalla)%20amendment%20act%202025_21",
+      "assent": "2025-05-22"
+    },
+    {
+      "name": "Motor Vehicles (Disability Parking Permit Scheme) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/motor%20vehicles%20(disability%20parking%20permit%20scheme)%20amendment%20act%202025_20",
+      "assent": "2025-05-22"
+    },
+    {
+      "name": "Summary Offences (Humiliating, Degrading or Invasive Depictions) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/summary%20offences%20(humiliating%20degrading%20or%20invasive%20depictions)%20amendment%20act%202025_19",
+      "assent": "2025-05-22"
+    },
+    {
+      "name": "Planning, Development and Infrastructure (Environment and Food Production Areas) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/planning%20development%20and%20infrastructure%20(environment%20and%20food%20production%20areas)%20amendment%20act%202025_18",
+      "assent": "2025-05-22"
+    },
+    {
+      "name": "Statutes Amendment (Tobacco and E-Cigarette Products—Closure Orders and Offences) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(tobacco%20and%20e-cigarette%20products%20-%20closure%20orders%20and%20offences)%20act%202025_17",
+      "assent": "2025-04-10"
+    },
+    {
+      "name": "Passenger Transport (Point to Point Transport Services) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/passenger%20transport%20(point%20to%20point%20transport%20services)%20amendment%20act%202025_16",
+      "assent": "2025-03-27"
+    },
+    {
+      "name": "South Australian Civil and Administrative Tribunal (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/south%20australian%20civil%20and%20administrative%20tribunal%20(miscellaneous)%20amendment%20act%202025_15",
+      "assent": "2025-03-27"
+    },
+    {
+      "name": "Independent Commission Against Corruption (Conditions of Appointment—Integrity Measures) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/independent%20commission%20against%20corruption%20(conditions%20of%20appointment%20-%20integrity%20measures)%20amendment%20act%202025_14",
+      "assent": "2025-03-27"
+    },
+    {
+      "name": "Criminal Assets Confiscation (Review Recommendations) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/criminal%20assets%20confiscation%20(review%20recommendations)%20amendment%20act%202025_13",
+      "assent": "2025-03-27"
+    },
+    {
+      "name": "Criminal Law Consolidation (Mental Competence) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/criminal%20law%20consolidation%20(mental%20competence)%20amendment%20act%202025_12",
+      "assent": "2025-03-27"
+    },
+    {
+      "name": "Climate Change and Greenhouse Emissions Reduction (Miscellaneous) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/climate%20change%20and%20greenhouse%20emissions%20reduction%20(miscellaneous)%20amendment%20act%202025_11",
+      "assent": "2025-03-27"
+    },
+    {
+      "name": "Summary Offences (Knives and Other Weapons) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/summary%20offences%20(knives%20and%20other%20weapons)%20amendment%20act%202025_10",
+      "assent": "2025-03-12"
+    },
+    {
+      "name": "Statutes Amendment (Attorney-General's Portfolio and Other Justice Measures) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(attorney-generals%20portfolio%20and%20other%20justice%20measures)%20act%202025_9",
+      "assent": "2025-03-12"
+    },
+    {
+      "name": "Animal Welfare Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/animal%20welfare%20act%202025_8",
+      "assent": "2025-02-27"
+    },
+    {
+      "name": "Statutes Amendment (National Energy Laws) (Data Access) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(national%20energy%20laws)%20(data%20access)%20act%202025_7",
+      "assent": "2025-02-27"
+    },
+    {
+      "name": "Whyalla Steel Works (Charge on Property) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/whyalla%20steel%20works%20(charge%20on%20property)%20amendment%20act%202025_6",
+      "assent": "2025-02-19"
+    },
+    {
+      "name": "Biosecurity Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/biosecurity%20act%202025_5",
+      "assent": "2025-02-13"
+    },
+    {
+      "name": "Statutes Amendment (Budget Measures) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(budget%20measures)%20act%202025_4",
+      "assent": "2025-02-13"
+    },
+    {
+      "name": "Statutes Amendment (Criminal Proceedings) Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/statutes%20amendment%20(criminal%20proceedings)%20act%202025_3",
+      "assent": "2025-02-13"
+    },
+    {
+      "name": "Plastic Shopping Bags (Waste Avoidance) Repeal Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/plastic%20shopping%20bags%20(waste%20avoidance)%20repeal%20act%202025_2",
+      "assent": "2025-02-13"
+    },
+    {
+      "name": "Criminal Law Consolidation (Stalking and Harassment) Amendment Act 2025",
+      "url": "https://www.legislation.sa.gov.au/lz?path=/v/a/2025/criminal%20law%20consolidation%20(stalking%20and%20harassment)%20amendment%20act%202025_1",
+      "assent": "2025-02-13"
+    }
+  ],
+  "tas": [
+    {
+      "name": "Justice and Related Legislation (Miscellaneous Amendments) Act (No. 2) 2026",
+      "assent": "2026-11-20",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-026"
+    },
+    {
+      "name": "Justice and Related Legislation (Miscellaneous Amendments) Act 2026",
+      "assent": "2026-11-20",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-025"
+    },
+    {
+      "name": "Land Use Planning and Approvals (Miscellaneous Amendments) Act 2026",
+      "assent": "2026-11-20",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-024"
+    },
+    {
+      "name": "Teachers Registration Act 2026",
+      "assent": "2026-11-20",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-023"
+    },
+    {
+      "name": "Sentencing Amendment (Publication of Criminal Activity) Act 2026",
+      "assent": "2026-11-20",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-022"
+    },
+    {
+      "name": "Integrity Commission Amendment (Mandatory Notifications) Act 2026",
+      "assent": "2026-10-09",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-021"
+    },
+    {
+      "name": "Charities and Associations Law (Miscellaneous) Amendment Act 2026",
+      "assent": "2026-10-09",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-020"
+    },
+    {
+      "name": "Taxation and Related Legislation (Miscellaneous Amendments) Act 2026",
+      "assent": "2026-10-09",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-019"
+    },
+    {
+      "name": "Statutory Holidays Amendment Act 2026",
+      "assent": "2026-10-09",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-018"
+    },
+    {
+      "name": "Police Offences Amendment Act 2026",
+      "assent": "2026-09-11",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-017"
+    },
+    {
+      "name": "Residential Tenancy Amendment (Safety Modifications) Act 2026",
+      "assent": "2026-09-11",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-016"
+    },
+    {
+      "name": "Occupational Licensing Amendment Act 2026",
+      "assent": "2026-09-11",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-015"
+    },
+    {
+      "name": "Police Offences Amendment (Increased Penalties for Damage to Tasmanian War Memorials) Act 2026",
+      "assent": "2026-09-11",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-014"
+    },
+    {
+      "name": "Residential Parks Act 2026",
+      "assent": "2026-09-11",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-013"
+    },
+    {
+      "name": "Mt Lyell Acid Drainage Reduction (Repeal) Act 2026",
+      "assent": "2026-09-11",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-012"
+    },
+    {
+      "name": "Local Government Amendment (Targeted Reform) Act 2026",
+      "assent": "2026-08-21",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-011"
+    },
+    {
+      "name": "Public Health Amendment (Prohibited Tobacco and Other Products) Act 2026",
+      "assent": "2026-07-10",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-010"
+    },
+    {
+      "name": "First Home Owner Grant Amendment Act 2026",
+      "assent": "2026-07-10",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-009"
+    },
+    {
+      "name": "Appropriation Act (No. 2) 2026",
+      "assent": "2026-07-10",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-008"
+    },
+    {
+      "name": "Appropriation Act (No. 1) 2026",
+      "assent": "2026-07-10",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-007"
+    },
+    {
+      "name": "Building Amendment Act 2026",
+      "assent": "2026-06-05",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-006"
+    },
+    {
+      "name": "Education and Care Services National Law (Application) Amendment Act 2026",
+      "assent": "2026-06-05",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-005"
+    },
+    {
+      "name": "Help to Buy (Commonwealth Powers) Act 2026",
+      "assent": "2026-06-05",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-004"
+    },
+    {
+      "name": "Grange Resources (Tasmania) Pty Ltd (Alternative Application Period) Act 2026",
+      "assent": "2026-06-05",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-003"
+    },
+    {
+      "name": "University of Tasmania (Protection of Land) Act 2026",
+      "assent": "2026-04-28",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-002"
+    },
+    {
+      "name": "Petroleum Reporting (Miscellaneous Amendments) Act 2026",
+      "assent": "2026-04-02",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2026-001"
+    },
+    {
+      "name": "Sentencing Amendment (Aggravating Factors) Act 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-033"
+    },
+    {
+      "name": "Justice Miscellaneous (Explosives Offences) Act 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-032"
+    },
+    {
+      "name": "Taxation and Related Legislation (First Home Owner and Payroll Relief) Act 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-031"
+    },
+    {
+      "name": "Commission for Children and Young People Act 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-030"
+    },
+    {
+      "name": "Appropriation Act (No. 2) 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-029"
+    },
+    {
+      "name": "Appropriation Act (No. 1) 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-028"
+    },
+    {
+      "name": "Custodial Inspector Amendment (Protection from Reprisal) Act 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-027"
+    },
+    {
+      "name": "Poisons Amendment (Interstate Prescriptions) Act 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-026"
+    },
+    {
+      "name": "Terrorism Legislation (Extension) Act 2025",
+      "assent": "2025-12-23",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-025"
+    },
+    {
+      "name": "Registration to Work with Vulnerable People Amendment Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-024"
+    },
+    {
+      "name": "Dangerous Criminals and High Risk Offenders Amendment Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-023"
+    },
+    {
+      "name": "Residential Tenancy Amendment (Pets) Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-022"
+    },
+    {
+      "name": "Expungement of Historical Offences Amendment Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-021"
+    },
+    {
+      "name": "Government Business (Sale Reforms) Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-020"
+    },
+    {
+      "name": "Commissions of Inquiry Amendment (Private Sessions Information) Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-019"
+    },
+    {
+      "name": "Government Business Governance Reforms Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-018"
+    },
+    {
+      "name": "Justice and Related Legislation (Miscellaneous Amendments) Act 2025",
+      "assent": "2025-10-20",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-017"
+    },
+    {
+      "name": "Evidence (Children and Special Witnesses) Amendment Act 2025",
+      "assent": "2025-06-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-014"
+    },
+    {
+      "name": "Justice Miscellaneous (Reporting Procedures) Act 2025",
+      "assent": "2025-06-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-013"
+    },
+    {
+      "name": "Defamation Amendment Act 2025",
+      "assent": "2025-06-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-012"
+    },
+    {
+      "name": "Land Use Planning and Approvals Amendment (Sensitive Disclosures) Act 2025",
+      "assent": "2025-06-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-011"
+    },
+    {
+      "name": "Police Offences Amendment (Knives and Other Weapons) Act 2025",
+      "assent": "2025-06-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-010"
+    },
+    {
+      "name": "Supply Act (No. 1) 2025",
+      "assent": "2025-06-13",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-016"
+    },
+    {
+      "name": "Supply Act (No. 2) 2025",
+      "assent": "2025-06-13",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-015"
+    },
+    {
+      "name": "Electoral Amendment (Alternative Voting Procedures) Act 2025",
+      "assent": "2025-05-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-009"
+    },
+    {
+      "name": "Justice Miscellaneous (Administrative Review Tribunal) Act 2025",
+      "assent": "2025-05-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-008"
+    },
+    {
+      "name": "Tasmanian Civil and Administrative Tribunal (Additional Jurisdictions) Act 2025",
+      "assent": "2025-05-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-007"
+    },
+    {
+      "name": "Disability Rights, Inclusion and Safeguarding (Transitional and Consequential Provisions) Act 2025",
+      "assent": "2025-05-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-006"
+    },
+    {
+      "name": "Family Violence Amendment Act 2025",
+      "assent": "2025-04-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-005"
+    },
+    {
+      "name": "Health Miscellaneous Act 2025",
+      "assent": "2025-04-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-003"
+    },
+    {
+      "name": "Public Health Amendment (Vaping) Act 2025",
+      "assent": "2025-04-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-002"
+    },
+    {
+      "name": "Electoral Disclosure and Funding (Donation Disclosure) Amendment Act 2025",
+      "assent": "2025-04-16",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-001"
+    },
+    {
+      "name": "Appropriation (Supplementary Appropriation for 2024-25) Act 2025",
+      "assent": "2025-04-11",
+      "url": "https://www.legislation.tas.gov.au/view/html/asmade/act-2025-004"
+    }
+  ],
+  "act": [
+    {
+      "name": "Competition Legislation Amendment Act 2026",
+      "assent": "2026-11-09",
+      "url": "https://www.legislation.act.gov.au/a/2026-22/"
+    },
+    {
+      "name": "Housing and Consumer Affairs Legislation Amendment Act 2026",
+      "assent": "2026-11-09",
+      "url": "https://www.legislation.act.gov.au/a/2026-21/"
+    },
+    {
+      "name": "Building and Construction Legislation Amendment Act 2026 (No 2)",
+      "assent": "2026-11-09",
+      "url": "https://www.legislation.act.gov.au/a/2026-20/"
+    },
+    {
+      "name": "Firearms (Firearm Prohibition Orders) Amendment Act 2026",
+      "assent": "2026-11-09",
+      "url": "https://www.legislation.act.gov.au/a/2026-19/"
+    },
+    {
+      "name": "Government Agencies (Campaign Advertising) Amendment Act 2026",
+      "assent": "2026-11-09",
+      "url": "https://www.legislation.act.gov.au/a/2026-18/"
+    },
+    {
+      "name": "Planning (Missing Middle Housing) Amendment Act 2026",
+      "assent": "2026-11-09",
+      "url": "https://www.legislation.act.gov.au/a/2026-17/"
+    },
+    {
+      "name": "Better Regulation Legislation Amendment Act 2026",
+      "assent": "2026-11-09",
+      "url": "https://www.legislation.act.gov.au/a/2026-16/"
+    },
+    {
+      "name": "Appropriation (Office of the Legislative Assembly) Act 2026-2027",
+      "assent": "2026-10-02",
+      "url": "https://www.legislation.act.gov.au/a/2026-15/"
+    },
+    {
+      "name": "Appropriation Act 2026-2027",
+      "assent": "2026-10-02",
+      "url": "https://www.legislation.act.gov.au/a/2026-14/"
+    },
+    {
+      "name": "Road Transport (Safety and Traffic Management) (Validation) Amendment Act 2026",
+      "assent": "2026-10-02",
+      "url": "https://www.legislation.act.gov.au/a/2026-13/"
+    },
+    {
+      "name": "Justice and Community Safety Legislation Amendment Act 2026 (No 2)",
+      "assent": "2026-06-19",
+      "url": "https://www.legislation.act.gov.au/a/2026-12/"
+    },
+    {
+      "name": "City and Environment Legislation Amendment Act 2026",
+      "assent": "2026-06-05",
+      "url": "https://www.legislation.act.gov.au/a/2026-11/"
+    },
+    {
+      "name": "Fuel Legislation Amendment Act 2026",
+      "assent": "2026-05-15",
+      "url": "https://www.legislation.act.gov.au/a/2026-10/"
+    },
+    {
+      "name": "Juries (Peremptory Challenges) Amendment Act 2026",
+      "assent": "2026-05-15",
+      "url": "https://www.legislation.act.gov.au/a/2026-9/"
+    },
+    {
+      "name": "Planning Legislation Amendment Act 2026",
+      "assent": "2026-05-15",
+      "url": "https://www.legislation.act.gov.au/a/2026-8/"
+    },
+    {
+      "name": "Civil Law (Wrongs) Amendment Act 2026",
+      "assent": "2026-05-15",
+      "url": "https://www.legislation.act.gov.au/a/2026-7/"
+    },
+    {
+      "name": "Crimes Legislation Amendment Act 2026",
+      "assent": "2026-04-02",
+      "url": "https://www.legislation.act.gov.au/a/2026-6/"
+    },
+    {
+      "name": "Nurse Practitioners Legislation Amendment Act 2026",
+      "assent": "2026-03-05",
+      "url": "https://www.legislation.act.gov.au/a/2026-5/"
+    },
+    {
+      "name": "Justice and Community Safety Legislation Amendment Act 2026",
+      "assent": "2026-02-16",
+      "url": "https://www.legislation.act.gov.au/a/2026-4/"
+    },
+    {
+      "name": "Territory Records (Executive Records) Amendment Act 2026",
+      "assent": "2026-02-16",
+      "url": "https://www.legislation.act.gov.au/a/2026-3/"
+    },
+    {
+      "name": "Building and Construction Legislation Amendment Act 2026",
+      "assent": "2026-02-16",
+      "url": "https://www.legislation.act.gov.au/a/2026-2/"
+    },
+    {
+      "name": "Government Procurement Amendment Act 2026",
+      "assent": "2026-02-16",
+      "url": "https://www.legislation.act.gov.au/a/2026-1/"
+    },
+    {
+      "name": "Working with Vulnerable People (Background Checking) Amendment Act 2025",
+      "assent": "2025-12-15",
+      "url": "https://www.legislation.act.gov.au/a/2025-39/"
+    },
+    {
+      "name": "Payroll Tax Amendment Act 2025",
+      "assent": "2025-12-15",
+      "url": "https://www.legislation.act.gov.au/a/2025-38/"
+    },
+    {
+      "name": "Planning (Territory Priority Project) Amendment Act 2025",
+      "assent": "2025-12-15",
+      "url": "https://www.legislation.act.gov.au/a/2025-37/"
+    },
+    {
+      "name": "Tobacco and Other Smoking Products Amendment Act 2025",
+      "assent": "2025-12-15",
+      "url": "https://www.legislation.act.gov.au/a/2025-36/"
+    },
+    {
+      "name": "Assisted Reproductive Technology Amendment Act 2025 (No 2)",
+      "assent": "2025-12-15",
+      "url": "https://www.legislation.act.gov.au/a/2025-35/"
+    },
+    {
+      "name": "Public Sector (Closing the Gap) Legislation Amendment Act 2025",
+      "assent": "2025-12-15",
+      "url": "https://www.legislation.act.gov.au/a/2025-34/"
+    },
+    {
+      "name": "Health Legislation Amendment Act 2025 (No 2)",
+      "assent": "2025-11-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-33/"
+    },
+    {
+      "name": "Civil Law (Wrongs) (Organisational Child Abuse Liability) Amendment Act 2025",
+      "assent": "2025-11-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-32/"
+    },
+    {
+      "name": "Road Transport (Public Passenger Services) Amendment Act 2025",
+      "assent": "2025-11-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-31/"
+    },
+    {
+      "name": "Workplace Legislation Amendment Act 2025 (No 3)",
+      "assent": "2025-11-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-30/"
+    },
+    {
+      "name": "Environment Legislation Amendment Act 2025",
+      "assent": "2025-11-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-28/"
+    },
+    {
+      "name": "Statute Law Amendment Act 2025",
+      "assent": "2025-11-06",
+      "url": "https://www.legislation.act.gov.au/a/2025-29/"
+    },
+    {
+      "name": "Workplace Legislation Amendment Act 2025 (No 2)",
+      "assent": "2025-10-03",
+      "url": "https://www.legislation.act.gov.au/a/2025-27/"
+    },
+    {
+      "name": "Human Rights (Housing) Amendment Act 2025",
+      "assent": "2025-10-03",
+      "url": "https://www.legislation.act.gov.au/a/2025-24/"
+    },
+    {
+      "name": "Appropriation (Office of the Legislative Assembly) Act 2025-2026",
+      "assent": "2025-09-30",
+      "url": "https://www.legislation.act.gov.au/a/2025-26/"
+    },
+    {
+      "name": "Appropriation Act 2025-2026",
+      "assent": "2025-09-30",
+      "url": "https://www.legislation.act.gov.au/a/2025-25/"
+    },
+    {
+      "name": "Planning (Molonglo Town Centre) Amendment Act 2025",
+      "assent": "2025-09-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-23/"
+    },
+    {
+      "name": "Justice and Community Safety Legislation Amendment Act 2025 (No 3)",
+      "assent": "2025-09-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-22/"
+    },
+    {
+      "name": "Road Transport (Safety and Traffic Management) Amendment Act 2025",
+      "assent": "2025-09-12",
+      "url": "https://www.legislation.act.gov.au/a/2025-21/"
+    },
+    {
+      "name": "Veterinary Practice Amendment Act 2025",
+      "assent": "2025-07-02",
+      "url": "https://www.legislation.act.gov.au/a/2025-20/"
+    },
+    {
+      "name": "Workplace Legislation Amendment Act 2025",
+      "assent": "2025-07-02",
+      "url": "https://www.legislation.act.gov.au/a/2025-18/"
+    },
+    {
+      "name": "Gaming Legislation Amendment Act 2025",
+      "assent": "2025-06-27",
+      "url": "https://www.legislation.act.gov.au/a/2025-19/"
+    },
+    {
+      "name": "Financial Management Amendment Act 2025",
+      "assent": "2025-05-26",
+      "url": "https://www.legislation.act.gov.au/a/2025-17/"
+    },
+    {
+      "name": "Health Legislation Amendment Act 2025",
+      "assent": "2025-05-26",
+      "url": "https://www.legislation.act.gov.au/a/2025-16/"
+    },
+    {
+      "name": "Heritage and Planning Legislation Amendment Act 2025",
+      "assent": "2025-05-26",
+      "url": "https://www.legislation.act.gov.au/a/2025-15/"
+    },
+    {
+      "name": "Better Regulation (Repeal of Legislation) Act 2025",
+      "assent": "2025-05-26",
+      "url": "https://www.legislation.act.gov.au/a/2025-14/"
+    },
+    {
+      "name": "Better Regulation Legislation Amendment Act 2025",
+      "assent": "2025-05-26",
+      "url": "https://www.legislation.act.gov.au/a/2025-13/"
+    },
+    {
+      "name": "Short-Term Rental Accommodation Levy Act 2025",
+      "assent": "2025-05-26",
+      "url": "https://www.legislation.act.gov.au/a/2025-12/"
+    },
+    {
+      "name": "Domestic Violence Agencies (Information Sharing) Amendment Act 2025",
+      "assent": "2025-04-17",
+      "url": "https://www.legislation.act.gov.au/a/2025-11/"
+    },
+    {
+      "name": "Crimes Legislation Amendment Act 2025",
+      "assent": "2025-04-17",
+      "url": "https://www.legislation.act.gov.au/a/2025-9/"
+    },
+    {
+      "name": "Tobacco and Other Smoking Products (Vaping Goods) Amendment Act 2025",
+      "assent": "2025-04-17",
+      "url": "https://www.legislation.act.gov.au/a/2025-8/"
+    },
+    {
+      "name": "Education Amendment Act 2025",
+      "assent": "2025-04-15",
+      "url": "https://www.legislation.act.gov.au/a/2025-10/"
+    },
+    {
+      "name": "Building and Construction Legislation Amendment Act 2025",
+      "assent": "2025-03-31",
+      "url": "https://www.legislation.act.gov.au/a/2025-5/"
+    },
+    {
+      "name": "Appropriation Act 2024-2025 (No 2)",
+      "assent": "2025-03-27",
+      "url": "https://www.legislation.act.gov.au/a/2025-7/"
+    },
+    {
+      "name": "Assisted Reproductive Technology Amendment Act 2025",
+      "assent": "2025-03-27",
+      "url": "https://www.legislation.act.gov.au/a/2025-6/"
+    },
+    {
+      "name": "Crimes (Child Sex Offenders) Amendment Act 2025",
+      "assent": "2025-03-14",
+      "url": "https://www.legislation.act.gov.au/a/2025-4/"
+    },
+    {
+      "name": "Justice and Community Safety Legislation Amendment Act 2025 (No 2)",
+      "assent": "2025-03-14",
+      "url": "https://www.legislation.act.gov.au/a/2025-3/"
+    },
+    {
+      "name": "Justice and Community Safety Legislation Amendment Act 2025",
+      "assent": "2025-02-20",
+      "url": "https://www.legislation.act.gov.au/a/2025-2/"
+    },
+    {
+      "name": "COAG Legislation Amendment Act 2025",
+      "assent": "2025-02-20",
+      "url": "https://www.legislation.act.gov.au/a/2025-1/"
+    }
+  ],
+  "nt": [
+    {
+      "name": "Private Hospitals Amendment Act 2026",
+      "assent": "2026-11-26",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=2028CE3EECAA4D9C8D9037A6E88E0439&_z=z&format=assented"
+    },
+    {
+      "name": "Environment Legislation Amendment (Safe Air) Act 2026",
+      "assent": "2026-11-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=C23FB5CF42A14E088A4EC3995F911AF9&_z=z&format=assented"
+    },
+    {
+      "name": "Marine Facilities (Access and Pricing) Act 2026",
+      "assent": "2026-11-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=1BC412B9C6CE484B8F09EDEDC622B572&_z=z&format=assented"
+    },
+    {
+      "name": "Associations Legislation Amendment Act 2026",
+      "assent": "2026-11-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=90FE31CCB3BC4F8493464DC4F8AF797C&_z=z&format=assented"
+    },
+    {
+      "name": "National Electricity (Northern Territory) (National Uniform Legislation) Legislation Amendment Act 2026",
+      "assent": "2026-11-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=673D220B50364DA18B23FC69B9DA872E&_z=z&format=assented"
+    },
+    {
+      "name": "Lands and Planning Legislation Amendment (Red Tape Reduction) Act 2026",
+      "assent": "2026-11-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=A8F8043EB27747CB88C199B165704353&_z=z&format=assented"
+    },
+    {
+      "name": "Motor Vehicles Legislation Amendment (Digital Licences) Act 2026",
+      "assent": "2026-11-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=1FA99E1366D94F6991F0A5A9F636426C&_z=z&format=assented"
+    },
+    {
+      "name": "Liquor Amendment Act 2026",
+      "assent": "2026-11-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=C1E6C452492F4016825E0645D882C371&_z=z&format=assented"
+    },
+    {
+      "name": "Education Standards and Registration Board Act 2026",
+      "assent": "2026-11-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=804C279843B345BFAF8B210F6B67FB5A&_z=z&format=assented"
+    },
+    {
+      "name": "Traffic Legislation Amendment (Drink and Drug Driving and Hooning) Act 2026",
+      "assent": "2026-11-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=E34F98B8C87F4A579DBF09FCE3633C75&_z=z&format=assented"
+    },
+    {
+      "name": "Rights of the Terminally Ill Act 2026",
+      "assent": "2026-09-03",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=EBD33A287B5F496FBF9D3DE24A9FD373&_z=z&format=assented"
+    },
+    {
+      "name": "Care and Protection of Children Legislation Amendment (Every Child Matters) Act 2026",
+      "assent": "2026-08-13",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=920E67AA4C0C40DF9B16EDD905E3C125&_z=z&format=assented"
+    },
+    {
+      "name": "Attorney-General Legislation Amendment (Boards, Committees and Statutory Offices) Act 2026",
+      "assent": "2026-08-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=EF9DF14B3DE243A5B7BA168ED6BD255E&_z=z&format=assented"
+    },
+    {
+      "name": "Consumer Affairs and Essential Goods and Services Legislation Amendment Act 2026",
+      "assent": "2026-08-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=0152355BD8A642EF9D8D7095D77F019A&_z=z&format=assented"
+    },
+    {
+      "name": "Youth Justice and Criminal Code Amendment Act 2026",
+      "assent": "2026-08-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=25EC70AECBD945ECAAB39DB48D8EA1F3&_z=z&format=assented"
+    },
+    {
+      "name": "Treasury Legislation Amendment Act 2026",
+      "assent": "2026-06-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=CB90F46288CB4E56B0579839C1E8B726&_z=z&format=assented"
+    },
+    {
+      "name": "Appropriation (2026-2027) Act 2026",
+      "assent": "2026-06-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=E000A888B3814681BC0102DF35FC251E&_z=z&format=assented"
+    },
+    {
+      "name": "Mineral Titles Legislation Amendment Act 2026",
+      "assent": "2026-06-04",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=F3D83B110486472183649CF64E41D175&_z=z&format=assented"
+    },
+    {
+      "name": "Heritage Amendment Act 2026",
+      "assent": "2026-06-04",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=3B9474568B29452BB911BC941BEA48A6&_z=z&format=assented"
+    },
+    {
+      "name": "Pipelines and Petroleum Legislation Amendment (Industry Development) Act 2026",
+      "assent": "2026-06-04",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=EFF4ADFDFFB84BD4BAA1842D931D521E&_z=z&format=assented"
+    },
+    {
+      "name": "Liquor Legislation Amendment (Fast Track Approvals) Act 2026",
+      "assent": "2026-06-04",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=6CE0E09B61304C3FB545FB534F0A059C&_z=z&format=assented"
+    },
+    {
+      "name": "Racing and Wagering Amendment Act 2026",
+      "assent": "2026-06-04",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=C4F76A20B3934D4BB82DFA92BCABB54B&_z=z&format=assented"
+    },
+    {
+      "name": "Criminal Procedure Legislation Amendment Act 2026",
+      "assent": "2026-05-28",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=30B636C93AF14FA79F54662266D9DA5B&_z=z&format=assented"
+    },
+    {
+      "name": "Firearms Amendment Act 2026",
+      "assent": "2026-05-28",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=D261015132D447FE89524EAEFF4BFAA4&_z=z&format=assented"
+    },
+    {
+      "name": "Electrical Safety Amendment Act 2026",
+      "assent": "2026-04-14",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=8DD80053C7F3499DAB38F9485AC34971&_z=z&format=assented"
+    },
+    {
+      "name": "Local Government Legislation Amendment (Code of Conduct and Other Matters) Act 2026",
+      "assent": "2026-04-14",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=7D32933EA4FB40E788B1C0A165265C78&_z=z&format=assented"
+    },
+    {
+      "name": "Commercial Passenger (Road) Transport Legislation Amendment (Licensing) Act 2026",
+      "assent": "2026-03-31",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=A1F4EC33A0E74C729760960833DAD93D&_z=z&format=assented"
+    },
+    {
+      "name": "Bail Amendment Act 2026",
+      "assent": "2026-03-31",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=270988AC43014A4AA008DB8960B10BFF&_z=z&format=assented"
+    },
+    {
+      "name": "Sentencing Amendment (Murder) Act 2026",
+      "assent": "2026-03-31",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=2965F90F46B147C38B727F9E933B7350&_z=z&format=assented"
+    },
+    {
+      "name": "Housing Amendment Act 2026",
+      "assent": "2026-02-09",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=5B5D528B171B4F339EFB4402214EE621&_z=z&format=assented"
+    },
+    {
+      "name": "Statute Law Revision and Repeals Act 2026",
+      "assent": "2026-02-09",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=06507343CF054252859E2F97AB2E6B6D&_z=z&format=assented"
+    },
+    {
+      "name": "Trade, Business and Asian Relations Legislation Amendment (Streamlining Licensing Schemes and Other Matters) Act 2026",
+      "assent": "2026-02-09",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=4A9E64891D8E47B19215CFD558C89685&_z=z&format=assented"
+    },
+    {
+      "name": "Care and Protection of Children Amendment (Worker Screening) Act 2026",
+      "assent": "2026-02-09",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=1A70956FA3304BE69FDA92D50A1925E7&_z=z&format=assented"
+    },
+    {
+      "name": "Alcohol Harm Reduction Amendment (Banned Drinker Orders) Act 2025",
+      "assent": "2025-12-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=BF2BA6C6BBBC4768ADB93D9A1A71859D&_z=z&format=assented"
+    },
+    {
+      "name": "Building Legislation Amendment (Fidelity Fund) Act 2025",
+      "assent": "2025-12-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=1C52DD6A26C34D6FAC71C3FBCDA6649D&_z=z&format=assented"
+    },
+    {
+      "name": "Housing, Transport and Surveillance Devices Legislation Amendment (Police Public Safety Officers) Act 2025",
+      "assent": "2025-12-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=465FF89F23AC4EC1A814AA45A24E42CA&_z=z&format=assented"
+    },
+    {
+      "name": "Attorney-General and Police Legislation Amendment Act 2025",
+      "assent": "2025-12-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=3DF7F4B1DBB741879BBEDC05DB8284B6&_z=z&format=assented"
+    },
+    {
+      "name": "Tourism NT Amendment (Integration of NTMEC) Act 2025",
+      "assent": "2025-12-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=97C78A97D1B74518A92790064E1CD208&_z=z&format=assented"
+    },
+    {
+      "name": "Teacher Registration (Northern Territory) Legislation Amendment Act 2025",
+      "assent": "2025-12-05",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=064C5FC9FBDA4E6F829B1712AD49285F&_z=z&format=assented"
+    },
+    {
+      "name": "Integrity and Ethics Commissioner Act 2025",
+      "assent": "2025-11-27",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=E6BDDA4812F0415E851BA3A726FBEEF7&_z=z&format=assented"
+    },
+    {
+      "name": "Electricity Legislation Amendment (Market Reform) Act 2025",
+      "assent": "2025-10-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=241F1EC267344FA1969BBFFDBC89F288&_z=z&format=assented"
+    },
+    {
+      "name": "Electricity System and Market Operator Act 2025",
+      "assent": "2025-10-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=ED5F3EAA39074819B22BF90B217A1792&_z=z&format=assented"
+    },
+    {
+      "name": "First Home Owner Grant Amendment (Extension of Scheme) Act 2025",
+      "assent": "2025-10-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=9B49FEC55C944D60BB092B764A717BCF&_z=z&format=assented"
+    },
+    {
+      "name": "Environment Protection (Beverage Containers and Plastic Bags) Legislation Amendment (Expansion of CDS and Other Matters) Act 2025",
+      "assent": "2025-10-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=A13A2B0D399843298257965220FCDBAA&_z=z&format=assented"
+    },
+    {
+      "name": "Anti-Discrimination Amendment Act 2025",
+      "assent": "2025-10-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=AF92C56CA0444E02854B67F968762F60&_z=z&format=assented"
+    },
+    {
+      "name": "Police Administration Amendment (Police Public Safety Officers) Act 2025",
+      "assent": "2025-09-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=906052900DCD4EB9BB5897F69305F08B&_z=z&format=assented"
+    },
+    {
+      "name": "Lands, Planning and Environment Legislation Amendment Act 2025",
+      "assent": "2025-09-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=2F64FD4EEDF64FAE87CB3EA8647E8A5D&_z=z&format=assented"
+    },
+    {
+      "name": "Gaming Control Amendment (Community Benefit Fund) Act 2025",
+      "assent": "2025-09-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=5F899F13BEC045C399A8D151BFF22F3D&_z=z&format=assented"
+    },
+    {
+      "name": "Transport Legislation Amendment Act 2025",
+      "assent": "2025-09-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=4C77E3563A4A47DF9CFC1AEE31F242CB&_z=z&format=assented"
+    },
+    {
+      "name": "Animal Protection and Related Legislation Amendment Act 2025",
+      "assent": "2025-09-12",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=756454C1CD164AA98197F162AC348D7E&_z=z&format=assented"
+    },
+    {
+      "name": "Youth Justice Legislation Amendment Act 2025",
+      "assent": "2025-08-11",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=B306457A4A004E2CB9952B640A5750F4&_z=z&format=assented"
+    },
+    {
+      "name": "Defamation Legislation Amendment Act 2025",
+      "assent": "2025-08-10",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=C6E00CC99F764DAD8D24EB03BC444698&_z=z&format=assented"
+    },
+    {
+      "name": "Racing and Wagering Amendment Act 2025",
+      "assent": "2025-08-10",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=140342D3D8FF4C109C139214891FFA1F&_z=z&format=assented"
+    },
+    {
+      "name": "Public Information Amendment Act 2025",
+      "assent": "2025-08-10",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=F7343A4430F3493EA2894BB43A0CAAD2&_z=z&format=assented"
+    },
+    {
+      "name": "Revenue Legislation Amendment Act 2025",
+      "assent": "2025-06-26",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=5DB74A20AF244211BF6811E1FC39A87B&_z=z&format=assented"
+    },
+    {
+      "name": "Appropriation (2025-2026) Act 2025",
+      "assent": "2025-06-26",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=D946B4970A4344F19B91D8C489C46C3F&_z=z&format=assented"
+    },
+    {
+      "name": "Local Government Legislation Amendment Act 2025",
+      "assent": "2025-06-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=B17A8799A7594B85A31E1E866C1335C5&_z=z&format=assented"
+    },
+    {
+      "name": "Attorney-General Legislation Amendment Act 2025",
+      "assent": "2025-06-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=C0B14BF1ED2D4DF89E85EF8C61EC4711&_z=z&format=assented"
+    },
+    {
+      "name": "Water Amendment (Aboriginal Water Reserves) Act 2025",
+      "assent": "2025-06-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=0CA7AA1BDC4F446D93EC16713BC2AC7F&_z=z&format=assented"
+    },
+    {
+      "name": "Domestic and Family Violence and Victims Legislation Amendment Act 2025",
+      "assent": "2025-06-06",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=9C0A097EF59E4142B65FA9417400E060&_z=z&format=assented"
+    },
+    {
+      "name": "Northern Territory Aboriginal Sacred Sites Legislation Amendment Act 2025",
+      "assent": "2025-05-29",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=C978C59E52D849F78BB68D459548F697&_z=z&format=assented"
+    },
+    {
+      "name": "Portable Long Service Leave (Community Services Sector) Repeal Act 2025",
+      "assent": "2025-05-29",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=8BA6574B5053441F8A2D857683817E61&_z=z&format=assented"
+    },
+    {
+      "name": "Bail and Youth Justice Legislation Amendment Act 2025",
+      "assent": "2025-04-30",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=61F7B0B50CDE450CA2F068614F05DB54&_z=z&format=assented"
+    },
+    {
+      "name": "Police Administration Legislation Amendment Act 2025",
+      "assent": "2025-04-07",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=48B23CD291644F8BA753CFDFF593A19C&_z=z&format=assented"
+    },
+    {
+      "name": "Petroleum, Planning and Water Legislation Amendment Act 2025",
+      "assent": "2025-04-07",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=CA34BAEF0C514DB794A0C3C022DC3CCE&_z=z&format=assented"
+    },
+    {
+      "name": "Fiscal Integrity and Transparency Amendment Act 2025",
+      "assent": "2025-04-03",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=3BB88AEA6680457697F46594D2A8D5A3&_z=z&format=assented"
+    },
+    {
+      "name": "Education Legislation Amendment Act 2025",
+      "assent": "2025-04-03",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=BED52469B8D74199BE588E9F7C8EAF9B&_z=z&format=assented"
+    },
+    {
+      "name": "Territory Coordinator Act 2025",
+      "assent": "2025-03-24",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=28B8DAC0BB244199B8E08B4172AE0EA9&_z=z&format=assented"
+    },
+    {
+      "name": "Correctional Services Legislation Amendment Act 2025",
+      "assent": "2025-02-18",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=E695E6F8743E47E39C14C48EE4C9466C&_z=z&format=assented"
+    },
+    {
+      "name": "Liquor Legislation Amendment (Repeal of Minimum Pricing) Act 2025",
+      "assent": "2025-02-18",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=92F3A220D3B148C4AF88613EAAFB06D3&_z=z&format=assented"
+    },
+    {
+      "name": "Payroll Tax Amendment Act 2025",
+      "assent": "2025-02-18",
+      "url": "https://legislation.nt.gov.au/~/link.aspx?_id=083E614B5CF64D639F35D085B8EABA76&_z=z&format=assented"
+    }
+  ],
+  "_fetched": "2026-12-01T03:15:36+00:00",
+  "_sources": {
+    "nsw": "Parliament of NSW Hansard API (api.parliament.nsw.gov.au/api/hansard), 'Assent' items in each sitting day's table of contents. APPROXIMATE: 'assent' is the first day assent was REPORTED to either House (true assent is on or before it, by days, or weeks after a recess); 'name' is the bill name with Bill->Act. legislation.nsw.gov.au and parliament.nsw.gov.au return a Cloudflare challenge (403) to scripts, so the register itself could not be used.",
+    "vic": "legislation.vic.gov.au search index (Acts as made + bill records, POST https://www.legislation.vic.gov.au/api/tide/elasticsearch/content-legislation-vic-gov-au__production__sapi_node/_search). 'assent' = 'Royal Assent given' on the bill record; 'bill' = that bill's title (it can differ from the Act's when the bill was renamed by amendment); 1 Act(s) without a bill record use the as-made publication date (approx).",
+    "qld": "https://www.legislation.qld.gov.au/projectdata (ds=OQPC-BrowseDataSource, PrintType=act.new) for the list; 'assent' = assent.date in each Act's XML (/view/xml/asmade/<id>); 49 use the publication date (approx; site throttled the XML fetches, will be filled in on later runs).",
+    "sa": "https://www.legislation.sa.gov.au/legislation/acts/as-made-by-year (listing) + each Act's as-enacted RTF ('No n of yyyy assented to d.m.yyyy').",
+    "tas": "https://www.legislation.tas.gov.au/projectdata (ds=EnAct-BrowseDataSource, PrintType=act.new); 'assent' = the register's assent.date.",
+    "act": "https://www.legislation.act.gov.au/Notifications?category=cAct&year=<year>. 'assent' = the register's 'Date notified' (ACT Acts are notified on the register after assent; no separate assent date is listed).",
+    "nt": "https://legislation.nt.gov.au/en/LegislationPortal/Acts/By-Year; 'assent' = the register's 'Assented to' column."
+  }
+}

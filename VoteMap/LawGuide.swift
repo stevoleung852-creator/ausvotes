@@ -85,6 +85,8 @@ struct VoteBill: Codable, Hashable {
     /// State bills (no id): the Act's page on the state's legislation register, and the register's name.
     var url: String? = nil
     var register: String? = nil
+    /// The date is when assent was reported, not the day itself (NSW), so it became law on or before it.
+    var approx: Bool? = nil
     var isLaw: Bool { act != nil }
     var isState: Bool { id.isEmpty }
     var actURL: URL? {
@@ -145,7 +147,7 @@ struct BillStatusSection: View {
                     if bill.isLaw {
                         Label("Became law", systemImage: "checkmark.seal.fill")
                             .font(.subheadline.weight(.semibold)).foregroundStyle(.green)
-                        Text("\(bill.act ?? "") · Royal Assent \(bill.assentDisplay)")
+                        Text("\(bill.act ?? "") · Royal Assent \(bill.approx == true ? "by " : "")\(bill.assentDisplay)")
                             .font(.subheadline)
                         if let url = bill.actURL {
                             Link("Read the Act", destination: url).font(.subheadline)

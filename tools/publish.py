@@ -27,6 +27,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -95,10 +96,13 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_aph_divisions.py")])
         if r.returncode:
             print("fetch_aph_divisions.py failed; keeping the previous House votes")
-        # State Acts and their Royal Assent dates (each state's legislation register). Keep the last copy if down.
-        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_state_acts.py")])
-        if r.returncode:
-            print("fetch_state_acts.py failed; keeping the previous state Acts")
+        # State Acts and their Royal Assent dates (each state's legislation register). A full run takes several
+        # minutes and Acts change a few times a week, so at most every 12 hours. Keep the last copy if it fails.
+        acts_file = ROOT / "data-raw" / "legislation" / "state_acts.json"
+        if not acts_file.exists() or time.time() - acts_file.stat().st_mtime > 12 * 3600:
+            r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_state_acts.py")])
+            if r.returncode:
+                print("fetch_state_acts.py failed; keeping the previous state Acts")
         # NSW Parliament votes (its Hansard API). Same: keep the last copy if it's down.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw_divisions.py")])
         if r.returncode:

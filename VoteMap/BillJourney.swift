@@ -23,6 +23,8 @@ struct BillJourney {
     let passedOrigin: Bool
     let passedOther: Bool
     let assent: String?
+    /// The assent date is when it was reported (NSW), so the bill became law on or before it.
+    var assentApprox = false
     /// The house where a final vote on the bill failed, if one did (and it didn't become law).
     let defeatedIn: House?
     /// The second house changed the bill, so it went back to the first house to agree to the changes.
@@ -49,7 +51,7 @@ struct BillJourney {
         if isLaw {
             let f = DateFormatter(); f.dateFormat = "yyyy-MM-dd"; f.locale = Locale(identifier: "en_AU")
             let when = assent.flatMap { f.date(from: $0) }?.formatted(.dateTime.day().month(.abbreviated).year())
-            return "Became law" + (when.map { " \($0)" } ?? "")
+            return "Became law" + (when.map { assentApprox ? " by \($0)" : " \($0)" } ?? "")
         }
         if let d = defeatedIn { return "Voted down in the \(d.short)" }
         if let o = other, returnedWithAmendments { return "Amended by the \(o.short) · back in the \(origin.short)" }
@@ -89,8 +91,10 @@ struct BillJourney {
         let origin = startsUpper ? upper : lower
         let other: House? = twoHouses ? (startsUpper ? lower : upper) : nil
         // Royal Assent from the state's legislation register, matched to the bill when the data was built.
-        let assent = votes.lazy.compactMap { $0.bills?.first(where: \.isLaw)?.assent }.first
-        return journey(votes: votes, origin: origin, other: other, assent: assent, isState: true)
+        let act = votes.lazy.compactMap { $0.bills?.first(where: \.isLaw) }.first
+        var j = journey(votes: votes, origin: origin, other: other, assent: act?.assent, isState: true)
+        j.assentApprox = act?.approx == true
+        return j
     }
 
     static func of(_ bill: VoteBill, in all: [PolicyVote]) -> BillJourney? {

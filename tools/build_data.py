@@ -849,35 +849,57 @@ def add_kind_and_bills(row, title, question, bills):
 
 
 STATE_ACTS_FILE = RAW / "legislation" / "state_acts.json"
-STATE_REGISTERS = {"nsw": "NSW Legislation website", "vic": "Victorian Legislation website",
+STATE_REGISTERS = {"nsw": "NSW Parliament's Hansard (assent as reported to Parliament)", "vic": "Victorian Legislation website",
                    "qld": "Queensland Legislation website", "sa": "South Australian Legislation website",
                    "tas": "Tasmanian Legislation website", "act": "ACT Legislation Register",
                    "nt": "NT Legislation website"}
 
 
-def _act_key(name):
-    """'Crimes Amendment (No. 2) Bill 2026' and 'Crimes Amendment (No 2) Act 2026' -> the same key."""
+def _act_key(name, year=True):
+    """'Crimes Amendment (No. 2) Bill 2026' and 'Crimes Amendment (No 2) Act 2026' -> the same key. With
+    year=False the year is dropped too (Queensland and SA vote titles leave it out)."""
     n = re.sub(r"\bbill\b", "act", (name or "").lower())
     n = re.sub(r"\(serial \d+\)", "", n)
+    n = re.sub(r"\bno\.", "no", n)
+    if not year:
+        n = re.sub(r"\b(19|20)\d\d\b", "", n)
     return re.sub(r"[^a-z0-9]+", "", n)
 
 
 def attach_state_acts(doc, state):
     """Adds the Act a state bill became (with its Royal Assent date) to every vote on that bill, matching the
     bill's name in the vote title ("X Bill 2026 — Third Reading") to the Act's name on the state's legislation
-    register ("X Act 2026"). Bills with no matching Act are left alone. Returns the number of bills matched."""
+    register ("X Act 2026"), or to the bill's original name where the register keeps it (Victorian bills are
+    sometimes renamed on the way). Titles without a year (Queensland, SA) match the Act of that name assented
+    on or after the bill's first vote. Bills with no matching Act are left alone. Returns the number matched."""
     if not doc or not STATE_ACTS_FILE.exists():
         return 0
-    acts = {_act_key(a["name"]): a for a in json.loads(STATE_ACTS_FILE.read_text()).get(state) or []}
+    acts = json.loads(STATE_ACTS_FILE.read_text()).get(state) or []
+    exact, loose = {}, {}
+    for a in acts:
+        for nm in filter(None, (a.get("name"), a.get("bill"))):
+            exact.setdefault(_act_key(nm), a)
+            loose.setdefault(_act_key(nm, year=False), []).append(a)
+    votes = doc.get("latestVotes") or []
+    bill_of = lambda v: (v.get("title") or "").split(" — ")[0].strip()
+    first_vote = {}
+    for v in votes:
+        b = bill_of(v)
+        first_vote[b] = min(first_vote.get(b, v["date"]), v["date"])
     matched = set()
-    for v in doc.get("latestVotes") or []:
-        bill = (v.get("title") or "").split(" — ")[0].strip()
+    for v in votes:
+        bill = bill_of(v)
         if not re.search(r"\bBill\b", bill) or bill.startswith("Motion"):
             continue
-        a = acts.get(_act_key(bill))
+        a = exact.get(_act_key(bill))
+        if not a and not re.search(r"\b(19|20)\d\d\b", bill):
+            later = sorted((c for c in loose.get(_act_key(bill, year=False), []) if c["assent"] >= first_vote[bill]),
+                           key=lambda c: c["assent"])
+            a = later[0] if later else None
         if a:
             v["bills"] = [{"id": "", "title": bill, "act": a["name"], "actId": None, "assent": a["assent"],
-                           "url": a.get("url"), "register": STATE_REGISTERS.get(state)}]
+                           "approx": bool(a.get("approx")), "url": a.get("url"),
+                           "register": STATE_REGISTERS.get(state)}]
             matched.add(bill)
     return len(matched)
 
