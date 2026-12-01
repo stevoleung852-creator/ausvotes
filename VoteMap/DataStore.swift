@@ -82,6 +82,7 @@ final class DataStore {
         } catch {
             loadError = "Couldn't load election list: \(error.localizedDescription)"
         }
+        loadCouncils(councilFiles)
         // Start from the newest live count this device has fetched before, if any.
         for id in LiveSource.byElectionID.keys {
             let candidates = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
@@ -236,7 +237,8 @@ final class DataStore {
 
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "votes-tas.json", "votes-act.json", "votes-nt.json", "photos.json", "videos.json", "debates.json", "leaders.json"])) ?? []
+        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "votes-tas.json", "votes-act.json", "votes-nt.json", "photos.json", "videos.json", "debates.json", "leaders.json"] + councilFiles)) ?? []
+        loadCouncils(councilFiles.filter(updated.contains))
         if updated.contains("votes-nsw.json") {
             nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value
         }
@@ -322,8 +324,28 @@ final class DataStore {
 
     /// Fetch the latest count. On failure the previous results stay on screen and the status says why.
     /// Upper house counts by election id (Victoria's Legislative Council for vic-2026), from council-<id>.json.
-    private(set) var councils: [String: UpperHouse] = ["vic-2026": DataStore.loadNewest("council-vic-2026.json", as: UpperHouse.self)]
-        .compactMapValues { $0 }
+    /// Upper house results by election id, from council-<id>.json (filled in at launch), plus "tas" for
+    /// Tasmania's separately elected Legislative Council.
+    private(set) var councils: [String: UpperHouse] = [:]
+
+    /// Every council file the app knows about: one per election with an upper house, and Tasmania's.
+    private var councilFiles: [String] { elections.map { "council-\($0.id).json" } + ["council-tas.json"] }
+
+    private func loadCouncils(_ files: [String]) {
+        for f in files {
+            let id = String(f.dropFirst("council-".count).dropLast(".json".count))
+            if let c = Self.loadNewest(f, as: UpperHouse.self) { councils[id] = c }
+        }
+    }
+
+    /// The upper house now: the latest election's chamber, or Tasmania's Legislative Council.
+    func currentCouncil(_ j: Jurisdiction) -> UpperHouse? {
+        if j == .tas { return councils["tas"] }
+        guard let id = elections(for: j).last?.id else { return nil }
+        if let c = councils[id] { return c }
+        // A new lower house election with no upper house count yet (shouldn't happen, but keep the last one).
+        return elections(for: j).reversed().lazy.compactMap { self.councils[$0.id] }.first
+    }
 
     func refreshLive(_ id: String) async {
         guard let source = LiveSource.byElectionID[id], let base = election(id),

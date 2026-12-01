@@ -1,0 +1,176 @@
+{
+  "id": "sa-2018",
+  "house": "Legislative Council",
+  "seats": 22,
+  "up": 11,
+  "final": true,
+  "updated": null,
+  "source": "Electoral Commission SA (via Wikipedia)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Results_of_the_2018_South_Australian_state_election_(Legislative_Council)",
+  "composition": [
+    {
+      "party": "LIB",
+      "label": "Liberal",
+      "seats": 8
+    },
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 8
+    },
+    {
+      "party": "OTH",
+      "label": "SA-Best",
+      "seats": 2
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 2
+    },
+    {
+      "party": "OTH",
+      "label": "Advance SA",
+      "seats": 1
+    },
+    {
+      "party": "OTH",
+      "label": "Australian Conservatives",
+      "seats": 1
+    }
+  ],
+  "regions": [
+    {
+      "name": "South Australia",
+      "seats": 11,
+      "formal": 1050874,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "David Ridgway (LIB)",
+        "Emily Bourke (ALP)",
+        "Connie Bonaros (SA-Best)",
+        "Stephen Wade (LIB)",
+        "Justin Hanson (ALP)",
+        "Frank Pangallo (SA-Best)",
+        "Terry Stephens (LIB)",
+        "Irene Pnevmatikos (ALP)",
+        "Jing Lee (LIB)",
+        "Tammy Franks (GRN)",
+        "Clare Scriven (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 338700,
+          "pct": 32.23,
+          "quotas": 3.87,
+          "won": 4
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 304229,
+          "pct": 28.95,
+          "quotas": 3.47,
+          "won": 4
+        },
+        {
+          "code": "",
+          "name": "SA-Best",
+          "party": "OTH",
+          "label": "SA-Best",
+          "votes": 203364,
+          "pct": 19.35,
+          "quotas": 2.32,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 61610,
+          "pct": 5.86,
+          "quotas": 0.7,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Australian Conservatives",
+          "party": "OTH",
+          "label": "Australian Conservatives",
+          "votes": 36525,
+          "pct": 3.48,
+          "quotas": 0.42,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 25956,
+          "pct": 2.47,
+          "quotas": 0.3,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 22822,
+          "pct": 2.17,
+          "quotas": 0.26,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Dignity",
+          "party": "OTH",
+          "label": "Dignity Party",
+          "votes": 20337,
+          "pct": 1.94,
+          "quotas": 0.23,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Child Protection",
+          "party": "OTH",
+          "label": "Child Protection",
+          "votes": 15530,
+          "pct": 1.48,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Stop Population Growth Now",
+          "party": "OTH",
+          "label": "Stop Population Growth",
+          "votes": 12878,
+          "pct": 1.23,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 8923,
+          "pct": 0.85,
+          "quotas": 0.1,
+          "won": 0
+        }
+      ]
+    }
+  ]
+}

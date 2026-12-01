@@ -1,0 +1,726 @@
+{
+  "id": "wa-2021",
+  "house": "Legislative Council",
+  "seats": 36,
+  "up": 36,
+  "final": true,
+  "updated": null,
+  "source": "WA Electoral Commission",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Results_of_the_2021_Western_Australian_state_election_(Legislative_Council)",
+  "composition": [
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 22
+    },
+    {
+      "party": "LIB",
+      "label": "Liberal",
+      "seats": 7
+    },
+    {
+      "party": "NAT",
+      "label": "Nationals",
+      "seats": 3
+    },
+    {
+      "party": "OTH",
+      "label": "Legalise Cannabis",
+      "seats": 2
+    },
+    {
+      "party": "OTH",
+      "label": "Daylight Saving",
+      "seats": 1
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 1
+    }
+  ],
+  "regions": [
+    {
+      "name": "Agricultural",
+      "seats": 6,
+      "formal": 86493,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Darren West (ALP)",
+        "Colin de Grussa (NAT)",
+        "Shelley Payne (ALP)",
+        "Sandra Carr (ALP)",
+        "Steve Martin (LIB)",
+        "Martin Aldridge (NAT)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 39263,
+          "pct": 45.39,
+          "quotas": 3.18,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "WA Nationals",
+          "party": "NAT",
+          "label": "Nationals",
+          "votes": 22999,
+          "pct": 26.59,
+          "quotas": 1.86,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 10672,
+          "pct": 12.34,
+          "quotas": 0.86,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters",
+          "votes": 3572,
+          "pct": 4.13,
+          "quotas": 0.29,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 2579,
+          "pct": 2.98,
+          "quotas": 0.21,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 1765,
+          "pct": 2.04,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Australian Christians",
+          "party": "OTH",
+          "label": "Australian Christians",
+          "votes": 1295,
+          "pct": 1.5,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis WA",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 1150,
+          "pct": 1.33,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 3198,
+          "pct": 3.7,
+          "quotas": 0.26,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "East Metropolitan",
+      "seats": 6,
+      "formal": 352173,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Alanna Clohesy (ALP)",
+        "Samantha Rowe (ALP)",
+        "Matthew Swinbourn (ALP)",
+        "Lorna Harper (ALP)",
+        "Donna Faragher (LIB)",
+        "Brian Walker (OTH)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 232094,
+          "pct": 65.9,
+          "quotas": 4.61,
+          "won": 4
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 48343,
+          "pct": 13.73,
+          "quotas": 0.96,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 21285,
+          "pct": 6.04,
+          "quotas": 0.42,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis WA",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 9258,
+          "pct": 2.63,
+          "quotas": 0.18,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Australian Christians",
+          "party": "OTH",
+          "label": "Australian Christians",
+          "votes": 8860,
+          "pct": 2.52,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 5122,
+          "pct": 1.45,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters",
+          "votes": 4436,
+          "pct": 1.26,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "No Mandatory Vaccination",
+          "party": "OTH",
+          "label": "No Mandatory Vaccination",
+          "votes": 3987,
+          "pct": 1.13,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 18788,
+          "pct": 5.33,
+          "quotas": 0.37,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Mining and Pastoral",
+      "seats": 6,
+      "formal": 49064,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Stephen Dawson (ALP)",
+        "Kyle McGinn (ALP)",
+        "Peter Foster (ALP)",
+        "Rosetta Sahanna (ALP)",
+        "Wilson Tucker (OTH)",
+        "Neil Thomson (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 28002,
+          "pct": 57.07,
+          "quotas": 4.0,
+          "won": 4
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 5250,
+          "pct": 10.7,
+          "quotas": 0.75,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "WA Nationals",
+          "party": "NAT",
+          "label": "Nationals",
+          "votes": 5032,
+          "pct": 10.26,
+          "quotas": 0.72,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 2431,
+          "pct": 4.95,
+          "quotas": 0.35,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters",
+          "votes": 1705,
+          "pct": 3.48,
+          "quotas": 0.24,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 1490,
+          "pct": 3.04,
+          "quotas": 0.21,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis WA",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 1277,
+          "pct": 2.6,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Western Australia Party",
+          "party": "OTH",
+          "label": "Western Australia Party",
+          "votes": 729,
+          "pct": 1.49,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Australian Christians",
+          "party": "OTH",
+          "label": "Australian Christians",
+          "votes": 582,
+          "pct": 1.19,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Liberals for Climate",
+          "party": "OTH",
+          "label": "Liberals for Climate",
+          "votes": 552,
+          "pct": 1.13,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "No Mandatory Vaccination",
+          "party": "OTH",
+          "label": "No Mandatory Vaccination",
+          "votes": 526,
+          "pct": 1.07,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Daylight Saving",
+          "party": "OTH",
+          "label": "Daylight Saving",
+          "votes": 98,
+          "pct": 0.2,
+          "quotas": 0.01,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 1390,
+          "pct": 2.83,
+          "quotas": 0.2,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "North Metropolitan",
+      "seats": 6,
+      "formal": 366229,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Pierre Yang (ALP)",
+        "Peter Collier (LIB)",
+        "Martin Pritchard (ALP)",
+        "Ayor Makur Chuot (ALP)",
+        "Dan Caddy (ALP)",
+        "Tjorn Sibma (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 215054,
+          "pct": 58.72,
+          "quotas": 4.11,
+          "won": 4
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 85379,
+          "pct": 23.31,
+          "quotas": 1.63,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 27077,
+          "pct": 7.39,
+          "quotas": 0.52,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Australian Christians",
+          "party": "OTH",
+          "label": "Australian Christians",
+          "votes": 6242,
+          "pct": 1.7,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis WA",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 5380,
+          "pct": 1.47,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 5069,
+          "pct": 1.38,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "No Mandatory Vaccination",
+          "party": "OTH",
+          "label": "No Mandatory Vaccination",
+          "votes": 4550,
+          "pct": 1.24,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 17478,
+          "pct": 4.77,
+          "quotas": 0.33,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "South Metropolitan",
+      "seats": 6,
+      "formal": 380110,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Sue Ellery (ALP)",
+        "Nick Goiran (LIB)",
+        "Kate Doust (ALP)",
+        "Klara Andric (ALP)",
+        "Stephen Pratt (ALP)",
+        "Brad Pettitt (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 239248,
+          "pct": 62.94,
+          "quotas": 4.41,
+          "won": 4
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 67000,
+          "pct": 17.63,
+          "quotas": 1.23,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 26257,
+          "pct": 6.91,
+          "quotas": 0.48,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Australian Christians",
+          "party": "OTH",
+          "label": "Australian Christians",
+          "votes": 7290,
+          "pct": 1.92,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis WA",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 6877,
+          "pct": 1.81,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 3972,
+          "pct": 1.04,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters",
+          "votes": 3920,
+          "pct": 1.03,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "No Mandatory Vaccination",
+          "party": "OTH",
+          "label": "No Mandatory Vaccination",
+          "votes": 3842,
+          "pct": 1.01,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 21704,
+          "pct": 5.71,
+          "quotas": 0.4,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "South West",
+      "seats": 6,
+      "formal": 205099,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Sally Talbot (ALP)",
+        "Steve Thomas (LIB)",
+        "Alannah MacTiernan (ALP)",
+        "Jackie Jarvis (ALP)",
+        "Sophia Moermond (OTH)",
+        "James Hayward (NAT)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 114713,
+          "pct": 55.93,
+          "quotas": 3.92,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 37736,
+          "pct": 18.4,
+          "quotas": 1.29,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "WA Nationals",
+          "party": "NAT",
+          "label": "Nationals",
+          "votes": 12254,
+          "pct": 5.97,
+          "quotas": 0.42,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 12220,
+          "pct": 5.96,
+          "quotas": 0.42,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters",
+          "votes": 5178,
+          "pct": 2.52,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis WA",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 4531,
+          "pct": 2.21,
+          "quotas": 0.15,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 3841,
+          "pct": 1.87,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Australian Christians",
+          "party": "OTH",
+          "label": "Australian Christians",
+          "votes": 3782,
+          "pct": 1.84,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "No Mandatory Vaccination",
+          "party": "OTH",
+          "label": "No Mandatory Vaccination",
+          "votes": 2504,
+          "pct": 1.22,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 8340,
+          "pct": 4.07,
+          "quotas": 0.28,
+          "won": 0
+        }
+      ]
+    }
+  ]
+}

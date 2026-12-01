@@ -458,7 +458,9 @@ struct HomeScreen: View {
         case .taxes:
             return "\(store.economyData?.taxChanges?.changes.count ?? 0) changes"
         case .policies:
-            return "\(store.policyData?.policies.count ?? 0) policies"
+            // The tile opens every parliament's seats and votes, so say that (the old count was federal
+            // policy topics only, which read like a total for all nine).
+            return "\(Jurisdiction.allCases.count) parliaments"
         case .economy:
             if let r = store.economyData?.cashRate.latest {
                 return "Cash rate \(String(format: "%.2f", r.rate))%"

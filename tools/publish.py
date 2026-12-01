@@ -159,6 +159,15 @@ def main():
         manifest["files"]["council-vic-2026.json"] = entry
         print(f"council-vic-2026: {len(council['regions'])} regions, VEC update {council.get('updated')}")
 
+    # Final upper house results (hand-checked files in tools/data/upper), so corrections reach the app
+    # without a new build.
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build_upper
+    for name, doc in build_upper.documents():
+        entry = write_json(name, doc)
+        entry.update(kind="council")
+        manifest["files"][name] = entry
+
     pol = bd.build_policies()
     if pol:
         entry = write_json("policies.json", pol)

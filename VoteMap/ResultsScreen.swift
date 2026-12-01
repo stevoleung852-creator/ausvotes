@@ -32,7 +32,7 @@ struct ResultsScreen: View {
                         }
                     }
                 }
-                let council = election.flatMap { store.councils[$0.id] }
+                let council = election.flatMap { store.councils[$0.id] }.flatMap { $0.regions.isEmpty ? nil : $0 }
                 if let election, let council, search.isEmpty {
                     Section {
                         Picker("House", selection: $house) {
@@ -43,13 +43,14 @@ struct ResultsScreen: View {
                         .listRowBackground(Color.clear)
                         .listRowInsets(EdgeInsets())
                     } footer: {
-                        Text(house == 0 ? "Lower house: where government is formed." : "Upper house: reviews laws, elected by region.")
+                        Text(house == 0 ? "Lower house: where government is formed."
+                             : "Upper house: reviews laws, elected " + (council.house == "Senate" ? "by state and territory." : council.regions.count > 1 ? "by region." : "across the whole state."))
                     }
                 }
                 if let election, let council, house == 1, search.isEmpty {
                     UpperHouseSummary(council: council)
                     Section { VotingGuideButton(jurisdiction: election.jurisdiction) }
-                    Section("Regions") {
+                    Section(council.regions.count > 1 ? council.regionWord : "Votes by group") {
                         ForEach(council.regions) { r in
                             pickable("region:" + r.name) {
                                 UpperHouseRegionView(region: r, house: council.house)

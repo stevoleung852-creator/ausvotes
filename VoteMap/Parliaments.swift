@@ -10,6 +10,8 @@ struct ParliamentSeats: Identifiable {
     let previous: Election?
     /// Party of whoever leads the government now.
     let government: Party?
+    /// The upper house now (nil for Queensland, the ACT and the NT, which have none).
+    var upper: UpperHouse? = nil
     var id: Jurisdiction { jurisdiction }
 
     struct Row: Identifiable {
@@ -69,7 +71,8 @@ struct ParliamentSeats: Identifiable {
         guard let latest = list.last, let e = store.election(latest.id) else { return nil }
         let previous = list.dropLast().last.flatMap { store.election($0.id) }
         let leader = store.leaders(of: j).last { $0.isCurrent }
-        return ParliamentSeats(jurisdiction: j, election: e, previous: previous, government: leader?.party)
+        return ParliamentSeats(jurisdiction: j, election: e, previous: previous, government: leader?.party,
+                               upper: store.currentCouncil(j))
     }
 }
 
@@ -158,50 +161,45 @@ struct ParliamentTile: View {
     let seats: ParliamentSeats
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .firstTextBaseline) {
+        VStack(alignment: .leading, spacing: 10) {
+            // The parliament and who governs it.
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text(seats.jurisdiction.label).font(.headline).lineLimit(1).minimumScaleFactor(0.8)
                 Spacer(minLength: 4)
                 if seats.isCounting {
                     Text("Counting").font(.caption2.weight(.semibold)).foregroundStyle(.orange)
                         .padding(.horizontal, 6).padding(.vertical, 2)
                         .background(.orange.opacity(0.15), in: .capsule)
-                }
-            }
-            Text("\(seats.jurisdiction == .federal ? "House of Reps" : seats.houseName) · \(seats.total) seats").font(.caption).foregroundStyle(.secondary)
-                .lineLimit(1).minimumScaleFactor(0.8)
-            Hemicycle(colors: seats.seatColors, majority: seats.majority)
-                .allowsHitTesting(false)   // taps on the chart open the parliament, like the rest of the tile
-                .padding(.vertical, 6)
-            if seats.isCounting {
-                Text("Results not final").font(.subheadline.weight(.semibold))
-            } else if let g = seats.government {
-                HStack(spacing: 6) {
-                    Circle().fill(g.color).frame(width: 9, height: 9)
-                    Text("\(g.shortName) government").font(.subheadline.weight(.semibold))
-                }
-            }
-            VStack(alignment: .leading, spacing: 3) {
-                ForEach(seats.rows.prefix(3)) { row in
-                    HStack(spacing: 6) {
-                        RoundedRectangle(cornerRadius: 2).fill(row.party.color).frame(width: 8, height: 8)
-                        Text(row.party.shortName).lineLimit(1)
-                        Spacer(minLength: 4)
-                        Text("\(row.seats)").monospacedDigit().fontWeight(.semibold)
-                    }
-                }
-                if seats.uncalled > 0 {
-                    HStack(spacing: 6) {
-                        RoundedRectangle(cornerRadius: 2).fill(Hemicycle.uncalledColor).frame(width: 8, height: 8)
-                        Text("Not called yet").lineLimit(1)
-                        Spacer(minLength: 4)
-                        Text("\(seats.uncalled)").monospacedDigit().fontWeight(.semibold)
+                } else if let g = seats.government {
+                    HStack(spacing: 5) {
+                        Circle().fill(g.color).frame(width: 8, height: 8)
+                        Text("\(g.shortName) government").font(.subheadline.weight(.semibold)).lineLimit(1)
                     }
                 }
             }
-            .font(.caption)
-            Spacer(minLength: 0)
-            Divider().padding(.vertical, 2)
+            // Both houses side by side: the lower house (where government is formed) and the upper house.
+            HStack(alignment: .top, spacing: 14) {
+                HouseColumn(title: seats.jurisdiction == .federal ? "House of Reps" : seats.houseName,
+                            total: seats.total, colors: seats.seatColors, majority: seats.majority,
+                            rows: seats.rows.prefix(3).map { ($0.party.shortName, $0.party.color, $0.seats) },
+                            pending: seats.uncalled > 0 ? ("Not called", seats.uncalled) : nil)
+                if let u = seats.upper {
+                    Divider()
+                    HouseColumn(title: u.house, total: u.seats, colors: u.seatColors, majority: u.majority,
+                                rows: u.makeup.prefix(3).map { (Self.short($0.party, $0.name), $0.color, $0.seats) },
+                                pending: u.undecided > 0 ? ("Not decided", u.undecided) : nil)
+                } else {
+                    Divider()
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("No upper house").font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                        Text("Laws pass with a vote of the \(seats.houseName) alone.")
+                            .font(.caption).foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                }
+            }
+            Divider()
             let note = seats.votesNote
             HStack {
                 Label(note.text, systemImage: note.icon).lineLimit(1).minimumScaleFactor(0.8)
@@ -220,13 +218,59 @@ struct ParliamentTile: View {
         .accessibilityAddTraits(.isButton)
     }
 
+    /// A short party name for a narrow column ("Lib/Nat" for the joint ticket).
+    static func short(_ party: String, _ name: String) -> String {
+        Party(rawValue: party)?.shortName ?? (party == "COAL" ? "Lib/Nat" : name)
+    }
+
     private var accessibilityText: String {
         var parts = ["\(seats.jurisdiction.label) Parliament", "\(seats.total) seats"]
         if seats.isCounting { parts.append("votes still being counted") }
         else if let g = seats.government { parts.append("\(g.name) government") }
         parts += seats.rows.prefix(3).map { "\($0.party.name) \($0.seats)" }
+        if let u = seats.upper {
+            parts.append("\(u.house) \(u.seats) seats")
+            parts += u.makeup.prefix(3).map { "\($0.name) \($0.seats)" }
+        }
         parts.append(seats.votesNote.text)
         return parts.joined(separator: ", ")
+    }
+}
+
+/// One house in a parliament tile: its name and size, a half-circle seat chart and the biggest parties.
+private struct HouseColumn: View {
+    let title: String
+    let total: Int
+    let colors: [Color]
+    let majority: Int
+    let rows: [(name: String, color: Color, seats: Int)]
+    var pending: (label: String, seats: Int)?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("\(title) · \(total)").font(.caption).foregroundStyle(.secondary)
+                .lineLimit(1).minimumScaleFactor(0.7)
+            Hemicycle(colors: colors, majority: majority)
+                .allowsHitTesting(false)   // taps on the chart open the parliament, like the rest of the tile
+                .padding(.vertical, 2)
+            VStack(alignment: .leading, spacing: 3) {
+                ForEach(rows, id: \.name) { r in
+                    line(r.name, r.color, r.seats)
+                }
+                if let pending { line(pending.label, Hemicycle.uncalledColor, pending.seats) }
+            }
+            .font(.caption)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private func line(_ name: String, _ color: Color, _ seats: Int) -> some View {
+        HStack(spacing: 6) {
+            RoundedRectangle(cornerRadius: 2).fill(color).frame(width: 8, height: 8)
+            Text(name).lineLimit(1)
+            Spacer(minLength: 4)
+            Text("\(seats)").monospacedDigit().fontWeight(.semibold)
+        }
     }
 }
 
@@ -338,6 +382,7 @@ struct ParliamentOverview: View {
                         }
                     }
                 }
+                if let u = seats.upper { upperHouseCard(u) }
                 // No votes to show: the note goes last, after the seats, rather than ahead of them.
                 if showsVotes && !hasVotes { latestVotes }
                 Text(footer).font(.footnote).foregroundStyle(.secondary)
@@ -488,6 +533,40 @@ struct ParliamentOverview: View {
         }
     }
 
+    /// The upper house: a half circle and each party's seats, with what the numbers are from.
+    private func upperHouseCard(_ u: UpperHouse) -> some View {
+        card {
+            VStack(alignment: .leading, spacing: 12) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Upper house: \(u.house)").font(.headline)
+                    Text("\(u.seats) seats · \(u.majority) for a majority").font(.caption).foregroundStyle(.secondary)
+                }
+                Hemicycle(colors: u.seatColors, majority: u.majority)
+                    .frame(maxWidth: 420).frame(maxWidth: .infinity)
+                ForEach(u.makeup, id: \.name) { p in
+                    PartySeatRow(name: p.name, color: p.color, seats: p.seats, total: u.seats, change: nil)
+                }
+                if u.undecided > 0 {
+                    PartySeatRow(name: "Not decided yet", color: Hemicycle.uncalledColor, seats: u.undecided,
+                                 total: u.seats, change: nil)
+                }
+                Text(upperNote(u)).font(.caption).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+    }
+
+    private func upperNote(_ u: UpperHouse) -> String {
+        if seats.jurisdiction == .tas {
+            return "Tasmania's Legislative Council is elected separately: two or three of its 15 divisions vote each May. Most members are independents." + (u.source.map { " Source: \($0)." } ?? "")
+        }
+        let year = u.id.split(separator: "-").last.map(String.init) ?? ""
+        if u.composition == nil {
+            return "Still counting the \(year) election: seats shown are ones already won on a full quota of first preferences."
+        }
+        return "After the \(year) election\(u.isHalf ? ", counting members elected at the election before" : "")." + (u.source.map { " Source: \($0)." } ?? "") + " Governments rarely hold a majority here, so they need other parties or independents to pass laws."
+    }
+
     private func card<C: View>(@ViewBuilder _ content: () -> C) -> some View {
         content()
             .padding(16)
@@ -607,7 +686,17 @@ struct ParliamentSummaryRow: View {
                 Text(seats.isCounting ? "\(g.name) ahead with \(g.seats) of \(seats.total)\(g.breakdownShort.isEmpty ? "" : " (\(g.breakdownShort))")"
                                       : "\(g.seats) of \(seats.total) seats · \(seats.hasMajority ? "majority" : "minority")")
                     .font(.subheadline).foregroundStyle(.secondary)
-                Text("Seats by party").font(.caption.weight(.medium)).foregroundStyle(Color.accentColor)
+                if let u = seats.upper, let top = u.makeup.first {
+                    let counting = u.undecided > 0 && u.composition == nil
+                    HStack(spacing: 5) {
+                        Circle().fill(counting ? Hemicycle.uncalledColor : top.color).frame(width: 7, height: 7)
+                        Text(counting ? "\(u.house): still counting"
+                                      : "\(u.house): \(top.name) \(top.seats) of \(u.seats)\(top.seats >= u.majority ? " · majority" : "")")
+                            .lineLimit(1).minimumScaleFactor(0.8)
+                    }
+                    .font(.caption).foregroundStyle(.secondary)
+                }
+                Text(seats.upper == nil ? "Seats by party" : "Seats in both houses").font(.caption.weight(.medium)).foregroundStyle(Color.accentColor)
             }
         }
         .padding(.vertical, 4)
@@ -693,9 +782,9 @@ struct ParliamentsScreen: View {
     private var grid: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                Text("Who holds the seats in each parliament. Tap one to see what it's been voting on.")
+                Text("Who holds the seats in each parliament's lower and upper house. Tap one to see what it's been voting on.")
                     .font(.subheadline).foregroundStyle(.secondary)
-                LazyVGrid(columns: [GridItem(.adaptive(minimum: wide ? 230 : 160), spacing: 12)], spacing: 12) {
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: wide ? 420 : 320), spacing: 12)], spacing: 12) {
                     ForEach(Jurisdiction.allCases) { j in
                         if let seats = ParliamentSeats.load(j, store: store) {
                             if wide {
@@ -708,7 +797,7 @@ struct ParliamentsScreen: View {
                         }
                     }
                 }
-                Text("Seats from each parliament's latest election. Votes come from They Vote For You and Parliament House (Federal), the NSW Parliament's Hansard, the Parliament of Victoria's minutes, the Queensland Parliament's Record of Proceedings and the Parliament of South Australia's minutes.")
+                Text("Seats from each parliament's latest election (Tasmania's Legislative Council is elected separately). Votes come from They Vote For You and Parliament House (Federal), the NSW Parliament's Hansard, the Parliament of Victoria's minutes, the Queensland Parliament's Record of Proceedings and the Parliament of South Australia's minutes.")
                     .font(.footnote).foregroundStyle(.secondary)
                     .padding(.top, 4)
             }

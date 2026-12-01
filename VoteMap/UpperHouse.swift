@@ -1,94 +1,258 @@
 import SwiftUI
 
-/// An upper house count (Victoria's Legislative Council so far): each region's party groups with first-preference
-/// votes and quotas, and the elected members once a region is declared. Built by tools/build_data.py
-/// (build_vic2026_council) into council-<election id>.json.
+/// An upper house election: each region's party groups with first-preference votes and quotas, the seats each
+/// won, and the whole chamber's make-up afterwards. Live counts (Victoria 2026) come from tools/build_data.py
+/// (build_vic2026_council); final results from tools/data/upper/<election id>.json. Both ship as
+/// council-<election id>.json. Tasmania's Legislative Council, elected separately, ships as council-tas.json
+/// with only its make-up.
 struct UpperHouse: Codable {
     struct Group: Codable, Identifiable {
-        let code: String
+        let code: String?
         let name: String
         let party: String
-        let votes: Int
+        /// Short display name ("Legalise Cannabis"); falls back to the party's name.
+        let label: String?
+        let votes: Int?
         let pct: Double
         /// How many quotas the group's first preferences make (a quota wins one seat).
         let quotas: Double
-        var id: String { code }
+        /// Seats won once preferences were counted (final results only).
+        let won: Int?
+        var id: String { (code ?? "") + name }
         var partyValue: Party { Party(rawValue: party) ?? .OTH }
-        var color: Color { party == "IND" ? Party.IND.color : partyValue.color }
+        var color: Color { UpperHouse.color(party) }
+        var displayName: String { UpperHouse.displayName(party: party, label: label) }
     }
     struct Region: Codable, Identifiable {
         let name: String
         let seats: Int
         let groups: [Group]
-        let formal: Int
+        let formal: Int?
         let counted: Double?
         let declared: Bool
         let elected: [String]
         var id: String { name }
         /// The share of the vote that makes one quota: 1 / (seats + 1).
         var quotaPct: Double { 100 / Double(seats + 1) }
-        /// Seats a group has already won on its own first preferences.
-        func fullQuotas(_ g: Group) -> Int { Int(g.quotas.rounded(.down)) }
-        var decidedOnQuotas: Int { min(seats, groups.reduce(0) { $0 + fullQuotas($1) }) }
+        /// Seats a group has won: the final result where known, otherwise full quotas on first preferences.
+        func seatsWon(_ g: Group) -> Int { g.won ?? Int(g.quotas.rounded(.down)) }
+        var isFinal: Bool { groups.contains { $0.won != nil } }
+        var decided: Int { min(seats, groups.reduce(0) { $0 + seatsWon($1) }) }
     }
+    struct Seats: Codable {
+        let party: String
+        let label: String?
+        let seats: Int
+        var color: Color { UpperHouse.color(party) }
+        var displayName: String { UpperHouse.displayName(party: party, label: label) }
+    }
+    struct Member: Codable {
+        let name: String
+        let division: String?
+        let party: String
+    }
+
     let id: String
     let house: String
     let regions: [Region]
     let updated: String?
+    /// The whole chamber.
     let seats: Int
+    /// Seats elected at this election (half the chamber in NSW, SA and most Senate elections).
+    let up: Int?
+    let source: String?
+    let sourceUrl: String?
+    /// The whole chamber after this election (elected plus continuing members).
+    let composition: [Seats]?
+    /// Tasmania: when the make-up was last checked, and its members.
+    let asOf: String?
+    let members: [Member]?
 
-    /// Across all regions: each party's full quotas and vote share, biggest first.
-    var parties: [(name: String, party: String, color: Color, quotas: Int, pct: Double)] {
-        var by: [String: (name: String, color: Color, quotas: Int, votes: Int)] = [:]
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        house = try c.decode(String.self, forKey: .house)
+        regions = try c.decodeIfPresent([Region].self, forKey: .regions) ?? []
+        updated = try c.decodeIfPresent(String.self, forKey: .updated)
+        seats = try c.decode(Int.self, forKey: .seats)
+        up = try c.decodeIfPresent(Int.self, forKey: .up)
+        source = try c.decodeIfPresent(String.self, forKey: .source)
+        sourceUrl = try c.decodeIfPresent(String.self, forKey: .sourceUrl)
+        composition = try c.decodeIfPresent([Seats].self, forKey: .composition)
+        asOf = try c.decodeIfPresent(String.self, forKey: .asOf)
+        members = try c.decodeIfPresent([Member].self, forKey: .members)
+    }
+
+    static func color(_ party: String) -> Color {
+        switch party {
+        case "COAL": Party.coalition.color
+        case "OTH": Color(.systemGray)
+        default: (Party(rawValue: party) ?? .OTH).color
+        }
+    }
+    static func displayName(party: String, label: String?) -> String {
+        if let label, !label.isEmpty { return label }
+        switch party {
+        case "COAL": return "Liberal / Nationals"
+        case "OTH": return "Other"
+        default: return (Party(rawValue: party) ?? .OTH).name
+        }
+    }
+
+    var elected: Int { up ?? seats }
+    var isFinal: Bool { !regions.isEmpty && regions.allSatisfy(\.isFinal) }
+    var isHalf: Bool { elected < seats }
+    /// Which word to use for the regions: states for the Senate, regions elsewhere.
+    var regionWord: String { house == "Senate" ? "States and territories" : "Regions" }
+
+    struct PartyRow: Identifiable {
+        let key: String
+        let name: String
+        let color: Color
+        let seats: Int
+        let pct: Double
+        var id: String { key }
+    }
+
+    /// Across all regions: each party's seats won at this election and vote share, biggest first. Minor parties
+    /// count separately by name (they all share the code OTH).
+    var parties: [PartyRow] {
+        var by: [String: (name: String, color: Color, seats: Int, votes: Double)] = [:]
         for r in regions {
             for g in r.groups {
-                let key = g.party == "OTH" || g.party == "IND" ? g.party : g.party
-                let label = g.party == "OTH" ? "Other" : g.party == "IND" ? "Independent" : (g.party == "COAL" ? "Liberal / Nationals" : g.partyValue.name)
-                var e = by[key] ?? (label, g.color, 0, 0)
-                e.quotas += r.fullQuotas(g)
-                e.votes += g.votes
+                // Senate: the Coalition runs as different tickets by state (joint Liberal/Nationals, Liberal,
+                // LNP, CLP), so count them together as it's usually reported.
+                let coalition = house == "Senate" && ["COAL", "LIB", "NAT", "LNP", "CLP"].contains(g.party)
+                let key = coalition ? "COAL" : g.party == "OTH" ? "OTH:" + g.displayName : g.party
+                var e = by[key] ?? (coalition ? "Coalition" : g.displayName, coalition ? Party.coalition.color : g.color, 0, 0)
+                e.seats += r.seatsWon(g)
+                // Votes where known, otherwise the share of this region's formal vote.
+                e.votes += g.votes.map(Double.init) ?? g.pct / 100 * Double(r.formal ?? 0)
                 by[key] = e
             }
         }
-        let formal = max(regions.reduce(0) { $0 + $1.formal }, 1)
-        return by.map { (name: $0.value.name, party: $0.key, color: $0.value.color, quotas: $0.value.quotas,
-                         pct: 100 * Double($0.value.votes) / Double(formal)) }
-            .sorted { ($0.quotas, $0.pct) > ($1.quotas, $1.pct) }
+        let formal = Double(max(regions.reduce(0) { $0 + ($1.formal ?? 0) }, 1))
+        return by.map { PartyRow(key: $0.key, name: $0.value.name, color: $0.value.color, seats: $0.value.seats,
+                                 pct: 100 * $0.value.votes / formal) }
+            // Biggest first, with the catch-all "Others" row last.
+            .sorted { ($0.key != "OTH:Others" ? 1 : 0, $0.seats, $0.pct) > ($1.key != "OTH:Others" ? 1 : 0, $1.seats, $1.pct) }
     }
-    var decidedOnQuotas: Int { regions.reduce(0) { $0 + $1.decidedOnQuotas } }
+    var decided: Int { regions.reduce(0) { $0 + $1.decided } }
+
+    /// The whole chamber by party, for a half circle: the stored make-up, or while counting, the seats decided
+    /// so far (nil for the rest).
+    var makeup: [(name: String, party: String, color: Color, seats: Int)] {
+        if let composition {
+            // Rows with the same name (two independents listed separately) count together.
+            var merged: [(name: String, party: String, color: Color, seats: Int)] = []
+            for c in composition where c.seats > 0 {
+                if let i = merged.firstIndex(where: { $0.name == c.displayName }) { merged[i].seats += c.seats }
+                else { merged.append((c.displayName, c.party, c.color, c.seats)) }
+            }
+            return merged.sorted { $0.seats > $1.seats }
+        }
+        return parties.filter { $0.seats > 0 }.map { ($0.name, $0.key, $0.color, $0.seats) }
+    }
+    var undecided: Int { max(0, seats - makeup.reduce(0) { $0 + $1.seats }) }
+
+    /// One colour per seat, left to right: Labor, Greens, crossbench, undecided, then the Coalition parties.
+    var seatColors: [Color] {
+        let order = ["ALP", "GRN", "IND", "JLN", "KAP", "CA", "SFF", "ONP", "UAP", "OTH", "CLP", "NAT", "LNP", "COAL", "LIB"]
+        let rank = { (p: String) in order.firstIndex(of: p.hasPrefix("OTH") ? "OTH" : p) ?? 9 }
+        let rows = makeup.sorted { rank($0.party) < rank($1.party) }
+        let split = order.firstIndex(of: "CLP")!
+        var colors: [Color] = []
+        for r in rows where rank(r.party) < split { colors += Array(repeating: r.color, count: r.seats) }
+        colors += Array(repeating: Hemicycle.uncalledColor, count: undecided)
+        for r in rows where rank(r.party) >= split { colors += Array(repeating: r.color, count: r.seats) }
+        return Array(colors.prefix(seats))
+    }
+    var majority: Int { seats / 2 + 1 }
 }
 
-/// Results list: the upper house at a glance (seats won on full quotas so far, by party).
+/// Results list: the upper house at a glance. Final results show the seats each party won; a live count shows
+/// seats already won on full quotas and how many are still to be decided.
 struct UpperHouseSummary: View {
     let council: UpperHouse
 
     var body: some View {
-        let rows = council.parties.filter { $0.quotas > 0 || $0.pct >= 1 }
+        let rows = council.parties.filter { $0.seats > 0 || $0.pct >= 1 }
         Section {
-          VStack(alignment: .leading, spacing: 7) {
-            ForEach(rows, id: \.party) { p in
-                HStack {
-                    Circle().fill(p.color).frame(width: 8, height: 8)
-                    Text(p.name)
-                    Spacer()
-                    Text(p.quotas == 0 ? "–" : "\(p.quotas) \(p.quotas == 1 ? "seat" : "seats")").monospacedDigit()
-                    Text("\(p.pct, specifier: "%.1f")%").monospacedDigit().foregroundStyle(.secondary).frame(width: 56, alignment: .trailing)
+            VStack(alignment: .leading, spacing: 7) {
+                ForEach(rows) { p in
+                    HStack {
+                        Circle().fill(p.color).frame(width: 8, height: 8)
+                        Text(p.name).lineLimit(1)
+                        Spacer()
+                        Text(p.seats == 0 ? "–" : "\(p.seats) \(p.seats == 1 ? "seat" : "seats")").monospacedDigit()
+                        Text("\(p.pct, specifier: "%.1f")%").monospacedDigit().foregroundStyle(.secondary).frame(width: 56, alignment: .trailing)
+                    }
+                    .font(.subheadline)
                 }
-                .font(.subheadline)
+                if !council.isFinal {
+                    HStack {
+                        Circle().fill(Color.gray.opacity(0.5)).frame(width: 8, height: 8)
+                        Text("Still to be decided by preferences").foregroundStyle(.secondary)
+                        Spacer()
+                        Text("\(council.elected - council.decided) seats").monospacedDigit().foregroundStyle(.secondary)
+                    }
+                    .font(.subheadline)
+                }
             }
-            HStack {
-                Circle().fill(Color.gray.opacity(0.5)).frame(width: 8, height: 8)
-                Text("Still to be decided by preferences").foregroundStyle(.secondary)
-                Spacer()
-                Text("\(council.seats - council.decidedOnQuotas) seats").monospacedDigit().foregroundStyle(.secondary)
-            }
-            .font(.subheadline)
-          }
-          .padding(.vertical, 4)
+            .padding(.vertical, 4)
         } header: {
-            Text("\(council.house): \(council.seats) seats")
+            Text(council.isHalf ? "\(council.house): \(council.elected) of \(council.seats) seats elected"
+                                : "\(council.house): \(council.seats) seats")
         } footer: {
-            Text("Seats here are ones a party has already won on its own first preferences (a full quota). The rest are decided when preferences are distributed after counting finishes, usually two to three weeks after polling day. Percentages are first-preference vote share across all regions.")
+            Text(footer)
+        }
+        if council.isHalf, council.composition != nil {
+            UpperHouseMakeupSection(council: council, title: "Whole \(council.house == "Senate" ? "Senate" : "council") after the election")
+        }
+    }
+
+    private var footer: String {
+        var parts: [String] = []
+        if council.isFinal {
+            parts.append("Seats won at this election, after preferences.")
+            if council.isHalf {
+                parts.append("Members serve two terms, so only \(council.elected) of the \(council.seats) seats were up for election.")
+            }
+        } else {
+            parts.append("Seats here are ones a party has already won on its own first preferences (a full quota). The rest are decided when preferences are distributed after counting finishes, usually two to three weeks after polling day.")
+        }
+        parts.append(council.regions.count > 1 ? "Percentages are first-preference vote share across all \(council.regionWord.lowercased())." : "Percentages are first-preference vote share.")
+        if let s = council.source { parts.append("Source: \(s).") }
+        return parts.joined(separator: " ")
+    }
+}
+
+/// The whole chamber: a half circle and each party's seats.
+struct UpperHouseMakeupSection: View {
+    let council: UpperHouse
+    let title: String
+
+    var body: some View {
+        Section {
+            VStack(alignment: .leading, spacing: 7) {
+                Hemicycle(colors: council.seatColors, majority: council.majority)
+                    .frame(maxWidth: 360).frame(maxWidth: .infinity)
+                    .padding(.bottom, 4)
+                ForEach(council.makeup, id: \.name) { p in
+                    HStack {
+                        Circle().fill(p.color).frame(width: 8, height: 8)
+                        Text(p.name).lineLimit(1)
+                        Spacer()
+                        Text("\(p.seats)").monospacedDigit()
+                    }
+                    .font(.subheadline)
+                }
+            }
+            .padding(.vertical, 4)
+        } header: {
+            Text(title)
+        } footer: {
+            Text("\(council.majority) seats are a majority.")
         }
     }
 }
@@ -102,7 +266,7 @@ struct UpperHouseRegionRow: View {
             Text(region.name).font(.subheadline.weight(.semibold))
             Text(status).font(.caption).foregroundStyle(.secondary)
             HStack(spacing: 2) {
-                ForEach(region.groups.prefix(6)) { g in
+                ForEach(region.groups.filter { $0.party != "OTH" || $0.name != "Others" }.prefix(6)) { g in
                     Rectangle().fill(g.color).frame(width: max(2, CGFloat(g.pct) * 2.4), height: 6)
                 }
             }
@@ -111,14 +275,19 @@ struct UpperHouseRegionRow: View {
     }
 
     private var status: String {
+        if region.isFinal {
+            let winners = region.groups.filter { region.seatsWon($0) > 0 }
+                .map { "\($0.displayName) \(region.seatsWon($0))" }
+            return winners.joined(separator: " · ")
+        }
         if region.declared { return "Declared · \(region.elected.count) elected" }
-        var s = "\(region.decidedOnQuotas) of \(region.seats) seats on full quotas"
+        var s = "\(region.decided) of \(region.seats) seats on full quotas"
         if let c = region.counted { s += " · \(Int(c.rounded()))% counted" }
         return s
     }
 }
 
-/// One region's count: elected members (once declared), then every group with its vote and quotas.
+/// One region's count: elected members, then every group with its vote, quotas and seats.
 struct UpperHouseRegionView: View {
     let region: UpperHouse.Region
     let house: String
@@ -127,10 +296,13 @@ struct UpperHouseRegionView: View {
         List {
             Section {
                 LabeledContent("Seats", value: "\(region.seats)")
-                if let c = region.counted { LabeledContent("Counted", value: "\(Int(c.rounded()))% of enrolled voters") }
+                if let c = region.counted, !region.isFinal { LabeledContent("Counted", value: "\(Int(c.rounded()))% of enrolled voters") }
+                if let f = region.formal, region.isFinal { LabeledContent("Formal votes", value: f.formatted()) }
                 LabeledContent("One quota", value: String(format: "%.1f%% of the vote", region.quotaPct))
             } footer: {
-                Text(region.declared ? "Declared by the VEC." : "Not yet declared. A group with a full quota has won a seat; the remaining seats go to the groups that do best once preferences are distributed.")
+                Text(region.isFinal || region.declared
+                     ? "A group wins a seat for each full quota of votes; the rest go to whoever does best once preferences from smaller groups are counted."
+                     : "Not yet declared. A group with a full quota has won a seat; the remaining seats go to the groups that do best once preferences are distributed.")
             }
             if !region.elected.isEmpty {
                 Section("Elected") { ForEach(region.elected, id: \.self) { Text($0) } }
@@ -161,9 +333,9 @@ struct UpperHouseRegionView: View {
     }
 
     private func detail(_ g: UpperHouse.Group) -> String {
-        let base = "\(g.votes.formatted()) votes · " + String(format: "%.2f quotas", g.quotas)
-        let won = region.fullQuotas(g)
-        guard won > 0 else { return base }
-        return base + " · \(won) seat" + (won == 1 ? "" : "s") + " won"
+        var s = (g.votes.map { "\($0.formatted()) votes · " } ?? "") + String(format: "%.2f quotas", g.quotas)
+        let won = region.seatsWon(g)
+        if won > 0 { s += " · \(won) seat" + (won == 1 ? "" : "s") + " won" }
+        return s
     }
 }

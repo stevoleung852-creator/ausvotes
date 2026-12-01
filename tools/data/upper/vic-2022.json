@@ -1,0 +1,1222 @@
+{
+  "id": "vic-2022",
+  "house": "Legislative Council",
+  "seats": 40,
+  "up": 40,
+  "final": true,
+  "updated": null,
+  "source": "Victorian Electoral Commission",
+  "sourceUrl": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results",
+  "composition": [
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 15
+    },
+    {
+      "party": "LIB",
+      "label": "Liberal",
+      "seats": 8
+    },
+    {
+      "party": "COAL",
+      "label": "Liberal / Nationals",
+      "seats": 6
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 4
+    },
+    {
+      "party": "OTH",
+      "label": "Legalise Cannabis",
+      "seats": 2
+    },
+    {
+      "party": "OTH",
+      "label": "Animal Justice",
+      "seats": 1
+    },
+    {
+      "party": "OTH",
+      "label": "DLP",
+      "seats": 1
+    },
+    {
+      "party": "OTH",
+      "label": "Liberal Democrats",
+      "seats": 1
+    },
+    {
+      "party": "ONP",
+      "label": "One Nation",
+      "seats": 1
+    },
+    {
+      "party": "SFF",
+      "label": "Shooters, Fishers and Farmers",
+      "seats": 1
+    }
+  ],
+  "regions": [
+    {
+      "name": "Eastern Victoria",
+      "seats": 5,
+      "formal": 473318,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Renee Heath (LIB)",
+        "Tom McIntosh (ALP)",
+        "Melina Bath (NAT)",
+        "Harriet Shing (ALP)",
+        "Jeff Bourman (SFF)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal / Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 172208,
+          "pct": 36.38,
+          "quotas": 2.18,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 125481,
+          "pct": 26.51,
+          "quotas": 1.59,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 37795,
+          "pct": 7.99,
+          "quotas": 0.48,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 19654,
+          "pct": 4.15,
+          "quotas": 0.25,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 18117,
+          "pct": 3.83,
+          "quotas": 0.23,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 16964,
+          "pct": 3.58,
+          "quotas": 0.22,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 14217,
+          "pct": 3.0,
+          "quotas": 0.18,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 12130,
+          "pct": 2.56,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Derryn Hinch's Justice",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 9500,
+          "pct": 2.01,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 8413,
+          "pct": 1.78,
+          "quotas": 0.11,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Freedom Party",
+          "party": "OTH",
+          "label": "Freedom Party",
+          "votes": 8385,
+          "pct": 1.77,
+          "quotas": 0.11,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 7634,
+          "pct": 1.61,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 22820,
+          "pct": 4.82,
+          "quotas": 0.29,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "North-Eastern Metropolitan",
+      "seats": 5,
+      "formal": 480878,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Shaun Leane (ALP)",
+        "Matthew Bach (LIB)",
+        "Sonja Terpstra (ALP)",
+        "Nick McGowan (LIB)",
+        "Aiv Puglielli (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 162183,
+          "pct": 33.73,
+          "quotas": 2.02,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 145788,
+          "pct": 30.32,
+          "quotas": 1.82,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 49934,
+          "pct": 10.38,
+          "quotas": 0.62,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 25055,
+          "pct": 5.21,
+          "quotas": 0.31,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 20379,
+          "pct": 4.24,
+          "quotas": 0.25,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 15357,
+          "pct": 3.19,
+          "quotas": 0.19,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 10063,
+          "pct": 2.09,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 6799,
+          "pct": 1.41,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Derryn Hinch's Justice",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 6759,
+          "pct": 1.41,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 6086,
+          "pct": 1.27,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 32475,
+          "pct": 6.75,
+          "quotas": 0.41,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Northern Metropolitan",
+      "seats": 5,
+      "formal": 452430,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Sheena Watt (ALP)",
+        "Evan Mulholland (LIB)",
+        "Samantha Ratnam (GRN)",
+        "Enver Erdogan (ALP)",
+        "Adem Somyurek (DLP)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 151062,
+          "pct": 33.39,
+          "quotas": 2.0,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 85359,
+          "pct": 18.87,
+          "quotas": 1.13,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 84127,
+          "pct": 18.59,
+          "quotas": 1.12,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 21684,
+          "pct": 4.79,
+          "quotas": 0.29,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Victorian Socialists",
+          "party": "OTH",
+          "label": "Victorian Socialists",
+          "votes": 21305,
+          "pct": 4.71,
+          "quotas": 0.28,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Fiona Patten's Reason",
+          "party": "OTH",
+          "label": "Fiona Patten's Reason",
+          "votes": 16322,
+          "pct": 3.61,
+          "quotas": 0.22,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 13822,
+          "pct": 3.06,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 11646,
+          "pct": 2.57,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 6320,
+          "pct": 1.4,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 5612,
+          "pct": 1.24,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "United Australia",
+          "party": "UAP",
+          "label": "United Australia",
+          "votes": 5601,
+          "pct": 1.24,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Freedom Party",
+          "party": "OTH",
+          "label": "Freedom Party",
+          "votes": 4937,
+          "pct": 1.09,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Derryn Hinch's Justice",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 4773,
+          "pct": 1.05,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 19860,
+          "pct": 4.39,
+          "quotas": 0.26,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Northern Victoria",
+      "seats": 5,
+      "formal": 464784,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Wendy Lovell (LIB)",
+        "Jaclyn Symes (ALP)",
+        "Gaelle Broad (NAT)",
+        "Georgie Purcell (Animal Justice)",
+        "Rikkie-Lee Tyrrell (ONP)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal / Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 162860,
+          "pct": 35.04,
+          "quotas": 2.1,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 134057,
+          "pct": 28.84,
+          "quotas": 1.73,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 32399,
+          "pct": 6.97,
+          "quotas": 0.42,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 23715,
+          "pct": 5.1,
+          "quotas": 0.31,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 22103,
+          "pct": 4.76,
+          "quotas": 0.29,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 17306,
+          "pct": 3.72,
+          "quotas": 0.22,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 9249,
+          "pct": 1.99,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Derryn Hinch's Justice",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 9140,
+          "pct": 1.97,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 7600,
+          "pct": 1.64,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 7239,
+          "pct": 1.56,
+          "quotas": 0.09,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 6842,
+          "pct": 1.47,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Freedom Party",
+          "party": "OTH",
+          "label": "Freedom Party",
+          "votes": 4968,
+          "pct": 1.07,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Health Australia",
+          "party": "OTH",
+          "label": "Health Australia",
+          "votes": 4835,
+          "pct": 1.04,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 22471,
+          "pct": 4.83,
+          "quotas": 0.29,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "South-Eastern Metropolitan",
+      "seats": 5,
+      "formal": 469775,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Lee Tarlamis (ALP)",
+        "Ann-Marie Hermans (LIB)",
+        "Michael Galea (ALP)",
+        "Rachel Payne (Legalise Cannabis)",
+        "David Limbrick (Liberal Democrats)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 184810,
+          "pct": 39.34,
+          "quotas": 2.36,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 125762,
+          "pct": 26.77,
+          "quotas": 1.61,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 31577,
+          "pct": 6.72,
+          "quotas": 0.4,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 24672,
+          "pct": 5.25,
+          "quotas": 0.32,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 16971,
+          "pct": 3.61,
+          "quotas": 0.22,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 15399,
+          "pct": 3.28,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Derryn Hinch's Justice",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 9334,
+          "pct": 1.99,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 9025,
+          "pct": 1.92,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Freedom Party",
+          "party": "OTH",
+          "label": "Freedom Party",
+          "votes": 8306,
+          "pct": 1.77,
+          "quotas": 0.11,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 8299,
+          "pct": 1.77,
+          "quotas": 0.11,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 6481,
+          "pct": 1.38,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "United Australia",
+          "party": "UAP",
+          "label": "United Australia",
+          "votes": 5495,
+          "pct": 1.17,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 23644,
+          "pct": 5.03,
+          "quotas": 0.3,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Southern Metropolitan",
+      "seats": 5,
+      "formal": 469853,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "David Davis (LIB)",
+        "John Berger (ALP)",
+        "Georgie Crozier (LIB)",
+        "Katherine Copsey (GRN)",
+        "Ryan Batchelor (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 169681,
+          "pct": 36.11,
+          "quotas": 2.17,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 139722,
+          "pct": 29.74,
+          "quotas": 1.78,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 72410,
+          "pct": 15.41,
+          "quotas": 0.92,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 13681,
+          "pct": 2.91,
+          "quotas": 0.17,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 11696,
+          "pct": 2.49,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 10385,
+          "pct": 2.21,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Fiona Patten's Reason",
+          "party": "OTH",
+          "label": "Fiona Patten's Reason",
+          "votes": 9511,
+          "pct": 2.02,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 6698,
+          "pct": 1.43,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Sustainable Australia",
+          "party": "OTH",
+          "label": "Sustainable Australia",
+          "votes": 5170,
+          "pct": 1.1,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 4734,
+          "pct": 1.01,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 26165,
+          "pct": 5.57,
+          "quotas": 0.33,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Western Metropolitan",
+      "seats": 5,
+      "formal": 449155,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Lizzie Blandthorn (ALP)",
+        "Moira Deeming (LIB)",
+        "Ingrid Stitt (ALP)",
+        "David Ettershank (Legalise Cannabis)",
+        "Trung Luu (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 166371,
+          "pct": 37.04,
+          "quotas": 2.22,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 109895,
+          "pct": 24.47,
+          "quotas": 1.47,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 36239,
+          "pct": 8.07,
+          "quotas": 0.48,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 23422,
+          "pct": 5.21,
+          "quotas": 0.31,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 19295,
+          "pct": 4.3,
+          "quotas": 0.26,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Victorian Socialists",
+          "party": "OTH",
+          "label": "Victorian Socialists",
+          "votes": 16095,
+          "pct": 3.58,
+          "quotas": 0.22,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 14261,
+          "pct": 3.18,
+          "quotas": 0.19,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 7691,
+          "pct": 1.71,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 6546,
+          "pct": 1.46,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 6401,
+          "pct": 1.43,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 6209,
+          "pct": 1.38,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Derryn Hinch's Justice",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 5371,
+          "pct": 1.2,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "United Australia",
+          "party": "UAP",
+          "label": "United Australia",
+          "votes": 4747,
+          "pct": 1.06,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 26612,
+          "pct": 5.92,
+          "quotas": 0.36,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Western Victoria",
+      "seats": 5,
+      "formal": 492213,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Jacinta Ermacora (ALP)",
+        "Bev McArthur (LIB)",
+        "Gayle Tierney (ALP)",
+        "Sarah Mansfield (GRN)",
+        "Joe McCracken (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 175024,
+          "pct": 35.56,
+          "quotas": 2.13,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal / Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 133221,
+          "pct": 27.07,
+          "quotas": 1.62,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 42709,
+          "pct": 8.68,
+          "quotas": 0.52,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Legalise Cannabis",
+          "party": "OTH",
+          "label": "Legalise Cannabis",
+          "votes": 24763,
+          "pct": 5.03,
+          "quotas": 0.3,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 18460,
+          "pct": 3.75,
+          "quotas": 0.23,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 16471,
+          "pct": 3.35,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 13065,
+          "pct": 2.65,
+          "quotas": 0.16,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 10696,
+          "pct": 2.17,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 10320,
+          "pct": 2.1,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Derryn Hinch's Justice",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 8697,
+          "pct": 1.77,
+          "quotas": 0.11,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Animal Justice",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 8660,
+          "pct": 1.76,
+          "quotas": 0.11,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Restore Democracy",
+          "party": "OTH",
+          "label": "Restore Democracy",
+          "votes": 5012,
+          "pct": 1.02,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 25115,
+          "pct": 5.1,
+          "quotas": 0.31,
+          "won": 0
+        }
+      ]
+    }
+  ]
+}

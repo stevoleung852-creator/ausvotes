@@ -1,0 +1,677 @@
+{
+  "id": "fed-2007",
+  "house": "Senate",
+  "seats": 76,
+  "up": 40,
+  "final": true,
+  "updated": null,
+  "source": "Australian Electoral Commission",
+  "sourceUrl": "https://results.aec.gov.au/13745/Website/SenateDownloadsMenu-13745-csv.htm",
+  "composition": [
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 32
+    },
+    {
+      "party": "LIB",
+      "label": "Liberal",
+      "seats": 32
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 5
+    },
+    {
+      "party": "NAT",
+      "label": "Nationals",
+      "seats": 4
+    },
+    {
+      "party": "OTH",
+      "label": "Family First",
+      "seats": 1
+    },
+    {
+      "party": "IND",
+      "label": "Nick Xenophon",
+      "seats": 1
+    },
+    {
+      "party": "CLP",
+      "label": "Country Liberal",
+      "seats": 1
+    }
+  ],
+  "regions": [
+    {
+      "name": "New South Wales",
+      "seats": 6,
+      "formal": 4193234,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Mark Arbib (ALP)",
+        "Helen Coonan (LIB)",
+        "Doug Cameron (ALP)",
+        "John Williams (NAT)",
+        "Marise Payne (LIB)",
+        "Ursula Stephens (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "W",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 1764040,
+          "pct": 42.07,
+          "quotas": 2.94,
+          "won": 3
+        },
+        {
+          "code": "A",
+          "name": "Liberal/Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 1649014,
+          "pct": 39.33,
+          "quotas": 2.75,
+          "won": 3
+        },
+        {
+          "code": "G",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 353286,
+          "pct": 8.43,
+          "quotas": 0.59,
+          "won": 0
+        },
+        {
+          "code": "R",
+          "name": "Christian Democratic Party (Fred Nile Group)",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 82560,
+          "pct": 1.97,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "O",
+          "name": "D.L.P. - Democratic Labor Party",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 52977,
+          "pct": 1.26,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "U",
+          "name": "The Australian Shooters Party/Australian Fishing and Lifestyle Party",
+          "party": "SFF",
+          "label": "Shooters / Fishing",
+          "votes": 45932,
+          "pct": 1.1,
+          "quotas": 0.08,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 245425,
+          "pct": 5.85,
+          "quotas": 0.41,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Victoria",
+      "seats": 6,
+      "formal": 3182369,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Jacinta Collins (ALP)",
+        "Mitch Fifield (LIB)",
+        "Gavin Marshall (ALP)",
+        "Helen Kroger (LIB)",
+        "Scott Ryan (LIB)",
+        "David Feeney (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "F",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 1327076,
+          "pct": 41.7,
+          "quotas": 2.92,
+          "won": 3
+        },
+        {
+          "code": "H",
+          "name": "Liberal/The Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 1257149,
+          "pct": 39.5,
+          "quotas": 2.77,
+          "won": 3
+        },
+        {
+          "code": "U",
+          "name": "Australian Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 320759,
+          "pct": 10.08,
+          "quotas": 0.71,
+          "won": 0
+        },
+        {
+          "code": "K",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 80100,
+          "pct": 2.52,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "C",
+          "name": "Australian Democrats",
+          "party": "OTH",
+          "label": "Democrats",
+          "votes": 52596,
+          "pct": 1.65,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "N",
+          "name": "D.L.P. - Democratic Labor Party",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 32930,
+          "pct": 1.03,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 111759,
+          "pct": 3.51,
+          "quotas": 0.25,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Queensland",
+      "seats": 6,
+      "formal": 2418907,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Ian Douglas Macdonald (LIB)",
+        "John Joseph Hogg (ALP)",
+        "Sue Boyce (LIB)",
+        "Claire Moore (ALP)",
+        "Ron Boswell (NAT)",
+        "Mark Furner (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "J",
+          "name": "Liberal/The Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 977316,
+          "pct": 40.4,
+          "quotas": 2.83,
+          "won": 3
+        },
+        {
+          "code": "O",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 948145,
+          "pct": 39.2,
+          "quotas": 2.74,
+          "won": 3
+        },
+        {
+          "code": "M",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 177063,
+          "pct": 7.32,
+          "quotas": 0.51,
+          "won": 0
+        },
+        {
+          "code": "R",
+          "name": "Pauline",
+          "party": "OTH",
+          "label": "Pauline's UAP",
+          "votes": 101461,
+          "pct": 4.19,
+          "quotas": 0.29,
+          "won": 0
+        },
+        {
+          "code": "H",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 53249,
+          "pct": 2.2,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "I",
+          "name": "Democrats",
+          "party": "OTH",
+          "label": "Democrats",
+          "votes": 45584,
+          "pct": 1.88,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 116089,
+          "pct": 4.8,
+          "quotas": 0.34,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Western Australia",
+      "seats": 6,
+      "formal": 1202750,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "David Johnston (LIB)",
+        "Louise Pratt (ALP)",
+        "Alan Eggleston (LIB)",
+        "Mark Bishop (ALP)",
+        "Michaelia Cash (LIB)",
+        "Scott Ludlam (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "F",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 555868,
+          "pct": 46.22,
+          "quotas": 3.24,
+          "won": 3
+        },
+        {
+          "code": "L",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 433046,
+          "pct": 36.0,
+          "quotas": 2.52,
+          "won": 2
+        },
+        {
+          "code": "U",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 111813,
+          "pct": 9.3,
+          "quotas": 0.65,
+          "won": 1
+        },
+        {
+          "code": "C",
+          "name": "Christian Democratic Party",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 21179,
+          "pct": 1.76,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "A",
+          "name": "Nationals",
+          "party": "NAT",
+          "label": "Nationals",
+          "votes": 17365,
+          "pct": 1.44,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "G",
+          "name": "Australian Democrats",
+          "party": "OTH",
+          "label": "Democrats",
+          "votes": 12604,
+          "pct": 1.05,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 50875,
+          "pct": 4.23,
+          "quotas": 0.3,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "South Australia",
+      "seats": 6,
+      "formal": 1006809,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Don Farrell (ALP)",
+        "Cory Bernardi (LIB)",
+        "Nick Xenophon (IND)",
+        "Penny Wong (ALP)",
+        "Simon Birmingham (LIB)",
+        "Sarah Hanson-Young (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "K",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 358615,
+          "pct": 35.62,
+          "quotas": 2.49,
+          "won": 2
+        },
+        {
+          "code": "I",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 355237,
+          "pct": 35.28,
+          "quotas": 2.47,
+          "won": 2
+        },
+        {
+          "code": "S",
+          "name": "Nick Xenophon group",
+          "party": "IND",
+          "label": "Nick Xenophon",
+          "votes": 148789,
+          "pct": 14.78,
+          "quotas": 1.03,
+          "won": 1
+        },
+        {
+          "code": "F",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 65322,
+          "pct": 6.49,
+          "quotas": 0.45,
+          "won": 1
+        },
+        {
+          "code": "Q",
+          "name": "Family First Party",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 29114,
+          "pct": 2.89,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 49732,
+          "pct": 4.94,
+          "quotas": 0.35,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Tasmania",
+      "seats": 6,
+      "formal": 326846,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Nick Sherry (ALP)",
+        "Richard M Colbeck (LIB)",
+        "Bob Brown (GRN)",
+        "Carol Brown (ALP)",
+        "David Bushby (LIB)",
+        "Catryna Bilyk (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "D",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 131055,
+          "pct": 40.1,
+          "quotas": 2.81,
+          "won": 3
+        },
+        {
+          "code": "F",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 122203,
+          "pct": 37.39,
+          "quotas": 2.62,
+          "won": 2
+        },
+        {
+          "code": "B",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 59254,
+          "pct": 18.13,
+          "quotas": 1.27,
+          "won": 1
+        },
+        {
+          "code": "K",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 6663,
+          "pct": 2.04,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 7671,
+          "pct": 2.35,
+          "quotas": 0.16,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Australian Capital Territory",
+      "seats": 2,
+      "formal": 225321,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Kate Lundy (ALP)",
+        "Gary Humphries (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "A",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 92018,
+          "pct": 40.84,
+          "quotas": 1.23,
+          "won": 1
+        },
+        {
+          "code": "F",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 77058,
+          "pct": 34.2,
+          "quotas": 1.03,
+          "won": 1
+        },
+        {
+          "code": "C",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 48384,
+          "pct": 21.47,
+          "quotas": 0.64,
+          "won": 0
+        },
+        {
+          "code": "B",
+          "name": "Australian Democrats",
+          "party": "OTH",
+          "label": "Democrats",
+          "votes": 4141,
+          "pct": 1.84,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 3720,
+          "pct": 1.65,
+          "quotas": 0.05,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Northern Territory",
+      "seats": 2,
+      "formal": 100569,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Trish Crossin (ALP)",
+        "Nigel Scullion (CLP)"
+      ],
+      "groups": [
+        {
+          "code": "B",
+          "name": "Australian Labor Party (Northern Territory) Branch",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 47205,
+          "pct": 46.94,
+          "quotas": 1.41,
+          "won": 1
+        },
+        {
+          "code": "D",
+          "name": "Northern Territory Country Liberal Party",
+          "party": "CLP",
+          "label": "Country Liberal",
+          "votes": 40253,
+          "pct": 40.03,
+          "quotas": 1.2,
+          "won": 1
+        },
+        {
+          "code": "E",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 8870,
+          "pct": 8.82,
+          "quotas": 0.26,
+          "won": 0
+        },
+        {
+          "code": "A",
+          "name": "Citizens Electoral Council of Australia",
+          "party": "OTH",
+          "label": "Citizens",
+          "votes": 2019,
+          "pct": 2.01,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "C",
+          "name": "Australian Democrats",
+          "party": "OTH",
+          "label": "Democrats",
+          "votes": 1949,
+          "pct": 1.94,
+          "quotas": 0.06,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 273,
+          "pct": 0.27,
+          "quotas": 0.01,
+          "won": 0
+        }
+      ]
+    }
+  ]
+}

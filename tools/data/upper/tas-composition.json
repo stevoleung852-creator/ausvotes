@@ -1,0 +1,107 @@
+{
+  "id": "tas-council",
+  "house": "Legislative Council",
+  "seats": 15,
+  "asOf": "2026-12-01",
+  "source": "Parliament of Tasmania",
+  "sourceUrl": "https://www.parliament.tas.gov.au/legislative-council/members",
+  "composition": [
+    {
+      "party": "IND",
+      "label": "Independent",
+      "seats": 8
+    },
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 3
+    },
+    {
+      "party": "LIB",
+      "label": "Liberal",
+      "seats": 3
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 1
+    }
+  ],
+  "members": [
+    {
+      "name": "Rosemary Armitage",
+      "division": "Launceston",
+      "party": "IND"
+    },
+    {
+      "name": "Nick Duigan",
+      "division": "Windermere",
+      "party": "LIB"
+    },
+    {
+      "name": "Luke Edmunds",
+      "division": "Pembroke",
+      "party": "ALP"
+    },
+    {
+      "name": "Craig Farrell",
+      "division": "Derwent",
+      "party": "ALP"
+    },
+    {
+      "name": "Ruth Forrest",
+      "division": "Murchison",
+      "party": "IND"
+    },
+    {
+      "name": "Mike Gaffney",
+      "division": "Mersey",
+      "party": "IND"
+    },
+    {
+      "name": "Clare Glade-Wright",
+      "division": "Huon",
+      "party": "IND"
+    },
+    {
+      "name": "Casey Hiscutt",
+      "division": "Montgomery",
+      "party": "IND"
+    },
+    {
+      "name": "Sarah Lovell",
+      "division": "Rumney",
+      "party": "ALP"
+    },
+    {
+      "name": "Cassy O'Connor",
+      "division": "Hobart",
+      "party": "GRN"
+    },
+    {
+      "name": "Jo Palmer",
+      "division": "Rosevears",
+      "party": "LIB"
+    },
+    {
+      "name": "Tania Rattray",
+      "division": "McIntyre",
+      "party": "IND"
+    },
+    {
+      "name": "Bec Thomas",
+      "division": "Elwick",
+      "party": "IND"
+    },
+    {
+      "name": "Kerry Vincent",
+      "division": "Prosser",
+      "party": "LIB"
+    },
+    {
+      "name": "Meg Webb",
+      "division": "Nelson",
+      "party": "IND"
+    }
+  ]
+}

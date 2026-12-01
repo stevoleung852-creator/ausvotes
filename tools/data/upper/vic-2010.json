@@ -1,0 +1,712 @@
+{
+  "id": "vic-2010",
+  "house": "Legislative Council",
+  "seats": 40,
+  "up": 40,
+  "final": true,
+  "updated": null,
+  "source": "Victorian Electoral Commission",
+  "sourceUrl": "https://itsitecoreblobvecprd01.blob.core.windows.net/public-files/historical-results/state2010/state2010resultsummary.html",
+  "composition": [
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 16
+    },
+    {
+      "party": "LIB",
+      "label": "Liberal",
+      "seats": 12
+    },
+    {
+      "party": "COAL",
+      "label": "Liberal / Nationals",
+      "seats": 9
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 3
+    }
+  ],
+  "regions": [
+    {
+      "name": "Eastern Metropolitan",
+      "seats": 5,
+      "formal": 389611,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Richard Dalla-Riva (LIB)",
+        "Shaun Leane (ALP)",
+        "Bruce Atkinson (LIB)",
+        "Jan Kronberg (LIB)",
+        "Brian Tee (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 201337,
+          "pct": 51.68,
+          "quotas": 3.1,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 118679,
+          "pct": 30.46,
+          "quotas": 1.83,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 44621,
+          "pct": 11.45,
+          "quotas": 0.69,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 12153,
+          "pct": 3.12,
+          "quotas": 0.19,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 10161,
+          "pct": 2.61,
+          "quotas": 0.16,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 2660,
+          "pct": 0.68,
+          "quotas": 0.04,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Eastern Victoria",
+      "seats": 5,
+      "formal": 416457,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Philip Davis (LIB)",
+        "Matt Viney (ALP)",
+        "Peter Hall (NAT)",
+        "Edward O'Donohue (LIB)",
+        "Johan Scheffer (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal / Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 219990,
+          "pct": 52.82,
+          "quotas": 3.17,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 118141,
+          "pct": 28.37,
+          "quotas": 1.7,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 43425,
+          "pct": 10.43,
+          "quotas": 0.63,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 13626,
+          "pct": 3.27,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Country Alliance",
+          "party": "OTH",
+          "label": "Country Alliance",
+          "votes": 13032,
+          "pct": 3.13,
+          "quotas": 0.19,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 8243,
+          "pct": 1.98,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 0,
+          "pct": 0.0,
+          "quotas": 0.0,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Northern Metropolitan",
+      "seats": 5,
+      "formal": 394035,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Jenny Mikakos (ALP)",
+        "Matthew Guy (LIB)",
+        "Greg Barber (GRN)",
+        "Nazih Elasmar (ALP)",
+        "Craig Ondarchie (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 165259,
+          "pct": 41.94,
+          "quotas": 2.52,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 106905,
+          "pct": 27.13,
+          "quotas": 1.63,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 75648,
+          "pct": 19.2,
+          "quotas": 1.15,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Sex Party",
+          "party": "OTH",
+          "label": "Sex Party",
+          "votes": 14290,
+          "pct": 3.63,
+          "quotas": 0.22,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 10655,
+          "pct": 2.7,
+          "quotas": 0.16,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 9132,
+          "pct": 2.32,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 12146,
+          "pct": 3.08,
+          "quotas": 0.18,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Northern Victoria",
+      "seats": 5,
+      "formal": 389673,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Wendy Lovell (LIB)",
+        "Candy Broad (ALP)",
+        "Damian Drum (NAT)",
+        "Kaye Darveniza (ALP)",
+        "Donna Petrovich (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal / Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 190894,
+          "pct": 48.99,
+          "quotas": 2.94,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 105765,
+          "pct": 27.14,
+          "quotas": 1.63,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 31199,
+          "pct": 8.01,
+          "quotas": 0.48,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Country Alliance",
+          "party": "OTH",
+          "label": "Country Alliance",
+          "votes": 26646,
+          "pct": 6.84,
+          "quotas": 0.41,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Sex Party",
+          "party": "OTH",
+          "label": "Sex Party",
+          "votes": 14880,
+          "pct": 3.82,
+          "quotas": 0.23,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 11444,
+          "pct": 2.94,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 6292,
+          "pct": 1.61,
+          "quotas": 0.1,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 2553,
+          "pct": 0.66,
+          "quotas": 0.04,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "South-Eastern Metropolitan",
+      "seats": 5,
+      "formal": 396939,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Gavin Jennings (ALP)",
+        "Gordon Rich-Phillips (LIB)",
+        "Adem Somyurek (ALP)",
+        "Inga Peulich (LIB)",
+        "Lee Tarlamis (ALP)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 172306,
+          "pct": 43.41,
+          "quotas": 2.6,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 162517,
+          "pct": 40.94,
+          "quotas": 2.46,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 34754,
+          "pct": 8.76,
+          "quotas": 0.53,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 12560,
+          "pct": 3.16,
+          "quotas": 0.19,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 10292,
+          "pct": 2.59,
+          "quotas": 0.16,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Christian Democrats",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 4510,
+          "pct": 1.14,
+          "quotas": 0.07,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 0,
+          "pct": 0.0,
+          "quotas": 0.0,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Southern Metropolitan",
+      "seats": 5,
+      "formal": 381369,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "David Davis (LIB)",
+        "John Lenders (ALP)",
+        "Andrea Coote (LIB)",
+        "Georgie Crozier (LIB)",
+        "Sue Pennicuik (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 196676,
+          "pct": 51.57,
+          "quotas": 3.09,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 96404,
+          "pct": 25.28,
+          "quotas": 1.52,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 62285,
+          "pct": 16.33,
+          "quotas": 0.98,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Sex Party",
+          "party": "OTH",
+          "label": "Sex Party",
+          "votes": 12364,
+          "pct": 3.24,
+          "quotas": 0.19,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 6849,
+          "pct": 1.8,
+          "quotas": 0.11,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 6791,
+          "pct": 1.78,
+          "quotas": 0.11,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Western Metropolitan",
+      "seats": 5,
+      "formal": 422708,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Martin Pakula (ALP)",
+        "Bernie Finn (LIB)",
+        "Khalil Eideh (ALP)",
+        "Andrew Elsbury (LIB)",
+        "Colleen Hartland (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 198100,
+          "pct": 46.86,
+          "quotas": 2.81,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 125267,
+          "pct": 29.63,
+          "quotas": 1.78,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 50715,
+          "pct": 12.0,
+          "quotas": 0.72,
+          "won": 1
+        },
+        {
+          "code": "",
+          "name": "Sex Party",
+          "party": "OTH",
+          "label": "Sex Party",
+          "votes": 20008,
+          "pct": 4.73,
+          "quotas": 0.28,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 15282,
+          "pct": 3.62,
+          "quotas": 0.22,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 13336,
+          "pct": 3.15,
+          "quotas": 0.19,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 0,
+          "pct": 0.0,
+          "quotas": 0.0,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Western Victoria",
+      "seats": 5,
+      "formal": 425594,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "David Koch (LIB)",
+        "Jaala Pulford (ALP)",
+        "Simon Ramsay (LIB)",
+        "Gayle Tierney (ALP)",
+        "David O'Brien (NAT)"
+      ],
+      "groups": [
+        {
+          "code": "",
+          "name": "Liberal / Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 184446,
+          "pct": 43.34,
+          "quotas": 2.6,
+          "won": 3
+        },
+        {
+          "code": "",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 162807,
+          "pct": 38.25,
+          "quotas": 2.3,
+          "won": 2
+        },
+        {
+          "code": "",
+          "name": "Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 43525,
+          "pct": 10.23,
+          "quotas": 0.61,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 14165,
+          "pct": 3.33,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Country Alliance",
+          "party": "OTH",
+          "label": "Country Alliance",
+          "votes": 11399,
+          "pct": 2.68,
+          "quotas": 0.16,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "DLP",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 9252,
+          "pct": 2.17,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 0,
+          "pct": 0.0,
+          "quotas": 0.0,
+          "won": 0
+        }
+      ]
+    }
+  ]
+}

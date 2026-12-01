@@ -1,0 +1,1088 @@
+{
+  "id": "fed-2016",
+  "house": "Senate",
+  "seats": 76,
+  "up": 76,
+  "final": true,
+  "updated": null,
+  "source": "Australian Electoral Commission",
+  "sourceUrl": "https://results.aec.gov.au/20499/Website/SenateDownloadsMenu-20499-csv.htm",
+  "composition": [
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 26
+    },
+    {
+      "party": "LIB",
+      "label": "Liberal",
+      "seats": 21
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 9
+    },
+    {
+      "party": "LNP",
+      "label": "LNP",
+      "seats": 5
+    },
+    {
+      "party": "ONP",
+      "label": "One Nation",
+      "seats": 4
+    },
+    {
+      "party": "CA",
+      "label": "Nick Xenophon Team",
+      "seats": 3
+    },
+    {
+      "party": "NAT",
+      "label": "Nationals",
+      "seats": 3
+    },
+    {
+      "party": "OTH",
+      "label": "Liberal Democrats",
+      "seats": 1
+    },
+    {
+      "party": "OTH",
+      "label": "Derryn Hinch's Justice",
+      "seats": 1
+    },
+    {
+      "party": "OTH",
+      "label": "Family First",
+      "seats": 1
+    },
+    {
+      "party": "JLN",
+      "label": "Jacqui Lambie Network",
+      "seats": 1
+    },
+    {
+      "party": "CLP",
+      "label": "Country Liberal",
+      "seats": 1
+    }
+  ],
+  "regions": [
+    {
+      "name": "New South Wales",
+      "seats": 12,
+      "formal": 4492197,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Marise Payne (LIB)",
+        "Sam Dastyari (ALP)",
+        "Arthur Sinodinos (LIB)",
+        "Jenny McAllister (ALP)",
+        "Fiona Nash (NAT)",
+        "Deborah O'Neill (ALP)",
+        "Concetta Fierravanti-Wells (LIB)",
+        "Doug Cameron (ALP)",
+        "Lee Rhiannon (GRN)",
+        "John Williams (NAT)",
+        "Brian Burston (ONP)",
+        "David Leyonhjelm (LDP)"
+      ],
+      "groups": [
+        {
+          "code": "F",
+          "name": "Liberal & Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 1610626,
+          "pct": 35.85,
+          "quotas": 4.66,
+          "won": 5
+        },
+        {
+          "code": "N",
+          "name": "Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 1405088,
+          "pct": 31.28,
+          "quotas": 4.07,
+          "won": 4
+        },
+        {
+          "code": "AL",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 332860,
+          "pct": 7.41,
+          "quotas": 0.96,
+          "won": 1
+        },
+        {
+          "code": "S",
+          "name": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 184012,
+          "pct": 4.1,
+          "quotas": 0.53,
+          "won": 1
+        },
+        {
+          "code": "D",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 139007,
+          "pct": 3.09,
+          "quotas": 0.4,
+          "won": 1
+        },
+        {
+          "code": "AF",
+          "name": "Christian Democratic Party (Fred Nile Group)",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 121379,
+          "pct": 2.7,
+          "quotas": 0.35,
+          "won": 0
+        },
+        {
+          "code": "J",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 88837,
+          "pct": 1.98,
+          "quotas": 0.26,
+          "won": 0
+        },
+        {
+          "code": "AI",
+          "name": "Nick Xenophon Team",
+          "party": "CA",
+          "label": "Nick Xenophon Team",
+          "votes": 80111,
+          "pct": 1.78,
+          "quotas": 0.23,
+          "won": 0
+        },
+        {
+          "code": "A",
+          "name": "Health Australia Party",
+          "party": "OTH",
+          "label": "Health Australia",
+          "votes": 53154,
+          "pct": 1.18,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "C",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 53027,
+          "pct": 1.18,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "H",
+          "name": "Democratic Labour Party (DLP)",
+          "party": "OTH",
+          "label": "DLP",
+          "votes": 51510,
+          "pct": 1.15,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 372586,
+          "pct": 8.29,
+          "quotas": 1.08,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Victoria",
+      "seats": 12,
+      "formal": 3500237,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Mitch Fifield (LIB)",
+        "Kim Carr (ALP)",
+        "Richard Di Natale (GRN)",
+        "Bridget McKenzie (NAT)",
+        "Stephen Michael Conroy (ALP)",
+        "Scott Ryan (LIB)",
+        "Jacinta Collins (ALP)",
+        "James Paterson (LIB)",
+        "Gavin Marshall (ALP)",
+        "Derryn Hinch (DHJP)",
+        "Janet Rice (GRN)",
+        "Jane Hume (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "AF",
+          "name": "Liberal/The Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 1158800,
+          "pct": 33.11,
+          "quotas": 4.3,
+          "won": 5
+        },
+        {
+          "code": "D",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 1075658,
+          "pct": 30.73,
+          "quotas": 4.0,
+          "won": 4
+        },
+        {
+          "code": "AK",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 380499,
+          "pct": 10.87,
+          "quotas": 1.41,
+          "won": 2
+        },
+        {
+          "code": "A",
+          "name": "Derryn Hinch's Justice Party",
+          "party": "OTH",
+          "label": "Derryn Hinch's Justice",
+          "votes": 211733,
+          "pct": 6.05,
+          "quotas": 0.79,
+          "won": 1
+        },
+        {
+          "code": "Y",
+          "name": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 63528,
+          "pct": 1.81,
+          "quotas": 0.24,
+          "won": 0
+        },
+        {
+          "code": "C",
+          "name": "Animal Justice Party",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 60780,
+          "pct": 1.74,
+          "quotas": 0.23,
+          "won": 0
+        },
+        {
+          "code": "AH",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 55501,
+          "pct": 1.59,
+          "quotas": 0.21,
+          "won": 0
+        },
+        {
+          "code": "V",
+          "name": "Nick Xenophon Team",
+          "party": "CA",
+          "label": "Nick Xenophon Team",
+          "votes": 55118,
+          "pct": 1.57,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "AL",
+          "name": "Australian Sex Party",
+          "party": "OTH",
+          "label": "Sex Party",
+          "votes": 54128,
+          "pct": 1.55,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "O",
+          "name": "Family First Party",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 39747,
+          "pct": 1.14,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "AG",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 36669,
+          "pct": 1.05,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 308076,
+          "pct": 8.8,
+          "quotas": 1.14,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Queensland",
+      "seats": 12,
+      "formal": 2723166,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "George Brandis (LNP)",
+        "Murray Watt (ALP)",
+        "Pauline Hanson (ONP)",
+        "Matthew Canavan (LNP)",
+        "Anthony Chisholm (ALP)",
+        "James McGrath (LNP)",
+        "Claire Moore (ALP)",
+        "Ian Macdonald (LNP)",
+        "Larissa Waters (GRN)",
+        "Barry O'Sullivan (LNP)",
+        "Chris Ketter (ALP)",
+        "Malcolm Roberts (ONP)"
+      ],
+      "groups": [
+        {
+          "code": "G",
+          "name": "Liberal National Party of Queensland",
+          "party": "LNP",
+          "label": "LNP",
+          "votes": 960467,
+          "pct": 35.27,
+          "quotas": 4.59,
+          "won": 5
+        },
+        {
+          "code": "D",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 717524,
+          "pct": 26.35,
+          "quotas": 3.43,
+          "won": 4
+        },
+        {
+          "code": "X",
+          "name": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 250126,
+          "pct": 9.19,
+          "quotas": 1.19,
+          "won": 2
+        },
+        {
+          "code": "AK",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 188323,
+          "pct": 6.92,
+          "quotas": 0.9,
+          "won": 1
+        },
+        {
+          "code": "E",
+          "name": "Liberal Democrats",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 77601,
+          "pct": 2.85,
+          "quotas": 0.37,
+          "won": 0
+        },
+        {
+          "code": "L",
+          "name": "Nick Xenophon Team",
+          "party": "CA",
+          "label": "Nick Xenophon Team",
+          "votes": 55653,
+          "pct": 2.04,
+          "quotas": 0.27,
+          "won": 0
+        },
+        {
+          "code": "T",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 52453,
+          "pct": 1.93,
+          "quotas": 0.25,
+          "won": 0
+        },
+        {
+          "code": "I",
+          "name": "Katter's Australian Party",
+          "party": "KAP",
+          "label": "Katter's Australian",
+          "votes": 48807,
+          "pct": 1.79,
+          "quotas": 0.23,
+          "won": 0
+        },
+        {
+          "code": "AC",
+          "name": "Glenn Lazarus Team",
+          "party": "OTH",
+          "label": "Glenn Lazarus Team",
+          "votes": 45149,
+          "pct": 1.66,
+          "quotas": 0.22,
+          "won": 0
+        },
+        {
+          "code": "H",
+          "name": "Animal Justice Party",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 32306,
+          "pct": 1.19,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "V",
+          "name": "Australian Sex Party/Marijuana (HEMP) Party",
+          "party": "OTH",
+          "label": "Sex Party / HEMP",
+          "votes": 30157,
+          "pct": 1.11,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "Q",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 29571,
+          "pct": 1.09,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "N",
+          "name": "Australian Liberty Alliance",
+          "party": "OTH",
+          "label": "Australian Liberty Alliance",
+          "votes": 29392,
+          "pct": 1.08,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 205637,
+          "pct": 7.55,
+          "quotas": 0.98,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Western Australia",
+      "seats": 12,
+      "formal": 1366182,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Mathias Cormann (LIB)",
+        "Sue Lines (ALP)",
+        "Scott Ludlam (GRN)",
+        "Michaelia Cash (LIB)",
+        "Glenn Sterle (ALP)",
+        "Dean Smith (LIB)",
+        "Patrick Dodson (ALP)",
+        "Linda Reynolds (LIB)",
+        "Chris Back (LIB)",
+        "Louise Pratt (ALP)",
+        "Rodney Norman Culleton (ONP)",
+        "Rachel Siewert (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "X",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 525879,
+          "pct": 38.49,
+          "quotas": 5.0,
+          "won": 5
+        },
+        {
+          "code": "D",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 386113,
+          "pct": 28.26,
+          "quotas": 3.67,
+          "won": 4
+        },
+        {
+          "code": "J",
+          "name": "The Greens (WA)",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 143797,
+          "pct": 10.53,
+          "quotas": 1.37,
+          "won": 2
+        },
+        {
+          "code": "R",
+          "name": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 55026,
+          "pct": 4.03,
+          "quotas": 0.52,
+          "won": 1
+        },
+        {
+          "code": "F",
+          "name": "The Nationals",
+          "party": "NAT",
+          "label": "Nationals",
+          "votes": 34618,
+          "pct": 2.53,
+          "quotas": 0.33,
+          "won": 0
+        },
+        {
+          "code": "C",
+          "name": "Nick Xenophon Team",
+          "party": "CA",
+          "label": "Nick Xenophon Team",
+          "votes": 29656,
+          "pct": 2.17,
+          "quotas": 0.28,
+          "won": 0
+        },
+        {
+          "code": "B",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 25343,
+          "pct": 1.86,
+          "quotas": 0.24,
+          "won": 0
+        },
+        {
+          "code": "S",
+          "name": "Marijuana (HEMP) Party/Australian Sex Party",
+          "party": "OTH",
+          "label": "Sex Party / HEMP",
+          "votes": 25047,
+          "pct": 1.83,
+          "quotas": 0.24,
+          "won": 0
+        },
+        {
+          "code": "W",
+          "name": "Australian Christians",
+          "party": "OTH",
+          "label": "Australian Christians",
+          "votes": 22076,
+          "pct": 1.62,
+          "quotas": 0.21,
+          "won": 0
+        },
+        {
+          "code": "P",
+          "name": "Australian Liberty Alliance",
+          "party": "OTH",
+          "label": "Australian Liberty Alliance",
+          "votes": 15168,
+          "pct": 1.11,
+          "quotas": 0.14,
+          "won": 0
+        },
+        {
+          "code": "A",
+          "name": "Christian Democratic Party (Fred Nile Group)",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 13768,
+          "pct": 1.01,
+          "quotas": 0.13,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 89691,
+          "pct": 6.57,
+          "quotas": 0.85,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "South Australia",
+      "seats": 12,
+      "formal": 1061165,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Simon Birmingham (LIB)",
+        "Penny Wong (ALP)",
+        "Nick Xenophon (CA)",
+        "Cory Bernardi (LIB)",
+        "Don Farrell (ALP)",
+        "Stirling Griff (CA)",
+        "Anne Ruston (LIB)",
+        "Alex Gallacher (ALP)",
+        "David Fawcett (LIB)",
+        "Skye Kakoschke-Moore (CA)",
+        "Sarah Hanson-Young (GRN)",
+        "Bob Day (FFP)"
+      ],
+      "groups": [
+        {
+          "code": "H",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 345767,
+          "pct": 32.58,
+          "quotas": 4.24,
+          "won": 4
+        },
+        {
+          "code": "B",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 289902,
+          "pct": 27.32,
+          "quotas": 3.55,
+          "won": 3
+        },
+        {
+          "code": "F",
+          "name": "Nick Xenophon Team",
+          "party": "CA",
+          "label": "Nick Xenophon Team",
+          "votes": 230703,
+          "pct": 21.74,
+          "quotas": 2.83,
+          "won": 3
+        },
+        {
+          "code": "D",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 62329,
+          "pct": 5.87,
+          "quotas": 0.76,
+          "won": 1
+        },
+        {
+          "code": "O",
+          "name": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 31621,
+          "pct": 2.98,
+          "quotas": 0.39,
+          "won": 0
+        },
+        {
+          "code": "N",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 30464,
+          "pct": 2.87,
+          "quotas": 0.37,
+          "won": 1
+        },
+        {
+          "code": "R",
+          "name": "Marijuana (HEMP) Party/Australian Sex Party",
+          "party": "OTH",
+          "label": "Sex Party / HEMP",
+          "votes": 12091,
+          "pct": 1.14,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 58288,
+          "pct": 5.49,
+          "quotas": 0.71,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Tasmania",
+      "seats": 12,
+      "formal": 339159,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Eric Abetz (LIB)",
+        "Anne Urquhart (ALP)",
+        "Peter Whish-Wilson (GRN)",
+        "Jacqui Lambie (JLN)",
+        "Stephen Parry (LIB)",
+        "Helen Polley (ALP)",
+        "Jonathon Duniam (LIB)",
+        "Carol Brown (ALP)",
+        "David Bushby (LIB)",
+        "Lisa Singh (ALP)",
+        "Catryna Bilyk (ALP)",
+        "Nick McKim (GRN)"
+      ],
+      "groups": [
+        {
+          "code": "B",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 113935,
+          "pct": 33.59,
+          "quotas": 4.37,
+          "won": 5
+        },
+        {
+          "code": "F",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 110318,
+          "pct": 32.53,
+          "quotas": 4.23,
+          "won": 4
+        },
+        {
+          "code": "C",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 37840,
+          "pct": 11.16,
+          "quotas": 1.45,
+          "won": 2
+        },
+        {
+          "code": "M",
+          "name": "Jacqui Lambie Network",
+          "party": "JLN",
+          "label": "Jacqui Lambie Network",
+          "votes": 28146,
+          "pct": 8.3,
+          "quotas": 1.08,
+          "won": 1
+        },
+        {
+          "code": "I",
+          "name": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "label": "One Nation",
+          "votes": 8700,
+          "pct": 2.57,
+          "quotas": 0.33,
+          "won": 0
+        },
+        {
+          "code": "A",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 6692,
+          "pct": 1.97,
+          "quotas": 0.26,
+          "won": 0
+        },
+        {
+          "code": "E",
+          "name": "Nick Xenophon Team",
+          "party": "CA",
+          "label": "Nick Xenophon Team",
+          "votes": 5128,
+          "pct": 1.51,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "P",
+          "name": "Shooters, Fishers and Farmers",
+          "party": "SFF",
+          "label": "Shooters, Fishers and Farmers",
+          "votes": 4688,
+          "pct": 1.38,
+          "quotas": 0.18,
+          "won": 0
+        },
+        {
+          "code": "H",
+          "name": "Australian Sex Party/Marijuana (HEMP) Party",
+          "party": "OTH",
+          "label": "Sex Party / HEMP",
+          "votes": 4493,
+          "pct": 1.32,
+          "quotas": 0.17,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 19219,
+          "pct": 5.67,
+          "quotas": 0.74,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Australian Capital Territory",
+      "seats": 2,
+      "formal": 254767,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Katy Gallagher (ALP)",
+        "Zed Seselja (LIB)"
+      ],
+      "groups": [
+        {
+          "code": "C",
+          "name": "Australian Labor Party",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 96667,
+          "pct": 37.94,
+          "quotas": 1.14,
+          "won": 1
+        },
+        {
+          "code": "F",
+          "name": "Liberal",
+          "party": "LIB",
+          "label": "Liberal",
+          "votes": 84615,
+          "pct": 33.21,
+          "quotas": 1.0,
+          "won": 1
+        },
+        {
+          "code": "H",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 41006,
+          "pct": 16.1,
+          "quotas": 0.48,
+          "won": 0
+        },
+        {
+          "code": "J",
+          "name": "Australian Sex Party",
+          "party": "OTH",
+          "label": "Sex Party",
+          "votes": 10096,
+          "pct": 3.96,
+          "quotas": 0.12,
+          "won": 0
+        },
+        {
+          "code": "A",
+          "name": "Liberal Democratic Party",
+          "party": "OTH",
+          "label": "Liberal Democrats",
+          "votes": 7460,
+          "pct": 2.93,
+          "quotas": 0.09,
+          "won": 0
+        },
+        {
+          "code": "G",
+          "name": "Animal Justice Party",
+          "party": "OTH",
+          "label": "Animal Justice",
+          "votes": 4251,
+          "pct": 1.67,
+          "quotas": 0.05,
+          "won": 0
+        },
+        {
+          "code": "I",
+          "name": "Christian Democratic Party (Fred Nile Group)",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 3087,
+          "pct": 1.21,
+          "quotas": 0.04,
+          "won": 0
+        },
+        {
+          "code": "E",
+          "name": "Sustainable Australia",
+          "party": "OTH",
+          "label": "Sustainable Australia",
+          "votes": 2678,
+          "pct": 1.05,
+          "quotas": 0.03,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 4907,
+          "pct": 1.93,
+          "quotas": 0.06,
+          "won": 0
+        }
+      ]
+    },
+    {
+      "name": "Northern Territory",
+      "seats": 2,
+      "formal": 102027,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Malarndirri McCarthy (ALP)",
+        "Nigel Scullion (CLP)"
+      ],
+      "groups": [
+        {
+          "code": "F",
+          "name": "Australian Labor Party (Northern Territory) Branch",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 38197,
+          "pct": 37.44,
+          "quotas": 1.12,
+          "won": 1
+        },
+        {
+          "code": "E",
+          "name": "Country Liberals (NT)",
+          "party": "CLP",
+          "label": "Country Liberal",
+          "votes": 37156,
+          "pct": 36.42,
+          "quotas": 1.09,
+          "won": 1
+        },
+        {
+          "code": "D",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 11003,
+          "pct": 10.78,
+          "quotas": 0.32,
+          "won": 0
+        },
+        {
+          "code": "A",
+          "name": "Rise Up Australia Party",
+          "party": "OTH",
+          "label": "Rise Up Australia",
+          "votes": 6768,
+          "pct": 6.63,
+          "quotas": 0.2,
+          "won": 0
+        },
+        {
+          "code": "B",
+          "name": "Marijuana (HEMP) Party/Australian Sex Party",
+          "party": "OTH",
+          "label": "Sex Party / HEMP",
+          "votes": 4956,
+          "pct": 4.86,
+          "quotas": 0.15,
+          "won": 0
+        },
+        {
+          "code": "G",
+          "name": "Christian Democratic Party (Fred Nile Group)",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 1660,
+          "pct": 1.63,
+          "quotas": 0.05,
+          "won": 0
+        },
+        {
+          "code": "C",
+          "name": "Citizens Electoral Council of Australia",
+          "party": "OTH",
+          "label": "Citizens",
+          "votes": 1255,
+          "pct": 1.23,
+          "quotas": 0.04,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Ungrouped candidates",
+          "party": "IND",
+          "label": "Ungrouped",
+          "votes": 1032,
+          "pct": 1.01,
+          "quotas": 0.03,
+          "won": 0
+        }
+      ]
+    }
+  ]
+}

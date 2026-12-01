@@ -1,0 +1,181 @@
+{
+  "id": "nsw-2011",
+  "house": "Legislative Council",
+  "seats": 42,
+  "up": 21,
+  "final": true,
+  "updated": null,
+  "source": "NSW Electoral Commission (via Wikipedia; elected order from NSWEC VTR)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Results_of_the_2011_New_South_Wales_Legislative_Council_election",
+  "composition": [
+    {
+      "party": "COAL",
+      "label": "Liberal / Nationals",
+      "seats": 19
+    },
+    {
+      "party": "ALP",
+      "label": "Labor",
+      "seats": 14
+    },
+    {
+      "party": "GRN",
+      "label": "Greens",
+      "seats": 5
+    },
+    {
+      "party": "SFF",
+      "label": "Shooters and Fishers",
+      "seats": 2
+    },
+    {
+      "party": "OTH",
+      "label": "Christian Democrats",
+      "seats": 2
+    }
+  ],
+  "regions": [
+    {
+      "name": "New South Wales",
+      "seats": 21,
+      "formal": 4076024,
+      "counted": null,
+      "declared": true,
+      "elected": [
+        "Mike Gallacher (LIB)",
+        "Eric Roozendaal (ALP)",
+        "David Shoebridge (GRN)",
+        "Duncan Gay (NAT)",
+        "Greg Donnelly (ALP)",
+        "Jan Barham (GRN)",
+        "Greg Pearce (LIB)",
+        "Penny Sharpe (ALP)",
+        "David Clarke (LIB)",
+        "Peter Primrose (ALP)",
+        "Rick Colless (NAT)",
+        "Tony Kelly (ALP)",
+        "Scot MacDonald (LIB)",
+        "Catherine Cusack (LIB)",
+        "Natasha Maclaren-Jones (LIB)",
+        "Peter Phelps (LIB)",
+        "Niall Blair (NAT)",
+        "Robert Brown (SFF)",
+        "Paul Green (CDP)",
+        "Jeremy Buckingham (GRN)",
+        "Sarah Johnston (NAT)"
+      ],
+      "groups": [
+        {
+          "code": "A",
+          "name": "Liberal / Nationals",
+          "party": "COAL",
+          "label": "Liberal / Nationals",
+          "votes": 1943246,
+          "pct": 47.68,
+          "quotas": 10.49,
+          "won": 11
+        },
+        {
+          "code": "H",
+          "name": "Labor / Country Labor",
+          "party": "ALP",
+          "label": "Labor",
+          "votes": 967242,
+          "pct": 23.73,
+          "quotas": 5.22,
+          "won": 5
+        },
+        {
+          "code": "I",
+          "name": "The Greens",
+          "party": "GRN",
+          "label": "Greens",
+          "votes": 453125,
+          "pct": 11.12,
+          "quotas": 2.45,
+          "won": 3
+        },
+        {
+          "code": "P",
+          "name": "Shooters and Fishers",
+          "party": "SFF",
+          "label": "Shooters and Fishers",
+          "votes": 150741,
+          "pct": 3.7,
+          "quotas": 0.81,
+          "won": 1
+        },
+        {
+          "code": "F",
+          "name": "Christian Democratic Party (Fred Nile Group)",
+          "party": "OTH",
+          "label": "Christian Democrats",
+          "votes": 127233,
+          "pct": 3.12,
+          "quotas": 0.69,
+          "won": 1
+        },
+        {
+          "code": "J",
+          "name": "Pauline Hanson (independent group)",
+          "party": "IND",
+          "label": "Pauline Hanson",
+          "votes": 98043,
+          "pct": 2.41,
+          "quotas": 0.53,
+          "won": 0
+        },
+        {
+          "code": "G",
+          "name": "Family First",
+          "party": "OTH",
+          "label": "Family First",
+          "votes": 59640,
+          "pct": 1.46,
+          "quotas": 0.32,
+          "won": 0
+        },
+        {
+          "code": "O",
+          "name": "The Fishing Party",
+          "party": "OTH",
+          "label": "Fishing Party",
+          "votes": 54253,
+          "pct": 1.33,
+          "quotas": 0.29,
+          "won": 0
+        },
+        {
+          "code": "C",
+          "name": "John Hatton's Independent Team",
+          "party": "IND",
+          "label": "John Hatton",
+          "votes": 52514,
+          "pct": 1.29,
+          "quotas": 0.28,
+          "won": 0
+        },
+        {
+          "code": "B",
+          "name": "No Parking Meters Party",
+          "party": "OTH",
+          "label": "No Parking Meters",
+          "votes": 49429,
+          "pct": 1.21,
+          "quotas": 0.27,
+          "won": 0
+        },
+        {
+          "code": "",
+          "name": "Others",
+          "party": "OTH",
+          "label": "Others",
+          "votes": 120558,
+          "pct": 2.96,
+          "quotas": 0.65,
+          "won": 0
+        }
+      ]
+    }
+  ]
+}
