@@ -25,6 +25,7 @@ so it runs in CI without the large boundary downloads.
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -295,12 +296,13 @@ def main():
         print(f"economy: cash rate {doc['cashRate']['latest']}")
 
     (SITE / "manifest.json").write_text(json.dumps(manifest, indent=1))
-    (SITE.parent / "index.html").write_text(
-        "<!doctype html><meta charset=utf-8><title>VoteMap data</title>"
-        "<p>Data feed for the VoteMap app. See <a href=v1/manifest.json>v1/manifest.json</a>.</p>"
-        "<p>Results: Victorian Electoral Commission. Voting records: They Vote For You (OpenAustralia Foundation). "
-        "MP photos: Wikimedia Commons, each under its own free licence (credits in photos.json). "
-        "Videos: Australian Parliament House's YouTube channel.</p>")
+    # The public pages (home, support, privacy) live in web/ and sit at the site root beside v1/.
+    web = ROOT / "web"
+    if web.exists():
+        shutil.copytree(web, SITE.parent, dirs_exist_ok=True)
+    icon = ROOT / "docs-app-icon.png"
+    if icon.exists():
+        shutil.copyfile(icon, SITE.parent / "icon.png")
     print(f"wrote {SITE}")
 
 

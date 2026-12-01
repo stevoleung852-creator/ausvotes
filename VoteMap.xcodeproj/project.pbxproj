@@ -360,7 +360,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DATA_BASE_URL = "https://stevoleung852-creator.github.io/votemap/v1/";
+				DATA_BASE_URL = "https://stevoleung852-creator.github.io/ausvotes/v1/";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VoteMap/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = AusVotes;
@@ -387,7 +387,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DATA_BASE_URL = "https://stevoleung852-creator.github.io/votemap/v1/";
+				DATA_BASE_URL = "https://stevoleung852-creator.github.io/ausvotes/v1/";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VoteMap/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = AusVotes;

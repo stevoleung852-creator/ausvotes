@@ -736,7 +736,7 @@ private struct YouTubePlayer: UIViewRepresentable {
         allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></body></html>
         """
         // A real origin, so YouTube's embed accepts the request (it refuses players without a referrer).
-        web.loadHTMLString(html, baseURL: URL(string: "https://stevoleung852-creator.github.io/votemap/"))
+        web.loadHTMLString(html, baseURL: URL(string: "https://stevoleung852-creator.github.io/ausvotes/"))
     }
 
     func makeCoordinator() -> Coordinator { Coordinator() }
