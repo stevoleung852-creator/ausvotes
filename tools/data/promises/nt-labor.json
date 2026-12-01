@@ -1,0 +1,619 @@
+{
+  "_about": "Measurable promises and targets of the Northern Territory Labor government of Michael Gunner, Natasha Fyles and Eva Lawler (August 2016 to August 2024), checked against official figures to the end of its term. Each promise cites where it was made; each figure its official source.",
+  "id": "nt-labor",
+  "place": "nt",
+  "government": "Gunner–Fyles–Lawler",
+  "party": "ALP",
+  "from": "2016-08-31",
+  "to": "2024-08-28",
+  "promises": [
+    {
+      "id": "nt-police-120",
+      "title": "120 more police by August 2020",
+      "wording": "In last year's election we promised to honour the CLP's broken promise about delivering 120 extra Police. (Michael Gunner, January 2017)",
+      "made": "2016-08-27",
+      "election": 2016,
+      "deadline": "2020-06-30",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "ntSwornPolice",
+        "kind": "change",
+        "start": "2016-06-30",
+        "target": 120,
+        "unit": "officers",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Taken to the 2016 election; in January 2017 Gunner set out a four-year recruitment plan to lift police numbers by 120 'over the term', saying the increase should be reached by August 2020. Measured as full-time-equivalent sworn police (operational plus non-operational) at 30 June from the Report on Government Services, compared with June 2016, just before Labor took office. The 30 June 2020 figure is the last before the deadline. FTE counts are net of resignations and retirements, which is what an 'overall increase' means; the government's own count was of recruits (in October 2019 it said more than 80 of the 120 had been delivered and that 136 extra police would be employed counting a squad still in training). Sworn FTE fell in 2016-17, so the rise from June 2017 to June 2020 was 71. On this measure numbers were 126 above June 2016 by June 2024, so the net increase of 120 arrived about four years late."
+      },
+      "source": "Chief Minister Michael Gunner, media release 'Chief Minister will give police the numbers they need' (4 January 2017), Library & Archives NT",
+      "sourceUrl": "https://ntdl-territorystories.s3.amazonaws.com/ts/0d8/3195b1af-f164-4a8b-8d7b-81e97d2450d8/gunner-040117-chief_minister_will_give_police_the_numbers_they_need.pdf"
+    },
+    {
+      "id": "nt-population-1-4",
+      "title": "Population growth back to 1.4% a year",
+      "wording": "aims to return the Territory's population growth rate to the historical long-run average of 1.4%, from the recent low growth path of 0.6%.",
+      "made": "2018-08-22",
+      "election": null,
+      "deadline": "2028-06-30",
+      "category": "Other",
+      "measure": {
+        "series": "ntPopGrowth",
+        "kind": "level",
+        "start": "2018-08-22",
+        "target": 1.4,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Goal of the 2018-2028 Northern Territory Population Growth Strategy, launched by Michael Gunner in August 2018; no year was set for reaching 1.4%, so the strategy's end (mid-2028) is used as the deadline and the test is whether annual growth is at or above 1.4%. Measured with ABS estimated resident population, % change over the previous year, each quarter. Growth turned negative soon after the strategy started (-0.38% in the year to December 2018) and stayed under 1% until late 2021; it then ran above 1.4% from early 2022 to the end of 2023. In the year to June 2024, the last full quarter of Labor's term, it was 1.31%. ERP is revised after each Census, and recent quarters are preliminary."
+      },
+      "source": "Chief Minister Michael Gunner, media release 'Creating Territory Jobs: Growing our Population, Growing our Economy' (22 August 2018), Library & Archives NT",
+      "sourceUrl": "https://ntdl-territorystories.s3.amazonaws.com/ts/edf/7b4dcc6e-b88e-466e-97ae-6bb5c80a9edf/gunner-220818-creating_territory_jobs_growing_our_population_growing_our_economy.pdf"
+    },
+    {
+      "id": "nt-surplus-2027-28",
+      "title": "Budget back in surplus in 2027-28",
+      "wording": "Implementation of these measures will reduce Government expenditure by $11.2 billion over 10-years and see the budget return to surplus in 2027/28.",
+      "made": "2019-04-16",
+      "election": null,
+      "deadline": "2028-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "ntNfpsFiscalBalance",
+        "kind": "level",
+        "start": "2019-06-30",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Set in the Gunner government's response to the independent Plan for Budget Repair (Langoulant review), April 2019. The release does not name the measure; the review it responds to frames the return to surplus in terms of the non-financial public sector fiscal balance (the operating result less net capital spending, covering government agencies and Power and Water's businesses), so that is used. The deadline falls after Labor left office, so the app shows progress to August 2024: the fiscal balance was in deficit every year of the term, from $879m in 2018-19 to $1.24bn in 2023-24, the last full Labor year. The narrower general government operating balance did reach a $132m surplus in 2022-23, mainly on higher GST, before a $638m deficit in 2023-24. 2024-25 ($1.65bn deficit) was the CLP's first year."
+      },
+      "source": "Chief Minister Michael Gunner and Treasurer Nicole Manison, media release 'Government Releases Plan to Fix the Budget' (16 April 2019), Library & Archives NT",
+      "sourceUrl": "https://ntdl-territorystories.s3.amazonaws.com/ts/677/e6db7646-b512-4a1b-8ce9-7cf098a83677/gunner_manison-160419-government_releases_plan_to_fix_the_budget.pdf"
+    },
+    {
+      "id": "nt-economy-40bn-2030",
+      "title": "A $40 billion economy by 2030",
+      "wording": "The Northern Territory Government has an ambitious goal of a $40B economy by 2030 (Territory Economic Reconstruction Commission final report)",
+      "made": "2020-12-01",
+      "election": null,
+      "deadline": "2030-06-30",
+      "category": "Jobs and wages",
+      "measure": {
+        "series": "ntGspNominal",
+        "kind": "level",
+        "start": "2020-06-30",
+        "target": 40000,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Goal adopted by the Gunner government for its post-COVID Territory Economic Reconstruction Commission, whose final report came out in December 2020; the Fyles government repeated it in its 2022 outcomes report. The report put the economy at $26B in 2019-20 and said reaching $40B needs average GSP growth of 3.9% a year; it did not say whether in today's dollars or after inflation. Measured as ABS gross state product in current prices (financial years), which counts inflation and gas and mineral prices as growth and so is the easier reading: $26.8bn in 2019-20, $33.9bn in 2023-24 (the last full Labor year) and $37.2bn in 2025-26. After inflation (chain volume measures) the economy grew only about 0.5% between 2019-20 and 2023-24. The Commission's own modelling expected $35.2B by 2030. ABS revises state accounts each year."
+      },
+      "source": "Territory Economic Reconstruction Commission, A step change to win investment and create jobs: Final Report (December 2020), Library & Archives NT",
+      "sourceUrl": "https://ntdl-territorystories.s3.amazonaws.com/ts/6ba/652276e2-b8d3-46d5-93e9-e36648d516ba/terc-final-report.pdf"
+    },
+    {
+      "id": "nt-jobs-166k-2030",
+      "title": "166,000 Territorians in work by 2030",
+      "wording": "In order for the Territory to meet a $40 billion economy by 2030, it will require a workforce of 166,000 people (Two-year Outcomes Report)",
+      "made": "2020-12-01",
+      "election": null,
+      "deadline": "2030-06-30",
+      "category": "Jobs and wages",
+      "measure": {
+        "series": "ntEmployedTrend",
+        "kind": "level",
+        "start": "2020-12-31",
+        "target": 166000,
+        "unit": "people",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Jobs target that goes with the $40 billion goal: the Territory Economic Reconstruction Commission (December 2020) put jobs at around 132,000 in 2020 against a target of 166,000 by 2030, and the Fyles government's Two-year Outcomes Report repeated it. Measured as ABS Labour Force employed persons living in the NT (trend, sampled at the end of each quarter), which counts people in work rather than jobs and can differ from the workforce figure the government used. Employment rose from 132,400 in December 2020 to 142,700 in June 2024 (the last quarter of Labor's term), under a third of the increase needed. Trend estimates are revised as new months come in."
+      },
+      "source": "NT Government, Territory Economic Reconstruction: Two-year Outcomes Report (2022), Library & Archives NT",
+      "sourceUrl": "https://ntdl-territorystories.s3.amazonaws.com/ts/dd7/8017bc71-5b2e-4eec-8a5b-9be07af64dd7/territory-economic-reconstruction-2-year-outcomes-report.pdf"
+    }
+  ],
+  "series": {
+    "ntSwornPolice": {
+      "title": "NT sworn police (FTE)",
+      "unit": "officers",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Productivity Commission, Report on Government Services 2026, Part C Section 6 Police services, Table 6A.2 (police staffing)",
+      "url": "https://assets.pc.gov.au/2026-06/rogs-202606-partc-section6-police-services-dataset.csv",
+      "notes": "Full-time-equivalent sworn police staff at 30 June, Northern Territory: operational sworn plus non-operational sworn (e.g. 2015-16: 1,183 + 5; 2019-20: 1,218 + 4; 2023-24: 1,302 + 12). Excludes civilian staff, police auxiliaries and Aboriginal community police officers ('other' operational staff). Date = 30 June.",
+      "points": [
+        [
+          "2016-06-30",
+          1188
+        ],
+        [
+          "2017-06-30",
+          1151
+        ],
+        [
+          "2018-06-30",
+          1233
+        ],
+        [
+          "2019-06-30",
+          1217
+        ],
+        [
+          "2020-06-30",
+          1222
+        ],
+        [
+          "2021-06-30",
+          1265
+        ],
+        [
+          "2022-06-30",
+          1247
+        ],
+        [
+          "2023-06-30",
+          1276
+        ],
+        [
+          "2024-06-30",
+          1314
+        ],
+        [
+          "2025-06-30",
+          1404
+        ]
+      ]
+    },
+    "ntPopGrowth": {
+      "title": "NT population growth",
+      "unit": "%",
+      "freq": "Q",
+      "decimals": 2,
+      "source": "ABS, National, state and territory population (quarterly estimated resident population, ERP_Q), ERP percentage change over previous year, Northern Territory",
+      "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_Q,1.0.0/..TOT.7.Q?startPeriod=2014-Q1&format=csvfilewithlabels",
+      "notes": "Estimated resident population of the NT, % change on the same quarter a year earlier, as published by the ABS (not calculated here). Date = end of quarter. Latest ABS revision as downloaded December 2026; recent quarters are preliminary.",
+      "points": [
+        [
+          "2015-03-31",
+          0.11
+        ],
+        [
+          "2015-06-30",
+          0.74
+        ],
+        [
+          "2015-09-30",
+          0.56
+        ],
+        [
+          "2015-12-31",
+          0.55
+        ],
+        [
+          "2016-03-31",
+          0.65
+        ],
+        [
+          "2016-06-30",
+          0.4
+        ],
+        [
+          "2016-09-30",
+          0.77
+        ],
+        [
+          "2016-12-31",
+          0.81
+        ],
+        [
+          "2017-03-31",
+          0.66
+        ],
+        [
+          "2017-06-30",
+          0.71
+        ],
+        [
+          "2017-09-30",
+          0.43
+        ],
+        [
+          "2017-12-31",
+          0.32
+        ],
+        [
+          "2018-03-31",
+          0.18
+        ],
+        [
+          "2018-06-30",
+          -0.13
+        ],
+        [
+          "2018-09-30",
+          -0.21
+        ],
+        [
+          "2018-12-31",
+          -0.38
+        ],
+        [
+          "2019-03-31",
+          -0.27
+        ],
+        [
+          "2019-06-30",
+          -0.22
+        ],
+        [
+          "2019-09-30",
+          -0.13
+        ],
+        [
+          "2019-12-31",
+          0.12
+        ],
+        [
+          "2020-03-31",
+          0.39
+        ],
+        [
+          "2020-06-30",
+          0.35
+        ],
+        [
+          "2020-09-30",
+          0.44
+        ],
+        [
+          "2020-12-31",
+          0.65
+        ],
+        [
+          "2021-03-31",
+          0.49
+        ],
+        [
+          "2021-06-30",
+          0.29
+        ],
+        [
+          "2021-09-30",
+          0.69
+        ],
+        [
+          "2021-12-31",
+          1.08
+        ],
+        [
+          "2022-03-31",
+          1.58
+        ],
+        [
+          "2022-06-30",
+          1.99
+        ],
+        [
+          "2022-09-30",
+          1.98
+        ],
+        [
+          "2022-12-31",
+          1.91
+        ],
+        [
+          "2023-03-31",
+          1.73
+        ],
+        [
+          "2023-06-30",
+          1.74
+        ],
+        [
+          "2023-09-30",
+          1.63
+        ],
+        [
+          "2023-12-31",
+          1.51
+        ],
+        [
+          "2024-03-31",
+          1.37
+        ],
+        [
+          "2024-06-30",
+          1.31
+        ],
+        [
+          "2024-09-30",
+          1.35
+        ],
+        [
+          "2024-12-31",
+          1.6
+        ],
+        [
+          "2025-03-31",
+          1.91
+        ],
+        [
+          "2025-06-30",
+          1.95
+        ],
+        [
+          "2025-09-30",
+          1.93
+        ],
+        [
+          "2025-12-31",
+          1.68
+        ],
+        [
+          "2026-03-31",
+          1.5
+        ]
+      ]
+    },
+    "ntNfpsFiscalBalance": {
+      "title": "NT fiscal balance (non-financial public sector)",
+      "unit": "$m",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "NT Treasurer's Annual Financial Reports 2015-16 to 2024-25, Table 1 key fiscal aggregates (non-financial public sector fiscal balance outcome)",
+      "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/4d3/ebf96609-f04c-4356-905a-efdc8a0164d3/tabled%20paper%20465%20-%20treasurer%27s%20annual%20financial%20report%202024%E2%80%9325.pdf",
+      "notes": "Fiscal balance of the non-financial public sector ($m, surplus positive), date = 30 June. Each year uses the latest restated outcome: 2014-15 from the 2015-16 report (https://ntdl-territorystories.s3.amazonaws.com/ts/6d2/84de64fc-4178-4c5a-9fba-0f172cdb46d2/treasurer_s_annual_financial_report_2015-2016.pdf); 2015-16 (restated from -78) from the 2016-17 report (https://ntdl-territorystories.s3.amazonaws.com/ts/720/ecf3a04a-86a2-47d4-942d-5497f7aec720/457%20-%20treasurer%27s%20annual%20financial%20report%2C%202016-2017.pdf); 2016-17 from the 2017-18 report (https://ntdl-territorystories.s3.amazonaws.com/ts/77f/ff439583-83dd-4f1c-927d-e688a745677f/899%20-%20treasurer%27s%20annual%20financial%20report%202017-2018.pdf); 2017-18 from the 2018-19 report (https://ntdl-territorystories.s3.amazonaws.com/ts/882/2e7a2115-c4cd-4ee2-aa46-cddca902f882/1407%20-%20treasurer%27s%20annual%20financial%20report%202018-2019.pdf); 2018-19 (restated from -875) from the 2019-20 report (https://ntdl-territorystories.s3.amazonaws.com/ts/1fb/6f4183ea-3624-4dc7-b4c7-10bed95a11fb/82%20-%202019-2020%20treasurer%27s%20annual%20financial%20report.pdf); 2019-20 (restated from -821) from the 2020-21 report (https://ntdl-territorystories.s3.amazonaws.com/ts/118/ce78f464-9ae0-4cf7-9b69-0022f041b118/tabled%20paper%20373%20-%202020-2021%20treasurer%27s%20annual%20financial%20report%20.pdf); 2020-21 (restated from -1,127) from the 2021-22 report (https://ntdl-territorystories.s3.amazonaws.com/ts/277/685a7fcf-0c6a-4afa-a9e4-ed0057725277/tabled%20paper%20702%20-%20treasurer%27s%20annual%20financial%20report%202021%E2%80%932022.pdf); 2021-22 (restated from -330) from the 2022-23 report (https://ntdl-territorystories.s3.amazonaws.com/ts/2e5/516a04c3-b054-4ba4-a0fc-c58d4ba732e5/tabled%20paper%201015%20-%20treasurer%27s%20annual%20financial%20report%202022%E2%80%932023.pdf); 2022-23 from the 2023-24 report (https://ntdl-territorystories.s3.amazonaws.com/ts/584/4880098a-efea-4fb2-9896-f69124a03584/tabled%20paper%2053%20-%20treasurer%27s%20annual%20financial%20report%202023-24.pdf); 2023-24 and 2024-25 from the 2024-25 report (url above). From 2019-20 the figures include the AASB 16 lease standard, which the 2018-19 report notes took effect from 2019-20.",
+      "points": [
+        [
+          "2015-06-30",
+          286
+        ],
+        [
+          "2016-06-30",
+          -114
+        ],
+        [
+          "2017-06-30",
+          -548
+        ],
+        [
+          "2018-06-30",
+          -790
+        ],
+        [
+          "2019-06-30",
+          -879
+        ],
+        [
+          "2020-06-30",
+          -819
+        ],
+        [
+          "2021-06-30",
+          -1126
+        ],
+        [
+          "2022-06-30",
+          -364
+        ],
+        [
+          "2023-06-30",
+          -454
+        ],
+        [
+          "2024-06-30",
+          -1236
+        ],
+        [
+          "2025-06-30",
+          -1654
+        ]
+      ]
+    },
+    "ntGspNominal": {
+      "title": "NT gross state product (current prices)",
+      "unit": "$m",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "ABS, Australian National Accounts: State Accounts 2025-26, Table 1 (5220001), Northern Territory gross state product, current prices (A2336326C)",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-state-accounts/2025-26-financial-year/5220001_Annual_Gross_State_Product_All_States.xlsx",
+      "notes": "NT gross state product in current prices, $ million, by financial year (date = 30 June), as revised in the 2025-26 release. Chain volume measures (same table, A2336352J, 2024-25 prices): 2019-20 $34,501m, 2023-24 $34,678m, 2025-26 $36,527m.",
+      "points": [
+        [
+          "2015-06-30",
+          22489
+        ],
+        [
+          "2016-06-30",
+          22397
+        ],
+        [
+          "2017-06-30",
+          23432
+        ],
+        [
+          "2018-06-30",
+          24243
+        ],
+        [
+          "2019-06-30",
+          25381
+        ],
+        [
+          "2020-06-30",
+          26849
+        ],
+        [
+          "2021-06-30",
+          25386
+        ],
+        [
+          "2022-06-30",
+          32303
+        ],
+        [
+          "2023-06-30",
+          33141
+        ],
+        [
+          "2024-06-30",
+          33916
+        ],
+        [
+          "2025-06-30",
+          35398
+        ],
+        [
+          "2026-06-30",
+          37249
+        ]
+      ]
+    },
+    "ntEmployedTrend": {
+      "title": "People in work in the NT",
+      "unit": "thousand people",
+      "freq": "Q",
+      "decimals": 1,
+      "source": "ABS, Labour Force, Australia (LF), employed persons, Northern Territory, trend",
+      "url": "https://data.api.abs.gov.au/rest/data/ABS,LF,1.0.0/M3.3.1599.30.7.M?startPeriod=2019-03&format=csvfilewithlabels",
+      "notes": "Employed persons aged 15+ living in the NT, trend series, thousands, taken at the last month of each quarter (March, June, September, December), rounded to one decimal. Date = end of that month. Trend estimates are revised each month; values as downloaded December 2026 (latest month October 2026).",
+      "points": [
+        [
+          "2019-03-31",
+          130.3
+        ],
+        [
+          "2019-06-30",
+          129.9
+        ],
+        [
+          "2019-09-30",
+          130.9
+        ],
+        [
+          "2019-12-31",
+          131.1
+        ],
+        [
+          "2020-03-31",
+          129.9
+        ],
+        [
+          "2020-06-30",
+          130.1
+        ],
+        [
+          "2020-09-30",
+          131.4
+        ],
+        [
+          "2020-12-31",
+          132.4
+        ],
+        [
+          "2021-03-31",
+          132.9
+        ],
+        [
+          "2021-06-30",
+          132.1
+        ],
+        [
+          "2021-09-30",
+          132.6
+        ],
+        [
+          "2021-12-31",
+          133.1
+        ],
+        [
+          "2022-03-31",
+          133.4
+        ],
+        [
+          "2022-06-30",
+          135.9
+        ],
+        [
+          "2022-09-30",
+          137.5
+        ],
+        [
+          "2022-12-31",
+          137.9
+        ],
+        [
+          "2023-03-31",
+          139.4
+        ],
+        [
+          "2023-06-30",
+          139.5
+        ],
+        [
+          "2023-09-30",
+          139.4
+        ],
+        [
+          "2023-12-31",
+          141.7
+        ],
+        [
+          "2024-03-31",
+          142.8
+        ],
+        [
+          "2024-06-30",
+          142.7
+        ],
+        [
+          "2024-09-30",
+          142.9
+        ],
+        [
+          "2024-12-31",
+          143.6
+        ],
+        [
+          "2025-03-31",
+          145.0
+        ],
+        [
+          "2025-06-30",
+          145.3
+        ],
+        [
+          "2025-09-30",
+          145.7
+        ],
+        [
+          "2025-12-31",
+          146.9
+        ],
+        [
+          "2026-03-31",
+          147.6
+        ],
+        [
+          "2026-06-30",
+          146.9
+        ],
+        [
+          "2026-09-30",
+          145.4
+        ]
+      ]
+    }
+  }
+}

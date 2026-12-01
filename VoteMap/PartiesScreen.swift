@@ -17,7 +17,7 @@ struct PartiesScreen: View {
                 } header: {
                     Text("Read each party's own policies")
                 } footer: {
-                    Text("Links open the party's official website. Seats are from the 2025 federal election; members are current federal MPs and senators.")
+                    Text("The globe opens the party's official website and the page icon its policies. \"In Parliament now\" counts current federal MPs and senators; House seats are from the 2025 federal election.")
                 }
 
                 Section {
@@ -43,49 +43,59 @@ struct PartiesScreen: View {
     }
 }
 
+/// One party: a badge in its colour, its name and seats, and round buttons for its website and policies.
 private struct PartyRow: View {
     let party: Party
     let house: Int
     let members: Int
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 10) {
-                RoundedRectangle(cornerRadius: 3).fill(party.color).frame(width: 6, height: 34)
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(party.name).font(.headline)
-                    Text(detail).font(.caption).foregroundStyle(.secondary)
-                }
-                Spacer()
+        HStack(spacing: 12) {
+            Text(party.rawValue)
+                .font(.system(.footnote, design: .rounded).weight(.heavy))
+                .minimumScaleFactor(0.6).lineLimit(1)
+                .foregroundStyle(.white)
+                .padding(.horizontal, 4)
+                .frame(width: 46, height: 46)
+                .background(party.color.gradient, in: .rect(cornerRadius: 12))
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(party.name).font(.headline)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(detail).font(.caption).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
-            HStack(spacing: 10) {
+            .frame(maxWidth: .infinity, alignment: .leading)
+            HStack(spacing: 8) {
                 if let url = party.website {
-                    Link(destination: url) {
-                        Label("Website", systemImage: "globe")
-                    }
-                    .buttonStyle(.borderedProminent)
+                    linkButton(url, symbol: "globe", label: "\(party.name) website")
                 }
                 if let url = party.policiesPage {
-                    Link(destination: url) {
-                        Label("Policies", systemImage: "doc.text")
-                    }
-                    .buttonStyle(.borderedProminent)
-                }
-                if party.website == nil {
-                    Text("No official website found").font(.caption).foregroundStyle(Color.secondary)
+                    linkButton(url, symbol: "doc.text", label: "\(party.name) policies")
                 }
             }
-            .font(.subheadline.weight(.semibold))
-            .tint(party.color)
-            .foregroundStyle(.white)
         }
         .padding(.vertical, 4)
+        .accessibilityElement(children: .contain)
+    }
+
+    private func linkButton(_ url: URL, symbol: String, label: String) -> some View {
+        Link(destination: url) {
+            Image(systemName: symbol)
+                .font(.body.weight(.semibold))
+                .foregroundStyle(party.color)
+                .frame(width: 40, height: 40)
+                .background(party.color.opacity(0.16), in: .circle)
+        }
+        .buttonStyle(.borderless)
+        .accessibilityLabel(label)
     }
 
     private var detail: String {
         var parts: [String] = []
-        if house > 0 { parts.append("\(house) House \(house == 1 ? "seat" : "seats") in 2025") }
         if members > 0 { parts.append("\(members) in Parliament now") }
+        if house > 0 { parts.append("won \(house) House \(house == 1 ? "seat" : "seats") in 2025") }
+        if party.website == nil { parts.append("no official website found") }
         return parts.isEmpty ? "No federal MPs" : parts.joined(separator: " · ")
     }
 }

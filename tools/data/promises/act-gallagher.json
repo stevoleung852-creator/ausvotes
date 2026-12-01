@@ -1,0 +1,252 @@
+{
+  "_about": "Measurable promises and targets of the ACT Labor government of Katy Gallagher (May 2011 to December 2014), checked against official figures to the end of its term. Each promise cites where it was made; each figure its official source.",
+  "id": "act-gallagher",
+  "place": "act",
+  "government": "Gallagher",
+  "party": "ALP",
+  "from": "2011-05-16",
+  "to": "2014-12-11",
+  "promises": [
+    {
+      "id": "act-surplus-2013-14",
+      "title": "Budget back in surplus in 2013-14",
+      "wording": "The 2011-12 Budget forecasts a return to surplus in 2013-14 as planned. (2011-12 Budget Outlook)",
+      "made": "2011-05-03",
+      "election": null,
+      "deadline": "2014-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "actHnobHistory",
+        "kind": "level",
+        "start": "2011-06-30",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Gallagher's last budget as Treasurer, presented on 3 May 2011, two weeks before she became Chief Minister; her government carried the target (first set in the 2010-11 Budget). The budget forecast a headline net operating surplus of $1.6m in 2013-14. The ACT's own measure is the headline net operating balance (the UPF net operating balance with superannuation returns smoothed); figures are as now published in the 2026-27 Budget Outlook history table. The budget had small surpluses in 2010-11 and 2011-12 but went to a $273.8m deficit in 2012-13, and the 2012-13 Budget abandoned 2013-14 in favour of 2015-16. 2013-14 ended in a $187.8m deficit."
+      },
+      "source": "ACT Budget 2011-12, Budget Paper 3, Chapter 1 Budget Outlook",
+      "sourceUrl": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/399225/01outloo.pdf"
+    },
+    {
+      "id": "act-surplus-2015-16",
+      "title": "Budget back in surplus in 2015-16",
+      "wording": "A forecast return to surplus in 2015-16, returning to the original target set in the 2009-10 Budget (2012-13 Budget Outlook)",
+      "made": "2012-06-05",
+      "election": null,
+      "deadline": "2016-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "actHnobHistory",
+        "kind": "level",
+        "start": "2012-06-30",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Set in the 2012-13 Budget (5 June 2012, Treasurer Andrew Barr), four months before the October 2012 election, after weaker revenue pushed the 2013-14 target back; the 2013-14 Budget kept it, forecasting a $29.3m surplus in 2015-16. Measured on the ACT's headline net operating balance as now published in the 2026-27 Budget Outlook history table. The deadline fell after Gallagher left for the Senate, so the app shows progress to December 2014: deficits of $273.8m in 2012-13 and $187.8m in 2013-14. The Barr government's 2015-16 Budget moved the surplus target to 2018-19, and 2015-16 ended in a $173.7m deficit."
+      },
+      "source": "ACT Budget 2012-13, Budget Paper 3, Chapter 1.1 Budget Outlook",
+      "sourceUrl": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0007/398734/01_1budgetoutlook.pdf"
+    },
+    {
+      "id": "act-renewable-90-2020",
+      "title": "90% renewable electricity by 2020",
+      "wording": "The Climate Change and Greenhouse Gas Reduction (Renewable Energy Targets) Determination 2013 (No 1), providing for a 90% renewable energy target (Minister's report)",
+      "made": "2013-11-05",
+      "election": null,
+      "deadline": "2020-06-30",
+      "category": "Energy",
+      "measure": {
+        "series": "actRenewableShareHistory",
+        "kind": "level",
+        "start": "2013-11-05",
+        "target": 90,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Target of the Gallagher government's climate action plan (AP2, 2012), made legal by a determination that took effect on 5 November 2013: 90% of electricity used in the ACT to come from renewable sources by 2020. Measured as the renewable share of ACT electricity consumption by financial year, which counts the national Renewable Energy Target share and GreenPower purchases as well as the ACT's own contracted wind and solar farms. When Gallagher left office the latest figure was 19.5% (2013-14); the large wind and solar auctions she started delivered from 2016-17. The Barr government raised the target to 100% in 2016 and the independent inventory says it has been met since 1 January 2020, so the 90% goal was reached on time. Figures before 2019-20 come from ministerial reports and mix supply and consumption bases slightly; 2012-13, 2014-15 and 2017-18 to 2023-24 are omitted rather than taken from other bases."
+      },
+      "source": "ACT Minister for the Environment, Minister's Annual Report 2014 under the Climate Change and Greenhouse Gas Reduction Act 2010",
+      "sourceUrl": "https://www.climatechoices.act.gov.au/__data/assets/pdf_file/0011/671627/Ministers-Annual-Report-2014.pdf"
+    },
+    {
+      "id": "act-ed-4hr-2013",
+      "title": "65% of ED patients out within 4 hours in 2013",
+      "wording": "The ACT 2013 target required that 65% of all patients within the year who present to an ED leave the ED within four hours. (ACT Health)",
+      "made": "2011-07-31",
+      "election": null,
+      "deadline": "2013-12-31",
+      "category": "Health",
+      "measure": {
+        "series": "actNeat",
+        "kind": "level",
+        "start": "2011-07-31",
+        "target": 65,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Interim National Emergency Access Target under the National Partnership Agreement on Improving Public Hospital Services, which Gallagher signed as Chief Minister in July 2011 (90% of ED patients admitted, referred or discharged within four hours by 2015, phased in by calendar year). The agreement as signed set 73% for the ACT in 2013; ACT Health reported against a 65% target, so the lower figure is used. Measured as the share of ACT public hospital ED presentations with a stay of four hours or less over the calendar year: 56.7% in 2012 (AIHW, against a 64% target) and 59% in 2013 (ACT Health quarterly report). The 2009-10 baseline (55.8%, financial year) is shown for context. The Commonwealth ended the agreement in 2014, so later calendar-year NEAT results were not reported; ACT Health reported 63% for January to June 2014."
+      },
+      "source": "ACT Health, ACT Public Health Services Quarterly Performance Report, March 2014",
+      "sourceUrl": "https://www.act.gov.au/__data/assets/pdf_file/0005/2382989/Quarterly-Report-Q3_2014.pdf"
+    },
+    {
+      "id": "act-surgery-cat2-2013",
+      "title": "66% of semi-urgent surgery on time in 2013",
+      "wording": "(paraphrase) Under the national hospital agreement, 66% of ACT semi-urgent (category 2) elective surgery patients to be treated within 90 days in 2013.",
+      "made": "2011-07-31",
+      "election": null,
+      "deadline": "2013-12-31",
+      "category": "Health",
+      "measure": {
+        "series": "actNestCat2",
+        "kind": "level",
+        "start": "2011-07-31",
+        "target": 66,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Interim National Elective Surgery Target for category 2 (semi-urgent, surgery within 90 days) under the same national partnership agreement Gallagher signed in July 2011; targets rose each calendar year towards 100% on time. Measured as the share of ACT public hospital category 2 elective surgery patients treated within 90 days over the calendar year: 57.3% in 2012 (AIHW, against a 55% target, met) and 65.7% in 2013 (ACT Health, against 66%, missed by 0.3 points). ACT Health reported the ACT met all of its 2012 elective surgery targets and eight of nine in 2013; for January to June 2014 category 2 was 74% against a 2014 target of 78%. The 66% figure is taken from ACT Health's report of the result, as no separate statement setting the 2013 interim target was found."
+      },
+      "source": "ACT Health, ACT Public Health Services Quarterly Performance Report, June 2014",
+      "sourceUrl": "https://www.act.gov.au/__data/assets/pdf_file/0007/2382991/Quarterly-Report-Q4_2014.pdf"
+    }
+  ],
+  "series": {
+    "actHnobHistory": {
+      "title": "ACT headline net operating balance",
+      "unit": "$m",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "ACT Treasury, 2026-27 Budget Outlook (Budget Paper 3), Appendix F Table F.1 General Government Sector - Key Aggregates History",
+      "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf",
+      "notes": "General government sector headline net operating balance ($m, surplus positive) by financial year, actual outcomes as restated in Table F.1 of the 2026-27 Budget Outlook; date = 30 June. Same source as the Barr government file's actHnob series. At the time the 2011-12 Budget forecast -$36.9m for 2011-12, -$23.9m for 2012-13 and +$1.6m for 2013-14.",
+      "points": [
+        [
+          "2009-06-30",
+          -26.5
+        ],
+        [
+          "2010-06-30",
+          147.9
+        ],
+        [
+          "2011-06-30",
+          22.9
+        ],
+        [
+          "2012-06-30",
+          43.8
+        ],
+        [
+          "2013-06-30",
+          -273.8
+        ],
+        [
+          "2014-06-30",
+          -187.8
+        ],
+        [
+          "2015-06-30",
+          -479.3
+        ],
+        [
+          "2016-06-30",
+          -173.7
+        ],
+        [
+          "2017-06-30",
+          -26.7
+        ]
+      ]
+    },
+    "actRenewableShareHistory": {
+      "title": "ACT renewable electricity share",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "ACT Minister for the Environment, Minister's Annual Report 2015 (Climate Change and Greenhouse Gas Reduction Act 2010); ACT Legislative Assembly Hansard, 30 November 2017; ACT Greenhouse Gas Inventory 2024-25",
+      "url": "https://www.climatechoices.act.gov.au/__data/assets/pdf_file/0007/796462/Ministers-Annual-Report-2015.pdf",
+      "notes": "Share of ACT electricity consumption from renewable sources by financial year (date = 30 June). 2010-11 (14.2%) and 2011-12 (16.9%) from the 2011-12 ACT Greenhouse Gas Inventory and 2013-14 (19.5%) from the interim 2012-13/2013-14 inventory, both as reported in the Minister's Annual Report 2015 (url above). 2015-16 (20.8%) and 2016-17 (32.3%) from a ministerial statement on renewable electricity supply, https://www.hansard.act.gov.au/hansard/9th-assembly/2017/HTML/week14/5435.htm. 2024-25 (100%) from the ACT Greenhouse Gas Inventory 2024-25, which says the ACT has kept a 100% renewable electricity supply since 1 January 2020, https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/2998798/List_ACT-Greenhouse-Gas-Inventory-Report-for-2024-25.pdf. Other years are omitted rather than mixed from other bases.",
+      "points": [
+        [
+          "2011-06-30",
+          14.2
+        ],
+        [
+          "2012-06-30",
+          16.9
+        ],
+        [
+          "2014-06-30",
+          19.5
+        ],
+        [
+          "2016-06-30",
+          20.8
+        ],
+        [
+          "2017-06-30",
+          32.3
+        ],
+        [
+          "2025-06-30",
+          100.0
+        ]
+      ]
+    },
+    "actNeat": {
+      "title": "ACT ED patients out within 4 hours (calendar year)",
+      "unit": "%",
+      "freq": "Y",
+      "decimals": 1,
+      "source": "AIHW, Australian hospital statistics: national emergency access and elective surgery targets 2012, Table 2.1; ACT Health Quarterly Performance Report, March 2014; NPA on Improving Public Hospital Services, Table C5 (baseline)",
+      "url": "https://www.aihw.gov.au/getmedia/e501c9e3-3370-401c-9008-0c004b575218/15468.pdf",
+      "notes": "Share of ACT public hospital emergency department presentations with a length of stay of four hours or less (NEAT measure). 2012 calendar year (56.7%) from AIHW Table 2.1 (url above), date = 31 December 2012. 2013 calendar year (59%) from ACT Health's March 2014 quarterly report, https://www.act.gov.au/__data/assets/pdf_file/0005/2382989/Quarterly-Report-Q3_2014.pdf, date = 31 December 2013. The 2009-10 baseline (55.8%, financial year, date = 30 June 2010) is from Table C5 of the agreement, https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2021-01/nhra_np_improving_public_hospital_services.pdf.",
+      "points": [
+        [
+          "2010-06-30",
+          55.8
+        ],
+        [
+          "2012-12-31",
+          56.7
+        ],
+        [
+          "2013-12-31",
+          59.0
+        ]
+      ]
+    },
+    "actNestCat2": {
+      "title": "ACT semi-urgent elective surgery on time (calendar year)",
+      "unit": "%",
+      "freq": "Y",
+      "decimals": 1,
+      "source": "AIHW, Australian hospital statistics: national emergency access and elective surgery targets 2012, Table 3.1g; ACT Health Quarterly Performance Report, June 2014",
+      "url": "https://www.aihw.gov.au/getmedia/e501c9e3-3370-401c-9008-0c004b575218/15468.pdf",
+      "notes": "Share of category 2 (semi-urgent) elective surgery patients in ACT public hospitals treated within the clinically recommended 90 days, calendar year (date = 31 December). 2012 (57.3%, target 55%) from AIHW Table 3.1g (url above); 2013 (65.7%, target 66%) from ACT Health's June 2014 quarterly report, https://www.act.gov.au/__data/assets/pdf_file/0007/2382991/Quarterly-Report-Q4_2014.pdf.",
+      "points": [
+        [
+          "2012-12-31",
+          57.3
+        ],
+        [
+          "2013-12-31",
+          65.7
+        ]
+      ]
+    }
+  }
+}

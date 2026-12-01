@@ -1,0 +1,440 @@
+{
+  "_about": "Measurable commitments and targets of the Tasmanian Liberal government under Will Hodgman (2014 to January 2020) and Peter Gutwein (January 2020 to April 2022), checked against official figures. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "tas-hodgman-gutwein",
+  "place": "tas",
+  "government": "Hodgman–Gutwein",
+  "party": "LIB",
+  "from": "2014-03-31",
+  "to": "2022-04-08",
+  "promises": [
+    {
+      "id": "thg-surplus-every-year-2018",
+      "title": "Budget surplus every year from 2018-19",
+      "wording": "Over the 2018-19 Budget and Forward Estimates period, Net Operating Balance surpluses are expected in each year. (2018-19 Budget Paper No 1)",
+      "made": "2018-06-14",
+      "election": null,
+      "deadline": "2022-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "thgGGNetOpBal",
+        "kind": "every",
+        "start": "2018-07-01",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A budget forecast rather than an election pledge: the first budget after the 2018 election projected surpluses of $161.9m, $113.7m, $148.3m and $196.4m for 2018-19 to 2021-22. Actual results: a $66m surplus in 2018-19, then deficits of $338m (2019-20), $344.2m (2020-21) and $231.8m (2021-22), largely from COVID-19 support and lost revenue. The Hodgman government had earlier returned the budget to surplus from 2015-16, sooner than the 'approximately six years' its 2014-15 Budget expected. 2021-22 ended after Gutwein resigned."
+      },
+      "source": "Tasmanian Government, 2018-19 Budget Paper No 1 (The Budget)",
+      "sourceUrl": "https://www.treasury.tas.gov.au/Documents/2018-19-Budget-Paper-No-1.pdf"
+    },
+    {
+      "id": "thg-125-more-police",
+      "title": "125 more police officers by 2022",
+      "wording": "We are committed to boosting police numbers by a further 125 sworn officers. (Police Minister Michael Ferguson, 2018-19 Budget)",
+      "made": "2018-03-03",
+      "election": 2018,
+      "deadline": "2022-06-30",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "thgSwornPolice",
+        "kind": "change",
+        "start": "2018-06-30",
+        "target": 125,
+        "unit": "FTE",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A 2018 election commitment, funded in the June 2018 Budget; a November 2019 release spread the 125 officers over 2019 to 2022 (35, 30, 30, 30). The date shown is polling day; the exact campaign announcement date was not confirmed from an official source. Measured as the rise in sworn police FTE (ROGS) from June 2018 (1,241) to June 2022 (1,352): +111, short of 125. ROGS counts full-time equivalents at 30 June, which differ from the government's headcounts, and attrition offsets recruits. This is a different promise from the Rockliff government's 2024 pledge of 60 more police."
+      },
+      "source": "Premier of Tasmania media release, More police and new police stations (14 June 2018), archived copy",
+      "sourceUrl": "https://web.archive.org/web/20240403083211/https://www.premier.tas.gov.au/budget_2018/budget_releases/more_police_and_new_police_stations"
+    },
+    {
+      "id": "thg-population-530k-2020",
+      "title": "Population of 530,000 by 2020",
+      "wording": "Incremental population targets: 530 000 by 2020, on the way to 650 000 by 2050. (paraphrase of Population Growth Strategy, table 2)",
+      "made": "2015-09-01",
+      "election": null,
+      "deadline": "2020-12-31",
+      "category": "Other",
+      "measure": {
+        "series": "thgPopulation",
+        "kind": "level",
+        "start": "2015-09-30",
+        "target": 530000,
+        "unit": "people",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The Hodgman government's Population Growth Strategy (September 2015) set a target of 650,000 Tasmanians by 2050, with milestones of 530,000 (2020), 570,000 (2030) and 600,000 (2040). Measured with the ABS estimated resident population of Tasmania (quarterly). On current ABS figures Tasmania passed 530,000 in late 2017 and 570,000 in the March quarter 2022, eight years early. ABS has since revised the series to the 2021 Census, so these differ slightly from the estimates published at the time. Growth slowed sharply after 2022."
+      },
+      "source": "Tasmanian Government (Department of State Growth), Population Growth Strategy: Growing Tasmania's Population to 650 000 by 2050 (September 2015), archived copy",
+      "sourceUrl": "https://web.archive.org/web/20251214123345/https://www.stategrowth.tas.gov.au/__data/assets/pdf_file/0014/124304/Population_Growth_Strategy_Growing_Tas_Population_for_web.pdf"
+    },
+    {
+      "id": "thg-renewables-100pc-2022",
+      "title": "100% renewable electricity by 2022",
+      "wording": "One of the Tasmanian Government's key election commitments in 2018 was that Tasmania would become 100 per cent self-sufficient in renewable energy by 2022. (TREAP)",
+      "made": "2018-03-03",
+      "election": 2018,
+      "deadline": "2022-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "thgRenewableGWh",
+        "kind": "level",
+        "start": "2018-03-03",
+        "target": 10500,
+        "unit": "GWh",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The government defines 100% as renewable generation equal to Tasmania's baseline consumption of 10,500 GWh a year. It declared the target met on 27 November 2020 on an installed-capacity basis (expected yield of about 10,719 GWh). Measured here as actual renewable electricity generated in Tasmania each calendar year (Australian Energy Statistics, incl. rooftop solar): 10,835 GWh (2020), 11,562 GWh (2021) and 10,727 GWh (2022), all above 10,500. In dry years output falls below it (9,199 GWh in 2024). The date shown is polling day; the exact announcement date was not confirmed."
+      },
+      "source": "Tasmanian Government (Department of State Growth), Tasmanian Renewable Energy Action Plan (December 2020), archived copy",
+      "sourceUrl": "https://web.archive.org/web/20260921204820/https://www.recfit.tas.gov.au/__data/assets/pdf_file/0005/451859/Tasmanian_Renewable_Energy_Action_Plan_December_2020.pdf"
+    },
+    {
+      "id": "thg-renewables-200pc-2040",
+      "title": "Double renewable generation (200%) by 2040",
+      "wording": "By 31 December 2040, 21,000 GWh of electricity generated ... in Tasmania, in at least one calendar year, is to be generated by utilising renewable energy sources. (TREAP)",
+      "made": "2020-11-18",
+      "election": null,
+      "deadline": "2040-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "thgRenewableGWh",
+        "kind": "level",
+        "start": "2020-11-18",
+        "target": 21000,
+        "unit": "GWh",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The Tasmanian Renewable Energy Target (TRET), announced in the draft action plan of 2020 and legislated on 18 November 2020 under Premier Gutwein: 200% of the 10,500 GWh baseline by 2040, with an interim 15,750 GWh by 2030. Measured as renewable electricity generated in Tasmania in the calendar year (Australian Energy Statistics). The legislation counts generation by equipment connected to the National Electricity Market, so AES figures, which include rooftop solar (a few hundred GWh a year), run slightly higher. Generation was 11,562 GWh in 2021, the best year of the term, and has since fallen (9,183 GWh in 2025, DCCEEW estimate) as no large new wind farms have been completed."
+      },
+      "source": "Tasmanian Government (Department of State Growth), Tasmanian Renewable Energy Action Plan (December 2020), archived copy",
+      "sourceUrl": "https://web.archive.org/web/20260921204820/https://www.recfit.tas.gov.au/__data/assets/pdf_file/0005/451859/Tasmanian_Renewable_Energy_Action_Plan_December_2020.pdf"
+    }
+  ],
+  "series": {
+    "thgGGNetOpBal": {
+      "title": "Tasmanian general government net operating balance",
+      "unit": "$m",
+      "freq": "FY",
+      "source": "Tasmanian Department of Treasury and Finance, General Government Key Fiscal Measures Time Series (actuals from the Treasurer's Annual Financial Reports)",
+      "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx",
+      "notes": "General government sector net operating balance, $ million, actual outcomes by financial year (time series updated February 2026). 2016-17 ($804m) includes a one-off $730m Australian Government payment for the Mersey Community Hospital; without it the result was a $74m surplus. Same source as the tas-rockliff file's series.",
+      "points": [
+        [
+          "2014-06-30",
+          -165
+        ],
+        [
+          "2015-06-30",
+          -57
+        ],
+        [
+          "2016-06-30",
+          62
+        ],
+        [
+          "2017-06-30",
+          804
+        ],
+        [
+          "2018-06-30",
+          126
+        ],
+        [
+          "2019-06-30",
+          66
+        ],
+        [
+          "2020-06-30",
+          -338
+        ],
+        [
+          "2021-06-30",
+          -344.2
+        ],
+        [
+          "2022-06-30",
+          -231.8
+        ],
+        [
+          "2023-06-30",
+          -285.0
+        ]
+      ]
+    },
+    "thgSwornPolice": {
+      "title": "Tasmania Police sworn officers (FTE)",
+      "unit": "FTE",
+      "freq": "FY",
+      "source": "Productivity Commission, Report on Government Services 2026, Part C section 6 (Police services), table 6A.2",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services/2025/justice/police-services",
+      "notes": "Full-time equivalent sworn police staff at 30 June (operational plus non-operational sworn), Tasmania. Data file: https://assets.pc.gov.au/2026-06/rogs-202606-partc-section6-police-services-dataset.csv. Same figures as the tas-rockliff file. FTE differs from the government's headcount figures.",
+      "points": [
+        [
+          "2016-06-30",
+          1172.0
+        ],
+        [
+          "2017-06-30",
+          1214.0
+        ],
+        [
+          "2018-06-30",
+          1241.0
+        ],
+        [
+          "2019-06-30",
+          1271.0
+        ],
+        [
+          "2020-06-30",
+          1287.0
+        ],
+        [
+          "2021-06-30",
+          1331.0
+        ],
+        [
+          "2022-06-30",
+          1352.0
+        ],
+        [
+          "2023-06-30",
+          1330.0
+        ]
+      ]
+    },
+    "thgPopulation": {
+      "title": "Tasmania's population",
+      "unit": "people",
+      "freq": "Q",
+      "source": "ABS, National, state and territory population, March 2026, table 4 (Estimated resident population, Tasmania, A2060848V)",
+      "url": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/mar-2026/310104.xlsx",
+      "notes": "Estimated resident population of Tasmania at the end of each quarter. Current ABS vintage, rebased to the 2021 Census; recent quarters are preliminary and get revised.",
+      "points": [
+        [
+          "2013-06-30",
+          512231
+        ],
+        [
+          "2013-09-30",
+          512510
+        ],
+        [
+          "2013-12-31",
+          513015
+        ],
+        [
+          "2014-03-31",
+          513681
+        ],
+        [
+          "2014-06-30",
+          513621
+        ],
+        [
+          "2014-09-30",
+          513898
+        ],
+        [
+          "2014-12-31",
+          514040
+        ],
+        [
+          "2015-03-31",
+          514812
+        ],
+        [
+          "2015-06-30",
+          515117
+        ],
+        [
+          "2015-09-30",
+          515697
+        ],
+        [
+          "2015-12-31",
+          515694
+        ],
+        [
+          "2016-03-31",
+          516861
+        ],
+        [
+          "2016-06-30",
+          517514
+        ],
+        [
+          "2016-09-30",
+          519606
+        ],
+        [
+          "2016-12-31",
+          521981
+        ],
+        [
+          "2017-03-31",
+          524574
+        ],
+        [
+          "2017-06-30",
+          526762
+        ],
+        [
+          "2017-09-30",
+          529350
+        ],
+        [
+          "2017-12-31",
+          531561
+        ],
+        [
+          "2018-03-31",
+          534754
+        ],
+        [
+          "2018-06-30",
+          537291
+        ],
+        [
+          "2018-09-30",
+          540241
+        ],
+        [
+          "2018-12-31",
+          542927
+        ],
+        [
+          "2019-03-31",
+          545803
+        ],
+        [
+          "2019-06-30",
+          547841
+        ],
+        [
+          "2019-09-30",
+          549947
+        ],
+        [
+          "2019-12-31",
+          553340
+        ],
+        [
+          "2020-03-31",
+          555975
+        ],
+        [
+          "2020-06-30",
+          557578
+        ],
+        [
+          "2020-09-30",
+          559427
+        ],
+        [
+          "2020-12-31",
+          561881
+        ],
+        [
+          "2021-03-31",
+          564840
+        ],
+        [
+          "2021-06-30",
+          567239
+        ],
+        [
+          "2021-09-30",
+          567829
+        ],
+        [
+          "2021-12-31",
+          569609
+        ],
+        [
+          "2022-03-31",
+          571384
+        ],
+        [
+          "2022-06-30",
+          572300
+        ],
+        [
+          "2022-09-30",
+          572790
+        ],
+        [
+          "2022-12-31",
+          573343
+        ]
+      ]
+    },
+    "thgRenewableGWh": {
+      "title": "Renewable electricity generated in Tasmania",
+      "unit": "GWh",
+      "freq": "Y",
+      "source": "DCCEEW, Australian Energy Statistics 2026, Table O (Tasmania, calendar years)",
+      "url": "https://www.energy.gov.au/sites/default/files/2026-06/table-o-electricity-generation-by-fuel%20type-2024-25-and-2025.xlsx",
+      "notes": "Total renewable electricity generation in Tasmania (hydro, wind, solar incl. rooftop, bioenergy), GWh, calendar years. 2025 is DCCEEW's estimate. Total generation including gas: 11,041 GWh (2020), 11,707 (2021), 10,995 (2022). Hydro output varies with rainfall, so the figure swings from year to year. The government's own 100% and 200% tests use a 10,500 GWh baseline.",
+      "points": [
+        [
+          "2015-12-31",
+          9655.1
+        ],
+        [
+          "2016-12-31",
+          10335.7
+        ],
+        [
+          "2017-12-31",
+          9270.5
+        ],
+        [
+          "2018-12-31",
+          11631.9
+        ],
+        [
+          "2019-12-31",
+          10222.9
+        ],
+        [
+          "2020-12-31",
+          10834.6
+        ],
+        [
+          "2021-12-31",
+          11561.6
+        ],
+        [
+          "2022-12-31",
+          10727.0
+        ],
+        [
+          "2023-12-31",
+          10517.4
+        ],
+        [
+          "2024-12-31",
+          9198.9
+        ],
+        [
+          "2025-12-31",
+          9183.1
+        ]
+      ]
+    }
+  }
+}

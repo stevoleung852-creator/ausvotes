@@ -1,0 +1,358 @@
+{
+  "_about": "Measurable commitments and targets of the Marshall Liberal government in South Australia (March 2018 to March 2022), checked against official figures. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "sa-marshall",
+  "place": "sa",
+  "government": "Marshall",
+  "party": "LIB",
+  "from": "2018-03-19",
+  "to": "2022-03-21",
+  "promises": [
+    {
+      "id": "sam-surplus-every-year",
+      "title": "Budget surplus every year",
+      "wording": "Achieve a net operating surplus in the general government sector every year. (2018-19 Budget Statement, fiscal target 1)",
+      "made": "2018-09-04",
+      "election": null,
+      "deadline": "2022-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "samGGNetOpBal",
+        "kind": "every",
+        "start": "2018-07-01",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The Marshall government's first budget (4 September 2018) set this as fiscal target 1 and forecast surpluses in every year from 2018-19 to 2021-22 ($48m rising to $211m). Measured as the general government net operating balance, actual results from Treasury's Final Budget Outcome. 2018-19 was a $289m surplus; then deficits of $1,485m (2019-20), $563m (2020-21) and $829m (2021-22), driven largely by COVID-19 spending and revenue losses. The deadline is the last year the 2018-19 forward estimates covered; 2021-22 ended three months after the Marshall government left office."
+      },
+      "source": "SA Department of Treasury and Finance, 2018-19 Budget Statement (Budget Paper 3), table 1.1",
+      "sourceUrl": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0004/516658/2018-19-Budget-Statement.pdf"
+    },
+    {
+      "id": "sam-gsp-growth-3pc",
+      "title": "Economic growth averaging 3% a year",
+      "wording": "The Government of South Australia's Growth State target of increasing Gross State Product (GSP) to an average annual rate of 3 per cent. (2021-22 Budget Statement)",
+      "made": "2019-11-20",
+      "election": null,
+      "deadline": null,
+      "category": "Jobs and wages",
+      "measure": {
+        "series": "samGSPAvgGrowth",
+        "kind": "level",
+        "start": "2018-06-30",
+        "target": 3,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The Growth State agenda was launched in late 2019 (the date shown is from contemporary reporting; the quoted wording is from the 2021-22 Budget Statement, 22 June 2021). No deadline was given. Measured as the average annual growth in real gross state product (ABS chain volume) since 2017-18, the last year before the government took office. Annual growth was 1.1% (2018-19), -0.7% (2019-20, drought and COVID-19), 4.7% (2020-21) and 5.6% (2021-22), so the average since 2017-18 was 1.7% at June 2021 and 2.7% at June 2022, below 3%. Figures are the current ABS vintage; growth estimates at the time were slightly different (revisions)."
+      },
+      "source": "SA Department of Treasury and Finance, 2021-22 Budget Statement (Budget Paper 3), chapter on primary industries",
+      "sourceUrl": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0009/519066/2021-22-Budget-Statement.pdf"
+    },
+    {
+      "id": "sam-renewables-net-100-2030",
+      "title": "Net 100% renewable electricity by 2030",
+      "wording": "Under the government's new climate change action plan, work will continue ... with a goal of reaching 100% net renewable energy by 2030. (Department for Environment and Water)",
+      "made": "2020-12-18",
+      "election": null,
+      "deadline": "2030-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "samRenewableShare",
+        "kind": "level",
+        "start": "2020-12-18",
+        "target": 100,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Goal of the Marshall government's Climate Change Action Plan 2021-2025 (released December 2020; the minister had flagged it earlier in 2020). 'Net 100%' means renewable generation equal to the state's annual demand, with imports and exports netted off; this series is renewable share of electricity generated in South Australia (Australian Energy Statistics, calendar years, incl. rooftop solar), the closest official figure, so it is a little stricter than the net measure. The share rose from 51.2% (2018) to 58.2% (2020) and 65.0% (2021); 77.0% in 2025 (DCCEEW estimate). The Malinauskas government later legislated the target and brought it forward to 2027."
+      },
+      "source": "SA Department for Environment and Water, 'Unpacked: South Australia's plan to reduce greenhouse gas emissions' (4 February 2021)",
+      "sourceUrl": "https://www.environment.sa.gov.au/goodliving/posts/2021/02/south-australias-climate-change-plan"
+    },
+    {
+      "id": "sam-emissions-50-2030",
+      "title": "Emissions halved from 2005 levels by 2030",
+      "wording": "a 50% reduction on greenhouse gas emissions by 2030, based on what the levels were back in 2005 (Department for Environment and Water)",
+      "made": "2020-12-18",
+      "election": null,
+      "deadline": "2030-06-30",
+      "category": "Climate",
+      "measure": {
+        "series": "samEmissionsVs2005",
+        "kind": "level",
+        "start": "2020-12-18",
+        "target": -50,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Goal restated in the Marshall government's Climate Change Action Plan 2021-2025 (December 2020), alongside net zero by 2050. Measured with the Australian Government's State and Territory Greenhouse Gas Inventories 2024: net emissions including land use (LULUCF), financial years, % change from 2004-05. Net emissions were 42.0% below 2004-05 in 2020-21, the last full year of the term, and 52.5% below in 2021-22, but rose again to 40.0% below in 2023-24. Land-sector swings (rainfall, vegetation) move the figure a lot from year to year, and the whole series is re-estimated each year."
+      },
+      "source": "SA Department for Environment and Water, 'Unpacked: South Australia's plan to reduce greenhouse gas emissions' (4 February 2021)",
+      "sourceUrl": "https://www.environment.sa.gov.au/goodliving/posts/2021/02/south-australias-climate-change-plan"
+    },
+    {
+      "id": "sam-74-ambulance-staff",
+      "title": "74 more ambulance staff",
+      "wording": "Recruit an additional 74 emergency operational staff to the South Australian Ambulance Service. (2021-22 Budget Measures Statement)",
+      "made": "2021-06-22",
+      "election": null,
+      "deadline": "2022-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "samAmbOperatives",
+        "kind": "change",
+        "start": "2021-06-30",
+        "target": 74,
+        "unit": "FTE",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Funded in the 2021-22 Budget as 74 full-time equivalents from 2021-22 (up to 24 of them to give four regional stations active rosters). Measured as the rise in SA Ambulance Service operational staff (FTE, ROGS) from June 2021. That count covers all operational staff, so other hiring and turnover also move it. Operational FTE rose by 67 in 2021-22 (1,354 to 1,421), just short of 74; June 2022 is three months after the government left office."
+      },
+      "source": "SA Department of Treasury and Finance, 2021-22 Budget Measures Statement (Budget Paper 5)",
+      "sourceUrl": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0008/519065/2021-22-Budget-Measures-Statement.pdf"
+    }
+  ],
+  "series": {
+    "samGGNetOpBal": {
+      "title": "SA general government net operating balance",
+      "unit": "$m",
+      "freq": "FY",
+      "source": "SA Department of Treasury and Finance, Final Budget Outcome 2021-22, historical general government operating statement",
+      "url": "https://www.treasury.sa.gov.au/budget/current-budget/2021-22/Final-Budget-Outcome-2021-22.pdf",
+      "notes": "General government sector net operating balance, $ million, actual results by financial year (2012-13 to 2021-22) from the historical table in the Final Budget Outcome 2021-22. 2017-18 (-$313m) and 2018-19 ($289m) match the Final Budget Outcome 2018-19 (https://treasury.sa.gov.au/__data/assets/pdf_file/0011/517565/2018-19-Final-Budget-Outcome.pdf); 2020-21 and 2021-22 match the 2026-27 Budget Statement. 2017-18 was mostly under the previous Labor government.",
+      "points": [
+        [
+          "2013-06-30",
+          -948
+        ],
+        [
+          "2014-06-30",
+          -1071
+        ],
+        [
+          "2015-06-30",
+          -189
+        ],
+        [
+          "2016-06-30",
+          300
+        ],
+        [
+          "2017-06-30",
+          443
+        ],
+        [
+          "2018-06-30",
+          -313
+        ],
+        [
+          "2019-06-30",
+          289
+        ],
+        [
+          "2020-06-30",
+          -1485
+        ],
+        [
+          "2021-06-30",
+          -563
+        ],
+        [
+          "2022-06-30",
+          -829
+        ]
+      ]
+    },
+    "samGSPAvgGrowth": {
+      "title": "SA real GSP growth, average a year since 2017-18",
+      "unit": "%",
+      "freq": "FY",
+      "source": "Computed from ABS Australian National Accounts: State Accounts 2025-26, South Australia gross state product, chain volume measures (A2336349V)",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-state-accounts/2025-26-financial-year/5220001_Annual_Gross_State_Product_All_States.xlsx",
+      "notes": "Compound average annual growth in South Australian real GSP from 2017-18 to each year: (GSP_t / GSP_2017-18)^(1/n) - 1. Real GSP $m (chain volume): 134,808 (2017-18), 136,317 (2018-19), 135,423 (2019-20), 141,802 (2020-21), 149,702 (2021-22). Annual growth: 1.1%, -0.7%, 4.7%, 5.6%. Later years are left out because the government left office in March 2022.",
+      "points": [
+        [
+          "2019-06-30",
+          1.1
+        ],
+        [
+          "2020-06-30",
+          0.2
+        ],
+        [
+          "2021-06-30",
+          1.7
+        ],
+        [
+          "2022-06-30",
+          2.7
+        ]
+      ]
+    },
+    "samRenewableShare": {
+      "title": "SA renewable share of electricity generated",
+      "unit": "%",
+      "freq": "Y",
+      "source": "DCCEEW, Australian Energy Statistics 2026, Table O (South Australia, calendar years)",
+      "url": "https://www.energy.gov.au/sites/default/files/2026-06/table-o-electricity-generation-by-fuel%20type-2024-25-and-2025.xlsx",
+      "notes": "Renewable generation (wind, solar incl. rooftop, hydro, biogas) as a share of total electricity generated in South Australia, calendar years, computed from GWh in Table O. 2025 is DCCEEW's estimate. SA's 'net 100%' target compares renewable generation with state demand instead, and SA exports and imports power through interconnectors, so the two measures differ. DEW's February 2021 page quoted about 56% for 2019 on a different basis.",
+      "points": [
+        [
+          "2015-12-31",
+          39.9
+        ],
+        [
+          "2016-12-31",
+          46.6
+        ],
+        [
+          "2017-12-31",
+          43.6
+        ],
+        [
+          "2018-12-31",
+          51.2
+        ],
+        [
+          "2019-12-31",
+          50.6
+        ],
+        [
+          "2020-12-31",
+          58.2
+        ],
+        [
+          "2021-12-31",
+          65.0
+        ],
+        [
+          "2022-12-31",
+          70.1
+        ],
+        [
+          "2023-12-31",
+          74.3
+        ],
+        [
+          "2024-12-31",
+          73.6
+        ],
+        [
+          "2025-12-31",
+          77.0
+        ]
+      ]
+    },
+    "samEmissionsVs2005": {
+      "title": "SA net emissions vs 2005",
+      "unit": "%",
+      "freq": "FY",
+      "source": "DCCEEW, State and Territory Greenhouse Gas Inventories 2024, data tables (South Australia)",
+      "url": "https://www.dcceew.gov.au/sites/default/files/documents/state-territory-inventories-2024-emission-data-tables.xlsx",
+      "notes": "Percentage change in South Australia's net greenhouse gas emissions (including LULUCF, AR5 GWPs) from 2004-05 (35,858 kt CO2-e), financial years. Net emissions kt: 24,702 (2017-18), 22,337 (2018-19), 23,914 (2019-20), 20,786 (2020-21), 17,044 (2021-22), 18,806 (2022-23), 21,530 (2023-24). The inventory is re-estimated every year (an earlier edition, cited by the SA Government in April 2024, put 2021-22 at 57% below 2005), so replace the whole series with each new edition. 2024-25 is due around mid-2027.",
+      "points": [
+        [
+          "2013-06-30",
+          -27.3
+        ],
+        [
+          "2014-06-30",
+          -32.2
+        ],
+        [
+          "2015-06-30",
+          -26.7
+        ],
+        [
+          "2016-06-30",
+          -39.3
+        ],
+        [
+          "2017-06-30",
+          -37.8
+        ],
+        [
+          "2018-06-30",
+          -31.1
+        ],
+        [
+          "2019-06-30",
+          -37.7
+        ],
+        [
+          "2020-06-30",
+          -33.3
+        ],
+        [
+          "2021-06-30",
+          -42.0
+        ],
+        [
+          "2022-06-30",
+          -52.5
+        ],
+        [
+          "2023-06-30",
+          -47.6
+        ],
+        [
+          "2024-06-30",
+          -40.0
+        ]
+      ]
+    },
+    "samAmbOperatives": {
+      "title": "SA Ambulance Service operational staff (FTE)",
+      "unit": "FTE",
+      "freq": "FY",
+      "source": "Productivity Commission, Report on Government Services 2026, Part E section 11 (Ambulance services), table 11A.2",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services/2025/health/ambulance-services",
+      "notes": "Salaried ambulance operatives, full-time equivalent, South Australia (qualified officers, students and base-level officers, patient transport, other clinical and communications staff), financial years dated 30 June. Data file: https://assets.pc.gov.au/2026-01/rogs-2026-parte-section11-ambulance-services-dataset_0.csv. Same figures as the sa-malinauskas file. Volunteers are not included.",
+      "points": [
+        [
+          "2016-06-30",
+          982.0
+        ],
+        [
+          "2017-06-30",
+          1069.0
+        ],
+        [
+          "2018-06-30",
+          1166.0
+        ],
+        [
+          "2019-06-30",
+          1276.0
+        ],
+        [
+          "2020-06-30",
+          1318.0
+        ],
+        [
+          "2021-06-30",
+          1354.0
+        ],
+        [
+          "2022-06-30",
+          1421.0
+        ],
+        [
+          "2023-06-30",
+          1534.0
+        ]
+      ]
+    }
+  }
+}

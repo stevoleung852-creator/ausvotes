@@ -1,0 +1,863 @@
+{
+  "_about": "Measurable commitments and targets of the NSW Liberal–National Coalition government (O'Farrell, Baird, Berejiklian and Perrottet, March 2011 to March 2023), checked against official figures to the end of its term. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "nsw-coalition",
+  "place": "nsw",
+  "government": "O'Farrell–Baird–Berejiklian–Perrottet",
+  "party": "LIB",
+  "from": "2011-03-28",
+  "to": "2023-03-28",
+  "promises": [
+    {
+      "id": "nsw-coal-surplus-2012-13",
+      "title": "Budget back in surplus from 2012-13",
+      "wording": "Following the deficit in 2011-12, the Government intends to return the Budget to surplus in 2012-13 and beyond. (Mike Baird, Budget Speech 2011-12)",
+      "made": "2011-09-06",
+      "election": null,
+      "deadline": "2015-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "nswCoalBudgetResult",
+        "kind": "every",
+        "start": "2012-07-01",
+        "target": 0,
+        "unit": "$bn",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The O'Farrell government's first Budget (Treasurer Mike Baird, 6 September 2011) projected a $292 million surplus in 2012-13 and an average surplus of $200 million over the three years to 2014-15; the test is a surplus in each of those three years. Measured as the general government budget result (net operating balance) as now published by NSW Treasury, which recasts earlier years for later accounting changes, so figures differ from those first reported (the speech put 2010-11 at a $1.3 billion surplus; the recast series shows $0.1 billion). On the current basis 2012-13 was a $1.8 billion deficit, followed by surpluses of $1.2 billion (2013-14) and $2.9 billion (2014-15). Surpluses continued to 2018-19; the budget went back into deficit from 2019-20 (drought, bushfires and COVID-19), outside this test's window."
+      },
+      "source": "NSW Treasurer Mike Baird, Budget Speech 2011-12 (Budget Paper No. 1)",
+      "sourceUrl": "https://nswbudget.prod.acquia-sites.com/sites/default/files/2022-03/2011-12_Budget-Paper-No-1-Budget-Speech.pdf"
+    },
+    {
+      "id": "nsw-coal-jobs-150k-2019",
+      "title": "150,000 new jobs by 2019",
+      "wording": "150,000 new jobs by 2019. (Premier's Priority, as listed by the NSW Auditor-General)",
+      "made": "2015-09-14",
+      "election": null,
+      "deadline": "2019-12-31",
+      "category": "Jobs and wages",
+      "measure": {
+        "series": "nswEmployed",
+        "kind": "change",
+        "start": "2015-03-31",
+        "target": 150000,
+        "unit": "jobs",
+        "direction": "atLeast",
+        "scale": 1000,
+        "base": null,
+        "field": null,
+        "note": "One of Premier Mike Baird's 12 Premier's Priorities, announced in September 2015 after the March 2015 election. Measured as the change in the number of people employed in NSW (ABS Labour Force, seasonally adjusted) from March 2015, the month the government's second term began; the government's own baseline month is not published. Employment was about 156,000 higher by May 2016 and 409,000 higher by December 2019. As the Auditor-General noted, the ABS count includes part-time and unpaid family jobs, and it reflects the whole economy, not only government policy. Seasonally adjusted figures are revised as new months are added."
+      },
+      "source": "Audit Office of NSW, Progress and measurement of the Premier's Priorities (September 2018)",
+      "sourceUrl": "https://www.audit.nsw.gov.au/our-work/reports/progress-and-measurement-of-the-premiers-priorities"
+    },
+    {
+      "id": "nsw-coal-completions-61k",
+      "title": "61,000 homes completed a year to 2021",
+      "wording": "61,000 housing completions on average per year to 2021. (Premier's Priority, as listed by the NSW Auditor-General)",
+      "made": "2017-07-01",
+      "election": null,
+      "deadline": "2021-06-30",
+      "category": "Housing",
+      "measure": {
+        "series": "nswCoalCompletions",
+        "kind": "cumulative",
+        "start": "2017-07-01",
+        "target": 244000,
+        "unit": "homes",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Introduced by the Berejiklian government in July 2017, replacing the earlier housing approvals priority. The official counting period is not published; this check reads it as the four financial years 2017-18 to 2020-21 (4 x 61,000 = 244,000) and counts ABS dwelling completions in NSW (gross, not net of demolitions, the data the Auditor-General says was used). Completions over those four years totalled 250,883. On a calendar-year reading (2017 to 2021, target 305,000) the total was 305,273, only just over the line, so the result depends on the period chosen and on ABS revisions. Completions peaked in 2018 and fell each year after."
+      },
+      "source": "Audit Office of NSW, Progress and measurement of the Premier's Priorities (September 2018)",
+      "sourceUrl": "https://www.audit.nsw.gov.au/our-work/reports/progress-and-measurement-of-the-premiers-priorities"
+    },
+    {
+      "id": "nsw-coal-ed-81-2019",
+      "title": "81% of ED patients through within four hours by 2019",
+      "wording": "81 per cent of patients through emergency departments within four hours by 2019. (Premier's Priority, as listed by the NSW Auditor-General)",
+      "made": "2015-09-14",
+      "election": null,
+      "deadline": "2019-12-31",
+      "category": "Health",
+      "measure": {
+        "series": "nswEdFourHours",
+        "kind": "level",
+        "start": "2015-09-14",
+        "target": 81,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "One of the 12 Premier's Priorities announced in September 2015. Measured as the share of all NSW public hospital emergency department presentations with a stay of four hours or less (AIHW data as published in the Productivity Commission's Report on Government Services), financial years; NSW Health tracks the same idea as its Emergency Treatment Performance measure, which may differ slightly. The share was 74.8% in 2015-16 and fell to 71.7% in 2018-19, the last full year before the deadline, then further during COVID-19 (58.6% in 2022-23). The target was not met."
+      },
+      "source": "Audit Office of NSW, Progress and measurement of the Premier's Priorities (September 2018)",
+      "sourceUrl": "https://www.audit.nsw.gov.au/our-work/reports/progress-and-measurement-of-the-premiers-priorities"
+    },
+    {
+      "id": "nsw-coal-police-1500",
+      "title": "1,500 extra police over four years",
+      "wording": "The NSW Liberals & Nationals have invested $583 million to introduce 1500 extra police over the next four years. (Police Minister David Elliott)",
+      "made": "2018-11-20",
+      "election": 2019,
+      "deadline": "2023-06-30",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "nswSwornPolice",
+        "kind": "change",
+        "start": "2019-06-30",
+        "target": 1500,
+        "unit": "police",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Announced by Premier Gladys Berejiklian in November 2018, before the March 2019 election, as 1,500 extra police positions over the four years from 2019-20; the wording here is from the Police Minister's August 2019 release. The promise was to add positions to authorised strength; this check uses the number of sworn police actually employed (full-time equivalent at 30 June, Report on Government Services; NSW's 2019-20 figure of 17,348 matches the NSW Police Force annual report). Sworn numbers rose from 16,726 in June 2019 to 17,727 in June 2021, then fell to 17,354 in June 2022 (+628 on June 2019), the last count within the government's term, as recruitment fell behind resignations and retirements. By June 2023, three months after the government ended, the figure was 16,809 (+83)."
+      },
+      "source": "NSW Minister for Police David Elliott, media release, Boost to frontline police officers across NSW (23 August 2019)",
+      "sourceUrl": "https://www.dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/news-and-media/media-releases-archive/2019/boost-to-frontline-police-officers-across-nsw.pdf"
+    }
+  ],
+  "series": {
+    "nswCoalBudgetResult": {
+      "title": "NSW budget result",
+      "unit": "$bn",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "NSW Treasury, 2026-27 Budget Statement (Budget Paper No. 1), Table E.6 General government sector operating statement aggregates",
+      "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf",
+      "notes": "General government sector budget result (net operating balance), $ billion, financial years dated 30 June, from the historical fiscal indicators table, which back-casts earlier years on a consistent basis (figures may differ from those first published). 2025-26 and later are not shown. Parentheses in the source denote deficits.",
+      "points": [
+        [
+          "2010-06-30",
+          -0.1
+        ],
+        [
+          "2011-06-30",
+          0.1
+        ],
+        [
+          "2012-06-30",
+          -0.6
+        ],
+        [
+          "2013-06-30",
+          -1.8
+        ],
+        [
+          "2014-06-30",
+          1.2
+        ],
+        [
+          "2015-06-30",
+          2.9
+        ],
+        [
+          "2016-06-30",
+          4.3
+        ],
+        [
+          "2017-06-30",
+          5.6
+        ],
+        [
+          "2018-06-30",
+          4.4
+        ],
+        [
+          "2019-06-30",
+          1.2
+        ],
+        [
+          "2020-06-30",
+          -7.5
+        ],
+        [
+          "2021-06-30",
+          -7.1
+        ],
+        [
+          "2022-06-30",
+          -15.3
+        ],
+        [
+          "2023-06-30",
+          -10.6
+        ]
+      ]
+    },
+    "nswEmployed": {
+      "title": "People employed in NSW",
+      "unit": "thousand people",
+      "freq": "M",
+      "decimals": 1,
+      "source": "ABS, Labour Force, Australia (cat. 6202.0), via the ABS Data API (dataflow LF)",
+      "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.1.M?startPeriod=2014-07&endPeriod=2023-02&format=csvfilewithlabels",
+      "notes": "Employed persons, New South Wales, persons, all ages, seasonally adjusted, thousands; monthly, dated at month end. Retrieved December 2026; seasonally adjusted estimates are revised as new months are added. Ends February 2023, the last full month of the government's term.",
+      "points": [
+        [
+          "2014-07-31",
+          3611.7
+        ],
+        [
+          "2014-08-31",
+          3619.3
+        ],
+        [
+          "2014-09-30",
+          3607.9
+        ],
+        [
+          "2014-10-31",
+          3623.4
+        ],
+        [
+          "2014-11-30",
+          3625.2
+        ],
+        [
+          "2014-12-31",
+          3627.5
+        ],
+        [
+          "2015-01-31",
+          3619.6
+        ],
+        [
+          "2015-02-28",
+          3646.3
+        ],
+        [
+          "2015-03-31",
+          3670.1
+        ],
+        [
+          "2015-04-30",
+          3678.6
+        ],
+        [
+          "2015-05-31",
+          3683.4
+        ],
+        [
+          "2015-06-30",
+          3698.3
+        ],
+        [
+          "2015-07-31",
+          3724.8
+        ],
+        [
+          "2015-08-31",
+          3731.9
+        ],
+        [
+          "2015-09-30",
+          3736.3
+        ],
+        [
+          "2015-10-31",
+          3758.2
+        ],
+        [
+          "2015-11-30",
+          3803.4
+        ],
+        [
+          "2015-12-31",
+          3797.2
+        ],
+        [
+          "2016-01-31",
+          3788.2
+        ],
+        [
+          "2016-02-29",
+          3791.3
+        ],
+        [
+          "2016-03-31",
+          3799.5
+        ],
+        [
+          "2016-04-30",
+          3806.1
+        ],
+        [
+          "2016-05-31",
+          3826.1
+        ],
+        [
+          "2016-06-30",
+          3816.9
+        ],
+        [
+          "2016-07-31",
+          3819.8
+        ],
+        [
+          "2016-08-31",
+          3800.2
+        ],
+        [
+          "2016-09-30",
+          3806.0
+        ],
+        [
+          "2016-10-31",
+          3804.7
+        ],
+        [
+          "2016-11-30",
+          3799.2
+        ],
+        [
+          "2016-12-31",
+          3797.4
+        ],
+        [
+          "2017-01-31",
+          3781.5
+        ],
+        [
+          "2017-02-28",
+          3781.1
+        ],
+        [
+          "2017-03-31",
+          3808.3
+        ],
+        [
+          "2017-04-30",
+          3816.1
+        ],
+        [
+          "2017-05-31",
+          3838.9
+        ],
+        [
+          "2017-06-30",
+          3848.3
+        ],
+        [
+          "2017-07-31",
+          3853.9
+        ],
+        [
+          "2017-08-31",
+          3865.1
+        ],
+        [
+          "2017-09-30",
+          3884.8
+        ],
+        [
+          "2017-10-31",
+          3888.8
+        ],
+        [
+          "2017-11-30",
+          3917.8
+        ],
+        [
+          "2017-12-31",
+          3924.6
+        ],
+        [
+          "2018-01-31",
+          3908.5
+        ],
+        [
+          "2018-02-28",
+          3935.3
+        ],
+        [
+          "2018-03-31",
+          3935.1
+        ],
+        [
+          "2018-04-30",
+          3957.6
+        ],
+        [
+          "2018-05-31",
+          3944.4
+        ],
+        [
+          "2018-06-30",
+          3978.1
+        ],
+        [
+          "2018-07-31",
+          3953.2
+        ],
+        [
+          "2018-08-31",
+          3995.2
+        ],
+        [
+          "2018-09-30",
+          3999.4
+        ],
+        [
+          "2018-10-31",
+          4017.6
+        ],
+        [
+          "2018-11-30",
+          4008.5
+        ],
+        [
+          "2018-12-31",
+          4006.9
+        ],
+        [
+          "2019-01-31",
+          4055.8
+        ],
+        [
+          "2019-02-28",
+          4051.4
+        ],
+        [
+          "2019-03-31",
+          4049.7
+        ],
+        [
+          "2019-04-30",
+          4074.4
+        ],
+        [
+          "2019-05-31",
+          4090.5
+        ],
+        [
+          "2019-06-30",
+          4079.8
+        ],
+        [
+          "2019-07-31",
+          4088.2
+        ],
+        [
+          "2019-08-31",
+          4101.2
+        ],
+        [
+          "2019-09-30",
+          4083.3
+        ],
+        [
+          "2019-10-31",
+          4061.5
+        ],
+        [
+          "2019-11-30",
+          4057.4
+        ],
+        [
+          "2019-12-31",
+          4079.0
+        ],
+        [
+          "2020-01-31",
+          4071.2
+        ],
+        [
+          "2020-02-29",
+          4074.8
+        ],
+        [
+          "2020-03-31",
+          4074.6
+        ],
+        [
+          "2020-04-30",
+          3865.7
+        ],
+        [
+          "2020-05-31",
+          3800.1
+        ],
+        [
+          "2020-06-30",
+          3880.3
+        ],
+        [
+          "2020-07-31",
+          3929.4
+        ],
+        [
+          "2020-08-31",
+          3980.7
+        ],
+        [
+          "2020-09-30",
+          3971.8
+        ],
+        [
+          "2020-10-31",
+          3995.9
+        ],
+        [
+          "2020-11-30",
+          4024.1
+        ],
+        [
+          "2020-12-31",
+          4009.6
+        ],
+        [
+          "2021-01-31",
+          4014.0
+        ],
+        [
+          "2021-02-28",
+          4049.1
+        ],
+        [
+          "2021-03-31",
+          4073.2
+        ],
+        [
+          "2021-04-30",
+          4046.8
+        ],
+        [
+          "2021-05-31",
+          4099.0
+        ],
+        [
+          "2021-06-30",
+          4094.0
+        ],
+        [
+          "2021-07-31",
+          4063.6
+        ],
+        [
+          "2021-08-31",
+          3899.3
+        ],
+        [
+          "2021-09-30",
+          3868.4
+        ],
+        [
+          "2021-10-31",
+          3884.4
+        ],
+        [
+          "2021-11-30",
+          4057.7
+        ],
+        [
+          "2021-12-31",
+          4088.5
+        ],
+        [
+          "2022-01-31",
+          4096.4
+        ],
+        [
+          "2022-02-28",
+          4141.2
+        ],
+        [
+          "2022-03-31",
+          4151.9
+        ],
+        [
+          "2022-04-30",
+          4168.5
+        ],
+        [
+          "2022-05-31",
+          4202.8
+        ],
+        [
+          "2022-06-30",
+          4226.5
+        ],
+        [
+          "2022-07-31",
+          4230.3
+        ],
+        [
+          "2022-08-31",
+          4252.0
+        ],
+        [
+          "2022-09-30",
+          4278.5
+        ],
+        [
+          "2022-10-31",
+          4310.5
+        ],
+        [
+          "2022-11-30",
+          4331.5
+        ],
+        [
+          "2022-12-31",
+          4322.4
+        ],
+        [
+          "2023-01-31",
+          4322.9
+        ],
+        [
+          "2023-02-28",
+          4332.4
+        ]
+      ]
+    },
+    "nswCoalCompletions": {
+      "title": "NSW homes completed",
+      "unit": "homes",
+      "freq": "Q",
+      "decimals": 0,
+      "source": "ABS, Building Activity, Australia, June 2026 (cat. 8752.0), Table 39",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/jun-2026/87520039.xlsx",
+      "notes": "Dwelling units completed, New South Wales, total sectors, all building types, total type of work, original (series A83801953A). Quarterly, dated at quarter end. Gross completions, not net of demolitions. Same series as nswCompletions in nsw-minns.json; ends December 2022, the last full quarter of the government's term.",
+      "points": [
+        [
+          "2015-03-31",
+          10158
+        ],
+        [
+          "2015-06-30",
+          11660
+        ],
+        [
+          "2015-09-30",
+          14204
+        ],
+        [
+          "2015-12-31",
+          12006
+        ],
+        [
+          "2016-03-31",
+          10240
+        ],
+        [
+          "2016-06-30",
+          17028
+        ],
+        [
+          "2016-09-30",
+          15500
+        ],
+        [
+          "2016-12-31",
+          17830
+        ],
+        [
+          "2017-03-31",
+          14571
+        ],
+        [
+          "2017-06-30",
+          15562
+        ],
+        [
+          "2017-09-30",
+          15441
+        ],
+        [
+          "2017-12-31",
+          16084
+        ],
+        [
+          "2018-03-31",
+          16583
+        ],
+        [
+          "2018-06-30",
+          16955
+        ],
+        [
+          "2018-09-30",
+          20118
+        ],
+        [
+          "2018-12-31",
+          20936
+        ],
+        [
+          "2019-03-31",
+          14474
+        ],
+        [
+          "2019-06-30",
+          19155
+        ],
+        [
+          "2019-09-30",
+          15208
+        ],
+        [
+          "2019-12-31",
+          17880
+        ],
+        [
+          "2020-03-31",
+          11817
+        ],
+        [
+          "2020-06-30",
+          15030
+        ],
+        [
+          "2020-09-30",
+          14154
+        ],
+        [
+          "2020-12-31",
+          12184
+        ],
+        [
+          "2021-03-31",
+          12044
+        ],
+        [
+          "2021-06-30",
+          12820
+        ],
+        [
+          "2021-09-30",
+          10910
+        ],
+        [
+          "2021-12-31",
+          13347
+        ],
+        [
+          "2022-03-31",
+          10195
+        ],
+        [
+          "2022-06-30",
+          10740
+        ],
+        [
+          "2022-09-30",
+          12753
+        ],
+        [
+          "2022-12-31",
+          12864
+        ]
+      ]
+    },
+    "nswEdFourHours": {
+      "title": "NSW ED patients through in 4 hours",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "Productivity Commission, Report on Government Services 2024, Part E section 12 (Public hospitals), Table 12A.18",
+      "url": "https://assets.pc.gov.au/ongoing/report-on-government-services/2024/data-downloads/rogs-2024-parte-section12-public-hospitals-data-tables.xlsx",
+      "notes": "Proportion of emergency department presentations in NSW public hospitals with a length of stay of four hours or less, financial years dated 30 June (source: AIHW Emergency department care). Values for 2020-21 are published rounded to whole numbers. 2022-23 runs three months past the end of the government's term.",
+      "points": [
+        [
+          "2014-06-30",
+          73.9
+        ],
+        [
+          "2015-06-30",
+          74.9
+        ],
+        [
+          "2016-06-30",
+          74.8
+        ],
+        [
+          "2017-06-30",
+          74.7
+        ],
+        [
+          "2018-06-30",
+          73.5
+        ],
+        [
+          "2019-06-30",
+          71.7
+        ],
+        [
+          "2020-06-30",
+          71.3
+        ],
+        [
+          "2021-06-30",
+          69
+        ],
+        [
+          "2022-06-30",
+          64.2
+        ],
+        [
+          "2023-06-30",
+          58.6
+        ]
+      ]
+    },
+    "nswSwornPolice": {
+      "title": "NSW sworn police (FTE)",
+      "unit": "police",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Productivity Commission, Report on Government Services 2024, Part C section 6 (Police services), Table 6A.2",
+      "url": "https://assets.pc.gov.au/ongoing/report-on-government-services/2024/data-downloads/rogs-202405-partc-section6-police-services-data-tables.xlsx",
+      "notes": "Full-time equivalent sworn police staff at 30 June, New South Wales: operational sworn plus non-operational sworn (the two rows are added here). Source: state and territory governments. The June 2020 total (17,348) equals the NSW Police Force's own count of police officers. June 2023 is three months after the government ended.",
+      "points": [
+        [
+          "2014-06-30",
+          16110
+        ],
+        [
+          "2015-06-30",
+          16315
+        ],
+        [
+          "2016-06-30",
+          16254
+        ],
+        [
+          "2017-06-30",
+          16254
+        ],
+        [
+          "2018-06-30",
+          16399
+        ],
+        [
+          "2019-06-30",
+          16726
+        ],
+        [
+          "2020-06-30",
+          17348
+        ],
+        [
+          "2021-06-30",
+          17727
+        ],
+        [
+          "2022-06-30",
+          17354
+        ],
+        [
+          "2023-06-30",
+          16809
+        ]
+      ]
+    }
+  }
+}

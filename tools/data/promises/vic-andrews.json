@@ -1,0 +1,605 @@
+{
+  "_about": "Measurable commitments and targets of the Victorian Labor government of Daniel Andrews (December 2014 to September 2023), checked against official figures to the end of its term. Targets the Andrews government set that fell due under Jacinta Allan are in vic-allan.json. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "vic-andrews",
+  "place": "vic",
+  "government": "Andrews",
+  "party": "ALP",
+  "from": "2014-12-04",
+  "to": "2023-09-27",
+  "promises": [
+    {
+      "id": "vic-and-police-2729-2021",
+      "title": "2,729 extra police by 2021",
+      "wording": "2,729 new police being funded through the Community Safety Statement through to 2021. (Victoria Police Annual Report 2016-17)",
+      "made": "2016-12-04",
+      "election": null,
+      "deadline": "2021-06-30",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "vicSwornPolice",
+        "kind": "change",
+        "start": "2016-06-30",
+        "target": 2729,
+        "unit": "police",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Funded through the Community Safety Statement, announced in December 2016 (the government's own total, 3,135, also counted other roles such as specialist family violence staff). The police were promised on top of normal recruitment to cover attrition, so this check uses the net change in sworn police employed (full-time equivalent at 30 June, Report on Government Services) from June 2016. Sworn numbers rose from 13,312 in June 2016 to 16,442 in June 2021 (+3,130). The rise also includes 300 police funded separately in 2016 (Public Safety Police Response), so it slightly overstates what the Statement alone delivered. Numbers dipped after 2021 (15,991 in June 2023)."
+      },
+      "source": "Victoria Police, Annual Report 2016-17",
+      "sourceUrl": "https://www.police.vic.gov.au/sites/default/files/2019-01/Victoria-Police-Annual-Report-2016-17.pdf"
+    },
+    {
+      "id": "vic-and-vret-25-2020",
+      "title": "25% renewable electricity by 2020",
+      "wording": "Victoria's renewable energy targets (VRET) of 25 per cent by 2020 (achieved), 40 per cent by 2025... (VRET Progress Report 2024-25)",
+      "made": "2016-06-19",
+      "election": null,
+      "deadline": "2020-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "vicRenewShare",
+        "kind": "level",
+        "start": "2016-06-19",
+        "target": 25,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Announced by the Andrews government in June 2016 with the 40% by 2025 target (now in vic-allan.json) and legislated in the Renewable Energy (Jobs and Investment) Act 2017. Measured as renewable share of electricity generated in Victoria in the calendar year, including rooftop solar (Australian Energy Statistics). The share was 27.5% in 2020, up from 13.6% in 2015; the government's own progress report lists the 2020 target as achieved. Much of the growth came from projects supported by the Commonwealth's Renewable Energy Target and from rooftop solar, not only from Victoria's own auctions."
+      },
+      "source": "Victorian Government, Victorian Renewable Energy Target Progress Report 2024-25 (tabled in Parliament)",
+      "sourceUrl": "https://www.parliament.vic.gov.au/4aaef0/globalassets/tabled-paper-documents/tabled-paper-9503/vret-progress-report-2024-25-final.pdf"
+    },
+    {
+      "id": "vic-and-regional-payroll-tax",
+      "title": "Regional payroll tax cut to 1.2125% by 2022-23",
+      "wording": "The regional payroll tax rate ... will be reduced to 1.2125 per cent, or 25 per cent of the metropolitan rate, by 2022-23. (Budget 2019-20)",
+      "made": "2019-05-27",
+      "election": null,
+      "deadline": "2023-06-30",
+      "category": "Cost of living",
+      "measure": {
+        "series": "vicRegionalPayrollRate",
+        "kind": "level",
+        "start": "2019-05-27",
+        "target": 1.2125,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "In the 2019-20 Budget, to be phased in over three years from 2020-21. Measured as the payroll tax rate for eligible regional employers in each financial year (State Revenue Office). The rate fell from 2.425% to 2.02% in 2020-21 and reached 1.2125% from 1 July 2021, a year early (the 2020-21 Budget brought it forward); employers in bushfire-affected areas got 1.2125% from 2019-20. Regional employers paid the general 4.85% rate until the first regional rate (3.65%) began on 1 July 2017. The general rate and later Labor payroll tax increases (such as the COVID-19 debt levy) are outside this promise."
+      },
+      "source": "Victorian Budget 2019-20, Budget Paper No. 3 (Service Delivery), Chapter 1",
+      "sourceUrl": "https://s3-ap-southeast-2.amazonaws.com/budgetfiles201920.budget.vic.gov.au/2019-20+State+Budget+-+Service+Delivery.docx"
+    },
+    {
+      "id": "vic-and-jobs-200k-2022",
+      "title": "200,000 more Victorians in work by 2022",
+      "wording": "For employment to be 400 000 higher by 2025, with an interim milestone of 200 000 more people employed by 2022. (Budget 2020-21)",
+      "made": "2020-11-24",
+      "election": null,
+      "deadline": "2022-12-31",
+      "category": "Jobs and wages",
+      "measure": {
+        "series": "vicEmployed",
+        "kind": "change",
+        "start": "2020-09-30",
+        "target": 200000,
+        "unit": "people",
+        "direction": "atLeast",
+        "scale": 1000,
+        "base": null,
+        "field": null,
+        "note": "The Jobs Target in the 2020-21 Budget (November 2020), measured 'compared with the trough in employment in 2020'. This check uses the interim milestone, which fell due within the term; the 400,000 by 2025 target fell due under later governments. Measured with ABS employed persons in Victoria (seasonally adjusted), whose 2020 low was September 2020 (3,139.7 thousand). By December 2022 employment was about 392,500 higher. Most of the rise was the rebound from Melbourne's 2020 lockdowns, which was expected anyway, so this shows the milestone was reached, not that policy caused it. Seasonally adjusted figures are revised over time."
+      },
+      "source": "Victorian Budget 2020-21, Budget Paper No. 2 (Strategy and Outlook), Chapter 1",
+      "sourceUrl": "https://s3-ap-southeast-2.amazonaws.com/budgetfiles202021.budget.vic.gov.au/2020-21+State+Budget+-+Strategy+and+Outlook.docx"
+    },
+    {
+      "id": "vic-and-ed-75",
+      "title": "75% of ED patients through within four hours",
+      "wording": "Emergency patients with a length of stay of less than four hours: target 75 per cent. (Budget Paper No. 3 performance measure)",
+      "made": "2015-05-05",
+      "election": null,
+      "deadline": "2023-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "vicEdFourHours",
+        "kind": "every",
+        "start": "2015-07-01",
+        "target": 75,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A standing performance target in every Andrews-government Budget Paper No. 3 (75% in the 2015-16, 2019-20 and 2022-23 budgets), not an election promise. Tested as: met in every financial year from 2015-16 to 2022-23, the last full year of the term. Measured with the share of Victorian public hospital ED presentations with a stay of four hours or less (AIHW data in the Report on Government Services; the 2017-18 figure, 69.2%, matches the budget paper's own actual). The target was not met in any year: the share peaked at 71.3% in 2016-17 and fell to 52.0% in 2022-23, with COVID-19 adding to the decline."
+      },
+      "source": "Victorian Budget 2015-16, Budget Paper No. 3 (Service Delivery), Emergency Services output",
+      "sourceUrl": "https://www.dtf.vic.gov.au/sites/default/files/2024-10/state-budget-service-delivery-bp3-2015-16_0.docx"
+    },
+    {
+      "id": "vic-and-surgery-cat2-80",
+      "title": "80% of semi-urgent surgery patients treated within 90 days",
+      "wording": "Semi-urgent (Category 2) elective surgery patients admitted within 90 days: target 80 per cent. (Budget Paper No. 3, 2015-16)",
+      "made": "2015-05-05",
+      "election": null,
+      "deadline": "2023-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "vicCat2OnTime",
+        "kind": "every",
+        "start": "2015-07-01",
+        "target": 80,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A standing performance target in the Andrews government's budget papers: 80% in 2015-16, later raised to 83% (as in the 2019-20 and 2022-23 budgets). The test uses the lower 80%. Tested as: met in every financial year from 2015-16 to 2022-23. Measured as 100 minus the share of Category 2 patients admitted after more than 90 days (Report on Government Services, from AIHW's waiting-times collection, which covers about 80% of Victorian elective surgery); the 2017-18 figure (80.8%) is close to the budget paper's actual (80.7%). It met 80% in 2016-17 to 2018-19 but not 83%, then fell to 55-62% after COVID-19 surgery restrictions."
+      },
+      "source": "Victorian Budget 2015-16, Budget Paper No. 3 (Service Delivery), Admitted Services output",
+      "sourceUrl": "https://www.dtf.vic.gov.au/sites/default/files/2024-10/state-budget-service-delivery-bp3-2015-16_0.docx"
+    }
+  ],
+  "series": {
+    "vicSwornPolice": {
+      "title": "Victorian sworn police (FTE)",
+      "unit": "police",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Productivity Commission, Report on Government Services 2024, Part C section 6 (Police services), Table 6A.2",
+      "url": "https://assets.pc.gov.au/ongoing/report-on-government-services/2024/data-downloads/rogs-202405-partc-section6-police-services-data-tables.xlsx",
+      "notes": "Full-time equivalent sworn police staff at 30 June, Victoria: operational sworn plus non-operational sworn (the two rows are added here). Protective services officers are reported separately and are not included. Source: state and territory governments.",
+      "points": [
+        [
+          "2014-06-30",
+          12956
+        ],
+        [
+          "2015-06-30",
+          13152
+        ],
+        [
+          "2016-06-30",
+          13312
+        ],
+        [
+          "2017-06-30",
+          13698
+        ],
+        [
+          "2018-06-30",
+          14476
+        ],
+        [
+          "2019-06-30",
+          15296
+        ],
+        [
+          "2020-06-30",
+          16032
+        ],
+        [
+          "2021-06-30",
+          16442
+        ],
+        [
+          "2022-06-30",
+          16269
+        ],
+        [
+          "2023-06-30",
+          15991
+        ]
+      ]
+    },
+    "vicRenewShare": {
+      "title": "Victoria renewable share of electricity",
+      "unit": "%",
+      "freq": "Y",
+      "decimals": 1,
+      "source": "DCCEEW, Australian Energy Statistics 2026, Table O15 (Victoria, calendar year)",
+      "url": "https://www.energy.gov.au/sites/default/files/2026-06/table-o-electricity-generation-by-fuel%20type-2024-25-and-2025.xlsx",
+      "notes": "Total renewable generation divided by total generation in Victoria (incl. small-scale solar), calendar years dated 31 December; the table starts in 2015. Same basis as vicRenewableShare in vic-allan.json. Ends 2022, the last full year of the term.",
+      "points": [
+        [
+          "2015-12-31",
+          13.6
+        ],
+        [
+          "2016-12-31",
+          17.0
+        ],
+        [
+          "2017-12-31",
+          16.4
+        ],
+        [
+          "2018-12-31",
+          20.7
+        ],
+        [
+          "2019-12-31",
+          23.5
+        ],
+        [
+          "2020-12-31",
+          27.5
+        ],
+        [
+          "2021-12-31",
+          33.7
+        ],
+        [
+          "2022-12-31",
+          37.5
+        ]
+      ]
+    },
+    "vicRegionalPayrollRate": {
+      "title": "Victorian regional payroll tax rate",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 4,
+      "source": "State Revenue Office Victoria, Payroll tax (historical rates)",
+      "url": "https://www.sro.vic.gov.au/about-us/rates-and-statistics/historical-rates/payroll-tax-historical-rates",
+      "notes": "Rate paid by eligible regional employers, financial years dated 30 June. No separate regional rate existed before 1 July 2017, so 2014-15 to 2016-17 show the general rate (4.85%) that regional employers paid. 2019-20 and 2020-21 show the standard regional rate; employers in bushfire-affected areas paid 1.2125%.",
+      "points": [
+        [
+          "2015-06-30",
+          4.85
+        ],
+        [
+          "2016-06-30",
+          4.85
+        ],
+        [
+          "2017-06-30",
+          4.85
+        ],
+        [
+          "2018-06-30",
+          3.65
+        ],
+        [
+          "2019-06-30",
+          2.425
+        ],
+        [
+          "2020-06-30",
+          2.425
+        ],
+        [
+          "2021-06-30",
+          2.02
+        ],
+        [
+          "2022-06-30",
+          1.2125
+        ],
+        [
+          "2023-06-30",
+          1.2125
+        ]
+      ]
+    },
+    "vicEmployed": {
+      "title": "People employed in Victoria",
+      "unit": "thousand people",
+      "freq": "M",
+      "decimals": 1,
+      "source": "ABS, Labour Force, Australia (cat. 6202.0), via the ABS Data API (dataflow LF)",
+      "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.2.M?startPeriod=2019-07&endPeriod=2023-08&format=csvfilewithlabels",
+      "notes": "Employed persons, Victoria, persons, all ages, seasonally adjusted, thousands; monthly, dated at month end. Retrieved December 2026; seasonally adjusted estimates are revised as new months are added. Ends August 2023, the last full month of the term.",
+      "points": [
+        [
+          "2019-07-31",
+          3356.2
+        ],
+        [
+          "2019-08-31",
+          3380.8
+        ],
+        [
+          "2019-09-30",
+          3387.9
+        ],
+        [
+          "2019-10-31",
+          3388.1
+        ],
+        [
+          "2019-11-30",
+          3398.9
+        ],
+        [
+          "2019-12-31",
+          3418.1
+        ],
+        [
+          "2020-01-31",
+          3410.9
+        ],
+        [
+          "2020-02-29",
+          3382.3
+        ],
+        [
+          "2020-03-31",
+          3395.1
+        ],
+        [
+          "2020-04-30",
+          3269.3
+        ],
+        [
+          "2020-05-31",
+          3193.7
+        ],
+        [
+          "2020-06-30",
+          3219.0
+        ],
+        [
+          "2020-07-31",
+          3228.1
+        ],
+        [
+          "2020-08-31",
+          3185.6
+        ],
+        [
+          "2020-09-30",
+          3139.7
+        ],
+        [
+          "2020-10-31",
+          3216.9
+        ],
+        [
+          "2020-11-30",
+          3279.1
+        ],
+        [
+          "2020-12-31",
+          3302.0
+        ],
+        [
+          "2021-01-31",
+          3336.0
+        ],
+        [
+          "2021-02-28",
+          3339.8
+        ],
+        [
+          "2021-03-31",
+          3347.1
+        ],
+        [
+          "2021-04-30",
+          3348.8
+        ],
+        [
+          "2021-05-31",
+          3368.8
+        ],
+        [
+          "2021-06-30",
+          3355.5
+        ],
+        [
+          "2021-07-31",
+          3377.7
+        ],
+        [
+          "2021-08-31",
+          3405.7
+        ],
+        [
+          "2021-09-30",
+          3283.5
+        ],
+        [
+          "2021-10-31",
+          3246.1
+        ],
+        [
+          "2021-11-30",
+          3393.5
+        ],
+        [
+          "2021-12-31",
+          3429.5
+        ],
+        [
+          "2022-01-31",
+          3431.0
+        ],
+        [
+          "2022-02-28",
+          3446.2
+        ],
+        [
+          "2022-03-31",
+          3452.8
+        ],
+        [
+          "2022-04-30",
+          3471.2
+        ],
+        [
+          "2022-05-31",
+          3462.0
+        ],
+        [
+          "2022-06-30",
+          3496.3
+        ],
+        [
+          "2022-07-31",
+          3483.4
+        ],
+        [
+          "2022-08-31",
+          3494.9
+        ],
+        [
+          "2022-09-30",
+          3494.4
+        ],
+        [
+          "2022-10-31",
+          3507.3
+        ],
+        [
+          "2022-11-30",
+          3539.0
+        ],
+        [
+          "2022-12-31",
+          3532.2
+        ],
+        [
+          "2023-01-31",
+          3516.0
+        ],
+        [
+          "2023-02-28",
+          3568.8
+        ],
+        [
+          "2023-03-31",
+          3616.2
+        ],
+        [
+          "2023-04-30",
+          3592.2
+        ],
+        [
+          "2023-05-31",
+          3619.5
+        ],
+        [
+          "2023-06-30",
+          3627.0
+        ],
+        [
+          "2023-07-31",
+          3640.5
+        ],
+        [
+          "2023-08-31",
+          3632.9
+        ]
+      ]
+    },
+    "vicEdFourHours": {
+      "title": "Victorian ED patients through in 4 hours",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "Productivity Commission, Report on Government Services 2024, Part E section 12 (Public hospitals), Table 12A.18",
+      "url": "https://assets.pc.gov.au/ongoing/report-on-government-services/2024/data-downloads/rogs-2024-parte-section12-public-hospitals-data-tables.xlsx",
+      "notes": "Proportion of emergency department presentations in Victorian public hospitals with a length of stay of four hours or less, financial years dated 30 June (source: AIHW Emergency department care). The 2020-21 value is published rounded to a whole number.",
+      "points": [
+        [
+          "2014-06-30",
+          69
+        ],
+        [
+          "2015-06-30",
+          69.9
+        ],
+        [
+          "2016-06-30",
+          71.2
+        ],
+        [
+          "2017-06-30",
+          71.3
+        ],
+        [
+          "2018-06-30",
+          69.2
+        ],
+        [
+          "2019-06-30",
+          67.5
+        ],
+        [
+          "2020-06-30",
+          64.9
+        ],
+        [
+          "2021-06-30",
+          62
+        ],
+        [
+          "2022-06-30",
+          55.3
+        ],
+        [
+          "2023-06-30",
+          52
+        ]
+      ]
+    },
+    "vicCat2OnTime": {
+      "title": "Vic semi-urgent surgery within 90 days",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "Productivity Commission, Report on Government Services 2024, Part E section 12 (Public hospitals), Table 12A.29",
+      "url": "https://assets.pc.gov.au/ongoing/report-on-government-services/2024/data-downloads/rogs-2024-parte-section12-public-hospitals-data-tables.xlsx",
+      "notes": "100 minus the published percentage of Category 2 elective surgery patients admitted from waiting lists with extended waits (more than 90 days), Victoria, all public hospitals, financial years dated 30 June. Source data: AIHW National Elective Surgery Waiting Times Data Collection, which covered about 80-85% of Victorian elective surgery separations. COVID-19 restrictions cancelled Category 2 and 3 surgery at times in 2020 and 2021.",
+      "points": [
+        [
+          "2014-06-30",
+          68.6
+        ],
+        [
+          "2015-06-30",
+          75.8
+        ],
+        [
+          "2016-06-30",
+          77.1
+        ],
+        [
+          "2017-06-30",
+          80.2
+        ],
+        [
+          "2018-06-30",
+          80.8
+        ],
+        [
+          "2019-06-30",
+          82
+        ],
+        [
+          "2020-06-30",
+          76.1
+        ],
+        [
+          "2021-06-30",
+          61.6
+        ],
+        [
+          "2022-06-30",
+          55.9
+        ],
+        [
+          "2023-06-30",
+          55.3
+        ]
+      ]
+    }
+  }
+}
