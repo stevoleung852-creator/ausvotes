@@ -575,6 +575,49 @@ private struct PromiseProgressBar: View {
     }
 }
 
+/// A 270° gauge towards the target, the percentage in the middle, and a tick where a steady pace would be by now.
+private struct PromiseGauge: View {
+    let check: PromiseCheck
+    private let size: CGFloat = 190
+    private let line: CGFloat = 14
+
+    var body: some View {
+        let p = min(1, max(0, check.progress ?? 0))
+        let style = StrokeStyle(lineWidth: line, lineCap: .round)
+        ZStack {
+            Circle().trim(from: 0, to: 0.75)
+                .stroke(Color.secondary.opacity(0.16), style: style)
+                .rotationEffect(.degrees(135))
+            Circle().trim(from: 0, to: 0.75 * p)
+                .stroke(check.status.color.gradient, style: style)
+                .rotationEffect(.degrees(135))
+            if let e = check.expected {
+                Capsule().fill(Color.primary.opacity(0.75))
+                    .frame(width: 3, height: line + 8)
+                    .offset(y: -(size - line) / 2)
+                    .rotationEffect(.degrees((min(1, max(0, e)) - 0.5) * 270))
+            }
+            VStack(spacing: 2) {
+                Text("\(Int((p * 100).rounded()))%")
+                    .font(.system(size: 40, weight: .bold, design: .rounded))
+                    .contentTransition(.numericText())
+                Text(check.latest).font(.caption.weight(.semibold))
+                Text("of \(check.target)").font(.caption2).foregroundStyle(.secondary)
+            }
+            .multilineTextAlignment(.center)
+            .lineLimit(2)
+            .minimumScaleFactor(0.7)
+            .frame(width: size - line * 2 - 24)
+        }
+        .padding(line / 2)
+        .frame(width: size, height: size)
+        .padding(.bottom, -size * 0.12)   // the gauge is open at the bottom; don't leave a gap under it
+        .accessibilityElement()
+        .accessibilityLabel(check.expected.map { String(format: "%.0f%% done; steady progress would be %.0f%% by now", p * 100, $0 * 100) }
+                            ?? String(format: "%.0f%% done", p * 100))
+    }
+}
+
 private struct PromiseRow: View {
     let promise: Promise
     let check: PromiseCheck
@@ -606,35 +649,67 @@ struct PromiseDetailView: View {
     var body: some View {
         let m = promise.measure
         List {
+            // Hero: the verdict, the promise, and how far along it is, as a gauge you can read at a glance.
             Section {
-                VStack(alignment: .leading, spacing: 10) {
+                VStack(spacing: 12) {
                     StatusPill(status: check.status)
                     Text(promise.title).font(.title3.bold())
-                    if let w = promise.wording, !w.isEmpty {
-                        Text("“\(w)”").font(.subheadline).italic().foregroundStyle(.secondary)
-                    }
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                     if check.progress != nil {
-                        PromiseProgressBar(check: check, height: 10).padding(.top, 4)
+                        PromiseGauge(check: check).padding(.top, 4)
                         if let e = check.expected {
-                            Text(String(format: "%.0f%% of the way there. The tick shows where steady progress from the promise to its deadline would be by now (%.0f%%).",
-                                        min(1, max(0, check.progress ?? 0)) * 100, e * 100))
-                                .font(.caption).foregroundStyle(.secondary)
-                                .fixedSize(horizontal: false, vertical: true)
+                            HStack(spacing: 6) {
+                                Capsule().fill(Color.primary.opacity(0.75)).frame(width: 3, height: 12)
+                                Text(String(format: "Steady progress would be %.0f%% by now", e * 100))
+                            }
+                            .font(.caption).foregroundStyle(.secondary)
                         }
+                    } else {
+                        Image(systemName: check.status.symbol)
+                            .font(.system(size: 44))
+                            .foregroundStyle(check.status.color)
+                            .frame(width: 96, height: 96)
+                            .background(check.status.color.opacity(0.14), in: .circle)
+                            .padding(.vertical, 6)
                     }
                     Text(check.explanation).font(.footnote).foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
                 }
-                .padding(.vertical, 4)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 8)
             }
+            // The key numbers, two by two.
             Section {
-                LabeledContent("Target", value: check.target)
-                LabeledContent("Latest", value: check.latest)
-                if let d = promise.deadline { LabeledContent("Deadline", value: PromiseChecker.dateLabel(PromiseChecker.date(d))) }
-                if let made = promise.made {
-                    LabeledContent("Promised", value: PromiseChecker.dateLabel(PromiseChecker.date(made)) + (promise.election.map { " · \($0) election" } ?? ""))
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12, alignment: .topLeading),
+                                    GridItem(.flexible(), spacing: 12, alignment: .topLeading)],
+                          alignment: .leading, spacing: 16) {
+                    stat("chart.line.uptrend.xyaxis", check.latest, check.asOf.map { "Latest · \(PromiseChecker.dateLabel($0))" } ?? "Latest")
+                    stat("scope", check.target, "Target")
+                    stat("flag.checkered", PromiseChecker.date(promise.deadline).map(PromiseChecker.dateLabel) ?? "None",
+                         deadlineText)
+                    stat("calendar", PromiseChecker.date(promise.made).map(PromiseChecker.dateLabel) ?? "—",
+                         promise.election.map { "Promised\n\($0) election" } ?? "Promised")
                 }
-                if let asOf = check.asOf { LabeledContent("Figures to", value: PromiseChecker.dateLabel(asOf)) }
+                .padding(.vertical, 6)
+            }
+            if !timeline.isEmpty {
+                Section("Timeline") {
+                    VStack(alignment: .leading, spacing: 0) {
+                        ForEach(Array(timeline.enumerated()), id: \.offset) { i, ev in
+                            timelineRow(ev, last: i == timeline.count - 1)
+                        }
+                    }
+                    .padding(.vertical, 6)
+                }
+            }
+            if let w = promise.wording, !w.isEmpty {
+                Section("In their words") {
+                    Text("“\(w)”").font(.subheadline).italic()
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.vertical, 2)
+                }
             }
             if !check.points.isEmpty {
                 Section("Progress") {
@@ -669,7 +744,6 @@ struct PromiseDetailView: View {
             // Every link someone needs to check the verdict for themselves: the promise, the data, the rule.
             Section {
                 step(1, "What was promised") {
-                    if let w = promise.wording, !w.isEmpty { Text("“\(w)”").italic() }
                     Text(promise.made.map { "Promised \(PromiseChecker.dateLabel(PromiseChecker.date($0)))" + (promise.election.map { ", \($0) election" } ?? "") } ?? "")
                         .foregroundStyle(.secondary)
                     if let s = promise.sourceUrl, let url = URL(string: s) {
@@ -710,6 +784,88 @@ struct PromiseDetailView: View {
         .listStyle(.insetGrouped)
         .navigationTitle("Promise")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func stat(_ icon: String, _ value: String, _ label: String) -> some View {
+        HStack(alignment: .top, spacing: 10) {
+            Image(systemName: icon)
+                .font(.body.weight(.semibold))
+                .foregroundStyle(check.status.color)
+                .frame(width: 32, height: 32)
+                .background(check.status.color.opacity(0.14), in: .rect(cornerRadius: 9))
+            VStack(alignment: .leading, spacing: 2) {
+                Text(value).font(.subheadline.weight(.semibold))
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(label).font(.caption).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
+    }
+
+    /// "Deadline" with how long is left on a second line ("7 months left", "passed"), or "No deadline".
+    private var deadlineText: String {
+        guard let d = PromiseChecker.date(promise.deadline) else { return "No deadline" }
+        if d < .now { return "Deadline\npassed" }
+        let c = Calendar.current.dateComponents([.year, .month], from: .now, to: d)
+        let months = (c.year ?? 0) * 12 + (c.month ?? 0)
+        if months >= 24 { return "Deadline\n\(months / 12) years left" }
+        if months >= 2 { return "Deadline\n\(months) months left" }
+        let days = Calendar.current.dateComponents([.day], from: .now, to: d).day ?? 0
+        return "Deadline\n\(days) day\(days == 1 ? "" : "s") left"
+    }
+
+    private struct TimelineEvent {
+        let date: Date
+        let title: String
+        let detail: String?
+        let done: Bool
+        let tint: Color
+    }
+
+    /// The promise's life so far, oldest first: made, latest official figure, deadline.
+    private var timeline: [TimelineEvent] {
+        var evs: [TimelineEvent] = []
+        if let d = PromiseChecker.date(promise.made) {
+            evs.append(.init(date: d, title: "Promise made", detail: promise.election.map { "\($0) election" }, done: true, tint: .secondary))
+        }
+        if let d = check.asOf {
+            evs.append(.init(date: d, title: "Latest official figure", detail: check.latest, done: true, tint: check.status.color))
+        }
+        if let d = PromiseChecker.date(promise.deadline) {
+            let past = d < .now
+            evs.append(.init(date: d, title: past ? "Deadline" : "Deadline ahead", detail: "Target: \(check.target)", done: past,
+                             tint: past ? check.status.color : .secondary))
+        }
+        return evs.count > 1 ? evs.sorted { $0.date < $1.date } : []
+    }
+
+    private func timelineRow(_ ev: TimelineEvent, last: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(ev.title).font(.subheadline.weight(.semibold))
+                .foregroundStyle(ev.done ? .primary : .secondary)
+            Text(PromiseChecker.dateLabel(ev.date) + (ev.detail.map { " · \($0)" } ?? ""))
+                .font(.caption).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.leading, 26)
+        .padding(.bottom, last ? 0 : 18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(alignment: .topLeading) {
+            VStack(spacing: 0) {
+                Group {
+                    if ev.done { Circle().fill(ev.tint) } else { Circle().strokeBorder(ev.tint, lineWidth: 2) }
+                }
+                .frame(width: 12, height: 12)
+                .padding(.top, 4)
+                if !last {
+                    Rectangle().fill(Color.secondary.opacity(0.3)).frame(width: 2)
+                }
+            }
+            .frame(width: 12)
+        }
+        .accessibilityElement(children: .combine)
     }
 
     /// Where the figure comes from: the tracker's own series, or the Economy figure's official publisher.
