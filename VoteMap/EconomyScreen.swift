@@ -85,6 +85,8 @@ struct EconomyData: Codable {
     let layout: Layout?
     /// Major tax changes by government, for the Home page (tools/data/tax_changes.json). Optional for older files.
     let taxChanges: TaxChanges?
+    /// Measurable federal election promises, checked against these figures (tools/data/promises.json).
+    let promises: PromiseData?
 
     struct Layout: Codable {
         struct Card: Codable {
@@ -140,7 +142,9 @@ struct EconomyData: Codable {
         var id: String { label }
 
         func format(_ v: Double, row: Row) -> String {
-            prefix + v.formatted(.number.precision(.fractionLength(decimals))) + (row.suffix ?? suffix)
+            // A minus sign goes before the "$" ("−$13.4bn", not "$-13.4bn").
+            (v < 0 && !prefix.isEmpty ? "−" : "") + prefix
+                + (prefix.isEmpty ? v : abs(v)).formatted(.number.precision(.fractionLength(decimals))) + (row.suffix ?? suffix)
         }
     }
 
@@ -2296,8 +2300,11 @@ private struct SplitChange: View {
             let up = shown > 0
             let color: Color = shown == 0 || split.good == nil ? .secondary
                 : (up == (split.good == "up")) ? .green : .red
-            let number = split.change == "pct" ? String(format: "%.0f%%", abs(shown)) : String(format: "%.1f pts", abs(shown))
-            Text(shown == 0 ? (split.change == "pct" ? "0%" : "0 pts") : (up ? "▲" : "▼") + number)
+            // "abs": the change in the figure's own units ($bn for budget balances), not "points".
+            let number = split.change == "pct" ? String(format: "%.0f%%", abs(shown))
+                : split.change == "abs" ? split.prefix + String(format: "%.1f", abs(shown)) + split.suffix
+                : String(format: "%.1f pts", abs(shown))
+            Text(shown == 0 ? (split.change == "pct" ? "0%" : split.change == "abs" ? "no change" : "0 pts") : (up ? "▲" : "▼") + number)
                 .font(.caption.monospacedDigit()).foregroundStyle(color).lineLimit(1)
         }
     }
@@ -2399,7 +2406,7 @@ enum StateEconomy {
         switch j { case .act: "Australian Capital Territory"; default: j.label }
     }
     /// Figures that aren't published by state (set nationally, or the ABS doesn't split them).
-    static let nationalOnly = "The cash rate, mortgage rates, the minimum wage, business power and loan rates, the budget, net debt, federal spending and tax, spending by category, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city; electricity and gas prices are national. Assault rates are only shown for a state, and not for Victoria, which doesn't release them."
+    static let nationalOnly = "The cash rate, mortgage rates, the minimum wage, business power and loan rates, federal spending and tax, spending by category, the dollar and trade are national figures, so they aren't shown for a state. Inflation and rents are for the capital city; electricity and gas prices are national. Assault rates are only shown for a state, and not for Victoria, which doesn't release them."
 
     /// Each figure's state history as a breakdown row, keyed by figure id.
     static func rows(_ data: EconomyData, _ j: Jurisdiction) -> [String: (split: EconomyData.Split, row: EconomyData.Split.Row)] {

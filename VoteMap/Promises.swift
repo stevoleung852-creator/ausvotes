@@ -1,0 +1,575 @@
+import SwiftUI
+import Charts
+
+// The Promise tracker: the federal government's measurable election promises, each checked against an official
+// figure the app already has (tools/data/promises.json, merged into economy.json). The same rules judge every
+// promise, so the verdict comes from the data, not from anyone's opinion.
+
+struct PromiseData: Codable {
+    let government: String
+    let party: String
+    let promises: [Promise]
+    /// Official figures for promises the economy data doesn't cover (tools/data/promise_series.json).
+    var series: [String: PromiseSeries]? = nil
+}
+
+/// One official figure kept just for the Promise tracker, each point dated, with its source.
+struct PromiseSeries: Codable {
+    let title: String
+    let unit: String?
+    let freq: String?
+    let source: String
+    let url: String?
+    let notes: String?
+    let points: [[PointValue]]
+    /// A point is ["2025-06-30", -28.9]: a date string then a number.
+    enum PointValue: Codable {
+        case date(String), number(Double)
+        init(from decoder: Decoder) throws {
+            let c = try decoder.singleValueContainer()
+            if let d = try? c.decode(Double.self) { self = .number(d) } else { self = .date(try c.decode(String.self)) }
+        }
+        func encode(to encoder: Encoder) throws {
+            var c = encoder.singleValueContainer()
+            switch self { case .date(let s): try c.encode(s); case .number(let d): try c.encode(d) }
+        }
+    }
+    var values: [(date: String, value: Double)] {
+        points.compactMap { p in
+            guard p.count >= 2, case .date(let d) = p[0], case .number(let v) = p[1] else { return nil }
+            return (d, v)
+        }
+    }
+}
+
+struct Promise: Codable, Identifiable {
+    struct Measure: Codable {
+        /// The app's figure (an economy series id), or nil while the data isn't in the app yet.
+        let series: String?
+        /// "cumulative" (add up since the start), "level" (latest value), "change" / "changePct" (change in a
+        /// level since the start), "every" (must hold in every period since the start).
+        let kind: String
+        let start: String?
+        let target: Double?
+        let unit: String?
+        /// "atLeast" or "atMost".
+        let direction: String?
+        /// Multiplies the series value into `unit` (homes completed are in thousands: 1000).
+        let scale: Double?
+        /// The starting value for a running total that began at zero (homes, batteries, enrolments).
+        let base: Double?
+        /// "extra" reads an indicator's second figure (the budget balance in $bn rather than % of GDP).
+        let field: String?
+        let note: String?
+    }
+    struct DataNeeded: Codable {
+        let name: String
+        let publisher: String?
+        let url: String?
+        let frequency: String?
+    }
+    let id: String
+    let title: String
+    let wording: String?
+    let made: String?
+    let election: Int?
+    let deadline: String?
+    let category: String
+    let measure: Measure
+    let dataNeeded: DataNeeded?
+    let source: String
+    let sourceUrl: String?
+}
+
+/// How a promise is going, worked out from the data.
+struct PromiseCheck {
+    enum Status: String {
+        case onTrack = "On track", offTrack = "Off track", delivered = "Delivered", late = "Delivered late",
+             notDelivered = "Not delivered", awaiting = "Awaiting data"
+        var color: Color {
+            switch self {
+            case .onTrack: .teal
+            case .delivered: .green
+            case .late: .mint
+            case .offTrack: .orange
+            case .notDelivered: .red
+            case .awaiting: .gray
+            }
+        }
+        var symbol: String {
+            switch self {
+            case .onTrack: "arrow.up.forward.circle.fill"
+            case .delivered: "checkmark.seal.fill"
+            case .late: "clock.badge.checkmark.fill"
+            case .offTrack: "exclamationmark.triangle.fill"
+            case .notDelivered: "xmark.seal.fill"
+            case .awaiting: "clock.fill"
+            }
+        }
+    }
+    let status: Status
+    /// How far towards the target (1 = reached), where that makes sense.
+    let progress: Double?
+    /// Where a straight line from the start to the target by the deadline would be by now.
+    let expected: Double?
+    let latest: String
+    let target: String
+    /// One sentence on how the verdict was reached.
+    let explanation: String
+    /// The figure since the start, in the promise's units (a running total for "add up" promises), for the chart.
+    let points: [(date: Date, value: Double)]
+    let targetValue: Double?
+    let asOf: Date?
+}
+
+enum PromiseChecker {
+    private static let iso: DateFormatter = {
+        let f = DateFormatter(); f.dateFormat = "yyyy-MM-dd"; f.locale = Locale(identifier: "en_AU")
+        f.timeZone = TimeZone(identifier: "Australia/Sydney"); return f
+    }()
+    static func date(_ s: String?) -> Date? { s.flatMap { iso.date(from: $0) } }
+    static func dateLabel(_ d: Date?) -> String { d?.formatted(.dateTime.day().month(.abbreviated).year()) ?? "" }
+
+    static func format(_ v: Double, unit: String?) -> String {
+        switch unit ?? "" {
+        case "%", "per cent": return String(format: "%.1f%%", v)
+        case "pts", "points": return String(format: "%+.1f pts", v)
+        case "$bn": return String(format: v < 0 ? "−$%.1fbn" : "$%.1fbn", abs(v))
+        case "$": return String(format: v < 0 ? "−$%.0f" : "$%.0f", abs(v))
+        case "": return String(format: "%.1f", v)
+        default:
+            let a = abs(v)
+            let n = a >= 1_000_000 ? String(format: "%.2fm", a / 1_000_000) : a >= 10_000 ? String(format: "%.0fk", a / 1000)
+                : a >= 1000 ? String(format: "%.1fk", a / 1000) : String(format: a < 10 ? "%.1f" : "%.0f", a)
+            return (v < 0 ? "−" : "") + n + " " + (unit ?? "")
+        }
+    }
+
+    /// The figure behind a promise, as dates and values in the promise's units.
+    @MainActor static func series(for m: Promise.Measure, store: DataStore) -> [(date: Date, value: Double)]? {
+        guard let id = m.series else { return nil }
+        let scale = m.scale ?? 1
+        if let own = store.economyData?.promises?.series?[id] {
+            return own.values.compactMap { p in date(p.date).map { ($0, p.value * scale) } }
+        }
+        if m.field == "extra", let ind = store.economyData?.indicators?.first(where: { $0.id == id }) {
+            return ind.points.compactMap { p in
+                guard let x = p.extra, let d = date(p.date) else { return nil }
+                return (d, x * scale)
+            }
+        }
+        guard let s = store.econSeries[id] else { return nil }
+        // The cash rate gets a "now" point for charts; drop it so it doesn't count as a new reading.
+        let pts = id == "cashRate" ? Array(s.points.dropLast()) : s.points
+        return pts.map { ($0.date, $0.value * scale) }
+    }
+
+    /// The figure's name: an economy series, or one of the tracker's own.
+    @MainActor static func title(of id: String?, store: DataStore) -> String {
+        guard let id else { return "" }
+        return store.econSeries[id]?.title ?? store.economyData?.promises?.series?[id]?.title ?? id
+    }
+
+    @MainActor static func check(_ p: Promise, store: DataStore) -> PromiseCheck? {
+        let m = p.measure
+        guard let all = series(for: m, store: store), !all.isEmpty else { return nil }
+        let start = date(m.start) ?? date(p.made)
+        let deadline = date(p.deadline)
+        let atMost = m.direction == "atMost"
+        let target = m.target
+        let fmt = { (v: Double) in format(v, unit: m.unit) }
+        guard let last = all.last else { return nil }
+        // Data reaches the deadline when its newest reading is within about a quarter of it.
+        let dataPastDeadline = deadline.map { last.date >= $0.addingTimeInterval(-80 * 86400) } ?? false
+        let deadlinePassed = deadline.map { $0 < .now } ?? false
+        func expected(at d: Date) -> Double? {
+            guard let start, let deadline, deadline > start else { return nil }
+            return min(1, max(0, d.timeIntervalSince(start) / deadline.timeIntervalSince(start)))
+        }
+        func verdict(meets: Bool, progress: Double?, expectedNow: Double?, final: Bool = false) -> PromiseCheck.Status {
+            if deadlinePassed { return dataPastDeadline ? (meets ? .delivered : .notDelivered) : .awaiting }
+            // Met with no deadline to wait for, or a count that has already reached its total: delivered.
+            if meets && (deadline == nil || final) { return .delivered }
+            if meets { return .onTrack }
+            if let progress, let expectedNow { return progress >= expectedNow * 0.95 ? .onTrack : .offTrack }
+            return .offTrack
+        }
+        let upTo = deadline ?? .distantFuture
+
+        switch m.kind {
+        case "cumulative":
+            guard let target, target != 0, let start else { return nil }
+            var running = 0.0
+            var pts: [(date: Date, value: Double)] = []
+            for pt in all where pt.date > start && pt.date <= upTo {
+                running += pt.value
+                pts.append((pt.date, running))
+            }
+            let progress = running / target
+            let exp = pts.last.flatMap { expected(at: $0.date) }
+            let status = verdict(meets: progress >= 1, progress: progress, expectedNow: exp, final: true)
+            let pace = exp.map { String(format: "a straight line to the target would be at %.0f%% by now", $0 * 100) } ?? ""
+            return PromiseCheck(status: status, progress: progress, expected: exp,
+                                latest: "\(fmt(running)) so far", target: fmt(target),
+                                explanation: "Adds up \(title(of: m.series, store: store).lowercased()) since \(dateLabel(start)): \(String(format: "%.0f%%", progress * 100)) of the target\(pace.isEmpty ? "" : "; " + pace).",
+                                points: pts, targetValue: target, asOf: pts.last?.date)
+
+        case "level":
+            guard let target else { return nil }
+            let atDeadline = deadlinePassed ? (all.last { $0.date <= upTo } ?? last) : last
+            let v = atDeadline.value
+            let meets = atMost ? v <= target : v >= target
+            let nowMeets = atMost ? last.value <= target : last.value >= target
+            var progress: Double?
+            var exp = expected(at: atDeadline.date)
+            let atStart = start.flatMap { st in (all.last { $0.date <= st } ?? all.first)?.value }
+            if let base = m.base, base != target {
+                // Progress from a fixed zero (2005 emissions, or a count that started at nothing). The steady pace
+                // runs from where things stood when the promise was made to the target by the deadline.
+                progress = (v - base) / (target - base)
+                if let atStart, let e = exp {
+                    let s0 = (atStart - base) / (target - base)
+                    exp = s0 + e * (1 - s0)
+                }
+            } else if let v0 = atStart, v0 != target {
+                progress = (v - v0) / (target - v0)
+            }
+            if meets, let p = progress, p < 1 { progress = 1 }
+            var status = verdict(meets: meets, progress: progress, expectedNow: progress == nil ? nil : exp)
+            // Missed at the deadline but met since: say so, rather than leaving it as not delivered.
+            var latestText = fmt(v)
+            if status == .notDelivered && nowMeets {
+                status = .late
+                progress = progress == nil ? nil : 1
+                latestText = "\(fmt(last.value)) now (\(fmt(v)) at the deadline)"
+            }
+            let pts = all.filter { start == nil || $0.date >= start!.addingTimeInterval(-370 * 86400) }
+            return PromiseCheck(status: status, progress: progress, expected: progress == nil ? nil : exp,
+                                latest: latestText, target: (atMost ? "at most " : "at least ") + fmt(target),
+                                explanation: status == .late ? "Missed at the deadline (\(fmt(v))), but the latest figure, \(fmt(last.value)), meets the target." : meets ? "The latest figure, \(fmt(v)), meets the target." : "The latest figure, \(fmt(v)), doesn't meet the target of \(fmt(target)) yet.",
+                                points: pts, targetValue: target, asOf: atDeadline.date)
+
+        case "change", "changePct":
+            guard let target, target != 0, let start,
+                  let base = all.last(where: { $0.date <= start }) ?? all.first else { return nil }
+            let atDeadline = deadlinePassed ? (all.last { $0.date <= upTo } ?? last) : last
+            let change = m.kind == "change" ? atDeadline.value - base.value : (atDeadline.value / base.value - 1) * 100
+            let meets = atMost ? change <= target : change >= target
+            let progress = change / target
+            let exp = expected(at: atDeadline.date)
+            let status = verdict(meets: meets, progress: progress, expectedNow: exp)
+            let unitFmt = { (v: Double) in m.kind == "changePct" ? String(format: "%+.1f%%", v) : fmt(v) }
+            let pts = all.filter { $0.date >= base.date }.map { pt in
+                (pt.date, m.kind == "change" ? pt.value - base.value : (pt.value / base.value - 1) * 100)
+            }
+            return PromiseCheck(status: status, progress: progress, expected: exp,
+                                latest: "\(unitFmt(change)) since \(dateLabel(base.date))", target: unitFmt(target),
+                                explanation: "Compares the latest figure with \(dateLabel(base.date)): a change of \(unitFmt(change)) against a target of \(unitFmt(target)).",
+                                points: pts, targetValue: target, asOf: atDeadline.date)
+
+        case "compoundAnnual":
+            // The figure is a yearly % change each quarter (electricity prices). Chain those changes from the start
+            // to get the total change since then: each reading compounds onto the one a year earlier, and readings
+            // in the first year compound onto the start for the part of the year they cover.
+            guard let target, let start else { return nil }
+            let after = all.filter { $0.date > start }
+            guard !after.isEmpty else { return nil }
+            var index: [(date: Date, value: Double)] = []
+            for pt in after {
+                let yearEarlier = pt.date.addingTimeInterval(-365.25 * 86400)
+                let prior = index.last { abs($0.date.timeIntervalSince(yearEarlier)) < 40 * 86400 }
+                let level: Double
+                if let prior {
+                    level = prior.value * (1 + pt.value / 100)
+                } else {
+                    let years = pt.date.timeIntervalSince(start) / (365.25 * 86400)
+                    level = pow(1 + pt.value / 100, min(1, years))
+                }
+                index.append((pt.date, level))
+            }
+            let atDeadline = deadlinePassed ? (index.last { $0.date <= upTo } ?? index.last!) : index.last!
+            let change = (atDeadline.value - 1) * 100
+            let meets = atMost ? change <= target : change >= target
+            let status: PromiseCheck.Status = deadlinePassed ? (dataPastDeadline ? (meets ? .delivered : .notDelivered) : .awaiting)
+                : (meets ? .onTrack : .offTrack)
+            let sign = { (v: Double) in String(format: "%+.1f%%", v) }
+            return PromiseCheck(status: status, progress: nil, expected: nil,
+                                latest: "\(sign(change)) since \(dateLabel(start))",
+                                target: atMost ? "no higher than \(sign(target))" : "at least \(sign(target))",
+                                explanation: "Chains the yearly price changes since \(dateLabel(start)): prices are \(sign(change)) by \(dateLabel(atDeadline.date)).",
+                                points: index.map { ($0.date, ($0.value - 1) * 100) }, targetValue: target, asOf: atDeadline.date)
+
+        case "every":
+            let threshold = target ?? 0
+            let periods = all.filter { (start == nil || $0.date > start!) && $0.date <= upTo }
+            guard !periods.isEmpty else {
+                return PromiseCheck(status: .awaiting, progress: nil, expected: nil, latest: "No figures yet",
+                                    target: (atMost ? "at most " : "at least ") + fmt(threshold) + " each period",
+                                    explanation: "No figures have been published since the promise yet.",
+                                    points: [], targetValue: threshold, asOf: nil)
+            }
+            let met = periods.filter { atMost ? $0.value <= threshold : $0.value >= threshold }.count
+            let allMet = met == periods.count
+            let status: PromiseCheck.Status = deadlinePassed ? (dataPastDeadline ? (allMet ? .delivered : .notDelivered) : .awaiting)
+                : (allMet ? .onTrack : .offTrack)
+            return PromiseCheck(status: status, progress: Double(met) / Double(periods.count), expected: nil,
+                                latest: "\(met) of \(periods.count) met", target: (atMost ? "at most " : "at least ") + fmt(threshold) + " each time",
+                                explanation: "Checks every figure published since the promise: \(met) of \(periods.count) met the target.",
+                                points: periods, targetValue: threshold, asOf: periods.last?.date)
+
+        default:
+            return nil
+        }
+    }
+}
+
+// MARK: - Screens
+
+/// The Promise tracker (Home tile): a summary, then every promise grouped by topic.
+struct PromisesScreen: View {
+    var embedded = false
+    @Environment(DataStore.self) private var store
+
+    var body: some View {
+        StackRoot(embedded: embedded) {
+            Group {
+                if let data = store.economyData?.promises {
+                    PromiseList(data: data)
+                } else {
+                    ContentUnavailableView("No promises yet", systemImage: "checkmark.seal",
+                                           description: Text("They'll appear after the next data update."))
+                }
+            }
+            .navigationTitle("Promise tracker")
+            .navigationBarTitleDisplayMode(.inline)
+        }
+    }
+}
+
+private struct PromiseList: View {
+    let data: PromiseData
+    @Environment(DataStore.self) private var store
+    @State private var filter: PromiseCheck.Status?
+
+    var body: some View {
+        let checked = data.promises.compactMap { p in PromiseChecker.check(p, store: store).map { (p, $0) } }
+        let counts = Dictionary(grouping: checked, by: \.1.status).mapValues(\.count)
+        let shown = checked.filter { filter == nil || $0.1.status == filter }
+        let groups = Dictionary(grouping: shown, by: \.0.category).sorted { $0.key < $1.key }
+        List {
+            Section {
+                VStack(alignment: .leading, spacing: 10) {
+                    Text("\(data.government) government's promises").font(.headline)
+                    Text("Promises with a number and a deadline, checked against official figures. The same rules judge every promise.")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            chip(nil, "All \(checked.count)")
+                            ForEach([PromiseCheck.Status.delivered, .late, .onTrack, .offTrack, .notDelivered, .awaiting], id: \.self) { s in
+                                if let n = counts[s], n > 0 { chip(s, "\(s.rawValue) \(n)") }
+                            }
+                        }
+                    }
+                    .scrollClipDisabled()
+                }
+                .padding(.vertical, 4)
+            }
+            ForEach(groups, id: \.key) { category, rows in
+                Section(category) {
+                    ForEach(rows, id: \.0.id) { p, c in
+                        NavigationLink { PromiseDetailView(promise: p, check: c) } label: { PromiseRow(promise: p, check: c) }
+                    }
+                }
+            }
+            Section {
+            } footer: {
+                Text("“On track” means progress so far is at least in line with a straight line from when the promise was made to the target by its deadline (or the target is already met). Each promise says which official figure it's checked against and how that differs from the government's own measure.")
+            }
+        }
+        .listStyle(.insetGrouped)
+    }
+
+    private func chip(_ s: PromiseCheck.Status?, _ label: String) -> some View {
+        let on = filter == s
+        return Button { filter = s } label: {
+            HStack(spacing: 5) {
+                if let s { Circle().fill(s.color).frame(width: 7, height: 7) }
+                Text(label)
+            }
+            .font(.caption.weight(.semibold))
+            .padding(.horizontal, 10).padding(.vertical, 6)
+            .background(on ? Color.accentColor : Color(.tertiarySystemFill), in: .capsule)
+            .foregroundStyle(on ? .white : .primary)
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+private struct StatusPill: View {
+    let status: PromiseCheck.Status
+    var body: some View {
+        Label(status.rawValue, systemImage: status.symbol)
+            .labelStyle(PillLabelStyle())
+            .font(.caption2.weight(.bold))
+            .padding(.horizontal, 7).padding(.vertical, 3)
+            .background(status.color.opacity(0.18), in: .capsule)
+            .foregroundStyle(status.color)
+    }
+}
+
+private struct PillLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(spacing: 3) { configuration.icon; configuration.title }
+    }
+}
+
+/// A bar towards the target, with a tick where a straight-line pace would be by now.
+private struct PromiseProgressBar: View {
+    let check: PromiseCheck
+    var height: CGFloat = 6
+    var body: some View {
+        // Every bar is the same height; the pace tick sits on top of it (it used to stretch the bar to its own height).
+        GeometryReader { geo in
+            let w = geo.size.width
+            ZStack(alignment: .leading) {
+                Capsule().fill(Color.secondary.opacity(0.18)).frame(height: height)
+                if let p = check.progress {
+                    Capsule().fill(check.status.color).frame(width: w * min(1, max(0, p)), height: height)
+                }
+            }
+            .frame(height: height)
+            .overlay(alignment: .leading) {
+                if let e = check.expected {
+                    Rectangle().fill(Color.primary.opacity(0.7)).frame(width: 2, height: height + 6)
+                        .offset(x: w * e - 1)
+                }
+            }
+        }
+        .frame(height: height)
+        .padding(.vertical, 3)
+    }
+}
+
+private struct PromiseRow: View {
+    let promise: Promise
+    let check: PromiseCheck
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(promise.title).font(.subheadline.weight(.semibold))
+                Spacer(minLength: 8)
+                StatusPill(status: check.status)
+            }
+            if check.progress != nil { PromiseProgressBar(check: check) }
+            Text("\(check.latest) · target \(check.target)\(promise.deadline.map { " by " + PromiseChecker.dateLabel(PromiseChecker.date($0)) } ?? "")")
+                .font(.caption).foregroundStyle(.secondary)
+        }
+        .padding(.vertical, 3)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+struct PromiseDetailView: View {
+    let promise: Promise
+    let check: PromiseCheck
+    @Environment(DataStore.self) private var store
+
+    var body: some View {
+        let m = promise.measure
+        List {
+            Section {
+                VStack(alignment: .leading, spacing: 10) {
+                    StatusPill(status: check.status)
+                    Text(promise.title).font(.title3.bold())
+                    if let w = promise.wording, !w.isEmpty {
+                        Text("“\(w)”").font(.subheadline).italic().foregroundStyle(.secondary)
+                    }
+                    if check.progress != nil { PromiseProgressBar(check: check, height: 10).padding(.top, 4) }
+                    Text(check.explanation).font(.footnote).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.vertical, 4)
+            }
+            Section {
+                LabeledContent("Target", value: check.target)
+                LabeledContent("Latest", value: check.latest)
+                if let d = promise.deadline { LabeledContent("Deadline", value: PromiseChecker.dateLabel(PromiseChecker.date(d))) }
+                if let made = promise.made {
+                    LabeledContent("Promised", value: PromiseChecker.dateLabel(PromiseChecker.date(made)) + (promise.election.map { " · \($0) election" } ?? ""))
+                }
+                if let asOf = check.asOf { LabeledContent("Figures to", value: PromiseChecker.dateLabel(asOf)) }
+            }
+            if !check.points.isEmpty {
+                Section("Progress") {
+                    Chart {
+                        ForEach(Array(check.points.enumerated()), id: \.offset) { _, pt in
+                            if m.kind == "every" {
+                                BarMark(x: .value("Date", pt.date), y: .value("Value", pt.value))
+                                    .foregroundStyle(check.status.color.gradient)
+                            } else {
+                                LineMark(x: .value("Date", pt.date), y: .value("Value", pt.value))
+                                    .foregroundStyle(check.status.color)
+                            }
+                        }
+                        if let t = check.targetValue {
+                            RuleMark(y: .value("Target", t))
+                                .foregroundStyle(.secondary)
+                                .lineStyle(StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                                .annotation(position: .top, alignment: .leading) {
+                                    Text("Target").font(.caption2).foregroundStyle(.secondary)
+                                }
+                        }
+                        if let d = PromiseChecker.date(promise.deadline), d < .now.addingTimeInterval(400 * 86400) {
+                            RuleMark(x: .value("Deadline", d))
+                                .foregroundStyle(.secondary.opacity(0.6))
+                                .lineStyle(StrokeStyle(lineWidth: 1, dash: [2, 3]))
+                        }
+                    }
+                    .frame(height: 200)
+                    .padding(.vertical, 6)
+                }
+            }
+            Section {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Checked against").font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                    Text(PromiseChecker.title(of: m.series, store: store)).font(.subheadline)
+                    if let own = store.economyData?.promises?.series?[m.series ?? ""] {
+                        Text("Source: \(own.source)").font(.caption).foregroundStyle(.secondary)
+                        if let n = own.notes, !n.isEmpty {
+                            Text(n).font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                    if let note = m.note, !note.isEmpty {
+                        Text(note).font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+                .padding(.vertical, 2)
+                if let s = promise.sourceUrl, let url = URL(string: s) {
+                    Link(destination: url) {
+                        Label("Where it was promised: \(promise.source)", systemImage: "building.columns")
+                            .font(.subheadline)
+                    }
+                }
+            } header: {
+                Text("How it's measured")
+            }
+            Section {
+                AskAIRow(prompt: askPrompt, subtitle: "What's driving progress on this promise")
+            }
+        }
+        .listStyle(.insetGrouped)
+        .navigationTitle("Promise")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var askPrompt: AskAIPrompt {
+        var facts = ["Promise: \(promise.title)"]
+        if let w = promise.wording { facts.append("Wording: \(w)") }
+        if let made = promise.made { facts.append("Made: \(made)\(promise.election.map { ", at the \($0) election" } ?? "")") }
+        if let d = promise.deadline { facts.append("Deadline: \(d)") }
+        facts += ["Target: \(check.target)", "Latest: \(check.latest)", "Status in the app: \(check.status.rawValue)", check.explanation]
+        if let note = promise.measure.note { facts.append("Measurement note: \(note)") }
+        return AskAIPrompt(question: "How is the federal government going on this election promise, what's driving progress, and what do supporters and critics say?",
+                           context: facts, source: "official figures in the AusVotes app", title: promise.title)
+    }
+}

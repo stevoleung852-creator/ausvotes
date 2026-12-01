@@ -4,7 +4,7 @@ import SwiftUI
 
 /// Each section of the app: a Home tile, and optionally a tab.
 enum AppModule: String, CaseIterable, Identifiable, Hashable {
-    case map, results, history, policies, economy, parties, watch, taxes
+    case map, results, history, policies, economy, parties, watch, taxes, promises
     var id: String { rawValue }
 
     var title: String {
@@ -17,6 +17,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .parties: "Parties"
         case .watch: "Watch"
         case .taxes: "Tax changes"
+        case .promises: "Promise tracker"
         }
     }
 
@@ -30,6 +31,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .parties: "flag.2.crossed"
         case .watch: "play.rectangle.fill"
         case .taxes: "building.columns.fill"
+        case .promises: "checkmark.seal.fill"
         }
     }
 
@@ -43,6 +45,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .parties: .pink
         case .watch: .red
         case .taxes: .brown
+        case .promises: .mint
         }
     }
 
@@ -58,6 +61,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .parties: PartiesScreen(embedded: embedded)
         case .watch: WatchScreen(embedded: embedded)
         case .taxes: TaxesScreen(embedded: embedded)
+        case .promises: PromisesScreen(embedded: embedded)
         }
     }
 }
@@ -457,6 +461,10 @@ struct HomeScreen: View {
             return "\(store.elections.count) elections since 2006"
         case .taxes:
             return "\(store.economyData?.taxChanges?.changes.count ?? 0) changes"
+        case .promises:
+            // Only promises the app can check against its figures are shown, so count those.
+            let n = (store.economyData?.promises?.promises ?? []).filter { PromiseChecker.check($0, store: store) != nil }.count
+            return n == 0 ? "Federal government" : "\(n) federal \(n == 1 ? "promise" : "promises") checked"
         case .policies:
             // The tile opens every parliament's seats and votes, so say that (the old count was federal
             // policy topics only, which read like a total for all nine).

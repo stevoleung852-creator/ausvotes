@@ -1,0 +1,1277 @@
+{
+  "_about": "General government sector net debt by state and territory, at 30 June, from each Treasury's Uniform Presentation Framework figures (actual outcomes).",
+  "states": {
+    "nsw": {
+      "name": "New South Wales",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": 3645,
+          "pct": 1.0,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": 5663,
+          "pct": 1.5,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": 8170,
+          "pct": 2.1,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": 9161,
+          "pct": 2.2,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "netDebt": 7960,
+          "pct": 1.8,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "netDebt": 14127,
+          "pct": 3.0,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": 11907,
+          "pct": 2.5,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": 6869,
+          "pct": 1.4,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": 5461,
+          "pct": 1.1,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": -57,
+          "pct": -0.0,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "netDebt": -9344,
+          "pct": -1.6,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": -11195,
+          "pct": -1.9,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": -10401,
+          "pct": -1.7,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "netDebt": 22732,
+          "pct": 3.6,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "netDebt": 37076,
+          "pct": 5.8,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 55781,
+          "pct": 8.0,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 74873,
+          "pct": 9.6,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 93365,
+          "pct": 11.4,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 105194,
+          "pct": 12.3,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4, Table E.7 General government sector balance sheet and financing indicators",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "netDebt": 114385,
+          "pct": 12.6,
+          "source": "NSW Report on State Finances 2025-26, Table 1 / GGS balance sheet (net debt $114,385m; 12.6% of GSP)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-11/nsw-report-on-state-finances-2025-26.pdf"
+        }
+      ],
+      "notes": "2006-07 to 2024-25 are actual outcomes as recast in the 2026-27 Budget's historical fiscal indicators (Table E.7; the same series is in Treasury's open data file nsw-budget-2026-27-open-data-historical-fiscal-indicators.xlsx); % of GSP is NSW Treasury's own ratio. 2025-26 is the audited outcome from the 2025-26 Report on State Finances. Net debt = deposits held, borrowings (incl. derivatives), advances received, less cash, advances paid and financial assets at fair value. Break: from 2019-20 includes lease liabilities (AASB 16) and service concession changes; the 2019-20 figure was originally published as $19,261m and was later recast to $22,732m. Net debt was negative 2015-16 to 2018-19 after asset recycling (electricity network leases) proceeds were held in investments."
+    },
+    "vic": {
+      "name": "Victoria",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": 2037,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": 2150,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": 5292,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": 7964,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "netDebt": 11837,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "netDebt": 15237,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": 19822,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": 21175,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": 22327,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": 22309,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "netDebt": 15762,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": 21632,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": 25492,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "netDebt": 44312,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "netDebt": 72734,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 99978,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 115044,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 133241,
+          "pct": null,
+          "source": "DTF Victoria, Historical financial aggregates - Net debt, general government (2026-27 Budget edition), sheet 'Net Debt - Gen Govt from 1987', historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-05/3.3_2026-27-Budget-Net-Debt-GG.xlsx"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 150867,
+          "pct": 23.7,
+          "source": "Victoria 2025-26 Financial Report, Table 1.1 (comparative 2024-25 actual; net debt to GSP 23.7%)",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-10/2025-26-Financial-Report.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "netDebt": 160672,
+          "pct": 24.0,
+          "source": "Victoria 2025-26 Financial Report (incl. Quarterly Financial Report No. 4), general government net debt $160,672m, 24.0% of GSP",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-10/2025-26-Financial-Report.pdf"
+        }
+      ],
+      "notes": "DTF's historical series labels years by 30 June (e.g. '2007' = 2006-07). Net debt = deposits held, advances received, government securities, loans and other borrowing less cash and deposits, advances paid and investments, loans and placements. Series from 2005-06 restated to AASB 1049. Break: from 2019-20 includes AASB 16 leases and AASB 1059 service concession (PPP) liabilities, a step increase; 2018-19 restated for AASB 1059 and a prior-period error. DTF does not publish a net debt/GSP history in this file (pct given only where the Financial Report states it)."
+    },
+    "qld": {
+      "name": "Queensland",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": -26686,
+          "pct": null,
+          "source": "Queensland Report on State Finances 2006-07, Summary of Key UPF Financial Aggregates (GG outcome)",
+          "url": "https://www.treasury.qld.gov.au/files/state-finances-report-2006-07.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": -22586,
+          "pct": null,
+          "source": "Queensland Budget 2015-16, Budget Strategy and Outlook (BP2), Table D.1 Key Fiscal Aggregates (Queensland Treasury open data)",
+          "url": "https://www.data.qld.gov.au/dataset/10489803-1880-47ce-8397-85667296da90/resource/f5af4b1f-f1a9-4c0f-9181-0a672c455502/download/zreferencelegacy-dataopen-databudget2015-162015-16-budget-bp2-table-d-1.csv"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": -19251,
+          "pct": null,
+          "source": "Queensland Budget 2015-16, Budget Strategy and Outlook (BP2), Table D.1 Key Fiscal Aggregates (Queensland Treasury open data)",
+          "url": "https://www.data.qld.gov.au/dataset/10489803-1880-47ce-8397-85667296da90/resource/f5af4b1f-f1a9-4c0f-9181-0a672c455502/download/zreferencelegacy-dataopen-databudget2015-162015-16-budget-bp2-table-d-1.csv"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": -13354,
+          "pct": null,
+          "source": "Queensland Budget 2015-16, Budget Strategy and Outlook (BP2), Table D.1 Key Fiscal Aggregates (Queensland Treasury open data)",
+          "url": "https://www.data.qld.gov.au/dataset/10489803-1880-47ce-8397-85667296da90/resource/f5af4b1f-f1a9-4c0f-9181-0a672c455502/download/zreferencelegacy-dataopen-databudget2015-162015-16-budget-bp2-table-d-1.csv"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "netDebt": -9542,
+          "pct": null,
+          "source": "Queensland Budget 2018-19, Budget Strategy and Outlook (BP2), Appendix D Table D.1 Key Fiscal Aggregates",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "netDebt": -5720,
+          "pct": null,
+          "source": "Queensland Budget 2018-19, Budget Strategy and Outlook (BP2), Appendix D Table D.1 Key Fiscal Aggregates",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": 2399,
+          "pct": null,
+          "source": "Queensland Budget 2018-19, Budget Strategy and Outlook (BP2), Appendix D Table D.1 Key Fiscal Aggregates",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": 5208,
+          "pct": null,
+          "source": "Queensland Budget 2018-19, Budget Strategy and Outlook (BP2), Appendix D Table D.1 Key Fiscal Aggregates",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": 5749,
+          "pct": null,
+          "source": "Queensland Budget 2018-19, Budget Strategy and Outlook (BP2), Appendix D Table D.1 Key Fiscal Aggregates",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": 654,
+          "pct": null,
+          "source": "Queensland Budget 2023-24, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://www.treasury.qld.gov.au/files/Budget_2023-24_Strategy_Outlook.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "netDebt": -355,
+          "pct": null,
+          "source": "Queensland Budget 2024-25, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://www.treasury.qld.gov.au/files/Budget_2024-25_BP2_Strategy_Outlook.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": -509,
+          "pct": null,
+          "source": "Queensland Budget 2024-25, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://www.treasury.qld.gov.au/files/Budget_2024-25_BP2_Strategy_Outlook.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": -198,
+          "pct": null,
+          "source": "Queensland Budget 2026-27, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "netDebt": 14036,
+          "pct": null,
+          "source": "Queensland Budget 2026-27, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "netDebt": 11344,
+          "pct": null,
+          "source": "Queensland Budget 2026-27, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 10997,
+          "pct": null,
+          "source": "Queensland Budget 2026-27, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 2608,
+          "pct": null,
+          "source": "Queensland Budget 2026-27, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 5687,
+          "pct": null,
+          "source": "Queensland Budget 2026-27, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 16727,
+          "pct": null,
+          "source": "Queensland Budget 2026-27, Budget Strategy and Outlook (BP2), Appendix D Fiscal aggregates and indicators",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        }
+      ],
+      "notes": "Each year taken from the most recent Queensland budget paper that shows it as an actual (Appendix D key fiscal aggregates), so later years reflect revisions (e.g. 2022-23 shown as $2,615m in BP2 2024-25, $2,608m in BP2 2026-27). Queensland's net debt was strongly negative to 2011-12 because the UPF measure counts the large investments held to fund superannuation and other long-term liabilities. Break: from 2019-20 includes leases under AASB 16 (about +$2.2b on adoption). Queensland does not report a net debt/GSP ratio (it uses net debt/revenue). GAP: the 2025-26 Report on State Finances was not yet posted on Queensland Treasury's site when checked (1 Dec 2026); the 2026-27 Budget estimated actual for 30 June 2026 was $33,440m (not included because it is an estimate)."
+    },
+    "wa": {
+      "name": "Western Australia",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": -2716,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": -3409,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": -2618,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": -1076,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "netDebt": 236,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "netDebt": 2050,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": 4742,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": 6973,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": 9306,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": 13717,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "netDebt": 18820,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": 21737,
+          "pct": null,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 11 'Net debt at 30 June' chart data (general government)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": 22990,
+          "pct": null,
+          "source": "WA 2019-20 Annual Report on State Finances, Table 1.2 General Government Balance Sheet (2019 actual)",
+          "url": "https://www.wa.gov.au/system/files/2020-09/annual-report-on-state-finances-2019-20_0.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "netDebt": 23758,
+          "pct": null,
+          "source": "WA 2019-20 Annual Report on State Finances, Table 1.2 General Government Balance Sheet",
+          "url": "https://www.wa.gov.au/system/files/2020-09/annual-report-on-state-finances-2019-20_0.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "netDebt": 22788,
+          "pct": null,
+          "source": "WA 2021-22 Annual Report on State Finances, Table 1.2 General Government Balance Sheet (2021 actual)",
+          "url": "https://www.wa.gov.au/system/files/2022-09/2021-22-arsf_1.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 19269,
+          "pct": null,
+          "source": "WA 2021-22 Annual Report on State Finances, Table 1.2 General Government Balance Sheet",
+          "url": "https://www.wa.gov.au/system/files/2022-09/2021-22-arsf_1.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 18223,
+          "pct": null,
+          "source": "WA 2023-24 Annual Report on State Finances, Table 1.2 General Government Balance Sheet (2023 actual)",
+          "url": "https://www.wa.gov.au/system/files/2024-09/2023-24-arsf.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 19651,
+          "pct": null,
+          "source": "WA 2023-24 Annual Report on State Finances, Table 1.2 General Government Balance Sheet",
+          "url": "https://www.wa.gov.au/system/files/2024-09/2023-24-arsf.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 22893,
+          "pct": null,
+          "source": "WA 2025-26 Annual Report on State Finances, Table 1.2 General Government Balance Sheet (2025 actual)",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "netDebt": 26247,
+          "pct": null,
+          "source": "WA 2025-26 Annual Report on State Finances, Table 1.2 General Government Balance Sheet",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf.pdf"
+        }
+      ],
+      "notes": "General government sector only (WA's headline debt figures and its net debt/GSP ratio are for the total public sector, so pct is left null). 2006-07 to 2017-18 from the 2017-18 ARSF's historical chart data; later years from each ARSF's audited general government balance sheet. Net debt = gross debt liabilities (borrowings, deposits held, advances, leases) less cash, advances paid and investments. Break: from 2019-20 includes AASB 16 lease liabilities. Net debt fell from 2019-20 to 2022-23 on iron-ore royalty-driven surpluses, then rose with the infrastructure program."
+    },
+    "sa": {
+      "name": "South Australia",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": -24,
+          "pct": 0.0,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": -276,
+          "pct": -0.4,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": 475,
+          "pct": 0.6,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": 1402,
+          "pct": 1.7,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "netDebt": 2930,
+          "pct": 3.2,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "netDebt": 4165,
+          "pct": 4.5,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": 5227,
+          "pct": 5.5,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": 7071,
+          "pct": 7.3,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": 3929,
+          "pct": 4.0,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": 4393,
+          "pct": 4.4,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "netDebt": 6110,
+          "pct": 6.0,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": 5447,
+          "pct": 5.1,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": 6068,
+          "pct": 5.5,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "netDebt": 10537,
+          "pct": 9.5,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "netDebt": 13710,
+          "pct": 11.5,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 16439,
+          "pct": 12.7,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 17711,
+          "pct": 12.5,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 19322,
+          "pct": 12.9,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 21652,
+          "pct": 13.7,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.2 General government key balance sheet aggregates at 30 June",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        }
+      ],
+      "notes": "% of GSP is SA Treasury's own ratio from Table B.2. SA states historical data are generally not back-cast. Structural breaks flagged by SA: 2006-07 SAICORP moved to SAFA (+$99m net debt); 2007-08 TransAdelaide rail assets (+$66m) and Adelaide Festival Centre assets (+$28m) moved into GG (the latter reversed in 2023-24, -$141m); 2011-12 Rail Commissioner (-$6m); 2013-14 SA Lotteries (-$46m); 2014-15 $2.7b SA Water capital return (net debt fell); from 2019-20 AASB 15/1058/16 (leases) and full UPF presentation changes; 2019-20 and 2020-21 affected by COVID stimulus. GAP: the 2025-26 Final Budget Outcome was not yet published when checked (the 2024-25 one came out in December 2025); the 2026-27 Budget estimated 30 June 2026 at $24,226m (14.6% of GSP), not included."
+    },
+    "tas": {
+      "name": "Tasmania",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": -409,
+          "pct": null,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2007-08, General Government Statement of Financial Position (2006-07 actual)",
+          "url": "https://www.treasury.tas.gov.au/Documents/TAF-Report-2007-08.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": -1031,
+          "pct": null,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2007-08, General Government Statement of Financial Position",
+          "url": "https://www.treasury.tas.gov.au/Documents/TAF-Report-2007-08.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": -982,
+          "pct": null,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2009-10, Table 2 Summary Statement of Financial Position (2008-09 actual)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2009-10-TAFR.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": -748,
+          "pct": null,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2009-10, General Government Statement of Financial Position",
+          "url": "https://www.treasury.tas.gov.au/Documents/2009-10-TAFR.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "netDebt": -416,
+          "pct": null,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2011-12, Table 2.1 Key Financial Indicators (2010-11 actual)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2011-12-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "netDebt": -409,
+          "pct": null,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2012-13, Table 2.1 Key Financial Indicators (2011-12 actual)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2012-13-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": -220,
+          "pct": null,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2012-13, Table 2.1 Key Financial Indicators",
+          "url": "https://www.treasury.tas.gov.au/Documents/2012-13-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": -208,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": -532,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": -746,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "netDebt": -791,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": -864,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": -774,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "netDebt": -176,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "netDebt": 516,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 1273,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 1875,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 3336,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 5048,
+          "pct": null,
+          "source": "Tasmanian Treasury, General Government Key Fiscal Measures Time Series (actuals from each year's Treasurer's Annual Financial Report; updated Feb 2026)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "netDebt": 6511,
+          "pct": 14.9,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2025-26, Table 2.1 Key Financial Indicators and Table 3.1 (GG net debt to GSP 14.9%)",
+          "url": "https://www.treasury.tas.gov.au/Documents/Treasurers%20Annual%20Financial%20Report%202025-26.pdf"
+        }
+      ],
+      "notes": "Tasmania's headline 'Net Debt' = borrowings + lease liabilities + service concession liabilities less cash and deposits and investments. Break: from 2019-20 includes AASB 16 lease and AASB 1059 service concession liabilities; Treasury also publishes 'GFS Net Debt' excluding them (2019-20 -$531m vs -$176m; 2025-26 $5,439m vs $6,511m). The general government sector held net financial assets (negative net debt) until 2019-20. Values from 2020-21 are reported to $0.1m and rounded here. Net debt/GSP is reported only from recent Treasurer's Annual Financial Reports (given for 2025-26)."
+    },
+    "act": {
+      "name": "Australian Capital Territory",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": -556,
+          "pct": null,
+          "source": "ACT 2015-16 Budget Paper No. 3, Appendix J General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0008/733751/BP3-Appendix-J-General-Government-Sector-Key-Aggregates-History.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": -933,
+          "pct": null,
+          "source": "ACT 2015-16 Budget Paper No. 3, Appendix J General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0008/733751/BP3-Appendix-J-General-Government-Sector-Key-Aggregates-History.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": -992,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": -942,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "netDebt": -736,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "netDebt": -473,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": 110,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": 313,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": 910,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": 1646,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "netDebt": 1453,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": 1302,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": 2216,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "netDebt": 3297,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "netDebt": 4354,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 4753,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 5690,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 7293,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 9151,
+          "pct": null,
+          "source": "ACT 2026-27 Budget Outlook (Budget Paper 3), Appendix F, Table F.1 General Government Sector - Key Aggregates History",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "netDebt": 10976,
+          "pct": null,
+          "source": "ACT June Quarter 2026 Consolidated Financial Report, GGS balance sheet - 2025-26 interim (unaudited) outcome",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3114507/June-Quarter-2026-Consolidated-Financial-Report.pdf"
+        }
+      ],
+      "notes": "DEFINITION: the ACT's published net debt EXCLUDES superannuation-related investments (its UPF-style measure otherwise: deposits held, advances received and borrowings less cash, advances paid and investments). Because the ACT holds several billion dollars of superannuation investments, a strict UPF net debt would be lower; the ACT does not publish that series, so this is the ACT's own headline measure. Break: from 2019-20 includes AASB 16 leases (ACT says not directly comparable to earlier years). 2025-26 is the interim, unaudited June-quarter outcome; the audited 2025-26 Consolidated Annual Financial Statements were not found when checked. ACT targets net debt below 19% of GSP but Table F.1 does not give a history of the ratio, so pct is null."
+    },
+    "nt": {
+      "name": "Northern Territory",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "netDebt": 1075,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2007-08, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/6e6/0896bd1c-dc3f-4aba-bed5-ded033c966e6/tafr_0708.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "netDebt": 887,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2007-08, General Government Sector balance sheet (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/6e6/0896bd1c-dc3f-4aba-bed5-ded033c966e6/tafr_0708.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "netDebt": 837,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2009-10, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/699/07dd278c-10f9-4d41-8a4c-48460f6b8699/treasurer_s_annual_financial_report_2009-2010.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "netDebt": 719,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2009-10, General Government Sector balance sheet (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/699/07dd278c-10f9-4d41-8a4c-48460f6b8699/treasurer_s_annual_financial_report_2009-2010.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "netDebt": 1829,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2013-14, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f23/8d198fb3-2afc-4ffe-bad2-88b91eeadf23/treasurer_s_annual_financial_report_2013_2014.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "netDebt": 1811,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2013-14, General Government Sector balance sheet (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f23/8d198fb3-2afc-4ffe-bad2-88b91eeadf23/treasurer_s_annual_financial_report_2013_2014.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "netDebt": 1133,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2015-16, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/6d2/84de64fc-4178-4c5a-9fba-0f172cdb46d2/treasurer_s_annual_financial_report_2015-2016.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "netDebt": 768,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2015-16, General Government Sector balance sheet (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/6d2/84de64fc-4178-4c5a-9fba-0f172cdb46d2/treasurer_s_annual_financial_report_2015-2016.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "netDebt": 1781,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2018-19, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/882/2e7a2115-c4cd-4ee2-aa46-cddca902f882/1407%20-%20treasurer%27s%20annual%20financial%20report%202018-2019.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "netDebt": 2621,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2018-19, General Government Sector balance sheet (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/882/2e7a2115-c4cd-4ee2-aa46-cddca902f882/1407%20-%20treasurer%27s%20annual%20financial%20report%202018-2019.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "netDebt": 6034,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2022-23, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/2e5/516a04c3-b054-4ba4-a0fc-c58d4ba732e5/tabled%20paper%201015%20-%20treasurer%27s%20annual%20financial%20report%202022%E2%80%932023.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "netDebt": 6341,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2023-24, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/584/4880098a-efea-4fb2-9896-f69124a03584/tabled%20paper%2053%20-%20treasurer%27s%20annual%20financial%20report%202023-24.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "netDebt": 7219,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2023-24, General Government Sector balance sheet (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/584/4880098a-efea-4fb2-9896-f69124a03584/tabled%20paper%2053%20-%20treasurer%27s%20annual%20financial%20report%202023-24.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "netDebt": 8556,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2025-26, General Government Sector balance sheet (prior-year comparative) (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f7e/a5317102-f701-4c73-bba5-293e041abf7e/tabled%20paper%20848%20-%20treasurer%27s%20annual%20financial%20report%202025-26.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "netDebt": 9082,
+          "pct": null,
+          "source": "NT Treasurer's Annual Financial Report 2025-26, General Government Sector balance sheet (tabled paper copy, Library & Archives NT Territory Stories)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f7e/a5317102-f701-4c73-bba5-293e041abf7e/tabled%20paper%20848%20-%20treasurer%27s%20annual%20financial%20report%202025-26.pdf"
+        }
+      ],
+      "notes": "General government sector (NT's headline net debt and net debt/revenue targets are for the non-financial public sector, so these are lower than the NT's headline figures, e.g. NFPS $11,472m at 30 June 2026). Net debt = deposits held, advances received and borrowing less cash and deposits, advances paid and investments, loans and placements; balance sheets are in $'000 and rounded here. Comparatives are as restated in the following year's report where used (2014-15, 2021-22). Break: from 2019-20 includes AASB 16 leases. NT does not report net debt/GSP (pct null). GAPS: 2010-11, 2011-12, 2016-17, 2019-20 and 2020-21 are missing because NT Treasury and NT Parliament websites sit behind a Cloudflare bot check (not bypassed) and the Territory Stories library copies for those reports could not be located (its 2011-12 record holds a Tasmanian report by mistake)."
+    }
+  }
+}

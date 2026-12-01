@@ -125,8 +125,59 @@ def rents_by_city():
     return res
 
 
+GFS_PAGE = "https://www.abs.gov.au/statistics/economy/government/government-finance-statistics-annual/latest-release"
+# Government Finance Statistics, Annual (cat. 5512.0): Tables 231-238, each state's general government sector.
+GFS_TABLES = {"003": "New South Wales", "004": "Victoria", "005": "Queensland", "006": "South Australia",
+              "007": "Western Australia", "008": "Tasmania", "009": "Northern Territory", "010": "Australian Capital Territory"}
+
+
+def fetch_gfs():
+    """Each state's GFS workbook from the latest annual release (links read off the release page)."""
+    import re
+    try:
+        with urllib.request.urlopen(urllib.request.Request(GFS_PAGE, headers={"User-Agent": "Mozilla/5.0 VoteMap-data-builder/0.1"}), timeout=60) as r:
+            page = r.read().decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"GFS release page failed (keeping previous): {e}")
+        return
+    for num in GFS_TABLES:
+        m = re.search(r'href="(/statistics/economy/government/government-finance-statistics-annual/[^"]+/55120DO%s_[0-9]+\.xlsx)"' % num, page)
+        if not m:
+            print(f"GFS table {num} not found on the release page")
+            continue
+        try:
+            with urllib.request.urlopen(urllib.request.Request("https://www.abs.gov.au" + m.group(1), headers={"User-Agent": "Mozilla/5.0 VoteMap-data-builder/0.1"}), timeout=120) as r:
+                data = r.read()
+            if data[:2] == b"PK":
+                (RAW / f"gfs_state_{num}.xlsx").write_bytes(data)
+        except Exception as e:
+            print(f"GFS table {num} failed (keeping previous): {e}")
+
+
+def gfs_state_balances():
+    """[(state, [(30 June, net operating balance $bn)])] from the downloaded GFS workbooks (needs openpyxl)."""
+    import openpyxl
+    out = []
+    for num, name in GFS_TABLES.items():
+        path = RAW / f"gfs_state_{num}.xlsx"
+        if not path.exists():
+            continue
+        rows = list(openpyxl.load_workbook(path, read_only=True, data_only=True)["Table_1"].iter_rows(values_only=True))
+        years = rows[4][1:]
+        nob = next((r for r in rows if r and isinstance(r[0], str) and r[0].strip().lower() == "gfs net operating balance"), None)
+        if not nob:
+            continue
+        pts = []
+        for fy, v in zip(years, nob[1:]):
+            if isinstance(fy, str) and len(fy) == 7 and isinstance(v, (int, float)):
+                pts.append((f"{int(fy[:4]) + 1}-06-30", v / 1000))
+        out.append((name, pts))
+    return out
+
+
 def fetch():
     fetch_rents()
+    fetch_gfs()
     RAW.mkdir(parents=True, exist_ok=True)
     for name, (key, start) in ABS_FILES.items():
         try:
@@ -234,6 +285,20 @@ def build():
         decimals=1, suffix="%", good="down", national=True,
         note="How much prices rose over the past year for each group of things households buy, across the eight capitals.",
         source="Australian Bureau of Statistics, Consumer Price Index, expenditure groups"))
+    # State net debt (each Treasury's Uniform Presentation Framework figures, compiled in tools/data/state_debt.json)
+    def state_debt():
+        doc = json.loads((ROOT / "tools" / "data" / "state_debt.json").read_text())
+        return [(st["name"], [(y["end"], y["netDebt"] / 1000) for y in st["years"] if y.get("netDebt") is not None])
+                for st in doc["states"].values()]
+    add("debt", lambda: split("State", state_debt(), decimals=1, prefix="$", suffix="bn", change="abs", good="down",
+        note="Each state and territory government's net debt at 30 June (general government sector): what it owes in loans and securities, less cash and investments. Below zero means it held more than it owed. Lease liabilities are included from 2019–20, so figures before and after aren't strictly comparable. The ACT uses its own definition, and Queensland's early figures count superannuation investments as assets.",
+        source="State and territory Treasuries' budget papers and annual financial reports (Uniform Presentation Framework), compiled by AusVotes",
+        freq="FY"))
+    # State budget balances (ABS Government Finance Statistics workbooks; needs openpyxl)
+    add("budget", lambda: split("State", gfs_state_balances(), decimals=1, prefix="$", suffix="bn", change="abs", good="up",
+        note="Each state and territory government's net operating balance (its budget result: revenue minus day-to-day spending) for each financial year. Above zero is a surplus.",
+        source="Australian Bureau of Statistics, Government Finance Statistics, Annual (cat. 5512.0), general government sector, Tables 231–238",
+        freq="FY"))
     # Rents (ABS CPI spreadsheets; needs openpyxl)
     add("rents", lambda: split("City", sorted(rents_by_city().items()), decimals=1, suffix="%", good="down", national=True,
         note="How much rents rose over the past year in each capital city. Quarterly CPI to September 2025, then the ABS's monthly CPI at each quarter's end.",

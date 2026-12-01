@@ -288,6 +288,16 @@ def main():
             taxes = {k: v for k, v in json.loads(tax_file.read_text()).items() if not k.startswith("_")}
             if doc.get("taxChanges") != taxes:
                 doc["taxChanges"], changed = taxes, True
+        # Measurable election promises by the federal government (tools/data/promises.json), for the Promise tracker.
+        promise_file = ROOT / "tools" / "data" / "promises.json"
+        if promise_file.exists():
+            promises = {k: v for k, v in json.loads(promise_file.read_text()).items() if not k.startswith("_")}
+            # The official figures for promises the economy data doesn't cover (emissions, bulk billing...).
+            series_file = ROOT / "tools" / "data" / "promise_series.json"
+            if series_file.exists():
+                promises["series"] = json.loads(series_file.read_text()).get("series", {})
+            if doc.get("promises") != promises:
+                doc["promises"], changed = promises, True
         if changed:
             econ.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
         entry = write_json("economy.json", doc)
