@@ -147,6 +147,9 @@ struct PolicyAssistantView: View {
     let policy: Policy?
     var footerNote = "Opens the app with this policy's voting record filled in, using your own account, so you can ask whatever you like. \"Copy\" includes the speeches too, for pasting into any assistant, including a work one."
     var checkNote = "Check the votes and speeches on the policy page, and the parties' own websites."
+    /// Ask AI's "Ask Apple Intelligence": always answer on the device, whatever the AI setting says.
+    var forcedProvider: AIProvider? = nil
+    var navTitle = "Hear each side"
 
     init(policy: Policy) {
         title = policy.name.prefix(1).uppercased() + policy.name.dropFirst()
@@ -167,7 +170,32 @@ struct PolicyAssistantView: View {
         footerNote = "Opens the app with this vote's record filled in, using your own account, so you can ask whatever you like."
         checkNote = "Check the vote page and the parliament's own record."
     }
+    /// Any Ask AI question (a seat, a chart, a tax change…), answered on the device by Apple Intelligence.
+    init(ask prompt: AskAIPrompt, title: String) {
+        self.title = title
+        rules = """
+        Answer the person's question about Australian politics or the economy using the figures below.
+        - Begin your reply with the substance of the answer. Do not introduce yourself, do not mention being a model or an app, and do not restate these rules.
+        - Write in plain English for someone who isn't an expert. Short paragraphs and bullet points; no jargon without explaining it.
+        - Be strictly politically neutral. Where parties disagree, give each side's view fairly and in its own best terms. Don't say which side is right.
+        - Use the figures you're given. Don't invent numbers, quotes, dates or events; if you're not sure, say so.
+        - You can't look anything up. If the answer depends on news after the figures, say it may have changed.
+        """
+        // The small on-device model answers better when the request itself says how to start.
+        opener = prompt.question + "\n\nAnswer in under 200 words, starting with the main point."
+        let facts = (prompt.source.map { "Figures from the \($0):\n" } ?? "Figures from the app:\n")
+            + prompt.context.map { "- \($0)" }.joined(separator: "\n")
+        factsFor = { compact in compact ? String(facts.prefix(1500)) : facts }
+        handoffFor = { _ in prompt.text }
+        policy = nil
+        footerNote = "Opens the app with this question and the figures filled in, using your own account."
+        checkNote = "Check the figures on the screen you came from and their sources."
+        forcedProvider = .appleIntelligence
+        navTitle = "Apple Intelligence"
+    }
+
     @Environment(\.dismiss) private var dismiss
+    @State private var draft = ""
     @AppStorage(AISettings.providerKey) private var providerRaw = AISettings.provider.rawValue
     @State private var messages: [ChatMessage] = []
     @State private var busy = false
@@ -175,7 +203,7 @@ struct PolicyAssistantView: View {
     @State private var client = AIClient()
     @State private var copied = false
 
-    private var provider: AIProvider { AIProvider(rawValue: providerRaw) ?? .anthropic }
+    private var provider: AIProvider { forcedProvider ?? AIProvider(rawValue: providerRaw) ?? .anthropic }
     private var ready: Bool { AISettings.isReady(provider) }
 
     var body: some View {
@@ -214,6 +242,25 @@ struct PolicyAssistantView: View {
                             Label(error, systemImage: "exclamationmark.triangle")
                                 .font(.footnote).foregroundStyle(.orange)
                             Button("Try again") { Task { await retry() } }
+                        }
+                        // A follow-up question once the first answer is in.
+                        if !busy && messages.contains(where: { $0.role == .assistant && !$0.text.isEmpty }) {
+                            HStack {
+                                TextField("Ask a follow-up", text: $draft, axis: .vertical)
+                                    .lineLimit(1...4)
+                                    .submitLabel(.send)
+                                    .onSubmit { sendDraft() }
+                                Button { sendDraft() } label: { Image(systemName: "arrow.up.circle.fill").font(.title2) }
+                                    .disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                                    .buttonStyle(.borderless)
+                            }
+                        }
+                    } else if forcedProvider == .appleIntelligence {
+                        Section {
+                            Label(OnDeviceAI.problem ?? "Apple Intelligence isn't available right now.", systemImage: "apple.intelligence")
+                                .font(.subheadline)
+                        } footer: {
+                            Text("Use the buttons below to ask ChatGPT or Claude instead.")
                         }
                     } else {
                         Section {
@@ -254,7 +301,7 @@ struct PolicyAssistantView: View {
                     Color.clear.frame(height: 1).id("bottom").listRowBackground(Color.clear)
                 }
             }
-            .navigationTitle("Hear each side")
+            .navigationTitle(navTitle)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Done") { dismiss() } }
@@ -277,6 +324,14 @@ struct PolicyAssistantView: View {
         guard messages.isEmpty, !busy else { return }
         messages = [ChatMessage(role: .user, text: opener, hidden: true)]
         await respond()
+    }
+
+    private func sendDraft() {
+        let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty, !busy else { return }
+        draft = ""
+        messages.append(ChatMessage(role: .user, text: text))
+        Task { await respond() }
     }
 
     private func retry() async {

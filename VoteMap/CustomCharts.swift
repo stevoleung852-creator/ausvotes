@@ -70,10 +70,6 @@ struct CustomChartCard: View {
             HStack {
                 Label(chart.name, systemImage: "chart.xyaxis.line").font(.headline).lineLimit(1)
                 Spacer()
-                if !shown.isEmpty {
-                    AskAIButton(prompt: AskAIPrompt(question: "I made a chart comparing these Australian figures. Is there a real link between them, or just a coincidence? What else could explain the trends, and how have governments of each side affected them?",
-                                                    context: shown.map(\.askAISummary)))
-                }
                 ChartStyleButton(bars: $bars)
                 Button { onExpand() } label: {
                     Image(systemName: "arrow.up.left.and.arrow.down.right").font(.body.weight(.semibold))
@@ -99,6 +95,9 @@ struct CustomChartCard: View {
                     Text("Each figure is scaled from its lowest (0) to its highest (100) value, to compare shapes. Tap the chart for real values.")
                         .font(.caption).foregroundStyle(.secondary)
                 }
+                AskAIRow(prompt: AskAIPrompt(question: "I made a chart comparing these Australian figures. Is there a real link between them, or just a coincidence? What else could explain the trends, and how have governments of each side affected them?",
+                                             context: shown.map(\.askAISummary)),
+                         subtitle: "Is there a real link between these?")
                 VStack(spacing: 0) {
                     ForEach(shown) { s in
                         HStack {

@@ -10,6 +10,8 @@ struct AskAIPrompt {
     let context: [String]
     /// Where the figures come from, e.g. "Victorian Electoral Commission".
     var source: String? = nil
+    /// The heading on the Apple Intelligence sheet (defaults to the question).
+    var title: String? = nil
 
     /// The full message: the question, the app's figures, and a request for a balanced answer.
     var text: String {
@@ -37,9 +39,14 @@ struct AskAIMenu<Label: View>: View {
     /// Opens the app's built-in assistant, where the screen has one.
     var inApp: (() -> Void)? = nil
     @ViewBuilder var label: Label
+    @State private var showOnDevice = false
 
     var body: some View {
         Menu {
+            // Apple Intelligence answers inside the app, on the device: free, private, no account.
+            Button { showOnDevice = true } label: {
+                SwiftUI.Label("Ask Apple Intelligence", systemImage: "apple.intelligence")
+            }
             if let inApp {
                 Button { inApp() } label: { SwiftUI.Label("Ask in AusVotes", systemImage: "sparkles") }
             }
@@ -60,6 +67,9 @@ struct AskAIMenu<Label: View>: View {
         } label: {
             label
         }
+        .sheet(isPresented: $showOnDevice) {
+            PolicyAssistantView(ask: prompt, title: prompt.title ?? prompt.question)
+        }
     }
 
     /// Copies the question too, so it's ready to paste if the chat opens without it (signed out, or the app
@@ -72,57 +82,52 @@ struct AskAIMenu<Label: View>: View {
     }
 }
 
-/// A list row that opens the Ask AI menu: "Ask AI · Explain this seat's result".
+/// The "✨ Ask AI" pill, used for every Ask AI button so they all look the same.
+struct AskAIPill: View {
+    var body: some View {
+        HStack(spacing: 4) {
+            Image(systemName: "sparkles")
+            Text("Ask AI")
+        }
+        .font(.caption.weight(.semibold))
+        .foregroundStyle(Color.accentColor)
+        .padding(.horizontal, 10).padding(.vertical, 5)
+        .background(Color.accentColor.opacity(0.15), in: .capsule)
+        .fixedSize()
+        .contentShape(.capsule)
+    }
+}
+
+/// A list row with the Ask AI pill and what it will ask: "✨ Ask AI   Why it's still undecided…".
 struct AskAIRow: View {
     let prompt: AskAIPrompt
     var subtitle: String
     var inApp: (() -> Void)? = nil
 
     var body: some View {
-        AskAIMenu(prompt: prompt, inApp: inApp) {
-            HStack(spacing: 12) {
-                Image(systemName: "sparkles")
-                    .font(.title3.weight(.semibold))
-                    .foregroundStyle(.white)
-                    .frame(width: 36, height: 36)
-                    .background(LinearGradient(colors: [.indigo, .purple], startPoint: .topLeading, endPoint: .bottomTrailing),
-                                in: .rect(cornerRadius: 9))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Ask AI").font(.headline).foregroundStyle(.primary)
-                    Text(subtitle).font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.leading)
-                }
-                Spacer()
-                Image(systemName: "chevron.up.chevron.down").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
-            }
-            .contentShape(.rect)
+        HStack(alignment: .center, spacing: 10) {
+            AskAIMenu(prompt: prompt, inApp: inApp) { AskAIPill() }
+                .buttonStyle(.borderless)
+            Text(subtitle).font(.caption).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
         }
-        .buttonStyle(.plain)
+        .padding(.vertical, 2)
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("Ask AI: \(subtitle)")
     }
 }
 
-/// A small "Ask AI" button for card headers and rows.
+/// A small Ask AI button for card headers and rows: the same pill.
 struct AskAIButton: View {
     let prompt: AskAIPrompt
-    var showsTitle = false
+    /// Kept for callers that asked for the title; the pill always shows it.
+    var showsTitle = true
 
     var body: some View {
-        AskAIMenu(prompt: prompt) {
-            if showsTitle {
-                // A small pill with the icon right beside the word (a Label in a List gets a wide icon column).
-                HStack(spacing: 4) {
-                    Image(systemName: "sparkles")
-                    Text("Ask AI")
-                }
-                .font(.caption.weight(.semibold))
-                .padding(.horizontal, 10).padding(.vertical, 5)
-                .background(Color.accentColor.opacity(0.15), in: .capsule)
-                .fixedSize()
-            } else {
-                Image(systemName: "sparkles").font(.body.weight(.semibold))
-            }
-        }
-        .buttonStyle(.borderless)
-        .accessibilityLabel("Ask AI about this")
+        AskAIMenu(prompt: prompt) { AskAIPill() }
+            .buttonStyle(.borderless)
+            .accessibilityLabel("Ask AI about this")
     }
 }
 
