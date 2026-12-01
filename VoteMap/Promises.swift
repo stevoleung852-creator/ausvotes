@@ -421,6 +421,8 @@ struct PromisesScreen: View {
             }
             .navigationTitle("Promise tracker")
             .navigationBarTitleDisplayMode(.inline)
+            // Check for newer figures each time the tracker opens (cheap when nothing changed).
+            .task { await store.refreshEconomy() }
         }
     }
 
@@ -506,6 +508,7 @@ private struct PromiseList: View {
             }
         }
         .listStyle(.insetGrouped)
+        .refreshable { await store.refreshEconomy() }
     }
 
     /// "Official figures last checked 1 Dec 2026 · next check 1 Jan 2027 (checked on the 1st of each month)".
