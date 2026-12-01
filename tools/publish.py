@@ -241,11 +241,19 @@ def main():
         # the page on the next data update, without an app update. Also written into the bundled copy (committed by
         # the workflow), so the next build starts with the same layout.
         layout_file = ROOT / "tools" / "data" / "economy_layout.json"
+        changed = False
         if layout_file.exists():
             layout = {k: v for k, v in json.loads(layout_file.read_text()).items() if not k.startswith("_")}
             if doc.get("layout") != layout:
-                doc["layout"] = layout
-                econ.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+                doc["layout"], changed = layout, True
+        # Major tax changes by government (tools/data/tax_changes.json), for the Home page's Tax changes card.
+        tax_file = ROOT / "tools" / "data" / "tax_changes.json"
+        if tax_file.exists():
+            taxes = {k: v for k, v in json.loads(tax_file.read_text()).items() if not k.startswith("_")}
+            if doc.get("taxChanges") != taxes:
+                doc["taxChanges"], changed = taxes, True
+        if changed:
+            econ.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
         entry = write_json("economy.json", doc)
         entry.update(kind="economy", updated=doc.get("built"))
         manifest["files"]["economy.json"] = entry

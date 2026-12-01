@@ -4,7 +4,7 @@ import SwiftUI
 
 /// Each section of the app: a Home tile, and optionally a tab.
 enum AppModule: String, CaseIterable, Identifiable, Hashable {
-    case map, results, history, policies, economy, parties, watch
+    case map, results, history, policies, economy, parties, watch, taxes
     var id: String { rawValue }
 
     var title: String {
@@ -16,6 +16,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .economy: "Economy"
         case .parties: "Parties"
         case .watch: "Watch"
+        case .taxes: "Tax changes"
         }
     }
 
@@ -28,6 +29,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .economy: "chart.line.uptrend.xyaxis"
         case .parties: "flag.2.crossed"
         case .watch: "play.rectangle.fill"
+        case .taxes: "building.columns.fill"
         }
     }
 
@@ -40,6 +42,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .economy: .orange
         case .parties: .pink
         case .watch: .red
+        case .taxes: .brown
         }
     }
 
@@ -54,6 +57,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .economy: EconomyScreen(embedded: embedded)
         case .parties: PartiesScreen(embedded: embedded)
         case .watch: WatchScreen(embedded: embedded)
+        case .taxes: TaxesScreen(embedded: embedded)
         }
     }
 }
@@ -84,6 +88,9 @@ struct SplitRoot<Content: View, Detail: View>: View {
 enum HomeLayout {
     static let orderKey = "home.tileOrder"
     static let hiddenKey = "home.hiddenTiles"
+    /// The cards above the tiles that can be switched off.
+    static let showEconomyKey = "home.showEconomyCard"
+    static let showTaxesKey = "home.showTaxCard"
 
     static func ordered(_ saved: String) -> [AppModule] {
         var seen = Set<AppModule>()
@@ -126,6 +133,8 @@ struct HomeScreen: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     /// Australia ("") or a state, shared with the Economy page so both show the same place.
     @AppStorage("economy.region") private var econRegion = ""
+    @AppStorage(HomeLayout.showEconomyKey) private var showEconomyCard = true
+    @AppStorage(HomeLayout.showTaxesKey) private var showTaxCard = true
     @State private var fullScreen: AppModule?
     /// A parliament (seats and votes, and policies federally) opened from "Who governs" on a wide screen.
     @State private var openParliament: Jurisdiction?
@@ -149,7 +158,13 @@ struct HomeScreen: View {
                         latestVoteCard
                     }
                     .fixedSize(horizontal: false, vertical: true)
-                    economyGlance
+                    if showEconomyCard { economyGlance }
+                    if showTaxCard, let taxes = store.economyData?.taxChanges, !taxes.changes.isEmpty {
+                        VStack(alignment: .leading, spacing: 8) {
+                            SectionHeader(title: "Tax changes", action: "See all") { open(.taxes) }
+                            TaxChangesCard(taxes: taxes, state: econRegion.isEmpty ? nil : econRegion) { open(.taxes) }
+                        }
+                    }
                     SectionHeader(title: "Explore")
                     LazyVGrid(columns: columns, spacing: 12) {
                         ForEach(visible) { module in
@@ -440,6 +455,8 @@ struct HomeScreen: View {
             return "Seats and votes"
         case .history:
             return "\(store.elections.count) elections since 2006"
+        case .taxes:
+            return "\(store.economyData?.taxChanges?.changes.count ?? 0) changes"
         case .policies:
             return "\(store.policyData?.policies.count ?? 0) policies"
         case .economy:
@@ -580,9 +597,23 @@ struct HomeCustomizeView: View {
     @State private var hidden: Set<AppModule> = []
     /// Switches can't be flipped while rows are draggable, so reordering is its own mode.
     @State private var editMode = EditMode.inactive
+    @AppStorage(HomeLayout.showEconomyKey) private var showEconomyCard = true
+    @AppStorage(HomeLayout.showTaxesKey) private var showTaxCard = true
 
     var body: some View {
         List {
+            Section {
+                Toggle(isOn: $showEconomyCard) {
+                    Label("Economy at a glance", systemImage: "chart.line.uptrend.xyaxis")
+                }
+                Toggle(isOn: $showTaxCard) {
+                    Label("Tax changes", systemImage: "building.columns")
+                }
+            } header: {
+                Text("Cards on Home")
+            } footer: {
+                Text("The live count, Who governs and the next election always show.")
+            }
             Section {
                 ForEach(order) { module in
                     if editMode.isEditing {
@@ -618,9 +649,9 @@ struct HomeCustomizeView: View {
                     withAnimation { editMode = editMode.isEditing ? .inactive : .active }
                 }
                 Button("Show All and Reset Order", systemImage: "arrow.counterclockwise") {
-                    withAnimation { savedOrder = ""; savedHidden = ""; load() }
+                    withAnimation { savedOrder = ""; savedHidden = ""; showEconomyCard = true; showTaxCard = true; load() }
                 }
-                .disabled(savedOrder.isEmpty && savedHidden.isEmpty)
+                .disabled(savedOrder.isEmpty && savedHidden.isEmpty && showEconomyCard && showTaxCard)
             }
         }
         .environment(\.editMode, $editMode)

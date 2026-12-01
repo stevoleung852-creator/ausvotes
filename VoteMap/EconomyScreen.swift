@@ -83,6 +83,8 @@ struct EconomyData: Codable {
     /// The dashboard's sections, figures, colours and links, from tools/data/economy_layout.json, so they can change
     /// without an app update. Optional: the app falls back to its built-in layout.
     let layout: Layout?
+    /// Major tax changes by government, for the Home page (tools/data/tax_changes.json). Optional for older files.
+    let taxChanges: TaxChanges?
 
     struct Layout: Codable {
         struct Card: Codable {
