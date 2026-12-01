@@ -74,7 +74,7 @@ struct LatestVotesView: View {
                 Toggle("Votes on laws only", isOn: $lawsOnly)
                 LawGuideButton(title: "How voting works")
             } footer: {
-                Text("Every recorded vote (division) in the \(isNSW ? (hasTwoHouses ? "\(stateName == "South Australian" || stateName == "Tasmanian" ? "House of Assembly" : "Legislative Assembly") and Legislative Council" : (stateName == "Tasmanian" ? "House of Assembly" : "Legislative Assembly")) : "House and Senate"). \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant\(isNSW ? "" : " and whether its bill became law").")
+                Text("Every recorded vote (division) in the \(isNSW ? (hasTwoHouses ? "\(stateName == "South Australian" || stateName == "Tasmanian" ? "House of Assembly" : "Legislative Assembly") and Legislative Council" : (stateName == "Tasmanian" ? "House of Assembly" : "Legislative Assembly")) : "House and Senate"). \"Passed\" means that one question was agreed to that day, not that something became law. Tap a vote for what it meant\(isNSW ? "" : " and whether its bill became law").\(isNSW ? " A bill's progress is worked out from its recorded votes: many stages pass without one, so a step shows once a later vote confirms it, and becoming law (Royal Assent) isn't shown for state bills." : "")")
             }
             if days.isEmpty {
                 Text("No votes match.").foregroundStyle(.secondary)
