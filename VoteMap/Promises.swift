@@ -5,10 +5,26 @@ import Charts
 // figure the app already has (tools/data/promises.json, merged into economy.json). The same rules judge every
 // promise, so the verdict comes from the data, not from anyone's opinion.
 
-struct PromiseData: Codable {
+struct PromiseData: Codable, Identifiable {
+    /// "nsw-minns" (each government's own file); nil in the older single-government format.
+    var key: String? = nil
+    var place: String? = nil
     let government: String
     let party: String
+    /// When the government took office and left it (nil while it's in office).
+    var from: String? = nil
+    var to: String? = nil
     let promises: [Promise]
+    var id: String { key ?? "\(place ?? "federal")-\(government)" }
+    var isCurrent: Bool { to == nil }
+    var partyValue: Party { Party(rawValue: party) ?? .OTH }
+    /// "2007–2013" or "since 2023".
+    var years: String {
+        let y = { (s: String?) in s.map { String($0.prefix(4)) } }
+        if let f = y(from), let t = y(to) { return "\(f)–\(t)" }
+        return y(from).map { "since \($0)" } ?? ""
+    }
+    enum CodingKeys: String, CodingKey { case key = "id", place, government, party, from, to, promises, series }
     /// Official figures for promises the economy data doesn't cover (tools/data/promise_series.json).
     var series: [String: PromiseSeries]? = nil
 }
@@ -85,7 +101,7 @@ struct Promise: Codable, Identifiable {
 struct PromiseCheck {
     enum Status: String {
         case onTrack = "On track", offTrack = "Off track", delivered = "Delivered", late = "Delivered late",
-             notDelivered = "Not delivered", awaiting = "Awaiting data"
+             notDelivered = "Not delivered", unfinished = "Unfinished", awaiting = "Awaiting data"
         var color: Color {
             switch self {
             case .onTrack: .teal
@@ -93,6 +109,7 @@ struct PromiseCheck {
             case .late: .mint
             case .offTrack: .orange
             case .notDelivered: .red
+            case .unfinished: .purple
             case .awaiting: .gray
             }
         }
@@ -103,6 +120,7 @@ struct PromiseCheck {
             case .late: "clock.badge.checkmark.fill"
             case .offTrack: "exclamationmark.triangle.fill"
             case .notDelivered: "xmark.seal.fill"
+            case .unfinished: "door.left.hand.open"
             case .awaiting: "clock.fill"
             }
         }
@@ -146,10 +164,10 @@ enum PromiseChecker {
     }
 
     /// The figure behind a promise, as dates and values in the promise's units.
-    @MainActor static func series(for m: Promise.Measure, store: DataStore) -> [(date: Date, value: Double)]? {
+    @MainActor static func series(for m: Promise.Measure, store: DataStore, own owned: [String: PromiseSeries]? = nil) -> [(date: Date, value: Double)]? {
         guard let id = m.series else { return nil }
         let scale = m.scale ?? 1
-        if let own = store.economyData?.promises?.series?[id] {
+        if let own = (owned ?? store.economyData?.promises?.series)?[id] {
             return own.values.compactMap { p in date(p.date).map { ($0, p.value * scale) } }
         }
         if m.field == "extra", let ind = store.economyData?.indicators?.first(where: { $0.id == id }) {
@@ -165,22 +183,48 @@ enum PromiseChecker {
     }
 
     /// The figure's name: an economy series, or one of the tracker's own.
-    @MainActor static func title(of id: String?, store: DataStore) -> String {
+    @MainActor static func title(of id: String?, store: DataStore, own: [String: PromiseSeries]? = nil) -> String {
         guard let id else { return "" }
-        return store.econSeries[id]?.title ?? store.economyData?.promises?.series?[id]?.title ?? id
+        return (own ?? store.economyData?.promises?.series)?[id]?.title ?? store.econSeries[id]?.title ?? id
     }
 
-    @MainActor static func check(_ p: Promise, store: DataStore) -> PromiseCheck? {
-        let m = p.measure
-        guard let all = series(for: m, store: store), !all.isEmpty else { return nil }
-        let start = date(m.start) ?? date(p.made)
+    /// Judges a promise. A government that has left office (`ended`) is judged only on figures up to that day;
+    /// where its deadline came later, a promise not met by then is "unfinished", not "not delivered".
+    @MainActor static func check(_ p: Promise, store: DataStore, own: [String: PromiseSeries]? = nil, ended: String? = nil) -> PromiseCheck? {
+        guard let end = date(ended) else { return evaluate(p, store: store, own: own, cutoff: nil) }
         let deadline = date(p.deadline)
+        let cut = deadline.map { $0 > end } ?? true
+        // Judged at the end of its term, the latest figure published by then is final: no waiting for a figure dated
+        // exactly on its last day (a Census every five years, an annual report).
+        guard let c = evaluate(p, store: store, own: own, cutoff: end, deadlineOverride: cut ? end : nil, final: cut) else { return nil }
+        guard cut else { return c }
+        // A count reached in office is done for good ("delivered"). A level (emissions, a rate) met early can still
+        // slip before the deadline, so like a sitting government's it isn't final: it stays "unfinished".
+        let metInOffice = c.status == .delivered || c.status == .late
+        let final = p.measure.kind == "cumulative" || p.measure.kind == "every" || deadline == nil
+        let status: PromiseCheck.Status = metInOffice && final ? .delivered : c.status == .awaiting ? .awaiting : .unfinished
+        let leftOn = "The government left office on \(dateLabel(end))\(deadline.map { ", before the \(dateLabel($0)) deadline" } ?? "")"
+        let why = status == .delivered ? "Met before the government left office on \(dateLabel(end)). \(c.explanation)"
+            : status == .unfinished ? "\(leftOn). By then: \(c.latest)\(metInOffice ? ", which met the target at that point" : "")."
+            : c.explanation
+        return PromiseCheck(status: status, progress: c.progress, expected: nil, latest: c.latest, target: c.target,
+                            explanation: why, points: c.points, targetValue: c.targetValue, asOf: c.asOf)
+    }
+
+    @MainActor private static func evaluate(_ p: Promise, store: DataStore, own: [String: PromiseSeries]?, cutoff: Date?,
+                                            deadlineOverride: Date? = nil, final: Bool = false) -> PromiseCheck? {
+        let m = p.measure
+        guard var all = series(for: m, store: store, own: own), !all.isEmpty else { return nil }
+        if let cutoff { all = all.filter { $0.date <= cutoff } }
+        guard !all.isEmpty else { return nil }
+        let start = date(m.start) ?? date(p.made)
+        let deadline = deadlineOverride ?? date(p.deadline)
         let atMost = m.direction == "atMost"
         let target = m.target
         let fmt = { (v: Double) in format(v, unit: m.unit) }
         guard let last = all.last else { return nil }
         // Data reaches the deadline when its newest reading is within about a quarter of it.
-        let dataPastDeadline = deadline.map { last.date >= $0.addingTimeInterval(-80 * 86400) } ?? false
+        let dataPastDeadline = final || (deadline.map { last.date >= $0.addingTimeInterval(-80 * 86400) } ?? false)
         let deadlinePassed = deadline.map { $0 < .now } ?? false
         func expected(at d: Date) -> Double? {
             guard let start, let deadline, deadline > start else { return nil }
@@ -211,7 +255,7 @@ enum PromiseChecker {
             let pace = exp.map { String(format: "a straight line to the target would be at %.0f%% by now", $0 * 100) } ?? ""
             return PromiseCheck(status: status, progress: progress, expected: exp,
                                 latest: "\(fmt(running)) so far", target: fmt(target),
-                                explanation: "Adds up \(title(of: m.series, store: store).lowercased()) since \(dateLabel(start)): \(String(format: "%.0f%%", progress * 100)) of the target\(pace.isEmpty ? "" : "; " + pace).",
+                                explanation: "Adds up \(title(of: m.series, store: store, own: own).lowercased()) since \(dateLabel(start)): \(String(format: "%.0f%%", progress * 100)) of the target\(pace.isEmpty ? "" : "; " + pace).",
                                 points: pts, targetValue: target, asOf: pts.last?.date)
 
         case "level":
@@ -325,16 +369,29 @@ enum PromiseChecker {
 
 // MARK: - Screens
 
-/// The Promise tracker (Home tile): a summary, then every promise grouped by topic.
+/// The Promise tracker (Home tile): pick a parliament and government, then every promise grouped by topic.
 struct PromisesScreen: View {
     var embedded = false
     @Environment(DataStore.self) private var store
+    @State private var place = "federal"
+    @State private var governmentID: String?
+
+    /// Every government with promises: each one's own file, or the older single federal file.
+    private var governments: [PromiseData] {
+        if let all = store.economyData?.promiseGovernments, !all.isEmpty { return all }
+        return store.economyData?.promises.map { [$0] } ?? []
+    }
 
     var body: some View {
+        let all = governments
+        let places = Jurisdiction.allCases.map(\.rawValue).filter { p in all.contains { ($0.place ?? "federal") == p } }
+        let here = all.filter { ($0.place ?? "federal") == place }.sorted { ($0.from ?? "") > ($1.from ?? "") }
+        let chosen = here.first { $0.id == governmentID } ?? here.first { $0.isCurrent } ?? here.first
         StackRoot(embedded: embedded) {
             Group {
-                if let data = store.economyData?.promises {
-                    PromiseList(data: data)
+                if let chosen {
+                    PromiseList(data: chosen, header: AnyView(picker(places: places, here: here, chosen: chosen)))
+                        .id(chosen.id)
                 } else {
                     ContentUnavailableView("No promises yet", systemImage: "checkmark.seal",
                                            description: Text("They'll appear after the next data update."))
@@ -344,40 +401,99 @@ struct PromisesScreen: View {
             .navigationBarTitleDisplayMode(.inline)
         }
     }
+
+    /// Parliament chips, then (where there's more than one) the government: current first, then past ones.
+    @ViewBuilder private func picker(places: [String], here: [PromiseData], chosen: PromiseData) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if places.count > 1 {
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(places, id: \.self) { p in
+                            let on = p == place
+                            Button { place = p; governmentID = nil } label: {
+                                Text(p == "federal" ? "Federal" : (Jurisdiction(rawValue: p)?.shortLabel ?? p.uppercased()))
+                                    .font(.subheadline.weight(.medium))
+                                    .padding(.horizontal, 14).padding(.vertical, 7)
+                                    .background(on ? Color.accentColor : Color(.tertiarySystemFill), in: .capsule)
+                                    .foregroundStyle(on ? .white : .primary)
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
+                .scrollClipDisabled()
+            }
+            if here.count > 1 {
+                Menu {
+                    ForEach(here) { g in
+                        Button { governmentID = g.id } label: {
+                            Text("\(g.government) (\(g.partyValue.shortName), \(g.years))")
+                        }
+                    }
+                } label: {
+                    HStack(spacing: 6) {
+                        Circle().fill(chosen.partyValue.color).frame(width: 8, height: 8)
+                        Text("\(chosen.government) government · \(chosen.years)").font(.subheadline.weight(.semibold))
+                        Image(systemName: "chevron.up.chevron.down").font(.caption)
+                    }
+                }
+            }
+        }
+    }
 }
 
 private struct PromiseList: View {
     let data: PromiseData
+    var header: AnyView? = nil
     @Environment(DataStore.self) private var store
     @State private var filter: PromiseCheck.Status?
 
     var body: some View {
-        let checked = data.promises.compactMap { p in PromiseChecker.check(p, store: store).map { (p, $0) } }
+        let own = data.series ?? [:]
+        let checked = data.promises.compactMap { p in PromiseChecker.check(p, store: store, own: own, ended: data.to).map { (p, $0) } }
         let counts = Dictionary(grouping: checked, by: \.1.status).mapValues(\.count)
         let shown = checked.filter { filter == nil || $0.1.status == filter }
         let groups = Dictionary(grouping: shown, by: \.0.category).sorted { $0.key < $1.key }
         List {
+            if let header { Section { header } }
             Section {
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("\(data.government) government's promises").font(.headline)
-                    Text("Promises with a number and a deadline, checked against official figures. The same rules judge every promise.")
+                    HStack(spacing: 6) {
+                        Circle().fill(data.partyValue.color).frame(width: 9, height: 9)
+                        Text("\(data.government) government's promises").font(.headline)
+                    }
+                    Text(data.isCurrent
+                         ? "Promises with a number and a deadline, checked against official figures. The same rules judge every promise."
+                         : "This government has left office (\(data.years)). Its promises are judged only on the official figures up to its last day, by the same rules as every other government. \"Unfinished\" means it left before the deadline.")
                         .font(.subheadline).foregroundStyle(.secondary)
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 8) {
                             chip(nil, "All \(checked.count)")
-                            ForEach([PromiseCheck.Status.delivered, .late, .onTrack, .offTrack, .notDelivered, .awaiting], id: \.self) { s in
+                            ForEach([PromiseCheck.Status.delivered, .late, .onTrack, .offTrack, .notDelivered, .unfinished, .awaiting], id: \.self) { s in
                                 if let n = counts[s], n > 0 { chip(s, "\(s.rawValue) \(n)") }
                             }
                         }
                     }
                     .scrollClipDisabled()
+                    // What the bar and its tick mean.
+                    HStack(spacing: 6) {
+                        Capsule().fill(Color.accentColor).frame(width: 18, height: 6)
+                        Text("progress so far").font(.caption).foregroundStyle(.secondary)
+                        Rectangle().fill(Color.primary.opacity(0.7)).frame(width: 2, height: 12).padding(.leading, 8)
+                        Text("where it should be by now").font(.caption).foregroundStyle(.secondary)
+                    }
+                    .accessibilityElement(children: .combine)
                 }
                 .padding(.vertical, 4)
+            }
+            if checked.isEmpty {
+                Text("None of this government's promises can be checked against official figures yet.")
+                    .font(.subheadline).foregroundStyle(.secondary)
             }
             ForEach(groups, id: \.key) { category, rows in
                 Section(category) {
                     ForEach(rows, id: \.0.id) { p, c in
-                        NavigationLink { PromiseDetailView(promise: p, check: c) } label: { PromiseRow(promise: p, check: c) }
+                        NavigationLink { PromiseDetailView(promise: p, check: c, own: own) } label: { PromiseRow(promise: p, check: c) }
                     }
                 }
             }
@@ -447,6 +563,9 @@ private struct PromiseProgressBar: View {
         }
         .frame(height: height)
         .padding(.vertical, 3)
+        .accessibilityElement()
+        .accessibilityLabel(check.expected.map { String(format: "%.0f%% done; steady progress would be %.0f%% by now", (check.progress ?? 0) * 100, $0 * 100) }
+                            ?? String(format: "%.0f%% done", (check.progress ?? 0) * 100))
     }
 }
 
@@ -472,6 +591,8 @@ private struct PromiseRow: View {
 struct PromiseDetailView: View {
     let promise: Promise
     let check: PromiseCheck
+    /// The government's own figures (its file's "series" block).
+    var own: [String: PromiseSeries]? = nil
     @Environment(DataStore.self) private var store
 
     var body: some View {
@@ -484,7 +605,15 @@ struct PromiseDetailView: View {
                     if let w = promise.wording, !w.isEmpty {
                         Text("“\(w)”").font(.subheadline).italic().foregroundStyle(.secondary)
                     }
-                    if check.progress != nil { PromiseProgressBar(check: check, height: 10).padding(.top, 4) }
+                    if check.progress != nil {
+                        PromiseProgressBar(check: check, height: 10).padding(.top, 4)
+                        if let e = check.expected {
+                            Text(String(format: "%.0f%% of the way there. The tick shows where steady progress from the promise to its deadline would be by now (%.0f%%).",
+                                        min(1, max(0, check.progress ?? 0)) * 100, e * 100))
+                                .font(.caption).foregroundStyle(.secondary)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
                     Text(check.explanation).font(.footnote).foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -529,29 +658,41 @@ struct PromiseDetailView: View {
                     .padding(.vertical, 6)
                 }
             }
+            // Every link someone needs to check the verdict for themselves: the promise, the data, the rule.
             Section {
-                VStack(alignment: .leading, spacing: 4) {
-                    Text("Checked against").font(.caption.weight(.semibold)).foregroundStyle(.secondary)
-                    Text(PromiseChecker.title(of: m.series, store: store)).font(.subheadline)
-                    if let own = store.economyData?.promises?.series?[m.series ?? ""] {
-                        Text("Source: \(own.source)").font(.caption).foregroundStyle(.secondary)
-                        if let n = own.notes, !n.isEmpty {
-                            Text(n).font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                step(1, "What was promised") {
+                    if let w = promise.wording, !w.isEmpty { Text("“\(w)”").italic() }
+                    Text(promise.made.map { "Promised \(PromiseChecker.dateLabel(PromiseChecker.date($0)))" + (promise.election.map { ", \($0) election" } ?? "") } ?? "")
+                        .foregroundStyle(.secondary)
+                    if let s = promise.sourceUrl, let url = URL(string: s) {
+                        Link(destination: url) { Label(promise.source, systemImage: "quote.bubble") }
+                    }
+                }
+                step(2, "The official figure") {
+                    Text(PromiseChecker.title(of: m.series, store: store, own: own))
+                    if let d = dataSource {
+                        Text(d.name).foregroundStyle(.secondary)
+                        if let url = d.url {
+                            Link(destination: url) { Label("Open the official data", systemImage: "building.columns") }
                         }
                     }
-                    if let note = m.note, !note.isEmpty {
-                        Text(note).font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                    if let note = m.note, !note.isEmpty { Text(note).foregroundStyle(.secondary) }
+                    if let ownSeries = (own ?? store.economyData?.promises?.series)?[m.series ?? ""], let n = ownSeries.notes, !n.isEmpty {
+                        Text(n).foregroundStyle(.secondary)
                     }
                 }
-                .padding(.vertical, 2)
-                if let s = promise.sourceUrl, let url = URL(string: s) {
-                    Link(destination: url) {
-                        Label("Where it was promised: \(promise.source)", systemImage: "building.columns")
-                            .font(.subheadline)
-                    }
+                step(3, "How the verdict is reached") {
+                    Text(check.explanation)
+                    Text(ruleText).foregroundStyle(.secondary)
                 }
             } header: {
-                Text("How it's measured")
+                Text("How we know")
+            } footer: {
+                ShareLink(item: shareText) {
+                    Label("Share the sources", systemImage: "square.and.arrow.up")
+                }
+                .font(.subheadline)
+                .padding(.top, 6)
             }
             Section {
                 AskAIRow(prompt: askPrompt, subtitle: "What's driving progress on this promise")
@@ -560,6 +701,53 @@ struct PromiseDetailView: View {
         .listStyle(.insetGrouped)
         .navigationTitle("Promise")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Where the figure comes from: the tracker's own series, or the Economy figure's official publisher.
+    private var dataSource: (name: String, url: URL?)? {
+        let id = promise.measure.series ?? ""
+        if let s = (own ?? store.economyData?.promises?.series)?[id] { return (s.source, s.url.flatMap(URL.init(string:))) }
+        let name = store.economyData?.indicator(id)?.source ?? store.economyData?.sources[id] ?? EconomySources.publisher(for: id)
+        return (name, EconomySources.url(for: id))
+    }
+
+    private var ruleText: String {
+        switch check.status {
+        case .unfinished:
+            return "The government left office before the deadline, so the promise is judged on the official figures up to its last day, and can't be marked delivered or not."
+        case .delivered, .notDelivered, .late:
+            return promise.deadline == nil ? "With no deadline, a promise counts as delivered once the figure meets the target."
+                : "After the deadline, the verdict uses the latest official figure for that date. \"Delivered late\" means it was missed at the deadline but has been met since."
+        case .onTrack, .offTrack:
+            return "Before the deadline, \"on track\" means progress is at least in line with a steady pace from when the promise was made to the target by the deadline (the tick on the bar)."
+        case .awaiting:
+            return "The deadline has passed, but official figures for that date aren't out yet."
+        }
+    }
+
+    /// Plain text with the verdict and every source, for sharing.
+    private var shareText: String {
+        var lines = ["\(promise.title): \(check.status.rawValue) (AusVotes Promise tracker)", ""]
+        lines.append("Promised: \(promise.wording.map { "“\($0)” " } ?? "")\(promise.source)\(promise.sourceUrl.map { " \($0)" } ?? "")")
+        if let d = dataSource {
+            lines.append("Official figure: \(PromiseChecker.title(of: promise.measure.series, store: store, own: own)), \(d.name)\(d.url.map { " \($0.absoluteString)" } ?? "")")
+        }
+        lines.append("Latest: \(check.latest). Target: \(check.target)\(promise.deadline.map { " by \($0)" } ?? "").")
+        lines.append(check.explanation)
+        if let note = promise.measure.note, !note.isEmpty { lines.append("Note: \(note)") }
+        return lines.joined(separator: "\n")
+    }
+
+    private func step<C: View>(_ n: Int, _ title: String, @ViewBuilder _ content: () -> C) -> some View {
+        HStack(alignment: .top, spacing: 10) {
+            Text("\(n)").font(.caption.weight(.bold)).foregroundStyle(.white)
+                .frame(width: 20, height: 20).background(Color.accentColor, in: .circle)
+            VStack(alignment: .leading, spacing: 5) {
+                Text(title).font(.subheadline.weight(.semibold))
+                content().font(.caption).fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.vertical, 3)
     }
 
     private var askPrompt: AskAIPrompt {

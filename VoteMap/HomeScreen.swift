@@ -463,8 +463,9 @@ struct HomeScreen: View {
             return "\(store.economyData?.taxChanges?.changes.count ?? 0) changes"
         case .promises:
             // Only promises the app can check against its figures are shown, so count those.
-            let n = (store.economyData?.promises?.promises ?? []).filter { PromiseChecker.check($0, store: store) != nil }.count
-            return n == 0 ? "Federal government" : "\(n) federal \(n == 1 ? "promise" : "promises") checked"
+            let govs = store.economyData?.promiseGovernments ?? (store.economyData?.promises.map { [$0] } ?? [])
+            let n = govs.reduce(0) { sum, g in sum + g.promises.filter { PromiseChecker.check($0, store: store, own: g.series ?? [:], ended: g.to) != nil }.count }
+            return n == 0 ? "Governments' promises" : "\(n) promises · \(govs.count) \(govs.count == 1 ? "government" : "governments")"
         case .policies:
             // The tile opens every parliament's seats and votes, so say that (the old count was federal
             // policy topics only, which read like a total for all nine).

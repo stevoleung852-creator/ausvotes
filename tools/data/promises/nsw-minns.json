@@ -1,0 +1,503 @@
+{
+  "_about": "Measurable commitments and targets of the Minns Labor government in New South Wales (from March 2023), checked against official figures. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "nsw-minns",
+  "place": "nsw",
+  "government": "Minns",
+  "party": "ALP",
+  "from": "2023-03-28",
+  "to": null,
+  "promises": [
+    {
+      "id": "nsw-housing-377k",
+      "title": "377,000 new homes by mid-2029",
+      "wording": "Deliver 377,000 new well-located homes across the state by 2029. (NSW Department of Planning, housing targets page)",
+      "made": "2024-03-27",
+      "election": null,
+      "deadline": "2029-06-30",
+      "category": "Housing",
+      "measure": {
+        "series": "nswCompletions",
+        "kind": "cumulative",
+        "start": "2024-07-01",
+        "target": 377000,
+        "unit": "homes",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "NSW's share of the National Housing Accord goal of 1.2 million homes over the five years from 1 July 2024. Counts ABS dwelling completions in NSW (new houses, apartments and dwellings created by alterations). The Accord counts net additions (completions less demolitions), so this is an approximation. Set in government; the 377,000 figure was announced in late 2023 and the council-by-council targets page was last updated 27 March 2024. Meeting it needs about 75,400 completions a year; NSW has completed roughly 45,000-50,000 a year since 2024."
+      },
+      "source": "NSW Department of Planning, Housing and Infrastructure, Housing targets",
+      "sourceUrl": "https://www.planning.nsw.gov.au/policy-and-legislation/housing/housing-targets"
+    },
+    {
+      "id": "nsw-surplus-2024-25",
+      "title": "Budget back in surplus in 2024-25",
+      "wording": "The budget is forecast to return to a modest $844 million surplus in 2024-2025. (Treasurer's release on the 2023-24 Budget)",
+      "made": "2023-09-19",
+      "election": null,
+      "deadline": "2025-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "nswBudgetResult",
+        "kind": "level",
+        "start": "2023-09-19",
+        "target": 0,
+        "unit": "$bn",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "General government net operating balance (NSW's 'budget result'). The government's first budget presented a 2024-25 surplus as its goal for budget repair, while warning it would be difficult. The audited 2024-25 result was a $5.0 billion deficit, and 2025-26 a $2.9 billion deficit; the 2026-27 Budget forecasts the next surplus in 2027-28. Past years in the series were recast in later budgets, so they differ from the figures first reported."
+      },
+      "source": "NSW Government media release, A fresh start for NSW (19 September 2023)",
+      "sourceUrl": "https://www.nsw.gov.au/media-releases/a-fresh-start-for-nsw"
+    },
+    {
+      "id": "nsw-emissions-50-2030",
+      "title": "Emissions 50% below 2005 levels by 2030",
+      "wording": "Require NSW to reduce greenhouse gas emissions to 50% by 2030 compared to 2005 levels. (release on the Climate Change (Net Zero Future) Act 2023)",
+      "made": "2023-11-30",
+      "election": 2023,
+      "deadline": "2030-06-30",
+      "category": "Climate",
+      "measure": {
+        "series": "nswEmissionsVs2005",
+        "kind": "level",
+        "start": "2023-11-30",
+        "target": -50,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Labor promised at the 2023 election to put NSW's emissions targets in law; the Climate Change (Net Zero Future) Act passed on 30 November 2023 (the 50% goal itself was first set by the previous Coalition government in 2021, and the Act added 70% by 2035). Measured with the Australian Government's State and Territory Greenhouse Gas Inventories: net emissions including land use (LULUCF), financial years, % change from 2004-05. Land-sector estimates swing from year to year and are revised in each edition. The latest year is 2023-24 (29.7% below 2004-05); 2024-25 is due around mid-2027. Progress is counted from 2005 (as for the federal target), so cuts made before the promise count towards it. The 2023-24 fall (from 20.1% to 29.7% below) came mostly from a larger land-sector sink, which swings from year to year."
+      },
+      "source": "NSW Government media release, Climate Change Bill passes NSW Parliament (30 November 2023)",
+      "sourceUrl": "https://www.nsw.gov.au/media-releases/climate-change-bill-passes-nsw-parliament"
+    },
+    {
+      "id": "nsw-paramedics-500",
+      "title": "500 extra paramedics for regional NSW in four years",
+      "wording": "An extra 500 paramedics for regional, rural and remote NSW. (2023-24 Budget release; rolled out 'over a four year period')",
+      "made": "2023-09-15",
+      "election": 2023,
+      "deadline": "2027-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "nswRegionalParamedics",
+        "kind": "level",
+        "start": "2023-09-15",
+        "target": 500,
+        "unit": "paramedics",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "A 2023 election commitment, funded in the 2023-24 Budget ($438.6 million). NSW Health said on 14 January 2024 the 500 would roll out over four years, so the deadline used is the end of 2026-27. Counts paramedics who have started work under the 'regional 500' as reported in NSW Health releases (intakes of 125). These are the government's own counts, not an audited figure; NSW Ambulance does not publish a separate series."
+      },
+      "source": "NSW Government media release, 500 more paramedics for regional, rural and remote NSW (15 September 2023)",
+      "sourceUrl": "https://www.nsw.gov.au/media-releases/500-more-paramedics"
+    },
+    {
+      "id": "nsw-preschools-100",
+      "title": "100 new public preschools by 2027",
+      "wording": "The NSW Government made a commitment to build 100 public preschools that are co-located with primary schools by 2027. (Department of Education)",
+      "made": "2023-03-25",
+      "election": 2023,
+      "deadline": "2027-12-31",
+      "category": "Education",
+      "measure": {
+        "series": "nswPublicPreschools",
+        "kind": "level",
+        "start": "2023-03-28",
+        "target": 100,
+        "unit": "preschools",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "A 2023 election commitment. Counts new public preschools under this program that are open, from Department of Education releases (the first opened in October 2024; 7 were operating on 12 October 2026 and 'more than 30' on 20 November 2026). 'By 2027' is read as by the end of 2027; the government now says all 100 will open 'by early 2027', which would be a tougher test. Older department-run preschools are not counted."
+      },
+      "source": "NSW Department of Education, 100 new public preschools",
+      "sourceUrl": "https://education.nsw.gov.au/early-childhood-education/information-for-parents-and-carers/universal-preschool/100-new-public-preschools"
+    },
+    {
+      "id": "nsw-temp-teachers-16000",
+      "title": "16,000 temporary teachers and support staff made permanent",
+      "wording": "Committed to offer 16,000 temporary teachers and school-based support staff conversion to permanent contracts. (release, 19 June 2023)",
+      "made": "2023-03-25",
+      "election": 2023,
+      "deadline": null,
+      "category": "Education",
+      "measure": {
+        "series": "nswSchoolStaffPermanent",
+        "kind": "level",
+        "start": "2023-04-01",
+        "target": 16000,
+        "unit": "staff",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "A 2023 election commitment (10,000 teachers and 6,000 support staff). Offers were due by the start of Term 4 2023; acceptances are counted here, as reported by the government (16,700 by 17 October 2023, about 9,000 of them teachers). The June 2026 figure (14,672 teachers and 10,363 support staff since July 2023) is a later running total on a slightly different basis. Government-reported counts, not an audited series."
+      },
+      "source": "NSW Government media release, Almost 5500 teachers and support staff accept permanent roles (19 June 2023)",
+      "sourceUrl": "https://www.nsw.gov.au/media-releases/5500-school-staff-made-permanent"
+    },
+    {
+      "id": "nsw-urgent-care-25",
+      "title": "25 Urgent Care Services by mid-2025",
+      "wording": "Committed $124 million over two years to deliver 25 Urgent Care Services in NSW by mid-2025. (NSW Health, 23 May 2024)",
+      "made": "2024-05-23",
+      "election": null,
+      "deadline": "2025-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "nswUrgentCare",
+        "kind": "level",
+        "start": "2023-07-01",
+        "target": 25,
+        "unit": "services",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Set in government (two-year program from July 2023, co-funded by the Commonwealth). Counts state Urgent Care Services launched, as reported by NSW Health: 16 by 23 May 2024 and 25 over the two years to 30 June 2025 (NSW Health Annual Report 2024-25). Separate from the federal Medicare Urgent Care Clinics. The earliest statement of the target found here is May 2024, so 'made' may be later than the original announcement."
+      },
+      "source": "NSW Health media release, More than 55,000 visits to Urgent Care Services (23 May 2024)",
+      "sourceUrl": "https://www.health.nsw.gov.au/news/Pages/20240523_00.aspx"
+    }
+  ],
+  "series": {
+    "nswCompletions": {
+      "title": "NSW homes completed",
+      "unit": "homes",
+      "freq": "Q",
+      "decimals": 0,
+      "source": "ABS, Building Activity, Australia, June 2026 (cat. 8752.0), Table 39",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release",
+      "notes": "Dwelling units completed, New South Wales, total sectors, all building types, total type of work, original (series A83801953A). Quarterly, dated at quarter end. Workbook: https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/jun-2026/87520039.xlsx. The September quarter 2026 figure is due in January 2027. Recent quarters are revised in later releases.",
+      "points": [
+        [
+          "2019-03-31",
+          14474
+        ],
+        [
+          "2019-06-30",
+          19155
+        ],
+        [
+          "2019-09-30",
+          15208
+        ],
+        [
+          "2019-12-31",
+          17880
+        ],
+        [
+          "2020-03-31",
+          11817
+        ],
+        [
+          "2020-06-30",
+          15030
+        ],
+        [
+          "2020-09-30",
+          14154
+        ],
+        [
+          "2020-12-31",
+          12184
+        ],
+        [
+          "2021-03-31",
+          12044
+        ],
+        [
+          "2021-06-30",
+          12820
+        ],
+        [
+          "2021-09-30",
+          10910
+        ],
+        [
+          "2021-12-31",
+          13347
+        ],
+        [
+          "2022-03-31",
+          10195
+        ],
+        [
+          "2022-06-30",
+          10740
+        ],
+        [
+          "2022-09-30",
+          12753
+        ],
+        [
+          "2022-12-31",
+          12864
+        ],
+        [
+          "2023-03-31",
+          11324
+        ],
+        [
+          "2023-06-30",
+          11644
+        ],
+        [
+          "2023-09-30",
+          12263
+        ],
+        [
+          "2023-12-31",
+          12555
+        ],
+        [
+          "2024-03-31",
+          9824
+        ],
+        [
+          "2024-06-30",
+          12223
+        ],
+        [
+          "2024-09-30",
+          11279
+        ],
+        [
+          "2024-12-31",
+          12537
+        ],
+        [
+          "2025-03-31",
+          9379
+        ],
+        [
+          "2025-06-30",
+          9530
+        ],
+        [
+          "2025-09-30",
+          12878
+        ],
+        [
+          "2025-12-31",
+          13513
+        ],
+        [
+          "2026-03-31",
+          9094
+        ],
+        [
+          "2026-06-30",
+          14060
+        ]
+      ]
+    },
+    "nswBudgetResult": {
+      "title": "NSW budget result",
+      "unit": "$bn",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "NSW Treasury, Budget Paper No. 1 2026-27, Table E.6; Report on State Finances 2025-26, Note 34",
+      "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-11/nsw-report-on-state-finances-2025-26.pdf",
+      "notes": "General government sector net operating balance ('budget result'), actual outcomes, $ billion, financial years dated 30 June. 2015-16 to 2023-24 from the historical table in Budget Paper No. 1 2026-27 (https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf), which recasts earlier years. 2024-25 (-$5,029m, reclassified comparative) and 2025-26 (-$2,852m) from the audited Report on State Finances 2025-26. The 2026-27 Budget forecasts deficits of $2.3bn in 2026-27 and a $1.1bn surplus in 2027-28 (forecasts, not shown).",
+      "points": [
+        [
+          "2016-06-30",
+          4.3
+        ],
+        [
+          "2017-06-30",
+          5.6
+        ],
+        [
+          "2018-06-30",
+          4.4
+        ],
+        [
+          "2019-06-30",
+          1.2
+        ],
+        [
+          "2020-06-30",
+          -7.5
+        ],
+        [
+          "2021-06-30",
+          -7.1
+        ],
+        [
+          "2022-06-30",
+          -15.3
+        ],
+        [
+          "2023-06-30",
+          -10.6
+        ],
+        [
+          "2024-06-30",
+          -10.7
+        ],
+        [
+          "2025-06-30",
+          -5.029
+        ],
+        [
+          "2026-06-30",
+          -2.852
+        ]
+      ]
+    },
+    "nswEmissionsVs2005": {
+      "title": "NSW emissions vs 2005",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "DCCEEW, State and Territory Greenhouse Gas Inventories 2024 (emission data tables, NSW sheet)",
+      "url": "https://www.dcceew.gov.au/sites/default/files/documents/state-territory-inventories-2024-emission-data-tables.xlsx",
+      "notes": "Total net emissions including land use, land-use change and forestry (LULUCF), New South Wales, % change from 2004-05 (151.0 Mt CO2-e). Financial years dated 30 June (e.g. 2024-06-30 = 2023-24, 106.2 Mt). Matches DCCEEW's summary: 2023-24 emissions 29.7% below 2004-05 (https://www.dcceew.gov.au/climate-change/publications/national-greenhouse-accounts/state-and-territory-greenhouse-gas-inventories-annual-emissions-2024). The whole series is re-estimated each year, especially the land sector; replace rather than append. 2024-25 is due around mid-2027.",
+      "points": [
+        [
+          "2015-06-30",
+          -14.1
+        ],
+        [
+          "2016-06-30",
+          -20.1
+        ],
+        [
+          "2017-06-30",
+          -7.7
+        ],
+        [
+          "2018-06-30",
+          -12.4
+        ],
+        [
+          "2019-06-30",
+          -21.4
+        ],
+        [
+          "2020-06-30",
+          -23.6
+        ],
+        [
+          "2021-06-30",
+          -30.2
+        ],
+        [
+          "2022-06-30",
+          -29.5
+        ],
+        [
+          "2023-06-30",
+          -20.1
+        ],
+        [
+          "2024-06-30",
+          -29.7
+        ]
+      ]
+    },
+    "nswRegionalParamedics": {
+      "title": "Regional paramedics started (of 500)",
+      "unit": "paramedics",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "NSW Health media releases (regional 500 intakes)",
+      "url": "https://www.health.nsw.gov.au/news/Pages/20260731_00.aspx",
+      "notes": "Paramedics who have started work under the 'regional 500'. 2023-12-31: 0 (first cohort began induction in January 2024: https://www.health.nsw.gov.au/news/Pages/20240114_00.aspx). 2024-08-28: 125 'now working' (https://www.health.nsw.gov.au/news/Pages/20240828_00.aspx). 2025-03-25: still 125 working, second 125 about to start (https://www.health.nsw.gov.au/news/Pages/20250325_01.aspx). 2026-07-31: 375 'commencing work across regional NSW since the initiative launched in 2024', with the fourth intake of 125 being finalised (URL above). Government counts.",
+      "points": [
+        [
+          "2023-12-31",
+          0
+        ],
+        [
+          "2024-08-28",
+          125
+        ],
+        [
+          "2025-03-25",
+          125
+        ],
+        [
+          "2026-07-31",
+          375
+        ]
+      ]
+    },
+    "nswPublicPreschools": {
+      "title": "New public preschools open (of 100)",
+      "unit": "preschools",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "NSW Department of Education news and program page",
+      "url": "https://education.nsw.gov.au/news/latest-news/families-in-epping-to-access-fee-free-early-learning-",
+      "notes": "New public preschools under the 100-preschool program that are open. 2024-10-31: 1 (Gulyangarri Public Preschool, Liverpool, opened October 2024, per the program page https://education.nsw.gov.au/early-childhood-education/information-for-parents-and-carers/universal-preschool/100-new-public-preschools). 2026-10-12: 7 'already built and operating', with 14 more opening in Term 4 (https://education.nsw.gov.au/news/latest-news/1000-more-children-to-access-fee-free-preschools). 2026-11-20: 'more than 30' operating, entered as 30 (URL above).",
+      "points": [
+        [
+          "2024-10-31",
+          1
+        ],
+        [
+          "2026-10-12",
+          7
+        ],
+        [
+          "2026-11-20",
+          30
+        ]
+      ]
+    },
+    "nswSchoolStaffPermanent": {
+      "title": "Temporary school staff made permanent",
+      "unit": "staff",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "NSW Government and Department of Education releases",
+      "url": "https://www.nsw.gov.au/media-releases/16700-nsw-teachers-and-school-based-staff-given-permanent-roles-under-minns-labor-government",
+      "notes": "Teachers and school support staff who accepted permanent roles. 2023-06-19: 5,463 (https://www.nsw.gov.au/media-releases/5500-school-staff-made-permanent). 2023-10-17: more than 16,700 in six months (almost 9,000 teachers, 7,700 support staff) (URL above). 2026-06-01: 25,035 since July 2023 (14,672 teachers, 10,363 support staff) (https://education.nsw.gov.au/news/latest-news/nsw-students-benefit-as-more-than-25-000-school-staff-move-from-). Government counts; the bases differ slightly.",
+      "points": [
+        [
+          "2023-06-19",
+          5463
+        ],
+        [
+          "2023-10-17",
+          16700
+        ],
+        [
+          "2026-06-01",
+          25035
+        ]
+      ]
+    },
+    "nswUrgentCare": {
+      "title": "NSW Urgent Care Services launched",
+      "unit": "services",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "NSW Health media release (23 May 2024); NSW Health Annual Report 2024-25, Operations and performance",
+      "url": "https://www.health.nsw.gov.au/annualreport/Publications/2025/operations.pdf",
+      "notes": "State-funded Urgent Care Services launched since July 2023. 2024-05-23: 16 delivered since July 2023 (https://www.health.nsw.gov.au/news/Pages/20240523_00.aspx). 2025-06-30: 'NSW Health has launched 25 Urgent Care Services across the state over the two years to 30 June 2025' (annual report, URL above).",
+      "points": [
+        [
+          "2024-05-23",
+          16
+        ],
+        [
+          "2025-06-30",
+          25
+        ]
+      ]
+    }
+  }
+}

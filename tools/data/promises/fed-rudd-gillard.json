@@ -1,0 +1,415 @@
+{
+ "_about": "Measurable promises by the Rudd, Gillard and Rudd federal Labor governments (2007-2013), checked against official figures. Each promise cites where it was made; each figure its official source.",
+ "id": "fed-rudd-gillard",
+ "place": "federal",
+ "government": "Rudd–Gillard–Rudd",
+ "party": "ALP",
+ "from": "2007-12-03",
+ "to": "2013-09-18",
+ "promises": [
+  {
+   "id": "rg-surplus-2012-13",
+   "title": "Budget back in surplus in 2012-13",
+   "wording": "It is these responsible decisions which return the Budget to a $1.5 billion surplus in 2012-13. (Wayne Swan, Budget speech, May 2012)",
+   "made": "2010-05-11",
+   "election": 2010,
+   "deadline": "2013-06-30",
+   "category": "Budget",
+   "measure": {
+    "series": "budget",
+    "kind": "level",
+    "start": "2010-05-11",
+    "target": 0,
+    "unit": "$bn",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": "extra",
+    "note": "First promised in the May 2010 Budget (a surplus in 2012-13, three years earlier than the 2009 Budget projected) and taken to the 2010 election; the 2012 Budget restated it as a $1.5 billion surplus. Measured on the underlying cash balance, the measure the promise used. The 2012-13 result was a deficit of $18.8 billion (1.2% of GDP). Tax revenue was written down sharply after the 2012 Budget, and the government dropped the surplus goal in December 2012."
+   },
+   "source": "Treasurer Wayne Swan, Budget Speech 2012-13",
+   "sourceUrl": "https://archive.budget.gov.au/2012-13/speech/2012_13_Budget_Speech.pdf"
+  },
+  {
+   "id": "rg-tax-below-2007-08",
+   "title": "Tax kept below its 2007-08 share of GDP",
+   "wording": "Keeping taxation as a share of GDP on average below the level for 2007-08. (Medium-term fiscal strategy, 2008-09 Budget)",
+   "made": "2008-05-13",
+   "election": null,
+   "deadline": "2013-06-30",
+   "category": "Budget",
+   "measure": {
+    "series": "tax",
+    "kind": "every",
+    "start": "2008-07-01",
+    "target": 23.6,
+    "unit": "%",
+    "direction": "atMost",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Part of the medium-term fiscal strategy in the government's first Budget (May 2008) and every Budget after. The 2010-11 Budget Paper No. 1 puts the 2007-08 level of tax receipts at 23.6% of GDP (https://archive.budget.gov.au/2010-11/bp1/bp1.pdf); the 2008 Budget's own estimate, on a different basis, was 24.7%. The rule was 'on average'; this check is stricter and tests every year, using Treasury's taxation receipts as a share of GDP. Receipts stayed below 23.6% in every year from 2008-09 to 2012-13 (19.8% to 21.6%), largely because the global financial crisis and weaker company tax cut revenue, not only because of policy choices."
+   },
+   "source": "Australian Government, Budget Paper No. 1 2008-09, Statement 1 (fiscal strategy)",
+   "sourceUrl": "https://archive.budget.gov.au/2008-09/bp1/bp1.pdf"
+  },
+  {
+   "id": "rg-emissions-2020",
+   "title": "Emissions 5% below 2000 levels by 2020",
+   "wording": "5 per cent below 2000 levels is our minimum, unconditional commitment to reduce emissions by 2020. (Kevin Rudd)",
+   "made": "2008-12-15",
+   "election": null,
+   "deadline": "2020-06-30",
+   "category": "Climate",
+   "measure": {
+    "series": "kyoto2020Emissions",
+    "kind": "level",
+    "start": "2008-12-15",
+    "target": 515,
+    "unit": "Mt",
+    "direction": "atMost",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Australia assessed this target as an emissions budget for 2013-2020 under Kyoto Protocol accounting, on a straight-line path to 5% below 2000 emissions in 2020; that end point is 515 Mt in the year to June 2020, the test used here. Emissions in 2019-20 were 513 Mt, and cumulative 2013-20 emissions were 316 Mt under the budget (459 Mt including carry-over from 2008-12). These were preliminary government estimates. Rudd said 'by the end of 2020', but the accounting period ended with the 2019-20 year. The Coalition government kept the same target after 2013, so most of the period fell under it."
+   },
+   "source": "Prime Minister Kevin Rudd, launch of the Carbon Pollution Reduction Scheme White Paper, National Press Club (PM Transcripts)",
+   "sourceUrl": "https://pmtranscripts.pmc.gov.au/node/24884"
+  },
+  {
+   "id": "rg-renewables-20-2020",
+   "title": "20% of electricity from renewables by 2020",
+   "wording": "The equivalent of at least 20 per cent of Australia's electricity supply is generated from renewable sources by 2020.",
+   "made": "2007-10-30",
+   "election": 2007,
+   "deadline": "2020-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "renewableShare",
+    "kind": "level",
+    "start": "2007-10-30",
+    "target": 20,
+    "unit": "%",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Labor 2007 election policy, legislated in 2009 as a Renewable Energy Target of 45,000 GWh a year by 2020 (since split into large- and small-scale schemes; the Coalition cut the large-scale target in 2015). Measured here as renewables' share of all Australian electricity generation (DCCEEW, financial years), the plain-language test of '20 per cent of supply'; the share was 22.6% in 2019-20 and 24.4% in calendar 2020. Rooftop solar counts towards the share."
+   },
+   "source": "Federal Labor media release, Federal Labor's 20% by 2020 Renewable Energy Target (Anthony Albanese)",
+   "sourceUrl": "https://anthonyalbanese.com.au/federal-labors-20-by-2020-renewable-energy-target"
+  },
+  {
+   "id": "rg-homelessness-halve-2020",
+   "title": "Halve homelessness by 2020",
+   "wording": "(paraphrase) A plan for reducing homelessness by 2020, with specific goals to halve overall homelessness and accommodate all rough sleepers who seek it.",
+   "made": "2008-12-21",
+   "election": null,
+   "deadline": "2020-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "absHomelessness",
+    "kind": "level",
+    "start": "2008-12-21",
+    "target": 44867,
+    "unit": "people",
+    "direction": "atMost",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Goal of The Road Home white paper. The release used a baseline of 105,000 homeless people (an earlier estimation method); on the ABS's current method the 2006 Census figure is 89,733, so halving it means about 44,900. Homelessness is counted only at each Census: the app reads the 2016 Census (116,427) at the deadline, and the 2021 Census, the nearest after it, counted 122,494. The rate per 10,000 people was 50 in 2016 and 48 in 2021, so the count rose partly with population. Later governments (from 2013) did not keep the target."
+   },
+   "source": "Prime Minister and Minister for Housing joint media release, launch of The Road Home white paper (21 December 2008)",
+   "sourceUrl": "https://formerministers.dss.gov.au/1868/reduce_homelessness_22dec08/"
+  },
+  {
+   "id": "rg-nras-50k-2012",
+   "title": "Up to 50,000 affordable rental homes by 2012",
+   "wording": "The National Rental Affordability Scheme will help build up to 50,000 new properties across Australia by 2012. (Tanya Plibersek)",
+   "made": "2009-09-15",
+   "election": null,
+   "deadline": "2012-06-30",
+   "category": "Housing",
+   "measure": {
+    "series": "nrasDwellings",
+    "kind": "level",
+    "start": "2009-09-15",
+    "target": 50000,
+    "unit": "homes",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": 0,
+    "field": null,
+    "note": "Counts NRAS homes tenanted or available for rent. 'By 2012' is read here as by mid-2012, the date of the nearest official count (the June 2012 NRAS performance report: 'more than 8,600'); no later 2012 count was found. The target was always 'up to', and the 2011-12 Budget pushed it back to 35,000 homes by June 2014 and 50,000 by June 2016 (later cut to 38,000 by the Coalition)."
+   },
+   "source": "Minister for Housing Tanya Plibersek media release, National Rental Affordability Scheme delivers more affordable housing",
+   "sourceUrl": "https://formerministers.dss.gov.au/?p=2032"
+  },
+  {
+   "id": "rg-nbn-fibre-341k-2013",
+   "title": "341,000 premises passed by NBN fibre by mid-2013",
+   "wording": "(paraphrase) NBN Co's 2012-15 Corporate Plan, released by Ministers Conroy and Wong, forecast 341,000 premises passed by fibre by 30 June 2013.",
+   "made": "2012-08-06",
+   "election": null,
+   "deadline": "2013-06-30",
+   "category": "Other",
+   "measure": {
+    "series": "nbnFibrePassed",
+    "kind": "level",
+    "start": "2012-08-06",
+    "target": 341000,
+    "unit": "premises",
+    "direction": "atLeast",
+    "scale": 1000,
+    "base": null,
+    "field": null,
+    "note": "A rollout target in the government-owned company's corporate plan, which the shareholder ministers released as confirming the NBN was 'on track', rather than an election promise. The 2010 plan had forecast 1.27 million fibre premises by June 2013. In March 2013 NBN Co said the 341,000 would be reached about three months late. The June 2013 figure (about 208,000) counts premises passed, including some that could not yet order a service."
+   },
+   "source": "NBN Co Corporate Plan 2012-15 (released 8 August 2012 by Ministers Conroy and Wong), table of premises passed",
+   "sourceUrl": "https://www.nbnco.com.au/content/dam/nbnco2/documents/nbn-co-corporate-plan-6-aug-2012.pdf"
+  },
+  {
+   "id": "rg-ctg-child-mortality-2018",
+   "title": "Halve the gap in Indigenous child deaths by 2018",
+   "wording": "Within a decade to halve the appalling gap in infant mortality rates between Indigenous and non-Indigenous children. (Kevin Rudd, National Apology)",
+   "made": "2008-02-13",
+   "election": null,
+   "deadline": "2018-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "ctgChildMortality",
+    "kind": "level",
+    "start": "2008-02-13",
+    "target": 94,
+    "unit": "deaths per 100,000",
+    "direction": "atMost",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Announced in the National Apology and agreed by COAG in 2008 as halving the gap in death rates for Indigenous children under five by 2018, so state and territory governments shared it. The official 2020 Closing the Gap report set the target as an Indigenous rate of 94 deaths per 100,000 in 2018 (re-based on 2016 Census populations); the actual rate was 141, against 67 for non-Indigenous children, and the gap widened. Rates cover NSW, Qld, WA, SA and the NT, and only the 2018 figure is shown because earlier published rates were on an older population basis. The Coalition government held office for the last five years of the decade."
+   },
+   "source": "Prime Minister Kevin Rudd, Apology to Australia's Indigenous Peoples (PM Transcripts)",
+   "sourceUrl": "https://pmtranscripts.pmc.gov.au/node/24324"
+  }
+ ],
+ "series": {
+  "kyoto2020Emissions": {
+   "title": "Emissions on the 2020 target's basis (Kyoto accounting)",
+   "unit": "Mt",
+   "freq": "FY",
+   "decimals": 0,
+   "source": "Department of Industry, Science, Energy and Resources (now DCCEEW), Quarterly Update of Australia's National Greenhouse Gas Inventory: June 2020, Special Topic 1 (Figure ST1 data and Table ST1)",
+   "url": "https://www.dcceew.gov.au/sites/default/files/documents/nggi-quarterly-update-june-2020-data-sources.xlsx",
+   "notes": "Annual national emissions under Kyoto Protocol categories (the basis of the 2020 target; land use is counted differently from the Paris inventory used for the 2030 target), Mt CO2-e, rounded to whole Mt as published; date = 30 June ending the year. The same table gives the target's budget trajectory: 617, 602, 588, 573, 559, 544, 530 and 515 Mt for 2013 to 2020, summing to the 4,529 Mt budget; cumulative emissions 2013-20 were 4,213 Mt, an overachievement of 316 Mt (459 Mt with carry-over from 2008-12). Report PDF: https://www.dcceew.gov.au/sites/default/files/documents/nggi-quarterly-update-june-2020.pdf. These were preliminary; the Clean Energy Regulator completed Australia's final Kyoto (second commitment period) accounting in September 2023 (https://cer.gov.au/news-and-media/news/2023/september/australia-meets-its-target-second-commitment-period-kyoto-protocol).",
+   "points": [
+    [
+     "2013-06-30",
+     535
+    ],
+    [
+     "2014-06-30",
+     533
+    ],
+    [
+     "2015-06-30",
+     527
+    ],
+    [
+     "2016-06-30",
+     519
+    ],
+    [
+     "2017-06-30",
+     522
+    ],
+    [
+     "2018-06-30",
+     533
+    ],
+    [
+     "2019-06-30",
+     530
+    ],
+    [
+     "2020-06-30",
+     513
+    ]
+   ]
+  },
+  "renewableShare": {
+   "title": "Renewable share of electricity",
+   "unit": "%",
+   "freq": "FY",
+   "decimals": 1,
+   "source": "DCCEEW, Australian Energy Statistics 2026, Table O1 (Australian electricity generation by fuel type, financial year)",
+   "url": "https://www.energy.gov.au/sites/default/files/2026-06/table-o-electricity-generation-by-fuel%20type-2024-25-and-2025.xlsx",
+   "notes": "Total renewable generation / total generation, all of Australia (on-grid and off-grid, incl. rooftop solar), financial years; date = 30 June ending the FY. Calendar-year basis from Table O13 of the same workbook: 2020 24.4%, 2021 29.0%, 2022 32.2%, 2023 35.0%, 2024 35.8%, 2025 (est.) 39.5% (2025 is DCCEEW's estimate, subject to revision). Published annually (around June) on https://www.energy.gov.au/publications/australian-energy-statistics-table-o-electricity-generation-fuel-type-2024-25-and-2025. The 82% target is a national share of electricity generation; the NEM-only share (AEMO data, also shown in the DCCEEW quarterly emissions update) is higher than this national figure and is not the target basis. Past years are revised in each annual release.",
+   "points": [
+    [
+     "2005-06-30",
+     8.9
+    ],
+    [
+     "2006-06-30",
+     9.3
+    ],
+    [
+     "2007-06-30",
+     8.7
+    ],
+    [
+     "2008-06-30",
+     8.2
+    ],
+    [
+     "2009-06-30",
+     7.6
+    ],
+    [
+     "2010-06-30",
+     8.8
+    ],
+    [
+     "2011-06-30",
+     10.6
+    ],
+    [
+     "2012-06-30",
+     10.7
+    ],
+    [
+     "2013-06-30",
+     13.4
+    ],
+    [
+     "2014-06-30",
+     14.7
+    ],
+    [
+     "2015-06-30",
+     13.5
+    ],
+    [
+     "2016-06-30",
+     14.8
+    ],
+    [
+     "2017-06-30",
+     15.7
+    ],
+    [
+     "2018-06-30",
+     17.1
+    ],
+    [
+     "2019-06-30",
+     19.7
+    ],
+    [
+     "2020-06-30",
+     22.6
+    ],
+    [
+     "2021-06-30",
+     26.7
+    ],
+    [
+     "2022-06-30",
+     30.9
+    ],
+    [
+     "2023-06-30",
+     33.8
+    ],
+    [
+     "2024-06-30",
+     34.8
+    ],
+    [
+     "2025-06-30",
+     37.5
+    ]
+   ]
+  },
+  "absHomelessness": {
+   "title": "People experiencing homelessness (Census)",
+   "unit": "people",
+   "freq": "irregular",
+   "decimals": 0,
+   "source": "Australian Bureau of Statistics, Estimating Homelessness: Census 2021 (Graph 1 data)",
+   "url": "https://www.abs.gov.au/statistics/people/housing/estimating-homelessness-census/latest-release",
+   "notes": "ABS estimate of people experiencing homelessness on Census night, all four Censuses on the current method (2006 revised to 89,733). Dates are Census nights. Rate per 10,000 people: 50 in 2016, 48 in 2021.",
+   "points": [
+    [
+     "2006-08-08",
+     89733
+    ],
+    [
+     "2011-08-09",
+     102439
+    ],
+    [
+     "2016-08-09",
+     116427
+    ],
+    [
+     "2021-08-10",
+     122494
+    ]
+   ]
+  },
+  "nrasDwellings": {
+   "title": "NRAS homes tenanted or available for rent",
+   "unit": "homes",
+   "freq": "irregular",
+   "decimals": 0,
+   "source": "Minister for Housing and Homelessness Brendan O'Connor media release, More than 8,600 affordable homes built across Australia (16 July 2012), releasing the June 2012 NRAS Performance Report",
+   "url": "https://formerministers.dss.gov.au/11418/more-than-8600-affordable-homes-built-across-australia/",
+   "notes": "The release says 'more than 8,600' homes at 30 June 2012; 8,600 is used as a lower bound. Later quarterly reports: https://www.dss.gov.au/national-rental-affordability-scheme/management-and-compliance-nras/national-rental-affordability-scheme-performance-reporting.",
+   "points": [
+    [
+     "2012-06-30",
+     8600
+    ]
+   ]
+  },
+  "nbnFibrePassed": {
+   "title": "Premises passed by NBN fibre",
+   "unit": "thousand premises",
+   "freq": "FY",
+   "decimals": 0,
+   "source": "NBN Co Corporate Plan 2012-15 (actuals to June 2012); Minister for Finance Mathias Cormann media release, Implementing the Coalition's broadband policy (24 September 2013), table of NBN forecasts with actuals",
+   "url": "https://ministers.finance.gov.au/financeminister/media-release/2013/09/24/implementing-coalitions-broadband-policy",
+   "notes": "Thousands of premises passed by fibre at 30 June (brownfield plus greenfield). 2011 (18) from the 2012-15 Corporate Plan's FY2011 column (https://www.nbnco.com.au/content/dam/nbnco2/documents/nbn-co-corporate-plan-6-aug-2012.pdf); 2012 (39) and 2013 (208) marked 'actual' in the Finance Minister's table, which notes 'passed' includes 'service class zero' premises that cannot yet obtain a service.",
+   "points": [
+    [
+     "2011-06-30",
+     18
+    ],
+    [
+     "2012-06-30",
+     39
+    ],
+    [
+     "2013-06-30",
+     208
+    ]
+   ]
+  },
+  "ctgChildMortality": {
+   "title": "Indigenous child death rate (under 5)",
+   "unit": "deaths per 100,000",
+   "freq": "Y",
+   "decimals": 0,
+   "source": "National Indigenous Australians Agency, Closing the Gap Report 2020, Child Mortality chapter (AIHW/ABS National Mortality Database)",
+   "url": "https://www.niaa.gov.au/sites/default/files/reports/closing-the-gap-2020/child-mortality.htm",
+   "notes": "Deaths of Indigenous children aged 0-4 per 100,000, NSW, Qld, WA, SA and NT combined, 2018. Non-Indigenous rate 67. The report's 2018 target (halving the 2008 gap, re-based on 2016 Census populations) is 94. Full report: https://www.niaa.gov.au/sites/default/files/reports/closing-the-gap-2020/sites/default/files/pdf/closing-the-gap-report-2020.pdf",
+   "points": [
+    [
+     "2018-12-31",
+     141
+    ]
+   ]
+  }
+ }
+}

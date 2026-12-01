@@ -1,0 +1,377 @@
+{
+  "_about": "Measurable commitments and targets of the Rockliff Liberal government in Tasmania (from April 2022), checked against official figures. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "tas-rockliff",
+  "place": "tas",
+  "government": "Rockliff",
+  "party": "LIB",
+  "from": "2022-04-08",
+  "to": null,
+  "promises": [
+    {
+      "id": "tas-surplus-from-2023-24",
+      "title": "Budget back in surplus from 2023-24",
+      "wording": "From 2023-24 the Budget is forecast to return to a Net Operating Balance surplus. (2022-23 Budget, Rockliff government's first)",
+      "made": "2022-05-26",
+      "election": null,
+      "deadline": "2026-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "tasGGNetOpBal",
+        "kind": "every",
+        "start": "2023-07-01",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A budget forecast rather than an election pledge: the 2022-23 Budget projected small surpluses of $19.1m, $32.2m and $30.5m for 2023-24 to 2025-26. Actual results were deficits of $1,509.2m (2023-24, including a $571.2m abuse-in-care provision), $1,268.1m (2024-25) and $1,071.7m (2025-26). The deadline is the last year the budget forecast covered."
+      },
+      "source": "Tasmanian Government, 2022-23 Budget Paper No 1 (Budget Overview)",
+      "sourceUrl": "https://www.treasury.tas.gov.au/Documents/2022-23-Budget-Paper-No-1.pdf"
+    },
+    {
+      "id": "tas-surplus-2029-30",
+      "title": "Return to surplus by 2029-30",
+      "wording": "Our election commitments ... have not impacted the Tasmanian Liberal Government's sensible pathway to surplus by 2029/30. (Treasurer Guy Barnett, 2025 costings)",
+      "made": "2025-07-18",
+      "election": 2025,
+      "deadline": "2030-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "tasGGNetOpBal",
+        "kind": "level",
+        "start": "2025-06-30",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Measured as the general government net operating balance in 2029-30. The deficit was $1,268.1m in 2024-25 and $1,071.7m in 2025-26. Treasury's 2025-26 Revised Estimates Report projected deficits of $751m (2026-27) and $245m (2027-28), then a small $95m surplus in 2028-29, so on the government's own forecasts the target is reachable. The 2026-27 Fiscal Strategy lists returning to a net operating surplus as a later step after debt peaks."
+      },
+      "source": "Tasmanian Liberals media release, Budget better under Tasmanian Liberals (18 July 2025)",
+      "sourceUrl": "https://tas.liberal.org.au/news/2025/07/18/budget-better-under-tasmanian-liberals"
+    },
+    {
+      "id": "tas-net-debt-under-10pc-gsp",
+      "title": "Net debt below 10% of the economy",
+      "wording": "Net debt to GSP at less than 10 per cent. (Liberals' Fiscal Strategy, 2024 election)",
+      "made": "2024-03-06",
+      "election": 2024,
+      "deadline": "2033-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "tasNetDebtGSP",
+        "kind": "level",
+        "start": "2024-06-30",
+        "target": 10,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Listed as a long-term fiscal objective at the 2024 election. The Budget Fiscal Strategy it referred to set the deadline as 2032-33. General government net debt rose from 3.4% of GSP (June 2022) to 7.8% (2024), 11.3% (2025) and 13.8% (2026), so it is already above the ceiling and still rising. In 2026 Treasury replaced this measure with a tighter one (below 8% by 2032-33, counting Homes Tasmania and Macquarie Point debt) and projects that ratio at 18.5% in 2026-27. Tasmania's credit ratings were downgraded by Moody's and S&P in 2025."
+      },
+      "source": "Tasmanian Liberals media release, Liberals' Fiscal Strategy (6 March 2024)",
+      "sourceUrl": "https://tas.liberal.org.au/news/2024/03/06/liberals-fiscal-strategy"
+    },
+    {
+      "id": "tas-51-paramedics-2-years",
+      "title": "51 more full-time paramedics within two years",
+      "wording": "51 new full-time paramedics over the next two years, and 27 community paramedics over the next four years. (Premier Rockliff)",
+      "made": "2024-03-05",
+      "election": 2024,
+      "deadline": "2026-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "tasAmbOperatives",
+        "kind": "change",
+        "start": "2024-06-30",
+        "target": 51,
+        "unit": "FTE",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Measured as the rise in Ambulance Tasmania operational staff (FTE, ROGS) from June 2024. That count covers all operational staff, so turnover and other hiring also move it, and it does not separate the 27 community paramedics promised over four years. Operational FTE rose by 26 in 2024-25 (535 to 561); the 2025-26 figure, due in ROGS 2027, will show whether the two-year number was reached."
+      },
+      "source": "Tasmanian Liberals media release, Strong Plan to recruit more paramedics (5 March 2024)",
+      "sourceUrl": "https://tas.liberal.org.au/news/2024/03/05/strong-plan-recruit-more-paramedics"
+    },
+    {
+      "id": "tas-60-more-police",
+      "title": "60 more police officers",
+      "wording": "Recruit 60 more police, taking police numbers to a record high of 1521 full-time Sworn Officers.",
+      "made": "2024-03-01",
+      "election": 2024,
+      "deadline": null,
+      "category": "Crime and justice",
+      "measure": {
+        "series": "tasSwornPolice",
+        "kind": "change",
+        "start": "2024-06-30",
+        "target": 60,
+        "unit": "FTE",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Measured as the rise in sworn police FTE (ROGS) from June 2024 (1,374). The release gave no deadline; it was part of the '2030 Strong Plan'. ROGS counts full-time equivalents, which run below the government's headcount, so the 1,521 level itself is not tested. Sworn FTE rose by 44 to 1,418 in 2024-25. An earlier Liberal target from 2021 (1,449 officers by July 2026) is not included here because the government source for it could not be opened."
+      },
+      "source": "Tasmanian Liberals media release, Strong Plan to crack down on crime (1 March 2024)",
+      "sourceUrl": "https://tas.liberal.org.au/news/2024/03/01/strong-plan-crack-down-crime"
+    },
+    {
+      "id": "tas-ed-4-hours-90pc",
+      "title": "90% of emergency patients through within four hours",
+      "wording": "ED patients who are admitted, referred for treatment or discharged within four hours: target at least 90 per cent. (Tasmanian Budget performance target)",
+      "made": "2022-05-26",
+      "election": null,
+      "deadline": null,
+      "category": "Health",
+      "measure": {
+        "series": "tasED4h",
+        "kind": "level",
+        "start": "2022-06-30",
+        "target": 90,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A standing performance target in every Rockliff government budget, from 2022-23 (Budget Paper 2, Department of Health) to 2026-27 (Budget Paper 4, table 7.2). It is a long-standing target that earlier governments also set, not a new election pledge. The share fell from 55.2% (2021-22) to 51.4%, 50.4% and 47.5% (2024-25), moving away from the target. The 2024 promise to cut ambulance handover to 30 minutes ('effectively banning ramping') is not included because Tasmania's handover data could not be opened."
+      },
+      "source": "Tasmanian Government, 2026-27 Budget Paper No 4, Performance Information: Department of Health (table 7.2)",
+      "sourceUrl": "https://www.treasury.tas.gov.au/Documents/2026-27-BP4-7-Performance-Information-Department-of-Health.DOCX"
+    }
+  ],
+  "series": {
+    "tasGGNetOpBal": {
+      "title": "Tasmanian general government net operating balance",
+      "unit": "$m",
+      "freq": "FY",
+      "source": "Tasmanian Department of Treasury and Finance, General Government Key Fiscal Measures Time Series (actuals from the Treasurer's Annual Financial Reports); Treasurer's Annual Financial Report 2025-26",
+      "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx",
+      "notes": "General government sector net operating balance, $ million, actual outcomes by financial year. 2018-19 to 2024-25 from the Treasury time series (updated February 2026); 2025-26 (-$1,071.7m) from the Treasurer's Annual Financial Report 2025-26 (https://www.treasury.tas.gov.au/Documents/Treasurers%20Annual%20Financial%20Report%202025-26.pdf). 2023-24 includes a $571.2m increase in the provision for abuse-in-care claims. The 2025-26 Revised Estimates Report forecast a return to surplus ($95.2m) in 2028-29.",
+      "points": [
+        [
+          "2019-06-30",
+          66
+        ],
+        [
+          "2020-06-30",
+          -338
+        ],
+        [
+          "2021-06-30",
+          -344.2
+        ],
+        [
+          "2022-06-30",
+          -231.8
+        ],
+        [
+          "2023-06-30",
+          -285.0
+        ],
+        [
+          "2024-06-30",
+          -1509.2
+        ],
+        [
+          "2025-06-30",
+          -1268.1
+        ],
+        [
+          "2026-06-30",
+          -1071.7
+        ]
+      ]
+    },
+    "tasNetDebtGSP": {
+      "title": "Tasmanian general government net debt, % of GSP",
+      "unit": "%",
+      "freq": "FY",
+      "source": "Computed from Tasmanian Treasury (net debt at 30 June, Treasurer's Annual Financial Reports) and ABS Australian National Accounts: State Accounts 2025-26 (Tasmania GSP, current prices, A2336325A)",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-state-accounts/2025-26-financial-year/5220001_Annual_Gross_State_Product_All_States.xlsx",
+      "notes": "General government net debt (borrowings plus lease and service concession liabilities, less cash and investments) at 30 June, divided by nominal gross state product for that financial year. Net debt $m: 516.2 (2021), 1,273.4 (2022), 1,874.6 (2023), 3,336.3 (2024), 5,048.3 (2025) from the Treasury time series (https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx), 6,511.4 (2026) from the TAFR 2025-26. GSP $m: 34,467; 37,756; 40,698; 42,661; 44,703; 47,249. Treasury's own 2026-27 Fiscal Strategy puts 2025-26 at 15.6% because it adds the debt of Homes Tasmania and the Macquarie Point Development Corporation; this series uses the narrower general government figure that applied when the promise was made.",
+      "points": [
+        [
+          "2021-06-30",
+          1.5
+        ],
+        [
+          "2022-06-30",
+          3.4
+        ],
+        [
+          "2023-06-30",
+          4.6
+        ],
+        [
+          "2024-06-30",
+          7.8
+        ],
+        [
+          "2025-06-30",
+          11.3
+        ],
+        [
+          "2026-06-30",
+          13.8
+        ]
+      ]
+    },
+    "tasAmbOperatives": {
+      "title": "Ambulance Tasmania operational staff (FTE)",
+      "unit": "FTE",
+      "freq": "FY",
+      "source": "Productivity Commission, Report on Government Services 2026, Part E section 11 (Ambulance services), table 11A.2",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services/2025/health/ambulance-services",
+      "notes": "Salaried ambulance operatives, full-time equivalent, Tasmania (qualified officers, students and base-level officers, patient transport, other clinical and communications staff). Data file: https://assets.pc.gov.au/2026-01/rogs-2026-parte-section11-ambulance-services-dataset_0.csv. Financial years, dated 30 June. Qualified ambulance officers alone: 403 (2023-24), 428 (2024-25). Volunteers are not included. The 2025-26 figure is due in ROGS 2027.",
+      "points": [
+        [
+          "2016-06-30",
+          320.0
+        ],
+        [
+          "2017-06-30",
+          338.0
+        ],
+        [
+          "2018-06-30",
+          378.0
+        ],
+        [
+          "2019-06-30",
+          401.0
+        ],
+        [
+          "2020-06-30",
+          455.0
+        ],
+        [
+          "2021-06-30",
+          493.0
+        ],
+        [
+          "2022-06-30",
+          531.0
+        ],
+        [
+          "2023-06-30",
+          527.0
+        ],
+        [
+          "2024-06-30",
+          535.0
+        ],
+        [
+          "2025-06-30",
+          561.0
+        ]
+      ]
+    },
+    "tasSwornPolice": {
+      "title": "Tasmania Police sworn officers (FTE)",
+      "unit": "FTE",
+      "freq": "FY",
+      "source": "Productivity Commission, Report on Government Services 2026, Part C section 6 (Police services), table 6A.2",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services/2025/justice/police-services",
+      "notes": "Full-time equivalent sworn police staff at 30 June (operational plus non-operational sworn), Tasmania. Data file: https://assets.pc.gov.au/2026-06/rogs-202606-partc-section6-police-services-dataset.csv. FTE runs below the government's headcount figures (the Liberals' 1,521 target implies about 1,461 officers in early 2024, against 1,374 FTE at June 2024), so the promise is measured as a change rather than a level.",
+      "points": [
+        [
+          "2016-06-30",
+          1172.0
+        ],
+        [
+          "2017-06-30",
+          1214.0
+        ],
+        [
+          "2018-06-30",
+          1241.0
+        ],
+        [
+          "2019-06-30",
+          1271.0
+        ],
+        [
+          "2020-06-30",
+          1287.0
+        ],
+        [
+          "2021-06-30",
+          1331.0
+        ],
+        [
+          "2022-06-30",
+          1352.0
+        ],
+        [
+          "2023-06-30",
+          1330.0
+        ],
+        [
+          "2024-06-30",
+          1374.0
+        ],
+        [
+          "2025-06-30",
+          1418.0
+        ]
+      ]
+    },
+    "tasED4h": {
+      "title": "Tasmanian ED patients leaving within four hours",
+      "unit": "%",
+      "freq": "FY",
+      "source": "Productivity Commission, Report on Government Services 2026, Part E section 12 (Public hospitals), table 12A.18",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services/2025/health/public-hospitals",
+      "notes": "Share of emergency department presentations at Tasmanian public hospitals whose stay ended (admitted, referred or discharged) within four hours, by financial year. Data file: https://assets.pc.gov.au/2026-01/rogs-2026-parte-section12-public-hospitals-dataset_0.csv. Matches the Tasmanian Budget Papers' actuals (for example 47.5% in 2024-25, 2026-27 Budget Paper 4 table 7.2).",
+      "points": [
+        [
+          "2016-06-30",
+          66.3
+        ],
+        [
+          "2017-06-30",
+          64.7
+        ],
+        [
+          "2018-06-30",
+          64.4
+        ],
+        [
+          "2019-06-30",
+          62.0
+        ],
+        [
+          "2020-06-30",
+          60.0
+        ],
+        [
+          "2021-06-30",
+          58.0
+        ],
+        [
+          "2022-06-30",
+          55.2
+        ],
+        [
+          "2023-06-30",
+          51.4
+        ],
+        [
+          "2024-06-30",
+          50.4
+        ],
+        [
+          "2025-06-30",
+          47.5
+        ]
+      ]
+    }
+  }
+}

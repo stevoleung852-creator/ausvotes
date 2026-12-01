@@ -1,0 +1,243 @@
+{
+  "_about": "Measurable 2026 election commitments of the Liberal-National Coalition government of Jess Wilson in Victoria (from November 2026), with the official figures that will measure them; current values are the starting point. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "vic-wilson",
+  "place": "vic",
+  "government": "Wilson",
+  "party": "LIB",
+  "from": "2026-11-30",
+  "to": null,
+  "promises": [
+    {
+      "id": "vic-police-3000",
+      "title": "3,000 more police",
+      "wording": "Our Plan will put 3,000 more police on the beat, by recruiting to fill existing vacancies and funding an additional 1,500 officers. (Liberals and Nationals)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": "2031-06-30",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "vicPoliceFTE",
+        "kind": "change",
+        "start": "2026-11-30",
+        "target": 3000,
+        "unit": "officers",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment. The plan gives no timeframe; the Parliamentary Budget Office costing (Resourcing Victoria Police) has 3,000 officers recruited 'above its current level' over four years from 1 July 2027, so the deadline used is 30 June 2031. Measured as the rise in Victoria Police sworn officer FTE (annual report, end of June) from the last figure before the government took office (15,442 in June 2026). Recruits, protective services officers and custody officers are not counted. Officer numbers fell by about 600 between June 2024 and June 2026, so filling vacancies counts towards the 3,000."
+      },
+      "source": "Liberals and Nationals, Our Plan: Reduce crime (2026 election policy)",
+      "sourceUrl": "https://ourplan.au/reduce-crime/"
+    },
+    {
+      "id": "vic-surgery-25k",
+      "title": "25,000 extra elective surgeries a year",
+      "wording": "25,000 extra elective surgeries each year. (Liberals and Nationals, Surgery Sooner)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": "2028-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "vicPlannedSurgery",
+        "kind": "change",
+        "start": "2026-11-30",
+        "target": 25000,
+        "unit": "surgeries",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment ('Surgery Sooner'): $1.27 billion over four years to buy surgeries for public patients in private hospitals, starting 1 July 2027 (PBO costing). The first full year is 2027-28, so that is the deadline used; it is meant to continue every year. Measured as the rise in planned surgeries delivered in Victorian public hospitals per financial year from the latest official annual figure (about 218,000 in 2025-26). The PBO judged the funding sufficient if private hospitals have the capacity, noting they delivered fewer than 15,000 extra a year under Labor's similar 2022-24 plan. Surgeries rising for other reasons also count."
+      },
+      "source": "Liberals and Nationals, Our Plan: Government that works (health)",
+      "sourceUrl": "https://ourplan.au/government-that-works/"
+    },
+    {
+      "id": "vic-cash-surplus-2032",
+      "title": "Budget back to a cash surplus by 2032",
+      "wording": "Our Plan returns Victoria to a cash surplus by 2032, stopping debt from rising further. (Liberals and Nationals, economic plan)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": "2032-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "vicCashResult",
+        "kind": "level",
+        "start": "2026-11-30",
+        "target": 0,
+        "unit": "$bn",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment. Measured with the general government 'cash surplus/(deficit)' in Treasury's financial reports: net cash flows from operating activities less net investment in non-financial assets (infrastructure). 'By 2032' is read as the 2031-32 financial year. The last result before the change of government was a $5.2 billion cash deficit in 2025-26. Separately, the PBO estimated the Coalition platform would give operating surpluses of $0.95-3.0 billion a year from 2026-27 to 2029-30 and net debt of $176.4 billion in 2029-30 ($19.9 billion lower than Labor's pre-election forecast); those are estimates, not promises, and are not tested here."
+      },
+      "source": "Liberals and Nationals, Our Plan: Economic plan",
+      "sourceUrl": "https://ourplan.au/economic-plan/"
+    },
+    {
+      "id": "vic-fhb-duty-1m",
+      "title": "No stamp duty for first home buyers up to $1 million",
+      "wording": "No stamp duty for first home buyers on homes up to $1 million. (Liberals and Nationals; paraphrase of the plan's headline)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": "2030-07-01",
+      "category": "Housing",
+      "measure": {
+        "series": "vicFhbExemption",
+        "kind": "level",
+        "start": "2026-11-30",
+        "target": 1000000,
+        "unit": "$",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment. The PBO costing has the first home buyer duty exemption threshold rising from $600,000 by $100,000 a year from 2027-28 to reach $1 million from 2030-31 (with the First Home Owner Grant abolished), so the deadline used is 1 July 2030. Measured as the State Revenue Office's exemption threshold for a first home (principal place of residence), unchanged at $600,000 since 1 July 2017."
+      },
+      "source": "Liberals and Nationals, Our Plan: Lower costs",
+      "sourceUrl": "https://ourplan.au/lower-costs/"
+    },
+    {
+      "id": "vic-land-tax-300k",
+      "title": "Land tax threshold back up to $300,000",
+      "wording": "Land tax threshold lifted from $50,000 to $300,000 over five years. (Liberals and Nationals; paraphrase)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": "2031-07-01",
+      "category": "Cost of living",
+      "measure": {
+        "series": "vicLandTaxThreshold",
+        "kind": "level",
+        "start": "2026-11-30",
+        "target": 300000,
+        "unit": "$",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment. The PBO costing has the general (and trust) land tax threshold rising to $100,000 from 1 July 2027 and by $50,000 a year to $300,000 on 1 July 2031, applying until the COVID debt levy ends in 2033. Measured as the State Revenue Office's general land tax threshold (holdings below it pay no general land tax): $300,000 under the 2022-23 schedule, cut to $50,000 from the 2024 land tax year."
+      },
+      "source": "Liberals and Nationals, Our Plan: Lower costs",
+      "sourceUrl": "https://ourplan.au/lower-costs/"
+    }
+  ],
+  "series": {
+    "vicPoliceFTE": {
+      "title": "Victoria Police sworn officers (FTE)",
+      "unit": "officers",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Victoria Police Annual Report 2024-25 and 2025-26, Our people (workforce table)",
+      "url": "https://www.police.vic.gov.au/victoria-police-annual-report-2025-26/victoria-police-annual-report-2025-26-our-people",
+      "notes": "Police (sworn officers) full-time equivalent at the end of the last pay period of each financial year: 16,059 at 29 June 2024 and 15,909 at 28 June 2025 (https://www.police.vic.gov.au/victoria-police-annual-report-2024-25/victoria-police-annual-report-2024-25-our-people); 15,442 at 27 June 2026 (URL above; total workforce 20,790 FTE). Excludes police recruits (246 in June 2026), PSOs, police custody officers, reservists and VPS staff.",
+      "points": [
+        [
+          "2024-06-29",
+          16059
+        ],
+        [
+          "2025-06-28",
+          15909
+        ],
+        [
+          "2026-06-27",
+          15442
+        ]
+      ]
+    },
+    "vicPlannedSurgery": {
+      "title": "Victorian planned surgeries a year",
+      "unit": "surgeries",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "Victorian Auditor-General's Office, Planned Surgery in Victoria (August 2025); Department of Health news (28 September 2026)",
+      "url": "https://www.audit.vic.gov.au/report/elective-surgery-victoria",
+      "notes": "Planned (elective) surgeries delivered in Victorian public hospitals per financial year, dated 30 June. 2018-19: 198,996 and 2023-24: 209,925 (VAGO, from the Elective Surgery Information System). 2025-26: about 218,000 (https://health.vic.gov.au/news/victoria-delivers-record-number-planned-surgeries), rounded and preliminary. Annual totals for 2026-27 onwards should come from the Department of Health or VAHI (https://vahi.vic.gov.au/planned-surgery/patients-treated-overall).",
+      "points": [
+        [
+          "2019-06-30",
+          198996
+        ],
+        [
+          "2024-06-30",
+          209925
+        ],
+        [
+          "2026-06-30",
+          218000
+        ]
+      ]
+    },
+    "vicCashResult": {
+      "title": "Victorian cash surplus/deficit",
+      "unit": "$bn",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "Department of Treasury and Finance, Financial Report 2023-24, 2024-25 and 2025-26 (general government cash flow statement)",
+      "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-10/2025-26-Financial-Report.pdf",
+      "notes": "General government cash surplus/(deficit) = net cash flows from operating activities less net cash flows from investments in non-financial assets, audited actuals, $ billion, financial years dated 30 June. 2022-23 (-$11,698m) from the 2023-24 Financial Report (https://www.dtf.vic.gov.au/sites/default/files/2024-10/2023-24-Financial-Report.pdf); 2023-24 (-$14,434m) and 2024-25 (-$12,756m) from the 2024-25 Financial Report (https://www.dtf.vic.gov.au/sites/default/files/2025-10/2024-25-Financial-Report.pdf); 2025-26 (-$5,159m) from the 2025-26 Financial Report (URL above).",
+      "points": [
+        [
+          "2023-06-30",
+          -11.698
+        ],
+        [
+          "2024-06-30",
+          -14.434
+        ],
+        [
+          "2025-06-30",
+          -12.756
+        ],
+        [
+          "2026-06-30",
+          -5.159
+        ]
+      ]
+    },
+    "vicFhbExemption": {
+      "title": "First home buyer duty exemption threshold",
+      "unit": "$",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "State Revenue Office Victoria, First home buyer duty exemption or concession",
+      "url": "https://www.sro.vic.gov.au/buying-property/land-transfer-stamp-duty/concessions-exemptions-and-waivers/first-home-buyers/first-home-buyer-duty-exemption-or-concession",
+      "notes": "Dutiable value up to which a first home buyer pays no land transfer duty on a principal place of residence (contracts from 1 July 2017: exemption to $600,000, concession $600,001-$750,000). Point dates are when the threshold was set and when it was last checked (still $600,000 per the SRO page and the PBO costing of 26 November 2026, https://pbo.vic.gov.au/2026_election/libs-nats/election-platform-assessment/costings/10676).",
+      "points": [
+        [
+          "2017-07-01",
+          600000
+        ],
+        [
+          "2026-11-30",
+          600000
+        ]
+      ]
+    },
+    "vicLandTaxThreshold": {
+      "title": "Victorian land tax threshold",
+      "unit": "$",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "State Revenue Office Victoria, Land tax (current rates) and Land tax (historical rates)",
+      "url": "https://www.sro.vic.gov.au/about-us/rates-and-statistics/current-rates/land-tax-current-rates",
+      "notes": "Total taxable landholdings below which no general land tax is payable (individuals). $300,000 under the 2022-23 general rate schedule (https://www.sro.vic.gov.au/about-us/rates-and-statistics/historical-rates/land-tax-historical-rates); $50,000 for the 2024 to 2033 land tax years under the COVID debt levy (URL above). Land tax years run on calendar years (holdings at midnight 31 December of the year before); the Coalition's plan states its changes from 1 July each year. Points are dated at the start of the land tax year.",
+      "points": [
+        [
+          "2022-01-01",
+          300000
+        ],
+        [
+          "2024-01-01",
+          50000
+        ],
+        [
+          "2026-01-01",
+          50000
+        ]
+      ]
+    }
+  }
+}

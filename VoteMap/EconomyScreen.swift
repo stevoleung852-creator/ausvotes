@@ -87,6 +87,8 @@ struct EconomyData: Codable {
     let taxChanges: TaxChanges?
     /// Measurable federal election promises, checked against these figures (tools/data/promises.json).
     let promises: PromiseData?
+    /// Every government's promises (tools/data/promises/*.json): federal and state, current and past.
+    let promiseGovernments: [PromiseData]?
 
     struct Layout: Codable {
         struct Card: Codable {

@@ -1,0 +1,277 @@
+{
+  "_about": "Measurable commitments and targets of the Cook Labor government in Western Australia (from June 2023), checked against official figures. Built by hand; each promise cites where it was made or restated, each figure its official source.",
+  "id": "wa-cook",
+  "place": "wa",
+  "government": "Cook",
+  "party": "ALP",
+  "from": "2023-06-08",
+  "to": null,
+  "promises": [
+    {
+      "id": "wa-coal-exit-2030",
+      "title": "State-owned coal power retired by 2030",
+      "wording": "Retire State-owned coal-fired power by 2030. (Cook Government media statement, February 2026)",
+      "made": "2022-06-14",
+      "election": null,
+      "deadline": "2030-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "waSynergyCoalMW",
+        "kind": "level",
+        "start": "2023-06-08",
+        "target": 0,
+        "unit": "MW",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Announced by the McGowan government in June 2022 and restated by the Cook government (August 2023, February 2026). Measured as Synergy's coal-fired generating capacity still in service. The schedule is in steps (Collie Power Station in October 2027, Muja D units 7 and 8 in October 2029), so a straight-line pace understates progress until those dates; what matters is whether capacity reaches zero by the end of 2030. Muja C unit 6 was kept in reserve for summer 2024-25 and retired six months late, on 1 April 2025. The privately owned Bluewaters coal station (434 MW) is not covered by the promise."
+      },
+      "source": "WA Government media statement, Big battery key to Collie's renewable energy powerhouse transition (8 February 2026)",
+      "sourceUrl": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Big-battery-key-to-Collie%27s-renewable-energy-powerhouse-transition-20260208"
+    },
+    {
+      "id": "wa-social-homes-5300",
+      "title": "Over 5,300 new social homes",
+      "wording": "The Government has committed to the delivery of over 5,300 social dwellings. (Media statement, May 2025)",
+      "made": "2025-05-22",
+      "election": null,
+      "deadline": null,
+      "category": "Housing",
+      "measure": {
+        "series": "waSocialHomesDelivered",
+        "kind": "level",
+        "start": "2025-05-22",
+        "target": 5300,
+        "unit": "homes",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "The government's own running count of social homes added since its 2021-22 housing investment began (new builds, spot purchases and community housing grants; the statements don't say whether refurbished homes returned to service are counted). It is a gross count, not the net change in social housing stock after sales and demolitions. The target has grown with the program: 'around 4,000' over four years (March 2024), 'around 5,000' (October 2024), 'over 5,300' (May 2025). No deadline has been given. Separately, the 2026-27 Budget promises 'more than 5,000 social and affordable homes over the term', which this count can't check because it excludes affordable homes."
+      },
+      "source": "WA Government media statement, State Government delivers 3,000 social homes since 2021 (22 May 2025)",
+      "sourceUrl": "https://www.wa.gov.au/government/media-statements/Cook Labor Government/State-Government-delivers-3,000-social-homes-since-2021-20250522"
+    },
+    {
+      "id": "wa-fees-charges-below-inflation",
+      "title": "Household fees and charges kept at or below inflation",
+      "wording": "Kept household tariffs, fees and charges in line with or below projected inflation. (2026-27 Budget Paper No. 3) (paraphrase of the standing commitment)",
+      "made": "2024-05-09",
+      "election": null,
+      "deadline": null,
+      "category": "Cost of living",
+      "measure": {
+        "series": "waHouseholdChargesVsCPI",
+        "kind": "every",
+        "start": "2023-06-08",
+        "target": 0,
+        "unit": "pts",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Each figure is the budget's change in Treasury's 'representative household' basket of State charges (electricity, water, public transport, vehicle and driver's licences, motor injury insurance, emergency services levy, stamp duty on insurance) minus the Perth CPI forecast for that year in the same budget. Below zero means the commitment was met. Only the Cook government's own budgets are counted (2024-25 onward). The basket fell mainly because of public transport changes (free student travel, then the flat Go Anywhere Fare from January 2026) and, in 2026-27, the $100 Fuel Support Payment; the utility tariffs themselves rose 2.5-2.75% a year. Treasury's model is a typical household, so individual households can see larger rises."
+      },
+      "source": "WA 2026-27 Budget Paper No. 3, Appendix 8 (Household Tariffs, Fees and Charges)",
+      "sourceUrl": "https://www.ourstatebudget.wa.gov.au/2026-27/budget-papers/bp3/2026-27-wa-state-budget-bp3.pdf"
+    },
+    {
+      "id": "wa-operating-surplus-every-year",
+      "title": "A general government operating surplus every year",
+      "wording": "Maintain a net operating surplus for the general government sector each year. (Government financial target, WA Budget Paper No. 3)",
+      "made": "2023-06-08",
+      "election": null,
+      "deadline": null,
+      "category": "Budget",
+      "measure": {
+        "series": "waNetOperatingBalance",
+        "kind": "every",
+        "start": "2023-06-08",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "One of the financial targets the government sets under the Government Financial Responsibility Act 2000 and restates in every budget. Uses audited outcomes from each Annual Report on State Finances. WA's surpluses rest heavily on iron ore royalties and GST top-up payments; the operating balance excludes infrastructure spending, so net debt has still risen (general government net debt $19.7b at June 2024, $26.2b at June 2026)."
+      },
+      "source": "WA 2026-27 Budget Paper No. 3, Government Financial Strategy Statement (Financial Targets)",
+      "sourceUrl": "https://www.ourstatebudget.wa.gov.au/2026-27/budget-papers/bp3/2026-27-wa-state-budget-bp3.pdf"
+    },
+    {
+      "id": "wa-ambulance-p1-15min",
+      "title": "90% of emergency ambulance calls reached within 15 minutes in Perth",
+      "wording": "Attend to 90 per cent of priority 1 (emergency) calls within 15 minutes in the metropolitan area. (paraphrase of the WA Health KPI target)",
+      "made": "2023-01-01",
+      "election": null,
+      "deadline": null,
+      "category": "Health",
+      "measure": {
+        "series": "waAmbulanceP1Metro",
+        "kind": "level",
+        "start": "2023-06-08",
+        "target": 90,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Target written into the State's ambulance contract with St John WA (new agreement from January 2023, signed under the McGowan government) and set again as a WA Health key performance indicator in each of the Cook government's annual targets (2024-25 to 2026-27). Results are the Department of Health's annual figures for Perth. The department changed its calculation method after the new contract, and from 2025-26 the indicator also covers priority 2 and 3 calls; the 2025-26 figure used here is the priority 1 result reported separately. The contract allowed a transition period with lower thresholds before full targets apply."
+      },
+      "source": "WA Department of Health, Outcome Based Management Framework Addendum 1: 2026-27 KPIs and Targets",
+      "sourceUrl": "https://www.health.wa.gov.au/~/media/Corp/Policy-Frameworks/System-performance/Outcome-Based-Management-Policy/Supporting/Addendum-1-2026-27-KPIs-and-Targets.pdf"
+    },
+    {
+      "id": "wa-elective-cat1-30days",
+      "title": "No urgent elective surgery patients waiting over 30 days",
+      "wording": "Percentage of Category 1 elective wait list patients waiting over 30 days: target nil. (WA Budget Statements, WA Health key effectiveness indicator)",
+      "made": "2024-05-09",
+      "election": null,
+      "deadline": null,
+      "category": "Health",
+      "measure": {
+        "series": "waElectiveCat1Over30",
+        "kind": "level",
+        "start": "2023-06-08",
+        "target": 0,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A long-standing WA Health target restated as 'nil' in each Cook government budget (and as 0% in WA Health's annual KPI targets). Category 1 patients are those clinically recommended for surgery within 30 days. Figures are the statewide actuals published in the following year's Budget Statements; budget 'estimated actuals' are not used. Category 2 (over 90 days) and Category 3 (over 365 days) also have nil targets and were 28-30% and 10-12% in recent years."
+      },
+      "source": "WA 2026-27 Budget Paper No. 2, Volume 1, WA Health Outcomes and Key Effectiveness Indicators",
+      "sourceUrl": "https://www.ourstatebudget.wa.gov.au/2026-27/budget-papers/bp2/2026-27-wa-state-budget-bp2-vol1.pdf"
+    },
+    {
+      "id": "wa-older-adult-hubs-3",
+      "title": "Three Older Adult Health Hubs in Perth",
+      "wording": "$24.3 million election commitment to establish three Older Adult Health Hubs across Perth. (Media statement, October 2026)",
+      "made": "2025-03-08",
+      "election": 2025,
+      "deadline": null,
+      "category": "Health",
+      "measure": {
+        "series": "waOlderAdultHubs",
+        "kind": "level",
+        "start": "2025-03-08",
+        "target": 3,
+        "unit": "hubs",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Hubs counted as open from the government's opening announcements. No delivery date was given for the three hubs. The 'made' date is the 2025 election day; the exact campaign announcement date wasn't found. The first hub (Cockburn) began taking referrals in December 2025 and was announced open in March 2026; the second (Belmont) opened in October 2026."
+      },
+      "source": "WA Government media statement, Second Older Adult Health Hub opens for elderly care (8 October 2026)",
+      "sourceUrl": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Second-Older-Adult-Health-Hub-opens-for-elderly-care-20261007"
+    }
+  ],
+  "series": {
+    "waSynergyCoalMW": {
+      "title": "Synergy coal power capacity in service",
+      "unit": "MW",
+      "freq": "irregular",
+      "source": "Synergy; WA Government (Collie community fact sheet 2023; Collie Basin Consolidation Taskforce report, August 2026)",
+      "url": "https://www.wa.gov.au/system/files/2026-09/collie_taskforce_report.pdf",
+      "notes": "Capacity of State-owned (Synergy) coal units still in service. Muja Power Station was 854 MW in 2019, of which Muja C units 5 and 6 were 400 MW together (Synergy media release, 5 August 2019: https://synergy.net.au/About-us/News-and-announcements/Media-releases/Synergy-to-retire-Muja-Power-Station-Unit-C-over-five-years), leaving Muja D units 7 and 8 at 454 MW; Collie Power Station is 340 MW (taskforce report, August 2026, which lists only these 794 MW as remaining). Unit 5 was scheduled to close by 1 October 2022 and is listed as operating until October 2022 in the WA Government's Collie community fact sheet (https://www.wa.gov.au/system/files/2023-08/colliecommunityfactsheet.pdf); each unit is taken as 200 MW. Unit 6 was held in reserve from 1 October 2024 and retired on 1 April 2025 (WA Government media statement 17 August 2023: https://www.wa.gov.au/government/media-statements/Cook-Labor-Government/Muja-C-Unit-6-in-reserve-mode-and-online-for-summer-2024-25-20230817; the August 2026 taskforce report no longer lists it). Scheduled: Collie closes October 2027, Muja D October 2029.",
+      "points": [
+        ["2022-06-14", 1194],
+        ["2022-10-01", 994],
+        ["2025-04-01", 794],
+        ["2026-08-31", 794]
+      ]
+    },
+    "waSocialHomesDelivered": {
+      "title": "Social homes delivered since 2021 (government count)",
+      "unit": "homes",
+      "freq": "irregular",
+      "source": "WA Government media statements (Minister for Housing)",
+      "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/State-Labor-Government-delivers-4,000-social-homes-20260511",
+      "notes": "Running total of social homes the government says it has added since its 2021-22 housing investment began, as stated in ministerial media statements. Most are 'more than X' figures and are entered as X (so slightly understated); the May 2026 figure is the exact count (4,062). Not independently audited and not net of sales or demolitions. Points: 2023-06-01 'over 1,300' (https://wa.gov.au/government/media-statements/McGowan Labor Government/State-Government-housing-reforms-deliver-over-1,300-social-homes-20230601); 2024-03-20 'more than 2,000' (https://www.wa.gov.au//government/media-statements/Cook Labor Government/Cook-Government-reforms-deliver-more-than-2,000-social-homes-20240320); 2024-10-16 'more than 2,500' (https://www.wa.gov.au/government/media-statements/Cook Labor Government/Cook-Government-delivers-2,500-social-homes-since-2021-22-20241016); 2025-05-22 'more than 3,000' (https://www.wa.gov.au/government/media-statements/Cook Labor Government/State-Government-delivers-3,000-social-homes-since-2021-20250522); 2025-07-02 'more than 3,300' (https://www.wa.gov.au/government/media-statements/Cook Labor Government/Joint-media-statement---Labor-delivering-more-social-housing-for-Western-Australians-20250702); 2026-05-11 4,062 (series url); 2026-08-07 'more than 4,200' (https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Cook-Labor-Government-delivering-new-social-homes-in-East-Perth-20260807); 2026-10-10 'more than 4,300' (https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Prefabricated-apartment-delivers-38-social-homes-in-North-Coogee-20261010).",
+      "points": [
+        ["2023-06-01", 1300],
+        ["2024-03-20", 2000],
+        ["2024-10-16", 2500],
+        ["2025-05-22", 3000],
+        ["2025-07-02", 3300],
+        ["2026-05-11", 4062],
+        ["2026-08-07", 4200],
+        ["2026-10-10", 4300]
+      ]
+    },
+    "waHouseholdChargesVsCPI": {
+      "title": "Household fees and charges vs forecast inflation",
+      "unit": "pts",
+      "freq": "FY",
+      "decimals": 2,
+      "source": "WA Department of Treasury, Budget Paper No. 3 (Appendix 8 'representative household' table, and Table 1 key budget assumptions)",
+      "url": "https://www.ourstatebudget.wa.gov.au/2026-27/budget-papers/bp3/2026-27-wa-state-budget-bp3.pdf",
+      "notes": "Each point = the % change in the representative household's total State tariffs, fees and charges for the budget year, minus the Perth CPI forecast for that year in the same budget (percentage points). Dated on the budget day, when the charges for the coming year are set. 2024-25: -2.0% vs 3.0% forecast = -5.0 (2024-25 BP3: https://www.ourstatebudget.wa.gov.au/2024-25/budget-papers/bp3/2024-25-wa-state-budget-bp3.pdf; the $400 electricity credit is in both years so cancels out). 2025-26: -0.8% vs 2.75% = -3.55 (2025-26 BP3, budget delivered 19 June 2025 after the election: https://www.ourstatebudget.wa.gov.au/2025-26/budget-papers/bp3/2025-26-wa-state-budget-bp3.pdf; excludes 2024-25 electricity credits). 2026-27: -3.3% vs 3.75% = -7.05 (2026-27 BP3, includes $100 Fuel Support Payments for two drivers). Treasury revises usage assumptions each year and backcasts them, so the % changes isolate price changes. The 2023-24 basket was set by the McGowan government and is not included.",
+      "points": [
+        ["2024-05-09", -5.0],
+        ["2025-06-19", -3.55],
+        ["2026-05-07", -7.05]
+      ]
+    },
+    "waNetOperatingBalance": {
+      "title": "WA general government operating balance",
+      "unit": "$m",
+      "freq": "FY",
+      "source": "WA Department of Treasury, Annual Report on State Finances (general government net operating balance, audited outcomes)",
+      "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf.pdf",
+      "notes": "Date = 30 June at the end of each financial year. 2022-23 ($5,120m, McGowan government, for context) and 2023-24 ($4,486m) from the 2023-24 ARSF (https://www.wa.gov.au/system/files/2024-09/2023-24-arsf.pdf, Table 1). 2024-25 ($3,652m, as shown in the 2025-26 ARSF) and 2025-26 ($4,191m, the eighth consecutive surplus) from the 2025-26 ARSF Table 1.",
+      "points": [
+        ["2023-06-30", 5120],
+        ["2024-06-30", 4486],
+        ["2025-06-30", 3652],
+        ["2026-06-30", 4191]
+      ]
+    },
+    "waAmbulanceP1Metro": {
+      "title": "Perth priority 1 ambulance calls reached within 15 minutes",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "WA Department of Health annual reports (KPI: response times for road-based ambulance services, metropolitan area)",
+      "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Reports-and-publications/Annual-report/2026/Annual-Report-2026.pdf",
+      "notes": "Date = 30 June at the end of each financial year. 2020-21 to 2024-25 from the 2025 annual report, Figure 8 (https://www.health.wa.gov.au/~/media/Corp/Documents/Reports-and-publications/Annual-report/2025/Annual-Report-2025.pdf); 2021-22 to 2024-25 are repeated in the 2026 report. 2025-26 (84.7%) from the 2026 annual report, Table 16. The department revised its method after the new St John WA contract in January 2023, so 2022-23 differs from the 83.0% in St John WA's 2023-24 performance report to Parliament. From 2025-26 the indicator also covers priority 2 (74.4% within 25 minutes) and priority 3 (76.1% within 60 minutes) calls.",
+      "points": [
+        ["2021-06-30", 87.8],
+        ["2022-06-30", 81.6],
+        ["2023-06-30", 85.4],
+        ["2024-06-30", 86.3],
+        ["2025-06-30", 83.3],
+        ["2026-06-30", 84.7]
+      ]
+    },
+    "waElectiveCat1Over30": {
+      "title": "Urgent elective surgery patients waiting over 30 days",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "WA Budget Paper No. 2 (Budget Statements), Volume 1, WA Health key effectiveness indicators",
+      "url": "https://www.ourstatebudget.wa.gov.au/2026-27/budget-papers/bp2/2026-27-wa-state-budget-bp2-vol1.pdf",
+      "notes": "Percentage of Category 1 elective wait list patients waiting over boundary (30 days) for reportable procedures, statewide. Date = 30 June at the end of each financial year. Each point is the 'Actual' column of the following year's Budget Statements: 2022-23 (23.2%) from 2024-25 BP2 Vol 1 (https://www.ourstatebudget.wa.gov.au/2024-25/budget-papers/bp2/2024-25-wa-state-budget-bp2-vol1.pdf); 2023-24 (21.9%) from 2025-26 BP2 Vol 1 (https://www.ourstatebudget.wa.gov.au/2025-26/budget-papers/bp2/2025-26-wa-state-budget-bp2-vol1.pdf); 2024-25 (20.6%) from 2026-27 BP2 Vol 1. The 2026-27 Budget's 2025-26 estimated actual (19.1%) is not included because it is an estimate.",
+      "points": [
+        ["2023-06-30", 23.2],
+        ["2024-06-30", 21.9],
+        ["2025-06-30", 20.6]
+      ]
+    },
+    "waOlderAdultHubs": {
+      "title": "Older Adult Health Hubs open",
+      "unit": "hubs",
+      "freq": "irregular",
+      "source": "WA Government media statements (Minister for Health)",
+      "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/WA's-first-Older-Adult-Health-Hub-now-open-in-Cockburn-20260324",
+      "notes": "Count of hubs announced as open. First hub (Cockburn): first phase took referrals from December 2025, announced open 24 March 2026 (series url). Second hub (Belmont): announced open 8 October 2026 (https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Second-Older-Adult-Health-Hub-opens-for-elderly-care-20261007).",
+      "points": [
+        ["2026-03-24", 1],
+        ["2026-10-08", 2]
+      ]
+    }
+  }
+}

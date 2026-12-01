@@ -1,0 +1,237 @@
+{
+  "_about": "Measurable commitments and targets of the Malinauskas Labor government in South Australia (from March 2022), checked against official figures. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "sa-malinauskas",
+  "place": "sa",
+  "government": "Malinauskas",
+  "party": "ALP",
+  "from": "2022-03-21",
+  "to": null,
+  "promises": [
+    {
+      "id": "sa-350-ambos",
+      "title": "350 extra paramedics and ambulance officers in four years",
+      "wording": "Recruit 350 additional paramedics and ambulance officers over four years, starting in July 2022. (paraphrase)",
+      "made": "2022-02-28",
+      "election": 2022,
+      "deadline": "2026-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "saAmbOperatives",
+        "kind": "change",
+        "start": "2022-06-30",
+        "target": 350,
+        "unit": "FTE",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Measured as the rise in SA Ambulance Service operational staff (FTE, ROGS) from 2021-22. The promise counts extra funded positions (278 paramedics and 72 ambulance officers, per the 2022-23 Budget), while ROGS counts all operational staff, so departures and other hiring also move the figure. By 2024-25 operational FTE was 307 above 2021-22. The government said in December 2025 that all 350 had been recruited; the 2025-26 ROGS figure, due around February 2027, will show whether the official count agrees."
+      },
+      "source": "SA Labor, More ambos for faster responses (policy, 28 February 2022), archived copy",
+      "sourceUrl": "https://web.archive.org/web/20250504110846/https://sa.alp.org.au/wp-content/uploads/2023/07/More-Ambos-for-Faster-Responses.pdf"
+    },
+    {
+      "id": "sa-300-beds",
+      "title": "300 more hospital beds",
+      "wording": "300 more hospital beds, fully funded over four years; the policy tallies 310 hospital beds plus 40 community beds. (paraphrase)",
+      "made": "2022-02-20",
+      "election": 2022,
+      "deadline": "2026-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "saPublicBeds",
+        "kind": "change",
+        "start": "2022-06-30",
+        "target": 300,
+        "unit": "beds",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Measured as the rise in average available public hospital beds (AIHW) from 2021-22 (4,517). By 2024-25 the count was 5,319, up 802. Most of the rise came in 2023-24 (+687), which is more than the beds the government announced as opened that year, so part of it may be counting (same-day chairs, reporting) rather than new beds; even so the official count is well above the 300 promised. The government later expanded its bed program beyond the election pledge."
+      },
+      "source": "SA Labor, 300 more hospital beds (policy, 20 February 2022), archived copy",
+      "sourceUrl": "https://web.archive.org/web/20250504115230/https://sa.alp.org.au/wp-content/uploads/2023/07/300-More-Hospital-Beds.pdf"
+    },
+    {
+      "id": "sa-hydrogen-whyalla-2025",
+      "title": "Hydrogen power station and 250 MWe electrolyser running by end of 2025",
+      "wording": "Labor will build 250MWe of electrolysers and a 200MW hydrogen power station, operational by the end of 2025. (paraphrase)",
+      "made": "2021-03-23",
+      "election": 2022,
+      "deadline": "2025-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "saHydrogenMW",
+        "kind": "level",
+        "start": "2022-03-21",
+        "target": 250,
+        "unit": "MWe",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Electrolyser capacity of the state-owned Whyalla hydrogen facility in operation. The opening date had already slipped to 2026 by February 2024. On 20 February 2025 the government deferred the plan and redirected its funding to the Whyalla Steelworks rescue after the steelworks went into administration; the Office of Hydrogen Power SA was abolished in May 2025. Nothing was built by the end of 2025. The government says the four 50 MW turbines it bought will be used for grid reliability instead. Labor first announced the plan in March 2021 and named Whyalla as the site in March 2022."
+      },
+      "source": "SA Labor, Hydrogen Jobs Plan: Powering new jobs and industry (policy, 2021), archived copy",
+      "sourceUrl": "https://web.archive.org/web/20250605050658/https://sa.alp.org.au/wp-content/uploads/2023/07/Hydrogen-Jobs-Plan.pdf"
+    },
+    {
+      "id": "sa-surplus-every-year",
+      "title": "Budget surplus every year",
+      "wording": "Target 1: Achieve a net operating surplus in the general government sector every year. (SA Budget fiscal targets)",
+      "made": "2022-06-02",
+      "election": null,
+      "deadline": null,
+      "category": "Budget",
+      "measure": {
+        "series": "saGGNetOpBal",
+        "kind": "every",
+        "start": "2022-07-01",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A fiscal target set in government and carried in every Malinauskas budget from 2022-23 (the 2026-27 Budget says the targets are 'unchanged from previous years'; the Auditor-General's Report 10 of 2022 assessed the 2022-23 Budget against it). Actual results: $41m (2022-23), $413m (2023-24), $273m (2024-25), all surpluses. The 2022-23 surplus was much smaller than the $233m first budgeted, and at one stage a $249m deficit was expected. 2025-26 is estimated at $189m; the actual is not yet in this file. The target covers the operating balance only: net lending (which includes capital spending) has been in deficit every year, and net debt is rising."
+      },
+      "source": "SA Department of Treasury and Finance, 2026-27 Budget Statement, table 1.1 Fiscal targets",
+      "sourceUrl": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+    }
+  ],
+  "series": {
+    "saAmbOperatives": {
+      "title": "SA Ambulance Service operational staff (FTE)",
+      "unit": "FTE",
+      "freq": "FY",
+      "source": "Productivity Commission, Report on Government Services 2026, Part E section 11 (Ambulance services), table 11A.2",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services/2025/health/ambulance-services",
+      "notes": "Salaried ambulance operatives, full-time equivalent, South Australia: qualified ambulance officers, students and base-level officers, patient transport officers, other clinical staff and communications (000) operatives. Data file: https://assets.pc.gov.au/2026-01/rogs-2026-parte-section11-ambulance-services-dataset_0.csv. Financial years, dated 30 June. The 2025-26 figure is due in ROGS 2027 (around February 2027). Qualified ambulance officers alone: 976 (2021-22) to 1,238 (2024-25).",
+      "points": [
+        [
+          "2016-06-30",
+          982.0
+        ],
+        [
+          "2017-06-30",
+          1069.0
+        ],
+        [
+          "2018-06-30",
+          1166.0
+        ],
+        [
+          "2019-06-30",
+          1276.0
+        ],
+        [
+          "2020-06-30",
+          1318.0
+        ],
+        [
+          "2021-06-30",
+          1354.0
+        ],
+        [
+          "2022-06-30",
+          1421.0
+        ],
+        [
+          "2023-06-30",
+          1534.0
+        ],
+        [
+          "2024-06-30",
+          1606.0
+        ],
+        [
+          "2025-06-30",
+          1728.0
+        ]
+      ]
+    },
+    "saPublicBeds": {
+      "title": "SA public hospital beds (average available)",
+      "unit": "beds",
+      "freq": "FY",
+      "source": "AIHW, Hospital resources 2024-25: Australian hospital statistics, data table 4.6 (National Public Hospital Establishments Database)",
+      "url": "https://www.aihw.gov.au/getmedia/50e565bd-e72a-4d62-9c75-c58d1e32453d/AIHW-Hospital-resources-2024-25.xlsx",
+      "notes": "Average available beds in South Australian public hospitals (overnight beds plus same-day beds and chairs), averaged over each financial year, dated 30 June. Same figures for 2019-20 to 2023-24 appear in ROGS 2026 table 12A.3. The 687-bed jump in 2023-24 is larger than the bed openings the government announced that year; AIHW does not flag a series break, but some of it may reflect counting (same-day chairs, reporting) rather than new beds.",
+      "points": [
+        [
+          "2021-06-30",
+          4514
+        ],
+        [
+          "2022-06-30",
+          4517
+        ],
+        [
+          "2023-06-30",
+          4493
+        ],
+        [
+          "2024-06-30",
+          5180
+        ],
+        [
+          "2025-06-30",
+          5319
+        ]
+      ]
+    },
+    "saHydrogenMW": {
+      "title": "Hydrogen Jobs Plan electrolyser capacity operating",
+      "unit": "MWe",
+      "freq": "irregular",
+      "source": "Department for Energy and Mining (SA); Office of Hydrogen Power SA Annual Report 2024-25",
+      "url": "https://energymining.sa.gov.au/about/open-government/annual-reports/ohpsa/ohpsa-annual-report-2024-25",
+      "notes": "Electrolyser capacity of the government's Whyalla hydrogen facility in operation. 25 February 2024: the Department for Energy and Mining said the 250 MWe electrolysers, 200 MW power station and storage were 'due to become operational in 2026' (https://www.energymining.sa.gov.au/home/news/latest/whyalla-at-the-epicentre-of-a-hydrogen-powered-industrial-renaissance). The plan was deferred on 20 February 2025 with its funding redirected to the Whyalla Steelworks; the OHPSA 2024-25 annual report describes work as paused, with no electrolyser or power plant commissioned, and the four 50 MW turbines bought to be used for grid reliability instead. The office was abolished in May 2025. 4 June 2026: the SA 2026-27 Budget Statement (https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf, chapter 1) refers to the planned sale of the Hydrogen Jobs Plan generators, so no facility is operating.",
+      "points": [
+        [
+          "2024-02-25",
+          0
+        ],
+        [
+          "2025-06-30",
+          0
+        ],
+        [
+          "2026-06-04",
+          0
+        ]
+      ]
+    },
+    "saGGNetOpBal": {
+      "title": "SA general government net operating balance",
+      "unit": "$m",
+      "freq": "FY",
+      "source": "SA Department of Treasury and Finance, 2026-27 Budget Statement, Appendix B table B.4 (actual outcomes)",
+      "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf",
+      "notes": "General government sector net operating balance, $ million, actual results by financial year (2020-21 to 2024-25). 2022-23 matches the Final Budget Outcome 2022-23 ($41m surplus). 2025-26 is only an estimated result in this source ($189m surplus); add the actual from the 2025-26 Final Budget Outcome when published. 2020-21 and 2021-22 (Marshall government years) are shown for context and were affected by COVID-19.",
+      "points": [
+        [
+          "2021-06-30",
+          -563
+        ],
+        [
+          "2022-06-30",
+          -829
+        ],
+        [
+          "2023-06-30",
+          41
+        ],
+        [
+          "2024-06-30",
+          413
+        ],
+        [
+          "2025-06-30",
+          273
+        ]
+      ]
+    }
+  }
+}

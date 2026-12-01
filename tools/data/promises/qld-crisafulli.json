@@ -1,0 +1,422 @@
+{
+  "_about": "Measurable promises and targets of the Queensland LNP government led by David Crisafulli (from October 2024), checked against official figures. Built by hand; each promise cites where it was made.",
+  "id": "qld-crisafulli",
+  "place": "qld",
+  "government": "Crisafulli",
+  "party": "LNP",
+  "from": "2024-10-28",
+  "to": null,
+  "promises": [
+    {
+      "id": "qld-fewer-victims",
+      "title": "Fewer victims of crime",
+      "wording": "Fewer victims of crime, the key metric for success; Crisafulli said he would not be in a good position if victim numbers did not fall. (paraphrase)",
+      "made": "2024-10-26",
+      "election": 2024,
+      "deadline": "2028-10-28",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "qldVictims",
+        "kind": "level",
+        "start": "2024-10-28",
+        "target": 289449,
+        "unit": "victims",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Made during the October 2024 campaign (exact date not confirmed, dated here to polling day); the government later called fewer victims of crime 'the key metric for success'. During the campaign Crisafulli cited about 280,000 victims from ABS data. Measured as the ABS Recorded Crime - Victims count for Queensland (sum of the nine selected offence groups; the government quotes the same totals). The target is the 2024 count, the last full year before the government took office; a stricter test against 280,000 gives the same result for 2025 (277,411). A victim of two different offence types is counted twice. ABS figures cover only selected offences (no fraud, property damage or most DFV breaches) and depend on reporting to police. The government also cites monthly QPS victim figures (often per capita), which show larger falls; those are not used here. Before 2022 the ABS did not publish Queensland assault victims, so earlier totals are not comparable."
+      },
+      "source": "Queensland Government media statement, First look at 2025 crime victim numbers in transparency boost (29 July 2025)",
+      "sourceUrl": "https://statements.qld.gov.au/statements/103200"
+    },
+    {
+      "id": "qld-police-1600",
+      "title": "1,600 new police recruits in the first term",
+      "wording": "Before the election we promised Queenslanders we would recruit 1,600 police officers during our first term. (Police Minister Dan Purdie, August 2026)",
+      "made": "2024-10-26",
+      "election": 2024,
+      "deadline": "2028-10-28",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "qldPoliceSwornIn",
+        "kind": "level",
+        "start": "2024-10-28",
+        "target": 1600,
+        "unit": "officers",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "A gross count: officers sworn into the Queensland Police Service since the October 2024 election, as reported by the government (Academy graduations, including lateral entrants). It does not net off officers who left. On a net basis the government reports sworn headcount up from 12,303 in October 2024 to 13,011 by April 2026, and 868 more officers than in October 2024 by November 2026, well short of 1,600 extra. The promise as worded was about recruits, so the gross count is used."
+      },
+      "source": "Queensland Government media statement, police graduation (21 August 2026)",
+      "sourceUrl": "https://statements.qld.gov.au/statements/105916"
+    },
+    {
+      "id": "qld-ramping-30",
+      "title": "Ambulance ramping below 30% by 2028",
+      "wording": "The Crisafulli Government has committed to reducing ambulance ramping to 30% this term ... heading toward the target of 30 per cent by 2028.",
+      "made": "2025-02-11",
+      "election": null,
+      "deadline": "2028-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "qldRamping",
+        "kind": "level",
+        "start": "2024-10-28",
+        "target": 30,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Ramping rate = share of ambulance patients not transferred off the stretcher within 30 minutes of arrival at a public emergency department (Queensland Health patient off-stretcher time; the 2026-27 Service Delivery Statement gives 64.0% transferred within 30 minutes for July 2025 to April 2026, i.e. about 36% ramped). The LNP campaigned on Labor's 44.7% (June quarter 2024); the 30% target was first stated as a government commitment in February 2025 ('this term', 'by 2028'). Quarterly statewide figures are taken from Health Minister statements announcing each quarter's Queensland Health data, because the Queensland Health performance website could not be opened (bot check). Ramping is seasonal (worse in winter and spring), so compare like quarters. The deadline is taken as the June quarter 2028, the last full quarter before the October 2028 election."
+      },
+      "source": "Queensland Government media statement, More health data, more often (11 February 2025)",
+      "sourceUrl": "https://statements.qld.gov.au/statements/101990"
+    },
+    {
+      "id": "qld-health-workers-46k",
+      "title": "46,000 more health workers by 2032",
+      "wording": "An additional 46,000 health workers by 2032. (government statement describing its election commitment)",
+      "made": "2024-10-26",
+      "election": 2024,
+      "deadline": "2032-12-31",
+      "category": "Health",
+      "measure": {
+        "series": "qldHealthFteAdded",
+        "kind": "level",
+        "start": "2024-11-01",
+        "target": 46000,
+        "unit": "FTE",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Queensland Health's own count of additional full-time-equivalent staff since November 2024 (net of departures), published with the August 2026 milestone statement: 10,127 FTE to 5 July 2026, of which 7,230 clinical. It counts all staff, including non-clinical and clinical support (2,898 FTE). The Public Sector Commission's payroll data (MOHRI) is a partial cross-check: Queensland Health FTE rose from 114,757 (March 2025) to 119,625 (March 2026). The target is read as the end of 2032; the plan does not give a month."
+      },
+      "source": "Queensland Government media statement, 10,000 extra health workers delivered to rebuild Queensland Health frontline (3 August 2026)",
+      "sourceUrl": "https://statements.qld.gov.au/statements/105746"
+    },
+    {
+      "id": "qld-homes-1m-2044",
+      "title": "One million new homes over 20 years, by 2044",
+      "wording": "We will meet our target of one million homes over 20 years. (LNP housing policy, 2024 election)",
+      "made": "2024-10-26",
+      "election": 2024,
+      "deadline": "2044-06-30",
+      "category": "Housing",
+      "measure": {
+        "series": "qldCompletions",
+        "kind": "cumulative",
+        "start": "2024-07-01",
+        "target": 1000000,
+        "unit": "homes",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Counts ABS dwelling completions in Queensland (all sectors, all types of work, original series). The target is gross new homes; ABS completions do not net off demolitions. Twenty years is counted from July 2024 to June 2044 (the government's later documents say 'by 2044'), which needs about 50,000 completions a year; Queensland has been completing about 33,000 to 35,000. The previous Labor government's Homes for Queenslanders plan had the same one million figure by 2046; the LNP kept the number and brought the date forward."
+      },
+      "source": "LNP, Housing policy (2024 election)",
+      "sourceUrl": "https://www.lnp.org.au/housing"
+    },
+    {
+      "id": "qld-social-homes-53500",
+      "title": "53,500 additional social and community homes by 2044",
+      "wording": "We will deliver 53,500 additional social and community homes by 2044. (LNP housing policy, 2024 election)",
+      "made": "2024-10-26",
+      "election": 2024,
+      "deadline": "2044-06-30",
+      "category": "Housing",
+      "measure": {
+        "series": "qldSocialHomesDelivered",
+        "kind": "level",
+        "start": "2024-10-28",
+        "target": 53500,
+        "unit": "homes",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "The only official progress figure found is the government's own count of social and community homes 'already delivered' towards the target (4,469 in July 2026); the start date of that count is not stated. A December 2025 parliamentary speech by the Housing Minister gave a different base (more than 1,640 delivered since January 2025), so the two are not combined. Gross deliveries, not net growth in social housing stock (sales and demolitions are not deducted). Pipeline figures (homes under construction or contracted, 6,925 in July 2026) are not counted. The same 53,500 figure was in the previous Labor government's plan, with a 2046 date."
+      },
+      "source": "LNP, Housing policy (2024 election)",
+      "sourceUrl": "https://www.lnp.org.au/housing"
+    },
+    {
+      "id": "qld-50c-fares",
+      "title": "50 cent public transport fares kept permanently",
+      "wording": "Make 50 cent fares permanent on all Translink public transport networks in Queensland. (paraphrase of the 100 Day Plan commitment)",
+      "made": "2024-10-26",
+      "election": 2024,
+      "deadline": null,
+      "category": "Cost of living",
+      "measure": {
+        "series": "qldTranslinkFare",
+        "kind": "every",
+        "start": "2025-02-10",
+        "target": 0.5,
+        "unit": "$",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Labor's six-month 50 cent trial ran from 5 August 2024 to 9 February 2025; both parties promised during the 2024 campaign to keep it (exact date of the LNP pledge not confirmed, dated here to polling day). The Crisafulli government made it permanent from 10 February 2025 and introduced legislation in June 2026 to lock it in. Measured as the standard adult flat fare on Translink services; free travel on special occasions (e.g. New Year's Eve) is ignored."
+      },
+      "source": "Queensland Government media statement, The Crisafulli Government Makes 50 Cent Public Transport Fares Permanent (30 November 2024)",
+      "sourceUrl": "https://statements.qld.gov.au/statements/101663"
+    }
+  ],
+  "series": {
+    "qldVictims": {
+      "title": "Victims of crime, Queensland (ABS selected offences)",
+      "unit": "victims",
+      "freq": "Y",
+      "source": "ABS, Recorded Crime - Victims, 2025 (Table 9, Victims, selected offences by states and territories)",
+      "url": "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release",
+      "notes": "Calendar years, dated 31 December. Each point is the sum of Queensland victims across the nine offence groups in Table 9: homicide, assault, sexual assault, kidnapping/abduction, robbery, blackmail/extortion, unlawful entry with intent (burglary), motor vehicle theft and other theft. 2025: 90 + 59,219 + 9,173 + 40 + 2,606 + 136 + 40,088 + 17,214 + 148,845 = 277,411, matching the government's statement of 3 September 2026 (https://statements.qld.gov.au/statements/106003). Table 9 file: https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/2025/2.%20Victims%20of%20crime%2C%20states%20and%20territories%20%28Tables%209%20to%2016%29.xlsx. Queensland assault victims are 'np' before 2022, so earlier years are left out (the government's 2020 and 2021 totals exclude assault). Recent years can be revised slightly in later releases.",
+      "points": [
+        [
+          "2022-12-31",
+          254739
+        ],
+        [
+          "2023-12-31",
+          289657
+        ],
+        [
+          "2024-12-31",
+          289449
+        ],
+        [
+          "2025-12-31",
+          277411
+        ]
+      ]
+    },
+    "qldPoliceSwornIn": {
+      "title": "Police sworn in since the October 2024 election",
+      "unit": "officers",
+      "freq": "irregular",
+      "source": "Queensland Government ministerial media statements (Police Minister), citing Queensland Police Service graduation figures",
+      "url": "https://statements.qld.gov.au/statements/105916",
+      "notes": "Running total of new officers sworn in since the 26 October 2024 election, dated at the statement. 1,561: 27 Feb 2026 (https://statements.qld.gov.au/statements/104605). 1,691: 20 Apr 2026 (https://statements.qld.gov.au/statements/104918; same statement gives sworn headcount 13,011, up 708 since October 2024). 1,805: 28 May 2026 (https://statements.qld.gov.au/statements/105172). 1,914: 3 Jul 2026 (https://statements.qld.gov.au/statements/105470). 1,965: 16 Jul 2026 (https://statements.qld.gov.au/statements/105582). 2,098: 21 Aug 2026 (https://statements.qld.gov.au/statements/105916; net headcount up 807 since October 2024). A November 2026 statement says 'more than 2,100' and net +868 (https://statements.qld.gov.au/statements/106356). Net headcount: 12,303 in October 2024 (https://statements.qld.gov.au/statements/103260). These are the government's own figures; the QPS annual report could not be opened.",
+      "points": [
+        [
+          "2026-02-27",
+          1561
+        ],
+        [
+          "2026-04-20",
+          1691
+        ],
+        [
+          "2026-05-28",
+          1805
+        ],
+        [
+          "2026-07-03",
+          1914
+        ],
+        [
+          "2026-07-16",
+          1965
+        ],
+        [
+          "2026-08-21",
+          2098
+        ]
+      ]
+    },
+    "qldRamping": {
+      "title": "Ambulance ramping rate, Queensland (quarterly)",
+      "unit": "%",
+      "freq": "Q",
+      "decimals": 1,
+      "source": "Queensland Health quarterly hospital performance data, as reported in Health Minister media statements",
+      "url": "https://statements.qld.gov.au/statements/106426",
+      "notes": "Share of ambulance arrivals at public emergency departments not transferred off the stretcher within 30 minutes, statewide, by quarter. Dec qtr 2023 42.9 and Dec qtr 2024 39.1 (https://statements.qld.gov.au/statements/101990); Jun qtr 2024 44.7 (same, and https://statements.qld.gov.au/statements/103296); Mar qtr 2025 40.7 and Mar qtr 2026 38.0 (https://statements.qld.gov.au/statements/105045); Jun qtr 2025 42.6 ('three months to the end of June', https://statements.qld.gov.au/statements/103296); Dec qtr 2025 37.3 (https://statements.qld.gov.au/statements/104520); Jun qtr 2026 35.5 (https://statements.qld.gov.au/statements/105852); Sep qtr 2026 40.8 (https://statements.qld.gov.au/statements/106426). Sep qtr 2025 = 45.4 is derived from the November 2026 statement that the September 2026 quarter (40.8%) was 4.6 points lower than a year earlier. Sep qtr 2024 not found. Queensland Health's own performance site (performance.health.qld.gov.au) is the primary source but blocked automated access; cross-check: 2026-27 Queensland Health Service Delivery Statement, 64.0% off stretcher within 30 minutes for 1 July 2025 to 30 April 2026 (https://budget.qld.gov.au/files/2026-27-budget-sds-queensland-health.pdf).",
+      "points": [
+        [
+          "2023-12-31",
+          42.9
+        ],
+        [
+          "2024-06-30",
+          44.7
+        ],
+        [
+          "2024-12-31",
+          39.1
+        ],
+        [
+          "2025-03-31",
+          40.7
+        ],
+        [
+          "2025-06-30",
+          42.6
+        ],
+        [
+          "2025-09-30",
+          45.4
+        ],
+        [
+          "2025-12-31",
+          37.3
+        ],
+        [
+          "2026-03-31",
+          38.0
+        ],
+        [
+          "2026-06-30",
+          35.5
+        ],
+        [
+          "2026-09-30",
+          40.8
+        ]
+      ]
+    },
+    "qldHealthFteAdded": {
+      "title": "Additional Queensland Health staff since November 2024",
+      "unit": "FTE",
+      "freq": "irregular",
+      "source": "Queensland Health, additional FTE since November 2024 (table published with the Premier and Health Minister's statement of 3 August 2026)",
+      "url": "https://statements.qld.gov.au/statements/105746",
+      "notes": "Net additional full-time-equivalent staff in Queensland Health (hospital and health services, Queensland Ambulance Service and the department) from November 2024 to 5 July 2026: 10,127.36 FTE (nurses 3,477.13, midwives 206.78, doctors 1,412.73, allied health 1,593.25, ambulance operatives 539.71, non-clinical and clinical support 2,897.76). Cross-check from the Public Sector Commission's State of the sector report 2026 (MOHRI payroll data, March each year): Queensland Health 107,577.58 FTE (2024), 114,757.48 (2025), 119,624.56 (2026) (https://www.forgov.qld.gov.au/pay-benefits-and-policy/state-of-the-sector-report/a-workforce-that-serves-the-community/workforce-composition-by-sector-over-time).",
+      "points": [
+        [
+          "2026-07-05",
+          10127
+        ]
+      ]
+    },
+    "qldCompletions": {
+      "title": "Homes completed, Queensland",
+      "unit": "homes",
+      "freq": "Q",
+      "source": "ABS, Building Activity, Australia, June 2026 (Table 39, dwelling units completed by sector, states and territories, original)",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release",
+      "notes": "Queensland, total sectors, total type of building, total type of work (new homes plus dwellings created by alterations and conversions), original series, dwellings completed in each quarter, dated at quarter end. File: https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/jun-2026/87520039.xlsx. Recent quarters are revised in later releases; replace the series from the latest file.",
+      "points": [
+        [
+          "2022-03-31",
+          8394
+        ],
+        [
+          "2022-06-30",
+          9280
+        ],
+        [
+          "2022-09-30",
+          8305
+        ],
+        [
+          "2022-12-31",
+          8775
+        ],
+        [
+          "2023-03-31",
+          6718
+        ],
+        [
+          "2023-06-30",
+          9003
+        ],
+        [
+          "2023-09-30",
+          8634
+        ],
+        [
+          "2023-12-31",
+          10679
+        ],
+        [
+          "2024-03-31",
+          6005
+        ],
+        [
+          "2024-06-30",
+          7912
+        ],
+        [
+          "2024-09-30",
+          8241
+        ],
+        [
+          "2024-12-31",
+          9738
+        ],
+        [
+          "2025-03-31",
+          7952
+        ],
+        [
+          "2025-06-30",
+          7949
+        ],
+        [
+          "2025-09-30",
+          8236
+        ],
+        [
+          "2025-12-31",
+          8840
+        ],
+        [
+          "2026-03-31",
+          8028
+        ],
+        [
+          "2026-06-30",
+          9523
+        ]
+      ]
+    },
+    "qldSocialHomesDelivered": {
+      "title": "Social and community homes delivered towards 53,500",
+      "unit": "homes",
+      "freq": "irregular",
+      "source": "Queensland Government ministerial media statements (Housing Minister)",
+      "url": "https://statements.qld.gov.au/statements/105655",
+      "notes": "23 July 2026: '4,469 social and community homes already delivered towards the Government's target of 53,500 new social and community homes by 2044', with 6,925 social and affordable homes underway (https://statements.qld.gov.au/statements/105655). The statement does not say from what date deliveries are counted. A 12 October 2026 statement gives only a combined 'delivered or underway' figure (11,400, https://statements.qld.gov.au/statements/106217), which is not used. The Department of Housing's social and community homes map (monthly) could not be opened (bot check).",
+      "points": [
+        [
+          "2026-07-23",
+          4469
+        ]
+      ]
+    },
+    "qldTranslinkFare": {
+      "title": "Translink adult flat fare",
+      "unit": "$",
+      "freq": "irregular",
+      "decimals": 2,
+      "source": "Translink (Department of Transport and Main Roads), current fares; Queensland Government media statements",
+      "url": "https://translink.com.au/tickets-and-fares/fares-and-zones/current-fares",
+      "notes": "Standard adult fare per journey on all Translink services. 5 Aug 2024: 50 cent trial begins (Labor government). 10 Feb 2025: permanent 50 cent fares begin (https://statements.qld.gov.au/statements/101980). 10 Feb 2026: one-year statement confirms fares still 50 cents (https://statements.qld.gov.au/statements/104473). 1 Dec 2026: Translink current fares page shows 'a 50 cent flat rate across all Translink services' (page opened that day).",
+      "points": [
+        [
+          "2024-08-05",
+          0.5
+        ],
+        [
+          "2025-02-10",
+          0.5
+        ],
+        [
+          "2026-02-10",
+          0.5
+        ],
+        [
+          "2026-12-01",
+          0.5
+        ]
+      ]
+    }
+  }
+}

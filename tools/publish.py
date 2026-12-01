@@ -288,16 +288,22 @@ def main():
             taxes = {k: v for k, v in json.loads(tax_file.read_text()).items() if not k.startswith("_")}
             if doc.get("taxChanges") != taxes:
                 doc["taxChanges"], changed = taxes, True
-        # Measurable election promises by the federal government (tools/data/promises.json), for the Promise tracker.
-        promise_file = ROOT / "tools" / "data" / "promises.json"
-        if promise_file.exists():
-            promises = {k: v for k, v in json.loads(promise_file.read_text()).items() if not k.startswith("_")}
-            # The official figures for promises the economy data doesn't cover (emissions, bulk billing...).
-            series_file = ROOT / "tools" / "data" / "promise_series.json"
-            if series_file.exists():
-                promises["series"] = json.loads(series_file.read_text()).get("series", {})
-            if doc.get("promises") != promises:
-                doc["promises"], changed = promises, True
+        # Promise tracker: one file per government in tools/data/promises/ (promises plus the official figures that
+        # check them). "promiseGovernments" holds them all; "promises" keeps the current federal government in the
+        # older single-government shape, which builds up to 68 read.
+        govs = []
+        for f in sorted((ROOT / "tools" / "data" / "promises").glob("*.json")):
+            g = {k: v for k, v in json.loads(f.read_text()).items() if not k.startswith("_")}
+            govs.append(g)
+        if govs:
+            if doc.get("promiseGovernments") != govs:
+                doc["promiseGovernments"], changed = govs, True
+            fed = next((g for g in govs if g.get("place") == "federal" and g.get("to") is None), None)
+            if fed:
+                legacy = {"government": fed["government"], "party": fed["party"], "promises": fed["promises"],
+                          "series": fed.get("series", {})}
+                if doc.get("promises") != legacy:
+                    doc["promises"], changed = legacy, True
         if changed:
             econ.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
         entry = write_json("economy.json", doc)

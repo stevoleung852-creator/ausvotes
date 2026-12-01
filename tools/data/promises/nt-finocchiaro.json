@@ -1,0 +1,285 @@
+{
+  "_about": "Measurable promises and targets of the Finocchiaro Country Liberal Party NT government (from 2024), checked against official figures. Each promise cites where it was made; each figure its official source.",
+  "id": "nt-finocchiaro",
+  "place": "nt",
+  "government": "Finocchiaro",
+  "party": "CLP",
+  "from": "2024-08-28",
+  "to": null,
+  "promises": [
+    {
+      "id": "nt-reduce-crime",
+      "title": "Reduce crime",
+      "wording": "The CLP will: Reduce Crime (CLP's Plan to Rebuild the Territory, 2024 election).",
+      "made": "2024-07-16",
+      "election": 2024,
+      "deadline": "2028-08-31",
+      "category": "Crime and justice",
+      "measure": {
+        "series": "ntOffences12m",
+        "kind": "changePct",
+        "start": "2024-11-30",
+        "target": 0,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The CLP's headline 2024 commitment had no number, so the test is simply whether recorded crime is lower than when the government started. Measured as offences against the person plus property offences recorded by NT Police over the previous 12 months (NT crime statistics, new series). The new series starts in December 2023, so the first full 12-month total is the year to November 2024 (three months into the term, mostly before the CLP's bail and youth justice laws took effect); that is used as the baseline. To September 2026, property offences are down about 17% and offences against the person about 5%. Recent months are preliminary and recorded crime also reflects police activity and reporting, not only offending."
+      },
+      "source": "Country Liberal Party, The CLP's Plan to Rebuild the Territory (2024 election policy booklet)",
+      "sourceUrl": "https://cdn.prod.website-files.com/66845e974e324cf3d98fb075/6696fd4a8b67a5551740e67f_The%20CLP%27s%20Plan%20to%20Rebuild%20the%20Territory.pdf"
+    },
+    {
+      "id": "nt-no-job-cuts",
+      "title": "No public service job cuts",
+      "wording": "NO Job Cuts. NO Asset Sales. (CLP's Plan to Rebuild the Territory, 2024 election).",
+      "made": "2024-07-16",
+      "election": 2024,
+      "deadline": "2028-06-30",
+      "category": "Jobs and wages",
+      "measure": {
+        "series": "ntStateGovJobs",
+        "kind": "change",
+        "start": "2024-06-30",
+        "target": 0,
+        "unit": "jobs",
+        "direction": "atLeast",
+        "scale": 1000,
+        "base": null,
+        "field": null,
+        "note": "Measured as the number of NT state government employee jobs at June each year (ABS Public Sector Employment and Earnings), compared with June 2024, just before the election. Figures are rounded to the nearest 100 jobs. A rise in total jobs does not rule out cuts in particular agencies or programs, which this measure cannot see."
+      },
+      "source": "Country Liberal Party, The CLP's Plan to Rebuild the Territory (2024 election policy booklet)",
+      "sourceUrl": "https://cdn.prod.website-files.com/66845e974e324cf3d98fb075/6696fd4a8b67a5551740e67f_The%20CLP%27s%20Plan%20to%20Rebuild%20the%20Territory.pdf"
+    },
+    {
+      "id": "nt-bring-down-debt",
+      "title": "Bring down the debt",
+      "wording": "Stop the waste, bring down the debt (CLP's Plan to Rebuild the Territory, 2024 election).",
+      "made": "2024-07-16",
+      "election": 2024,
+      "deadline": "2028-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "ntNetDebt",
+        "kind": "change",
+        "start": "2024-06-30",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "No number or date was given, so the test is whether general government net debt is lower than at 30 June 2024 (the last Labor year) by the end of the term. NT Treasurer's Annual Financial Reports: $7.2bn at June 2024, $8.6bn at June 2025 and $9.1bn at June 2026. The government's own fiscal strategy aims to keep net debt-to-revenue at or below the state average rather than to cut the dollar amount; the non-financial public sector ratio fell from 116% to 109% in 2025-26 even as debt rose."
+      },
+      "source": "Country Liberal Party, The CLP's Plan to Rebuild the Territory (2024 election policy booklet)",
+      "sourceUrl": "https://cdn.prod.website-files.com/66845e974e324cf3d98fb075/6696fd4a8b67a5551740e67f_The%20CLP%27s%20Plan%20to%20Rebuild%20the%20Territory.pdf"
+    },
+    {
+      "id": "nt-operating-surplus-every-year",
+      "title": "Operating surplus (excl. capital revenue) every year",
+      "wording": "Maintain a general government sector net operating balance surplus (excluding capital revenue) in every year over the budget cycle (fiscal strategy).",
+      "made": "2025-05-20",
+      "election": null,
+      "deadline": "2029-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "ntNobExCapital",
+        "kind": "every",
+        "start": "2025-07-01",
+        "target": 0,
+        "unit": "$m",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Target set in government in the CLP's first full budget (2025-26 fiscal strategy), over the four-year budget cycle to 2028-29. The 2025-26 outcome was a $182m deficit on this measure (the plain net operating balance was a $234m surplus, but it includes $416m of capital grants). The budget itself had forecast a $804m deficit for 2025-26, so the target was not expected to be met in the first year. Assessed as 'not meeting the fiscal strategy target' in the Treasurer's Annual Financial Report."
+      },
+      "source": "NT Treasurer's Annual Financial Report 2025-26, Outcome compared to fiscal strategy objectives (Principle 2), Table 13",
+      "sourceUrl": "https://ntdl-territorystories.s3.amazonaws.com/ts/f7e/a5317102-f701-4c73-bba5-293e041abf7e/tabled%20paper%20848%20-%20treasurer%27s%20annual%20financial%20report%202025-26.pdf"
+    }
+  ],
+  "series": {
+    "ntOffences12m": {
+      "title": "NT recorded crime (12 months)",
+      "unit": "offences",
+      "freq": "M",
+      "decimals": 0,
+      "source": "NT Police, Fire and Emergency Services, Northern Territory Crime Statistics (new series), monthly workbooks for November 2025 and September 2026, Table 1",
+      "url": "https://pfes.nt.gov.au/sites/default/files/uploads/crime-publication/2026/NT_crime_statistics_Sep_2026_Website.xlsx",
+      "notes": "Each point = total offences against the person plus total property offences, NT-wide, in the 12 months to the end of that month (sum of monthly counts). Months Dec 2023-Sep 2024 from the November 2025 workbook (https://pfes.nt.gov.au/sites/default/files/uploads/crime-publication/2026/NT_Crime_Statistics_November_2025_Website.xlsx); Oct 2024-Sep 2026 from the September 2026 workbook. May-Sep 2026 are marked preliminary. The new series starts December 2023, so the first 12-month total is to November 2024; the earlier series (to November 2023) uses different counting and is not joined. Person / property split: year to Nov 2024 13,103 / 21,592; year to Sep 2026 12,475 / 17,902. Index of all workbooks: https://pfes.nt.gov.au/police/community-safety/nt-crime-statistics/statistical-publications",
+      "points": [
+        [
+          "2024-11-30",
+          34695
+        ],
+        [
+          "2024-12-31",
+          34802
+        ],
+        [
+          "2025-01-31",
+          34394
+        ],
+        [
+          "2025-02-28",
+          34289
+        ],
+        [
+          "2025-03-31",
+          34544
+        ],
+        [
+          "2025-04-30",
+          34788
+        ],
+        [
+          "2025-05-31",
+          34871
+        ],
+        [
+          "2025-06-30",
+          34839
+        ],
+        [
+          "2025-07-31",
+          34613
+        ],
+        [
+          "2025-08-31",
+          33939
+        ],
+        [
+          "2025-09-30",
+          33443
+        ],
+        [
+          "2025-10-31",
+          33157
+        ],
+        [
+          "2025-11-30",
+          32488
+        ],
+        [
+          "2025-12-31",
+          31924
+        ],
+        [
+          "2026-01-31",
+          31715
+        ],
+        [
+          "2026-02-28",
+          31576
+        ],
+        [
+          "2026-03-31",
+          31112
+        ],
+        [
+          "2026-04-30",
+          30971
+        ],
+        [
+          "2026-05-31",
+          30720
+        ],
+        [
+          "2026-06-30",
+          30493
+        ],
+        [
+          "2026-07-31",
+          30376
+        ],
+        [
+          "2026-08-31",
+          30525
+        ],
+        [
+          "2026-09-30",
+          30377
+        ]
+      ]
+    },
+    "ntStateGovJobs": {
+      "title": "NT state government employee jobs",
+      "unit": "thousand jobs",
+      "freq": "Y",
+      "decimals": 1,
+      "source": "ABS, Public sector employment and earnings, 2025-26 financial year (6248.0.55.002), Table 1, series A130186834X (Employee jobs; Total industries; State government; Northern Territory)",
+      "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/public-sector-employment-and-earnings/2025-26/6248.0.55.002.001.xlsx",
+      "notes": "Employee jobs in the NT state government sector at June each year, thousands (date = 30 June). The series starts June 2022. Includes general government and state public corporations.",
+      "points": [
+        [
+          "2022-06-30",
+          30.5
+        ],
+        [
+          "2023-06-30",
+          30.4
+        ],
+        [
+          "2024-06-30",
+          31.6
+        ],
+        [
+          "2025-06-30",
+          32.4
+        ],
+        [
+          "2026-06-30",
+          32.9
+        ]
+      ]
+    },
+    "ntNetDebt": {
+      "title": "NT general government net debt",
+      "unit": "$m",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "NT Treasurer's Annual Financial Reports (tabled papers, Library & Archives NT Territory Stories), General Government Sector balance sheet",
+      "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f7e/a5317102-f701-4c73-bba5-293e041abf7e/tabled%20paper%20848%20-%20treasurer%27s%20annual%20financial%20report%202025-26.pdf",
+      "notes": "General government sector net debt at 30 June, $m, actual outcomes. 2025-26 ($9,081.7m) and 2024-25 ($8,556.4m) from the 2025-26 report; 2023-24 ($7,219m) from the 2023-24 report (https://ntdl-territorystories.s3.amazonaws.com/ts/584/4880098a-efea-4fb2-9896-f69124a03584/tabled%20paper%2053%20-%20treasurer%27s%20annual%20financial%20report%202023-24.pdf); 2022-23 ($6,341m) and 2021-22 ($6,034m) from the 2022-23 report (https://ntdl-territorystories.s3.amazonaws.com/ts/2e5/516a04c3-b054-4ba4-a0fc-c58d4ba732e5/tabled%20paper%201015%20-%20treasurer%27s%20annual%20financial%20report%202022%E2%80%932023.pdf). Same figures as tools/data/state_debt.json. Non-financial public sector net debt (incl. Power and Water etc.) was $10,543m in 2024-25 and $11,472m in 2025-26.",
+      "points": [
+        [
+          "2022-06-30",
+          6034
+        ],
+        [
+          "2023-06-30",
+          6341
+        ],
+        [
+          "2024-06-30",
+          7219
+        ],
+        [
+          "2025-06-30",
+          8556
+        ],
+        [
+          "2026-06-30",
+          9082
+        ]
+      ]
+    },
+    "ntNobExCapital": {
+      "title": "NT operating balance excl. capital revenue",
+      "unit": "$m",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "NT Treasurer's Annual Financial Report 2025-26, Table 13 General government sector net operating balance (less revenue for capital purposes)",
+      "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f7e/a5317102-f701-4c73-bba5-293e041abf7e/tabled%20paper%20848%20-%20treasurer%27s%20annual%20financial%20report%202025-26.pdf",
+      "notes": "General government net operating balance minus capital revenue, $m, the measure in the CLP government's fiscal strategy from the 2025-26 Budget (date = 30 June). 2025-26: net operating balance $234m less capital revenue $416m = -$182m. Earlier years are not published on this basis in the report.",
+      "points": [
+        [
+          "2026-06-30",
+          -182
+        ]
+      ]
+    }
+  }
+}

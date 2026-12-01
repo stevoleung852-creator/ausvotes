@@ -1,0 +1,535 @@
+{
+ "_about": "Measurable promises by the Abbott, Turnbull and Morrison federal Coalition governments (2013-2022), checked against official figures. Each promise cites where it was made; each figure its official source.",
+ "id": "fed-abbott-turnbull-morrison",
+ "place": "federal",
+ "government": "Abbott–Turnbull–Morrison",
+ "party": "LIB",
+ "from": "2013-09-18",
+ "to": "2022-05-23",
+ "promises": [
+  {
+   "id": "atm-jobs-1m-5yrs",
+   "title": "1 million new jobs within five years",
+   "wording": "The Coalition Government stands by its commitment to the creation of one million new jobs over five years. (Mathias Cormann)",
+   "made": "2013-01-27",
+   "election": 2013,
+   "deadline": "2018-09-18",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "employment",
+    "kind": "change",
+    "start": "2013-09-18",
+    "target": 1000000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "scale": 1000000,
+    "base": null,
+    "field": null,
+    "note": "Coalition 2013 election commitment, restated in government. Measured as the rise in employed people (ABS Labour Force, seasonally adjusted) from August 2013 to August 2018, the last month before each date: about 1.13 million. Counts people in work, not jobs, and employment also grows with population."
+   },
+   "source": "Finance Minister Mathias Cormann, doorstop transcript, Coalition committed to jobs promise (2 January 2014)",
+   "sourceUrl": "https://ministers.finance.gov.au/financeminister/transcript/2014/01/02/transcript-doorstop-coalition-committed-jobs-promise"
+  },
+  {
+   "id": "atm-jobs-2m-10yrs",
+   "title": "2 million new jobs within a decade",
+   "wording": "The Government has committed to create one million new jobs over five years and two million new jobs over ten years.",
+   "made": "2013-01-27",
+   "election": 2013,
+   "deadline": "2023-09-18",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "employment",
+    "kind": "change",
+    "start": "2013-09-18",
+    "target": 2000000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "scale": 1000000,
+    "base": null,
+    "field": null,
+    "note": "Coalition 2013 election commitment, restated in Australia's 2014 G20 Employment Plan. The decade ran past the Coalition's time in office: employment rose by about 2.0 million from August 2013 to April 2022 (its last full month), and by about 2.65 million to August 2023 under the following Labor government. Counts people in work (ABS Labour Force, seasonally adjusted), not jobs."
+   },
+   "source": "Australian Government, G20 Employment Plan 2014 — Australia",
+   "sourceUrl": "https://www.g20.utoronto.ca/2014/g20_employment_plan_australia_0.pdf"
+  },
+  {
+   "id": "atm-jobs-1-25m-2019",
+   "title": "1.25 million more jobs over five years",
+   "wording": "What I've announced today is that we've got a goal, a pledge in fact of one and a quarter million new jobs. (Scott Morrison)",
+   "made": "2019-01-29",
+   "election": 2019,
+   "deadline": "2024-01-29",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "employment",
+    "kind": "change",
+    "start": "2019-01-29",
+    "target": 1250000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "scale": 1000000,
+    "base": null,
+    "field": null,
+    "note": "Morrison's jobs pledge for the five years from January 2019, taken to the 2019 election. Employment fell in the 2020 COVID lockdowns; it was about 0.78 million above December 2018 by April 2022, when the government's last full month ended, and about 1.48 million above it by December 2023, after the change of government. Counts people in work (ABS Labour Force, seasonally adjusted)."
+   },
+   "source": "Prime Minister Scott Morrison, interview with Leigh Sales, ABC 7.30 (PM Transcripts)",
+   "sourceUrl": "https://pmtranscripts.pmc.gov.au/node/37818"
+  },
+  {
+   "id": "atm-surplus-2019-20",
+   "title": "Budget back in surplus in 2019-20",
+   "wording": "This budget year will see a surplus of $7.1 billion, equal to 0.4 per cent of GDP. (Budget 2019-20)",
+   "made": "2019-04-02",
+   "election": 2019,
+   "deadline": "2020-06-30",
+   "category": "Budget",
+   "measure": {
+    "series": "budget",
+    "kind": "level",
+    "start": "2019-04-02",
+    "target": 0,
+    "unit": "$bn",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": "extra",
+    "note": "The 2019-20 Budget's headline commitment, taken to the 2019 election. Measured on the underlying cash balance, the measure the Budget used. The 2019-20 result was a deficit of $85.3 billion (4.3% of GDP) after COVID-19 hit revenue and the government spent heavily on support such as JobKeeper from March 2020; the year before (2018-19) ended close to balance, a deficit of $0.7 billion."
+   },
+   "source": "Australian Government, Budget 2019-20 Overview",
+   "sourceUrl": "https://archive.budget.gov.au/2019-20/download/overview.pdf"
+  },
+  {
+   "id": "atm-tax-cap-23-9",
+   "title": "Tax kept at or below 23.9% of GDP",
+   "wording": "Keeping taxes as a share of GDP below 23.9 per cent. (Budget Paper No. 1, 2018-19)",
+   "made": "2015-05-12",
+   "election": null,
+   "deadline": "2022-06-30",
+   "category": "Budget",
+   "measure": {
+    "series": "tax",
+    "kind": "every",
+    "start": "2015-05-12",
+    "target": 23.9,
+    "unit": "%",
+    "direction": "atMost",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "A cap first applied to the 2015-16 Budget projections and part of the government's fiscal strategy in later Budgets. Measured on Treasury's taxation receipts as a share of GDP each financial year from 2014-15 to 2021-22. Receipts never came close to the cap (the highest was 23.0% in 2021-22), so it did not bind in practice."
+   },
+   "source": "Australian Government, Budget Paper No. 1 2018-19, Statement 1",
+   "sourceUrl": "https://archive.budget.gov.au/2018-19/bp1/bp1.pdf"
+  },
+  {
+   "id": "atm-emissions-2020",
+   "title": "Emissions 5% below 2000 levels by 2020",
+   "wording": "Our post-2020 target will increase from: 5 per cent below 2000 levels by 2020. (Australia's post-2020 target, 2015)",
+   "made": "2013-09-18",
+   "election": null,
+   "deadline": "2020-06-30",
+   "category": "Climate",
+   "measure": {
+    "series": "kyoto2020Emissions",
+    "kind": "level",
+    "start": "2013-09-18",
+    "target": 515,
+    "unit": "Mt",
+    "direction": "atMost",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "A bipartisan target set by the Rudd government in 2008; the Coalition backed it in opposition and kept it in government, pursuing it through Direct Action and the Emissions Reduction Fund. Assessed as an emissions budget for 2013-2020 under Kyoto Protocol accounting, on a path ending at 5% below 2000 emissions in 2020, which is 515 Mt in the year to June 2020 (the test used here). Emissions in 2019-20 were 513 Mt; cumulative 2013-20 emissions were 316 Mt under the budget (459 Mt with carry-over from 2008-12). Preliminary government estimates."
+   },
+   "source": "Australian Government, Australia's Post-2020 Emissions Reduction Target (August 2015)",
+   "sourceUrl": "https://foreignminister.gov.au/sites/default/files/australias-2030-emissions-reduction-target-11-08.pdf"
+  },
+  {
+   "id": "atm-emissions-26-2030",
+   "title": "Emissions 26-28% below 2005 levels by 2030",
+   "wording": "26 per cent below 2005 levels by 2030, and up to 28 per cent should circumstances permit.",
+   "made": "2015-08-11",
+   "election": null,
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsVs2005",
+    "kind": "level",
+    "start": "2015-08-11",
+    "target": -26,
+    "unit": "%",
+    "direction": "atMost",
+    "scale": 1,
+    "base": 0,
+    "field": null,
+    "note": "Australia's Paris Agreement target, announced by the Abbott government in August 2015. The deadline falls after the government left office, and in 2022 the Albanese government raised the target to 43%. The bottom of the range (26%) is used as the test. The target was framed as an emissions budget for 2021-2030, which a single reading does not test, and DCCEEW revises past years (especially land use) in each update."
+   },
+   "source": "Australian Government, Australia's Post-2020 Emissions Reduction Target (August 2015)",
+   "sourceUrl": "https://foreignminister.gov.au/sites/default/files/australias-2030-emissions-reduction-target-11-08.pdf"
+  },
+  {
+   "id": "atm-net-debt-zero-2030",
+   "title": "Net debt eliminated by 2029-30",
+   "wording": "Net debt is projected to be eliminated by 2029-30. (Budget 2019-20)",
+   "made": "2019-04-02",
+   "election": 2019,
+   "deadline": "2030-06-30",
+   "category": "Budget",
+   "measure": {
+    "series": "debt",
+    "kind": "level",
+    "start": "2019-04-02",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Presented in the 2019-20 Budget and the 2019 campaign as a plan to pay off net debt within a decade. Measured as Commonwealth net debt as a share of GDP. The deadline falls after the government left office; net debt rose sharply with COVID-19 spending (28.3% of GDP in 2020-21) and later governments did not adopt the goal."
+   },
+   "source": "Australian Government, Budget 2019-20 Overview",
+   "sourceUrl": "https://archive.budget.gov.au/2019-20/download/overview.pdf"
+  }
+ ],
+ "series": {
+  "kyoto2020Emissions": {
+   "title": "Emissions on the 2020 target's basis (Kyoto accounting)",
+   "unit": "Mt",
+   "freq": "FY",
+   "decimals": 0,
+   "source": "Department of Industry, Science, Energy and Resources (now DCCEEW), Quarterly Update of Australia's National Greenhouse Gas Inventory: June 2020, Special Topic 1 (Figure ST1 data and Table ST1)",
+   "url": "https://www.dcceew.gov.au/sites/default/files/documents/nggi-quarterly-update-june-2020-data-sources.xlsx",
+   "notes": "Annual national emissions under Kyoto Protocol categories (the basis of the 2020 target; land use is counted differently from the Paris inventory used for the 2030 target), Mt CO2-e, rounded to whole Mt as published; date = 30 June ending the year. The same table gives the target's budget trajectory: 617, 602, 588, 573, 559, 544, 530 and 515 Mt for 2013 to 2020, summing to the 4,529 Mt budget; cumulative emissions 2013-20 were 4,213 Mt, an overachievement of 316 Mt (459 Mt with carry-over from 2008-12). Report PDF: https://www.dcceew.gov.au/sites/default/files/documents/nggi-quarterly-update-june-2020.pdf. These were preliminary; the Clean Energy Regulator completed Australia's final Kyoto (second commitment period) accounting in September 2023 (https://cer.gov.au/news-and-media/news/2023/september/australia-meets-its-target-second-commitment-period-kyoto-protocol).",
+   "points": [
+    [
+     "2013-06-30",
+     535
+    ],
+    [
+     "2014-06-30",
+     533
+    ],
+    [
+     "2015-06-30",
+     527
+    ],
+    [
+     "2016-06-30",
+     519
+    ],
+    [
+     "2017-06-30",
+     522
+    ],
+    [
+     "2018-06-30",
+     533
+    ],
+    [
+     "2019-06-30",
+     530
+    ],
+    [
+     "2020-06-30",
+     513
+    ]
+   ]
+  },
+  "emissionsVs2005": {
+   "title": "Emissions vs 2005",
+   "unit": "%",
+   "freq": "Q",
+   "decimals": 1,
+   "source": "DCCEEW, Quarterly Update of Australia's National Greenhouse Gas Inventory: June 2026 (data sources workbook, Data Table 1A)",
+   "url": "https://www.dcceew.gov.au/sites/default/files/documents/nggi-quarterly-update-june-2026-data-sources.xlsx",
+   "notes": "National Inventory Total incl. LULUCF (Paris Agreement basis, the basis of the 43% 2030 target). Each point = emissions for the year to the end of that quarter (sum of four quarters of actual, unadjusted emissions, Data Table 1A) as % change from the year to June 2005 (607.7 Mt CO2-e). Checks against the published headline: year to June 2026 = 453.9 Mt, 25.3% below 2005 (https://www.dcceew.gov.au/climate-change/publications/national-greenhouse-gas-inventory-quarterly-update-June-2026). The 2026-09-30 point (453.2 Mt, -25.4%) is DCCEEW's preliminary September 2026 estimate. The whole history is re-estimated in each quarterly update (mainly LULUCF), so the full series should be replaced from the latest workbook rather than appended.",
+   "points": [
+    [
+     "2009-03-31",
+     1.0
+    ],
+    [
+     "2009-06-30",
+     0.6
+    ],
+    [
+     "2009-09-30",
+     0.2
+    ],
+    [
+     "2009-12-31",
+     0.2
+    ],
+    [
+     "2010-03-31",
+     0.5
+    ],
+    [
+     "2010-06-30",
+     0.8
+    ],
+    [
+     "2010-09-30",
+     -0.3
+    ],
+    [
+     "2010-12-31",
+     -1.5
+    ],
+    [
+     "2011-03-31",
+     -2.8
+    ],
+    [
+     "2011-06-30",
+     -4.3
+    ],
+    [
+     "2011-09-30",
+     -5.2
+    ],
+    [
+     "2011-12-31",
+     -6.1
+    ],
+    [
+     "2012-03-31",
+     -7.0
+    ],
+    [
+     "2012-06-30",
+     -8.4
+    ],
+    [
+     "2012-09-30",
+     -8.7
+    ],
+    [
+     "2012-12-31",
+     -8.4
+    ],
+    [
+     "2013-03-31",
+     -8.5
+    ],
+    [
+     "2013-06-30",
+     -7.9
+    ],
+    [
+     "2013-09-30",
+     -8.8
+    ],
+    [
+     "2013-12-31",
+     -9.5
+    ],
+    [
+     "2014-03-31",
+     -9.9
+    ],
+    [
+     "2014-06-30",
+     -11.0
+    ],
+    [
+     "2014-09-30",
+     -10.9
+    ],
+    [
+     "2014-12-31",
+     -11.3
+    ],
+    [
+     "2015-03-31",
+     -11.7
+    ],
+    [
+     "2015-06-30",
+     -11.6
+    ],
+    [
+     "2015-09-30",
+     -13.4
+    ],
+    [
+     "2015-12-31",
+     -14.9
+    ],
+    [
+     "2016-03-31",
+     -16.5
+    ],
+    [
+     "2016-06-30",
+     -18.6
+    ],
+    [
+     "2016-09-30",
+     -17.2
+    ],
+    [
+     "2016-12-31",
+     -15.8
+    ],
+    [
+     "2017-03-31",
+     -14.1
+    ],
+    [
+     "2017-06-30",
+     -12.2
+    ],
+    [
+     "2017-09-30",
+     -13.1
+    ],
+    [
+     "2017-12-31",
+     -14.2
+    ],
+    [
+     "2018-03-31",
+     -15.6
+    ],
+    [
+     "2018-06-30",
+     -16.9
+    ],
+    [
+     "2018-09-30",
+     -17.3
+    ],
+    [
+     "2018-12-31",
+     -17.7
+    ],
+    [
+     "2019-03-31",
+     -18.2
+    ],
+    [
+     "2019-06-30",
+     -18.9
+    ],
+    [
+     "2019-09-30",
+     -19.5
+    ],
+    [
+     "2019-12-31",
+     -19.8
+    ],
+    [
+     "2020-03-31",
+     -20.1
+    ],
+    [
+     "2020-06-30",
+     -21.6
+    ],
+    [
+     "2020-09-30",
+     -23.6
+    ],
+    [
+     "2020-12-31",
+     -25.6
+    ],
+    [
+     "2021-03-31",
+     -27.5
+    ],
+    [
+     "2021-06-30",
+     -27.5
+    ],
+    [
+     "2021-09-30",
+     -27.2
+    ],
+    [
+     "2021-12-31",
+     -27.0
+    ],
+    [
+     "2022-03-31",
+     -26.8
+    ],
+    [
+     "2022-06-30",
+     -27.0
+    ],
+    [
+     "2022-09-30",
+     -24.9
+    ],
+    [
+     "2022-12-31",
+     -23.5
+    ],
+    [
+     "2023-03-31",
+     -21.9
+    ],
+    [
+     "2023-06-30",
+     -20.2
+    ],
+    [
+     "2023-09-30",
+     -21.6
+    ],
+    [
+     "2023-12-31",
+     -22.4
+    ],
+    [
+     "2024-03-31",
+     -22.7
+    ],
+    [
+     "2024-06-30",
+     -23.3
+    ],
+    [
+     "2024-09-30",
+     -23.0
+    ],
+    [
+     "2024-12-31",
+     -23.0
+    ],
+    [
+     "2025-03-31",
+     -23.9
+    ],
+    [
+     "2025-06-30",
+     -24.3
+    ],
+    [
+     "2025-09-30",
+     -24.5
+    ],
+    [
+     "2025-12-31",
+     -24.7
+    ],
+    [
+     "2026-03-31",
+     -24.9
+    ],
+    [
+     "2026-06-30",
+     -25.3
+    ],
+    [
+     "2026-09-30",
+     -25.4
+    ]
+   ]
+  }
+ }
+}

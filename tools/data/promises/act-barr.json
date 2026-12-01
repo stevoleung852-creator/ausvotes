@@ -1,0 +1,597 @@
+{
+ "_about": "Measurable promises and targets of the Barr ACT Labor government (from 2014), checked against official figures. Each promise cites where it was made; each figure its official source.",
+ "id": "act-barr",
+ "place": "act",
+ "government": "Barr",
+ "party": "ALP",
+ "from": "2014-12-11",
+ "to": null,
+ "promises": [
+  {
+   "id": "act-renewable-100-2020",
+   "title": "100% renewable electricity by 2020",
+   "wording": "(paraphrase) Lift the ACT's legislated renewable electricity target from 90% to 100% of electricity used, to be met from 1 January 2020.",
+   "made": "2016-04-29",
+   "election": null,
+   "deadline": "2020-06-30",
+   "category": "Energy",
+   "measure": {
+    "series": "actRenewableShare",
+    "kind": "level",
+    "start": "2016-04-29",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Target set in government (announced by Environment Minister Simon Corbell in April 2016, bringing the 100% goal forward from 2025) and legislated under the Climate Change and Greenhouse Gas Reduction Act 2010, with effect from 1 January 2020. Progress is reported by financial year, so the 2019-20 year is used as the test; the independent inventory says the target was met by the legislated date and has been kept since. The ACT meets it on a net basis: it contracts large wind and solar farms (mostly outside the ACT) and surrenders renewable certificates to cover any residual grid electricity, rather than every electron used in Canberra being renewable. Pre-2019-20 shares come from ministerial statements to the Assembly and mix supply and generation measures."
+   },
+   "source": "ACT Greenhouse Gas Inventory 2024-25 (independent report tabled by the Minister for Climate Change, December 2025), section 4 Renewable Energy Target",
+   "sourceUrl": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/2998798/List_ACT-Greenhouse-Gas-Inventory-Report-for-2024-25.pdf"
+  },
+  {
+   "id": "act-emissions-2025",
+   "title": "Emissions 50-60% below 1990 by mid-2025",
+   "wording": "Reduce GHG emissions from 1989-90 levels by... 50 to 60% by 2025 (interim target, ACT inventory).",
+   "made": "2018-08-06",
+   "election": null,
+   "deadline": "2025-06-30",
+   "category": "Climate",
+   "measure": {
+    "series": "actEmissionsVs1990",
+    "kind": "level",
+    "start": "2018-08-06",
+    "target": -50,
+    "unit": "%",
+    "direction": "atMost",
+    "scale": 1,
+    "base": 0,
+    "field": null,
+    "note": "Interim target set in government by the Climate Change and Greenhouse Gas Reduction (Interim Targets) Determination 2018 (target 50-60% below 1989-90 by 30 June 2025); the low end (50%) is used. The independent 2024-25 inventory finds emissions 46.9% below 1989-90 and says the ACT 'has not met' the 2025 target, partly because of a revised method for refrigerant gases and restated land-use figures that raised emissions across the series. The previous (2023-24) inventory, on the old method, had shown 50.4% below 1990, so the verdict depends on these revisions. The ACT's earlier 2020 target (40% below 1990, set in 2010 before this government) was met."
+   },
+   "source": "Climate Change and Greenhouse Gas Reduction (Interim Targets) Determination 2018 (DI2018-215), ACT Legislation Register",
+   "sourceUrl": "https://www.legislation.act.gov.au/di/2018-215/"
+  },
+  {
+   "id": "act-emissions-2030",
+   "title": "Emissions 65-75% below 1990 by mid-2030",
+   "wording": "Reduce GHG emissions from 1989-90 levels by... 65 to 75% by 2030 (interim target, ACT inventory).",
+   "made": "2018-08-06",
+   "election": null,
+   "deadline": "2030-06-30",
+   "category": "Climate",
+   "measure": {
+    "series": "actEmissionsVs1990",
+    "kind": "level",
+    "start": "2018-08-06",
+    "target": -65,
+    "unit": "%",
+    "direction": "atMost",
+    "scale": 1,
+    "base": 0,
+    "field": null,
+    "note": "Interim target set by the same 2018 determination (65-75% below 1989-90 by 30 June 2030); the low end (65%) is used. The principal legislated target is net zero by 30 June 2045. Emissions have been roughly flat at 43-47% below 1990 since electricity went 100% renewable in 2019-20; further cuts depend on gas and transport. Inventory figures are restated each year when methods change."
+   },
+   "source": "Climate Change and Greenhouse Gas Reduction (Interim Targets) Determination 2018 (DI2018-215), ACT Legislation Register",
+   "sourceUrl": "https://www.legislation.act.gov.au/di/2018-215/"
+  },
+  {
+   "id": "act-surplus-2018-19",
+   "title": "Budget back in surplus in 2018-19",
+   "wording": "...until 2018-19 when the budget is expected to return to surplus (2015-16 Budget Outlook).",
+   "made": "2015-06-02",
+   "election": null,
+   "deadline": "2019-06-30",
+   "category": "Budget",
+   "measure": {
+    "series": "actHnob",
+    "kind": "level",
+    "start": "2015-06-30",
+    "target": 0,
+    "unit": "$m",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Target set in Barr's first budget as Chief Minister (2015-16), which forecast a headline net operating balance surplus of $50.3m in 2018-19. The budget did reach a small surplus a year early (2017-18, $80.8m), but 2018-19 ended in a $118.6m deficit on the figures as now published in the 2026-27 Budget Outlook history table. The headline net operating balance is the ACT's own measure: the UPF net operating balance with superannuation returns smoothed."
+   },
+   "source": "ACT Budget 2015-16, Budget Paper 3 (Budget Outlook), Introduction / Budget Strategy",
+   "sourceUrl": "https://www.treasury.act.gov.au/budget/previous-act-budgets/budget-2015-2016/budget-paper-3/budget-outlook-introduction"
+  },
+  {
+   "id": "act-surplus-2027-28",
+   "title": "Budget back in surplus in 2027-28",
+   "wording": "The steps taken... see the HNOB returning to surplus by 2027-28 (2025-26 Budget Outlook).",
+   "made": "2025-06-24",
+   "election": null,
+   "deadline": "2028-06-30",
+   "category": "Budget",
+   "measure": {
+    "series": "actHnob",
+    "kind": "level",
+    "start": "2025-06-30",
+    "target": 0,
+    "unit": "$m",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "Target set in government in the 2025-26 Budget (forecast surplus of about $48m in 2027-28). One year later the 2026-27 Budget Outlook forecasts a $20.9m deficit in 2027-28 and the first surplus ($244.2m) in 2028-29, so on the government's own numbers it is now running a year late. The 2025-26 figure is the interim (unaudited) outcome from the June Quarter 2026 report."
+   },
+   "source": "ACT Budget 2025-26, Budget Outlook (Budget Paper 3), Chief Minister and Treasurer's overview",
+   "sourceUrl": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0011/2869580/2025-26-Budget-Outlook.pdf"
+  },
+  {
+   "id": "act-public-housing-13200",
+   "title": "13,200 public housing homes by end of 2030",
+   "wording": "Grow the Territory's public housing portfolio to 13,200 homes by the end of 2030.",
+   "made": "2024-10-04",
+   "election": 2024,
+   "deadline": "2030-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "actPublicHousing",
+    "kind": "level",
+    "start": "2024-06-30",
+    "target": 13200,
+    "unit": "homes",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "ACT Labor 2024 election commitment (about 1,000 more public homes on top of existing programs), restated in the 2026-27 Budget. Measured with the Productivity Commission/AIHW count of public housing dwellings at 30 June (owned or leased and managed by Housing ACT). The government's own 'portfolio' count is higher (reported at about 12,000 in mid-2026) and is not published as a regular series, so the gap on this measure looks larger than the government's. Separate from Labor's wider pledge of 5,000 public, community and affordable rental homes by 2030, which has no single official count and is left out."
+   },
+   "source": "ACT Government media release, ACT Budget 2026-27: Starting a new, generational investment in homes for Canberrans (5 June 2026)",
+   "sourceUrl": "https://www.cmtedd.act.gov.au/open_government/inform/act_government_media_releases/barr/2026/act-budget-2026-27-starting-a-new,-generational-investment-in-homes-for-canberrans"
+  },
+  {
+   "id": "act-elective-surgery-60k",
+   "title": "60,000 elective surgeries in 2020-24",
+   "wording": "We did commit at the last election to 60,000 elective surgeries over the four years of this term (Health Minister, Hansard).",
+   "made": "2020-09-17",
+   "election": 2020,
+   "deadline": "2024-06-30",
+   "category": "Health",
+   "measure": {
+    "series": "actElectiveSurgery",
+    "kind": "cumulative",
+    "start": "2020-07-01",
+    "target": 60000,
+    "unit": "surgeries",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": 0,
+    "field": null,
+    "note": "2020 election commitment ($31.4m, about 6,000 more than the previous four years), also in the Labor-Greens governing agreement. Counted over the four financial years 2020-21 to 2023-24 as patients removed from ACT public elective surgery waiting lists after admission for surgery (Report on Government Services). Total 57,000. Shifting the window a year later (2021-22 to 2024-25) gives 58,217, still short. The government's own counts can differ slightly (e.g. 16,800 estimated for 2024-25 in the budget papers versus 16,565 here)."
+   },
+   "source": "ACT Legislative Assembly Hansard, 9 November 2021, Question time (Ms Stephen-Smith)",
+   "sourceUrl": "https://hansard.act.gov.au/hansard/10th-assembly/2021/HTML/week11/3140.htm"
+  },
+  {
+   "id": "act-teachers-400",
+   "title": "400 more teachers and support staff by 2024",
+   "wording": "We will employ 400 new teachers and support staff, and new teacher librarians (Assembly, 3 November 2020).",
+   "made": "2020-09-20",
+   "election": 2020,
+   "deadline": "2024-10-19",
+   "category": "Education",
+   "measure": {
+    "series": "actSchoolStaffFte",
+    "kind": "change",
+    "start": "2020-08-01",
+    "target": 400,
+    "unit": "FTE staff",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "2020 election commitment (more than 400 teachers and support staff, including 25 teacher librarians, over the term). Measured as the change in full-time-equivalent in-school staff in ACT government schools from the August 2020 schools census to August 2024 (ABS Schools): teaching, specialist support and administrative/clerical staff including teacher aides; building and maintenance staff are excluded. On this measure staff rose by about 537 FTE. Teaching staff alone rose by only about 113 FTE (3,431 to 3,543), so most of the growth was in support roles; enrolment growth over the period also needed extra staff."
+   },
+   "source": "ACT Legislative Assembly Hansard, 3 November 2020 (speech on the new Labor-Greens government)",
+   "sourceUrl": "https://hansard.act.gov.au/hansard/10th-assembly/2020/HTML/week01/6.htm"
+  },
+  {
+   "id": "act-ed-4hr-81",
+   "title": "81% of ED patients out within 4 hours",
+   "wording": "Percentage of emergency department presentations whose length of stay... is four hours or less: target 81% (budget accountability indicator).",
+   "made": "2024-06-25",
+   "election": null,
+   "deadline": "2026-06-30",
+   "category": "Health",
+   "measure": {
+    "series": "actEd4hr",
+    "kind": "every",
+    "start": "2024-07-01",
+    "target": 81,
+    "unit": "%",
+    "direction": "atLeast",
+    "scale": 1,
+    "base": null,
+    "field": null,
+    "note": "A performance target set in government in the Canberra Health Services budget statements (81% for 2024-25 and again for 2025-26), not an election promise. Measured with the national figure for all ACT public hospital emergency departments (Report on Government Services, from AIHW). 2024-25: 60.8%. The 2026-27 budget papers give an estimated outcome of 57% for 2025-26 (not yet in the official series). The ACT last came close in 2016-17 (73%)."
+   },
+   "source": "ACT Budget 2025-26, Budget Statements C (Canberra Health Services), Table 16 Accountability Indicators Output 1.1",
+   "sourceUrl": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0008/2869838/2025-26-Budget-Statement-C.pdf"
+  }
+ ],
+ "series": {
+  "actHnob": {
+   "title": "ACT headline net operating balance",
+   "unit": "$m",
+   "freq": "FY",
+   "decimals": 1,
+   "source": "ACT Treasury, 2026-27 Budget Outlook (Budget Paper 3), Appendix F Table F.1 General Government Sector - Key Aggregates History; June Quarter 2026 Consolidated Financial Report",
+   "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf",
+   "notes": "General government sector headline net operating balance ($m) by financial year, date = 30 June. 2008-09 to 2024-25 are actual outcomes as published in Table F.1 of the 2026-27 Budget Outlook (restated history). 2025-26 is the interim (unaudited) outcome of -$556.6m from the June Quarter 2026 Consolidated Financial Report (https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3114507/June-Quarter-2026-Consolidated-Financial-Report.pdf), Table 1.1.1; the 2026-27 Budget's estimated outcome was -$501.7m. Replace with the audited figure from the 2025-26 Consolidated Annual Financial Statements when updating.",
+   "points": [
+    [
+     "2009-06-30",
+     -26.5
+    ],
+    [
+     "2010-06-30",
+     147.9
+    ],
+    [
+     "2011-06-30",
+     22.9
+    ],
+    [
+     "2012-06-30",
+     43.8
+    ],
+    [
+     "2013-06-30",
+     -273.8
+    ],
+    [
+     "2014-06-30",
+     -187.8
+    ],
+    [
+     "2015-06-30",
+     -479.3
+    ],
+    [
+     "2016-06-30",
+     -173.7
+    ],
+    [
+     "2017-06-30",
+     -26.7
+    ],
+    [
+     "2018-06-30",
+     80.8
+    ],
+    [
+     "2019-06-30",
+     -118.6
+    ],
+    [
+     "2020-06-30",
+     -681.1
+    ],
+    [
+     "2021-06-30",
+     -373.2
+    ],
+    [
+     "2022-06-30",
+     -537.2
+    ],
+    [
+     "2023-06-30",
+     -602.6
+    ],
+    [
+     "2024-06-30",
+     -814.6
+    ],
+    [
+     "2025-06-30",
+     -1131.1
+    ],
+    [
+     "2026-06-30",
+     -556.6
+    ]
+   ]
+  },
+  "actEmissionsVs1990": {
+   "title": "ACT emissions vs 1990",
+   "unit": "%",
+   "freq": "FY",
+   "decimals": 1,
+   "source": "ACT Greenhouse Gas Inventory 2024-25 (independent report for the City and Environment Directorate, tabled December 2025), Table 15",
+   "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/2998798/List_ACT-Greenhouse-Gas-Inventory-Report-for-2024-25.pdf",
+   "notes": "Net ACT greenhouse gas emissions (incl. land use) for each financial year as % change from 1989-90 (3,124 kt CO2-e), date = 30 June. All points are from the 2024-25 inventory, which restated the whole series (new refrigerant-gas method, revised land use); the 1990 base point is 0 by definition. Earlier inventories on the old basis (e.g. 2023-24: -50.4% for 2023-24) are not comparable. Years 2012-13 to 2017-18 are not given on the new basis and are omitted.",
+   "points": [
+    [
+     "1990-06-30",
+     0.0
+    ],
+    [
+     "2019-06-30",
+     20.4
+    ],
+    [
+     "2020-06-30",
+     -46.8
+    ],
+    [
+     "2021-06-30",
+     -46.7
+    ],
+    [
+     "2022-06-30",
+     -45.4
+    ],
+    [
+     "2023-06-30",
+     -42.6
+    ],
+    [
+     "2024-06-30",
+     -46.1
+    ],
+    [
+     "2025-06-30",
+     -46.9
+    ]
+   ]
+  },
+  "actRenewableShare": {
+   "title": "ACT renewable electricity share",
+   "unit": "%",
+   "freq": "FY",
+   "decimals": 1,
+   "source": "ACT Greenhouse Gas Inventory reports 2023-24 and 2024-25 (renewable energy target sections); ACT Legislative Assembly Hansard ministerial statements, 30 November 2017 and 14 February 2019",
+   "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/2998798/List_ACT-Greenhouse-Gas-Inventory-Report-for-2024-25.pdf",
+   "notes": "Share of ACT electricity use covered by renewable sources, by financial year (date = 30 June). 2019-20 to 2024-25 = 100%: the inventories state the 100% target was reached in 2019-20 and maintained each year since (2024-25 Table 3: residual electricity 0 GWh). 2015-16 (20.8%) and 2016-17 (32.3%) are from a ministerial statement (renewable electricity supply), https://www.hansard.act.gov.au/hansard/9th-assembly/2017/HTML/week14/5435.htm. 2017-18 (49%) is from Minister Rattenbury, which refers to renewable electricity generation, https://hansard.act.gov.au/hansard/9th-assembly/2019/HTML/week01/265.htm, so bases differ slightly. No official 2018-19 share was found; it is omitted.",
+   "points": [
+    [
+     "2016-06-30",
+     20.8
+    ],
+    [
+     "2017-06-30",
+     32.3
+    ],
+    [
+     "2018-06-30",
+     49.0
+    ],
+    [
+     "2020-06-30",
+     100.0
+    ],
+    [
+     "2021-06-30",
+     100.0
+    ],
+    [
+     "2022-06-30",
+     100.0
+    ],
+    [
+     "2023-06-30",
+     100.0
+    ],
+    [
+     "2024-06-30",
+     100.0
+    ],
+    [
+     "2025-06-30",
+     100.0
+    ]
+   ]
+  },
+  "actPublicHousing": {
+   "title": "ACT public housing dwellings",
+   "unit": "homes",
+   "freq": "FY",
+   "decimals": 0,
+   "source": "Productivity Commission, Report on Government Services 2026, Part G Section 18 Housing, Table 18A.3 (AIHW National Housing Assistance Data Repository)",
+   "url": "https://assets.pc.gov.au/2026-06/rogs-202606-partg-section18-housing-data-tables_0.xlsx",
+   "notes": "Public housing dwellings owned and/or managed by Housing ACT at 30 June (date = 30 June). Excludes community housing. ROGS notes the 2019 dip reflects dwellings under redevelopment in the Public Housing Renewal Program. Next update: ROGS 2027 (30 June 2026 figure).",
+   "points": [
+    [
+     "2016-06-30",
+     10917
+    ],
+    [
+     "2017-06-30",
+     11077
+    ],
+    [
+     "2018-06-30",
+     11181
+    ],
+    [
+     "2019-06-30",
+     10955
+    ],
+    [
+     "2020-06-30",
+     10985
+    ],
+    [
+     "2021-06-30",
+     10859
+    ],
+    [
+     "2022-06-30",
+     10744
+    ],
+    [
+     "2023-06-30",
+     10827
+    ],
+    [
+     "2024-06-30",
+     10952
+    ],
+    [
+     "2025-06-30",
+     11097
+    ]
+   ]
+  },
+  "actElectiveSurgery": {
+   "title": "ACT elective surgery admissions",
+   "unit": "surgeries",
+   "freq": "FY",
+   "decimals": 0,
+   "source": "Productivity Commission, Report on Government Services 2026, Part E Section 12 Public hospitals, Table 12A.36 (removals following admission for surgery), from AIHW",
+   "url": "https://assets.pc.gov.au/2026-01/rogs-2026-parte-section12-public-hospitals-dataset_0.csv",
+   "notes": "Patients removed from ACT public hospital elective surgery waiting lists following admission for surgery, by financial year (date = 30 June). 2015-16 not available for the ACT.",
+   "points": [
+    [
+     "2017-06-30",
+     12826
+    ],
+    [
+     "2018-06-30",
+     13340
+    ],
+    [
+     "2019-06-30",
+     14017
+    ],
+    [
+     "2020-06-30",
+     12885
+    ],
+    [
+     "2021-06-30",
+     15348
+    ],
+    [
+     "2022-06-30",
+     14033
+    ],
+    [
+     "2023-06-30",
+     12640
+    ],
+    [
+     "2024-06-30",
+     14979
+    ],
+    [
+     "2025-06-30",
+     16565
+    ]
+   ]
+  },
+  "actEd4hr": {
+   "title": "ACT ED patients out within 4 hours",
+   "unit": "%",
+   "freq": "FY",
+   "decimals": 1,
+   "source": "Productivity Commission, Report on Government Services 2026, Part E Section 12 Public hospitals, Table 12A.18 (ED stay length within four hours), from AIHW",
+   "url": "https://assets.pc.gov.au/2026-01/rogs-2026-parte-section12-public-hospitals-dataset_0.csv",
+   "notes": "Share of all ACT public hospital emergency department presentations with a length of stay of four hours or less, by financial year (date = 30 June). 2015-16 not available for the ACT. 2024-25: 101,828 of 167,603 presentations.",
+   "points": [
+    [
+     "2017-06-30",
+     73.0
+    ],
+    [
+     "2018-06-30",
+     64.0
+    ],
+    [
+     "2019-06-30",
+     59.5
+    ],
+    [
+     "2020-06-30",
+     57.6
+    ],
+    [
+     "2021-06-30",
+     57.0
+    ],
+    [
+     "2022-06-30",
+     52.4
+    ],
+    [
+     "2023-06-30",
+     47.9
+    ],
+    [
+     "2024-06-30",
+     56.2
+    ],
+    [
+     "2025-06-30",
+     60.8
+    ]
+   ]
+  },
+  "actSchoolStaffFte": {
+   "title": "ACT public school staff (FTE)",
+   "unit": "FTE staff",
+   "freq": "Y",
+   "decimals": 1,
+   "source": "ABS, Schools 2025, Table 51a Full-time equivalent (FTE) in-school staff, 2006-2025 (data table)",
+   "url": "https://www.abs.gov.au/statistics/people/education/schools/2025/Table%2051a%20Full-time%20equivalent%20%28FTE%29%20in-school%20staff%2C%202006-2025.xlsx",
+   "notes": "ACT government schools, in-school staff FTE at the August schools census (date = 1 August): teaching staff + specialist support staff + administrative and clerical staff (incl. teacher aides and assistants); building operations and maintenance staff excluded. Summed by hand from the data table (male + female, primary + secondary). Teaching staff alone: 2020 3,430.6; 2024 3,543.3; 2025 3,635.3.",
+   "points": [
+    [
+     "2014-08-01",
+     3811.4
+    ],
+    [
+     "2015-08-01",
+     3845.3
+    ],
+    [
+     "2016-08-01",
+     4008.6
+    ],
+    [
+     "2017-08-01",
+     4130.9
+    ],
+    [
+     "2018-08-01",
+     4200.3
+    ],
+    [
+     "2019-08-01",
+     4492.8
+    ],
+    [
+     "2020-08-01",
+     4680.7
+    ],
+    [
+     "2021-08-01",
+     4759.6
+    ],
+    [
+     "2022-08-01",
+     4870.5
+    ],
+    [
+     "2023-08-01",
+     5028.7
+    ],
+    [
+     "2024-08-01",
+     5217.3
+    ],
+    [
+     "2025-08-01",
+     5398.5
+    ]
+   ]
+  }
+ }
+}

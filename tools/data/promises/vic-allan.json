@@ -1,0 +1,630 @@
+{
+  "_about": "Measurable commitments and targets carried by the Victorian Labor government of Jacinta Allan, and briefly Ben Carroll (September 2023 to November 2026), checked against official figures to the end of its term. Several were first set by the Andrews government and kept by Allan's. Built by hand; each promise cites where it was made, each figure its official source.",
+  "id": "vic-allan",
+  "place": "vic",
+  "government": "Allan–Carroll",
+  "party": "ALP",
+  "from": "2023-09-27",
+  "to": "2026-11-30",
+  "promises": [
+    {
+      "id": "vic-homes-800k",
+      "title": "800,000 new homes in the decade to 2034",
+      "wording": "We're setting a bold target to build 800,000 homes in Victoria over the next decade. (Victoria's Housing Statement, The decade ahead 2024-2034)",
+      "made": "2023-09-20",
+      "election": null,
+      "deadline": "2033-12-31",
+      "category": "Housing",
+      "measure": {
+        "series": "vicCompletions",
+        "kind": "cumulative",
+        "start": "2024-01-01",
+        "target": 800000,
+        "unit": "homes",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Released by the Andrews government a week before Jacinta Allan became Premier; the Allan government kept it as its central housing target ('around 80,000 a year'). The Housing Statement covers 2024-2034, so homes are counted from 1 January 2024 to the end of 2033. Counts ABS dwelling completions in Victoria (gross, not net of demolitions). Victoria has completed roughly 55,000-60,000 homes a year since 2024. The Wilson government said it would scrap Labor's 70/30 split of where homes go; whether it keeps the 800,000 figure is a matter for its own file."
+      },
+      "source": "Victorian Government, Victoria's Housing Statement: The decade ahead 2024-2034 (September 2023)",
+      "sourceUrl": "https://vic.gov.au/sites/default/files/2023-09/DTP0424_Housing_Statement_v6_FA_WEB.pdf"
+    },
+    {
+      "id": "vic-renewables-40-2025",
+      "title": "40% renewable electricity by 2025",
+      "wording": "Victoria's renewable energy targets legislated in the Renewable Energy (Jobs and Investment) Act 2017 (Vic) are: ... 40% by 2025. (DEECA)",
+      "made": "2023-09-27",
+      "election": null,
+      "deadline": "2025-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "vicRenewableShare",
+        "kind": "level",
+        "start": "2023-09-27",
+        "target": 40,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A target legislated by the Andrews government (Victorian Renewable Energy Target) that fell due under the Allan government, which carried it. Measured as renewable share of electricity generated in Victoria in the calendar year (incl. rooftop solar), from the Australian Energy Statistics. The 2025 figure (46.0%) is DCCEEW's estimate and may be revised. DEECA's own VRET progress report put 2024-25 at 42.4% of generation, and DEECA lists the 40% target as achieved. Shown from the date Allan took office."
+      },
+      "source": "Victorian Department of Energy, Environment and Climate Action, Victorian renewable energy and storage targets",
+      "sourceUrl": "https://www.energy.vic.gov.au/renewable-energy/victorian-renewable-energy-and-storage-targets"
+    },
+    {
+      "id": "vic-renewables-95-2035",
+      "title": "95% renewable electricity by 2035",
+      "wording": "Victoria's renewable energy targets ... are: ... 65% by 2030, 95% by 2035. Our 2030 and 2035 ... targets were legislated in March 2024. (DEECA)",
+      "made": "2022-10-20",
+      "election": 2022,
+      "deadline": "2035-12-31",
+      "category": "Energy",
+      "measure": {
+        "series": "vicRenewableShare",
+        "kind": "level",
+        "start": "2023-09-27",
+        "target": 95,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Taken to the 2022 election (raising the VRET to 65% by 2030 and 95% by 2035) and legislated by the Allan government in March 2024. Measured as renewable share of electricity generated in Victoria in the calendar year (AES, DCCEEW; 2025 is an estimate). Progress is judged from the year before Allan took office. The interim 65% by 2030 target is on the same path. Announced about a month before the 2022 election (around 20 October 2022)."
+      },
+      "source": "Victorian Department of Energy, Environment and Climate Action, Victorian renewable energy and storage targets",
+      "sourceUrl": "https://www.energy.vic.gov.au/renewable-energy/victorian-renewable-energy-and-storage-targets"
+    },
+    {
+      "id": "vic-emissions-75-2035",
+      "title": "Emissions 75-80% below 2005 levels by 2035",
+      "wording": "The Victorian Government has legislated interim targets ... 45-50% by 2030, 75-80% by 2035. Victoria's targets are all reductions below 2005 emissions levels. (DEECA)",
+      "made": "2022-10-20",
+      "election": 2022,
+      "deadline": "2035-06-30",
+      "category": "Climate",
+      "measure": {
+        "series": "vicEmissionsVs2005",
+        "kind": "level",
+        "start": "2023-09-27",
+        "target": -75,
+        "unit": "%",
+        "direction": "atMost",
+        "scale": 1,
+        "base": 0,
+        "field": null,
+        "note": "Announced with the 95% renewables target about a month before the 2022 election and formally confirmed in May 2023, four months before Allan became Premier; her government kept it. The test uses the less demanding end of the range (75%). Measured with the Australian Government's State and Territory Greenhouse Gas Inventories: net emissions including land use (LULUCF), financial years, % change from 2004-05. Victoria's emissions were 28.5% below 2004-05 in 2023-24, a little less of a cut than in 2022-23 (30.7%), largely because the land-sector sink shrank. The 2025 interim target (28-33%) will be checkable when 2024-25 data come out around mid-2027. Progress is counted from 2005 (as for the federal target), so cuts made before the promise count towards it. Measured since Allan took office, emissions have edged up rather than down."
+      },
+      "source": "Victorian Department of Energy, Environment and Climate Action, Reducing Victoria's emissions",
+      "sourceUrl": "https://www.climatechange.vic.gov.au/reducing-victorias-emissions"
+    },
+    {
+      "id": "vic-surplus-2025-26",
+      "title": "Operating surplus in 2025-26",
+      "wording": "The Budget delivers an operating surplus in the budget year. (Victorian Budget 2025-26, 'A responsible Budget')",
+      "made": "2025-05-20",
+      "election": null,
+      "deadline": "2026-06-30",
+      "category": "Budget",
+      "measure": {
+        "series": "vicBudgetResult",
+        "kind": "level",
+        "start": "2025-05-20",
+        "target": 0,
+        "unit": "$bn",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "General government net result from transactions (net operating balance), the government's operating surplus measure. Step 3 of the Labor government's fiscal strategy; the 2025-26 Budget forecast a surplus of about $600 million. The audited 2025-26 result was a $2.4 billion surplus, the first since 2018-19 (2025-26 Financial Report), helped by higher Commonwealth grants and GST. Net debt kept rising, to $160.7 billion (24.0% of GSP)."
+      },
+      "source": "Victorian Budget 2025-26, A responsible Budget",
+      "sourceUrl": "https://www.2025.budget.vic.gov.au/a-responsible-budget"
+    },
+    {
+      "id": "vic-surgery-240k-2024",
+      "title": "240,000 planned surgeries a year by 2024",
+      "wording": "Building up to a total of 240,000 surgeries annually by 2024. (Victorian Budget 2022-23, COVID Catch-Up Plan)",
+      "made": "2022-04-03",
+      "election": 2022,
+      "deadline": "2024-06-30",
+      "category": "Health",
+      "measure": {
+        "series": "vicPlannedSurgery",
+        "kind": "level",
+        "start": "2022-04-03",
+        "target": 240000,
+        "unit": "surgeries",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Andrews-government COVID Catch-Up Plan ($1.5 billion), taken to the 2022 election; its June 2024 deadline fell under the Allan government. The Victorian Auditor-General found 209,925 planned surgeries were delivered in 2023-24, 13% short of the 240,000 target, mainly because fewer public patients were treated in private hospitals than planned; the target for 2024-25 was then lowered. Activity has kept rising since (about 218,000 in 2025-26) but remains below 240,000."
+      },
+      "source": "Victorian Budget 2022-23, COVID Catch-Up Plan",
+      "sourceUrl": "https://www.2022.budget.vic.gov.au/covid-catch"
+    },
+    {
+      "id": "vic-ambulance-85",
+      "title": "85% of Code 1 emergencies reached within 15 minutes",
+      "wording": "Respond to Code 1 incidents within 15 minutes for 85% of incidents state-wide. (Ambulance Victoria performance target)",
+      "made": "2023-09-27",
+      "election": null,
+      "deadline": "2026-09-30",
+      "category": "Health",
+      "measure": {
+        "series": "avCode1Within15",
+        "kind": "every",
+        "start": "2023-09-27",
+        "target": 85,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "A standing Victorian Government performance target (Budget Paper 3 and Ambulance Victoria's Statement of Priorities), restated in every quarterly Ambulance Victoria report; not new to the Allan government, but it applied for all of its term. Tested as: met in every quarter from when Allan took office to the last full quarter before the government ended (September 2026). The statewide figure ranged from 61% to 68% over that time; it last met 85% before the pandemic."
+      },
+      "source": "Ambulance Victoria, Our performance (quarterly response time reports)",
+      "sourceUrl": "https://www.ambulance.vic.gov.au/about-us/our-performance/"
+    },
+    {
+      "id": "vic-level-crossings-110-2030",
+      "title": "110 level crossings removed by 2030",
+      "wording": "The removal of 110 level crossings by 2030 is a year ahead of schedule, with 70 already gone for good. (Level Crossing Removal Project, June 2023)",
+      "made": "2023-06-07",
+      "election": null,
+      "deadline": "2030-12-31",
+      "category": "Transport",
+      "measure": {
+        "series": "lxrpRemoved",
+        "kind": "level",
+        "start": "2023-09-27",
+        "target": 110,
+        "unit": "crossings",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Goal set by the Andrews government before 2023 (the earliest wording used here is from June 2023) and kept by the Allan government. Counts level crossings removed since 2015, from Level Crossing Removal Project announcements: 70 in June 2023, 88 at the end of 2025 and 96 by 22 September 2026 (8 in 2026). By late 2026 the project's own page said 110 'by 2033', a three-year slip in the official end date, though removals so far are ahead of a straight-line pace to 2030. The Wilson government's platform reprioritises some planned removals."
+      },
+      "source": "Victoria's Big Build, Fast-tracking level crossing removals (7 June 2023)",
+      "sourceUrl": "https://bigbuild.vic.gov.au/news/level-crossing-removal-project/fast-tracking-level-crossing-removals"
+    }
+  ],
+  "series": {
+    "vicCompletions": {
+      "title": "Victorian homes completed",
+      "unit": "homes",
+      "freq": "Q",
+      "decimals": 0,
+      "source": "ABS, Building Activity, Australia, June 2026 (cat. 8752.0), Table 39",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release",
+      "notes": "Dwelling units completed, Victoria, total sectors, all building types, total type of work, original (series A83802009C). Quarterly, dated at quarter end. Workbook: https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/jun-2026/87520039.xlsx. The September quarter 2026 figure is due in January 2027. Recent quarters are revised in later releases.",
+      "points": [
+        [
+          "2019-03-31",
+          13368
+        ],
+        [
+          "2019-06-30",
+          16832
+        ],
+        [
+          "2019-09-30",
+          16189
+        ],
+        [
+          "2019-12-31",
+          19036
+        ],
+        [
+          "2020-03-31",
+          12721
+        ],
+        [
+          "2020-06-30",
+          16764
+        ],
+        [
+          "2020-09-30",
+          15336
+        ],
+        [
+          "2020-12-31",
+          18714
+        ],
+        [
+          "2021-03-31",
+          13116
+        ],
+        [
+          "2021-06-30",
+          18306
+        ],
+        [
+          "2021-09-30",
+          17755
+        ],
+        [
+          "2021-12-31",
+          15701
+        ],
+        [
+          "2022-03-31",
+          11411
+        ],
+        [
+          "2022-06-30",
+          14187
+        ],
+        [
+          "2022-09-30",
+          15291
+        ],
+        [
+          "2022-12-31",
+          16364
+        ],
+        [
+          "2023-03-31",
+          12662
+        ],
+        [
+          "2023-06-30",
+          12836
+        ],
+        [
+          "2023-09-30",
+          14894
+        ],
+        [
+          "2023-12-31",
+          16723
+        ],
+        [
+          "2024-03-31",
+          12540
+        ],
+        [
+          "2024-06-30",
+          16849
+        ],
+        [
+          "2024-09-30",
+          16129
+        ],
+        [
+          "2024-12-31",
+          15443
+        ],
+        [
+          "2025-03-31",
+          11984
+        ],
+        [
+          "2025-06-30",
+          12827
+        ],
+        [
+          "2025-09-30",
+          14212
+        ],
+        [
+          "2025-12-31",
+          15340
+        ],
+        [
+          "2026-03-31",
+          12279
+        ],
+        [
+          "2026-06-30",
+          14412
+        ]
+      ]
+    },
+    "vicRenewableShare": {
+      "title": "Victoria renewable share of electricity",
+      "unit": "%",
+      "freq": "Y",
+      "decimals": 1,
+      "source": "DCCEEW, Australian Energy Statistics 2026, Table O15 (Victoria, calendar year)",
+      "url": "https://www.energy.gov.au/sites/default/files/2026-06/table-o-electricity-generation-by-fuel%20type-2024-25-and-2025.xlsx",
+      "notes": "Total renewable generation / total generation in Victoria (incl. small-scale solar), calendar years dated 31 December. 2025 is DCCEEW's estimate, subject to revision. Financial-year basis from Table O3 of the same workbook: 2022-23 39.4%, 2023-24 38.9%, 2024-25 43.0%. DEECA's VRET progress report gives 42.4% for 2024-25 (https://www.energy.vic.gov.au/renewable-energy/victorian-renewable-energy-and-storage-targets).",
+      "points": [
+        [
+          "2015-12-31",
+          13.6
+        ],
+        [
+          "2016-12-31",
+          17.0
+        ],
+        [
+          "2017-12-31",
+          16.4
+        ],
+        [
+          "2018-12-31",
+          20.7
+        ],
+        [
+          "2019-12-31",
+          23.5
+        ],
+        [
+          "2020-12-31",
+          27.5
+        ],
+        [
+          "2021-12-31",
+          33.7
+        ],
+        [
+          "2022-12-31",
+          37.5
+        ],
+        [
+          "2023-12-31",
+          40.2
+        ],
+        [
+          "2024-12-31",
+          40.6
+        ],
+        [
+          "2025-12-31",
+          46.0
+        ]
+      ]
+    },
+    "vicEmissionsVs2005": {
+      "title": "Victoria emissions vs 2005",
+      "unit": "%",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "DCCEEW, State and Territory Greenhouse Gas Inventories 2024 (emission data tables, Vic sheet)",
+      "url": "https://www.dcceew.gov.au/sites/default/files/documents/state-territory-inventories-2024-emission-data-tables.xlsx",
+      "notes": "Total net emissions including LULUCF, Victoria, % change from 2004-05 (122.3 Mt CO2-e). Financial years dated 30 June (2024-06-30 = 2023-24, 87.4 Mt). Matches DCCEEW's summary: 2023-24 emissions 28.5% below 2004-05 (https://www.dcceew.gov.au/climate-change/publications/national-greenhouse-accounts/state-and-territory-greenhouse-gas-inventories-annual-emissions-2024). The whole series is re-estimated each year; replace rather than append. 2024-25 is due around mid-2027.",
+      "points": [
+        [
+          "2015-06-30",
+          -8.3
+        ],
+        [
+          "2016-06-30",
+          -18.4
+        ],
+        [
+          "2017-06-30",
+          -17.5
+        ],
+        [
+          "2018-06-30",
+          -28.2
+        ],
+        [
+          "2019-06-30",
+          -30.7
+        ],
+        [
+          "2020-06-30",
+          -30.7
+        ],
+        [
+          "2021-06-30",
+          -34.7
+        ],
+        [
+          "2022-06-30",
+          -30.6
+        ],
+        [
+          "2023-06-30",
+          -30.7
+        ],
+        [
+          "2024-06-30",
+          -28.5
+        ]
+      ]
+    },
+    "vicBudgetResult": {
+      "title": "Victorian budget result",
+      "unit": "$bn",
+      "freq": "FY",
+      "decimals": 1,
+      "source": "Department of Treasury and Finance, Financial Report 2023-24, 2024-25 and 2025-26 (Table 2.1)",
+      "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-10/2025-26-Financial-Report.pdf",
+      "notes": "General government net result from transactions (net operating balance), audited actuals, $ billion, financial years dated 30 June. 2022-23 (-$8,847m) and 2023-24 (-$4,223m) from the 2023-24 and 2024-25 Financial Reports (https://www.dtf.vic.gov.au/sites/default/files/2024-10/2023-24-Financial-Report.pdf, https://www.dtf.vic.gov.au/sites/default/files/2025-10/2024-25-Financial-Report.pdf). 2024-25 (-$2,775m, restated for a prior-period error; first published as -$2,626m) and 2025-26 (+$2,392m) from the 2025-26 Financial Report (URL above).",
+      "points": [
+        [
+          "2023-06-30",
+          -8.847
+        ],
+        [
+          "2024-06-30",
+          -4.223
+        ],
+        [
+          "2025-06-30",
+          -2.775
+        ],
+        [
+          "2026-06-30",
+          2.392
+        ]
+      ]
+    },
+    "vicPlannedSurgery": {
+      "title": "Victorian planned surgeries a year",
+      "unit": "surgeries",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "Victorian Auditor-General's Office, Planned Surgery in Victoria (August 2025); Department of Health news (28 September 2026)",
+      "url": "https://www.audit.vic.gov.au/report/elective-surgery-victoria",
+      "notes": "Planned (elective) surgeries delivered in Victorian public hospitals per financial year, dated 30 June. 2018-19: 198,996 (pre-pandemic baseline) and 2023-24: 209,925 (VAGO, from the Elective Surgery Information System; VAGO notes some smaller health services do not report to ESIS). 2025-26: about 218,000 ('Over the past year, Victorian public hospitals delivered 218,000 planned surgeries', https://health.vic.gov.au/news/victoria-delivers-record-number-planned-surgeries), a rounded, preliminary figure. VAHI's quarterly dashboard has the detail but no downloadable file; 2024-25 (reported by the government as about 212,700) is not entered because no official page with it could be opened.",
+      "points": [
+        [
+          "2019-06-30",
+          198996
+        ],
+        [
+          "2024-06-30",
+          209925
+        ],
+        [
+          "2026-06-30",
+          218000
+        ]
+      ]
+    },
+    "avCode1Within15": {
+      "title": "Code 1 ambulance responses within 15 min",
+      "unit": "%",
+      "freq": "Q",
+      "decimals": 1,
+      "source": "Ambulance Victoria, quarterly Ambulance Response Performance reports",
+      "url": "https://www.ambulance.vic.gov.au/about-us/our-performance/",
+      "notes": "Statewide percentage of Code 1 (lights and sirens) incidents where the first response arrived within 15 minutes, quarterly, dated at quarter end. Read from the five-quarter statewide chart in each report (e.g. https://www.ambulance.vic.gov.au/sites/default/files/2026-11/2026-27-Q1-Ambulance-Response-Quarter-1-FY2026-27.pdf for July-September 2026, 61.3%), cross-checked across consecutive reports. Target: 85% statewide.",
+      "points": [
+        [
+          "2020-09-30",
+          82.3
+        ],
+        [
+          "2020-12-31",
+          79.3
+        ],
+        [
+          "2021-03-31",
+          75.1
+        ],
+        [
+          "2021-06-30",
+          73.1
+        ],
+        [
+          "2021-09-30",
+          73.5
+        ],
+        [
+          "2021-12-31",
+          66.5
+        ],
+        [
+          "2022-03-31",
+          66.8
+        ],
+        [
+          "2022-06-30",
+          64.0
+        ],
+        [
+          "2022-09-30",
+          64.3
+        ],
+        [
+          "2022-12-31",
+          60.2
+        ],
+        [
+          "2023-03-31",
+          65.2
+        ],
+        [
+          "2023-06-30",
+          61.7
+        ],
+        [
+          "2023-09-30",
+          66.0
+        ],
+        [
+          "2023-12-31",
+          67.3
+        ],
+        [
+          "2024-03-31",
+          67.7
+        ],
+        [
+          "2024-06-30",
+          64.2
+        ],
+        [
+          "2024-09-30",
+          65.4
+        ],
+        [
+          "2024-12-31",
+          64.9
+        ],
+        [
+          "2025-03-31",
+          65.6
+        ],
+        [
+          "2025-06-30",
+          65.3
+        ],
+        [
+          "2025-09-30",
+          64.1
+        ],
+        [
+          "2025-12-31",
+          65.1
+        ],
+        [
+          "2026-03-31",
+          66.4
+        ],
+        [
+          "2026-06-30",
+          66.5
+        ],
+        [
+          "2026-09-30",
+          61.3
+        ]
+      ]
+    },
+    "lxrpRemoved": {
+      "title": "Level crossings removed (of 110)",
+      "unit": "crossings",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "Level Crossing Removal Project, Victoria's Big Build news",
+      "url": "https://bigbuild.vic.gov.au/news/level-crossing-removal-project/better-road-connections-in-dandenong-96-level-crossings-removed",
+      "notes": "Cumulative level crossings removed since 2015. 2021-11-22: 54 (https://bigbuild.vic.gov.au/news/level-crossing-removal-project/54-level-crossings-gone-for-good). 2022-05-12: 60 (https://bigbuild.vic.gov.au/news/level-crossing-removal-project/60-level-crossings-gone-for-good). 2023-06-07: 70 (https://bigbuild.vic.gov.au/news/level-crossing-removal-project/fast-tracking-level-crossing-removals). 2023-11-30: 73 (https://bigbuild.vic.gov.au/news/level-crossing-removal-project/camms-road-73rd-level-crossing-gone-for-good). 2025-12-31: 88 (https://bigbuild.vic.gov.au/news/level-crossing-removal-project/making-rail-and-road-journeys-safer, 23 January 2026, '88 already gone'). 2026-09-22: 96, 'the final removal for the year' (URL above).",
+      "points": [
+        [
+          "2021-11-22",
+          54
+        ],
+        [
+          "2022-05-12",
+          60
+        ],
+        [
+          "2023-06-07",
+          70
+        ],
+        [
+          "2023-11-30",
+          73
+        ],
+        [
+          "2025-12-31",
+          88
+        ],
+        [
+          "2026-09-22",
+          96
+        ]
+      ]
+    }
+  }
+}
