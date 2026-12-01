@@ -1882,7 +1882,7 @@ private struct EconomyCardView: View {
                 Label("Official data", systemImage: "building.columns").font(.subheadline)
             }
             if let checked = EconomyData.builtText(data.built) {
-                Label("Last updated \(checked)", systemImage: "clock")
+                Label("Last updated \(checked) · checked for new figures daily", systemImage: "clock")
                     .font(.caption).foregroundStyle(.secondary)
             }
         }

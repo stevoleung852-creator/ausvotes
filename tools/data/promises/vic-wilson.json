@@ -6,6 +6,7 @@
   "party": "LIB",
   "from": "2026-11-30",
   "to": null,
+  "checked": "2026-12-01",
   "promises": [
     {
       "id": "vic-police-3000",
@@ -120,6 +121,167 @@
         "note": "2026 election commitment. The PBO costing has the general (and trust) land tax threshold rising to $100,000 from 1 July 2027 and by $50,000 a year to $300,000 on 1 July 2031, applying until the COVID debt levy ends in 2033. Measured as the State Revenue Office's general land tax threshold (holdings below it pay no general land tax): $300,000 under the 2022-23 schedule, cut to $50,000 from the 2024 land tax year."
       },
       "source": "Liberals and Nationals, Our Plan: Lower costs",
+      "sourceUrl": "https://ourplan.au/lower-costs/"
+    },
+    {
+      "id": "vic-pso-200",
+      "title": "200 more Protective Services Officers",
+      "wording": "Recruit 200 additional PSOs. (Liberals and Nationals, Our Plan: Reduce crime)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": null,
+      "category": "Crime and justice",
+      "measure": {
+        "series": "vicPsoFTE",
+        "kind": "change",
+        "start": "2026-11-30",
+        "target": 200,
+        "unit": "PSOs",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment; the 100-day plan says recruitment will commence in the first 100 days, but no completion date is given. The printed policy booklet says 'Recruit 270 additional PSOs' in one place and '200' elsewhere; the website and 100-day plan say 200, which is used here. Measured as the rise in Protective Services Officer FTE in the Victoria Police annual report (end of June) from the last figure before the government took office (1,473 in June 2026). It is a net change: PSOs who leave offset new recruits, and PSOs recruited under earlier funding also count. Returning PSOs to the 119 train stations is a redeployment and is not measured here."
+      },
+      "source": "Liberals and Nationals, Our Plan: Reduce crime (2026 election policy)",
+      "sourceUrl": "https://ourplan.au/reduce-crime/"
+    },
+    {
+      "id": "vic-no-new-taxes",
+      "title": "No new or increased taxes",
+      "wording": "A Liberal and Nationals Government will guarantee no new or increased taxes. (Our Plan, FAQ)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": null,
+      "category": "Cost of living",
+      "measure": {
+        "series": "vicNewTaxMeasures",
+        "kind": "every",
+        "start": "2026-11-30",
+        "target": 0,
+        "unit": "taxes",
+        "direction": "atMost",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Hand-compiled count per budget document. Counted: each line in the 'Revenue initiatives' table of a Budget (Budget Paper 3, chapter 1, including the 2023-24 COVID Debt Repayment Plan table) or a Budget Update (Appendix A) that raises a state tax, levy or charge (a new tax, a higher rate, a wider base, a lower threshold or a removed exemption or concession) and shows a net revenue gain over the years in the table. Not counted: tax cuts and concessions, and reforms that lose revenue overall even if some payers pay more (the 2024-25 commercial and industrial property tax, which replaces stamp duty, and the 2023-24 payroll threshold rise with its phase-out for large payrolls). Each table line counts once, so the two-part COVID Debt Levy counts as one. Indexation of existing rates and fees is not counted. Under Labor: 4 in the 2023-24 Budget, 2 in the 2023-24 Budget Update, 2 in the 2024-25 Budget, 4 in the 2024-25 Budget Update, 0 in the 2025-26 Budget, 1 in the 2025-26 Budget Update and 1 in the 2026-27 Budget. This is narrower than the Coalition's own claim that Labor introduced 'more than 70 new or increased taxes and charges'. The promise is kept while every Budget and Budget Update from the 2026-27 Budget Update on has a count of 0."
+      },
+      "source": "Liberals and Nationals, Our Plan (home page and Lower costs)",
+      "sourceUrl": "https://ourplan.au/lower-costs/"
+    },
+    {
+      "id": "vic-cfa-volunteers-10k",
+      "title": "10,000 new CFA volunteers",
+      "wording": "Recruiting 10,000 new volunteers. (Liberals and Nationals, Supporting our CFA)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": null,
+      "category": "Other",
+      "measure": {
+        "series": "vicCfaVolunteers",
+        "kind": "change",
+        "start": "2026-11-30",
+        "target": 10000,
+        "unit": "volunteers",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment, with no deadline. Measured as the rise in total CFA volunteers (operational and support, including junior members) in the CFA annual report at 30 June, from the last figure before the government took office. That is a net change, not the number recruited: about as many volunteers leave each year as join, so 10,000 recruits would not by themselves lift the total by 10,000. The latest published figure is 51,796 (June 2025); the June 2026 figure in the 2025-26 annual report will become the baseline once published. Total volunteers fell from 54,186 in 2021 to about 51,800-52,000 in 2023-2025."
+      },
+      "source": "Liberals and Nationals, Our Plan: Government that works",
+      "sourceUrl": "https://ourplan.au/government-that-works/"
+    },
+    {
+      "id": "vic-planned-burns-double",
+      "title": "Double planned burns",
+      "wording": "This includes doubling planned fire mitigation burns and properly maintaining firebreaks. (Liberals and Nationals, Our Plan booklet)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": null,
+      "category": "Other",
+      "measure": {
+        "series": "vicPlannedBurnHa",
+        "kind": "level",
+        "start": "2026-11-30",
+        "target": 184946,
+        "unit": "ha",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": 92473,
+        "field": null,
+        "note": "2026 election commitment (printed policy booklet), with no deadline and no stated baseline. Measured as the area treated by Forest Fire Management Victoria planned burning on public land in a financial year (excluding non-burn treatments and CFA burns on private land). The target doubles 2024-25 (92,473 ha), the latest full year published when the plan was released; it is almost the same as the 2016-17 to 2023-24 average of 92,528 ha, so the target is about 185,000 ha a year whichever baseline is used. The area burnt swings with the weather: 62,260 ha in wet 2021-22, 122,291 ha in 2023-24. The 2025-26 figure was not found in an official source I could open."
+      },
+      "source": "Liberals and Nationals, 2026 Our Plan booklet (Protecting and preserving our environment)",
+      "sourceUrl": "https://vicliberal.org.au/Uploads/37417316674975808NRT_vicliberal/2026-ourplan-online-booklet.pdf"
+    },
+    {
+      "id": "vic-naplan-90",
+      "title": "90% of students proficient in NAPLAN",
+      "wording": "Establish a Literacy and Numeracy Guarantee with a long term goal of 90% proficiency under NAPLAN. (Our Plan)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": null,
+      "category": "Education",
+      "measure": {
+        "series": "vicNaplanProficient",
+        "kind": "level",
+        "start": "2026-11-30",
+        "target": 90,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment, described as a long-term goal with no date. Measured as the share of Victorian students at 'Strong' or 'Exceeding' in NAPLAN, as a simple average of the eight reading and numeracy results for Years 3, 5, 7 and 9 (ACARA national results dataset, all students). The plan does not define which domains count; reading and numeracy are used as the core literacy and numeracy tests (writing, spelling and grammar are left out). Proficiency standards were reset in 2023, so earlier years are not comparable. 71.4% in 2026; the eight results ranged from 66.4% (Year 9 reading) to 75.3% (Year 5 reading)."
+      },
+      "source": "Liberals and Nationals, Our Plan: Government that works",
+      "sourceUrl": "https://ourplan.au/government-that-works/"
+    },
+    {
+      "id": "vic-naplan-plus-15pct",
+      "title": "15% more students proficient in NAPLAN",
+      "wording": "An interim target of a 15% increase in the number of kids deemed proficient in literacy and numeracy under NAPLAN. (Our Plan)",
+      "made": "2026-11-26",
+      "election": 2026,
+      "deadline": null,
+      "category": "Education",
+      "measure": {
+        "series": "vicNaplanProficient",
+        "kind": "changePct",
+        "start": "2026-11-30",
+        "target": 15,
+        "unit": "%",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "Interim target of the Literacy and Numeracy Guarantee, with no date. Measured as the percentage rise in the share of students at 'Strong' or 'Exceeding' (average of reading and numeracy for Years 3, 5, 7 and 9, same series as the 90% goal) from the 2026 result (71.4%), so it is met at about 82.1%. The promise counts the number of students; a share is used so that changes in enrolments don't count as progress. NAPLAN is sat in March, so the 2027 test is the first under the new government."
+      },
+      "source": "Liberals and Nationals, Our Plan: Government that works",
+      "sourceUrl": "https://ourplan.au/government-that-works/"
+    },
+    {
+      "id": "vic-payroll-threshold-1-2m",
+      "title": "Payroll tax relief for 23,000 businesses",
+      "wording": "We will reduce costs for businesses, including by delivering payroll tax relief for 23,000 Victorian businesses. (Our Plan)",
+      "made": "2026-05-12",
+      "election": 2026,
+      "deadline": "2028-07-01",
+      "category": "Jobs and wages",
+      "measure": {
+        "series": "vicPayrollThreshold",
+        "kind": "level",
+        "start": "2026-11-30",
+        "target": 1200000,
+        "unit": "$",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "The plan does not say how the relief is given. In Parliament on 12 May 2026 the Coalition said it would raise the payroll tax-free threshold to $1.1 million in its first year of government and $1.2 million the following year, 'consistent with New South Wales', giving relief to 'around 23,000 businesses' (Jess Wilson and Bridget Vallence, Hansard). Measured as the State Revenue Office's annual payroll tax-free threshold ($1 million since 1 July 2025). The deadline assumes the second rise takes effect by 1 July 2028. The number of businesses helped is not published, so the 23,000 is not tested directly; the separate pledge to exempt schools and GP clinics is not covered here."
+      },
+      "source": "Liberals and Nationals, Our Plan: Lower costs; Parliament of Victoria Hansard, 12 May 2026 (Appropriation (2026-2027) Bill, second reading)",
       "sourceUrl": "https://ourplan.au/lower-costs/"
     }
   ],
@@ -236,6 +398,200 @@
         [
           "2026-01-01",
           50000
+        ]
+      ]
+    },
+    "vicPsoFTE": {
+      "title": "Victoria Police Protective Services Officers (FTE)",
+      "unit": "PSOs",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Victoria Police Annual Reports 2021-22 to 2025-26, Our people (full-time equivalent summary)",
+      "url": "https://www.police.vic.gov.au/victoria-police-annual-report-2025-26/victoria-police-annual-report-2025-26-our-people",
+      "notes": "Protective Services Officer FTE at the end of the last pay period of each financial year. 1,466 (19 June 2021) and 1,438 (18 June 2022) from the 2021-22 report (https://police.vic.gov.au/sites/default/files/2022-09/Victoria-Police-Annual-Report-2021-2022.docx); 1,412 (1 July 2023) from the 2022-23 report (https://www.police.vic.gov.au/sites/default/files/2023-11/Victoria-Police-Annual-Report-2022-23.docx) and the 2023-24 report; 1,417 (29 June 2024) from the 2023-24 report (https://www.police.vic.gov.au/victoria-police-annual-report-2023-24/our-people); 1,462 (28 June 2025) from the 2024-25 report (https://www.police.vic.gov.au/victoria-police-annual-report-2024-25/victoria-police-annual-report-2024-25-our-people); 1,473 (27 June 2026) from the 2025-26 report (URL above).",
+      "points": [
+        [
+          "2021-06-19",
+          1466
+        ],
+        [
+          "2022-06-18",
+          1438
+        ],
+        [
+          "2023-07-01",
+          1412
+        ],
+        [
+          "2024-06-29",
+          1417
+        ],
+        [
+          "2025-06-28",
+          1462
+        ],
+        [
+          "2026-06-27",
+          1473
+        ]
+      ]
+    },
+    "vicNewTaxMeasures": {
+      "title": "New or increased Victorian taxes per budget",
+      "unit": "taxes",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "Department of Treasury and Finance, Budget Paper 3 Service Delivery (Revenue initiatives) and Budget Update Appendix A (Revenue initiatives), 2023-24 to 2026-27",
+      "url": "https://www.dtf.vic.gov.au/2024-25-budget-update",
+      "notes": "Hand count (rule in the promise note), dated at each document's release. 2023-24 Budget, 23 May 2023 (4): COVID Debt Levy (payroll tax surcharge on payrolls over $10m and land tax increases), removing the payroll tax exemption for high-fee non-government schools, absentee owner surcharge raised from 2% to 4%, wagering and betting tax raised from 10% to 15% (BP3 tables 1.4 and 1.27, https://s3.ap-southeast-2.amazonaws.com/budgetfiles202324.budget.vic.gov.au/2023-24+State+Budget+-+Service+Delivery.pdf). 2023-24 Budget Update, 15 December 2023 (2): Vacant Residential Land Tax expanded statewide, Short Stay Levy of 7.5% (tables A.1 and A.4, https://www.dtf.vic.gov.au/sites/default/files/2024-10/2023-24-Budget-Update.pdf). 2024-25 Budget, 7 May 2024 (2): waste levy raised to NSW/SA levels, Fire Services Property Levy collections returned to statutory parameters (table 1.28, https://s3.ap-southeast-2.amazonaws.com/budgetfiles202425.budget.vic.gov.au/2024-25+State+Budget+-+Service+Delivery.pdf). 2024-25 Budget Update, 13 December 2024 (4): Emergency Services and Volunteers Fund replacing the fire levy, end of the $100 registration discount for zero and low emission vehicles, congestion levy increase and wider boundary, removal of friendly society tax exemptions for demutualised entities (table A.1, https://dtf.vic.gov.au/sites/default/files/2024-12/2024-25-Budget-Update.pdf). 2025-26 Budget, 20 May 2025 (0): only an off-the-plan duty concession (table 1.28, https://www.parliament.vic.gov.au/49b0b8/globalassets/tabled-paper-documents/tabled-paper-9193/2025-26-bp3---service-delivery.pdf). 2025-26 Budget Update, 5 December 2025 (1): infrastructure contributions charge extended to 58 Train and Tram Zone activity centres (table A.1, https://www.dtf.vic.gov.au/sites/default/files/2025-12/2025-26-Budget-Update.pdf). 2026-27 Budget, 5 May 2026 (1): end of the lower motor vehicle duty rate for luxury green cars (table 1.29, https://s3.ap-southeast-2.amazonaws.com/vicbudgetfiles2026.27vicbudget/2026-27+State+Budget+-+Service+Delivery.pdf). Release dates from the DTF state budget pages.",
+      "points": [
+        [
+          "2023-05-23",
+          4
+        ],
+        [
+          "2023-12-15",
+          2
+        ],
+        [
+          "2024-05-07",
+          2
+        ],
+        [
+          "2024-12-13",
+          4
+        ],
+        [
+          "2025-05-20",
+          0
+        ],
+        [
+          "2025-12-05",
+          1
+        ],
+        [
+          "2026-05-05",
+          1
+        ]
+      ]
+    },
+    "vicCfaVolunteers": {
+      "title": "CFA volunteers",
+      "unit": "volunteers",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Country Fire Authority Annual Reports 2020-21 to 2024-25, Our profile (CFA workforce table)",
+      "url": "https://cfa.vic.gov.au/ArticleDocuments/520/2024-25-cfa-annual-report.pdf.aspx",
+      "notes": "Total volunteers (operational plus support, support including junior members) at 30 June. 54,186 (2021, https://www.cfa.vic.gov.au/ArticleDocuments/520/CFA_Annual_Report_21_10NOV_FINAL.pdf); 52,805 (2022, https://www.cfa.vic.gov.au/ArticleDocuments/520/CFA_AR_22-web.pdf); 51,807 (2023, https://www.cfa.vic.gov.au/ArticleDocuments/520/CFA_AR_23_WEB.pdf); 51,949 (2024, https://www.cfa.vic.gov.au/ArticleDocuments/520/CFA_AR_2023-24-Final.pdf); 51,796 (2025, URL above). The 2023-24 and 2024-25 reports give the same support figure (23,043), so only the operational count changed between them. The 2025-26 annual report was not yet on the CFA site when checked (1 December 2026).",
+      "points": [
+        [
+          "2021-06-30",
+          54186
+        ],
+        [
+          "2022-06-30",
+          52805
+        ],
+        [
+          "2023-06-30",
+          51807
+        ],
+        [
+          "2024-06-30",
+          51949
+        ],
+        [
+          "2025-06-30",
+          51796
+        ]
+      ]
+    },
+    "vicPlannedBurnHa": {
+      "title": "FFMVic planned burning area",
+      "unit": "ha",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Office of Bushfire Risk Management, Victoria's Bushfire Management Report Card 2024-25 and Victoria's Bushfire Risk Management Report 2021-22",
+      "url": "https://www.vic.gov.au/victorias-bushfire-management-report-card-2024-25/print-all",
+      "notes": "Hectares of public land treated by Forest Fire Management Victoria planned burning per financial year (not including non-burn fuel treatments, which added 16,000-17,500 ha a year, or CFA burns). 2021-22: 62,260 ha from 264 burns (https://www.vic.gov.au/victorias-bushfire-risk-management-report-2021-22/forest-fire-management-victoria-ffmvic); 2022-23: 75,500 ha, 2023-24: 122,291 ha and 2024-25: 92,473 ha from the Report Card (URL above), which also gives an average of 92,528 ha for 2016-17 to 2023-24. The 2022-23 figure is published rounded. Forest Fire Management Victoria's own site refused automated access, so its 2025-26 update was not checked.",
+      "points": [
+        [
+          "2022-06-30",
+          62260
+        ],
+        [
+          "2023-06-30",
+          75500
+        ],
+        [
+          "2024-06-30",
+          122291
+        ],
+        [
+          "2025-06-30",
+          92473
+        ]
+      ]
+    },
+    "vicNaplanProficient": {
+      "title": "Victorian students proficient in NAPLAN reading and numeracy",
+      "unit": "%",
+      "freq": "Y",
+      "decimals": 1,
+      "source": "ACARA, NAPLAN national results dataset (2026 release)",
+      "url": "https://dataandreporting.blob.core.windows.net/anrdataportal/ANR-ExcelDownloads/2026NAP/NAPLAN%20national%20results%20dataset.xlsx",
+      "notes": "Share of Victorian students (all students) at 'Strong or above', simple average of eight results: reading and numeracy in Years 3, 5, 7 and 9, calculated from the 'NAPLAN Results' sheet of the dataset linked from https://www.acara.edu.au/reporting/naplan-national-results. Reading / numeracy averages: 2023 72.1 / 68.9; 2024 71.5 / 68.5; 2025 73.0 / 71.2; 2026 71.1 / 71.6. Dated at the end of March, when the tests are sat. The 2023 reset of NAPLAN standards means there are no comparable earlier figures.",
+      "points": [
+        [
+          "2023-03-31",
+          70.5
+        ],
+        [
+          "2024-03-31",
+          70.0
+        ],
+        [
+          "2025-03-31",
+          72.1
+        ],
+        [
+          "2026-03-31",
+          71.4
+        ]
+      ]
+    },
+    "vicPayrollThreshold": {
+      "title": "Victorian payroll tax-free threshold",
+      "unit": "$",
+      "freq": "irregular",
+      "decimals": 0,
+      "source": "State Revenue Office Victoria, Payroll tax (historical rates) and Threshold and phase-out rate",
+      "url": "https://www.sro.vic.gov.au/about-us/rates-and-statistics/historical-rates/payroll-tax-historical-rates",
+      "notes": "Annual payroll tax-free threshold, dated from when each level applied: $575,000 (1 July 2016), $625,000 (1 July 2017), $650,000 (1 July 2018 to 30 June 2021), $700,000 (1 July 2021 to 30 June 2024), $900,000 (1 July 2024) from the historical rates page (URL above); $1 million from 1 July 2025, still current when checked on 1 December 2026 (https://www.sro.vic.gov.au/businesses-and-organisations/payroll-tax/thresholds-and-grouping/threshold-and-phase-out-rate). Since 1 July 2024 the threshold is phased out for employers with Australian wages between $3 million and $5 million. Points are added only when the threshold changes (still $1 million as checked on 1 Dec 2026).",
+      "points": [
+        [
+          "2016-07-01",
+          575000
+        ],
+        [
+          "2017-07-01",
+          625000
+        ],
+        [
+          "2018-07-01",
+          650000
+        ],
+        [
+          "2021-07-01",
+          700000
+        ],
+        [
+          "2024-07-01",
+          900000
+        ],
+        [
+          "2025-07-01",
+          1000000
         ]
       ]
     }

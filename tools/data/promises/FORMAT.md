@@ -14,6 +14,8 @@ ideally a deadline) that can be checked against an official, regularly published
   "party": "ALP",                    // ALP, LIB, NAT, LNP, CLP (the governing party)
   "from": "2023-03-28",              // when the government took office
   "to": null,                        // when it ended, or null if current
+  "checked": "2026-12-01",           // when the official figures were last checked for new releases (set by
+                                     // each monthly check, even if nothing changed); the app shows it
   "promises": [
     {
       "id": "nsw-housing-377k",

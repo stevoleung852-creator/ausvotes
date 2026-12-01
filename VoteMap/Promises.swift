@@ -14,6 +14,8 @@ struct PromiseData: Codable, Identifiable {
     /// When the government took office and left it (nil while it's in office).
     var from: String? = nil
     var to: String? = nil
+    /// When the official figures for this government's promises were last checked for new releases ("2026-12-01").
+    var checked: String? = nil
     let promises: [Promise]
     var id: String { key ?? "\(place ?? "federal")-\(government)" }
     var isCurrent: Bool { to == nil }
@@ -24,7 +26,7 @@ struct PromiseData: Codable, Identifiable {
         if let f = y(from), let t = y(to) { return "\(f)–\(t)" }
         return y(from).map { "since \($0)" } ?? ""
     }
-    enum CodingKeys: String, CodingKey { case key = "id", place, government, party, from, to, promises, series }
+    enum CodingKeys: String, CodingKey { case key = "id", place, government, party, from, to, checked, promises, series }
     /// Official figures for promises the economy data doesn't cover (tools/data/promise_series.json).
     var series: [String: PromiseSeries]? = nil
 }
@@ -101,7 +103,8 @@ struct Promise: Codable, Identifiable {
 struct PromiseCheck {
     enum Status: String {
         case onTrack = "On track", offTrack = "Off track", delivered = "Delivered", late = "Delivered late",
-             notDelivered = "Not delivered", unfinished = "Unfinished", awaiting = "Awaiting data"
+             notDelivered = "Not delivered", unfinished = "Unfinished", awaiting = "Awaiting data",
+             notYet = "Not met yet"
         var color: Color {
             switch self {
             case .onTrack: .teal
@@ -111,6 +114,7 @@ struct PromiseCheck {
             case .notDelivered: .red
             case .unfinished: .purple
             case .awaiting: .gray
+            case .notYet: .indigo
             }
         }
         var symbol: String {
@@ -122,6 +126,7 @@ struct PromiseCheck {
             case .notDelivered: "xmark.seal.fill"
             case .unfinished: "door.left.hand.open"
             case .awaiting: "clock.fill"
+            case .notYet: "hourglass"
             }
         }
     }
@@ -153,12 +158,13 @@ enum PromiseChecker {
         case "%", "per cent": return String(format: "%.1f%%", v)
         case "pts", "points": return String(format: "%+.1f pts", v)
         case "$bn": return String(format: v < 0 ? "−$%.1fbn" : "$%.1fbn", abs(v))
-        case "$": return String(format: v < 0 ? "−$%.0f" : "$%.0f", abs(v))
+        case "$": return (v < 0 ? "−$" : "$") + abs(v).formatted(.number.precision(.fractionLength(abs(v) < 100 && abs(v).rounded() != abs(v) ? 2 : 0)))
         case "": return String(format: "%.1f", v)
         default:
             let a = abs(v)
-            let n = a >= 1_000_000 ? String(format: "%.2fm", a / 1_000_000) : a >= 10_000 ? String(format: "%.0fk", a / 1000)
-                : a >= 1000 ? String(format: "%.1fk", a / 1000) : String(format: a < 10 ? "%.1f" : "%.0f", a)
+            let n = a >= 1_000_000 ? String(format: "%.2fm", a / 1_000_000)
+                : a.rounded() == a || a >= 1000 ? a.rounded().formatted(.number.precision(.fractionLength(0)))
+                : String(format: a < 10 ? "%.1f" : "%.0f", a)
             return (v < 0 ? "−" : "") + n + " " + (unit ?? "")
         }
     }
@@ -223,6 +229,20 @@ enum PromiseChecker {
         let target = m.target
         let fmt = { (v: Double) in format(v, unit: m.unit) }
         guard let last = all.last else { return nil }
+        // A sitting government with no official figure from after the promise yet (a new government, or a yearly
+        // report not out): nothing to judge it on, so wait rather than call it on or off track.
+        if !final, cutoff == nil, m.kind != "every", let start, last.date <= start, !(deadline.map { $0 < .now } ?? false) {
+            // An empty bar where things stand (a fixed zero like 2005 emissions can put the start part-way along).
+            var startProgress = 0.0
+            if m.kind == "level", let base = m.base, let t = m.target, t != base {
+                startProgress = min(1, max(0, (last.value - base) / (t - base)))
+            }
+            return PromiseCheck(status: .awaiting, progress: startProgress, expected: nil,
+                                latest: "\(format(last.value, unit: m.unit)) at \(dateLabel(last.date)), before the promise",
+                                target: (m.kind == "level" ? (atMost ? "at most " : "at least ") : "") + (m.target.map { m.kind == "changePct" ? String(format: "%+.1f%%", $0) : format($0, unit: m.unit) } ?? ""),
+                                explanation: "The latest official figure (\(dateLabel(last.date))) is from before \(dateLabel(start)), so there's nothing to judge yet.",
+                                points: all.filter { $0.date >= start.addingTimeInterval(-370 * 86400) }, targetValue: m.target, asOf: last.date)
+        }
         // Data reaches the deadline when its newest reading is within about a quarter of it.
         let dataPastDeadline = final || (deadline.map { last.date >= $0.addingTimeInterval(-80 * 86400) } ?? false)
         let deadlinePassed = deadline.map { $0 < .now } ?? false
@@ -235,6 +255,8 @@ enum PromiseChecker {
             // Met with no deadline to wait for, or a count that has already reached its total: delivered.
             if meets && (deadline == nil || final) { return .delivered }
             if meets { return .onTrack }
+            // No deadline means no pace to be ahead of or behind: it isn't off track, just not met yet.
+            if deadline == nil { return .notYet }
             if let progress, let expectedNow { return progress >= expectedNow * 0.95 ? .onTrack : .offTrack }
             return .offTrack
         }
@@ -347,7 +369,7 @@ enum PromiseChecker {
             let threshold = target ?? 0
             let periods = all.filter { (start == nil || $0.date > start!) && $0.date <= upTo }
             guard !periods.isEmpty else {
-                return PromiseCheck(status: .awaiting, progress: nil, expected: nil, latest: "No figures yet",
+                return PromiseCheck(status: .awaiting, progress: 0, expected: nil, latest: "No figures yet",
                                     target: (atMost ? "at most " : "at least ") + fmt(threshold) + " each period",
                                     explanation: "No figures have been published since the promise yet.",
                                     points: [], targetValue: threshold, asOf: nil)
@@ -463,13 +485,19 @@ private struct PromiseList: View {
                         Text("\(data.government) government's promises").font(.headline)
                     }
                     Text(data.isCurrent
-                         ? "Promises with a number and a deadline, checked against official figures. The same rules judge every promise."
+                         ? "Promises with a number, checked against official figures. The same rules judge every promise."
                          : "This government has left office (\(data.years)). Its promises are judged only on the official figures up to its last day, by the same rules as every other government. \"Unfinished\" means it left before the deadline.")
                         .font(.subheadline).foregroundStyle(.secondary)
+                    if data.isCurrent {
+                        // When the figures were last looked at, and when they will be next (the monthly check).
+                        Label(updateText(data), systemImage: "clock")
+                            .font(.caption).foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 8) {
                             chip(nil, "All \(checked.count)")
-                            ForEach([PromiseCheck.Status.delivered, .late, .onTrack, .offTrack, .notDelivered, .unfinished, .awaiting], id: \.self) { s in
+                            ForEach([PromiseCheck.Status.delivered, .late, .onTrack, .offTrack, .notYet, .notDelivered, .unfinished, .awaiting], id: \.self) { s in
                                 if let n = counts[s], n > 0 { chip(s, "\(s.rawValue) \(n)") }
                             }
                         }
@@ -503,6 +531,16 @@ private struct PromiseList: View {
             }
         }
         .listStyle(.insetGrouped)
+    }
+
+    /// "Official figures last checked 1 Dec 2026 · next check 1 Jan 2027 (checked on the 1st of each month)".
+    private func updateText(_ data: PromiseData) -> String {
+        var cal = Calendar(identifier: .gregorian)
+        cal.timeZone = TimeZone(identifier: "Australia/Sydney") ?? .current
+        let monthStart = cal.date(from: cal.dateComponents([.year, .month], from: .now)) ?? .now
+        let next = cal.date(byAdding: .month, value: 1, to: monthStart) ?? .now
+        let last = PromiseChecker.date(data.checked).map { "Official figures last checked \(PromiseChecker.dateLabel($0)) · " } ?? ""
+        return last + "next check \(PromiseChecker.dateLabel(next)) (on the 1st of each month)"
     }
 
     private func chip(_ s: PromiseCheck.Status?, _ label: String) -> some View {
@@ -674,6 +712,7 @@ struct PromiseDetailView: View {
                 }
                 step(2, "The official figure") {
                     Text(PromiseChecker.title(of: m.series, store: store, own: own))
+                    if let line = releaseText { Label(line, systemImage: "calendar").foregroundStyle(.secondary) }
                     if let d = dataSource {
                         Text(d.name).foregroundStyle(.secondary)
                         if let url = d.url {
@@ -708,6 +747,21 @@ struct PromiseDetailView: View {
     }
 
     /// Where the figure comes from: the tracker's own series, or the Economy figure's official publisher.
+    /// "Latest figure: 30 Jun 2026 · published yearly".
+    private var releaseText: String? {
+        let series = (own ?? store.economyData?.promises?.series)?[promise.measure.series ?? ""]
+        let cadence: String? = switch series?.freq {
+        case "M": "published monthly"
+        case "Q": "published quarterly"
+        case "FY", "Y": "published yearly"
+        case "irregular": "updated when it changes"
+        default: nil
+        }
+        let latest = check.asOf.map { "Latest figure: \(PromiseChecker.dateLabel($0))" }
+        let parts = [latest, cadence].compactMap { $0 }
+        return parts.isEmpty ? nil : parts.joined(separator: " · ")
+    }
+
     private var dataSource: (name: String, url: URL?)? {
         let id = promise.measure.series ?? ""
         if let s = (own ?? store.economyData?.promises?.series)?[id] { return (s.source, s.url.flatMap(URL.init(string:))) }
@@ -724,8 +778,13 @@ struct PromiseDetailView: View {
                 : "After the deadline, the verdict uses the latest official figure for that date. \"Delivered late\" means it was missed at the deadline but has been met since."
         case .onTrack, .offTrack:
             return "Before the deadline, \"on track\" means progress is at least in line with a steady pace from when the promise was made to the target by the deadline (the tick on the bar)."
+        case .notYet:
+            return "This promise has no deadline, so there's no pace to be on or off track against. It counts as delivered once the official figure meets the target."
         case .awaiting:
-            return "The deadline has passed, but official figures for that date aren't out yet."
+            if let date = PromiseChecker.date(promise.deadline), date < .now {
+                return "The deadline has passed, but official figures for that date aren't out yet."
+            }
+            return "No official figure has been published since the promise was made, so it can't be judged yet. It will be once the next figure is out."
         }
     }
 
