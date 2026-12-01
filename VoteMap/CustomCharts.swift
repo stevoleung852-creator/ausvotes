@@ -59,6 +59,8 @@ struct CustomChartCard: View {
     let chart: CustomChart
     let all: [String: EconSeries]
     let terms: [EconomyData.Term]
+    /// When the economy figures were last rebuilt (economy.json "built"), for the "Last updated" line.
+    var built: String? = nil
     @Binding var bars: Bool
     let onExpand: () -> Void
     let onEdit: () -> Void
@@ -68,7 +70,8 @@ struct CustomChartCard: View {
         let shown = chart.resolved(all)
         VStack(alignment: .leading, spacing: 12) {
             HStack {
-                Label(chart.name, systemImage: "chart.xyaxis.line").font(.headline).lineLimit(1)
+                Label(chart.name, systemImage: "chart.xyaxis.line").font(.headline)
+                    .fixedSize(horizontal: false, vertical: true)
                 Spacer()
                 ChartStyleButton(bars: $bars)
                 Button { onExpand() } label: {
@@ -114,6 +117,21 @@ struct CustomChartCard: View {
                         if s.id != shown.last?.id { Divider() }
                     }
                 }
+                // Same footer as the built-in cards: where each figure comes from, and when the data was refreshed.
+                Menu {
+                    ForEach(shown) { s in
+                        if let url = EconomySources.url(for: s.id) {
+                            Link(destination: url) { Label("\(s.title): \(EconomySources.publisher(for: s.id))", systemImage: "arrow.up.right.square") }
+                        }
+                    }
+                } label: {
+                    Label("Official data", systemImage: "building.columns").font(.subheadline)
+                }
+            }
+            if let checked = built.flatMap(EconomyData.builtText) {
+                Label("Last updated \(checked) · checked for new figures daily", systemImage: "clock")
+                    .font(.caption).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
         }
         .padding(16)

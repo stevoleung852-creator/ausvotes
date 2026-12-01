@@ -4,6 +4,8 @@
   - Homicide and sexual assault victims per 100,000 people (the ABS's own victimisation rates)
   - Motor vehicle thefts per 100,000 people (ABS victim counts over its estimated resident population at June)
   - Assault victims per 100,000 people, by state only (no national or Victorian figure is published)
+  - Police: frontline sworn officers per 100,000 people and the number of sworn officers, each financial year
+    (Productivity Commission, Report on Government Services, police services, table 6A.2)
 
 Each is a calendar-year figure for Australia (an "indicator") with a by-state breakdown. Adds them to
 VoteMap/Resources/Data/economy.json, keeping everything else; build_indicators.py and build_breakdowns.py keep
@@ -32,6 +34,10 @@ STATES = ["New South Wales", "Victoria", "Queensland", "South Australia", "Weste
 ERP_CODES = {"AUS": "Australia", "1": "New South Wales", "2": "Victoria", "3": "Queensland", "4": "South Australia",
              "5": "Western Australia", "6": "Tasmania", "7": "Northern Territory", "8": "Australian Capital Territory"}
 SOURCE = "Australian Bureau of Statistics, Recorded Crime – Victims"
+ROGS_PAGE = "https://www.pc.gov.au/ongoing/report-on-government-services/justice/police-services/"
+ROGS_SOURCE = "Productivity Commission, Report on Government Services, police services (table 6A.2, police staffing)"
+ROGS_STATES = {"NSW": "New South Wales", "Vic": "Victoria", "Qld": "Queensland", "SA": "South Australia",
+               "WA": "Western Australia", "Tas": "Tasmania", "NT": "Northern Territory", "ACT": "Australian Capital Territory"}
 NOTE = ("These are crimes recorded by police: changes in how much people report, police activity and recording "
         "rules all affect them, not just how much crime happens.")
 
@@ -44,6 +50,16 @@ def get(url, accept=None):
 
 def fetch():
     RAW.mkdir(parents=True, exist_ok=True)
+    try:
+        page = get(ROGS_PAGE).decode("utf-8", "replace")
+        m = re.search(r'https://assets\.pc\.gov\.au/[^"\\]*police-services-dataset\.csv[^"\\]*', page)
+        if not m:
+            raise ValueError("no police services dataset link on the page")
+        data = get(m.group(0).replace("&amp;", "&"))
+        if data.count(b"\n") > 1000:
+            (RAW / "rogs_police.csv").write_bytes(data)
+    except Exception as e:
+        print(f"police download failed (keeping previous): {e}")
     try:
         page = get(PAGE).decode("utf-8", "replace")
         for n, name in (("1", "crime_aus.xlsx"), ("2", "crime_states.xlsx")):
@@ -183,11 +199,78 @@ def build():
     return indicators, breakdowns
 
 
+def police():
+    """Sworn police per 100,000 people (operational, i.e. frontline) and the number of sworn officers, at 30 June each
+    year, for Australia and each state, from the Report on Government Services."""
+    path = RAW / "rogs_police.csv"
+    if not path.exists():
+        return [], {}
+    rate, count = {}, {}
+    for r in csv.DictReader(open(path, encoding="utf-8-sig")):
+        if r["Table_Number"] != "6A.2" or r["Description3"] != "All staff":
+            continue
+        end = f"{int(r['Year'][:4]) + 1}-06-30"
+        for col, name in list(ROGS_STATES.items()) + [("Aust", "Australia")]:
+            try:
+                v = float(r[col].replace(",", ""))
+            except (ValueError, KeyError):
+                continue
+            if r["Unit"] == "rate" and r["Description4"] == "Operational sworn staff per 100000 people":
+                rate.setdefault(name, {})[end] = v
+            elif r["Unit"] == "no." and r["Description5"] == "Sworn" and r["Description4"] in ("Operational", "Non-operational"):
+                count.setdefault(name, {}).setdefault(end, 0.0)
+                count[name][end] += v
+    note = ("Figures are full-time equivalent staff at 30 June. Sworn officers are police with police powers; "
+            "frontline (operational) ones mainly deliver police services rather than support them. Counts can differ "
+            "from a force's own annual report, which may count staff differently.")
+    specs = [
+        dict(id="police", title="Frontline police rate", chip="Police", data=rate, scale=1, decimals=0,
+             suffix=" per 100k",
+             subtitle="Sworn police officers in frontline (operational) roles per 100,000 people, at 30 June each year."),
+        dict(id="policeOfficers", title="Sworn police officers", chip="Police officers", data=count, scale=1 / 1000,
+             decimals=1, suffix="k",
+             subtitle="All sworn police officers (full-time equivalent), in thousands, at 30 June each year."),
+    ]
+    context = ("State and territory governments fund and run their police forces (the Australian Federal Police is "
+               "counted in the ACT's figures for its community policing there). More police doesn't by itself mean "
+               "less crime; where they work and what they do matters too. ")
+    indicators, breakdowns = [], {}
+    for sp in specs:
+        nat = sorted((d, v * sp["scale"]) for d, v in sp["data"].get("Australia", {}).items())
+        if len(nat) < 4:
+            print(f"skipped {sp['id']}: too few points")
+            continue
+        r = sp["decimals"] + 1
+        indicators.append({"id": sp["id"], "group": "Crime and safety", "title": sp["title"], "chip": sp["chip"],
+                           "suffix": sp["suffix"], "decimals": sp["decimals"], "mode": "average", "freq": "FY",
+                           "subtitle": sp["subtitle"], "context": context + note, "source": ROGS_SOURCE,
+                           "points": [[d, round(v, r)] for d, v in nat]})
+        rows = [{"name": name, "points": [[d, round(v * sp["scale"], r)] for d, v in sorted(sp["data"][name].items())]}
+                for name in ROGS_STATES.values() if len(sp["data"].get(name, {})) >= 3]
+        if rows:
+            breakdowns[sp["id"]] = [{"label": "State", "freq": "FY", "decimals": sp["decimals"], "prefix": "",
+                                     "suffix": sp["suffix"], "change": "pct", "national": True,
+                                     "note": sp["subtitle"] + " " + note, "source": ROGS_SOURCE + ", by state",
+                                     "rows": rows}]
+    return indicators, breakdowns
+
+
 def main():
     if "--fetch" in sys.argv:
         fetch()
     doc = json.loads(OUT.read_text())
-    indicators, breakdowns = build()
+    # Each source on its own, so one failing (or openpyxl missing) keeps the other's new figures.
+    try:
+        indicators, breakdowns = build()
+    except Exception as e:
+        print(f"skipped ABS crime figures (keeping previous): {e}")
+        indicators, breakdowns = [], {}
+    try:
+        police_ind, police_bd = police()
+        indicators += police_ind
+        breakdowns.update(police_bd)
+    except Exception as e:
+        print(f"skipped police figures (keeping previous): {e}")
     ids = {i["id"] for i in indicators}
     doc["indicators"] = [i for i in doc.get("indicators", []) if i["id"] not in ids] + indicators
     doc.setdefault("breakdowns", {}).update(breakdowns)

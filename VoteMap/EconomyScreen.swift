@@ -1052,9 +1052,9 @@ private struct CustomiseEconomyView: View {
                 } header: {
                     Text("Shown")
                 } footer: {
-                    Text("Use the arrows to change the order of the topics. Tap the minus to hide one; hidden ones are listed below to add back.")
+                    Text("Use the arrows to change the order of the topics and your own charts. Tap the minus to hide one; hidden ones are listed below to add back.")
                 }
-                ForEach(EconomyLayout.groupOrder, id: \.self) { group in
+                ForEach([CustomChart.group] + EconomyLayout.groupOrder, id: \.self) { group in
                     let items = others.filter { $0.group == group }
                     if !items.isEmpty {
                         Section(group) {
@@ -1089,7 +1089,10 @@ private struct CustomiseEconomyView: View {
 
     private func load() {
         let h = Set(HomeLayout.ids(hidden))
-        var ordered = HomeLayout.ids(order).compactMap { id in all.first { $0.id == id } }
+        let saved = HomeLayout.ids(order).compactMap { id in all.first { $0.id == id } }
+        // Charts made since the order was saved go at the top, where new charts appear on the page.
+        let newCharts = all.filter { $0.group == CustomChart.group && !saved.contains($0) }
+        var ordered = newCharts + saved
         ordered += all.filter { !ordered.contains($0) }
         shown = ordered.filter { !h.contains($0.id) }
         others = ordered.filter { h.contains($0.id) }
@@ -1255,6 +1258,8 @@ enum EconomySources {
         "tax": ("Treasury, Budget Paper No. 1", "https://budget.gov.au/content/bp1/index.htm"),
         "spendingCategories": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/economy/government/government-finance-statistics-annual/latest-release"),
         "homicide": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
+        "police": ("Productivity Commission", "https://www.pc.gov.au/ongoing/report-on-government-services/justice/police-services/"),
+        "policeOfficers": ("Productivity Commission", "https://www.pc.gov.au/ongoing/report-on-government-services/justice/police-services/"),
         "sexualAssault": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
         "assault": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
         "carTheft": ("Australian Bureau of Statistics", "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release"),
@@ -1295,7 +1300,7 @@ struct EconSeries: Identifiable {
     static var linesWithBars: Set<String> { RemoteLayout.current?.linesWithBars.map(Set.init) ?? ["spending", "tax"] }
     /// Levels far from the rates beside them, drawn on a chart of their own.
     static var ownScale: Set<String> {
-        RemoteLayout.current?.ownScale.map(Set.init) ?? ["participation", "householdDebt", "profitShare"]
+        RemoteLayout.current?.ownScale.map(Set.init) ?? ["participation", "householdDebt", "profitShare", "police", "policeOfficers"]
     }
 
     fileprivate static func monthly(_ s: EconSeries) -> [(date: Date, value: Double)] {
@@ -1333,7 +1338,7 @@ struct EconSeries: Identifiable {
         "unemployment": .yellow, "underemployment": .orange, "participation": .mint, "employment": .green,
         "gdp": .yellow, "gdpPerPerson": .mint, "homePrices": .brown, "housePrice": .orange, "unitPrice": .indigo, "approvals": .mint,
         "electricity": Color(red: 0.6, green: 0.55, blue: 1.0), "gas": Color(red: 0.85, green: 0.6, blue: 0.35), "minimumWage": .yellow, "bizElectricity": Color(red: 0.6, green: 0.55, blue: 1.0), "bizLoanRate": .pink, "budget": .yellow, "debt": .orange, "spending": .purple, "tax": .mint, "aud": .yellow, "trade": .mint, "migration": .cyan, "insolvencies": .orange,
-        "homicide": .orange, "sexualAssault": .purple, "carTheft": .mint, "assault": .yellow,
+        "homicide": .orange, "sexualAssault": .purple, "carTheft": .mint, "assault": .yellow, "police": .blue, "policeOfficers": .indigo,
         "spendWelfare": .yellow, "spendHealth": .pink, "spendStates": .gray, "spendEducation": .cyan,
         "spendDefence": .green, "spendInterest": .orange, "spendEconomy": .purple, "spendTransport": .mint,
         "spendSafety": .indigo, "spendEnvironment": Color(red: 0.45, green: 0.8, blue: 0.3), "spendHousing": .brown,
@@ -1432,7 +1437,7 @@ struct EconomyCard: Identifiable, Hashable {
         .init(id: "people", title: "Population", symbol: "person.3",
               series: ["migration", "populationGrowth"], defaultOn: ["migration"]),
         .init(id: "crime", title: "Crime and safety", symbol: "shield.lefthalf.filled",
-              series: ["homicide", "assault", "carTheft", "sexualAssault"], defaultOn: ["homicide"]),
+              series: ["homicide", "assault", "carTheft", "sexualAssault", "police", "policeOfficers"], defaultOn: ["homicide"]),
     ]
     var item: EconomyItem { EconomyItem(id: id, chip: title, title: title, group: "Topics") }
     /// The section a figure belongs to. Migration also sits in Prices beside rents, but its home is Population
@@ -1626,10 +1631,18 @@ struct EconomyScreen: View {
     @AppStorage("economy.region") private var regionRaw = ""
     private var region: Jurisdiction? { Jurisdiction(rawValue: regionRaw).flatMap { $0 == .federal ? nil : $0 } }
 
-    private var cards: [EconomyCard] {
+    /// Topic cards and the person's own charts, in the order chosen in Customise (charts made since then first).
+    private var blocks: [EconomyBlock] {
         let h = Set(HomeLayout.ids(hidden))
-        var list = HomeLayout.ids(order).compactMap { id in EconomyCard.all.first { $0.id == id } }
-        list += EconomyCard.all.filter { !list.contains($0) }
+        let charts = customCharts
+        var list: [EconomyBlock] = []
+        let saved = HomeLayout.ids(order)
+        list += charts.filter { !saved.contains($0.orderID) }.map { .chart($0) }
+        for id in saved {
+            if let c = charts.first(where: { $0.orderID == id }) { list.append(.chart(c)) }
+            else if let card = EconomyCard.all.first(where: { $0.id == id }) { list.append(.card(card)) }
+        }
+        list += EconomyCard.all.filter { c in !list.contains { $0.id == c.id } }.map { .card($0) }
         return list.filter { !h.contains($0.id) }
     }
 
@@ -1649,16 +1662,20 @@ struct EconomyScreen: View {
                         }
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
                                   spacing: 16) {
-                            ForEach(customCharts) { chart in
-                                CustomChartCard(chart: chart, all: all, terms: terms, bars: barsBinding(chart.id),
-                                                onExpand: { expandedChart = chart },
-                                                onEdit: { editing = chart },
-                                                onDelete: { customRaw = CustomChartStore.encode(customCharts.filter { $0.id != chart.id }) })
-                            }
-                            ForEach(cards.filter { c in c.series.contains { all[$0] != nil } }) { card in
-                                EconomyCardView(card: card, data: data, all: all, terms: terms, stateRows: rows, national: national,
-                                                toggles: toggles.box(for: card)) {
-                                    fullScreen = card
+                            ForEach(blocks) { block in
+                                switch block {
+                                case .chart(let chart):
+                                    CustomChartCard(chart: chart, all: all, terms: terms, built: data.built, bars: barsBinding(chart.id),
+                                                    onExpand: { expandedChart = chart },
+                                                    onEdit: { editing = chart },
+                                                    onDelete: { customRaw = CustomChartStore.encode(customCharts.filter { $0.id != chart.id }) })
+                                case .card(let card):
+                                    if card.series.contains(where: { all[$0] != nil }) {
+                                        EconomyCardView(card: card, data: data, all: all, terms: terms, stateRows: rows, national: national,
+                                                        toggles: toggles.box(for: card)) {
+                                            fullScreen = card
+                                        }
+                                    }
                                 }
                             }
                             CreateChartTile { editing = CustomChart(name: "", series: [], fromYear: nil, scaled: false) }
@@ -1708,7 +1725,7 @@ struct EconomyScreen: View {
                 }
             }
             .sheet(isPresented: $customising) {
-                CustomiseEconomyView(all: EconomyCard.all.map(\.item), order: $order, hidden: $hidden)
+                CustomiseEconomyView(all: customCharts.map(\.item) + EconomyCard.all.map(\.item), order: $order, hidden: $hidden)
             }
         }
     }
@@ -2492,5 +2509,26 @@ extension Color {
         let h = hex.trimmingCharacters(in: CharacterSet(charactersIn: "#"))
         guard h.count == 6, let v = UInt32(h, radix: 16) else { return nil }
         self.init(red: Double((v >> 16) & 0xFF) / 255, green: Double((v >> 8) & 0xFF) / 255, blue: Double(v & 0xFF) / 255)
+    }
+}
+
+/// One block on the Economy page: a topic card or a chart the person made.
+enum EconomyBlock: Identifiable {
+    case card(EconomyCard), chart(CustomChart)
+    var id: String {
+        switch self {
+        case .card(let c): c.id
+        case .chart(let c): c.orderID
+        }
+    }
+}
+
+extension CustomChart {
+    /// The section name for charts people make, in Customise Economy.
+    static let group = "Your charts"
+    /// Its place in the saved page order (beside the topic cards' ids).
+    var orderID: String { "chart:\(id.uuidString)" }
+    var item: EconomyItem {
+        EconomyItem(id: orderID, chip: name, title: name.isEmpty ? "Untitled chart" : name, group: Self.group)
     }
 }

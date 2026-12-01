@@ -191,7 +191,9 @@
         "homicide",
         "assault",
         "carTheft",
-        "sexualAssault"
+        "sexualAssault",
+        "police",
+        "policeOfficers"
       ],
       "defaultOn": [
         "homicide"
@@ -201,7 +203,9 @@
   "colors": {
     "housePrice": "#FF9F0A",
     "unitPrice": "#5E5CE6",
-    "homePrices": "#AC8E68"
+    "homePrices": "#AC8E68",
+    "police": "#0A84FF",
+    "policeOfficers": "#5E5CE6"
   },
   "links": {
     "housePrice": [
@@ -211,6 +215,14 @@
     "unitPrice": [
       "Australian Bureau of Statistics",
       "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"
+    ],
+    "police": [
+      "Productivity Commission",
+      "https://www.pc.gov.au/ongoing/report-on-government-services/justice/police-services/"
+    ],
+    "policeOfficers": [
+      "Productivity Commission",
+      "https://www.pc.gov.au/ongoing/report-on-government-services/justice/police-services/"
     ]
   },
   "linesWithBars": [
@@ -220,6 +232,8 @@
   "ownScale": [
     "participation",
     "householdDebt",
-    "profitShare"
+    "profitShare",
+    "police",
+    "policeOfficers"
   ]
 }
