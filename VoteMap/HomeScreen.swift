@@ -514,17 +514,17 @@ private struct GovernsChip: View {
             }
             .font(.subheadline.weight(.semibold))
             HStack(alignment: .top, spacing: 10) {
-                house(seats.jurisdiction == .federal ? "House" : "Lower",
+                house(seats.upper == nil ? "One house" : "Lower",
                       Hemicycle(colors: seats.seatColors, majority: seats.majority),
                       "\(g.seats)/\(seats.total)", g.color)
                 if let u = seats.upper, let top = u.makeup.first {
                     let counting = u.undecided > 0 && u.composition == nil
-                    house(u.house == "Senate" ? "Senate" : "Upper",
+                    house("Upper",
                           Hemicycle(colors: u.seatColors, majority: u.majority),
                           counting ? "counting" : "\(top.seats)/\(u.seats)",
                           counting ? Hemicycle.uncalledColor : top.color)
                 } else {
-                    Text("One house")
+                    Text("No upper house")
                         .font(.caption2).foregroundStyle(.tertiary)
                         .frame(width: 64, height: 32)
                 }

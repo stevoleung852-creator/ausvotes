@@ -179,13 +179,14 @@ struct ParliamentTile: View {
             }
             // Both houses side by side: the lower house (where government is formed) and the upper house.
             HStack(alignment: .top, spacing: 14) {
-                HouseColumn(title: seats.jurisdiction == .federal ? "House of Reps" : seats.houseName,
+                HouseColumn(role: seats.upper == nil ? "One house" : "Lower house",
+                            title: seats.jurisdiction == .federal ? "House of Reps" : seats.houseName,
                             total: seats.total, colors: seats.seatColors, majority: seats.majority,
                             rows: seats.rows.prefix(3).map { ($0.party.shortName, $0.party.color, $0.seats) },
                             pending: seats.uncalled > 0 ? ("Not called", seats.uncalled) : nil)
                 if let u = seats.upper {
                     Divider()
-                    HouseColumn(title: u.house, total: u.seats, colors: u.seatColors, majority: u.majority,
+                    HouseColumn(role: "Upper house", title: u.house, total: u.seats, colors: u.seatColors, majority: u.majority,
                                 rows: u.makeup.prefix(3).map { (Self.short($0.party, $0.name), $0.color, $0.seats) },
                                 pending: u.undecided > 0 ? ("Not decided", u.undecided) : nil)
                 } else {
@@ -239,6 +240,8 @@ struct ParliamentTile: View {
 
 /// One house in a parliament tile: its name and size, a half-circle seat chart and the biggest parties.
 private struct HouseColumn: View {
+    /// "Lower house", "Upper house" or "One house", above the chamber's own name.
+    let role: String
     let title: String
     let total: Int
     let colors: [Color]
@@ -248,8 +251,11 @@ private struct HouseColumn: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text("\(title) · \(total)").font(.caption).foregroundStyle(.secondary)
-                .lineLimit(1).minimumScaleFactor(0.7)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(role.uppercased()).font(.caption2.weight(.semibold)).foregroundStyle(.secondary)
+                Text("\(title) · \(total)").font(.caption).foregroundStyle(.secondary)
+                    .lineLimit(1).minimumScaleFactor(0.7)
+            }
             Hemicycle(colors: colors, majority: majority)
                 .allowsHitTesting(false)   // taps on the chart open the parliament, like the rest of the tile
                 .padding(.vertical, 2)
@@ -708,14 +714,15 @@ struct ParliamentSummaryRow: View {
             }
             // Both houses side by side, like the parliament's tile.
             HStack(alignment: .top, spacing: 14) {
-                house(name: seats.jurisdiction == .federal ? "House of Reps" : seats.houseName,
+                house(role: seats.upper == nil ? "One house" : "Lower house",
+                      name: seats.jurisdiction == .federal ? "House of Reps" : seats.houseName,
                       colors: seats.seatColors, majority: seats.majority,
                       line: seats.isCounting ? "\(g.name) ahead, \(g.seats) of \(seats.total)"
                                              : "\(g.name) \(g.seats) of \(seats.total) · \(seats.hasMajority ? "majority" : "minority")",
                       color: g.color)
                 if let u = seats.upper, let top = u.makeup.first {
                     let counting = u.undecided > 0 && u.composition == nil
-                    house(name: u.house, colors: u.seatColors, majority: u.majority,
+                    house(role: "Upper house", name: u.house, colors: u.seatColors, majority: u.majority,
                           line: counting ? "Still counting"
                                          : "\(ParliamentTile.short(top.party, top.name)) \(top.seats) of \(u.seats) · \(top.seats >= u.majority ? "majority" : "no majority")",
                           color: counting ? Hemicycle.uncalledColor : top.color)
@@ -725,9 +732,12 @@ struct ParliamentSummaryRow: View {
         .padding(.vertical, 4)
     }
 
-    private func house(name: String, colors: [Color], majority: Int, line: String, color: Color) -> some View {
+    private func house(role: String, name: String, colors: [Color], majority: Int, line: String, color: Color) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(name).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(role.uppercased()).font(.caption2.weight(.semibold)).foregroundStyle(.secondary)
+                Text(name).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
+            }
             Hemicycle(colors: colors, majority: majority)
                 .frame(maxWidth: 150)
                 .allowsHitTesting(false)
@@ -829,7 +839,7 @@ struct ParliamentsScreen: View {
     private var grid: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                Text("Who holds the seats in each parliament's lower and upper house. Tap one to see what it's been voting on.")
+                Text("Who holds the seats in each parliament. The lower house is where government is formed; the upper house reviews and votes on its laws. Tap a parliament to see what it's been voting on.")
                     .font(.subheadline).foregroundStyle(.secondary)
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: wide ? 420 : 320), spacing: 12)], spacing: 12) {
                     ForEach(Jurisdiction.allCases) { j in
