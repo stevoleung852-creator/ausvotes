@@ -383,6 +383,11 @@ struct ParliamentOverview: View {
                     }
                 }
                 if let u = seats.upper { upperHouseCard(u) }
+                AskAIRow(prompt: askPrompt,
+                         subtitle: seats.upper == nil ? "Who holds power and what it means for passing laws"
+                                                  : "Who holds power in both houses and what it means for passing laws")
+                    .padding(16)
+                    .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
                 // No votes to show: the note goes last, after the seats, rather than ahead of them.
                 if showsVotes && !hasVotes { latestVotes }
                 Text(footer).font(.footnote).foregroundStyle(.secondary)
@@ -554,6 +559,24 @@ struct ParliamentOverview: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
         }
+    }
+
+    /// The question for Ask AI, with the seats in each house.
+    private var askPrompt: AskAIPrompt {
+        let g = seats.governmentBloc, o = seats.oppositionBloc
+        let name = seats.jurisdiction == .federal ? "Federal Parliament" : "\(seats.jurisdiction.label) Parliament"
+        var facts = ["\(seats.houseName) (\(seats.total) seats, \(seats.majority) for a majority) after the \(String(seats.election.year)) election\(seats.isCounting ? ", still counting" : "")"]
+        facts.append("\(seats.isCounting ? "Ahead" : "Government"): \(g.name) \(g.seats)\(g.breakdown.isEmpty ? "" : " (\(g.breakdown))")")
+        facts.append("\(seats.isCounting ? "Behind" : "Opposition"): \(o.name) \(o.seats)")
+        facts.append("Crossbench: \(seats.crossbench)" + (seats.uncalled > 0 ? "; not called yet: \(seats.uncalled)" : ""))
+        if let u = seats.upper {
+            facts.append("\(u.house) (\(u.seats) seats, \(u.majority) for a majority): " + u.makeup.prefix(8).map { "\($0.name) \($0.seats)" }.joined(separator: ", ")
+                         + (u.undecided > 0 ? ", undecided \(u.undecided)" : ""))
+        } else {
+            facts.append("No upper house: laws pass with the \(seats.houseName) alone")
+        }
+        return AskAIPrompt(question: "Explain the balance of power in the \(name): who governs, whether they control \(seats.upper == nil ? "the parliament" : "both houses"), and what that means for passing laws.",
+                           context: facts, source: "electoral commission results")
     }
 
     private func upperNote(_ u: UpperHouse) -> String {

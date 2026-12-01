@@ -38,6 +38,11 @@ struct MemberProfileView: View {
         return List {
             Section { header }
 
+            Section {
+                AskAIRow(prompt: askPrompt(records, splits),
+                         subtitle: "Summarise how \(person.name.components(separatedBy: " ").first ?? person.name) has voted and where they break from \(partyLabel)")
+            }
+
             if !records.isEmpty {
                 Section {
                     LabeledContent("Policies voted on", value: "\(records.count)")
@@ -178,6 +183,19 @@ struct MemberProfileView: View {
 
     private var role: String {
         person.house == "senate" ? "Senator for \(person.electorate)" : "Member for \(person.electorate)"
+    }
+
+    /// The question for Ask AI, with this MP's record from They Vote For You.
+    private func askPrompt(_ records: [Record], _ splits: [Record]) -> AskAIPrompt {
+        let role = person.house == "senate" ? "Senator for \(person.electorate)" : "Member for \(person.electorate)"
+        var facts = ["\(person.name), \(person.partyName), \(role) (Federal Parliament)"]
+        if let along = withParty(records) { facts.append("Votes like their party on \(along)% of policies") }
+        facts += records.sorted { abs($0.agreement - 50) > abs($1.agreement - 50) }.prefix(8).map {
+            "\($0.policy.name): \(Int($0.agreement.rounded()))% for" + ($0.party.map { " (party average \(Int($0.agreement.rounded()))%)" } ?? "")
+        }
+        facts += splits.prefix(4).map { "Differs from their party on: \($0.policy.name)" }
+        return AskAIPrompt(question: "Summarise how \(person.name) has voted in federal Parliament: what they've supported and opposed, where they've broken from their party, and what they're known for.",
+                           context: facts, source: "They Vote For You voting records")
     }
 
     private var partyLabel: String {
