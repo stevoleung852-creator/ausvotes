@@ -109,7 +109,7 @@ struct PromiseCheck {
             switch self {
             case .onTrack: .teal
             case .delivered: .green
-            case .late: .mint
+            case .late: Color(red: 0.62, green: 0.84, blue: 0.36)
             case .offTrack: .orange
             case .notDelivered: .red
             case .unfinished: .purple
@@ -428,22 +428,28 @@ struct PromisesScreen: View {
     @ViewBuilder private func picker(places: [String], here: [PromiseData], chosen: PromiseData) -> some View {
         VStack(alignment: .leading, spacing: 10) {
             if places.count > 1 {
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: 8) {
-                        ForEach(places, id: \.self) { p in
-                            let on = p == place
-                            Button { place = p; governmentID = nil } label: {
-                                Text(p == "federal" ? "Federal" : (Jurisdiction(rawValue: p)?.shortLabel ?? p.uppercased()))
-                                    .font(.subheadline.weight(.medium))
-                                    .padding(.horizontal, 14).padding(.vertical, 7)
-                                    .background(on ? Color.accentColor : Color(.tertiarySystemFill), in: .capsule)
-                                    .foregroundStyle(on ? .white : .primary)
+                // The list (and this row with it) is rebuilt for each government, which would scroll the row back to
+                // the start; keep the chosen parliament in view instead.
+                ScrollViewReader { proxy in
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(places, id: \.self) { p in
+                                let on = p == place
+                                Button { place = p; governmentID = nil } label: {
+                                    Text(p == "federal" ? "Federal" : (Jurisdiction(rawValue: p)?.shortLabel ?? p.uppercased()))
+                                        .font(.subheadline.weight(.medium))
+                                        .padding(.horizontal, 14).padding(.vertical, 7)
+                                        .background(on ? Color.accentColor : Color(.tertiarySystemFill), in: .capsule)
+                                        .foregroundStyle(on ? .white : .primary)
+                                }
+                                .buttonStyle(.plain)
+                                .id(p)
                             }
-                            .buttonStyle(.plain)
                         }
                     }
+                    .scrollClipDisabled()
+                    .onAppear { proxy.scrollTo(place, anchor: .center) }
                 }
-                .scrollClipDisabled()
             }
             if here.count > 1 {
                 Menu {
@@ -479,39 +485,8 @@ private struct PromiseList: View {
         List {
             if let header { Section { header } }
             Section {
-                VStack(alignment: .leading, spacing: 10) {
-                    HStack(spacing: 6) {
-                        Circle().fill(data.partyValue.color).frame(width: 9, height: 9)
-                        Text("\(data.government) government's promises").font(.headline)
-                    }
-                    Text(data.isCurrent
-                         ? "Promises with a number, checked against official figures. The same rules judge every promise."
-                         : "This government has left office (\(data.years)). Its promises are judged only on the official figures up to its last day, by the same rules as every other government. \"Unfinished\" means it left before the deadline.")
-                        .font(.subheadline).foregroundStyle(.secondary)
-                    if data.isCurrent {
-                        // When the figures were last looked at, and when they will be next (the monthly check).
-                        Label(updateText(data), systemImage: "clock")
-                            .font(.caption).foregroundStyle(.secondary)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: 8) {
-                            chip(nil, "All \(checked.count)")
-                            ForEach([PromiseCheck.Status.delivered, .late, .onTrack, .offTrack, .notYet, .notDelivered, .unfinished, .awaiting], id: \.self) { s in
-                                if let n = counts[s], n > 0 { chip(s, "\(s.rawValue) \(n)") }
-                            }
-                        }
-                    }
-                    .scrollClipDisabled()
-                    // What the bar and its tick mean.
-                    HStack(spacing: 6) {
-                        Capsule().fill(Color.accentColor).frame(width: 18, height: 6)
-                        Text("progress so far").font(.caption).foregroundStyle(.secondary)
-                        Rectangle().fill(Color.primary.opacity(0.7)).frame(width: 2, height: 12).padding(.leading, 8)
-                        Text("where it should be by now").font(.caption).foregroundStyle(.secondary)
-                    }
-                    .accessibilityElement(children: .combine)
-                }
+                PromiseSummary(data: data, total: checked.count, counts: counts, filter: $filter,
+                               updateText: data.isCurrent ? updateText(data) : nil)
                 .padding(.vertical, 4)
             }
             if checked.isEmpty {
@@ -539,23 +514,11 @@ private struct PromiseList: View {
         cal.timeZone = TimeZone(identifier: "Australia/Sydney") ?? .current
         let monthStart = cal.date(from: cal.dateComponents([.year, .month], from: .now)) ?? .now
         let next = cal.date(byAdding: .month, value: 1, to: monthStart) ?? .now
-        let last = PromiseChecker.date(data.checked).map { "Official figures last checked \(PromiseChecker.dateLabel($0)) · " } ?? ""
-        return last + "next check \(PromiseChecker.dateLabel(next)) (on the 1st of each month)"
-    }
-
-    private func chip(_ s: PromiseCheck.Status?, _ label: String) -> some View {
-        let on = filter == s
-        return Button { filter = s } label: {
-            HStack(spacing: 5) {
-                if let s { Circle().fill(s.color).frame(width: 7, height: 7) }
-                Text(label)
-            }
-            .font(.caption.weight(.semibold))
-            .padding(.horizontal, 10).padding(.vertical, 6)
-            .background(on ? Color.accentColor : Color(.tertiarySystemFill), in: .capsule)
-            .foregroundStyle(on ? .white : .primary)
+        let nextText = PromiseChecker.dateLabel(next)
+        if let last = PromiseChecker.date(data.checked) {
+            return "Figures checked \(PromiseChecker.dateLabel(last)) · next check \(nextText)"
         }
-        .buttonStyle(.plain)
+        return "Next check \(nextText) · official figures are checked on the 1st of each month"
     }
 }
 
@@ -822,5 +785,99 @@ struct PromiseDetailView: View {
         if let note = promise.measure.note { facts.append("Measurement note: \(note)") }
         return AskAIPrompt(question: "How is the federal government going on this election promise, what's driving progress, and what do supporters and critics say?",
                            context: facts, source: "official figures in the AusVotes app", title: promise.title)
+    }
+}
+
+/// The top of a government's promise list: how many are delivered, a bar split by verdict, a legend that filters
+/// the list, the bar key, and when the figures were last and will next be checked.
+private struct PromiseSummary: View {
+    let data: PromiseData
+    let total: Int
+    let counts: [PromiseCheck.Status: Int]
+    @Binding var filter: PromiseCheck.Status?
+    let updateText: String?
+
+    private static let order: [PromiseCheck.Status] = [.delivered, .late, .onTrack, .notYet, .offTrack, .notDelivered, .unfinished, .awaiting]
+    private var present: [(PromiseCheck.Status, Int)] { Self.order.compactMap { s in counts[s].flatMap { $0 > 0 ? (s, $0) : nil } } }
+    private var delivered: Int { (counts[.delivered] ?? 0) + (counts[.late] ?? 0) }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(spacing: 6) {
+                Circle().fill(data.partyValue.color).frame(width: 9, height: 9)
+                Text("\(data.government) government's promises").font(.headline)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            // The headline number.
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text("\(delivered)").font(.system(size: 40, weight: .bold, design: .rounded)).monospacedDigit()
+                Text("of \(total) delivered").font(.title3.weight(.medium)).foregroundStyle(.secondary)
+            }
+            .accessibilityElement(children: .combine)
+            if total > 0 { breakdownBar }
+            legend
+            Divider()
+            Text(data.isCurrent
+                 ? "Promises with a number, checked against official figures. The same rules judge every promise."
+                 : "This government has left office (\(data.years)). Its promises are judged only on the official figures up to its last day, by the same rules as every other government. \"Unfinished\" means it left before the deadline.")
+                .font(.footnote).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+            // What each row's bar and tick mean.
+            HStack(spacing: 6) {
+                Capsule().fill(Color.accentColor).frame(width: 18, height: 6)
+                Text("progress so far").font(.caption).foregroundStyle(.secondary)
+                Rectangle().fill(Color.primary.opacity(0.7)).frame(width: 2, height: 12).padding(.leading, 8)
+                Text("where it should be by now").font(.caption).foregroundStyle(.secondary)
+            }
+            .accessibilityElement(children: .combine)
+            if let updateText {
+                Label(updateText, systemImage: "clock")
+                    .font(.caption).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.vertical, 6)
+    }
+
+    /// One bar split by verdict, in each verdict's colour.
+    private var breakdownBar: some View {
+        GeometryReader { geo in
+            let gap = 2.0
+            let usable = geo.size.width - gap * Double(max(0, present.count - 1))
+            HStack(spacing: gap) {
+                ForEach(present, id: \.0) { s, n in
+                    Rectangle().fill(s.color)
+                        .opacity(filter == nil || filter == s ? 1 : 0.3)
+                        .frame(width: max(4, usable * Double(n) / Double(total)))
+                }
+            }
+        }
+        .frame(height: 12)
+        .clipShape(.capsule)
+        .accessibilityElement()
+        .accessibilityLabel(present.map { "\($0.1) \($0.0.rawValue.lowercased())" }.joined(separator: ", "))
+    }
+
+    /// Each verdict with its count, two to a row; tap one to show only those promises, tap again for all.
+    private var legend: some View {
+        LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], alignment: .leading, spacing: 8) {
+            ForEach(present, id: \.0) { s, n in
+                let on = filter == s
+                Button { filter = on ? nil : s } label: {
+                    HStack(spacing: 6) {
+                        Circle().fill(s.color).frame(width: 8, height: 8)
+                        Text(s.rawValue).font(.subheadline).lineLimit(1).minimumScaleFactor(0.85)
+                        Spacer(minLength: 4)
+                        Text("\(n)").font(.subheadline.weight(.semibold)).monospacedDigit()
+                    }
+                    .padding(.horizontal, 10).padding(.vertical, 8)
+                    .background(on ? s.color.opacity(0.22) : Color(.tertiarySystemFill), in: .rect(cornerRadius: 10))
+                    .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(on ? s.color : .clear, lineWidth: 1.5))
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(on ? .isSelected : [])
+            }
+        }
     }
 }
