@@ -84,10 +84,10 @@ struct LatestVotesView: View {
                     ForEach(list) { vote in
                         if let lists = data.divisionVotes?[vote.id] {
                             NavigationLink { VoteDetailView(vote: vote, lists: lists, data: data) } label: {
-                                LatestVoteRow(vote: vote, lists: lists)
+                                LatestVoteRow(vote: vote, lists: lists, all: data.latestVotes)
                             }
                         } else {
-                            LatestVoteRow(vote: vote, lists: nil)
+                            LatestVoteRow(vote: vote, lists: nil, all: data.latestVotes)
                         }
                     }
                 }
@@ -108,7 +108,7 @@ struct LatestVotesView: View {
                         : stateName == "Victorian"
                         ? "From the Parliament of Victoria's official minutes (Votes and Proceedings, and Minutes of the Proceedings), usually within a day or two of each sitting. Parties come from the Parliament's member list."
                         : "From the NSW Parliament's Hansard, usually within a day or two of each sitting. Parties come from Wikidata and the 2023 election; a few members' parties aren't known.")
-                     : "House votes come from Parliament's division records, usually within a day of each sitting. Senate votes come from \(data.source) once it has them, which can take a week or more.")
+                     : "House votes come from Parliament's division records, usually within a day of each sitting. Senate votes come from \(data.source) once it has them, which can take a week or more. A bill's progress comes from these votes and the Federal Register of Legislation: many stages pass without a recorded vote, so a step shows once a later vote or Royal Assent confirms it.")
             }
         }
         .listStyle(.insetGrouped)
@@ -122,6 +122,8 @@ struct LatestVotesView: View {
 struct LatestVoteRow: View {
     let vote: PolicyVote
     let lists: DivisionVotes?
+    /// Every vote in the list, to work out how far this vote's bill has got (federal bills only).
+    var all: [PolicyVote]? = nil
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
@@ -150,6 +152,10 @@ struct LatestVoteRow: View {
                 if let p = vote.policies, !p.isEmpty {
                     Text("· \(p.count) \(p.count == 1 ? "policy" : "policies")").font(.caption).foregroundStyle(.secondary)
                 }
+            }
+            // Every vote linked to a bill, procedural ones included, shows how far that bill has got.
+            if let all, let journey = BillJourney.of(vote, in: all) {
+                BillJourneyBar(journey: journey).padding(.top, 2)
             }
             if let lists {
                 HStack(spacing: 10) {

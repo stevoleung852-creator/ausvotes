@@ -432,7 +432,7 @@ struct ParliamentOverview: View {
                                     HStack(alignment: .center) {
                                         VStack(alignment: .leading, spacing: 2) {
                                             Text(vote.displayDate).font(.caption).foregroundStyle(.secondary)
-                                            LatestVoteRow(vote: vote, lists: lists)
+                                            LatestVoteRow(vote: vote, lists: lists, all: all)
                                         }
                                         Spacer(minLength: 8)
                                         Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
@@ -441,7 +441,7 @@ struct ParliamentOverview: View {
                                 }
                                 .buttonStyle(.plain)
                             } else {
-                                LatestVoteRow(vote: vote, lists: nil)
+                                LatestVoteRow(vote: vote, lists: nil, all: all)
                             }
                         }
                         .padding(.vertical, 10)

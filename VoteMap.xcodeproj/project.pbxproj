@@ -28,6 +28,7 @@
 		7FEA82BC695CC84BED04CDA2 /* LiveResults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 389C258A3C7D29AF8BD32FAA /* LiveResults.swift */; };
 		8A2B6560EB1EF91CE66BBBCD /* SpendingCompare.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA5F539F546296B385C2860B /* SpendingCompare.swift */; };
 		948CE17259EDE77F0C92A0E9 /* CustomCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB2F2AF61F1F815FC83ABF3 /* CustomCharts.swift */; };
+		953DB7BD1130128D6095A003 /* BillJourney.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67FA48C37DE2931EC6BB9042 /* BillJourney.swift */; };
 		9ADF1BE8681847D5AE3CB9A0 /* Parliaments.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFCFA3FD33F0E8F2A52BABB /* Parliaments.swift */; };
 		9E8C926BF754EF42D12A8288 /* InAppBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B266C3B25F2A7182A2CD5414 /* InAppBrowser.swift */; };
 		B633CE22AEA87506B2383C1C /* AIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F9D50C9D947DD12C7F717FE /* AIClient.swift */; };
@@ -61,6 +62,7 @@
 		51ACD023E985C4AB9163E42C /* PolicyAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PolicyAssistant.swift; sourceTree = "<group>"; };
 		5C173FAC1EBDD996FB54798D /* ResultsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsScreen.swift; sourceTree = "<group>"; };
 		61B9740972D05BD357554EE8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		67FA48C37DE2931EC6BB9042 /* BillJourney.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillJourney.swift; sourceTree = "<group>"; };
 		6FE1FC4A2C7FA2D2AABC2A89 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		74C89A7890D672AA4B0020DE /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
 		7AC8D18BF59B5F886C099C1C /* EconomyScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EconomyScreen.swift; sourceTree = "<group>"; };
@@ -101,6 +103,7 @@
 			isa = PBXGroup;
 			children = (
 				7C750DCA6DFEC952E236E017 /* Assets.xcassets */,
+				67FA48C37DE2931EC6BB9042 /* BillJourney.swift */,
 				E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */,
 				AEB2F2AF61F1F815FC83ABF3 /* CustomCharts.swift */,
 				0325BB60C79AD95965854C21 /* DataStore.swift */,
@@ -242,6 +245,7 @@
 				B633CE22AEA87506B2383C1C /* AIClient.swift in Sources */,
 				BC05D28D744968F859021129 /* AIProvider.swift in Sources */,
 				EB38936E8E446372AF426159 /* AISettingsView.swift in Sources */,
+				953DB7BD1130128D6095A003 /* BillJourney.swift in Sources */,
 				F92E5F8CD643EDAF651B8730 /* ChartSelection.swift in Sources */,
 				948CE17259EDE77F0C92A0E9 /* CustomCharts.swift in Sources */,
 				7B57FD382D2ECFB4C3F74556 /* DataStore.swift in Sources */,
@@ -313,7 +317,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 56;
+				CURRENT_PROJECT_VERSION = 57;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -433,7 +437,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 56;
+				CURRENT_PROJECT_VERSION = 57;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_NS_ASSERTIONS = NO;

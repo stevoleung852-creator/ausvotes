@@ -436,7 +436,7 @@ struct PoliciesScreen: View {
                     let lists = data.divisionVotes?[vote.id]
                     let row = VStack(alignment: .leading, spacing: 2) {
                         Text(vote.displayDate).font(.caption).foregroundStyle(.secondary)
-                        LatestVoteRow(vote: vote, lists: lists)
+                        LatestVoteRow(vote: vote, lists: lists, all: data.latestVotes)
                     }
                     if let lists {
                         if sizeClass == .regular && !embedded {
