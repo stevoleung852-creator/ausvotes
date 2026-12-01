@@ -47,6 +47,7 @@ struct SeatStatusExplainer: View {
     private var top2: [Candidate] { Array(seat.candidates.prefix(2)) }
 
     private var reason: String {
+        if seat.isTCPPending { return "The VEC is redoing its preference count between a new pair of candidates." }
         if seat.isInDoubt { return "The VEC is counting preferences between the wrong two candidates." }
         if seat.tcpIsWrongPair { return "The top two are neck and neck, and the VEC is counting preferences between a different pair." }
         return "Less than a point separates the top two after preferences."
@@ -55,7 +56,18 @@ struct SeatStatusExplainer: View {
     private var points: [String] {
         var out: [String] = []
         let pair = seat.tcp.map { $0.party.name }.joined(separator: " v ")
-        if seat.isInDoubt || seat.tcpIsWrongPair {
+        if seat.isTCPPending {
+            if top2.count == 2 {
+                out.append("Top two on first preferences: \(who(top2[0])) \(share(top2[0])) and \(who(top2[1])) \(share(top2[1])).")
+            }
+            if seat.tcp.count == 2 {
+                out.append("The VEC now expects \(who(seat.tcp[0])) and \(who(seat.tcp[1])) to be the final two, and has set that count back to zero while it rechecks the votes.")
+            }
+            let rest = seat.candidates.dropFirst(2).prefix(2).map { "\($0.party.name) \(pctText($0.pct))" }
+            if !rest.isEmpty {
+                out.append("Preferences from the other candidates (\(rest.joined(separator: ", ")) and others) will decide it.")
+            }
+        } else if seat.isInDoubt || seat.tcpIsWrongPair {
             if top2.count == 2 {
                 out.append("Top two on first preferences: \(who(top2[0])) \(share(top2[0])) and \(who(top2[1])) \(share(top2[1])).")
             }
@@ -86,13 +98,16 @@ struct SeatStatusExplainer: View {
     /// Votes between the two candidates who matter: first preferences when the VEC is counting the
     /// wrong pair, otherwise its two-candidate count.
     private var gapVotes: Int? {
-        if seat.isInDoubt || seat.tcpIsWrongPair {
+        if seat.isInDoubt || seat.tcpIsWrongPair || seat.isTCPPending {
             return top2.count == 2 ? top2[0].votes - top2[1].votes : nil
         }
         return seat.tcp.count == 2 ? seat.tcp[0].votes - seat.tcp[1].votes : nil
     }
 
     private var next: String {
+        if seat.isTCPPending {
+            return "Preference totals will appear as the VEC rechecks the votes, usually over the next few days. We'll show a leader once they do."
+        }
         if seat.isInDoubt || seat.tcpIsWrongPair {
             return "As counting goes on, the VEC redoes the preference count between the real top two. We'll show a leader once it does."
         }

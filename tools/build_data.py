@@ -399,7 +399,14 @@ def parse_vec_district(page, prev_shares):
     # The VEC picks each district's two finalists before polling day. When the count shows a different
     # top two, its two-candidate count is between the wrong pair: trust it only if its leader also leads
     # on first preferences; otherwise the seat is in doubt until the VEC recounts the right pair.
-    if not declared and len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
+    # The VEC has picked a new pair for its two-candidate count and reset it to zero while it rechecks the
+    # votes: no preference figures yet, so nobody is shown as ahead.
+    if not declared and seat["tcp"] and sum(c["votes"] for c in seat["tcp"]) == 0:
+        lead = None
+        seat["inDoubt"] = True
+        seat["tcpPending"] = True
+        seat.pop("margin", None)
+    elif not declared and len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
         pair = {c["name"] for c in seat["tcp"]}
         top2 = {c["name"] for c in seat["candidates"][:2]}
         if pair != top2 and seat["tcp"][0]["name"] != seat["candidates"][0]["name"]:

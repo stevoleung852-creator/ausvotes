@@ -119,6 +119,10 @@ struct Seat: Codable, Identifiable {
     /// the two-candidate count is between the wrong pair). Nobody is shown as ahead.
     var tooClose: Bool? = nil
     var isTooClose: Bool { tooClose == true }
+    /// Live counts only: the commission has picked a new pair for its two-candidate count and reset it to zero
+    /// while it rechecks the votes. Shown as in doubt, with the pair it's now counting.
+    var tcpPending: Bool? = nil
+    var isTCPPending: Bool { tcpPending == true }
     /// Live counts only: enrolled voters and votes counted so far (formal and informal).
     var enrolled: Int? = nil
     var totalVotes: Int? = nil

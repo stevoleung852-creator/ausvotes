@@ -118,8 +118,13 @@ enum LiveResults {
         // The VEC picks the two finalists before polling day. If the count shows a different top two and
         // its two-candidate leader isn't ahead on first preferences either, the seat is in doubt.
         let byVotes = raw.sorted { $0.votes > $1.votes }
-        var inDoubt = false, tooClose = false
-        if !declared, tcp.count == 2, byVotes.count >= 2 {
+        var inDoubt = false, tooClose = false, tcpPending = false
+        if !declared, !tcp.isEmpty, tcpTotal == 0 {
+            // The VEC has picked a new pair and reset its two-candidate count while it rechecks the votes.
+            leader = nil
+            inDoubt = true
+            tcpPending = true
+        } else if !declared, tcp.count == 2, byVotes.count >= 2 {
             let wrongPair = Set(tcp.map(\.name)) != Set(byVotes.prefix(2).map(\.name))
             let fpLead = pct(byVotes[0].votes, formal) - pct(byVotes[1].votes, formal)
             if wrongPair, tcp[0].name != byVotes[0].name {
@@ -153,6 +158,7 @@ enum LiveResults {
             margin: tcp.count == 2 && !inDoubt ? ((tcp[0].pct - 50) * 100).rounded() / 100 : nil,
             counted: enrolled > 0 ? (1000 * total / enrolled).rounded() / 10 : nil,
             declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil,
+            tcpPending: tcpPending ? true : nil,
             enrolled: enrolled > 0 ? Int(enrolled) : nil, totalVotes: total > 0 ? Int(total) : nil)
         let updated = matches(#"Last updated:\s*([^<]+)"#, in: page).first.map { $0[1].trimmingCharacters(in: .whitespacesAndNewlines) }
         return (seat, updated)

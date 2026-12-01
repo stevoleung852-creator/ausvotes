@@ -50,9 +50,16 @@ struct SeatDetailView: View {
             }
 
             if seat.tcp.count == 2 {
+                if seat.isTCPPending {
+                    Section("Two-candidate preferred") {
+                        Text("The VEC is redoing this count between \(seat.tcp[0].name) (\(seat.tcp[0].party.name)) and \(seat.tcp[1].name) (\(seat.tcp[1].party.name)). Totals will appear as it rechecks the votes.")
+                            .font(.subheadline).foregroundStyle(.secondary)
+                    }
+                } else {
                 Section(seat.isInDoubt || (seat.isTooClose && seat.tcpIsWrongPair) ? "Two-candidate count (not the leading pair)"
                                                                        : "Two-candidate preferred") {
                     TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1])
+                }
                 }
             }
 
