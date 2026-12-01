@@ -4,6 +4,8 @@ import SwiftUI
 struct LatestVotesRow: View {
     let count: Int
     let newest: PolicyVote
+    /// How many houses the votes come from (2 = both houses).
+    var houses = 1
     var title = "Latest votes in Parliament"
 
     var body: some View {
@@ -14,7 +16,7 @@ struct LatestVotesRow: View {
                 .background(Color.indigo.gradient, in: .rect(cornerRadius: 10))
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.headline)
-                Text("\(count) votes over six months · newest \(newest.displayDate)")
+                Text("\(count) votes \(houses > 1 ? "in both houses " : "")over six months · newest \(newest.displayDate)")
                     .font(.caption).foregroundStyle(.secondary)
             }
         }

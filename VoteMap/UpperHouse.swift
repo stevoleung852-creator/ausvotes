@@ -339,3 +339,57 @@ struct UpperHouseRegionView: View {
         return s
     }
 }
+
+/// One upper house election on its own page (opened from History): the summary, the whole chamber after it,
+/// and each region's count.
+struct UpperHouseElectionView: View {
+    let council: UpperHouse
+    let year: Int
+
+    var body: some View {
+        List {
+            UpperHouseSummary(council: council)
+            if !council.isHalf, council.isFinal {
+                UpperHouseMakeupSection(council: council, title: "Whole \(council.house == "Senate" ? "Senate" : "council")")
+            }
+            Section(council.regions.count > 1 ? council.regionWord : "Votes by group") {
+                ForEach(council.regions) { r in
+                    NavigationLink { UpperHouseRegionView(region: r, house: council.house) } label: {
+                        UpperHouseRegionRow(region: r)
+                    }
+                }
+            }
+        }
+        .navigationTitle("\(String(year)) \(council.house)")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+extension UpperHouse {
+    /// The app's party for a party code, for charts: minor parties count as Other, joint tickets as Coalition.
+    static func chartParty(_ code: String) -> Party {
+        code == "COAL" ? .coalition : (Party(rawValue: code) ?? .OTH)
+    }
+    /// Seats each party held in the whole chamber after this election (seats decided so far while counting).
+    var chamberSeats: [Party: Int] {
+        var out: [Party: Int] = [:]
+        if let composition {
+            for c in composition { out[Self.chartParty(c.party), default: 0] += c.seats }
+        } else {
+            for r in regions { for g in r.groups { out[Self.chartParty(g.party), default: 0] += r.seatsWon(g) } }
+        }
+        return out
+    }
+    /// First-preference share per party across all regions.
+    var voteShare: [Party: Double] {
+        var votes: [Party: Double] = [:]
+        var formal = 0.0
+        for r in regions {
+            let f = Double(r.formal ?? 0)
+            formal += f
+            for g in r.groups { votes[Self.chartParty(g.party), default: 0] += g.votes.map(Double.init) ?? g.pct / 100 * f }
+        }
+        guard formal > 0 else { return [:] }
+        return votes.mapValues { 100 * $0 / formal }
+    }
+}

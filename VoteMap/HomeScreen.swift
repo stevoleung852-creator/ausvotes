@@ -498,30 +498,54 @@ private struct SectionHeader: View {
     }
 }
 
-/// One parliament in the "Who governs" strip.
+/// One parliament in the "Who governs" strip: who governs, then both houses' seat charts side by side
+/// (or a note where there's only one house).
 private struct GovernsChip: View {
     let seats: ParliamentSeats
 
     var body: some View {
         let g = seats.governmentBloc
-        HStack(spacing: 10) {
-            Hemicycle(colors: seats.seatColors, majority: seats.majority)
-                .frame(width: 54)
-                .allowsHitTesting(false)
-            VStack(alignment: .leading, spacing: 1) {
-                Text(seats.jurisdiction.shortLabel).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
-                HStack(spacing: 5) {
-                    Circle().fill(g.color).frame(width: 7, height: 7)
-                    Text(seats.isCounting ? "Counting" : g.name).font(.subheadline.weight(.semibold)).lineLimit(1)
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 6) {
+                // Place and government at the same size; the place in grey so the government stands out.
+                Text(seats.jurisdiction.shortLabel).foregroundStyle(.secondary)
+                Circle().fill(g.color).frame(width: 7, height: 7)
+                Text(seats.isCounting ? "Counting" : g.name).lineLimit(1)
+            }
+            .font(.subheadline.weight(.semibold))
+            HStack(alignment: .top, spacing: 10) {
+                house(seats.jurisdiction == .federal ? "House" : "Lower",
+                      Hemicycle(colors: seats.seatColors, majority: seats.majority),
+                      "\(g.seats)/\(seats.total)", g.color)
+                if let u = seats.upper, let top = u.makeup.first {
+                    let counting = u.undecided > 0 && u.composition == nil
+                    house(u.house == "Senate" ? "Senate" : "Upper",
+                          Hemicycle(colors: u.seatColors, majority: u.majority),
+                          counting ? "counting" : "\(top.seats)/\(u.seats)",
+                          counting ? Hemicycle.uncalledColor : top.color)
+                } else {
+                    Text("One house")
+                        .font(.caption2).foregroundStyle(.tertiary)
+                        .frame(width: 64, height: 32)
                 }
-                Text(seats.isCounting ? "\(g.name) ahead \(g.seats)" : "\(g.seats) of \(seats.total)")
-                    .font(.caption).foregroundStyle(.secondary).monospacedDigit()
             }
         }
         .padding(.horizontal, 12).padding(.vertical, 10)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16, style: .continuous))
         .contentShape(.rect(cornerRadius: 16))
         .accessibilityElement(children: .combine)
+    }
+
+    /// A house's chart with its biggest party's seats underneath ("● Senate 29/76").
+    private func house(_ name: String, _ chart: Hemicycle, _ line: String, _ color: Color) -> some View {
+        VStack(alignment: .leading, spacing: 3) {
+            chart.frame(width: 64).allowsHitTesting(false)
+            HStack(spacing: 3) {
+                Circle().fill(color).frame(width: 5, height: 5)
+                Text("\(name) \(line)").font(.caption2).foregroundStyle(.secondary).monospacedDigit()
+                    .lineLimit(1).fixedSize()
+            }
+        }
     }
 }
 

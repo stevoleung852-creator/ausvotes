@@ -60,7 +60,14 @@ struct RootView: View {
         .onChange(of: savedTabs) {
             if let t = app.selectedTab, !TabBarLayout.tabs(savedTabs).contains(t) { app.selectedTab = nil }
         }
-        .task { await store.loadLocalData() }
+        .task {
+            await store.loadLocalData()
+            // Home shows economy figures, tax changes and both houses of every parliament, so check for newer
+            // data at launch instead of waiting for the Economy or Policies tab (a copy downloaded by an older
+            // version can be missing newer sections, like tax changes). Cheap when nothing has changed.
+            await store.refreshEconomy()
+            await store.refreshPolicies()
+        }
         // While a live count is on screen and the app is in the foreground, refresh it every few minutes.
         // Leaving the election, backgrounding the app, or the count finishing cancels the loop.
         .task(id: liveID) {

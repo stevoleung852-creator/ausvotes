@@ -19,6 +19,8 @@ struct HistoryScreen: View {
     @State private var chart: ChartKind = .seats
     @State private var expanded: Set<String> = []
     @State private var selectedYear: String?
+    /// Lower house (0) or upper house (1), where the parliament has upper house results.
+    @State private var house = 0
 
     /// Marker line plus a card listing every party's figure for the selected election.
     @ChartContentBuilder
@@ -43,20 +45,35 @@ struct HistoryScreen: View {
 
     var body: some View {
         let elections = store.elections(for: app.jurisdiction).compactMap { store.election($0.id) }
-        let parties = partyOrder(elections)
+        // Upper house results by election, oldest first.
+        let councils = elections.compactMap { e in store.councils[e.id].flatMap { $0.regions.isEmpty ? nil : (e, $0) } }
+        let upper = house == 1 && !councils.isEmpty
+        let parties = upper ? upperPartyOrder(councils.map(\.1)) : partyOrder(elections)
 
         StackRoot(embedded: embedded) {
             List {
+                if let first = councils.first?.1 {
+                    Section {
+                        Picker("House", selection: $house) {
+                            Text(VotingGuide.for(app.jurisdiction).lower.name).tag(0)
+                            Text(first.house).tag(1)
+                        }
+                        .pickerStyle(.segmented)
+                        .listRowBackground(Color.clear)
+                        .listRowInsets(EdgeInsets())
+                    }
+                }
                 Section {
                     Picker("Chart", selection: $chart) {
-                        ForEach(ChartKind.allCases) { Text($0.rawValue).tag($0) }
+                        ForEach(ChartKind.allCases) { Text(upper && $0 == .seats ? "Seats held" : $0.rawValue).tag($0) }
                     }
                     .pickerStyle(.segmented)
 
                     VStack(alignment: .leading, spacing: 10) {
                     Group {
                         if chart == .seats {
-                            let pts = points(elections, parties) { $0.seats }
+                            let pts = upper ? upperPoints(councils, parties) { Double($0.chamberSeats[$1] ?? 0) }
+                                            : points(elections, parties) { $0.seats }
                             Chart {
                                 ForEach(pts) { pt in
                                     BarMark(x: .value("Year", String(pt.year)), y: .value("Seats", pt.value))
@@ -66,7 +83,8 @@ struct HistoryScreen: View {
                                 readout(pts, isPercent: false)
                             }
                         } else {
-                            let pts = points(elections, parties) { $0.pct }
+                            let pts = upper ? upperPoints(councils, parties) { $0.voteShare[$1] ?? 0 }
+                                            : points(elections, parties) { $0.pct }
                             Chart {
                                 ForEach(pts) { pt in
                                     LineMark(x: .value("Year", String(pt.year)), y: .value("Vote %", pt.value))
@@ -85,12 +103,30 @@ struct HistoryScreen: View {
                     .padding(.top, 4)
 
                     PartyLegend(parties: parties)
+                    if upper && chart == .seats {
+                        Text("Seats held in the whole \(first(councils).house == "Senate" ? "Senate" : "council") after each election, including members elected at the election before where only half the seats were up.")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
                     PressHint()
                     }
                 }
 
                 LeadersSection(jurisdiction: app.jurisdiction, leaders: store.leaders(of: app.jurisdiction))
 
+                if upper {
+                    Section {
+                        ForEach(councils.reversed(), id: \.0.id) { e, c in
+                            NavigationLink { UpperHouseElectionView(council: c, year: e.year) } label: {
+                                UpperElectionRow(year: e.year, council: c)
+                            }
+                        }
+                    } header: {
+                        Text("\(councils[0].1.house) results")
+                    } footer: {
+                        Text("Tap an election for its results by \(councils[0].1.house == "Senate" ? "state" : "region").")
+                    }
+                    .id("upper-" + app.jurisdiction.rawValue)
+                } else {
                 Section {
                     ForEach(Array(zip(elections.dropFirst(), elections)).reversed(), id: \.0.id) { now, before in
                         let changes = changedSeats(now: now, before: before)
@@ -124,6 +160,7 @@ struct HistoryScreen: View {
                     Text("Tap an election to see which seats changed.")
                 }
                 .id(app.jurisdiction)
+                }
             }
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -136,6 +173,29 @@ struct HistoryScreen: View {
                     }
                 }
             }
+        }
+    }
+
+    private func first(_ councils: [(Election, UpperHouse)]) -> UpperHouse { councils[0].1 }
+
+    /// Parties that matter in the upper house over these elections (at least 3% summed share, or any seats).
+    private func upperPartyOrder(_ councils: [UpperHouse]) -> [Party] {
+        var share: [Party: Double] = [:], seats: [Party: Int] = [:]
+        for c in councils {
+            for (p, v) in c.voteShare { share[mapParty(p), default: 0] += v }
+            for (p, n) in c.chamberSeats { seats[mapParty(p), default: 0] += n }
+        }
+        return Set(share.keys).union(seats.keys)
+            .filter { (share[$0] ?? 0) >= 3 || (seats[$0] ?? 0) > 0 }
+            .sorted { (share[$0] ?? 0) > (share[$1] ?? 0) }
+    }
+
+    private func upperPoints(_ councils: [(Election, UpperHouse)], _ parties: [Party],
+                             _ metric: (UpperHouse, Party) -> Double) -> [Point] {
+        councils.flatMap { e, c in
+            var agg: [Party: Double] = [:]
+            for p in Set(c.voteShare.keys).union(c.chamberSeats.keys) { agg[mapParty(p), default: 0] += metric(c, p) }
+            return parties.map { Point(year: e.year, party: $0, value: agg[$0] ?? 0) }
         }
     }
 
@@ -182,6 +242,40 @@ struct HistoryScreen: View {
             guard let w = s.winner?.party, let old = prev[s.key]?.winner?.party, mapParty(old) != mapParty(w) else { return nil }
             return (s, old)
         }
+    }
+}
+
+/// An upper house election in History: the year, how many seats were up, and the biggest winners.
+private struct UpperElectionRow: View {
+    let year: Int
+    let council: UpperHouse
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            HStack(spacing: 6) {
+                Text(String(year)).font(.subheadline.weight(.semibold).monospacedDigit())
+                if !council.isFinal {
+                    Text("COUNTING").font(.caption2.weight(.heavy))
+                        .padding(.horizontal, 4).padding(.vertical, 1)
+                        .background(.orange, in: .capsule).foregroundStyle(.white)
+                }
+                Spacer()
+                Text(council.isHalf ? "\(council.elected) of \(council.seats) seats up" : "All \(council.seats) seats up")
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+            HStack(spacing: 10) {
+                ForEach(council.parties.filter { $0.seats > 0 }.prefix(4)) { p in
+                    HStack(spacing: 3) {
+                        Circle().fill(p.color).frame(width: 7, height: 7)
+                        Text("\(ParliamentTile.short(p.key, p.name)) \(p.seats)")
+                    }
+                }
+            }
+            .font(.caption2.weight(.medium).monospacedDigit())
+            .foregroundStyle(.secondary)
+            .lineLimit(1)
+        }
+        .accessibilityElement(children: .combine)
     }
 }
 

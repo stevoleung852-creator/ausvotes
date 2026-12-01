@@ -676,30 +676,45 @@ struct ParliamentSummaryRow: View {
 
     var body: some View {
         let g = seats.governmentBloc
-        HStack(spacing: 14) {
-            Hemicycle(colors: seats.seatColors, majority: seats.majority)
-                .frame(width: 96)
-                .allowsHitTesting(false)
-            VStack(alignment: .leading, spacing: 3) {
+        VStack(alignment: .leading, spacing: 10) {
+            VStack(alignment: .leading, spacing: 2) {
                 Text(seats.isCounting ? "Results not final" : "\(g.name) government")
                     .font(.headline)
-                Text(seats.isCounting ? "\(g.name) ahead with \(g.seats) of \(seats.total)\(g.breakdownShort.isEmpty ? "" : " (\(g.breakdownShort))")"
-                                      : "\(g.seats) of \(seats.total) seats · \(seats.hasMajority ? "majority" : "minority")")
-                    .font(.subheadline).foregroundStyle(.secondary)
+                Text(seats.upper == nil ? "Seats by party" : "Seats in both houses")
+                    .font(.caption.weight(.medium)).foregroundStyle(Color.accentColor)
+            }
+            // Both houses side by side, like the parliament's tile.
+            HStack(alignment: .top, spacing: 14) {
+                house(name: seats.jurisdiction == .federal ? "House of Reps" : seats.houseName,
+                      colors: seats.seatColors, majority: seats.majority,
+                      line: seats.isCounting ? "\(g.name) ahead, \(g.seats) of \(seats.total)"
+                                             : "\(g.name) \(g.seats) of \(seats.total) · \(seats.hasMajority ? "majority" : "minority")",
+                      color: g.color)
                 if let u = seats.upper, let top = u.makeup.first {
                     let counting = u.undecided > 0 && u.composition == nil
-                    HStack(spacing: 5) {
-                        Circle().fill(counting ? Hemicycle.uncalledColor : top.color).frame(width: 7, height: 7)
-                        Text(counting ? "\(u.house): still counting"
-                                      : "\(u.house): \(top.name) \(top.seats) of \(u.seats)\(top.seats >= u.majority ? " · majority" : "")")
-                            .lineLimit(1).minimumScaleFactor(0.8)
-                    }
-                    .font(.caption).foregroundStyle(.secondary)
+                    house(name: u.house, colors: u.seatColors, majority: u.majority,
+                          line: counting ? "Still counting"
+                                         : "\(ParliamentTile.short(top.party, top.name)) \(top.seats) of \(u.seats) · \(top.seats >= u.majority ? "majority" : "no majority")",
+                          color: counting ? Hemicycle.uncalledColor : top.color)
                 }
-                Text(seats.upper == nil ? "Seats by party" : "Seats in both houses").font(.caption.weight(.medium)).foregroundStyle(Color.accentColor)
             }
         }
         .padding(.vertical, 4)
+    }
+
+    private func house(name: String, colors: [Color], majority: Int, line: String, color: Color) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(name).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
+            Hemicycle(colors: colors, majority: majority)
+                .frame(maxWidth: 150)
+                .allowsHitTesting(false)
+            HStack(spacing: 5) {
+                Circle().fill(color).frame(width: 7, height: 7)
+                Text(line).lineLimit(1).minimumScaleFactor(0.7)
+            }
+            .font(.caption).foregroundStyle(.secondary)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
@@ -747,6 +762,15 @@ struct ParliamentsScreen: View {
                     .transition(.move(edge: .trailing))
             } else if embedded {
                 grid
+            } else if wide {
+                // On iPad the tab bar is placed by the layout the tab starts with. Start as a two-column
+                // layout (with the grid filling it) like the parliament pages, so their toolbar sits below
+                // the tab bar instead of on top of it.
+                NavigationSplitView(columnVisibility: .constant(.detailOnly)) {
+                    Color.clear.toolbar(removing: .sidebarToggle)
+                } detail: {
+                    NavigationStack(path: $path) { grid }
+                }
             } else {
                 NavigationStack(path: $path) { grid }
             }

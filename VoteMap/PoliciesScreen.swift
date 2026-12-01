@@ -291,7 +291,7 @@ struct PoliciesScreen: View {
                         }
                         if parliament == .federal, search.isEmpty, focusParty == nil, year == nil, let latest = data.latestVotes, let newest = latest.first {
                             Section {
-                                let label = LatestVotesRow(count: latest.count, newest: newest)
+                                let label = LatestVotesRow(count: latest.count, newest: newest, houses: Set(latest.map(\.house)).count)
                                 if sizeClass == .regular && !embedded {
                                     Button { selectedPolicy = LatestVotesView.selectionID } label: {
                                         HStack {
@@ -332,7 +332,7 @@ struct PoliciesScreen: View {
                                 }
                             }
                         } header: {
-                            Text("Bars show how today's MPs and senators voted: green mostly for, red mostly against, grey mixed.")
+                            Text("Each policy counts votes in both houses, the House of Representatives and the Senate. Bars show how today's MPs and senators voted: green mostly for, red mostly against, grey mixed.")
                                 .font(.footnote).textCase(nil)
                         } footer: {
                             Text("Federal Parliament voting records from \(data.source), updated \(data.fetched). Current members only.")
@@ -987,6 +987,7 @@ private struct StateVotesSections: View {
         if let data, let latest = data.latestVotes, let newest = latest.first {
             Section {
                 let label = LatestVotesRow(count: latest.count, newest: newest,
+                                           houses: Set(latest.map(\.house)).count,
                                            title: "Latest votes in \(parliament == .vic ? "Victorian" : parliament == .qld ? "Queensland" : parliament == .sa ? "South Australian" : parliament == .tas ? "Tasmanian" : parliament == .act ? "ACT" : parliament == .nt ? "NT" : parliament.shortLabel) \(parliament == .act || parliament == .nt ? "Assembly" : "Parliament")")
                 if wide {
                     Button { selected = LatestVotesView.selectionID } label: {
