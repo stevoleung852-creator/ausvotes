@@ -1,0 +1,1165 @@
+{
+  "_about": "General government sector net operating balance (the budget result: surplus positive, deficit negative), $ millions, actual outcomes for each financial year, from each state and territory Treasury's budget papers, annual financial reports and historical data (latest official restatement). ACT figures are the UPF/AASB 1049 net operating balance, not the ACT's 'headline' figure. Years not yet published are null. Not ABS GFS figures, which can differ by billions.",
+  "states": {
+    "nsw": {
+      "name": "New South Wales",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": 107,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": 120,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": -1595,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": -125,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": 129,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": -599,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": -1761,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": 1248,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": 2881,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": 4273,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": 5588,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": 4424,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": 1240,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": -7496,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": -7073,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": -15329,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": -10565,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": -10690,
+          "source": "NSW Budget Paper No. 1 2026-27 (Budget Statement), Appendix E.4 Historical fiscal indicators, Table E.6 General government sector operating statement aggregates (Budget Result column; $m from Treasury's open-data historical fiscal indicators workbook)",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-06/bp1-budget-statement-nsw-budget-2026-27.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": -5029,
+          "source": "NSW Report on State Finances 2025-26, GGS operating statement comparative (restated) - net operating balance (budget result) $(5,029)m; originally $(5,069)m in RSF 2024-25 / BP1 2026-27 Table E.6",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-11/nsw-report-on-state-finances-2025-26.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": -2852,
+          "source": "NSW Report on State Finances 2025-26, Table 2.1 Key financial indicators and GGS operating statement - net operating balance (budget result) $(2,852)m",
+          "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-11/nsw-report-on-state-finances-2025-26.pdf"
+        }
+      ]
+    },
+    "vic": {
+      "name": "Victoria",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": 1335,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": 1647,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": 251,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": 644,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": 517,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": 571,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": -317,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": 1980,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": 1214,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": 2664,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": 2709,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": 2313,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": 971,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": -6539,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": -14558,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": -13791,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": -8847,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": -4223,
+          "source": "DTF Victoria, Historical financial aggregates - Operating statement, general government (2026 Pre-Election Budget Update edition, Nov 2026), sheet Net_Result_from_Transactions_GG, historical data column",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-11/2.1_2026-PEBU-Operating-Statements-Aggregates-GG.xlsx"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": -2775,
+          "source": "Victoria 2025-26 Financial Report, Table 2.1 Key fiscal aggregates for the general government sector (2025 actual, restated for prior period error); same in DTF historical aggregates",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-10/2025-26-Financial-Report.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": 2392,
+          "source": "Victoria 2025-26 Financial Report, Table 2.1 Key fiscal aggregates / Table 2.2 general government operating statement - net result from transactions $2,392m",
+          "url": "https://www.dtf.vic.gov.au/sites/default/files/2026-10/2025-26-Financial-Report.pdf"
+        }
+      ]
+    },
+    "qld": {
+      "name": "Queensland",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": 1953,
+          "source": "Queensland Budget 2015-16, BP2 Budget Strategy and Outlook, Table 8.11 General Government Sector time series, 'Net Operating Balance' 2006-07 Actual (restated; RSF 2006-07 originally reported GFS operating result 1,856)",
+          "url": "https://www.data.qld.gov.au/dataset/10489803-1880-47ce-8397-85667296da90/resource/34f4eb2e-c881-4824-80c0-3a7d365c0488/download/zreferencelegacy-dataopen-databudget2015-162015-16-budget-bp2-table-8-11.csv"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": -1606,
+          "source": "Queensland Budget 2015-16, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates, 'Net operating balance' Actual (official open-data CSV of the table)",
+          "url": "https://www.data.qld.gov.au/dataset/10489803-1880-47ce-8397-85667296da90/resource/f5af4b1f-f1a9-4c0f-9181-0a672c455502/download/zreferencelegacy-dataopen-databudget2015-162015-16-budget-bp2-table-d-1.csv"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": -21,
+          "source": "Queensland Budget 2016-17, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.246), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/bp2-2016-17.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": 128,
+          "source": "Queensland Budget 2017-18, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.225), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/bp2-2017-18.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": -1466,
+          "source": "Queensland Budget 2018-19, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.185), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": -226,
+          "source": "Queensland Budget 2018-19, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.185), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": -4558,
+          "source": "Queensland Budget 2018-19, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.185), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": 488,
+          "source": "Queensland Budget 2018-19, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.185), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": 420,
+          "source": "Queensland Budget 2018-19, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.185), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": 668,
+          "source": "Queensland Budget 2018-19, BP2 Budget Strategy and Outlook, Appendix D Table D.1 Key Fiscal Aggregates (p.185), 'Net operating balance' Actual",
+          "url": "https://www.treasury.qld.gov.au/files/BP2-2018-19.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": 2825,
+          "source": "Queensland Budget 2024-25, BP2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (p.254), 'Net operating balance' Actual (restated; RSF 2017-18 originally reported 1,753)",
+          "url": "https://www.treasury.qld.gov.au/files/Budget_2024-25_BP2_Strategy_Outlook.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": 1750,
+          "source": "Queensland Budget 2024-25, BP2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (p.254), 'Net operating balance' Actual (restated; RSF 2017-18 originally reported 1,753)",
+          "url": "https://www.treasury.qld.gov.au/files/Budget_2024-25_BP2_Strategy_Outlook.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": 985,
+          "source": "Queensland Budget 2026-27, Budget Paper 2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (Key fiscal aggregates table, p.176), 'Net operating balance' Actual",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": -5728,
+          "source": "Queensland Budget 2026-27, Budget Paper 2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (Key fiscal aggregates table, p.176), 'Net operating balance' Actual",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": -915,
+          "source": "Queensland Budget 2026-27, Budget Paper 2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (Key fiscal aggregates table, p.176), 'Net operating balance' Actual",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": 4284,
+          "source": "Queensland Budget 2026-27, Budget Paper 2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (Key fiscal aggregates table, p.176), 'Net operating balance' Actual",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": 13928,
+          "source": "Queensland Budget 2026-27, Budget Paper 2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (Key fiscal aggregates table, p.176), 'Net operating balance' Actual",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": 1726,
+          "source": "Queensland Budget 2026-27, Budget Paper 2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (Key fiscal aggregates table, p.176), 'Net operating balance' Actual",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": -4428,
+          "source": "Queensland Budget 2026-27, Budget Paper 2 Budget Strategy and Outlook, Appendix D Fiscal aggregates and indicators (Key fiscal aggregates table, p.176), 'Net operating balance' Actual",
+          "url": "https://budget.qld.gov.au/files/2026-27-budget-bp2-budget-strategy-outlook.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": null,
+          "source": "Not yet published: Queensland Treasury's Report on State Finances page lists 2024-25 as the latest report (checked 1 Dec 2026). 2026-27 Budget BP2 Appendix D 2025-26 Est. Act. is (8,845), an estimate not an actual.",
+          "url": "https://www.treasury.qld.gov.au/resource/report-state-finances/"
+        }
+      ]
+    },
+    "wa": {
+      "name": "Western Australia",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": 2254,
+          "source": "WA 2015-16 Annual Report on State Finances, Chapter 2 Figure 1 'GG Net Operating Balance' chart data 2005-06 to 2015-16 (chapter 1-2 workbook); value 2,253.678 rounded",
+          "url": "https://www.wa.gov.au/system/files/2020-03/annual-report-on-state-finances-2015-16-chapter1-2.xlsx"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": 2507,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": 318,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": 831,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": 1604,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": 649,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": 249,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": 719,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": -431,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": -2021,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": -2474,
+          "source": "WA 2017-18 Annual Report on State Finances, Chapter 1 Figure 12 'Net Operating Balance, General Government Sector' chart data 2007-08 to 2017-18 (chapter 1 workbook)",
+          "url": "https://www.wa.gov.au/system/files/2020-04/annual-report-on-state-finances-2017-18-chapter1.xlsx"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": -618,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": 1317,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": 1669,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": 5838,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": 6019,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": 5120,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": 4486,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": 3652,
+          "source": "WA 2025-26 Annual Report on State Finances, Figure 5 'Net Operating Balance, General Government Sector' chart data (financial-results workbook); matches Table 1 Key Budget Aggregates in the PDF",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf-financial-results.xlsx"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": 4191,
+          "source": "WA 2025-26 Annual Report on State Finances, Table 1 Key Budget Aggregates and Appendix 1 general government operating statement, 'Net Operating Balance' Actual",
+          "url": "https://www.wa.gov.au/system/files/2026-09/2025-26-arsf.pdf"
+        }
+      ]
+    },
+    "sa": {
+      "name": "South Australia",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": 209,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": 464,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": -233,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": 187,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": -53,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": -258,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": -948,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": -1071,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": -189,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": 300,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": 443,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": -313,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": 289,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": -1485,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": -563,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": -829,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": 41,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": 413,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": 273,
+          "source": "SA 2026-27 Budget Statement (Budget Paper 3), Appendix B, Table B.1: General government key operating statement aggregates (actuals sourced from SA budget outcome publications)",
+          "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0006/1419036/2026-27-Budget-Statement.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": null,
+          "source": "Not yet published: SA 2025-26 Final Budget Outcome not on SA Treasury site as at 1 Dec 2026 (2026-27 Budget shows only an estimated result of $189m, not an actual)",
+          "url": "https://www.treasury.sa.gov.au/budget/previous-budgets/budget-2025-26"
+        }
+      ]
+    },
+    "tas": {
+      "name": "Tasmania",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": -39,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2013-14, Chart 2.1 General Government Net Operating Balance (data labels; matches GGS Statement of Comprehensive Income comparatives in the following year's TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2013-14-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": 53,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2013-14, Chart 2.1 General Government Net Operating Balance (data labels; matches GGS Statement of Comprehensive Income comparatives in the following year's TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2013-14-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": -78,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2013-14, Chart 2.1 General Government Net Operating Balance (data labels; matches GGS Statement of Comprehensive Income comparatives in the following year's TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2013-14-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": 18,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2013-14, Chart 2.1 General Government Net Operating Balance (data labels; matches GGS Statement of Comprehensive Income comparatives in the following year's TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2013-14-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": -23,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2013-14, Chart 2.1 General Government Net Operating Balance (data labels; matches GGS Statement of Comprehensive Income comparatives in the following year's TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2013-14-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": -186,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2013-14, Chart 2.1 General Government Net Operating Balance (data labels; matches GGS Statement of Comprehensive Income comparatives in the following year's TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2013-14-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": -316,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2013-14, Chart 2.1 General Government Net Operating Balance (data labels; matches GGS Statement of Comprehensive Income comparatives in the following year's TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/2013-14-Treasurers-Annual-Financial-Report.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": -165,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": -57,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": 62,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": 804,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR); includes one-off $730m Australian Government Mersey Community Hospital payment",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": 126,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": 66,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": -338,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": -344,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": -232,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": -285,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": -1509,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": -1268,
+          "source": "Tasmanian Dept of Treasury and Finance, GGS Key Fiscal Measures Time Series (Feb 2026), Net Operating Balance column (actuals from TAFR)",
+          "url": "https://www.treasury.tas.gov.au/Documents/GGS%20Key%20Fiscal%20Measures%20Time%20Series.xlsx"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": -1072,
+          "source": "Tasmanian Treasurer's Annual Financial Report 2025-26, Table 2.1 Key Financial Indicators (GGS NOB -1 071.7)",
+          "url": "https://www.treasury.tas.gov.au/Documents/Treasurers%20Annual%20Financial%20Report%202025-26.pdf"
+        }
+      ]
+    },
+    "act": {
+      "name": "Australian Capital Territory",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": 34,
+          "source": "ACT 2006-07 Uniform Presentation Framework / Loan Council Allocation Outcome Report, Table 1 (GGS GFS net operating balance $33.952m actual; pre-AASB 1049, the only UPF-basis figure for this year; archived official PDF)",
+          "url": "https://web.archive.org/web/2015/http://www.treasury.act.gov.au/documents/Loan%20Council%20Report%202006-07.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": 224,
+          "source": "ACT Government Consolidated Annual Financial Statements 2008-09 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (Consolidated Operating Statement by Sector, GGS; restated on AASB 1049 basis; the 2007-08 Loan Council outcome report originally gave GFS NOB $251.5m); archived official PDF",
+          "url": "https://web.archive.org/web/2015/http://www.treasury.act.gov.au/documents/2008-09%20Audited%20Consolidated%20Annual%20Financial%20Report.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": -64,
+          "source": "ACT Government Consolidated Annual Financial Statements 2009-10 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column; archived official PDF",
+          "url": "https://web.archive.org/web/2015/http://www.treasury.act.gov.au/documents/2009-10%20Consolidated%20Financial%20Statements.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": 85,
+          "source": "ACT Government Consolidated Annual Financial Statements 2010-11 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column; archived official PDF",
+          "url": "https://web.archive.org/web/2015/http://www.treasury.act.gov.au/documents/2010-11%20Consolidated%20Financial%20Statements.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": 27,
+          "source": "ACT Government Consolidated Annual Financial Statements 2011-12 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0008/451565/2011-12-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": 43,
+          "source": "ACT Government Consolidated Annual Financial Statements 2012-13 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/513381/2012-13-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": -346,
+          "source": "ACT Government Consolidated Annual Financial Statements 2012-13 (audited), General Government Sector Operating Statement, UPF net operating balance - current-year actual column (-$346.2m; same figure as actual in June Quarter 2014 Consolidated Financial Report Table 1.3; 2013-14 statements not online)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/513381/2012-13-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": -234,
+          "source": "ACT Government Consolidated Annual Financial Statements 2014-15 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0006/790575/2014-15-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": -589,
+          "source": "ACT Government Consolidated Annual Financial Statements 2015-16 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/991461/2015-16-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": -322,
+          "source": "ACT Government Consolidated Annual Financial Statements 2016-17 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (Operating Statement - continued, Key Fiscal Aggregates)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/1124697/2016-17-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": -177,
+          "source": "ACT Government Consolidated Annual Financial Statements 2017-18 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (Operating Statement - continued, Key Fiscal Aggregates)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0004/1273072/2017-18-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": -81,
+          "source": "ACT Government Consolidated Annual Financial Statements 2018-19 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$80.961m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0017/1440206/2018-19-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": -311,
+          "source": "ACT Government Consolidated Annual Financial Statements 2019-20 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$311.123m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0007/1755232/2019-20-Consolidated-Annual-Financial-Statements_.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": -913,
+          "source": "ACT Government Consolidated Annual Financial Statements 2020-21 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$912.621m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0010/1910809/2020-21-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": -497,
+          "source": "ACT Government Consolidated Annual Financial Statements 2021-22 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$496.688m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0017/2100419/2021-22-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": -756,
+          "source": "ACT Government Consolidated Annual Financial Statements 2022-23 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$755.703m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0018/2314053/2022-23-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": -797,
+          "source": "ACT Government Consolidated Annual Financial Statements 2023-24 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$797.014m, restated; originally -$772.414m in the 2022-23 statements)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0018/2582001/2023-24-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": -1060,
+          "source": "ACT Government Consolidated Annual Financial Statements 2024-25 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$1,059.733m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0010/2977057/2024-25-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": -1398,
+          "source": "ACT Government Consolidated Annual Financial Statements 2025-26 (audited), General Government Sector Operating Statement, UPF net operating balance - prior-year comparative column (-$1,398.314m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0007/3149080/2025-26-Consolidated-Annual-Financial-Statements.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": -865,
+          "source": "ACT Government Consolidated Annual Financial Statements 2025-26 (audited), General Government Sector Operating Statement, UPF net operating balance - current-year actual column (-$864.542m, audited; the interim unaudited June Quarter 2026 Consolidated Financial Report Table 1.1.1 gave -$875.686m)",
+          "url": "https://www.treasury.act.gov.au/__data/assets/pdf_file/0007/3149080/2025-26-Consolidated-Annual-Financial-Statements.pdf"
+        }
+      ]
+    },
+    "nt": {
+      "name": "Northern Territory",
+      "years": [
+        {
+          "fy": "2006-07",
+          "end": "2007-06-30",
+          "nob": 174,
+          "source": "NT Treasurer's Annual Financial Report 2007-08, general government sector comprehensive operating statement, net operating balance - prior-year comparative ($174.456m; 2007-08 report used the AASB 1049-style harmonised presentation)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/6e6/0896bd1c-dc3f-4aba-bed5-ded033c966e6/tafr_0708.pdf"
+        },
+        {
+          "fy": "2007-08",
+          "end": "2008-06-30",
+          "nob": 340,
+          "source": "NT Treasurer's Annual Financial Report 2008-09, general government sector comprehensive operating statement, net operating balance - prior-year comparative ($340.484m; same as 2007-08 report)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/2ca/6b773f83-5c7b-4f07-b152-4c0f87d482ca/tafr_0809.pdf"
+        },
+        {
+          "fy": "2008-09",
+          "end": "2009-06-30",
+          "nob": 187,
+          "source": "NT Treasurer's Annual Financial Report 2009-10, general government sector comprehensive operating statement, net operating balance - prior-year comparative ($187.210m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/699/07dd278c-10f9-4d41-8a4c-48460f6b8699/treasurer_s_annual_financial_report_2009-2010.pdf"
+        },
+        {
+          "fy": "2009-10",
+          "end": "2010-06-30",
+          "nob": 536,
+          "source": "NT Treasurer's Annual Financial Report 2010-11, general government sector comprehensive operating statement, net operating balance - prior-year comparative ($536.122m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/296/ef5c8821-6113-49d2-9d6a-141994095296/r-tafr-001.pdf"
+        },
+        {
+          "fy": "2010-11",
+          "end": "2011-06-30",
+          "nob": 240,
+          "source": "NT Treasurer's Annual Financial Report 2011-12, general government sector comprehensive operating statement, prior-year comparative ($240.302m, restated; originally $238.329m in the 2010-11 report; also Table 1 Key Fiscal Aggregates)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/c48/50885c97-9377-4683-ad84-762ab77eac48/ar-tafr-1112.pdf"
+        },
+        {
+          "fy": "2011-12",
+          "end": "2012-06-30",
+          "nob": 175,
+          "source": "NT Treasurer's Annual Financial Report 2012-13, general government sector comprehensive operating statement, net operating balance - prior-year comparative ($175.480m; same as 2011-12 report)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/3e0/57039cc3-4d91-4c58-b5b1-3914ca82e3e0/r-tafr-1213.pdf"
+        },
+        {
+          "fy": "2012-13",
+          "end": "2013-06-30",
+          "nob": -101,
+          "source": "NT Treasurer's Annual Financial Report 2013-14, general government sector comprehensive operating statement, net operating balance - prior-year comparative (-$101.124m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f23/8d198fb3-2afc-4ffe-bad2-88b91eeadf23/treasurer_s_annual_financial_report_2013_2014.pdf"
+        },
+        {
+          "fy": "2013-14",
+          "end": "2014-06-30",
+          "nob": 119,
+          "source": "NT Treasurer's Annual Financial Report 2014-15, general government sector comprehensive operating statement, net operating balance - prior-year comparative ($119.100m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/449/d0d55633-4da2-49bf-8d0e-510b0950e449/treasurer_s_annual_financial_report_2014_2015.pdf"
+        },
+        {
+          "fy": "2014-15",
+          "end": "2015-06-30",
+          "nob": 887,
+          "source": "NT Treasurer's Annual Financial Report 2015-16, general government sector comprehensive operating statement, net operating balance - prior-year comparative ($887.344m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/6d2/84de64fc-4178-4c5a-9fba-0f172cdb46d2/treasurer_s_annual_financial_report_2015-2016.pdf"
+        },
+        {
+          "fy": "2015-16",
+          "end": "2016-06-30",
+          "nob": 286,
+          "source": "NT Treasurer's Annual Financial Report 2016-17, general government sector comprehensive operating statement, net operating balance - prior-year comparative, restated ($286.110m; originally $293.081m in the 2015-16 report)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/720/ecf3a04a-86a2-47d4-942d-5497f7aec720/457%20-%20treasurer%27s%20annual%20financial%20report%2C%202016-2017.pdf"
+        },
+        {
+          "fy": "2016-17",
+          "end": "2017-06-30",
+          "nob": -77,
+          "source": "NT Treasurer's Annual Financial Report 2017-18, general government sector comprehensive operating statement, net operating balance - prior-year comparative (-$76.992m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/77f/ff439583-83dd-4f1c-927d-e688a745677f/899%20-%20treasurer%27s%20annual%20financial%20report%202017-2018.pdf"
+        },
+        {
+          "fy": "2017-18",
+          "end": "2018-06-30",
+          "nob": -375,
+          "source": "NT Treasurer's Annual Financial Report 2018-19, general government sector comprehensive operating statement, net operating balance - prior-year comparative (-$375.182m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/882/2e7a2115-c4cd-4ee2-aa46-cddca902f882/1407%20-%20treasurer%27s%20annual%20financial%20report%202018-2019.pdf"
+        },
+        {
+          "fy": "2018-19",
+          "end": "2019-06-30",
+          "nob": -470,
+          "source": "NT Treasurer's Annual Financial Report 2019-20, general government sector comprehensive operating statement, net operating balance - prior-year comparative, restated (-$470.085m; originally -$464.098m in the 2018-19 report)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/1fb/6f4183ea-3624-4dc7-b4c7-10bed95a11fb/82%20-%202019-2020%20treasurer%27s%20annual%20financial%20report.pdf"
+        },
+        {
+          "fy": "2019-20",
+          "end": "2020-06-30",
+          "nob": -766,
+          "source": "NT Treasurer's Annual Financial Report 2020-21, general government sector comprehensive operating statement, net operating balance - prior-year comparative, restated for correction of prior-period errors (-$766.341m; originally -$765.654m in the 2019-20 report)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/118/ce78f464-9ae0-4cf7-9b69-0022f041b118/tabled%20paper%20373%20-%202020-2021%20treasurer%27s%20annual%20financial%20report%20.pdf"
+        },
+        {
+          "fy": "2020-21",
+          "end": "2021-06-30",
+          "nob": -837,
+          "source": "NT Treasurer's Annual Financial Report 2021-22, general government sector comprehensive operating statement, net operating balance - prior-year comparative, restated (-$836.867m; originally -$832.529m in the 2020-21 report)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/277/685a7fcf-0c6a-4afa-a9e4-ed0057725277/tabled%20paper%20702%20-%20treasurer%27s%20annual%20financial%20report%202021%E2%80%932022.pdf"
+        },
+        {
+          "fy": "2021-22",
+          "end": "2022-06-30",
+          "nob": -137,
+          "source": "NT Treasurer's Annual Financial Report 2022-23, Table 8 General government sector - operating statement aggregates, 2021-22 outcome (-$137m; -$136.757m in the 2021-22 report's operating statement)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/2e5/516a04c3-b054-4ba4-a0fc-c58d4ba732e5/tabled%20paper%201015%20-%20treasurer%27s%20annual%20financial%20report%202022%E2%80%932023.pdf"
+        },
+        {
+          "fy": "2022-23",
+          "end": "2023-06-30",
+          "nob": 132,
+          "source": "NT Treasurer's Annual Financial Report 2023-24, Table 8 General government sector - operating statement aggregates, 2022-23 outcome restated for correction of asset values ($132m; originally $146m in the 2022-23 report)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/584/4880098a-efea-4fb2-9896-f69124a03584/tabled%20paper%2053%20-%20treasurer%27s%20annual%20financial%20report%202023-24.pdf"
+        },
+        {
+          "fy": "2023-24",
+          "end": "2024-06-30",
+          "nob": -638,
+          "source": "NT Treasurer's Annual Financial Report 2024-25, general government sector comprehensive operating statement, net operating balance - prior-year comparative (-$638.363m)",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/4d3/ebf96609-f04c-4356-905a-efdc8a0164d3/tabled%20paper%20465%20-%20treasurer%27s%20annual%20financial%20report%202024%E2%80%9325.pdf"
+        },
+        {
+          "fy": "2024-25",
+          "end": "2025-06-30",
+          "nob": -886,
+          "source": "NT Treasurer's Annual Financial Report 2025-26, general government sector comprehensive operating statement, net operating balance - prior-year comparative (-$885.959m); also Table 1 and Table 8",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f7e/a5317102-f701-4c73-bba5-293e041abf7e/tabled%20paper%20848%20-%20treasurer%27s%20annual%20financial%20report%202025-26.pdf"
+        },
+        {
+          "fy": "2025-26",
+          "end": "2026-06-30",
+          "nob": 234,
+          "source": "NT Treasurer's Annual Financial Report 2025-26, general government sector comprehensive operating statement, net operating balance - current-year actual ($234.240m); also Table 1 Key fiscal indicators and Table 8",
+          "url": "https://ntdl-territorystories.s3.amazonaws.com/ts/f7e/a5317102-f701-4c73-bba5-293e041abf7e/tabled%20paper%20848%20-%20treasurer%27s%20annual%20financial%20report%202025-26.pdf"
+        }
+      ]
+    }
+  }
+}

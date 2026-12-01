@@ -296,9 +296,15 @@ def build():
         source="State and territory Treasuries' budget papers and annual financial reports (Uniform Presentation Framework), compiled by AusVotes",
         freq="FY"))
     # State budget balances (ABS Government Finance Statistics workbooks; needs openpyxl)
-    add("budget", lambda: split("State", gfs_state_balances(), decimals=1, prefix="$", suffix="bn", change="abs", good="up",
-        note="Each state and territory government's net operating balance (its budget result: revenue minus day-to-day spending) for each financial year. Above zero is a surplus.",
-        source="Australian Bureau of Statistics, Government Finance Statistics, Annual (cat. 5512.0), general government sector, Tables 231–238",
+    def state_budget():
+        doc = json.loads((ROOT / "tools" / "data" / "state_budget.json").read_text())
+        return [(st["name"], [(y["end"], y["nob"] / 1000) for y in st["years"] if y.get("nob") is not None])
+                for st in doc["states"].values()]
+    # Each government's own reported result (what its Treasurer announces), not the ABS's GFS measure, which can
+    # differ by billions (NSW 2024-25: a $5.1bn deficit reported, about zero in GFS).
+    add("budget", lambda: split("State", state_budget(), decimals=1, prefix="$", suffix="bn", change="abs", good="up",
+        note="Each state and territory government's budget result for each financial year: its net operating balance (revenue minus day-to-day spending, general government sector), as reported by its Treasury. Above zero is a surplus.",
+        source="State and territory Treasuries' budget papers and annual financial reports (Uniform Presentation Framework), compiled by AusVotes",
         freq="FY"))
     # Rents (ABS CPI spreadsheets; needs openpyxl)
     add("rents", lambda: split("City", sorted(rents_by_city().items()), decimals=1, suffix="%", good="down", national=True,
