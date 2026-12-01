@@ -307,6 +307,12 @@ struct UpperHouseRegionView: View {
             if !region.elected.isEmpty {
                 Section("Elected") { ForEach(region.elected, id: \.self) { Text($0) } }
             }
+            Section {
+                AskAIRow(prompt: askPrompt,
+                         subtitle: region.isFinal || region.declared
+                            ? "Explain how these \(region.seats) seats were decided"
+                            : "How the remaining seats could be decided by preferences")
+            }
             Section("First preferences by group") {
                 ForEach(region.groups) { g in
                     VStack(alignment: .leading, spacing: 4) {
@@ -330,6 +336,21 @@ struct UpperHouseRegionView: View {
         }
         .navigationTitle(region.name)
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// The question for Ask AI, with this region's figures.
+    private var askPrompt: AskAIPrompt {
+        let where_ = house == "Senate" ? "the Senate in \(region.name)" : "the \(house) in \(region.name)"
+        var facts = ["Seats elected here: \(region.seats); one quota is \(String(format: "%.1f", region.quotaPct))% of the vote"]
+        if let c = region.counted, !region.isFinal { facts.append("Counted so far: about \(Int(c.rounded()))%") }
+        facts += region.groups.prefix(12).map { g in
+            "\(g.name): \(String(format: "%.1f", g.pct))% (\(String(format: "%.2f", g.quotas)) quotas)" + (g.won.map { ", won \($0)" } ?? "")
+        }
+        if !region.elected.isEmpty { facts.append("Elected: " + region.elected.joined(separator: ", ")) }
+        let q = region.isFinal || region.declared
+            ? "Explain how the \(region.seats) seats in \(where_) were decided: who won, and how quotas and preferences worked."
+            : "In \(where_), which groups have already won seats, and how could preferences decide the remaining ones?"
+        return AskAIPrompt(question: q, context: facts)
     }
 
     private func detail(_ g: UpperHouse.Group) -> String {

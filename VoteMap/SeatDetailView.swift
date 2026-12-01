@@ -10,6 +10,27 @@ struct SeatDetailView: View {
     /// Off where the full map is already on screen (the Map tab).
     var showsMiniMap = true
 
+    /// The question for Ask AI, with this seat's figures.
+    private var askPrompt: AskAIPrompt {
+        let place = "\(seat.name), \(election.jurisdiction.label)"
+        let undecided = seat.isInDoubt || seat.isTooClose || seat.tcpIsWrongPair || election.isProvisional
+        var facts = ["Election: \(election.title) (\(election.date))\(election.isProvisional ? ", still being counted" : "")"]
+        if let c = seat.counted { facts.append("Counted so far: about \(Int(c.rounded()))% of enrolled voters") }
+        facts += seat.candidates.prefix(8).map { "First preferences: \($0.name) (\($0.partyName)) \(String(format: "%.1f", $0.pct))%" }
+        if !seat.tcp.isEmpty {
+            facts.append((seat.tcp.count >= 3 ? "Three-candidate count: " : "Two-candidate count: ")
+                         + seat.tcp.map { "\($0.name) (\($0.partyName)) \(String(format: "%.1f", $0.pct))%" }.joined(separator: " v "))
+        }
+        if seat.tcpIsWrongPair { facts.append("The two-candidate count isn't between the top two on first preferences, so it may not show the real contest") }
+        if seat.isInDoubt { facts.append("Status in the app: in doubt") } else if seat.isTooClose { facts.append("Status in the app: too close to call") }
+        if let w = seat.winner, !undecided { facts.append("Winner: \(w.name) (\(w.partyName))") }
+        if let m = seat.margin, !seat.tcpIsWrongPair { facts.append("Margin: \(String(format: "%.1f", m)) points") }
+        let q = undecided
+            ? "Why is the seat of \(place) still undecided, and how could preferences decide who wins?"
+            : "Explain the result in the seat of \(place) at the \(String(election.year)) election: who won, why, and what the swing tells us."
+        return AskAIPrompt(question: q, context: facts, source: "electoral commission's results")
+    }
+
     var body: some View {
         let history = store.history(of: seat.key, in: election.jurisdiction)
         List {
@@ -88,6 +109,13 @@ struct SeatDetailView: View {
                                 party: t.party, pct: t.pct, votes: t.votes, swing: nil)
                     }
                 }
+            }
+
+            Section {
+                AskAIRow(prompt: askPrompt,
+                         subtitle: seat.isInDoubt || seat.isTooClose || seat.tcpIsWrongPair
+                            ? "Why it's still undecided and how preferences could settle it"
+                            : "Explain this result, the swing and what decided it")
             }
 
             Section {

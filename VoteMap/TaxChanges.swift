@@ -104,21 +104,33 @@ private struct TaxChangeRow: View {
                 if !compact {
                     Text(change.detail).font(.footnote).foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
-                    if let s = change.url, let url = URL(string: s) {
-                        Link(destination: url) {
-                            HStack(alignment: .firstTextBaseline, spacing: 4) {
-                                Image(systemName: "building.columns")
-                                Text(change.source).multilineTextAlignment(.leading)
+                    HStack(alignment: .firstTextBaseline, spacing: 14) {
+                        if let s = change.url, let url = URL(string: s) {
+                            Link(destination: url) {
+                                HStack(alignment: .firstTextBaseline, spacing: 4) {
+                                    Image(systemName: "building.columns")
+                                    Text(change.source).multilineTextAlignment(.leading)
+                                }
+                                .font(.caption)
                             }
-                            .font(.caption)
                         }
-                            .padding(.top, 2)
+                        AskAIButton(prompt: askPrompt, showsTitle: true)
                     }
+                    .padding(.top, 2)
                 }
             }
             Spacer(minLength: 0)
         }
-        .accessibilityElement(children: .combine)
+        .accessibilityElement(children: .contain)
+    }
+
+    /// The question for Ask AI about this tax change.
+    private var askPrompt: AskAIPrompt {
+        let place = change.place == "federal" ? "Australia (federal)" : (Jurisdiction(rawValue: change.place)?.label ?? change.place.uppercased())
+        return AskAIPrompt(
+            question: "Explain this tax change in \(place): what it does, who pays or benefits, why the \(change.government) \(change.partyName) government made it, and what supporters and critics said.",
+            context: ["\(change.kindLabel): \(change.title)", "When: \(change.date)", "Government: \(change.government) (\(change.partyName))",
+                      "Details: \(change.detail)", "Source: \(change.source)"])
     }
 }
 

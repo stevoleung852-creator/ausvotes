@@ -14,6 +14,23 @@ struct VoteDetailView: View {
     @State private var showFullSummary = false
     @State private var showAssistant = false
 
+    /// The question for Ask AI, with this vote's result, how each party voted and the bill's progress.
+    private var askPrompt: AskAIPrompt {
+        let ayes = lists.p.reduce(0) { $0 + $1.a }, noes = lists.p.reduce(0) { $0 + $1.n }
+        let parliament = vote.isState ? vote.houseName : "Federal Parliament, \(vote.houseName)"
+        var facts = ["Vote: \(vote.title)", "Date: \(vote.displayDate), \(parliament)",
+                     "Result: \(vote.passed ? "passed" : "didn't pass"), \(ayes) Yes to \(noes) No"]
+        if let k = vote.voteKind { facts.append("Kind of vote: \(k.label)") }
+        if !vote.mover.isEmpty { facts.append("Moved by \(vote.mover)\(vote.moverPartyLabel.isEmpty ? "" : " (\(vote.moverPartyLabel))")") }
+        facts += lists.p.prefix(8).map { t in
+            "\(t.partyValue == .OTH ? t.displayName : t.partyValue.name): \(t.a) Yes, \(t.n) No"
+        }
+        if let j = BillJourney.of(vote, in: data.latestVotes ?? []) { facts.append("Bill progress: \(j.status)") }
+        if let sum = vote.summary, !sum.isEmpty { facts.append("Summary: \(sum.prefix(400))") }
+        return AskAIPrompt(question: "Explain this vote: what it was about, why each party voted the way it did, and what happens to the bill next.",
+                           context: facts)
+    }
+
     var body: some View {
         let ayes = lists.p.reduce(0) { $0 + $1.a }
         let noes = lists.p.reduce(0) { $0 + $1.n }
@@ -34,8 +51,9 @@ struct VoteDetailView: View {
             }
 
             Section {
-                Button { showAssistant = true } label: { HearEachSideRow(subtitle: "AI explains what this vote was about and why each party voted the way it did") }
-                    .buttonStyle(.plain)
+                AskAIRow(prompt: askPrompt,
+                         subtitle: "What this vote was about, why each party voted the way it did, and what happens to the bill next",
+                         inApp: { showAssistant = true })
                 WatchVoteButton(vote: vote)
             }
 

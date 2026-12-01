@@ -1800,6 +1800,10 @@ private struct EconomyCardView: View {
             HStack {
                 Label(card.title, systemImage: card.symbol).font(.headline)
                 Spacer()
+                if !shown.isEmpty {
+                    AskAIButton(prompt: AskAIPrompt(question: "I'm looking at \(card.title.lowercased()) figures for Australia. What's behind these trends, how do they relate to each other, and how have governments of each side affected them?",
+                                          context: shown.map(\.askAISummary)))
+                }
                 ChartStyleButton(bars: $toggles.bars)
                 Button { onExpand() } label: {
                     Image(systemName: "arrow.up.left.and.arrow.down.right").font(.body.weight(.semibold))
@@ -1957,6 +1961,12 @@ struct CardFullScreen: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .primaryAction) { ChartStyleButton(bars: $bars) }
+                if !shown.isEmpty {
+                    ToolbarItem(placement: .primaryAction) {
+                        AskAIButton(prompt: AskAIPrompt(question: "I'm looking at \(card.title.lowercased()) figures for Australia. What's behind these trends, how do they relate to each other, and how have governments of each side affected them?",
+                                          context: shown.map(\.askAISummary)))
+                    }
+                }
                 ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } }
             }
         }

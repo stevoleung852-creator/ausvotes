@@ -70,6 +70,10 @@ struct CustomChartCard: View {
             HStack {
                 Label(chart.name, systemImage: "chart.xyaxis.line").font(.headline).lineLimit(1)
                 Spacer()
+                if !shown.isEmpty {
+                    AskAIButton(prompt: AskAIPrompt(question: "I made a chart comparing these Australian figures. Is there a real link between them, or just a coincidence? What else could explain the trends, and how have governments of each side affected them?",
+                                                    context: shown.map(\.askAISummary)))
+                }
                 ChartStyleButton(bars: $bars)
                 Button { onExpand() } label: {
                     Image(systemName: "arrow.up.left.and.arrow.down.right").font(.body.weight(.semibold))
