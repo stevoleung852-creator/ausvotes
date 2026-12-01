@@ -82,8 +82,15 @@ struct VoteBill: Codable, Hashable {
     let act: String?
     let actId: String?
     let assent: String?
+    /// State bills (no id): the Act's page on the state's legislation register, and the register's name.
+    var url: String? = nil
+    var register: String? = nil
     var isLaw: Bool { act != nil }
-    var actURL: URL? { actId.flatMap { URL(string: "https://www.legislation.gov.au/\($0)/asmade") } }
+    var isState: Bool { id.isEmpty }
+    var actURL: URL? {
+        if let url { return URL(string: url) }
+        return actId.flatMap { URL(string: "https://www.legislation.gov.au/\($0)/asmade") }
+    }
     var assentDisplay: String {
         guard let assent else { return "" }
         let f = DateFormatter(); f.dateFormat = "yyyy-MM-dd"; f.locale = Locale(identifier: "en_AU")
@@ -147,7 +154,9 @@ struct BillStatusSection: View {
                         Label("Not law yet", systemImage: "hourglass")
                             .font(.subheadline.weight(.semibold)).foregroundStyle(.orange)
                         Text(bill.title).font(.subheadline)
-                        Text("It becomes law only after passing both the House and the Senate in the same words and receiving Royal Assent. It may still be on its way, or it may have been voted down or dropped.")
+                        Text(bill.isState
+                             ? "It becomes law only after passing parliament and receiving Royal Assent. It may still be on its way, or it may have been voted down or dropped."
+                             : "It becomes law only after passing both the House and the Senate in the same words and receiving Royal Assent. It may still be on its way, or it may have been voted down or dropped.")
                             .font(.caption).foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -157,7 +166,7 @@ struct BillStatusSection: View {
         } header: {
             Text(bills.count == 1 ? "Did the bill become law?" : "Did the bills become law?")
         } footer: {
-            Text("From the Federal Register of Legislation, updated daily.")
+            Text(bills.first?.register.map { "From the \($0), updated daily." } ?? "From the Federal Register of Legislation, updated daily.")
         }
     }
 }

@@ -848,6 +848,40 @@ def add_kind_and_bills(row, title, question, bills):
         row["bills"] = out
 
 
+STATE_ACTS_FILE = RAW / "legislation" / "state_acts.json"
+STATE_REGISTERS = {"nsw": "NSW Legislation website", "vic": "Victorian Legislation website",
+                   "qld": "Queensland Legislation website", "sa": "South Australian Legislation website",
+                   "tas": "Tasmanian Legislation website", "act": "ACT Legislation Register",
+                   "nt": "NT Legislation website"}
+
+
+def _act_key(name):
+    """'Crimes Amendment (No. 2) Bill 2026' and 'Crimes Amendment (No 2) Act 2026' -> the same key."""
+    n = re.sub(r"\bbill\b", "act", (name or "").lower())
+    n = re.sub(r"\(serial \d+\)", "", n)
+    return re.sub(r"[^a-z0-9]+", "", n)
+
+
+def attach_state_acts(doc, state):
+    """Adds the Act a state bill became (with its Royal Assent date) to every vote on that bill, matching the
+    bill's name in the vote title ("X Bill 2026 — Third Reading") to the Act's name on the state's legislation
+    register ("X Act 2026"). Bills with no matching Act are left alone. Returns the number of bills matched."""
+    if not doc or not STATE_ACTS_FILE.exists():
+        return 0
+    acts = {_act_key(a["name"]): a for a in json.loads(STATE_ACTS_FILE.read_text()).get(state) or []}
+    matched = set()
+    for v in doc.get("latestVotes") or []:
+        bill = (v.get("title") or "").split(" — ")[0].strip()
+        if not re.search(r"\bBill\b", bill) or bill.startswith("Motion"):
+            continue
+        a = acts.get(_act_key(bill))
+        if a:
+            v["bills"] = [{"id": "", "title": bill, "act": a["name"], "actId": None, "assent": a["assent"],
+                           "url": a.get("url"), "register": STATE_REGISTERS.get(state)}]
+            matched.add(bill)
+    return len(matched)
+
+
 NSW_DIR = RAW / "nsw"
 
 

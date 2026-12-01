@@ -2,8 +2,8 @@ import SwiftUI
 
 /// How far a bill has got: introduced, through the house it started in, through the other house (where there is
 /// one), and into law. Worked out from the recorded votes the app has (last six months) and, federally, the
-/// Federal Register of Legislation (Royal Assent). Parliament House's own bill pages can't be read automatically,
-/// and there's no Royal Assent data for the states.
+/// Federal Register of Legislation (Royal Assent), or for the states, their legislation registers (matched by the
+/// Act's name). Parliament House's own bill pages can't be read automatically.
 ///
 /// Many stages pass "on the voices" without a recorded vote, so a stage counts as reached when something later
 /// shows it must have happened: a vote in the other house means the first house passed the bill; the first
@@ -62,8 +62,9 @@ struct BillJourney {
 
     /// The journey of the bill a vote was about, or nil when it wasn't about a bill.
     static func of(_ vote: PolicyVote, in all: [PolicyVote]) -> BillJourney? {
+        if vote.isState { return stateBill(vote, in: all) }
         if let bill = vote.bills?.first { return of(bill, in: all) }
-        return vote.isState ? stateBill(vote, in: all) : nil
+        return nil
     }
 
     /// The bill's name from a state vote's title: "Mount Pleasant Mine Bill 2026 — Third Reading" gives
@@ -87,7 +88,9 @@ struct BillJourney {
         let startsUpper = twoHouses && firstUpper != nil && firstLower != nil && firstUpper! < firstLower!
         let origin = startsUpper ? upper : lower
         let other: House? = twoHouses ? (startsUpper ? lower : upper) : nil
-        return journey(votes: votes, origin: origin, other: other, assent: nil, isState: true)
+        // Royal Assent from the state's legislation register, matched to the bill when the data was built.
+        let assent = votes.lazy.compactMap { $0.bills?.first(where: \.isLaw)?.assent }.first
+        return journey(votes: votes, origin: origin, other: other, assent: assent, isState: true)
     }
 
     static func of(_ bill: VoteBill, in all: [PolicyVote]) -> BillJourney? {

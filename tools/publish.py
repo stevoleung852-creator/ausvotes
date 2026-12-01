@@ -95,6 +95,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_aph_divisions.py")])
         if r.returncode:
             print("fetch_aph_divisions.py failed; keeping the previous House votes")
+        # State Acts and their Royal Assent dates (each state's legislation register). Keep the last copy if down.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_state_acts.py")])
+        if r.returncode:
+            print("fetch_state_acts.py failed; keeping the previous state Acts")
         # NSW Parliament votes (its Hansard API). Same: keep the last copy if it's down.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw_divisions.py")])
         if r.returncode:
@@ -176,42 +180,49 @@ def main():
         print(f"policies: {len(pol['policies'])}")
     nsw = bd.build_nsw_votes()
     if nsw:
+        bd.attach_state_acts(nsw, "nsw")
         entry = write_json("votes-nsw.json", nsw)
         entry.update(kind="votes", updated=nsw["fetched"])
         manifest["files"]["votes-nsw.json"] = entry
         print(f"NSW votes: {len(nsw['latestVotes'])}")
     vic = bd.build_vic_votes()
     if vic:
+        bd.attach_state_acts(vic, "vic")
         entry = write_json("votes-vic.json", vic)
         entry.update(kind="votes", updated=vic["fetched"])
         manifest["files"]["votes-vic.json"] = entry
         print(f"Victorian votes: {len(vic['latestVotes'])}")
     qld = bd.build_qld_votes()
     if qld:
+        bd.attach_state_acts(qld, "qld")
         entry = write_json("votes-qld.json", qld)
         entry.update(kind="votes", updated=qld["fetched"])
         manifest["files"]["votes-qld.json"] = entry
         print(f"Queensland votes: {len(qld['latestVotes'])}")
     sa = bd.build_sa_votes()
     if sa:
+        bd.attach_state_acts(sa, "sa")
         entry = write_json("votes-sa.json", sa)
         entry.update(kind="votes", updated=sa["fetched"])
         manifest["files"]["votes-sa.json"] = entry
         print(f"South Australian votes: {len(sa['latestVotes'])}")
     ntv = bd.build_nt_votes()
     if ntv:
+        bd.attach_state_acts(ntv, "nt")
         entry = write_json("votes-nt.json", ntv)
         entry.update(kind="votes", updated=ntv["fetched"])
         manifest["files"]["votes-nt.json"] = entry
         print(f"NT votes: {len(ntv['latestVotes'])}")
     act = bd.build_act_votes()
     if act:
+        bd.attach_state_acts(act, "act")
         entry = write_json("votes-act.json", act)
         entry.update(kind="votes", updated=act["fetched"])
         manifest["files"]["votes-act.json"] = entry
         print(f"ACT votes: {len(act['latestVotes'])}")
     tas = bd.build_tas_votes()
     if tas:
+        bd.attach_state_acts(tas, "tas")
         entry = write_json("votes-tas.json", tas)
         entry.update(kind="votes", updated=tas["fetched"])
         manifest["files"]["votes-tas.json"] = entry
