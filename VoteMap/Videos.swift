@@ -494,6 +494,26 @@ extension Debate {
 }
 
 /// Every federal, or state and territory, debate, grouped by election.
+/// One election's debates, oldest first (opened from that election's results).
+struct ElectionDebatesView: View {
+    let debates: [Debate]
+    let title: String
+    var body: some View {
+        List {
+            Section {
+                ForEach(debates.sorted { $0.date < $1.date }) { d in
+                    NavigationLink { DebateView(debate: d) } label: { DebateListRow(debate: d) }
+                }
+            } footer: {
+                Text("Full debates from the broadcasters' own channels. All debates are also in Watch.")
+            }
+        }
+        .listStyle(.insetGrouped)
+        .navigationTitle(title)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
 struct DebatesListView: View {
     var scope: DebateScope = .federal
     @Environment(DataStore.self) private var store

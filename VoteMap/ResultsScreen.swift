@@ -33,6 +33,28 @@ struct ResultsScreen: View {
                     }
                 }
                 let council = election.flatMap { store.councils[$0.id] }.flatMap { $0.regions.isEmpty ? nil : $0 }
+                // Above the house tabs: it explains both houses, so it belongs to neither tab.
+                if let election, search.isEmpty {
+                    Section {
+                        VotingGuideButton(jurisdiction: election.jurisdiction)
+                        // The election's debates, in one row next to the guide (all debates are also in Watch).
+                        let debates = store.debates(for: election.id)
+                        if !debates.isEmpty {
+                            pickable("debates") { ElectionDebatesView(debates: debates, title: "\(String(election.year)) debates") } label: {
+                                HStack {
+                                    Image(systemName: "play.rectangle.fill").foregroundStyle(.red)
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(debates.count == 1 ? debates[0].title : "Leaders' debates").font(.subheadline.weight(.medium)).foregroundStyle(.primary)
+                                        Text(debates.count == 1 ? "\(debates[0].contentsLabel) · \(debates[0].host)"
+                                             : "\(debates.count) debates · " + debates.sorted { $0.date < $1.date }.map(\.host).joined(separator: ", "))
+                                            .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                                    }
+                                    Spacer(minLength: 0)
+                                }
+                            }
+                        }
+                    }
+                }
                 if let election, let council, search.isEmpty {
                     Section {
                         Picker("House", selection: $house) {
@@ -49,7 +71,6 @@ struct ResultsScreen: View {
                 }
                 if let election, let council, house == 1, search.isEmpty {
                     UpperHouseSummary(council: council)
-                    Section { VotingGuideButton(jurisdiction: election.jurisdiction) }
                     Section(council.regions.count > 1 ? council.regionWord : "Votes by group") {
                         ForEach(council.regions) { r in
                             pickable("region:" + r.name) {
@@ -96,20 +117,6 @@ struct ResultsScreen: View {
                         }
                         .padding(.vertical, 4)
                     }
-                    Section { VotingGuideButton(jurisdiction: election.jurisdiction) }
-                    ForEach(store.debates(for: election.id)) { debate in
-                        Section {
-                            pickable("debate:" + debate.id) { DebateView(debate: debate) } label: {
-                                Label {
-                                    VStack(alignment: .leading, spacing: 2) {
-                                        Text(debate.title).font(.subheadline.weight(.semibold))
-                                        Text("\(debate.contentsLabel) · \(debate.host)").font(.caption).foregroundStyle(.secondary)
-                                    }
-                                } icon: { Image(systemName: "person.2.wave.2.fill").foregroundStyle(.red) }
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                            }
-                        }
-                    }
                 }
                 if let election, house == 0 || council == nil || !search.isEmpty {
                     let matches = filteredSeats(election)
@@ -155,8 +162,9 @@ struct ResultsScreen: View {
             // Right-hand column on wide screens (iPhone Duo open, iPad).
             if picked == "leaders" {
                 NavigationStack { leadersList }
-            } else if let id = picked, id.hasPrefix("debate:"), let debate = store.debates.first(where: { "debate:" + $0.id == id }) {
-                NavigationStack { DebateView(debate: debate) }.id(id)
+            } else if picked == "debates", let election {
+                NavigationStack { ElectionDebatesView(debates: store.debates(for: election.id), title: "\(String(election.year)) debates") }
+                    .id("debates-" + election.id)
             } else if let id = picked, id.hasPrefix("region:"), let council = election.flatMap({ store.councils[$0.id] }),
                       let region = council.regions.first(where: { "region:" + $0.name == id }) {
                 NavigationStack { UpperHouseRegionView(region: region, house: council.house) }.id(id)
