@@ -9,6 +9,8 @@ struct CustomChart: Codable, Identifiable, Hashable {
     var fromYear: Int?
     /// Put every figure on a 0–100 scale so figures in different units can be compared by shape.
     var scaled: Bool
+    /// Bars instead of lines. Optional so charts saved before it existed still load.
+    var bars: Bool? = nil
 
     static let maxSeries = 5
 }
@@ -33,16 +35,21 @@ extension CustomChart {
         return series.compactMap { id in
             guard var s = all[id] else { return nil }
             if let start {
+                let bars = s.bars.filter { $0.date >= start }
                 s = EconSeries(id: s.id, title: s.title, chip: s.chip, unit: s.unit, points: s.points.filter { $0.date >= start },
                                step: s.step, format: s.format, latest: s.latest, freq: s.freq)
+                s.bars = bars
             }
             guard scaled else { return s }
             let values = s.points.map(\.value)
             guard let lo = values.min(), let hi = values.max(), hi > lo else { return s }
             let original = s.format
-            return EconSeries(id: s.id, title: s.title, chip: s.chip, unit: "scaled 0–100",
-                              points: s.points.map { ($0.date, ($0.value - lo) / (hi - lo) * 100) },
-                              step: s.step, format: { original(lo + $0 / 100 * (hi - lo)) }, latest: s.latest, freq: s.freq)
+            let scale = { (v: Double) in (v - lo) / (hi - lo) * 100 }
+            var out = EconSeries(id: s.id, title: s.title, chip: s.chip, unit: "scaled 0–100",
+                                 points: s.points.map { ($0.date, scale($0.value)) },
+                                 step: s.step, format: { original(lo + $0 / 100 * (hi - lo)) }, latest: s.latest, freq: s.freq)
+            out.bars = s.bars.map { ($0.date, scale($0.value)) }
+            return out
         }
     }
 }
@@ -52,6 +59,8 @@ struct CustomChartCard: View {
     let chart: CustomChart
     let all: [String: EconSeries]
     let terms: [EconomyData.Term]
+    @Binding var bars: Bool
+    let onExpand: () -> Void
     let onEdit: () -> Void
     let onDelete: () -> Void
 
@@ -61,6 +70,12 @@ struct CustomChartCard: View {
             HStack {
                 Label(chart.name, systemImage: "chart.xyaxis.line").font(.headline).lineLimit(1)
                 Spacer()
+                ChartStyleButton(bars: $bars)
+                Button { onExpand() } label: {
+                    Image(systemName: "arrow.up.left.and.arrow.down.right").font(.body.weight(.semibold))
+                }
+                .buttonStyle(.borderless)
+                .accessibilityLabel("Show \(chart.name) full screen")
                 Menu {
                     Button { onEdit() } label: { Label("Edit chart", systemImage: "pencil") }
                     Button(role: .destructive) { onDelete() } label: { Label("Delete chart", systemImage: "trash") }
@@ -75,6 +90,7 @@ struct CustomChartCard: View {
             } else {
                 MultiSeriesChart(series: shown, terms: terms)
                     .environment(\.econChartHeight, 200)
+                    .environment(\.econBars, bars)
                 if chart.scaled {
                     Text("Each figure is scaled from its lowest (0) to its highest (100) value, to compare shapes. Tap the chart for real values.")
                         .font(.caption).foregroundStyle(.secondary)
@@ -246,5 +262,29 @@ struct CustomChartEditor: View {
         .buttonStyle(.plain)
         .disabled(!on && full)
         .accessibilityAddTraits(on ? .isSelected : [])
+    }
+}
+
+
+/// A saved chart full screen, like the dashboard cards: prime minister labels, slide to read, bars or lines.
+struct CustomChartFullScreen: View {
+    let chart: CustomChart
+    let data: EconomyData
+    let all: [String: EconSeries]
+    let terms: [EconomyData.Term]
+    @Binding var bars: Bool
+    @State private var on: [String]
+
+    init(chart: CustomChart, data: EconomyData, all: [String: EconSeries], terms: [EconomyData.Term], bars: Binding<Bool>) {
+        self.chart = chart; self.data = data; self.all = all; self.terms = terms
+        _bars = bars
+        _on = State(initialValue: chart.series)
+    }
+
+    var body: some View {
+        let resolved = Dictionary(chart.resolved(all).map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        CardFullScreen(card: EconomyCard(id: chart.id.uuidString, title: chart.name, symbol: "chart.xyaxis.line",
+                                         series: chart.series, defaultOn: chart.series),
+                       data: data, all: resolved, terms: terms, on: $on, bars: $bars)
     }
 }

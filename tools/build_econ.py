@@ -38,6 +38,16 @@ TERMS = [
 
 
 def term_list():
+    """Prime ministers and their party (ALP or COAL), oldest first. From leaders.json (Wikidata, refreshed daily, plus
+    tools/data/leader_overrides.json), so a new prime minister appears without editing code; TERMS is the fallback."""
+    try:
+        leaders = json.loads((ROOT / "VoteMap" / "Resources" / "Data" / "leaders.json").read_text())["federal"]
+        out = [{"pm": t["name"].split()[-1], "party": "ALP" if t["party"] == "ALP" else "COAL",
+                "start": t["start"], "end": t["end"] or None} for t in leaders if t["party"] in ("ALP", "LIB", "LNP", "NAT", "CLP")]
+        if out and out[-1]["end"] is None and out[0]["start"] <= TERMS[0][2]:
+            return out
+    except (OSError, KeyError, ValueError):
+        pass
     out = []
     for i, (pm, party, start) in enumerate(TERMS):
         end = TERMS[i + 1][2] if i + 1 < len(TERMS) else None

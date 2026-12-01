@@ -65,6 +65,8 @@ CATEGORIES = [
      "The ABC and SBS, the arts, sport, and national institutions such as museums and galleries."),
 ]
 TOTAL_ROW = "Total Expenses"
+TOTAL_ABOUT = ("Everything the federal government spends in a year (its expenses), across all the areas below. It doesn't "
+               "include spending by state and local governments, which run schools, hospitals and police with help from these payments.")
 
 
 def fetch():
@@ -192,7 +194,7 @@ def build(doc):
 
     def growth_rows(skip):
         out = []
-        for cid, row, title, chip, _ in [("spendTotal", TOTAL_ROW, "Total federal spending", "Total", "")] + CATEGORIES:
+        for cid, row, title, chip, about in [("spendTotal", TOTAL_ROW, "Total federal spending", "Total", TOTAL_ABOUT)] + CATEGORIES:
             s = series.get(cid)
             if not s:
                 continue
@@ -204,7 +206,7 @@ def build(doc):
                 by.setdefault(p, {"factor": [], "bn": []})
                 by[p]["factor"].append(s[fy] / s[prev])
                 by[p]["bn"].append(s[fy] - s[prev])
-            entry = {"id": cid, "name": title, "chip": chip, "latest": round(s[base], 1)}
+            entry = {"id": cid, "name": title, "chip": chip, "about": about, "latest": round(s[base], 1)}
             for p, v in by.items():
                 prod = 1.0
                 for f in v["factor"]:
@@ -236,10 +238,10 @@ def build(doc):
         if n < 1:
             continue
         rows_ = []
-        for cid, row, title, chip, _ in [("spendTotal", TOTAL_ROW, "Total federal spending", "Total", "")] + CATEGORIES:
+        for cid, row, title, chip, about in [("spendTotal", TOTAL_ROW, "Total federal spending", "Total", TOTAL_ABOUT)] + CATEGORIES:
             s = series.get(cid)
             if s and start in s and last in s:
-                rows_.append({"id": cid, "name": title, "chip": chip, "from": round(s[start], 1), "to": round(s[last], 1),
+                rows_.append({"id": cid, "name": title, "chip": chip, "about": about, "from": round(s[start], 1), "to": round(s[last], 1),
                               "pct": round((s[last] / s[start] - 1) * 100, 1),
                               "perYear": round(((s[last] / s[start]) ** (1 / n) - 1) * 100, 1)})
         govs.append({"party": r["party"], "pms": " – ".join(pms), "from": fy_label(start), "to": fy_label(last),

@@ -1553,6 +1553,8 @@ struct MultiSeriesChart: View {
         guard !b.isEmpty else { return [] }
         if all && b.count <= 30 { return Set(b.indices) }
         var out: Set<Int> = [b.count - 1]
+        // On a shared 0–100 scale every figure's highest and lowest land in the same spots, so their labels would overlap.
+        if s.unit == "scaled 0–100" { return out }
         // The highest, unless it's right next to the latest (their labels would overlap).
         if let hi = b.indices.max(by: { b[$0].value < b[$1].value }), abs(hi - (b.count - 1)) != 1 { out.insert(hi) }
         if let lo = b.indices.min(by: { b[$0].value < b[$1].value }) { out.insert(lo) }
@@ -1597,6 +1599,17 @@ struct EconomyScreen: View {
     /// Charts people made themselves, saved on the device.
     @AppStorage(CustomChartStore.key) private var customRaw = ""
     @State private var editing: CustomChart?
+    @State private var expandedChart: CustomChart?
+
+    /// A saved chart's bars-or-lines setting, written back to the saved list.
+    private func barsBinding(_ id: UUID) -> Binding<Bool> {
+        Binding {
+            customCharts.first { $0.id == id }?.bars ?? false
+        } set: { v in
+            var list = customCharts
+            if let i = list.firstIndex(where: { $0.id == id }) { list[i].bars = v; customRaw = CustomChartStore.encode(list) }
+        }
+    }
     private var customCharts: [CustomChart] { CustomChartStore.decode(customRaw) }
     @Environment(\.horizontalSizeClass) private var sizeClass
     /// "" for Australia, or a state's Jurisdiction raw value.
@@ -1627,7 +1640,8 @@ struct EconomyScreen: View {
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
                                   spacing: 16) {
                             ForEach(customCharts) { chart in
-                                CustomChartCard(chart: chart, all: all, terms: terms,
+                                CustomChartCard(chart: chart, all: all, terms: terms, bars: barsBinding(chart.id),
+                                                onExpand: { expandedChart = chart },
                                                 onEdit: { editing = chart },
                                                 onDelete: { customRaw = CustomChartStore.encode(customCharts.filter { $0.id != chart.id }) })
                             }
@@ -1646,6 +1660,9 @@ struct EconomyScreen: View {
                             .padding(.horizontal, 20).padding(.vertical, 12)
                     }
                     .background(Color(.systemGroupedBackground))
+                    // On the page's own scroll view, not the whole screen: otherwise the full-screen chart and the
+                    // chart builder (shown over it) inherit pull-to-refresh.
+                    .refreshable { await store.refreshEconomy() }
                     .sheet(item: $editing) { chart in
                         CustomChartEditor(chart: chart, all: all, terms: terms) { saved in
                             var list = customCharts
@@ -1653,6 +1670,9 @@ struct EconomyScreen: View {
                             customRaw = CustomChartStore.encode(list)
                         }
                         .presentationSizing(.page)
+                    }
+                    .fullScreenCover(item: $expandedChart) { chart in
+                        CustomChartFullScreen(chart: chart, data: data, all: all, terms: terms, bars: barsBinding(chart.id))
                     }
                     .fullScreenCover(item: $fullScreen) { card in
                         CardFullScreen(card: card, data: data, all: all, terms: terms, on: Bindable(toggles.box(for: card)).on,
@@ -1664,7 +1684,6 @@ struct EconomyScreen: View {
                 }
             }
             .task { await store.refreshEconomy() }
-            .refreshable { await store.refreshEconomy() }
             .environment(\.econLeaderTitle, region.map { [.act, .nt].contains($0) ? "Chief Minister" : "Premier" } ?? "PM")
             .navigationTitle(region.map { "Economy · \($0.shortLabel)" } ?? "Economy")
             .navigationBarTitleDisplayMode(.inline)
@@ -1896,7 +1915,7 @@ private struct SeriesToggles: View {
 }
 
 /// A topic's chart filling the screen, with each prime minister's name on their time in office.
-private struct CardFullScreen: View {
+struct CardFullScreen: View {
     let card: EconomyCard
     let data: EconomyData
     let all: [String: EconSeries]
@@ -1943,7 +1962,7 @@ private struct CardFullScreen: View {
 }
 
 /// Switches a chart between lines and bars.
-private struct ChartStyleButton: View {
+struct ChartStyleButton: View {
     @Binding var bars: Bool
     var body: some View {
         Button { bars.toggle() } label: {
