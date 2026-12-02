@@ -89,6 +89,8 @@ struct EconomyData: Codable {
     let promises: PromiseData?
     /// Every government's promises (tools/data/promises/*.json): federal and state, current and past.
     let promiseGovernments: [PromiseData]?
+    /// Freedom of Information requests about each promise, by promise id (tools/data/promise_foi.json).
+    let promiseFOI: [String: [FOIRequest]]?
 
     struct Layout: Codable {
         struct Card: Codable {

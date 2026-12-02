@@ -295,6 +295,21 @@ def main():
         for f in sorted((ROOT / "tools" / "data" / "promises").glob("*.json")):
             g = {k: v for k, v in json.loads(f.read_text()).items() if not k.startswith("_")}
             govs.append(g)
+        # Freedom of Information requests about each promise (tools/data/promise_foi.json, refreshed by
+        # tools/fetch_foi.py): promise id -> requests, without the hand-written fields the app doesn't need.
+        foi_file = ROOT / "tools" / "data" / "promise_foi.json"
+        if foi_file.exists():
+            if "--fetch-econ" in args:
+                r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_foi.py")])
+                if r.returncode:
+                    print("foi: refresh failed; publishing the last good copy", file=sys.stderr)
+            reqs = json.loads(foi_file.read_text()).get("requests", {})
+            foi = {pid: [{k: it[k] for k in ("url", "title", "body", "date", "status", "why") if k in it}
+                         for it in items if "title" in it and not it.get("hidden")]
+                   for pid, items in reqs.items()}
+            foi = {pid: items for pid, items in foi.items() if items}
+            if doc.get("promiseFOI") != foi:
+                doc["promiseFOI"], changed = foi, True
         if govs:
             if doc.get("promiseGovernments") != govs:
                 doc["promiseGovernments"], changed = govs, True

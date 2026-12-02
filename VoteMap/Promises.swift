@@ -99,6 +99,42 @@ struct Promise: Codable, Identifiable {
     let sourceUrl: String?
 }
 
+/// A Freedom of Information request about a promise, published on Right to Know (righttoknow.org.au): someone asked
+/// a government agency for its documents, and this is what they asked and how it turned out.
+struct FOIRequest: Codable, Identifiable {
+    /// Right to Know's id for the request ("briefings_on_national_housing_ac").
+    let url: String
+    let title: String
+    /// The agency that was asked.
+    let body: String
+    /// When the request was made ("2024-07-31").
+    let date: String
+    /// Right to Know's outcome ("successful", "partially_successful", "rejected", "waiting_response"...).
+    let status: String
+    /// One plain-English line on how it relates to the promise.
+    let why: String?
+    var id: String { url }
+    var link: URL? { URL(string: "https://www.righttoknow.org.au/request/\(url)") }
+
+    /// The outcome in plain words, with a colour and symbol.
+    var outcome: (label: String, color: Color, symbol: String) {
+        switch status {
+        case "successful": ("Released", .green, "checkmark.circle.fill")
+        case "partially_successful": ("Partly released", .teal, "circle.lefthalf.filled")
+        case "rejected": ("Refused", .red, "xmark.circle.fill")
+        case "not_held": ("No documents found", .gray, "questionmark.circle.fill")
+        case "waiting_response", "waiting_clarification", "gone_postal", "attention_requested":
+            // Right to Know only knows what the person asking reports back; after a year, "waiting" usually just
+            // means nobody updated it.
+            PromiseChecker.date(date).map { $0 < .now.addingTimeInterval(-365 * 86400) } == true
+                ? ("No reply recorded", .gray, "clock.badge.questionmark") : ("Still waiting", .orange, "clock.fill")
+        case "internal_review": ("Under review", .orange, "arrow.triangle.2.circlepath")
+        case "user_withdrawn": ("Withdrawn", .gray, "minus.circle.fill")
+        default: ("Other outcome", .gray, "circle.fill")
+        }
+    }
+}
+
 /// How a promise is going, worked out from the data.
 struct PromiseCheck {
     enum Status: String {
@@ -777,6 +813,22 @@ struct PromiseDetailView: View {
                 .font(.subheadline)
                 .padding(.top, 6)
             }
+            // Freedom of Information requests about this promise: the documents behind it that people asked for.
+            if let foi = store.economyData?.promiseFOI?[promise.id], !foi.isEmpty {
+                Section {
+                    ForEach(foi) { r in foiRow(r) }
+                } header: {
+                    Text("Documents people asked for")
+                } footer: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("Anyone can ask a government agency for its documents under Freedom of Information (FOI) law. These requests, and the agencies' replies, are published on Right to Know.")
+                        if let url = URL(string: "https://www.righttoknow.org.au/select_authority") {
+                            Link("Ask for documents yourself", destination: url).font(.footnote.weight(.semibold))
+                        }
+                    }
+                    .padding(.top, 4)
+                }
+            }
             Section {
                 AskAIRow(prompt: askPrompt, subtitle: "What's driving progress on this promise")
             }
@@ -784,6 +836,46 @@ struct PromiseDetailView: View {
         .listStyle(.insetGrouped)
         .navigationTitle("Promise")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// One FOI request: what was asked, of whom and when, how it turned out, and why it matters to this promise.
+    @ViewBuilder private func foiRow(_ r: FOIRequest) -> some View {
+        let o = r.outcome
+        let row = VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 5) {
+                Image(systemName: o.symbol)
+                Text(o.label)
+            }
+            .font(.caption.weight(.semibold))
+            .foregroundStyle(o.color)
+            Text(r.title).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
+                .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
+            if let why = r.why, !why.isEmpty {
+                Text(why).font(.subheadline).foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Text("Asked of \(r.body) · \(PromiseChecker.dateLabel(PromiseChecker.date(r.date)))")
+                .font(.caption).foregroundStyle(.secondary)
+                .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.vertical, 2)
+        if let url = r.link {
+            Link(destination: url) {
+                HStack(alignment: .center) {
+                    row
+                    Spacer(minLength: 0)
+                    Image(systemName: "arrow.up.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                }
+                .contentShape(.rect)
+            }
+            .buttonStyle(.plain)
+            .accessibilityHint("Opens the request on Right to Know")
+        } else {
+            row
+        }
     }
 
     private func stat(_ icon: String, _ value: String, _ label: String) -> some View {

@@ -1,0 +1,124 @@
+{
+ "_about": "Freedom of Information requests on Right to Know (righttoknow.org.au, OpenAustralia Foundation) that were checked by hand to be about each promise. Hand-written: url (the request's url_title) and why (one plain-English line). tools/fetch_foi.py fills in title, body (agency), date and status. Strict: only requests whose subject is the promise's topic; never requester names.",
+ "requests": {
+  "homes-1-2m": [
+   {
+    "url": "briefings_on_national_housing_ac",
+    "why": "Asked Treasury for 2024 briefings to the Housing Minister on the Housing Accord and 1.2 million homes target.",
+    "title": "Briefings on National Housing Accord",
+    "body": "Department of the Treasury",
+    "date": "2024-07-31",
+    "status": "partially_successful"
+   }
+  ],
+  "rg-surplus-2012-13": [
+   {
+    "url": "the_budget_surplusdeficit_level",
+    "why": "Asks Treasury about its forecasts that the budget would return to surplus from 2012-13.",
+    "title": "The Budget surplus/deficit level from 2012/13 to 2016/17",
+    "body": "Department of the Treasury",
+    "date": "2022-07-01",
+    "status": "waiting_response"
+   }
+  ],
+  "rg-nbn-fibre-341k-2013": [
+   {
+    "url": "nbn_rollout_statistics_as_at_30t_2",
+    "why": "Asked NBN Co how many premises fibre had passed as at 30 June 2013, the target date.",
+    "title": "NBN Rollout Statistics as at 30th June 2013",
+    "body": "NBN Co Limited",
+    "date": "2013-08-01",
+    "status": "successful"
+   }
+  ],
+  "rg-emissions-2020": [
+   {
+    "url": "recognised_voluntary_action_reco",
+    "why": "Asks how voluntary green actions were counted when tallying Australia's 2013-2020 emissions target.",
+    "title": "Recognised voluntary action reconciliation for 2013–2020",
+    "body": "Department of Climate Change, Energy, the Environment and Water",
+    "date": "2026-08-10",
+    "status": "successful"
+   }
+  ],
+  "atm-emissions-2020": [
+   {
+    "url": "recognised_voluntary_action_reco",
+    "why": "Asks how voluntary green actions were counted when tallying Australia's 2013-2020 emissions target.",
+    "title": "Recognised voluntary action reconciliation for 2013–2020",
+    "body": "Department of Climate Change, Energy, the Environment and Water",
+    "date": "2026-08-10",
+    "status": "successful"
+   }
+  ],
+  "emissions-43-2030": [
+   {
+    "url": "are_migration_levels_considered",
+    "why": "Asked for modelling on whether migration levels were factored into Australia's emissions targets.",
+    "title": "Are Migration Levels considered re Climate Targets ?",
+    "body": "Department of Home Affairs",
+    "date": "2023-02-08",
+    "status": "rejected"
+   }
+  ],
+  "nsw-housing-377k": [
+   {
+    "url": "new_dwellings_vs_state_targets",
+    "why": "A Sydney council asked how its new home numbers compare with the housing target NSW set it.",
+    "title": "New Dwellings vs State Targets",
+    "body": "Waverley Council",
+    "date": "2026-09-23",
+    "status": "partially_successful"
+   },
+   {
+    "url": "briefings_on_national_housing_ac",
+    "why": "Treasury briefings on the national housing deal that NSW's 377,000-home target is its share of.",
+    "title": "Briefings on National Housing Accord",
+    "body": "Department of the Treasury",
+    "date": "2024-07-31",
+    "status": "partially_successful"
+   }
+  ],
+  "vic-land-tax-300k": [
+   {
+    "url": "what_is_the_nexus_between_land_t",
+    "why": "Asks how Victoria's land tax rates are tied to paying back its COVID spending.",
+    "title": "What is the nexus between Land tax rates and pandemic spending?",
+    "body": "State Revenue Office Victoria",
+    "date": "2024-02-05",
+    "status": "partially_successful"
+   }
+  ],
+  "vic-ambulance-85": [
+   {
+    "url": "reducing_ambulance_response_time",
+    "why": "Sought Victorian Health Department documents on plans to cut ambulance response times; refused.",
+    "title": "Reducing ambulance response time",
+    "body": "Victorian Department of Health",
+    "date": "2022-08-08",
+    "status": "rejected"
+   }
+  ],
+  "wa-ambulance-p1-15min": [
+   {
+    "url": "st_john_ambulance_contract_for_t",
+    "why": "Asked for WA's contract with St John Ambulance, which sets how Perth's ambulance service must perform.",
+    "title": "St John Ambulance contract for the provison of the ambulance service in WA",
+    "body": "WA Department of Health",
+    "date": "2018-09-18",
+    "status": "rejected"
+   }
+  ],
+  "act-ed-4hr-81": [
+   {
+    "url": "ed_fast_track",
+    "why": "Asked ACT Health about its emergency department fast track, meant to move patients through faster.",
+    "title": "ED Fast Track",
+    "body": "ACT Health Directorate",
+    "date": "2016-08-24",
+    "status": "successful"
+   }
+  ]
+ },
+ "checked": "2026-12-02"
+}
