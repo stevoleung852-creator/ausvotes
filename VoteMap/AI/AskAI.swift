@@ -98,22 +98,34 @@ struct AskAIPill: View {
     }
 }
 
-/// A list row with the Ask AI pill and what it will ask: "✨ Ask AI   Why it's still undecided…".
+/// A list row in the same purple style as "Hear each side": a sparkles tile, "Ask AI", and what it will ask.
+/// The whole row opens the Ask AI menu.
 struct AskAIRow: View {
     let prompt: AskAIPrompt
     var subtitle: String
     var inApp: (() -> Void)? = nil
 
     var body: some View {
-        HStack(alignment: .center, spacing: 10) {
-            AskAIMenu(prompt: prompt, inApp: inApp) { AskAIPill() }
-                .buttonStyle(.borderless)
-            Text(subtitle).font(.caption).foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-            Spacer(minLength: 0)
+        AskAIMenu(prompt: prompt, inApp: inApp) {
+            HStack(spacing: 12) {
+                Image(systemName: "sparkles")
+                    .font(.title3.weight(.semibold))
+                    .foregroundStyle(.white)
+                    .frame(width: 36, height: 36)
+                    .background(LinearGradient(colors: [.indigo, .purple], startPoint: .topLeading, endPoint: .bottomTrailing),
+                                in: .rect(cornerRadius: 9))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Ask AI").font(.headline).foregroundStyle(.primary)
+                    Text(subtitle).font(.caption).foregroundStyle(.secondary)
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+            }
+            .contentShape(.rect)
         }
-        .padding(.vertical, 2)
-        .accessibilityElement(children: .combine)
+        .buttonStyle(.plain)
         .accessibilityLabel("Ask AI: \(subtitle)")
     }
 }

@@ -899,7 +899,7 @@ struct PromiseDetailView: View {
             return promise.deadline == nil ? "With no deadline, a promise counts as delivered once the figure meets the target."
                 : "After the deadline, the verdict uses the latest official figure for that date. \"Delivered late\" means it was missed at the deadline but has been met since."
         case .onTrack, .offTrack:
-            return "Before the deadline, \"on track\" means progress is at least in line with a steady pace from when the promise was made to the target by the deadline (the tick on the bar)."
+            return "Before the deadline, \"on track\" means progress is at least in line with a steady pace from when the promise was made to the target by the deadline (the tick on the gauge)."
         case .notYet:
             return "This promise has no deadline, so there's no pace to be on or off track against. It counts as delivered once the official figure meets the target."
         case .awaiting:
