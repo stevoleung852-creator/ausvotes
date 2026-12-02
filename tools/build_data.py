@@ -785,6 +785,130 @@ def build_nsw2027(prev_doc, geo=None, src=None):
     return doc
 
 
+# ---------------------------------------------------------------- federal live count (AEC tally room CSVs)
+# Files saved by tools/fetch_aec_live.py: event.txt and the tally room's CSV downloads for that event.
+# The election's id ("fed-2028") and title come from the files' title line; polling day is the Saturday on or before
+# the first file the count produced (kept in tools/data/live/fed-<year>-date.txt, since later files are newer).
+FEDLIVE_DIR = RAW / "fedlive"
+LIVE_DATA = ROOT / "tools" / "data" / "live"
+FED_LIVE_GEO = "fed2025"   # newest federal boundaries the app has; a redistribution before the election needs new ones
+
+
+def _aec_csv(path):
+    """(title line, rows) of an AEC CSV download, or (None, []) if it's missing."""
+    if not path.exists():
+        return None, []
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        title = next(f, "")
+        return title.strip(), list(csv.DictReader(f))
+
+
+def aec_generated(title):
+    """'… Generated:2025-05-04T00:25:22 …' -> datetime (AEC's local time, Canberra)."""
+    from datetime import datetime
+    m = re.search(r"Generated:(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)", title or "")
+    return datetime.strptime(m.group(1), "%Y-%m-%dT%H:%M:%S") if m else None
+
+
+def polling_day(generated):
+    """The Saturday on or before the count's first file (counting starts at 6 pm on polling day)."""
+    from datetime import timedelta
+    d = generated.date() - timedelta(days=(generated.weekday() - 5) % 7)
+    return f"{d.day} {d.strftime('%b %Y')}"
+
+
+def parse_aec_division(name, state, fp_rows, tcp_rows, elected_row, enrolled):
+    """One division from its rows in the first-preference and TCP files. Mirrors LiveResults.parseAECDivision."""
+    informal = sum(int(r["TotalVotes"] or 0) for r in fp_rows if r["CandidateID"] == "999"
+                   or r["Surname"].strip().lower() == "informal")
+    cands = [r for r in fp_rows if r["CandidateID"] != "999" and r["Surname"].strip().lower() != "informal"]
+    seat = {"name": name, "region": state, "mapName": name, "key": FED_RENAMES.get(name, name), "winner": None,
+            "counter": "AEC",
+            "candidates": [{"name": title_name(r["GivenNm"], r["Surname"]), "party": party_key(r["PartyAb"]),
+                            "partyName": r["PartyNm"] or "Independent", "votes": int(r["TotalVotes"] or 0),
+                            "swing": to_num(r["Swing"]), "elected": False, "_id": r["CandidateID"]} for r in cands],
+            "tcp": [{"name": title_name(r["GivenNm"], r["Surname"]), "party": party_key(r["PartyAb"]),
+                     "partyName": r["PartyNm"] or "Independent", "votes": int(r["TotalVotes"] or 0),
+                     "swing": to_num(r["Swing"]), "_id": r["CandidateID"]} for r in tcp_rows]}
+    finish_seat(seat)
+    total = seat["formal"] + informal
+    seat["counted"] = round(100 * total / enrolled, 1) if enrolled and total else None
+    if enrolled and total:
+        seat["enrolled"], seat["totalVotes"] = enrolled, total
+    elected_id = elected_row["CandidateID"] if elected_row else next(
+        (r["CandidateID"] for r in cands if r["Elected"] == "Y"), None)
+    declared = elected_id is not None
+    seat["declared"] = declared
+    tcp_total = sum(c["votes"] for c in seat["tcp"])
+    lead = seat["tcp"][0] if tcp_total else (seat["candidates"][0] if seat["candidates"] else None)
+    if not declared and seat["tcp"] and not tcp_total:
+        # The AEC has picked a new pair (or not started its preference count) and reset it to zero.
+        seat.pop("margin", None)
+        if len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+            lead, seat["inDoubt"], seat["tcpPending"] = None, True, True
+    elif not declared and len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
+        pair = {c["_id"] for c in seat["tcp"]}
+        top2 = {c["_id"] for c in seat["candidates"][:2]}
+        if pair != top2:
+            seat.pop("margin", None)
+        if pair != top2 and seat["tcp"][0]["_id"] != seat["candidates"][0]["_id"]:
+            lead = None
+            seat["inDoubt"] = True
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+            lead = None
+            seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        lead = None
+        seat["tooClose"] = True
+    if declared:
+        lead = next((c for c in seat["candidates"] if c["_id"] == elected_id), lead)
+    if lead:
+        seat["winner"] = {"name": lead["name"], "party": lead["party"], "partyName": lead["partyName"]}
+        for c in seat["candidates"]:
+            c["elected"] = declared and c["_id"] == lead["_id"]
+    for c in seat["candidates"] + seat["tcp"]:
+        c.pop("_id", None)
+    return seat
+
+
+def build_fed_live(src=None):
+    """The federal count saved by fetch_aec_live.py, as an election document (None if there isn't one)."""
+    src = Path(src) if src else FEDLIVE_DIR
+    if not (src / "event.txt").exists():
+        return None
+    ev = (src / "event.txt").read_text().strip()
+    title, fp = _aec_csv(src / f"HouseFirstPrefsByCandidateByVoteTypeDownload-{ev}.csv")
+    m = re.match(r"(\d{4}) Federal Election", title or "")
+    if not fp or not m:
+        return None
+    year = int(m.group(1))
+    tcp_title, tcp = _aec_csv(src / f"HouseTcpByCandidateByVoteTypeDownload-{ev}.csv")
+    el_title, elected = _aec_csv(src / f"HouseMembersElectedDownload-{ev}.csv")
+    _, enrol = _aec_csv(src / f"GeneralEnrolmentByDivisionDownload-{ev}.csv")
+    enrolled = {r["DivisionNm"]: int(r["Enrolment"] or 0) for r in enrol}
+    by_div, tcp_by_div = defaultdict(list), defaultdict(list)
+    for r in fp:
+        by_div[(r["DivisionNm"], r["StateAb"])].append(r)
+    for r in tcp:
+        tcp_by_div[r["DivisionNm"]].append(r)
+    won = {r["DivisionNm"]: r for r in elected}
+    seats = [parse_aec_division(n, st, rows, tcp_by_div.get(n, []), won.get(n), enrolled.get(n))
+             for (n, st), rows in by_div.items()]
+    seats = [s for s in seats if s["candidates"]]
+    gen = aec_generated(title)
+    date_file = LIVE_DATA / f"fed-{year}-date.txt"
+    date = date_file.read_text().strip() if date_file.exists() else (polling_day(gen) if gen else None)
+    doc = election_doc(f"fed-{year}", "federal", f"{year} Federal Election", year, date, FED_LIVE_GEO, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    newest = max((g for g in map(aec_generated, (title, tcp_title, el_title)) if g), default=None)
+    doc["updated"] = newest.strftime("%A, %-d %B %Y %H:%M:%S") if newest else None
+    share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(share) / len(share), 1) if share else None
+    doc["aecEvent"] = ev
+    return doc
+
+
 # ---------------------------------------------------------------- They Vote For You (federal voting records)
 TVFY_DIR = RAW / "tvfy"
 TVFY_PARTY = {  # TVFY's party names -> our keys (others fall back to party_key / OTH)
@@ -1920,6 +2044,11 @@ def main():
     # NSW 2027: the finished count once publish.py has saved it (until then the data site serves the live count).
     if NSW2027_FINAL.exists():
         docs.append(json.loads(NSW2027_FINAL.read_text()))
+    # Federal live counts once finished (publish.py saves them), unless the election is in FED_EVENTS by then.
+    for f in sorted(LIVE_DATA.glob("fed-*-final.json")):
+        doc = json.loads(f.read_text())
+        if not any(d["id"] == doc["id"] for d in docs):
+            docs.append(doc)
     for doc in docs:
         canonical |= {s["mapName"] for s in doc["seats"]}
         write(doc, index)

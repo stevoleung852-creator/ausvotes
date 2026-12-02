@@ -68,6 +68,14 @@ enum RemoteData {
         return updated
     }
 
+    /// Every file the site lists now (fetches the manifest; downloads nothing).
+    static func listedFiles() async throws -> [String] {
+        guard let base = baseURL else { return [] }
+        let remote = try JSONDecoder().decode(Manifest.self, from: try await get(base.appending(path: "manifest.json")))
+        lastGenerated = ISO8601DateFormatter().date(from: remote.generated)
+        return Array(remote.files.keys)
+    }
+
     private static func get(_ url: URL) async throws -> Data {
         var req = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20)
         req.setValue("VoteMap/0.1 (iOS)", forHTTPHeaderField: "User-Agent")

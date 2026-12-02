@@ -126,6 +126,9 @@ struct Seat: Codable, Identifiable {
     /// Live counts only: enrolled voters and votes counted so far (formal and informal).
     var enrolled: Int? = nil
     var totalVotes: Int? = nil
+    /// Who is counting it, when the region doesn't say ("AEC" for a federal live count; NSW/VIC regions are
+    /// otherwise read as the state commission).
+    var counter: String? = nil
     /// Ahead in a count that isn't finished: show "leading" rather than "won".
     var isLeadOnly: Bool { declared == false }
 

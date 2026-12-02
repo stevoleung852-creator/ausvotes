@@ -8,6 +8,8 @@ struct LiveSource: Sendable {
         case vec(indexPath: String, districtPathPrefix: String)
         /// NSW Electoral Commission's results site ("VTR"), by event code (e.g. SG2701).
         case nswec(event: String)
+        /// Australian Electoral Commission's tally room: CSV downloads for whichever event it has up.
+        case aec
     }
 
     let base: URL
@@ -47,6 +49,28 @@ struct LiveSource: Sendable {
                                // 6 pm AEDT, 13 March 2027
                                pollsClose: Date(timeIntervalSince1970: 1_804_921_200))),
     ]
+
+    /// The next federal election. Its date isn't fixed, so it has no entry above: it's found by looking for a
+    /// federal count on the data site or in the AEC's tally room (see DataStore.discoverLiveElections).
+    static let federal = LiveSource(base: URL(string: "https://tallyroom.aec.gov.au")!, format: .aec,
+                                    previousElectionID: "fed-2025", upcoming: nil)
+    /// Newest federal election built into the app; a "fed-<year>" after it is a live count.
+    static let lastBundledFederalYear = 2025
+
+    static func isLiveFederal(_ id: String) -> Bool {
+        guard id.hasPrefix("fed-"), let y = Int(id.dropFirst(4)) else { return false }
+        return y > lastBundledFederalYear
+    }
+
+    /// Where to fetch an election's live count, if it has one.
+    static func forElection(_ id: String) -> LiveSource? {
+        byElectionID[id] ?? (isLiveFederal(id) ? federal : nil)
+    }
+
+    /// Not built into the app: only known once its count has been fetched.
+    static func isUnbundled(_ id: String) -> Bool {
+        byElectionID[id]?.upcoming != nil || isLiveFederal(id)
+    }
 }
 
 enum LiveResultsError: LocalizedError {
@@ -84,6 +108,9 @@ enum LiveResults {
             results = try await fetchVEC(source.base, indexPath: indexPath, prefix: prefix, previous: prevShare)
         case .nswec(let event):
             results = try await fetchNSWEC(source.base, event: event, previous: prevShare)
+        case .aec:
+            guard let count = try await fetchAEC(source.base) else { throw LiveResultsError.notStarted }
+            results = count.seats.map { ($0, count.updated) }
         }
         var seats: [Seat] = []
         var updated: [String] = []
@@ -134,6 +161,175 @@ enum LiveResults {
         guard !paths.isEmpty else { throw LiveResultsError.noDistricts }
         let pages = try await fetchAll(paths.map { base.appending(path: $0) })
         return pages.values.compactMap { parseDistrict($0, previousShares: previous) }
+    }
+
+    // MARK: Australian Electoral Commission (mirrors tools/fetch_aec_live.py and build_data.py build_fed_live)
+
+    struct AECCount { let event: String; let year: Int; let pollingDay: String?; let seats: [Seat]; let updated: String? }
+
+    /// The federal count the AEC's tally room has up, or nil when it has none (between elections, or a by-election).
+    static func fetchAEC(_ base: URL) async throws -> AECCount? {
+        let home: String
+        do { home = try await get(base) } catch LiveResultsError.unavailable { return nil } catch { throw friendly(error) }
+        guard let event = matches(#"HouseDefault-(\d+)\.htm"#, in: home).first?[1] else { return nil }
+        func file(_ name: String) -> URL { base.appending(path: "Downloads/\(name)-\(event).csv") }
+        let firstURL = file("HouseFirstPrefsByCandidateByVoteTypeDownload")
+        let first: String
+        do { first = try await get(firstURL) } catch { throw friendly(error) }
+        let (title, fp) = csv(first)
+        guard let year = matches(#"^(\d{4}) Federal Election"#, in: title).first.flatMap({ Int($0[1]) }) else { return nil }
+        let others = try await fetchAll(["HouseTcpByCandidateByVoteTypeDownload", "HouseMembersElectedDownload",
+                                         "GeneralEnrolmentByDivisionDownload"].map(file))
+        let (tcpTitle, tcp) = csv(others[file("HouseTcpByCandidateByVoteTypeDownload")] ?? "")
+        let (electedTitle, elected) = csv(others[file("HouseMembersElectedDownload")] ?? "")
+        let (_, enrol) = csv(others[file("GeneralEnrolmentByDivisionDownload")] ?? "")
+        var enrolled: [String: Int] = [:]
+        for r in enrol { enrolled[r["DivisionNm", default: ""]] = Int(r["Enrolment", default: ""]) }
+        var won: [String: String] = [:]
+        for r in elected { won[r["DivisionNm", default: ""]] = r["CandidateID"] }
+        var fpByDiv: [String: [[String: String]]] = [:], tcpByDiv: [String: [[String: String]]] = [:]
+        var order: [String] = []
+        for r in fp {
+            let d = r["DivisionNm", default: ""]
+            if fpByDiv[d] == nil { order.append(d) }
+            fpByDiv[d, default: []].append(r)
+        }
+        for r in tcp { tcpByDiv[r["DivisionNm", default: ""], default: []].append(r) }
+        let seats = order.compactMap { d in
+            parseAECDivision(name: d, firstPreferences: fpByDiv[d] ?? [], tcp: tcpByDiv[d] ?? [],
+                             electedID: won[d], enrolled: enrolled[d])
+        }
+        let generated = [title, tcpTitle, electedTitle].compactMap(aecGenerated)
+        let updated = generated.max().map { d -> String in
+            let f = DateFormatter(); f.locale = Locale(identifier: "en_AU"); f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+            f.timeZone = TimeZone(identifier: "Australia/Sydney")
+            return f.string(from: d)
+        }
+        return AECCount(event: event, year: year, pollingDay: aecGenerated(title).map(pollingDay), seats: seats, updated: updated)
+    }
+
+    /// "… Generated:2025-05-04T00:25:22 …" (Canberra time).
+    private static func aecGenerated(_ title: String) -> Date? {
+        guard let raw = matches(#"Generated:(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)"#, in: title).first?[1] else { return nil }
+        let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyyy-MM-dd'T'HH:mm:ss"
+        f.timeZone = TimeZone(identifier: "Australia/Sydney")
+        return f.date(from: raw)
+    }
+
+    /// The Saturday on or before a date, as "3 May 2025" (counting starts at 6 pm on polling day).
+    static func pollingDay(_ d: Date) -> String {
+        var cal = Calendar(identifier: .gregorian)
+        cal.timeZone = TimeZone(identifier: "Australia/Sydney")!
+        let back = (cal.component(.weekday, from: d) - 7 + 7) % 7   // Saturday is weekday 7
+        let sat = cal.date(byAdding: .day, value: -back, to: d) ?? d
+        let f = DateFormatter(); f.locale = Locale(identifier: "en_AU"); f.dateFormat = "d MMM yyyy"
+        f.timeZone = cal.timeZone
+        return f.string(from: sat)
+    }
+
+    /// One division from its rows in the first-preference and TCP files (mirrors build_data.parse_aec_division).
+    static func parseAECDivision(name: String, firstPreferences rows: [[String: String]], tcp tcpRows: [[String: String]],
+                                 electedID: String?, enrolled: Int?) -> Seat? {
+        func isInformal(_ r: [String: String]) -> Bool {
+            r["CandidateID"] == "999" || r["Surname", default: ""].trimmingCharacters(in: .whitespaces).lowercased() == "informal"
+        }
+        struct Row { let id: String; let name: String; let party: Party; let partyName: String; let votes: Int; let swing: Double? }
+        func row(_ r: [String: String]) -> Row {
+            let pn = r["PartyNm", default: ""]
+            return Row(id: r["CandidateID", default: ""], name: aecName(given: r["GivenNm", default: ""], surname: r["Surname", default: ""]),
+                       party: PartyMatcher.party(r["PartyAb", default: ""]), partyName: pn.isEmpty ? "Independent" : pn,
+                       votes: Int(r["TotalVotes", default: ""]) ?? 0, swing: number(r["Swing", default: ""]))
+        }
+        let informal = rows.filter(isInformal).reduce(0) { $0 + (Int($1["TotalVotes", default: ""]) ?? 0) }
+        let cands = rows.filter { !isInformal($0) }.map(row).sorted { $0.votes > $1.votes }
+        guard !cands.isEmpty else { return nil }
+        let state = rows.first?["StateAb"] ?? ""
+        let pairs = tcpRows.map(row).sorted { $0.votes > $1.votes }
+        let formal = cands.reduce(0) { $0 + $1.votes }
+        let tcpTotal = pairs.reduce(0) { $0 + $1.votes }
+        let elected = electedID ?? rows.first { $0["Elected"] == "Y" }?["CandidateID"]
+        let declared = elected != nil
+        var leader: String? = tcpTotal > 0 ? pairs.first?.id : cands.first?.id
+        var inDoubt = false, tooClose = false, tcpPending = false, wrongPair = false
+        let fpShare = { (i: Int) in pct(cands[i].votes, formal) }
+        if !declared, !pairs.isEmpty, tcpTotal == 0 {
+            // The AEC has picked a new pair (or not started its preference count) and reset it to zero.
+            wrongPair = true
+            if cands.count >= 2, fpShare(0) < 50 { leader = nil; inDoubt = true; tcpPending = true }
+        } else if !declared, pairs.count == 2, cands.count >= 2 {
+            wrongPair = Set(pairs.map(\.id)) != Set(cands.prefix(2).map(\.id))
+            if wrongPair, pairs[0].id != cands[0].id {
+                leader = nil; inDoubt = true
+            } else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && fpShare(0) - fpShare(1) < 5) {
+                leader = nil; tooClose = true
+            }
+        } else if !declared, pairs.isEmpty, cands.count >= 2, fpShare(0) < 50 {
+            leader = nil; tooClose = true
+        }
+        if let elected { leader = elected }
+        let candidates = cands.map {
+            Candidate(name: $0.name, party: $0.party, partyName: $0.partyName, votes: $0.votes, pct: pct($0.votes, formal),
+                      swing: $0.swing, elected: declared && $0.id == leader)
+        }
+        let tcp = pairs.map {
+            Candidate(name: $0.name, party: $0.party, partyName: $0.partyName, votes: $0.votes, pct: pct($0.votes, tcpTotal),
+                      swing: $0.swing, elected: nil)
+        }
+        let winner = cands.first { $0.id == leader }.map { Winner(name: $0.name, party: $0.party, partyName: $0.partyName) }
+        let total = formal + informal
+        let e = enrolled ?? 0
+        return Seat(
+            name: name, region: state, mapName: name, key: name,
+            candidates: candidates, tcp: tcp, winner: winner, members: nil, formal: formal,
+            margin: tcp.count == 2 && tcpTotal > 0 && !inDoubt && !wrongPair ? ((tcp[0].pct - 50) * 100).rounded() / 100 : nil,
+            counted: e > 0 && total > 0 ? (1000 * Double(total) / Double(e)).rounded() / 10 : nil,
+            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil,
+            tcpPending: tcpPending ? true : nil,
+            enrolled: e > 0 && total > 0 ? e : nil, totalVotes: e > 0 && total > 0 ? total : nil, counter: "AEC")
+    }
+
+    /// ("Steve", "GEORGANAS") -> "Steve Georganas", "McBAIN" -> "McBain", "O'BRIEN" -> "O'Brien" (as build_data.title_name).
+    static func aecName(given: String, surname: String) -> String {
+        let sur = surname.split(separator: " ").map { word in
+            word.split(separator: "-", omittingEmptySubsequences: false).map { w -> String in
+                var s = w.lowercased().capitalized
+                if w.uppercased().hasPrefix("MC"), w.count > 2 { s = "Mc" + w.dropFirst(2).lowercased().capitalized }
+                if let q = s.firstIndex(of: "'"), s.index(after: q) < s.endIndex {
+                    let n = s.index(after: q)
+                    s = String(s[..<n]) + s[n...].prefix(1).uppercased() + s[s.index(after: n)...]
+                }
+                return s
+            }.joined(separator: "-")
+        }.joined(separator: " ")
+        return "\(given) \(sur)".trimmingCharacters(in: .whitespaces)
+    }
+
+    /// An AEC CSV download: its title line, then rows keyed by the header line. Handles quoted fields.
+    static func csv(_ text: String) -> (String, [[String: String]]) {
+        var lines: [[String]] = []
+        var field = "", row: [String] = [], quoted = false
+        var it = text.unicodeScalars.makeIterator()
+        var pending: Unicode.Scalar? = nil
+        func endRow() { row.append(field); field = ""; lines.append(row); row = [] }
+        while let c = pending ?? it.next() {
+            pending = nil
+            if quoted {
+                if c == "\"" {
+                    if let n = it.next() { if n == "\"" { field.unicodeScalars.append(n) } else { quoted = false; pending = n } }
+                    else { quoted = false }
+                } else { field.unicodeScalars.append(c) }
+            } else if c == "\"" { quoted = true }
+            else if c == "," { row.append(field); field = "" }
+            else if c == "\n" { endRow() }
+            else if c != "\r" && c != "\u{FEFF}" { field.unicodeScalars.append(c) }
+        }
+        if !field.isEmpty || !row.isEmpty { endRow() }
+        guard lines.count >= 2 else { return (lines.first?.joined(separator: ",") ?? "", []) }
+        // The title line can contain commas; it's only read for its text.
+        let title = text.split(separator: "\n", maxSplits: 1).first.map(String.init) ?? ""
+        let header = lines[1]
+        let rows = lines.dropFirst(2).filter { $0.count == header.count }.map { Dictionary(zip(header, $0), uniquingKeysWith: { a, _ in a }) }
+        return (title.trimmingCharacters(in: .whitespacesAndNewlines), rows)
     }
 
     // MARK: NSW Electoral Commission (mirrors tools/fetch_nsw2027.py and build_data.py parse_nswec_district)
@@ -453,7 +649,7 @@ enum LiveResults {
         return (seat, updated)
     }
 
-    private static func assemble(base: Election, seats: [Seat], updated: String?) -> Election {
+    static func assemble(base: Election, seats: [Seat], updated: String?) -> Election {
         var votes: [Party: Int] = [:]
         var won: [Party: Int] = [:]
         for s in seats {

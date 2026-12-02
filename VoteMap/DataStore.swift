@@ -90,6 +90,13 @@ final class DataStore {
                 add(newest)
             }
         }
+        // A federal count found earlier (its id, e.g. fed-2028, is only known once found).
+        for id in Self.savedFederalIDs() where !elections.contains(where: { $0.id == id }) {
+            let copies = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
+            if let newest = copies.max(by: { (Self.vecDate($0.updated) ?? .distantPast) < (Self.vecDate($1.updated) ?? .distantPast) }) {
+                add(newest)
+            }
+        }
         // Start from the newest live count this device has fetched before, if any.
         for id in LiveSource.byElectionID.keys where LiveSource.byElectionID[id]?.upcoming == nil {
             let candidates = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
@@ -298,6 +305,19 @@ final class DataStore {
         URL.cachesDirectory.appending(path: "live-\(id).json")
     }
 
+    /// Ids of federal live counts this device has a copy of (saved, or downloaded from the data site).
+    private static func savedFederalIDs() -> [String] {
+        let fm = FileManager.default
+        var ids = Set<String>()
+        for name in (try? fm.contentsOfDirectory(atPath: URL.cachesDirectory.path)) ?? [] where name.hasPrefix("live-fed-") {
+            ids.insert(String(name.dropFirst("live-".count).dropLast(".json".count)))
+        }
+        if let dir = RemoteData.cachedFile("")?.path, let names = try? fm.contentsOfDirectory(atPath: dir) {
+            for name in names where name.hasPrefix("fed-") && name.hasSuffix(".json") { ids.insert(String(name.dropLast(".json".count))) }
+        }
+        return ids.filter(LiveSource.isLiveFederal).sorted()
+    }
+
     private static func loadSavedLive(_ id: String) -> Election? {
         guard let data = try? Data(contentsOf: savedLiveURL(id)) else { return nil }
         return try? JSONDecoder().decode(Election.self, from: data)
@@ -331,6 +351,32 @@ final class DataStore {
             try? JSONEncoder().encode(e).write(to: Self.savedLiveURL(id), options: .atomic)
             lastLiveFetch[id] = .now
         }
+        await discoverFederal()
+    }
+
+    /// A federal election has no fixed date, so look for its count: on the data site's list of files, or (if the site
+    /// isn't set up or hasn't rebuilt for 25 minutes) in the AEC's tally room, which is empty between elections.
+    private func discoverFederal() async {
+        guard !elections.contains(where: { LiveSource.isLiveFederal($0.id) && $0.isProvisional }) else { return }
+        if RemoteData.isConfigured, let names = try? await RemoteData.listedFiles() {
+            for name in names where name.hasPrefix("fed-") && name.hasSuffix(".json") {
+                let id = String(name.dropLast(".json".count))
+                guard LiveSource.isLiveFederal(id), !elections.contains(where: { $0.id == id }) else { continue }
+                _ = try? await RemoteData.sync([name])
+                if let e = Self.loadRemote(id) { add(e) }
+            }
+            if let generated = RemoteData.lastGenerated, Date.now.timeIntervalSince(generated) < 25 * 60 { return }
+        }
+        guard let count = try? await LiveResults.fetchAEC(LiveSource.federal.base) else { return }
+        let id = "fed-\(count.year)"
+        guard LiveSource.isLiveFederal(id), !elections.contains(where: { $0.id == id }), !count.seats.isEmpty else { return }
+        let base = Election(id: id, jurisdiction: .federal, title: "\(count.year) Federal Election", year: count.year,
+                            date: count.pollingDay ?? "", boundarySet: election(LiveSource.federal.previousElectionID)?.boundarySet ?? "fed2025",
+                            seatCount: 0, summary: [], seats: [], provisional: true, updated: nil, counted: nil)
+        let e = LiveResults.assemble(base: base, seats: count.seats.sorted { $0.name < $1.name }, updated: count.updated)
+        add(e)
+        try? JSONEncoder().encode(e).write(to: Self.savedLiveURL(id), options: .atomic)
+        lastLiveFetch[id] = .now
     }
 
     /// Use these results for an election everywhere in the app (map, lists, year strip).
@@ -356,7 +402,7 @@ final class DataStore {
 
     /// True for an election that's still being counted and has a live source the app can fetch.
     func isLive(_ id: String) -> Bool {
-        LiveSource.byElectionID[id] != nil && (elections.first { $0.id == id }?.isProvisional ?? false)
+        LiveSource.forElection(id) != nil && (elections.first { $0.id == id }?.isProvisional ?? false)
     }
 
     /// Fetch the latest count. On failure the previous results stay on screen and the status says why.
@@ -385,7 +431,7 @@ final class DataStore {
     }
 
     func refreshLive(_ id: String) async {
-        guard let source = LiveSource.byElectionID[id], let base = election(id),
+        guard let source = LiveSource.forElection(id), let base = election(id),
               liveStatus[id] != .updating else { return }
         liveStatus[id] = .updating
         liveLog.info("refresh start \(id, privacy: .public)")
@@ -437,7 +483,7 @@ final class DataStore {
     func election(_ id: String) -> Election? {
         if let e = electionCache[id] { return e }
         // A live count that isn't bundled is only known once fetched (see discoverLiveElections).
-        if LiveSource.byElectionID[id]?.upcoming != nil { return nil }
+        if LiveSource.isUnbundled(id) { return nil }
         do {
             let e = try Self.decode(Election.self, file: id)
             electionCache[id] = e

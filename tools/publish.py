@@ -9,6 +9,9 @@ Historical results and boundaries stay bundled in the app.
   --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
                      The NSW 2027 count (tools/fetch_nsw2027.py) needs no flag: it fetches itself from polls closing
                      (13 Mar 2027) until every district is declared. NSW_LIVE=on / off overrides that.
+                     The federal count (tools/fetch_aec_live.py) needs no flag either: every run checks whether the
+                     AEC tally room has a federal election up, and fetches it until every division is declared.
+                     FED_LIVE=off skips the check.
   --fetch-econ       re-download RBA / ABS / ASIC / Treasury figures first (tools/build_econ.py, needs openpyxl;
                      then tools/build_indicators.py for inflation, wages, housing, jobs, GDP, budget, dollar, trade)
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
@@ -21,7 +24,7 @@ Historical results and boundaries stay bundled in the app.
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
-Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027 and data-raw/tvfy,
+Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/fedlive and data-raw/tvfy,
 so it runs in CI without the large boundary downloads.
 """
 import hashlib
@@ -104,6 +107,13 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw2027.py")])
         if r.returncode:
             print("fetch_nsw2027.py failed; keeping the previous NSW pages")
+    if os.environ.get("FED_LIVE") != "off":
+        # Federal: the date isn't fixed, so check the AEC tally room every run (one request while it's empty).
+        # Counts already finished (tools/data/live/fed-<year>-final.json) aren't fetched again.
+        done = ",".join(json.loads(f.read_text()).get("aecEvent", "") for f in bd.LIVE_DATA.glob("fed-*-final.json"))
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_aec_live.py"), "--done", done or "-"])
+        if r.returncode:
+            print("fetch_aec_live.py failed; keeping the previous federal count")
     if "--fetch-live" in args:
         for script, _ in LIVE.values():
             run(script)
@@ -197,6 +207,28 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"]["nsw-2027.json"] = entry
         print(f"nsw-2027: {len(doc['seats'])} districts, counted {doc.get('counted')}%, NSWEC update {doc.get('updated')}")
+
+    # Federal: the AEC count (fed-<year>.json), from the tally room's CSVs once it has a federal election up.
+    fed = bd.build_fed_live()
+    finals = {f.name[:-len("-final.json")]: json.loads(f.read_text()) for f in sorted(bd.LIVE_DATA.glob("fed-*-final.json"))}
+    if fed and fed["id"] not in finals:
+        date_file = bd.LIVE_DATA / f"{fed['id']}-date.txt"
+        if fed["date"] and not date_file.exists():
+            # Polling day comes from the first files of the count; keep it (committed) so later runs agree.
+            date_file.parent.mkdir(parents=True, exist_ok=True)
+            date_file.write_text(fed["date"])
+        if not fed["provisional"] and len(fed["seats"]) >= 150:
+            bd.LIVE_DATA.mkdir(parents=True, exist_ok=True)
+            (bd.LIVE_DATA / f"{fed['id']}-final.json").write_text(json.dumps(fed, separators=(",", ":"), ensure_ascii=False))
+            print(f"{fed['id']}: every division declared; saved the final count")
+        finals[fed["id"]] = fed
+    for eid, doc in finals.items():
+        if (BUNDLED / f"{eid}.json").exists():
+            continue   # the app has it built in now
+        entry = write_json(f"{eid}.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
+        manifest["files"][f"{eid}.json"] = entry
+        print(f"{eid}: {len(doc['seats'])} divisions, counted {doc.get('counted')}%, AEC update {doc.get('updated')}")
 
     council = bd.build_vic2026_council()
     if council:

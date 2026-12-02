@@ -4,7 +4,7 @@ import SwiftUI
 
 extension Seat {
     /// Short name of the electoral commission counting this seat, for explanations ("the VEC is counting…").
-    var commission: String { Seat.commission(region: region) }
+    var commission: String { counter ?? Seat.commission(region: region) }
 
     static func commission(region: String?) -> String {
         switch region?.uppercased() {

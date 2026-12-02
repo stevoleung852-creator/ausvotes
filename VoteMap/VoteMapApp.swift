@@ -161,7 +161,7 @@ struct CountingBanner: View {
                     }
                 }
                 Spacer(minLength: 0)
-                if LiveSource.byElectionID[election.id] != nil {
+                if LiveSource.forElection(election.id) != nil {
                     if status == .updating {
                         ProgressView().controlSize(.small).accessibilityLabel("Checking for new results")
                     } else {
@@ -181,7 +181,7 @@ struct CountingBanner: View {
     private var summary: String {
         var parts = ["Counting in progress: seats show who's leading"]
         if let c = election.counted { parts.append("about \(Int(c.rounded()))% of enrolled voters counted") }
-        if let u = Self.shortTime(election.updated) { parts.append("\(Seat.commission(region: election.seats.first?.region)) update \(u)") }
+        if let u = Self.shortTime(election.updated) { parts.append("\((election.seats.first?.commission ?? "electoral commission")) update \(u)") }
         return parts.joined(separator: " · ")
     }
 
