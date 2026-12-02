@@ -1,5 +1,7 @@
 #!/bin/zsh
 # Regenerate the app icon (white Australia + tick) from the bundled coastline-clipped state boundaries.
+# NOTE: since build 79 the app icon is a designed image (dark glass Australia with a tick), not this script's
+# output. Running this replaces it with the older flat white-map icon.
 set -euo pipefail
 cd "${0:A:h}/.."
 D=VoteMap/Resources/Data
