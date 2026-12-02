@@ -83,8 +83,15 @@ final class DataStore {
             loadError = "Couldn't load election list: \(error.localizedDescription)"
         }
         loadCouncils(councilFiles)
+        // Live counts for elections that aren't bundled (e.g. NSW 2027): show them if this device has a copy.
+        for (id, source) in LiveSource.byElectionID where source.upcoming != nil && !elections.contains(where: { $0.id == id }) {
+            let copies = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
+            if let newest = copies.max(by: { (Self.vecDate($0.updated) ?? .distantPast) < (Self.vecDate($1.updated) ?? .distantPast) }) {
+                add(newest)
+            }
+        }
         // Start from the newest live count this device has fetched before, if any.
-        for id in LiveSource.byElectionID.keys {
+        for id in LiveSource.byElectionID.keys where LiveSource.byElectionID[id]?.upcoming == nil {
             let candidates = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
             guard let newest = candidates.max(by: { (Self.vecDate($0.updated) ?? .distantPast) < (Self.vecDate($1.updated) ?? .distantPast) })
             else { continue }
@@ -296,6 +303,36 @@ final class DataStore {
         return try? JSONDecoder().decode(Election.self, from: data)
     }
 
+    /// Add an election the app doesn't bundle (a new live count), or update it if it's already listed.
+    private func add(_ e: Election) {
+        guard !elections.contains(where: { $0.id == e.id }) else { apply(e); return }
+        electionCache[e.id] = e
+        elections.append(ElectionInfo(id: e.id, jurisdiction: e.jurisdiction, title: e.title, year: e.year, date: e.date,
+                                      boundarySet: e.boundarySet, seatCount: e.seatCount,
+                                      provisional: e.provisional, updated: e.updated, counted: e.counted))
+    }
+
+    /// Look for new live counts that aren't bundled in the app, from polls closing onwards: first on the data site
+    /// (one fetch from the electoral commission serves every user), else from the commission directly.
+    func discoverLiveElections() async {
+        for (id, source) in LiveSource.byElectionID {
+            guard let upcoming = source.upcoming, Date.now >= upcoming.pollsClose,
+                  !elections.contains(where: { $0.id == id }) else { continue }
+            if RemoteData.isConfigured {
+                _ = try? await RemoteData.sync(["\(id).json"])
+                if let e = Self.loadRemote(id) {
+                    add(e)
+                    continue
+                }
+            }
+            guard let e = try? await LiveResults.fetch(source, base: upcoming.emptyElection(id: id),
+                                                       previous: election(source.previousElectionID)) else { continue }
+            add(e)
+            try? JSONEncoder().encode(e).write(to: Self.savedLiveURL(id), options: .atomic)
+            lastLiveFetch[id] = .now
+        }
+    }
+
     /// Use these results for an election everywhere in the app (map, lists, year strip).
     private func apply(_ e: Election) {
         electionCache[e.id] = e
@@ -399,6 +436,8 @@ final class DataStore {
 
     func election(_ id: String) -> Election? {
         if let e = electionCache[id] { return e }
+        // A live count that isn't bundled is only known once fetched (see discoverLiveElections).
+        if LiveSource.byElectionID[id]?.upcoming != nil { return nil }
         do {
             let e = try Self.decode(Election.self, file: id)
             electionCache[id] = e

@@ -10,6 +10,7 @@ site/
 # Large / regenerated downloads (boundaries are ~1 GB; live pages are re-fetched by CI)
 data-raw/geo/
 data-raw/vic2026/
+data-raw/nsw2027/
 data-build/
 tools/node_modules/
 tools/.oa_key

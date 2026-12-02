@@ -7,6 +7,8 @@ Historical results and boundaries stay bundled in the app.
     python3 -I tools/publish.py [--fetch-live] [--fetch-policies] [--fetch-econ]
 
   --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
+                     The NSW 2027 count (tools/fetch_nsw2027.py) needs no flag: it fetches itself from polls closing
+                     (13 Mar 2027) until every district is declared. NSW_LIVE=on / off overrides that.
   --fetch-econ       re-download RBA / ABS / ASIC / Treasury figures first (tools/build_econ.py, needs openpyxl;
                      then tools/build_indicators.py for inflation, wages, housing, jobs, GDP, budget, dollar, trade)
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
@@ -19,7 +21,7 @@ Historical results and boundaries stay bundled in the app.
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
-Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026 and data-raw/tvfy,
+Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027 and data-raw/tvfy,
 so it runs in CI without the large boundary downloads.
 """
 import hashlib
@@ -40,6 +42,18 @@ BUNDLED = ROOT / "VoteMap" / "Resources" / "Data"
 SITE = ROOT / "site" / "v1"
 # Elections with a live count the site keeps fresh: id -> (fetch script, previous election for swings).
 LIVE = {"vic-2026": ("fetch_vic2026.py", "vic-2022")}
+
+
+# NSW 2027 polls close at 6 pm on 13 March 2027 (AEDT, UTC+11). Fetch from then until every district is declared
+# (publish.py then saves the result and stops), or 10 weeks at most.
+NSW_POLLS_CLOSE = datetime(2027, 3, 13, 7, 0, tzinfo=timezone.utc)
+NSW_FETCH_UNTIL = datetime(2027, 5, 22, tzinfo=timezone.utc)
+
+
+def nsw_counting():
+    if bd.NSW2027_FINAL.exists() or os.environ.get("NSW_LIVE") == "off":
+        return False
+    return os.environ.get("NSW_LIVE") == "on" or NSW_POLLS_CLOSE <= datetime.now(timezone.utc) < NSW_FETCH_UNTIL
 
 
 def run(script):
@@ -84,6 +98,12 @@ def main():
     if "--fetch-rba" in args and "--fetch-econ" not in args:
         print("running build_econ.py --rba-only…", flush=True)
         subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_econ.py"), "--rba-only"], check=True)
+    if nsw_counting():
+        # The NSW count fetches itself while it's on (no workflow variable to remember). Nice to have:
+        # if the NSWEC is unreachable, keep the pages from the last run.
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw2027.py")])
+        if r.returncode:
+            print("fetch_nsw2027.py failed; keeping the previous NSW pages")
     if "--fetch-live" in args:
         for script, _ in LIVE.values():
             run(script)
@@ -160,6 +180,23 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"][f"{eid}.json"] = entry
         print(f"{eid}: {doc['seatCount']} seats, counted {doc.get('counted')}%, VEC update {doc.get('updated')}")
+
+    # NSW 2027: not in the app bundle, so the app picks it up from here (nsw-2027.json) once counting starts.
+    if bd.NSW2027_FINAL.exists():
+        doc = json.loads(bd.NSW2027_FINAL.read_text())
+    else:
+        prev = json.loads((BUNDLED / "nsw-2023.json").read_text())   # same districts and boundaries
+        doc = bd.build_nsw2027(prev, geo=prev["boundarySet"])
+        if doc and not doc["provisional"] and len(doc["seats"]) == len(prev["seats"]):
+            # Every district declared: keep the finished count (the workflow commits it) and stop fetching.
+            bd.NSW2027_FINAL.parent.mkdir(parents=True, exist_ok=True)
+            bd.NSW2027_FINAL.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+            print("nsw-2027: every district declared; saved", bd.NSW2027_FINAL.relative_to(ROOT))
+    if doc:
+        entry = write_json("nsw-2027.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
+        manifest["files"]["nsw-2027.json"] = entry
+        print(f"nsw-2027: {len(doc['seats'])} districts, counted {doc.get('counted')}%, NSWEC update {doc.get('updated')}")
 
     council = bd.build_vic2026_council()
     if council:

@@ -78,12 +78,12 @@ struct SeatDetailView: View {
                 } header: {
                     Text("Three-candidate count")
                 } footer: {
-                    Text("The VEC's early count between the likely final three. It doesn't decide the result: whoever is knocked out third has their preferences passed on to the other two.")
+                    Text("The \(seat.commission)'s early count between the likely final three. It doesn't decide the result: whoever is knocked out third has their preferences passed on to the other two.")
                 }
             } else if seat.tcp.count == 2 {
                 if seat.isTCPPending {
                     Section("Two-candidate preferred") {
-                        Text("The VEC is redoing this count between \(seat.tcp[0].name) (\(seat.tcp[0].party.name)) and \(seat.tcp[1].name) (\(seat.tcp[1].party.name)). Totals will appear as it rechecks the votes.")
+                        Text("The \(seat.commission) is redoing this count between \(seat.tcp[0].name) (\(seat.tcp[0].party.name)) and \(seat.tcp[1].name) (\(seat.tcp[1].party.name)). Totals will appear as it rechecks the votes.")
                             .font(.subheadline).foregroundStyle(.secondary)
                     }
                 } else {
@@ -94,7 +94,7 @@ struct SeatDetailView: View {
                 } footer: {
                     if seat.tcpIsWrongPair, seat.candidates.count >= 2 {
                         let a = seat.candidates[0], b = seat.candidates[1]
-                        Text("The VEC picked this pair before polling day. On first preferences the top two are \(a.name) (\(a.party.name)) and \(b.name) (\(b.party.name)), so the real contest is between them and the lead may be much smaller than this count shows.")
+                        Text("The \(seat.commission) picked this pair before polling day. On first preferences the top two are \(a.name) (\(a.party.name)) and \(b.name) (\(b.party.name)), so the real contest is between them and the lead may be much smaller than this count shows.")
                     }
                 }
                 }

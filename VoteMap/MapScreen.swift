@@ -267,12 +267,12 @@ struct MapScreen: View {
                             let doubt = election.seats.filter(\.isInDoubt).count
                             if doubt > 0 {
                                 SeatStatusLegendItem(title: "In doubt", count: doubt, color: .gray,
-                                                     explanation: SeatStatusLegendItem.inDoubtText)
+                                                     explanation: SeatStatusLegendItem.inDoubtText(Seat.commission(region: election.seats.first?.region)))
                             }
                             let close = election.seats.filter(\.isTooClose).count
                             if close > 0 {
                                 SeatStatusLegendItem(title: "Too close", count: close, color: Self.tooCloseColor,
-                                                     explanation: SeatStatusLegendItem.tooCloseText)
+                                                     explanation: SeatStatusLegendItem.tooCloseText(Seat.commission(region: election.seats.first?.region)))
                             }
                         }
                         .padding(.horizontal, 12)

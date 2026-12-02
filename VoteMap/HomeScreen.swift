@@ -237,7 +237,7 @@ struct HomeScreen: View {
 
     /// While an election is being counted: a big card with the seat bar and the leading parties.
     @ViewBuilder private var liveCard: some View {
-        if let live = store.elections.first(where: \.isProvisional), let full = store.election(live.id) {
+        if let live = store.elections.filter(\.isProvisional).max(by: { $0.year < $1.year }), let full = store.election(live.id) {
             // Every party with a seat so far (no one left off for being small); on a phone, the smallest share a cell.
             let all = full.summary.filter { $0.seats > 0 }.sorted { $0.seats > $1.seats }
             let room = sizeClass == .regular ? 7 : 5

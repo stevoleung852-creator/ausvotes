@@ -525,6 +525,266 @@ def build_vic2026(prev_doc, geo=None):
     return doc
 
 
+# ---------------------------------------------------------------- NSW 2027 (live NSWEC pages)
+# Pages saved by tools/fetch_nsw2027.py: <district>__fp.html, __tcp.html, __cc_fp_summary.html, __dop_dop.html,
+# plus status.html and elected.html. Results are provisional until each district is declared.
+NSW2027_DIR = RAW / "nsw2027"
+# Once every district is declared, publish.py saves the finished results here (committed), and stops fetching.
+NSW2027_FINAL = ROOT / "tools" / "data" / "live" / "nsw-2027-final.json"
+TR_RE = re.compile(r"<tr[^>]*>(.*?)</tr>", re.S)
+
+
+def _rows(table, headers=False):
+    cell = HEAD_CELL_RE if headers else CELL_RE
+    return [[_text(c) for c in cell.findall(r)] for r in TR_RE.findall(table)]
+
+
+def nswec_name(raw):
+    """'DAVERN Eli' -> 'Eli Davern'; 'VAN DER LAAN Jo-Anne' -> 'Jo-Anne Van Der Laan'."""
+    # A nickname in brackets is the name they go by: "AMON Roderick (Rory)" -> "Rory Amon".
+    nick = re.search(r"\(([^)]+)\)", raw)
+    words = re.sub(r"\s*\([^)]*\)", "", raw).split()
+    sur = []
+    for w in words:
+        letters = re.sub(r"^(Mc|Mac)", "", re.sub(r"[^A-Za-z]", "", w))   # "McKEOWN", "MacDONALD"
+        if letters and letters == letters.upper() and (sur or len(letters) > 1 or len(words) == 1) and len(sur) < len(words) - 1:
+            sur.append(w)
+        else:
+            break
+    if not sur:
+        return raw.title()
+    given = nick.group(1) if nick else " ".join(words[len(sur):])
+    return title_name(given, " ".join(sur).upper())
+
+
+# The NSWEC prints registered party names ("The Liberal Party of Australia, New South Wales Division"); the initial
+# count's pages also show a short form ("Liberal"). Both map to the party keys and the names used for 2023.
+NSWEC_PARTIES = [  # (pattern, key, display name); first match wins
+    (r"liberal democrat", "OTH", "Liberal Democrats"),
+    (r"labor", "ALP", "Labor"),
+    (r"liberal party of australia|^liberal$", "LIB", "Liberal"),
+    (r"national", "NAT", "Nationals"),
+    (r"greens", "GRN", "Greens"),
+    (r"shooters", "SFF", "Shooters, Fishers and Farmers"),
+    (r"one nation", "ONP", "One Nation"),
+    (r"^independent$|^ind$|^$", "IND", "Independent"),
+]
+
+
+def _nswec_party(short, full):
+    if not (full or short or "").strip():
+        return "IND", "Independent"
+    for raw in (full, short):
+        low = clean_party(raw or "").lower().strip()
+        if not low:
+            continue
+        for pat, key, name in NSWEC_PARTIES:
+            if re.search(pat, low):
+                return key, name
+    # Another party: a tidy version of its name ("Sustainable Australia Party - Stop Overdevelopment / Corruption"
+    # -> "Sustainable Australia", "Informed Medical Options Party (IMOP)" -> "Informed Medical Options").
+    name = (full or short or "").split(" - ")[0]
+    name = re.sub(r"\s*\([^)]*\)|\s+Incorporated$|\s+Inc\.?$", "", name)
+    name = re.sub(r"\s+(NSW|New South Wales)\b", "", name)
+    name = re.sub(r"\s+Party$", "", name).strip()
+    return party_key(name), name or "Independent"
+
+
+def _nswec_fp(page):
+    """First preferences from a district's fp (or check count fp_summary) page: candidates, total votes, enrolled."""
+    tables = re.findall(r"<table.*?</table>", page, re.S)
+    cands = []
+    if tables:
+        for row in TR_RE.findall(tables[0]):
+            tds = re.findall(r"<td([^>]*)>(.*?)</td>", row, re.S)
+            if len(tds) < 3 or to_num(_text(tds[2][1])) is None:
+                continue
+            raw = _text(tds[0][1])
+            if raw.upper().startswith("TOTAL"):
+                continue
+            title = re.search(r'title="([^"]*)"', tds[1][0])
+            key, pname = _nswec_party(_text(tds[1][1]), html_lib.unescape(title.group(1)) if title else "")
+            cands.append({"raw": raw, "name": nswec_name(raw), "party": key, "partyName": pname,
+                          "votes": int(to_num(_text(tds[2][1])))})
+    total = 0
+    for t in tables[1:]:
+        for cells in _rows(t, headers=True):
+            if cells and cells[0].lower().startswith("total votes / ballot papers") or \
+                    (cells and cells[0].lower().replace(" ", "") == "totalvotes/ballotpapers"):
+                nums = [to_num(c) for c in cells[1:] if to_num(c) is not None and "%" not in c]
+                if nums:
+                    total = int(nums[-1])
+                break
+    m = re.search(r"Electors Enrolled[^<]*:\s*</strong>\s*([\d,]+)", page)
+    enrolled = int(to_num(m.group(1))) if m else 0
+    return cands, total, enrolled
+
+
+def _nswec_tcp(tcp_page, dop_page, cands):
+    """Two-candidate count: from the final distribution of preferences if done, else the TCP page."""
+    by_raw = {c["raw"].upper(): c for c in cands}
+
+    def cand_for(label):
+        label = label.upper()
+        return by_raw.get(label) or next((c for r, c in by_raw.items() if label.startswith(r)), None)
+
+    if dop_page:
+        out = []
+        for t in re.findall(r"<table.*?</table>", dop_page, re.S):
+            for cells in _rows(t):
+                if len(cells) < 3 or "EXCLUDED" in cells:
+                    continue
+                c = cand_for(cells[0])
+                if not c:
+                    continue
+                # Cells read "11,814", or "ELECTED 28,184" for the winner; the last count's total is the last number.
+                nums = [to_num(re.sub(r"[A-Za-z ]", "", x)) for x in cells[1:] if "%" not in x]
+                nums = [n for n in nums if n is not None]
+                if nums:
+                    out.append((c, int(nums[-1])))
+        if len(out) == 2:
+            return out
+    if not tcp_page or "choose TCP candidates" in tcp_page:
+        return []
+    # A summary table listing the two finalists ("SURNAME Given | party | votes | %").
+    for t in re.findall(r"<table.*?</table>", tcp_page, re.S):
+        out = []
+        for cells in _rows(t):
+            if len(cells) >= 2 and (c := cand_for(cells[0])):
+                nums = [to_num(x) for x in cells[1:] if "%" not in x and to_num(x) is not None]
+                if nums:
+                    out.append((c, int(nums[0])))
+        if len(out) == 2:
+            return out
+    # Or a venue table with the two finalists as columns ("CLANCY (LIB)") and a "Total Votes" row.
+    for t in re.findall(r"<table.*?</table>", tcp_page, re.S):
+        rows = _rows(t, headers=True)
+        head = next((r for r in rows if sum(1 for h in r if re.match(r"[A-Z'\- ]+\s*\(", h)) == 2), None)
+        totals = [r for r in rows if r and r[0].lower().startswith("total")]
+        if not head or not totals:
+            continue
+        cols = [(i, h.split("(")[0].strip()) for i, h in enumerate(head) if re.match(r"[A-Z'\- ]+\s*\(", h)]
+        row = totals[-1] if not totals[-1][-1].endswith("%") else totals[0]
+        out = []
+        for i, sur in cols:
+            c = next((c for r, c in by_raw.items() if r.startswith(sur.upper() + " ")), None)
+            if c and i < len(row) and to_num(row[i]) is not None:
+                out.append((c, int(to_num(row[i]))))
+        if len(out) == 2:
+            return out
+    return []
+
+
+def _nswec_updated(page):
+    """'Page content last changed: 21/04/2023 20:10:00' -> 'Friday, 21 April 2023 20:10:00' (the app's format)."""
+    from datetime import datetime
+    m = re.search(r"Page content last changed:\s*(?:<br\s*/?>)?\s*(\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2})", page)
+    if not m:
+        return None
+    d = datetime.strptime(m.group(1), "%d/%m/%Y %H:%M:%S")
+    return f"{d:%A}, {d.day} {d:%B %Y %H:%M:%S}"
+
+
+def parse_nswec_district(pages, statuses, elected_raw, prev_shares):
+    """pages: {'fp': html, 'cc': html, 'tcp': html, 'dop': html} (missing ones absent)."""
+    fp_page = pages.get("fp") or pages.get("cc")
+    if not fp_page:
+        return None, None
+    m = re.search(r"State Electoral District of\s*([^<]+)", fp_page)
+    if not m:
+        return None, None
+    name = _text(m.group(1))
+    cands, total, enrolled = _nswec_fp(fp_page)
+    if pages.get("cc"):
+        cc, cc_total, cc_enrolled = _nswec_fp(pages["cc"])
+        # The check count recounts everything; use it once it has caught up with the initial count.
+        if cc and (cc_total >= total or any("check count complete" in s for s in statuses)):
+            cands, total, enrolled = cc, cc_total, cc_enrolled or enrolled
+    seat = {"name": name, "region": "NSW", "mapName": name, "key": name, "winner": None,
+            "candidates": [{k: c[k] for k in ("name", "party", "partyName", "votes")} | {"swing": None, "elected": False}
+                           for c in cands],
+            "tcp": [{"name": c["name"], "party": c["party"], "partyName": c["partyName"], "votes": v, "swing": None}
+                    for c, v in _nswec_tcp(pages.get("tcp"), pages.get("dop"), cands)]}
+    finish_seat(seat)
+    for c in seat["candidates"]:
+        if c["party"] not in ("IND", "OTH") and (name, c["party"]) in prev_shares:
+            c["swing"] = round(c["pct"] - prev_shares[(name, c["party"])], 1)
+    seat["counted"] = round(100 * total / enrolled, 1) if enrolled and total else None
+    if enrolled and total:
+        seat["enrolled"], seat["totalVotes"] = enrolled, total
+    declared = bool(elected_raw) or any("declared elected" in s for s in statuses)
+    seat["declared"] = declared
+    lead = seat["tcp"][0] if seat["tcp"] else (seat["candidates"][0] if seat["candidates"] else None)
+    if not declared and len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
+        pair = {c["name"] for c in seat["tcp"]}
+        top2 = {c["name"] for c in seat["candidates"][:2]}
+        if pair != top2:
+            seat.pop("margin", None)
+        if pair != top2 and seat["tcp"][0]["name"] != seat["candidates"][0]["name"]:
+            lead = None
+            seat["inDoubt"] = True
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+            lead = None
+            seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2:
+        # No two-candidate count yet: a first-preference lead only counts if it's a clear majority.
+        if seat["candidates"][0]["pct"] < 50:
+            lead = None
+            seat["tooClose"] = True
+    if declared and elected_raw:
+        en = nswec_name(elected_raw).lower()
+        lead = next((c for c in seat["candidates"] if c["name"].lower() == en), lead)
+    if lead:
+        seat["winner"] = {"name": lead["name"], "party": lead["party"], "partyName": lead["partyName"]}
+        for c in seat["candidates"]:
+            c["elected"] = declared and c["name"] == lead["name"]
+    return seat, _nswec_updated(fp_page)
+
+
+def build_nsw2027(prev_doc, geo=None, src=None):
+    src = Path(src) if src else NSW2027_DIR
+    fps = sorted(src.glob("*__fp.html")) + sorted(src.glob("*__cc_fp_summary.html"))
+    slugs = sorted({p.name.split("__")[0] for p in fps})
+    if not slugs:
+        return None
+    prev = {}
+    for s in prev_doc["seats"]:
+        for c in s["candidates"]:
+            prev[(s["name"], c["party"])] = prev.get((s["name"], c["party"]), 0) + c["pct"]
+    status_rows = _rows((src / "status.html").read_text()) if (src / "status.html").exists() else []
+    elected_rows = _rows((src / "elected.html").read_text()) if (src / "elected.html").exists() else []
+    statuses = defaultdict(list)
+    for r in status_rows:
+        if len(r) >= 2:
+            statuses[r[0].lower()].append(r[1].lower())
+    elected = {r[0].lower(): r[1] for r in elected_rows if len(r) >= 2 and r[0] and r[1]}
+    seats, updated = [], []
+    for slug in slugs:
+        pages = {}
+        for key, suffix in (("fp", "fp"), ("cc", "cc_fp_summary"), ("tcp", "tcp"), ("dop", "dop_dop")):
+            f = src / f"{slug}__{suffix}.html"
+            if f.exists():
+                pages[key] = f.read_text()
+        m = re.search(r"State Electoral District of\s*([^<]+)", pages.get("fp") or pages.get("cc") or "")
+        dname = _text(m.group(1)).lower() if m else slug.replace("-", " ")
+        seat, upd = parse_nswec_district(pages, statuses.get(dname, []), elected.get(dname), prev)
+        if seat and seat["candidates"]:
+            seats.append(seat)
+            if upd:
+                updated.append(upd)
+    geo = geo or pick_boundaries("nsw", 2027, [s["name"] for s in seats])
+    doc = election_doc("nsw-2027", "nsw", "2027 New South Wales State Election", 2027, "13 Mar 2027", geo, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    # Latest "page last changed" time across districts (they're all dd/mm/yyyy, so compare as dates).
+    from datetime import datetime
+    when = [(datetime.strptime(u.split(", ", 1)[1], "%d %B %Y %H:%M:%S"), u) for u in updated]
+    doc["updated"] = max(when)[1] if when else None
+    share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(share) / len(share), 1) if share else None
+    return doc
+
+
 # ---------------------------------------------------------------- They Vote For You (federal voting records)
 TVFY_DIR = RAW / "tvfy"
 TVFY_PARTY = {  # TVFY's party names -> our keys (others fall back to party_key / OTH)
@@ -1657,6 +1917,9 @@ def main():
     live = build_vic2026(next(d for d in docs if d["id"] == "vic-2022"))
     if live:
         docs.append(live)
+    # NSW 2027: the finished count once publish.py has saved it (until then the data site serves the live count).
+    if NSW2027_FINAL.exists():
+        docs.append(json.loads(NSW2027_FINAL.read_text()))
     for doc in docs:
         canonical |= {s["mapName"] for s in doc["seats"]}
         write(doc, index)

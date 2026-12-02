@@ -72,6 +72,11 @@ struct RootView: View {
             await store.refreshEconomy()
             await store.refreshPolicies()
         }
+        // A new election's live count (one the app doesn't bundle) appears once results are up. Checked at launch
+        // and whenever the app comes back to the foreground; does nothing before polls close.
+        .task(id: scenePhase) {
+            if scenePhase == .active { await store.discoverLiveElections() }
+        }
         // While a live count is on screen and the app is in the foreground, refresh it every few minutes.
         // Leaving the election, backgrounding the app, or the count finishing cancels the loop.
         .task(id: liveID) {
@@ -176,7 +181,7 @@ struct CountingBanner: View {
     private var summary: String {
         var parts = ["Counting in progress: seats show who's leading"]
         if let c = election.counted { parts.append("about \(Int(c.rounded()))% of enrolled voters counted") }
-        if let u = Self.shortTime(election.updated) { parts.append("VEC update \(u)") }
+        if let u = Self.shortTime(election.updated) { parts.append("\(Seat.commission(region: election.seats.first?.region)) update \(u)") }
         return parts.joined(separator: " · ")
     }
 

@@ -3,6 +3,20 @@ import SwiftUI
 // Plain-language reasons for a live seat that isn't called yet ("In doubt" or "Too close").
 
 extension Seat {
+    /// Short name of the electoral commission counting this seat, for explanations ("the VEC is counting…").
+    var commission: String { Seat.commission(region: region) }
+
+    static func commission(region: String?) -> String {
+        switch region?.uppercased() {
+        case "NSW": "NSWEC"
+        case "VIC": "VEC"
+        default: "electoral commission"
+        }
+    }
+
+    /// No two-candidate count published yet (early on election night in NSW): only first preferences.
+    var awaitingPreferences: Bool { tcp.isEmpty && isTooClose }
+
     /// The commission's two-candidate count isn't between the top two on first preferences.
     var tcpIsWrongPair: Bool {
         tcp.count == 2 && candidates.count >= 2
@@ -45,14 +59,18 @@ struct SeatStatusExplainer: View {
     }
 
     private var top2: [Candidate] { Array(seat.candidates.prefix(2)) }
+    private var vec: String { seat.commission }
 
     private var reason: String {
-        if seat.isTCPPending { return "The VEC is redoing its preference count between a new pair of candidates." }
-        if seat.tcp.count >= 3 { return "A three-way contest: the VEC is counting preferences between three candidates." }
-        if seat.isInDoubt { return "The VEC is counting preferences between the wrong two candidates." }
+        if seat.awaitingPreferences {
+            return "The \(vec) hasn't published a preference count for this seat yet, and nobody has more than half the first-preference votes."
+        }
+        if seat.isTCPPending { return "The \(vec) is redoing its preference count between a new pair of candidates." }
+        if seat.tcp.count >= 3 { return "A three-way contest: the \(vec) is counting preferences between three candidates." }
+        if seat.isInDoubt { return "The \(vec) is counting preferences between the wrong two candidates." }
         if seat.tcpIsWrongPair, top2.count == 2 {
             let gap = top2[0].pct - top2[1].pct
-            return "The VEC is counting preferences between a different pair, and the top two on first preferences are only \(String(format: "%.1f", gap)) points apart."
+            return "The \(vec) is counting preferences between a different pair, and the top two on first preferences are only \(String(format: "%.1f", gap)) points apart."
         }
         return "Less than a point separates the top two after preferences."
     }
@@ -60,7 +78,9 @@ struct SeatStatusExplainer: View {
     private var points: [String] {
         var out: [String] = []
         let pair = seat.tcp.map { $0.party.name }.joined(separator: " v ")
-        if seat.tcp.count >= 3 {
+        if seat.awaitingPreferences, top2.count == 2 {
+            out.append("Top two on first preferences: \(who(top2[0])) \(share(top2[0])) and \(who(top2[1])) \(share(top2[1])).")
+        } else if seat.tcp.count >= 3 {
             out.append("The three-candidate count so far: " + seat.tcp.map { "\(who($0)) \(pctText($0.pct))" }.joined(separator: ", ") + ".")
             out.append("Whoever finishes third is knocked out, and their voters' preferences decide between the other two, so a lead here can disappear.")
         } else if seat.isTCPPending {
@@ -68,7 +88,7 @@ struct SeatStatusExplainer: View {
                 out.append("Top two on first preferences: \(who(top2[0])) \(share(top2[0])) and \(who(top2[1])) \(share(top2[1])).")
             }
             if seat.tcp.count == 2 {
-                out.append("The VEC now expects \(who(seat.tcp[0])) and \(who(seat.tcp[1])) to be the final two, and has set that count back to zero while it rechecks the votes.")
+                out.append("The \(vec) now expects \(who(seat.tcp[0])) and \(who(seat.tcp[1])) to be the final two, and has set that count back to zero while it rechecks the votes.")
             }
             let rest = seat.candidates.dropFirst(2).prefix(2).map { "\($0.party.name) \(pctText($0.pct))" }
             if !rest.isEmpty {
@@ -79,7 +99,7 @@ struct SeatStatusExplainer: View {
                 out.append("Top two on first preferences: \(who(top2[0])) \(share(top2[0])) and \(who(top2[1])) \(share(top2[1])).")
             }
             if !pair.isEmpty {
-                out.append("Before polling day the VEC expected \(pair) to be the final two, so its preference count can't show who's really ahead.")
+                out.append("Before polling day the \(vec) expected \(pair) to be the final two, so its preference count can't show who's really ahead.")
             }
             let rest = seat.candidates.dropFirst(2).prefix(2).map { "\($0.party.name) \(pctText($0.pct))" }
             if !rest.isEmpty {
@@ -104,7 +124,7 @@ struct SeatStatusExplainer: View {
         return out
     }
 
-    /// Votes between the two candidates who matter: first preferences when the VEC is counting the
+    /// Votes between the two candidates who matter: first preferences when the \(vec) is counting the
     /// wrong pair, otherwise its two-candidate count.
     private var gapVotes: Int? {
         if seat.isInDoubt || seat.tcpIsWrongPair || seat.isTCPPending || seat.tcp.count >= 3 {
@@ -114,14 +134,17 @@ struct SeatStatusExplainer: View {
     }
 
     private var next: String {
+        if seat.awaitingPreferences {
+            return "We'll show a leader once the \(vec) starts counting preferences between the top two, or someone passes 50% of first preferences."
+        }
         if seat.tcp.count >= 3 {
-            return "The VEC will finish counting and then distribute preferences to decide the seat. We'll show a leader once a two-way count is clear."
+            return "The \(vec) will finish counting and then distribute preferences to decide the seat. We'll show a leader once a two-way count is clear."
         }
         if seat.isTCPPending {
-            return "Preference totals will appear as the VEC rechecks the votes, usually over the next few days. We'll show a leader once they do."
+            return "Preference totals will appear as the \(vec) rechecks the votes, usually over the next few days. We'll show a leader once they do."
         }
         if seat.isInDoubt || seat.tcpIsWrongPair {
-            return "As counting goes on, the VEC redoes the preference count between the real top two. We'll show a leader once it does."
+            return "As counting goes on, the \(vec) redoes the preference count between the real top two. We'll show a leader once it does."
         }
         return "Postal, early and absentee votes are still being counted and could change the lead."
     }
@@ -157,6 +180,10 @@ struct SeatStatusLegendItem: View {
         }
     }
 
-    static let inDoubtText = "Before polling day the VEC picks the two candidates it expects to finish on top in each seat and counts preferences between them. In these seats the votes show a different top two, so that count can't say who's ahead. Tap a grey seat for its numbers."
-    static let tooCloseText = "Less than a point separates the top two after preferences, or the top two are within 5 points on first preferences while the VEC is counting a different pair. Tap a light grey seat for its numbers."
+    static func inDoubtText(_ commission: String) -> String {
+        "Before polling day the \(commission) picks the two candidates it expects to finish on top in each seat and counts preferences between them. In these seats the votes show a different top two, so that count can't say who's ahead. Tap a grey seat for its numbers."
+    }
+    static func tooCloseText(_ commission: String) -> String {
+        "Less than a point separates the top two after preferences, or the top two are within 5 points on first preferences while the \(commission) is counting a different pair, or there's no preference count yet and nobody has half the first-preference votes. Tap a light grey seat for its numbers."
+    }
 }

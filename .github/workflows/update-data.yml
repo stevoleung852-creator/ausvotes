@@ -11,6 +11,8 @@
 #  - every run also checks Parliament's YouTube channel for new recordings (a couple of quota units)
 # When the live count is finished, stop polling the VEC (the RBA check keeps running):
 #   gh variable set LIVE_COUNT --body off
+# The NSW 2027 count needs no switch: publish.py fetches it from polls closing (13 Mar 2027) until every district
+# is declared, then commits the final result to tools/data/live/ (the git add below) and stops.
 name: Update data
 
 on:
@@ -85,7 +87,7 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt
+          git add data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt tools/data/live
           git diff --cached --quiet || (git commit -m "New House votes, state votes and Acts" && git pull --rebase --autostash && git push)
 
       - name: Commit refreshed voting records

@@ -2,25 +2,58 @@ import Foundation
 
 /// Where to fetch a live count for an election that is still being counted.
 struct LiveSource: Sendable {
+    /// Each electoral commission publishes results its own way.
+    enum Format: Sendable {
+        /// Victorian Electoral Commission: an index page linking one page per district.
+        case vec(indexPath: String, districtPathPrefix: String)
+        /// NSW Electoral Commission's results site ("VTR"), by event code (e.g. SG2701).
+        case nswec(event: String)
+    }
+
     let base: URL
-    let indexPath: String
-    let districtPathPrefix: String
+    let format: Format
     /// Election to compare against for swings (same district names).
     let previousElectionID: String
+    /// For an election that isn't bundled in the app: what to call it, and when its count can start.
+    /// It appears in the app once the data site (or the commission) has results.
+    let upcoming: Upcoming?
+
+    struct Upcoming: Sendable {
+        let jurisdiction: Jurisdiction
+        let title: String
+        let year: Int
+        let date: String
+        let boundarySet: String
+        let pollsClose: Date
+
+        func emptyElection(id: String) -> Election {
+            Election(id: id, jurisdiction: jurisdiction, title: title, year: year, date: date, boundarySet: boundarySet,
+                     seatCount: 0, summary: [], seats: [], provisional: true, updated: nil, counted: nil)
+        }
+    }
 
     static let byElectionID: [String: LiveSource] = [
         "vic-2026": LiveSource(
             base: URL(string: "https://www.vec.vic.gov.au")!,
-            indexPath: "/results/2026-results/district-election-page",
-            districtPathPrefix: "/results/2026-results/district-election-page/results-by-district/",
-            previousElectionID: "vic-2022"),
+            format: .vec(indexPath: "/results/2026-results/district-election-page",
+                         districtPathPrefix: "/results/2026-results/district-election-page/results-by-district/"),
+            previousElectionID: "vic-2022", upcoming: nil),
+        "nsw-2027": LiveSource(
+            base: URL(string: "https://vtr.elections.nsw.gov.au")!,
+            format: .nswec(event: "SG2701"),
+            previousElectionID: "nsw-2023",   // same 93 districts and boundaries
+            upcoming: Upcoming(jurisdiction: .nsw, title: "2027 New South Wales State Election", year: 2027,
+                               date: "13 Mar 2027", boundarySet: "nsw-sed2022",
+                               // 6 pm AEDT, 13 March 2027
+                               pollsClose: Date(timeIntervalSince1970: 1_804_921_200))),
     ]
 }
 
 enum LiveResultsError: LocalizedError {
-    case noDistricts, nothingParsed, busy, offline, unavailable
+    case noDistricts, nothingParsed, busy, offline, unavailable, notStarted
     var errorDescription: String? {
         switch self {
+        case .notStarted: "Results aren't up yet."
         case .noDistricts: "The results site didn't list any districts."
         case .nothingParsed: "Couldn't read any district results."
         case .busy: "The results site is busy."
@@ -40,37 +73,21 @@ enum LiveResults {
     private static let maxConcurrentRequests = 2
 
     static func fetch(_ source: LiveSource, base: Election, previous: Election?) async throws -> Election {
-        let index: String
-        do { index = try await get(source.base.appending(path: source.indexPath)) } catch { throw friendly(error) }
-        let paths = Array(Set(matches(#"href="(\#(NSRegularExpression.escapedPattern(for: source.districtPathPrefix))[^"]+)""#, in: index).map { $0[1] }))
-            .sorted()
-        guard !paths.isEmpty else { throw LiveResultsError.noDistricts }
-
         // Previous result for swings: (district, party) -> first-preference %.
         var prevShare: [String: Double] = [:]
         for s in previous?.seats ?? [] {
             for c in s.candidates { prevShare["\(s.name)|\(c.party.rawValue)", default: 0] += c.pct }
         }
-        let prev = prevShare
-
-        // Fetch a few pages at a time to go easy on the electoral commission's site.
-        var pages: [String] = []
-        try await withThrowingTaskGroup(of: String?.self) { group in
-            var it = paths.makeIterator()
-            for _ in 0..<maxConcurrentRequests {
-                guard let p = it.next() else { break }
-                group.addTask { try? await get(source.base.appending(path: p)) }
-            }
-            while let page = try await group.next() {
-                if let page { pages.append(page) }
-                if let p = it.next() { group.addTask { try? await get(source.base.appending(path: p)) } }
-            }
+        let results: [(Seat, String?)]
+        switch source.format {
+        case .vec(let indexPath, let prefix):
+            results = try await fetchVEC(source.base, indexPath: indexPath, prefix: prefix, previous: prevShare)
+        case .nswec(let event):
+            results = try await fetchNSWEC(source.base, event: event, previous: prevShare)
         }
-
         var seats: [Seat] = []
         var updated: [String] = []
-        for page in pages {
-            guard let (seat, upd) = parseDistrict(page, previousShares: prev), !seat.candidates.isEmpty else { continue }
+        for (seat, upd) in results where !seat.candidates.isEmpty {
             seats.append(seat)
             if let upd { updated.append(upd) }
         }
@@ -79,7 +96,259 @@ enum LiveResults {
         let got = Set(seats.map(\.name))
         seats += base.seats.filter { !got.contains($0.name) }
         seats.sort { $0.name < $1.name }
-        return assemble(base: base, seats: seats, updated: updated.max { $0.suffix(8) < $1.suffix(8) })
+        return assemble(base: base, seats: seats, updated: latest(updated))
+    }
+
+    /// The most recent of the commission's "last updated" times ("Saturday, 28 November 2026 23:20:16").
+    private static func latest(_ times: [String]) -> String? {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_AU")
+        f.timeZone = TimeZone(identifier: "Australia/Sydney")
+        f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+        return times.max { (f.date(from: $0) ?? .distantPast, $0.suffix(8)) < (f.date(from: $1) ?? .distantPast, $1.suffix(8)) }
+    }
+
+    /// Fetch pages a few at a time to go easy on the electoral commission's site. Failed pages are left out.
+    private static func fetchAll(_ urls: [URL]) async throws -> [URL: String] {
+        var pages: [URL: String] = [:]
+        try await withThrowingTaskGroup(of: (URL, String?).self) { group in
+            var it = urls.makeIterator()
+            for _ in 0..<maxConcurrentRequests {
+                guard let u = it.next() else { break }
+                group.addTask { (u, try? await get(u)) }
+            }
+            while let (u, page) = try await group.next() {
+                if let page { pages[u] = page }
+                if let next = it.next() { group.addTask { (next, try? await get(next)) } }
+            }
+        }
+        return pages
+    }
+
+    private static func fetchVEC(_ base: URL, indexPath: String, prefix: String,
+                                 previous: [String: Double]) async throws -> [(Seat, String?)] {
+        let index: String
+        do { index = try await get(base.appending(path: indexPath)) } catch { throw friendly(error) }
+        let paths = Array(Set(matches(#"href="(\#(NSRegularExpression.escapedPattern(for: prefix))[^"]+)""#, in: index).map { $0[1] }))
+            .sorted()
+        guard !paths.isEmpty else { throw LiveResultsError.noDistricts }
+        let pages = try await fetchAll(paths.map { base.appending(path: $0) })
+        return pages.values.compactMap { parseDistrict($0, previousShares: previous) }
+    }
+
+    // MARK: NSW Electoral Commission (mirrors tools/fetch_nsw2027.py and build_data.py parse_nswec_district)
+
+    private static func fetchNSWEC(_ base: URL, event: String, previous: [String: Double]) async throws -> [(Seat, String?)] {
+        let la = base.appending(path: "\(event)/LA")
+        let index: String
+        do { index = try await get(la.appending(path: "results")) } catch { throw friendly(error) }
+        let skip: Set<String> = ["state", "info", "results", "status"]
+        let slugs = Set(matches(#"href="/\#(event)/LA/([a-z0-9-]+)/"#, in: index).map { $0[1] }).subtracting(skip).sorted()
+        guard !slugs.isEmpty else { throw LiveResultsError.noDistricts }
+        let status = (try? await get(la.appending(path: "status"))) ?? ""
+        let elected = (try? await get(la.appending(path: "state/elected"))) ?? ""
+
+        // District -> statuses reached ("check count commenced", ...), and district -> declared member.
+        var statuses: [String: [String]] = [:]
+        for r in rows(status) where r.count >= 2 { statuses[r[0].lowercased(), default: []].append(r[1].lowercased()) }
+        var winners: [String: String] = [:]
+        for r in rows(elected) where r.count >= 2 && !r[0].isEmpty && !r[1].isEmpty { winners[r[0].lowercased()] = r[1] }
+
+        // Only ask for the pages the status page says exist.
+        var urls: [URL] = []
+        // Match status rows to districts on letters only ("Ku-ring-gai" vs "ku-ring-gai", "Badgerys Creek" vs "badgerys-creek").
+        func key(_ s: String) -> String { s.lowercased().filter(\.isLetter) }
+        var statusByKey: [String: [String]] = [:]
+        for (d, st) in statuses { statusByKey[key(d)] = st }
+        for slug in slugs {
+            let st = statusByKey[key(slug)] ?? []
+            var pages = ["fp", "TCP"]
+            if st.contains(where: { $0.contains("check count commenced") }) { pages.append("cc/fp_summary") }
+            if st.contains(where: { $0.contains("distribution of preferences complete") }) { pages.append("dop/dop") }
+            urls += pages.map { la.appending(path: "\(slug)/\($0)") }
+        }
+        let fetched = try await fetchAll(urls)
+        return slugs.compactMap { slug in
+            func page(_ p: String) -> String? { fetched[la.appending(path: "\(slug)/\(p)")] }
+            let district = page("fp").flatMap(nswDistrictName) ?? slug.replacingOccurrences(of: "-", with: " ")
+            return parseNSWDistrict(fp: page("fp"), checkCount: page("cc/fp_summary"), tcp: page("TCP"), dop: page("dop/dop"),
+                                    statuses: statuses[district.lowercased()] ?? [], elected: winners[district.lowercased()],
+                                    previousShares: previous)
+        }
+    }
+
+    private static func nswDistrictName(_ page: String) -> String? {
+        matches(#"State Electoral District of\s*([^<]+)"#, in: page).first.map { text($0[1]) }
+    }
+
+    private struct NSWCandidate { let raw: String; let name: String; let party: Party; let partyName: String; let votes: Int }
+
+    /// First preferences, total votes and enrolment from a district's fp (or check count) page.
+    private static func nswFirstPreferences(_ page: String) -> ([NSWCandidate], Int, Int) {
+        let tables = matches(#"<table.*?</table>"#, in: page, options: .dotMatchesLineSeparators).map { $0[0] }
+        var cands: [NSWCandidate] = []
+        if let t = tables.first {
+            for row in matches(#"<tr[^>]*>(.*?)</tr>"#, in: t, options: .dotMatchesLineSeparators) {
+                let tds = matches(#"<td([^>]*)>(.*?)</td>"#, in: row[1], options: .dotMatchesLineSeparators)
+                guard tds.count >= 3, let v = number(text(tds[2][2])) else { continue }
+                let raw = text(tds[0][2])
+                if raw.uppercased().hasPrefix("TOTAL") { continue }
+                let full = matches(#"title="([^"]*)""#, in: tds[1][1]).first.map { text($0[1]) } ?? ""
+                let (party, partyName) = NSWParty.match(short: text(tds[1][2]), full: full)
+                cands.append(NSWCandidate(raw: raw, name: nswName(raw), party: party, partyName: partyName, votes: Int(v)))
+            }
+        }
+        var total = 0
+        outer: for t in tables.dropFirst() {
+            for r in rows(t, headers: true) where r.first?.lowercased().hasPrefix("total votes / ballot papers") == true {
+                if let last = r.dropFirst().filter({ !$0.contains("%") }).compactMap(number).last { total = Int(last) }
+                break outer
+            }
+        }
+        let enrolled = matches(#"Electors Enrolled[^<]*:\s*</strong>\s*([\d,]+)"#, in: page).first.flatMap { number($0[1]) } ?? 0
+        return (cands, total, Int(enrolled))
+    }
+
+    /// The two-candidate count: the final distribution of preferences once done, else the TCP page.
+    private static func nswTwoCandidate(tcp: String?, dop: String?, _ cands: [NSWCandidate]) -> [(NSWCandidate, Int)] {
+        func cand(_ label: String) -> NSWCandidate? {
+            let l = label.uppercased()
+            return cands.first { $0.raw.uppercased() == l } ?? cands.first { l.hasPrefix($0.raw.uppercased()) }
+        }
+        let tables = { (p: String) in matches(#"<table.*?</table>"#, in: p, options: .dotMatchesLineSeparators).map { $0[0] } }
+        if let dop {
+            var out: [(NSWCandidate, Int)] = []
+            for t in tables(dop) {
+                for r in rows(t) where r.count >= 3 && !r.contains("EXCLUDED") {
+                    guard let c = cand(r[0]) else { continue }
+                    // "11,814", or "ELECTED 28,184" for the winner: the last count's total is the last number.
+                    let nums = r.dropFirst().filter { !$0.contains("%") }
+                        .compactMap { number($0.replacingOccurrences(of: #"[A-Za-z ]"#, with: "", options: .regularExpression)) }
+                    if let last = nums.last { out.append((c, Int(last))) }
+                }
+            }
+            if out.count == 2 { return out }
+        }
+        guard let tcp, !tcp.contains("choose TCP candidates") else { return [] }
+        // A summary table listing the two finalists ("SURNAME Given | party | votes | %").
+        for t in tables(tcp) {
+            var out: [(NSWCandidate, Int)] = []
+            for r in rows(t) where r.count >= 2 {
+                guard let c = cand(r[0]),
+                      let v = r.dropFirst().filter({ !$0.contains("%") }).compactMap(number).first else { continue }
+                out.append((c, Int(v)))
+            }
+            if out.count == 2 { return out }
+        }
+        // Or a venue table with the two finalists as columns ("CLANCY (LIB)") and a "Total" row.
+        let col = #"^[A-Z'\- ]+\s*\("#
+        for t in tables(tcp) {
+            let rs = rows(t, headers: true)
+            guard let head = rs.first(where: { $0.filter { $0.range(of: col, options: .regularExpression) != nil }.count == 2 }) else { continue }
+            let totals = rs.filter { $0.first?.lowercased().hasPrefix("total") == true }
+            guard let row = totals.first(where: { !($0.last ?? "").hasSuffix("%") }) else { continue }
+            var out: [(NSWCandidate, Int)] = []
+            for (i, h) in head.enumerated() where h.range(of: col, options: .regularExpression) != nil {
+                let sur = h.components(separatedBy: "(")[0].trimmingCharacters(in: .whitespaces).uppercased()
+                if let c = cands.first(where: { $0.raw.uppercased().hasPrefix(sur + " ") }), i < row.count, let v = number(row[i]) {
+                    out.append((c, Int(v)))
+                }
+            }
+            if out.count == 2 { return out }
+        }
+        return []
+    }
+
+    static func parseNSWDistrict(fp: String?, checkCount: String?, tcp: String?, dop: String?, statuses: [String],
+                                 elected: String?, previousShares: [String: Double]) -> (Seat, String?)? {
+        guard let first = fp ?? checkCount, let name = nswDistrictName(first) else { return nil }
+        var (cands, total, enrolled) = nswFirstPreferences(first)
+        if let checkCount {
+            let (cc, ccTotal, ccEnrolled) = nswFirstPreferences(checkCount)
+            // The check count recounts everything; use it once it has caught up with the initial count.
+            if !cc.isEmpty, ccTotal >= total || statuses.contains(where: { $0.contains("check count complete") }) {
+                (cands, total, enrolled) = (cc, ccTotal, ccEnrolled > 0 ? ccEnrolled : enrolled)
+            }
+        }
+        let formal = cands.reduce(0) { $0 + $1.votes }
+        let pairs = nswTwoCandidate(tcp: tcp, dop: dop, cands)
+        let tcpTotal = pairs.reduce(0) { $0 + $1.1 }
+        let tcpSeats = pairs.sorted { $0.1 > $1.1 }.map {
+            Candidate(name: $0.0.name, party: $0.0.party, partyName: $0.0.partyName, votes: $0.1,
+                      pct: pct($0.1, tcpTotal), swing: nil, elected: nil)
+        }
+        let byVotes = cands.sorted { $0.votes > $1.votes }
+        let declared = elected != nil || statuses.contains { $0.contains("declared elected") }
+        var leader = tcpSeats.first?.name ?? byVotes.first?.name
+        var inDoubt = false, tooClose = false
+        var wrongPair = false
+        if !declared, tcpSeats.count == 2, byVotes.count >= 2 {
+            wrongPair = Set(tcpSeats.map(\.name)) != Set(byVotes.prefix(2).map(\.name))
+            let fpLead = pct(byVotes[0].votes, formal) - pct(byVotes[1].votes, formal)
+            if wrongPair, tcpSeats[0].name != byVotes[0].name {
+                leader = nil
+                inDoubt = true
+            } else if tcpSeats[0].pct - 50 < 1 || (wrongPair && fpLead < 5) {
+                leader = nil
+                tooClose = true
+            }
+        } else if !declared, tcpSeats.isEmpty, byVotes.count >= 2, pct(byVotes[0].votes, formal) < 50 {
+            // No preference count yet: a first-preference lead only counts if it's a clear majority.
+            leader = nil
+            tooClose = true
+        }
+        if declared, let elected {
+            let n = nswName(elected).lowercased()
+            leader = cands.first { $0.name.lowercased() == n }?.name ?? leader
+        }
+        let candidates = byVotes.map { c -> Candidate in
+            let share = pct(c.votes, formal)
+            let swing = [Party.IND, .OTH].contains(c.party) ? nil
+                : previousShares["\(name)|\(c.party.rawValue)"].map { ((share - $0) * 10).rounded(.toNearestOrEven) / 10 }
+            return Candidate(name: c.name, party: c.party, partyName: c.partyName, votes: c.votes,
+                             pct: share, swing: swing, elected: declared && c.name == leader)
+        }
+        let winner = candidates.first { $0.name == leader }.map { Winner(name: $0.name, party: $0.party, partyName: $0.partyName) }
+        let seat = Seat(
+            name: name, region: "NSW", mapName: name, key: name,
+            candidates: candidates, tcp: tcpSeats, winner: winner, members: nil, formal: formal,
+            margin: tcpSeats.count == 2 && !inDoubt && !wrongPair ? ((tcpSeats[0].pct - 50) * 100).rounded() / 100 : nil,
+            counted: enrolled > 0 && total > 0 ? (1000 * Double(total) / Double(enrolled)).rounded() / 10 : nil,
+            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil, tcpPending: nil,
+            enrolled: enrolled > 0 && total > 0 ? enrolled : nil, totalVotes: enrolled > 0 && total > 0 ? total : nil)
+        return (seat, nswUpdated(first))
+    }
+
+    /// "Page content last changed: 21/04/2023 20:10:00" -> "Friday, 21 April 2023 20:10:00" (the VEC's style).
+    private static func nswUpdated(_ page: String) -> String? {
+        guard let raw = matches(#"Page content last changed:\s*(?:<br\s*/?>)?\s*(\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2})"#, in: page).first?[1]
+        else { return nil }
+        let inF = DateFormatter(); inF.locale = Locale(identifier: "en_AU"); inF.dateFormat = "dd/MM/yyyy HH:mm:ss"
+        inF.timeZone = TimeZone(identifier: "Australia/Sydney")
+        guard let d = inF.date(from: raw) else { return nil }
+        let outF = DateFormatter(); outF.locale = Locale(identifier: "en_AU"); outF.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+        outF.timeZone = TimeZone(identifier: "Australia/Sydney")
+        return outF.string(from: d)
+    }
+
+    /// "DAVERN Eli" -> "Eli Davern", "McKEOWN Karen" -> "Karen McKeown", "AMON Roderick (Rory)" -> "Rory Amon".
+    static func nswName(_ raw: String) -> String {
+        let nick = matches(#"\(([^)]+)\)"#, in: raw).first?[1]
+        let words = raw.replacingOccurrences(of: #"\s*\([^)]*\)"#, with: "", options: .regularExpression)
+            .split(separator: " ").map(String.init)
+        var surname: [String] = []
+        for w in words {
+            let letters = w.filter(\.isLetter).replacingOccurrences(of: #"^(Mc|Mac)"#, with: "", options: .regularExpression)
+            if !letters.isEmpty, letters == letters.uppercased(),
+               !surname.isEmpty || letters.count > 1 || words.count == 1, surname.count < words.count - 1 {
+                surname.append(w)
+            } else { break }
+        }
+        guard !surname.isEmpty else { return raw.capitalized }
+        let given = nick ?? words.dropFirst(surname.count).joined(separator: " ")
+        // vecName("MCKEOWN, X") -> "X McKeown": reuse its surname casing.
+        let sur = String(vecName(surname.joined(separator: " ").uppercased() + ", X").dropFirst(2))
+        return "\(given) \(sur)".trimmingCharacters(in: .whitespaces)
     }
 
     // MARK: Parsing (mirrors tools/build_data.py parse_vec_district)
@@ -210,6 +479,8 @@ enum LiveResults {
         var req = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20)
         req.setValue("VoteMap/0.1 (iOS)", forHTTPHeaderField: "User-Agent")
         let (data, response) = try await URLSession.shared.data(for: req)
+        // The NSWEC redirects an event that hasn't started to its archive site.
+        if let final = response.url?.host, final != url.host { throw LiveResultsError.notStarted }
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
             throw [429, 503].contains(http.statusCode) ? LiveResultsError.busy : LiveResultsError.unavailable
         }
@@ -232,7 +503,7 @@ enum LiveResults {
     private static func rows(_ table: String, headers: Bool = false) -> [[String]] {
         // `headers` also reads <th> cells (the 3CP table's candidate headings).
         let cell = headers ? #"<t[hd][^>]*>(.*?)</t[hd]>"# : #"<td[^>]*>(.*?)</td>"#
-        return matches(#"<tr>(.*?)</tr>"#, in: table, options: .dotMatchesLineSeparators).map { row in
+        return matches(#"<tr[^>]*>(.*?)</tr>"#, in: table, options: .dotMatchesLineSeparators).map { row in
             matches(cell, in: row[1], options: .dotMatchesLineSeparators).map { text($0[1]) }
         }
     }
@@ -327,4 +598,39 @@ enum PartyMatcher {
     }
 
     static func party(_ raw: String) -> Party { lookup[clean(raw).lowercased()] ?? .OTH }
+}
+
+/// NSW Electoral Commission party names (registered names like "The Liberal Party of Australia, New South Wales
+/// Division", or the initial count's short "Liberal") -> party and display name. Mirrors build_data.NSWEC_PARTIES.
+enum NSWParty {
+    private static let table: [(String, Party, String)] = [
+        ("liberal democrat", .OTH, "Liberal Democrats"),
+        ("labor", .ALP, "Labor"),
+        ("liberal party of australia|^liberal$", .LIB, "Liberal"),
+        ("national", .NAT, "Nationals"),
+        ("greens", .GRN, "Greens"),
+        ("shooters", .SFF, "Shooters, Fishers and Farmers"),
+        ("one nation", .ONP, "One Nation"),
+        ("^independent$|^ind$", .IND, "Independent"),
+    ]
+
+    static func match(short: String, full: String) -> (Party, String) {
+        if short.trimmingCharacters(in: .whitespaces).isEmpty && full.trimmingCharacters(in: .whitespaces).isEmpty {
+            return (.IND, "Independent")
+        }
+        for raw in [full, short] {
+            let low = PartyMatcher.clean(raw).lowercased().trimmingCharacters(in: .whitespaces)
+            guard !low.isEmpty else { continue }
+            for (pattern, party, name) in table where low.range(of: pattern, options: .regularExpression) != nil {
+                return (party, name)
+            }
+        }
+        // Another party, tidied: "Sustainable Australia Party - Stop Overdevelopment / Corruption" -> "Sustainable Australia".
+        var name = (full.isEmpty ? short : full).components(separatedBy: " - ")[0]
+        for p in [#"\s*\([^)]*\)"#, #"\s+Incorporated$"#, #"\s+Inc\.?$"#, #"\s+(NSW|New South Wales)\b"#, #"\s+Party$"#] {
+            name = name.replacingOccurrences(of: p, with: "", options: .regularExpression)
+        }
+        name = name.trimmingCharacters(in: .whitespaces)
+        return (PartyMatcher.party(name), name.isEmpty ? "Independent" : name)
+    }
 }
