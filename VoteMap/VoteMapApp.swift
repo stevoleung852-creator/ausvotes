@@ -5,6 +5,7 @@ import Observation
 struct VoteMapApp: App {
     @State private var store = DataStore()
     @State private var app = AppState()
+    @State private var showSplash = true
 
     var body: some Scene {
         WindowGroup {
@@ -12,6 +13,9 @@ struct VoteMapApp: App {
                 .opensLinksInApp()
                 .environment(store)
                 .environment(app)
+                .overlay {
+                    if showSplash { SplashView(isShowing: $showSplash) }
+                }
         }
     }
 }

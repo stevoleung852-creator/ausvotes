@@ -19,6 +19,7 @@
 		437857406BB9FFA87E3C208C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6FE1FC4A2C7FA2D2AABC2A89 /* PrivacyInfo.xcprivacy */; };
 		46444ADCE0ECC3A052E22EF9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C750DCA6DFEC952E236E017 /* Assets.xcassets */; };
 		4992E799B845FB3154B42AEF /* SeatMiniMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF1A6593BB34A06B861A657 /* SeatMiniMap.swift */; };
+		4F992040DA1A9D75418C0B82 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F31FFF39DAD64138F123741 /* SplashView.swift */; };
 		5891DCF5821044F1730A0BFF /* Promises.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B7DF8776D05E99B21F7D99 /* Promises.swift */; };
 		6FB5C92556653FC27AD46899 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C89A7890D672AA4B0020DE /* MapScreen.swift */; };
 		72763D49651348250FBD5C47 /* PolicyAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ACD023E985C4AB9163E42C /* PolicyAssistant.swift */; };
@@ -53,6 +54,7 @@
 		00785741166E5FCFD74D0BA3 /* VoteMap.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VoteMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0325BB60C79AD95965854C21 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
 		0C650EDD42FE95910024FE1E /* HistoryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryScreen.swift; sourceTree = "<group>"; };
+		0F31FFF39DAD64138F123741 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 		0F9D50C9D947DD12C7F717FE /* AIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIClient.swift; sourceTree = "<group>"; };
 		1A4C8A3437F3A910D3CBFA3A /* Videos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Videos.swift; sourceTree = "<group>"; };
 		1F526777A33891F037AC23C0 /* TaxChanges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxChanges.swift; sourceTree = "<group>"; };
@@ -135,6 +137,7 @@
 				1FF1A6593BB34A06B861A657 /* SeatMiniMap.swift */,
 				D5EA2C326E71E6AF3E382AC9 /* SeatStatus.swift */,
 				EA5F539F546296B385C2860B /* SpendingCompare.swift */,
+				0F31FFF39DAD64138F123741 /* SplashView.swift */,
 				1F526777A33891F037AC23C0 /* TaxChanges.swift */,
 				2AD81A0DCE6A249310208411 /* UpperHouse.swift */,
 				1A4C8A3437F3A910D3CBFA3A /* Videos.swift */,
@@ -279,6 +282,7 @@
 				4992E799B845FB3154B42AEF /* SeatMiniMap.swift in Sources */,
 				307527709D938B0F8552C312 /* SeatStatus.swift in Sources */,
 				8A2B6560EB1EF91CE66BBBCD /* SpendingCompare.swift in Sources */,
+				4F992040DA1A9D75418C0B82 /* SplashView.swift in Sources */,
 				F4CE36320079171E49E2C4B8 /* TaxChanges.swift in Sources */,
 				3B17415D1DE57F4BB612B2B8 /* UpperHouse.swift in Sources */,
 				7FCFF75F8101CABC64057276 /* Videos.swift in Sources */,
@@ -325,7 +329,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 79;
+				CURRENT_PROJECT_VERSION = 80;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -370,7 +374,6 @@
 				INFOPLIST_KEY_CFBundleDisplayName = AusVotes;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.news";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -397,7 +400,6 @@
 				INFOPLIST_KEY_CFBundleDisplayName = AusVotes;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.news";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -445,7 +447,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 79;
+				CURRENT_PROJECT_VERSION = 80;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_NS_ASSERTIONS = NO;
