@@ -520,16 +520,80 @@ private struct PromiseList: View {
         let counts = Dictionary(grouping: checked, by: \.1.status).mapValues(\.count)
         let shown = checked.filter { filter == nil || $0.1.status == filter }
         let groups = Dictionary(grouping: shown, by: \.0.category).sorted { $0.key < $1.key }
+        Group {
+            if wide {
+                grid(checked: checked, counts: counts, groups: groups, own: own)
+            } else {
+                list(checked: checked, counts: counts, groups: groups, own: own)
+            }
+        }
+        // Wide screens (iPad, an unfolded iPhone Duo) show the promises in two columns; narrow ones keep the list.
+        .onGeometryChange(for: Bool.self) { $0.size.width >= 700 } action: { wide = $0 }
+        .refreshable { await store.refreshEconomy() }
+    }
+
+    @State private var wide = false
+    private typealias Groups = [(key: String, value: [(Promise, PromiseCheck)])]
+    private static let footer = "“On track” means progress so far is at least in line with a straight line from when the promise was made to the target by its deadline (or the target is already met). Each promise says which official figure it's checked against and how that differs from the government's own measure."
+    private static let noneText = "None of this government's promises can be checked against official figures yet."
+
+    private func summary(checked: [(Promise, PromiseCheck)], counts: [PromiseCheck.Status: Int]) -> some View {
+        PromiseSummary(data: data, total: checked.count, counts: counts, filter: $filter,
+                       updateText: data.isCurrent ? updateText(data) : nil)
+    }
+
+    /// Two columns of cards, grouped by category like the list.
+    private func grid(checked: [(Promise, PromiseCheck)], counts: [PromiseCheck.Status: Int], groups: Groups,
+                      own: [String: PromiseSeries]) -> some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 20) {
+                if let header { header.padding(16).modifier(PromiseCard()) }
+                summary(checked: checked, counts: counts).padding(16).modifier(PromiseCard())
+                if checked.isEmpty {
+                    Text(Self.noneText).font(.subheadline).foregroundStyle(.secondary).padding(.horizontal, 16)
+                }
+                ForEach(groups, id: \.key) { category, rows in
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(category).font(.headline).foregroundStyle(.secondary).padding(.horizontal, 16)
+                        Grid(horizontalSpacing: 12, verticalSpacing: 12) {
+                            ForEach(Array(stride(from: 0, to: rows.count, by: 2)), id: \.self) { i in
+                                GridRow {
+                                    ForEach(rows[i..<min(i + 2, rows.count)], id: \.0.id) { p, c in
+                                        NavigationLink { PromiseDetailView(promise: p, check: c, own: own) } label: {
+                                            HStack(spacing: 10) {
+                                                PromiseRow(promise: p, check: c)
+                                                Image(systemName: "chevron.right")
+                                                    .font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
+                                            }
+                                            .padding(14)
+                                            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+                                            .modifier(PromiseCard())
+                                            .contentShape(.rect)
+                                        }
+                                        .buttonStyle(.plain)
+                                    }
+                                    if i + 1 == rows.count { Color.clear.gridCellUnsizedAxes([.horizontal, .vertical]) }
+                                }
+                            }
+                        }
+                    }
+                }
+                Text(Self.footer).font(.footnote).foregroundStyle(.secondary).padding(.horizontal, 16)
+            }
+            .padding(20)
+        }
+        .background(Color(.systemGroupedBackground))
+    }
+
+    private func list(checked: [(Promise, PromiseCheck)], counts: [PromiseCheck.Status: Int], groups: Groups,
+                      own: [String: PromiseSeries]) -> some View {
         List {
             if let header { Section { header } }
             Section {
-                PromiseSummary(data: data, total: checked.count, counts: counts, filter: $filter,
-                               updateText: data.isCurrent ? updateText(data) : nil)
-                .padding(.vertical, 4)
+                summary(checked: checked, counts: counts).padding(.vertical, 4)
             }
             if checked.isEmpty {
-                Text("None of this government's promises can be checked against official figures yet.")
-                    .font(.subheadline).foregroundStyle(.secondary)
+                Text(Self.noneText).font(.subheadline).foregroundStyle(.secondary)
             }
             ForEach(groups, id: \.key) { category, rows in
                 Section(category) {
@@ -540,11 +604,10 @@ private struct PromiseList: View {
             }
             Section {
             } footer: {
-                Text("“On track” means progress so far is at least in line with a straight line from when the promise was made to the target by its deadline (or the target is already met). Each promise says which official figure it's checked against and how that differs from the government's own measure.")
+                Text(Self.footer)
             }
         }
         .listStyle(.insetGrouped)
-        .refreshable { await store.refreshEconomy() }
     }
 
     /// "Official figures last checked 1 Dec 2026 · next check 1 Jan 2027 (checked on the 1st of each month)".
@@ -558,6 +621,13 @@ private struct PromiseList: View {
             return "Figures checked \(PromiseChecker.dateLabel(last)) · next check \(nextText)"
         }
         return "Next check \(nextText) · official figures are checked on the 1st of each month"
+    }
+}
+
+/// The grouped-list card look, for the wide two-column layout.
+private struct PromiseCard: ViewModifier {
+    func body(content: Content) -> some View {
+        content.background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 22))
     }
 }
 
