@@ -366,6 +366,12 @@ def build_nt_results(year=2028, src=None, date="26 Aug 2028"):
 # ---------------------------------------------------------------- Victoria 2026 (live VEC pages)
 # Pages saved by tools/fetch_vic2026.py. Results are provisional until each district is declared.
 VIC2026_DIR = RAW / "vic2026"
+# Once every district (and every upper house region) is declared, publish.py saves the finished count here
+# (committed by the workflow) and stops downloading from the VEC.
+VIC2026_FINAL = ROOT / "tools" / "data" / "live" / "vic-2026-final.json"
+VIC2026_COUNCIL_FINAL = ROOT / "tools" / "data" / "live" / "council-vic-2026-final.json"
+VIC_DISTRICTS = 88
+VIC_REGIONS = 8
 ROW_RE = re.compile(r"<tr>(.*?)</tr>", re.S)
 CELL_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
 HEAD_CELL_RE = re.compile(r"<t[hd][^>]*>(.*?)</t[hd]>", re.S)   # header and data cells (the 3CP table's headings are <th>)
@@ -514,7 +520,11 @@ def build_vic2026_council():
         declared_box = re.search(r"(?:Successful|Elected) candidates?</h3>(.*?)</div>", page, re.S)
         elected = []
         if declared_box and "will display" not in declared_box.group(1):
-            elected = [n for n in (_text(x) for x in re.findall(r"<li[^>]*>(.*?)</li>", declared_box.group(1), re.S)) if n]
+            box = declared_box.group(1)
+            items = re.findall(r"<li[^>]*>(.*?)</li>", box, re.S)
+            if not items:   # one name per line or paragraph instead of a list
+                items = re.split(r"<br\s*/?>|</p>|\n", box)
+            elected = [n for n in (_text(x) for x in items) if n and "display" not in n.lower()]
         enrolled = to_num(_stat(page, "Total enrolled voters:")) or 0
         total = to_num(_stat(page, "Total votes:").split("(")[0]) or 0
         upd = re.search(r"Last updated:\s*([^<]+)", page)
@@ -2810,7 +2820,15 @@ def main():
     for st, years in STATE_YEARS.items():
         for year in years:
             docs.append(build_state(st, year))
-    live = build_vic2026(next(d for d in docs if d["id"] == "vic-2022"))
+    if VIC2026_FINAL.exists():
+        live = json.loads(VIC2026_FINAL.read_text())
+    else:
+        live = build_vic2026(next(d for d in docs if d["id"] == "vic-2022"))
+    # Its upper house count: the finished one once saved, otherwise the latest VEC pages (if downloaded).
+    council = (json.loads(VIC2026_COUNCIL_FINAL.read_text()) if VIC2026_COUNCIL_FINAL.exists()
+               else build_vic2026_council())
+    if council:
+        (OUT / "council-vic-2026.json").write_text(json.dumps(council, separators=(",", ":"), ensure_ascii=False))
     if live:
         docs.append(live)
     # NSW 2027: the finished count once publish.py has saved it (until then the data site serves the live count).

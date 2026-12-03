@@ -9,8 +9,10 @@
 #    and new NSW, Victorian, Queensland and SA Parliament votes (NSW Hansard API; Victorian and SA minutes; Queensland Record of Proceedings)
 #    and new Acts from the Federal Register of Legislation (which bills became law)
 #  - every run also checks Parliament's YouTube channel for new recordings (a couple of quota units)
-# When the live count is finished, stop polling the VEC (the RBA check keeps running):
+# The Victorian count stops by itself: once every district and upper house region is declared, publish.py saves
+# the final result to tools/data/live/ (committed below) and stops polling the VEC. To stop it early by hand:
 #   gh variable set LIVE_COUNT --body off
+# (but only after vic-2026-final.json is committed, or the data site loses the Victorian count).
 # The NSW 2027 count needs no switch: publish.py fetches it from polls closing (13 Mar 2027) until every district
 # is declared, then commits the final result to tools/data/live/ (the git add below) and stops.
 # Queensland 2028 is the same, from polls closing on 28 Oct 2028, and so are the ACT 2028 (21 Oct 2028) and WA 2029

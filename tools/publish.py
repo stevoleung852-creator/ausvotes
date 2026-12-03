@@ -6,7 +6,9 @@ Historical results and boundaries stay bundled in the app.
 
     python3 -I tools/publish.py [--fetch-live] [--fetch-policies] [--fetch-econ]
 
-  --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
+  --fetch-live       re-download the Victorian 2026 count first (tools/fetch_vic2026.py and
+                     tools/fetch_vic2026_council.py), until every district and region is declared: publish.py then
+                     saves the finished count to tools/data/live/ (the workflow commits it) and stops fetching.
                      The NSW 2027 count (tools/fetch_nsw2027.py) needs no flag: it fetches itself from polls closing
                      (13 Mar 2027) until every district is declared. NSW_LIVE=on / off overrides that.
                      The Queensland 2028 count (tools/fetch_qld2028.py) works the same way, from polls closing
@@ -209,12 +211,16 @@ def main():
         if r.returncode:
             print("fetch_tas_live.py failed; keeping the previous Tasmanian count")
     if "--fetch-live" in args:
-        for script, _ in LIVE.values():
-            run(script)
-        # The upper house (Legislative Council) count. Nice to have: keep the last pages if it fails.
-        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_vic2026_council.py")])
-        if r.returncode:
-            print("fetch_vic2026_council.py failed; keeping the previous upper house pages")
+        # Victoria 2026: until every district is declared (then the finished count is saved and fetching stops).
+        if not bd.VIC2026_FINAL.exists():
+            for script, _ in LIVE.values():
+                run(script)
+        # The upper house (Legislative Council) count, until every region is declared. Nice to have: keep the
+        # last pages if it fails.
+        if not bd.VIC2026_COUNCIL_FINAL.exists():
+            r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_vic2026_council.py")])
+            if r.returncode:
+                print("fetch_vic2026_council.py failed; keeping the previous upper house pages")
     if "--fetch-house-votes" in args:
         # House votes from Parliament's own divisions service (a day after each sitting, vs weeks for They
         # Vote For You). Nice to have: if it's unreachable, keep the last copy rather than fail the update.
@@ -274,12 +280,20 @@ def main():
     manifest = {"version": 1, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "files": {}}
 
     for eid, (_, prev_id) in LIVE.items():
-        bundled = json.loads((BUNDLED / f"{eid}.json").read_text())
-        prev = json.loads((BUNDLED / f"{prev_id}.json").read_text())
-        doc = bd.build_vic2026(prev, geo=bundled["boundarySet"])
-        if not doc:
-            print(f"no live pages for {eid}; skipping")
-            continue
+        if bd.VIC2026_FINAL.exists():
+            doc = json.loads(bd.VIC2026_FINAL.read_text())
+        else:
+            bundled = json.loads((BUNDLED / f"{eid}.json").read_text())
+            prev = json.loads((BUNDLED / f"{prev_id}.json").read_text())
+            doc = bd.build_vic2026(prev, geo=bundled["boundarySet"])
+            if not doc:
+                print(f"no live pages for {eid}; skipping")
+                continue
+            if not doc["provisional"] and len(doc["seats"]) == bd.VIC_DISTRICTS:
+                # Every district declared: keep the finished count (the workflow commits it) and stop fetching.
+                bd.VIC2026_FINAL.parent.mkdir(parents=True, exist_ok=True)
+                bd.VIC2026_FINAL.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+                print(f"{eid}: every district declared; saved", bd.VIC2026_FINAL.relative_to(ROOT))
         entry = write_json(f"{eid}.json", doc)
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"][f"{eid}.json"] = entry
@@ -431,7 +445,15 @@ def main():
         manifest["files"][f"{eid}.json"] = entry
         print(f"{eid}: {len(doc['seats'])} divisions, counted {doc.get('counted')}%, TEC update {doc.get('updated')}")
 
-    council = bd.build_vic2026_council()
+    if bd.VIC2026_COUNCIL_FINAL.exists():
+        council = json.loads(bd.VIC2026_COUNCIL_FINAL.read_text())
+    else:
+        council = bd.build_vic2026_council()
+        if (council and len(council["regions"]) == bd.VIC_REGIONS
+                and all(r["declared"] and len(r["elected"]) == r["seats"] for r in council["regions"])):
+            bd.VIC2026_COUNCIL_FINAL.parent.mkdir(parents=True, exist_ok=True)
+            bd.VIC2026_COUNCIL_FINAL.write_text(json.dumps(council, separators=(",", ":"), ensure_ascii=False))
+            print("council-vic-2026: every region declared; saved", bd.VIC2026_COUNCIL_FINAL.relative_to(ROOT))
     if council:
         entry = write_json("council-vic-2026.json", council)
         entry.update(kind="council", updated=council.get("updated"))
