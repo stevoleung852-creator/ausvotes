@@ -86,6 +86,26 @@ struct Election: Codable {
     var isProvisional: Bool { provisional == true }
 }
 
+extension Election {
+    /// Live counts: how many of `party`'s seats the electoral commission has declared (members, for multi-member
+    /// electorates). The rest of its seats are only leading.
+    func declaredSeats(_ party: Party) -> Int {
+        seats.filter { $0.declared == true }.reduce(0) { n, s in
+            if let m = s.members { return n + m.filter { $0.party == party }.count }
+            return n + (s.winner?.party == party ? 1 : 0)
+        }
+    }
+    var declaredSeatCount: Int { seats.filter { $0.declared == true }.count }
+    /// "Leading in the count · no seats declared yet", or how many are declared, for a live count.
+    var leadingCaption: String {
+        let d = declaredSeatCount
+        if d == 0 { return "Seats leading in the count · none declared yet" }
+        return "\(d) of \(seats.count) seats declared · the rest are leading"
+    }
+    /// The ABC's live results page for this election (its own projection), e.g. abc.net.au/news/elections/vic/2026/results.
+    var abcResultsURL: URL? { URL(string: "https://www.abc.net.au/news/elections/\(jurisdiction.rawValue)/\(year)/results") }
+}
+
 struct PartyTotal: Codable, Identifiable {
     let party: Party
     let votes: Int

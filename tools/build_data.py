@@ -394,6 +394,26 @@ def _vec_name(raw):
     return title_name(given, surname.upper())
 
 
+MAJOR_PARTIES = {"ALP", "LIB", "NAT", "LNP", "CLP", "GRN"}
+
+
+def wrong_pair_too_close(seat):
+    """When the commission's two-candidate count is between the wrong pair (but its leader also leads on first
+    preferences), is the seat still too close to call?
+
+    It is when the leader is under 10 points ahead on first preferences, except in one case: a major party leads,
+    One Nation is second, and the commission's count has the leader on 55%+ against the third candidate. Labor and
+    Greens voters, who decide those seats, preference the major party well ahead of One Nation, so the leader wins
+    (Carrum, Kalkallo and others in Victoria 2026). The reverse, One Nation leading a major party (Ripon), stays
+    too close: the same preferences run against One Nation."""
+    c = seat["candidates"]
+    if c[0]["pct"] - c[1]["pct"] >= 10:
+        return False
+    if c[0].get("party") in MAJOR_PARTIES and c[1].get("party") == "ONP" and seat["tcp"][0]["pct"] >= 55:
+        return False
+    return True
+
+
 def parse_vec_district(page, prev_shares):
     name = re.search(r"<h1[^>]*>\s*(.*?)\s+District results", page, re.S | re.I)
     if not name:
@@ -472,9 +492,8 @@ def parse_vec_district(page, prev_shares):
             seat["inDoubt"] = True
             seat.pop("margin", None)
         # Too close to call: under a point ahead in the two-candidate count, or (when that count is between
-        # the wrong pair) under 10 points ahead on first preferences.
-        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
+        # the wrong pair) under 10 points ahead on first preferences (see wrong_pair_too_close).
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and wrong_pair_too_close(seat)):
             lead = None
             seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
@@ -766,8 +785,7 @@ def parse_nswec_district(pages, statuses, elected_raw, prev_shares):
         if pair != top2 and seat["tcp"][0]["name"] != seat["candidates"][0]["name"]:
             lead = None
             seat["inDoubt"] = True
-        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and wrong_pair_too_close(seat)):
             lead = None
             seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
@@ -901,8 +919,7 @@ def parse_aec_division(name, state, fp_rows, tcp_rows, elected_row, enrolled):
         if pair != top2 and seat["tcp"][0]["_id"] != seat["candidates"][0]["_id"]:
             lead = None
             seat["inDoubt"] = True
-        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and wrong_pair_too_close(seat)):
             lead = None
             seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
@@ -1150,8 +1167,7 @@ def parse_ecq_electorate(name, enrolled, fp, tcp, declared_order, prev_shares):
         if pair != top2 and seat["tcp"][0]["_order"] != seat["candidates"][0]["_order"]:
             lead = None
             seat["inDoubt"] = True
-        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and wrong_pair_too_close(seat)):
             lead = None
             seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
@@ -1295,8 +1311,7 @@ def parse_waec_district(name, results, full_names, summary, elected, prev_shares
         if pair != top2 and seat["tcp"][0]["_order"] != seat["candidates"][0]["_order"]:
             lead = None
             seat["inDoubt"] = True
-        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and wrong_pair_too_close(seat)):
             lead = None
             seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
@@ -1477,8 +1492,7 @@ def parse_ecsa_district(static, change, prev_shares):
         if pair != top2 and seat["tcp"][0]["_id"] != seat["candidates"][0]["_id"]:
             lead = None
             seat["inDoubt"] = True
-        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and wrong_pair_too_close(seat)):
             lead = None
             seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:

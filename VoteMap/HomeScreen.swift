@@ -260,6 +260,7 @@ struct HomeScreen: View {
                     }
                     Text(live.title).font(.title3.bold()).foregroundStyle(.primary).multilineTextAlignment(.leading)
                     SeatsBar(election: full)
+                    Text(full.leadingCaption).font(.caption).foregroundStyle(.secondary)
                     if sizeClass == .compact {
                         // Phones: three columns, two rows, so names have room. Past six parties, the smallest share a cell.
                         let cells = all.count > 6 ? Array(all.prefix(5)) : all
@@ -304,7 +305,7 @@ struct HomeScreen: View {
                 .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(.orange.opacity(0.35), lineWidth: 1))
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("\(live.title), live. " + all.map { "\($0.party.name) \($0.seats)" }.joined(separator: ", "))
+            .accessibilityLabel("\(live.title), live. \(full.leadingCaption). " + all.map { "\($0.party.name) \($0.seats)" }.joined(separator: ", "))
         }
     }
 

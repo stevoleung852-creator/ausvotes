@@ -158,6 +158,18 @@ enum LiveResultsError: LocalizedError {
 
 /// Downloads and parses a live count. Pure functions + URLSession; no UI state.
 enum LiveResults {
+    private static let majorParties: Set<Party> = [.ALP, .LIB, .NAT, .LNP, .CLP, .GRN]
+
+    /// When the commission's two-candidate count is between the wrong pair (but its leader also leads on first
+    /// preferences), is the seat still too close to call? It is when the leader is under 10 points ahead on first
+    /// preferences, except when a major party leads, One Nation is second and the commission's count has the leader
+    /// on 55%+ against the third candidate: Labor and Greens preferences put the major party well ahead of One Nation.
+    /// The reverse (One Nation leading a major party) stays too close. Mirrors build_data.wrong_pair_too_close.
+    static func wrongPairTooClose(fpLead: Double, leader: Party, second: Party, tcpLeaderPct: Double) -> Bool {
+        if fpLead >= 10 { return false }
+        if majorParties.contains(leader), second == .ONP, tcpLeaderPct >= 55 { return false }
+        return true
+    }
     /// How often the app refreshes a live count while it's on screen. Kept modest: every device
     /// running the app fetches ~90 pages from the electoral commission per refresh.
     static let refreshInterval: Duration = .seconds(10 * 60)
@@ -352,7 +364,7 @@ enum LiveResults {
             wrongPair = Set(pairs.map(\.id)) != Set(cands.prefix(2).map(\.id))
             if wrongPair, pairs[0].id != cands[0].id {
                 leader = nil; inDoubt = true
-            } else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && fpShare(0) - fpShare(1) < 10) {
+            } else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && wrongPairTooClose(fpLead: fpShare(0) - fpShare(1), leader: cands[0].party, second: cands[1].party, tcpLeaderPct: pct(pairs[0].votes, tcpTotal))) {
                 leader = nil; tooClose = true
             }
         } else if !declared, pairs.isEmpty, cands.count >= 2, fpShare(0) < 50 {
@@ -645,7 +657,7 @@ enum LiveResults {
         if !declared, pairs.count == 2, tcpTotal > 0, rows.count >= 2 {
             wrongPair = Set(pairs.map(\.0)) != Set(rows.prefix(2).map(\.id))
             if wrongPair, pairs[0].0 != rows[0].id { leader = nil; inDoubt = true }
-            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 10) { leader = nil; tooClose = true }
+            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && wrongPairTooClose(fpLead: share(0) - share(1), leader: rows[0].party, second: rows[1].party, tcpLeaderPct: pct(pairs[0].1, tcpTotal))) { leader = nil; tooClose = true }
         } else if !declared, pairs.count == 2, tcpTotal == 0 {
             leader = nil; inDoubt = true; pending = true
         } else if !declared, tcpTotal == 0, rows.count >= 2, share(0) < 50 {
@@ -725,7 +737,7 @@ enum LiveResults {
         if !declared, pairs.count == 2, tcpTotal > 0, cands.count >= 2 {
             wrongPair = Set(pairs.map(\.0.order)) != Set(cands.prefix(2).map(\.order))
             if wrongPair, pairs[0].0.order != cands[0].order { leader = nil; inDoubt = true }
-            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 10) { leader = nil; tooClose = true }
+            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && wrongPairTooClose(fpLead: share(0) - share(1), leader: cands[0].party, second: cands[1].party, tcpLeaderPct: pct(pairs[0].1, tcpTotal))) { leader = nil; tooClose = true }
         } else if !declared, pairs.count == 2, tcpTotal == 0 {
             leader = nil; inDoubt = true; pending = true
         } else if !declared, tcpTotal == 0, cands.count >= 2, share(0) < 50 {
@@ -807,7 +819,7 @@ enum LiveResults {
         if !declared, pairs.count == 2, tcpTotal > 0, cands.count >= 2 {
             wrongPair = Set(pairs.map(\.order)) != Set(cands.prefix(2).map(\.order))
             if wrongPair, pairs[0].order != cands[0].order { leader = nil; inDoubt = true }
-            else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 10) { leader = nil; tooClose = true }
+            else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && wrongPairTooClose(fpLead: share(0) - share(1), leader: cands[0].party, second: cands[1].party, tcpLeaderPct: pct(pairs[0].votes, tcpTotal))) { leader = nil; tooClose = true }
         } else if !declared, tcpTotal == 0, cands.count >= 2, share(0) < 50 {
             leader = nil; tooClose = true
         }
@@ -1310,7 +1322,7 @@ enum LiveResults {
             if wrongPair, tcpSeats[0].name != byVotes[0].name {
                 leader = nil
                 inDoubt = true
-            } else if tcpSeats[0].pct - 50 < 1 || (wrongPair && fpLead < 10) {
+            } else if tcpSeats[0].pct - 50 < 1 || (wrongPair && wrongPairTooClose(fpLead: fpLead, leader: byVotes[0].party, second: byVotes[1].party, tcpLeaderPct: tcpSeats[0].pct)) {
                 leader = nil
                 tooClose = true
             }
@@ -1439,7 +1451,7 @@ enum LiveResults {
             if wrongPair, tcp[0].name != byVotes[0].name {
                 leader = nil
                 inDoubt = true
-            } else if tcp[0].pct - 50 < 1 || (wrongPair && fpLead < 10) {
+            } else if tcp[0].pct - 50 < 1 || (wrongPair && wrongPairTooClose(fpLead: fpLead, leader: byVotes[0].party, second: byVotes[1].party, tcpLeaderPct: tcp[0].pct)) {
                 // Too close to call: under a point ahead, or a narrow first-preference lead.
                 leader = nil
                 tooClose = true

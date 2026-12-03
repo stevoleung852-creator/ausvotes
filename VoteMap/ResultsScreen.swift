@@ -91,7 +91,7 @@ struct ResultsScreen: View {
                                 Circle().fill(t.party.color).frame(width: 8, height: 8)
                                 Text(t.party.name)
                                 Spacer()
-                                Text("\(t.seats) \(t.seats == 1 ? "seat" : "seats")").monospacedDigit().frame(minWidth: 70, alignment: .trailing)
+                                Text(seatText(t, in: election)).monospacedDigit().frame(minWidth: 70, alignment: .trailing)
                                 Text("\(t.pct, specifier: "%.1f")%").monospacedDigit()
                                     .foregroundStyle(.secondary).frame(width: 56, alignment: .trailing)
                             }
@@ -114,6 +114,16 @@ struct ResultsScreen: View {
                         }
                         Text("Percentages are first-preference vote share.").font(.caption).foregroundStyle(.secondary)
                             .padding(.top, 2)
+                        if election.isProvisional {
+                            Text("Seats are leading until the \(election.seats.first?.commission ?? "electoral commission") declares them. They're called from its count; news sites may call more seats sooner by predicting preferences.")
+                                .font(.caption).foregroundStyle(.secondary)
+                            if let abc = election.abcResultsURL {
+                                Link(destination: abc) {
+                                    Label("Compare with ABC News", systemImage: "arrow.up.right.square").font(.subheadline)
+                                }
+                                .padding(.top, 2)
+                            }
+                        }
                         }
                         .padding(.vertical, 4)
                     }
@@ -213,6 +223,15 @@ struct ResultsScreen: View {
 
     private func regions(_ e: Election) -> [String] {
         Array(Set(e.seats.map(\.region))).sorted()
+    }
+
+    /// "12 seats" after the count; while counting, "12 leading", "12 won" or "5 won · 7 leading".
+    private func seatText(_ t: PartyTotal, in e: Election) -> String {
+        guard e.isProvisional, t.seats > 0 else { return "\(t.seats) \(t.seats == 1 ? "seat" : "seats")" }
+        let won = e.declaredSeats(t.party)
+        if won == 0 { return "\(t.seats) leading" }
+        if won >= t.seats { return "\(t.seats) won" }
+        return "\(won) won · \(t.seats - won) leading"
     }
 
     private func filteredSeats(_ e: Election) -> [Seat] {

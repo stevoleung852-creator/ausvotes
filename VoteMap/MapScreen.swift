@@ -258,6 +258,10 @@ struct MapScreen: View {
                 if colorMode == .winner {
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 12) {
+                            if election.isProvisional, election.declaredSeatCount < election.seats.count {
+                                Text(election.declaredSeatCount == 0 ? "Leading" : "Won + leading")
+                                    .font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                            }
                             ForEach(election.summary.filter { $0.seats > 0 }.sorted { $0.seats > $1.seats }) { t in
                                 HStack(spacing: 4) {
                                     RoundedRectangle(cornerRadius: 2).fill(t.party.color).frame(width: 12, height: 12)
