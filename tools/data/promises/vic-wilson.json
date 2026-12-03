@@ -283,6 +283,29 @@
       },
       "source": "Liberals and Nationals, Our Plan: Lower costs; Parliament of Victoria Hansard, 12 May 2026 (Appropriation (2026-2027) Bill, second reading)",
       "sourceUrl": "https://ourplan.au/lower-costs/"
+    },
+    {
+      "id": "vic-potholes-1m",
+      "title": "Fix one million potholes",
+      "wording": "Will invest $5 billion to repair and rebuild Victoria's roads, eliminate one million potholes (Liberals and Nationals, July 2026)",
+      "made": "2026-07-12",
+      "election": 2026,
+      "deadline": "2030-06-30",
+      "category": "Transport",
+      "measure": {
+        "series": "vicPotholesRepaired",
+        "kind": "cumulative",
+        "start": "2026-06-30",
+        "target": 1000000,
+        "unit": "potholes",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment: $5 billion of road maintenance over four years. Measured as potholes the Department of Transport and Planning repaired on state roads, from its annual report, added up over the four financial years 2026-27 to 2029-30. The first year includes about five months under the previous Labor government (July to November 2026), which had its own target of 500,000 for 2026-27. The department's count covers state roads only, not council roads, and the policy doesn't say how a pothole is counted. For comparison, the department repaired 226,065 (2023-24), 200,552 (2024-25) and 252,929 (2025-26), so one million in four years needs about 250,000 a year."
+      },
+      "source": "Liberals and Nationals, $5 billion to eliminate 1 million potholes",
+      "sourceUrl": "https://vicliberal.org.au/article/2026-07-12-5-billion-to-eliminate-1-million-potholes-and-get-victorias-roads-back-on-track"
     }
   ],
   "series": {
@@ -592,6 +615,29 @@
         [
           "2025-07-01",
           1000000
+        ]
+      ]
+    },
+    "vicPotholesRepaired": {
+      "title": "Potholes repaired on Victorian state roads",
+      "unit": "potholes",
+      "freq": "FY",
+      "decimals": 0,
+      "source": "Department of Transport and Planning Annual Reports 2023-24 to 2025-26",
+      "url": "https://www.vic.gov.au/dtp-annual-report",
+      "notes": "Potholes repaired in each financial year (date = 30 June). 226,065 (2023-24, p.22, https://parliament.vic.gov.au/4aa779/globalassets/tabled-paper-documents/tabled-paper-8692/department-of-transport-and-planning-annual-report-2023-24.pdf); 200,552 (2024-25, p.27, https://www.vic.gov.au/sites/default/files/2025-12/Department-of-Transport-and-Planning-Annual-Report-2024-2025.pdf); 252,929 (2025-26, p.27, https://www.vic.gov.au/sites/default/files/2026-11/Department-of-Transport-and-Planning-Annual-Report-2025-26_1-%281%29.pdf). 2021-22 was 'more than 290,000' (DTP response to the PAEC questionnaire, Nov 2023), left out as it is rounded; no 2022-23 count was found. Part-year counts in media releases are left out: only full-year annual report figures are used.",
+      "points": [
+        [
+          "2024-06-30",
+          226065
+        ],
+        [
+          "2025-06-30",
+          200552
+        ],
+        [
+          "2026-06-30",
+          252929
         ]
       ]
     }
