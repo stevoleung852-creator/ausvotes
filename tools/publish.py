@@ -15,6 +15,11 @@ Historical results and boundaries stay bundled in the app.
                      ACT_LIVE=on / off overrides it.
                      And the WA 2029 count (tools/fetch_wa2029.py), from polls closing (10 Mar 2029);
                      WA_LIVE=on / off overrides it.
+                     And the SA 2030 count (tools/fetch_sa2030.py), from polls closing (16 Mar 2030);
+                     SA_LIVE=on / off overrides it.
+                     The NT has no live count (the NTEC's site refuses automated requests): from a week after
+                     polling day (26 Aug 2028) each run checks Wikipedia's results page (tools/fetch_nt_results.py)
+                     and publishes it once every division has a declared winner. NT_RESULTS=on / off overrides it.
                      The federal count (tools/fetch_aec_live.py) needs no flag either: every run checks whether the
                      AEC tally room has a federal election up, and fetches it until every division is declared.
                      FED_LIVE=off skips the check.
@@ -33,7 +38,7 @@ Historical results and boundaries stay bundled in the app.
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
-Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/qld2028, data-raw/act2028, data-raw/wa2029, data-raw/taslive, data-raw/fedlive and data-raw/tvfy,
+Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/qld2028, data-raw/act2028, data-raw/wa2029, data-raw/sa2030, data-raw/taslive, data-raw/fedlive and data-raw/tvfy,
 so it runs in CI without the large boundary downloads.
 """
 import hashlib
@@ -75,6 +80,26 @@ ACT_FETCH_UNTIL = datetime(2028, 12, 16, tzinfo=timezone.utc)
 # WA 2029 polls close at 6 pm on 10 March 2029 (AWST, UTC+8; no daylight saving).
 WA_POLLS_CLOSE = datetime(2029, 3, 10, 10, 0, tzinfo=timezone.utc)
 WA_FETCH_UNTIL = datetime(2029, 5, 19, tzinfo=timezone.utc)
+
+
+SA_POLLS_CLOSE = datetime(2030, 3, 16, 7, 30, tzinfo=timezone.utc)   # 6 pm ACDT
+SA_FETCH_UNTIL = datetime(2030, 5, 25, tzinfo=timezone.utc)
+
+
+def sa_counting():
+    if bd.SA2030_FINAL.exists() or os.environ.get("SA_LIVE") == "off":
+        return False
+    return os.environ.get("SA_LIVE") == "on" or SA_POLLS_CLOSE <= datetime.now(timezone.utc) < SA_FETCH_UNTIL
+
+
+NT_CHECK_FROM = datetime(2028, 9, 2, tzinfo=timezone.utc)
+NT_CHECK_UNTIL = datetime(2029, 3, 1, tzinfo=timezone.utc)
+
+
+def nt_checking():
+    if bd.NT2028_FINAL.exists() or os.environ.get("NT_RESULTS") == "off":
+        return False
+    return os.environ.get("NT_RESULTS") == "on" or NT_CHECK_FROM <= datetime.now(timezone.utc) < NT_CHECK_UNTIL
 
 
 def wa_counting():
@@ -161,6 +186,14 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_wa2029.py")])
         if r.returncode:
             print("fetch_wa2029.py failed; keeping the previous WA count")
+    if nt_checking():
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nt_results.py")])
+        if r.returncode:
+            print("fetch_nt_results.py failed; trying again next run")
+    if sa_counting():
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_sa2030.py")])
+        if r.returncode:
+            print("fetch_sa2030.py failed; keeping the previous SA count")
     if os.environ.get("FED_LIVE") != "off":
         # Federal: the date isn't fixed, so check the AEC tally room every run (one request while it's empty).
         # Counts already finished (tools/data/live/fed-<year>-final.json) aren't fetched again.
@@ -323,6 +356,39 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"]["wa-2029.json"] = entry
         print(f"wa-2029: {len(doc['seats'])} districts, counted {doc.get('counted')}%, WAEC update {doc.get('updated')}")
+
+    # SA 2030: not in the app bundle either (sa-2030.json).
+    if bd.SA2030_FINAL.exists():
+        doc = json.loads(bd.SA2030_FINAL.read_text())
+    else:
+        prev = json.loads((BUNDLED / "sa-2026.json").read_text())   # same 47 districts and boundaries
+        doc = bd.build_sa2030(prev, geo=prev["boundarySet"])
+        if doc and doc["id"] != "sa-2030":
+            doc = None   # a test download of another year
+        if doc and not doc["provisional"] and len(doc["seats"]) == len(prev["seats"]):
+            bd.SA2030_FINAL.parent.mkdir(parents=True, exist_ok=True)
+            bd.SA2030_FINAL.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+            print("sa-2030: every district declared; saved", bd.SA2030_FINAL.relative_to(ROOT))
+    if doc:
+        entry = write_json("sa-2030.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
+        manifest["files"]["sa-2030.json"] = entry
+        print(f"sa-2030: {len(doc['seats'])} districts, counted {doc.get('counted')}%, ECSA update {doc.get('updated')}")
+
+    # NT 2028: the finished result from Wikipedia (nt-2028.json), until the app bundles it.
+    if bd.NT2028_FINAL.exists():
+        doc = json.loads(bd.NT2028_FINAL.read_text())
+    else:
+        doc = bd.build_nt_results(2028)
+        if doc:
+            bd.NT2028_FINAL.parent.mkdir(parents=True, exist_ok=True)
+            bd.NT2028_FINAL.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+            print("nt-2028: every division has a winner on Wikipedia; saved", bd.NT2028_FINAL.relative_to(ROOT))
+    if doc and not (BUNDLED / "nt-2028.json").exists():
+        entry = write_json("nt-2028.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=False)
+        manifest["files"]["nt-2028.json"] = entry
+        print(f"nt-2028: {len(doc['seats'])} divisions")
 
     # Federal: the AEC count (fed-<year>.json), from the tally room's CSVs once it has a federal election up.
     fed = bd.build_fed_live()

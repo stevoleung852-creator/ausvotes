@@ -16,6 +16,11 @@ struct LiveSource: Sendable {
         case electionsACT(year: Int)
         /// WA Electoral Commission's results API (JSON), with the event found by year in its election list.
         case waec(year: Int)
+        /// Electoral Commission of SA's results API (JSON), with the event found by year in its election list.
+        case ecsa(year: Int)
+        /// No live count the app can read itself: only the data site's copy, once the count is over (NT, whose
+        /// commission's website refuses automated requests).
+        case dataSiteOnly
         /// Tasmanian Electoral Commission: a results page per division, with first preferences and the distribution
         /// of preferences as HTML fragments, for the election's year.
         case tec
@@ -81,6 +86,22 @@ struct LiveSource: Sendable {
                                date: "10 Mar 2029", boundarySet: "wa-sed2025",
                                // 6 pm AWST, 10 March 2029
                                pollsClose: Date(timeIntervalSince1970: 1_867_831_200))),
+        "nt-2028": LiveSource(
+            base: URL(string: "https://ntec.nt.gov.au")!,
+            format: .dataSiteOnly,
+            previousElectionID: "nt-2024",
+            upcoming: Upcoming(jurisdiction: .nt, title: "2028 Northern Territory Territory Election", year: 2028,
+                               date: "26 Aug 2028", boundarySet: "nt-sed2024",
+                               // 6 pm ACST, 26 August 2028. The data site publishes the result after the count.
+                               pollsClose: Date(timeIntervalSince1970: 1_850_891_400))),
+        "sa-2030": LiveSource(
+            base: URL(string: "https://apim-ecsa-production.azure-api.net/results-display")!,
+            format: .ecsa(year: 2030),
+            previousElectionID: "sa-2026",   // same 47 districts and boundaries
+            upcoming: Upcoming(jurisdiction: .sa, title: "2030 South Australian State Election", year: 2030,
+                               date: "16 Mar 2030", boundarySet: "sa-sed2025",
+                               // 6 pm ACDT, 16 March 2030
+                               pollsClose: Date(timeIntervalSince1970: 1_899_876_600))),
     ]
 
     /// The next federal election. Its date isn't fixed, so it has no entry above: it's found by looking for a
@@ -165,6 +186,10 @@ enum LiveResults {
             results = try await fetchECQ(source.base, year: year, previous: prevShare)
         case .waec(let year):
             results = try await fetchWAEC(source.base, year: year, previous: prevShare)
+        case .ecsa(let year):
+            results = try await fetchECSA(source.base, year: year, previous: prevShare)
+        case .dataSiteOnly:
+            throw LiveResultsError.notStarted
         case .electionsACT(let year):
             // Only the data site reads the distribution of preferences (spreadsheets), so an electorate it has
             // already shown with its members elected keeps them.
@@ -491,6 +516,162 @@ enum LiveResults {
             return parseWAECDistrict(name: district, results: results, fullNames: names[code] ?? [:], summary: row,
                                      elected: elected[code], previousShares: previous)
         }
+    }
+
+    // MARK: Electoral Commission of SA (mirrors tools/fetch_sa2030.py and build_data.py build_sa2030)
+
+    private static func fetchECSA(_ base: URL, year: Int, previous: [String: Double]) async throws -> [(Seat, String?)] {
+        let list: String
+        do { list = try await get(base.appending(path: "ElectionDates")) } catch { throw friendly(error) }
+        let events = json(list)["elections"] as? [[String: Any]] ?? []
+        guard let event = events.first(where: {
+            ($0["electionDate"] as? String ?? "").hasPrefix("\(year)") && ($0["electionType"] as? String ?? "").contains("General")
+        }), let date = event["electionDate"] as? String else { throw LiveResultsError.notStarted }
+        // The whole count, about 230 KB compressed (URLSession unzips it).
+        let pages = try await fetchAll([base.appending(path: "HAChange/\(date)/0"), base.appending(path: "HAStatic/\(date)")])
+        let change = json(pages[base.appending(path: "HAChange/\(date)/0")])
+        let stat = json(pages[base.appending(path: "HAStatic/\(date)")])
+        guard let counts = change["districts"] as? [[String: Any]], let districts = stat["districts"] as? [[String: Any]] else {
+            throw LiveResultsError.unavailable
+        }
+        let byName = Dictionary(counts.compactMap { d in (d["districtId"] as? String).map { ($0, d) } }, uniquingKeysWith: { a, _ in a })
+        let updated = ecsaUpdated(change["lastUpdated"] as? String)
+        let seats = districts.compactMap { d -> (Seat, String?)? in
+            guard let name = d["districtName"] as? String, let count = byName[name] else { return nil }
+            return (parseECSADistrict(static: d, change: count, previousShares: previous), updated)
+        }
+        guard seats.contains(where: { $0.0.formal > 0 }) else { throw LiveResultsError.notStarted }
+        return seats
+    }
+
+    /// ECSA's lastUpdated ("2026-03-21T21:42:28.387", Adelaide time) as "Saturday, 21 March 2026 22:12:28" (Sydney).
+    static func ecsaUpdated(_ stamp: String?) -> String? {
+        guard let stamp else { return nil }
+        let parse = DateFormatter()
+        parse.locale = Locale(identifier: "en_US_POSIX")
+        parse.timeZone = TimeZone(identifier: "Australia/Adelaide")
+        parse.dateFormat = "yyyy-MM-dd'T'HH:mm:ss"
+        guard let d = parse.date(from: String(stamp.prefix(19))) else { return nil }
+        let f = DateFormatter(); f.locale = Locale(identifier: "en_AU"); f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+        f.timeZone = TimeZone(identifier: "Australia/Sydney")
+        return f.string(from: d)
+    }
+
+    private static let ecsaParties: [String: (Party, String)] = [
+        "ALP": (.ALP, "Labor"), "LIB": (.LIB, "Liberal"), "GRN": (.GRN, "Greens"), "ONP": (.ONP, "One Nation"),
+        "NAT": (.NAT, "Nationals"), "IND": (.IND, "Independent"), "": (.IND, "Independent"),
+        "AFP": (.OTH, "Australian Family"), "AJP": (.OTH, "Animal Justice"), "FFP": (.OTH, "Family First"),
+        "FGA": (.OTH, "Fair Go for Australians"), "LCP": (.OTH, "Legalise Cannabis"), "RCH": (.OTH, "Real Change SA"),
+        "SAB": (.OTH, "SA-Best"), "UVA": (.OTH, "United Voice Australia"),
+    ]
+
+    static func ecsaParty(id: String, name: String) -> (Party, String) {
+        if let p = ecsaParties[id] { return p }
+        if name.isEmpty || name.lowercased() == "independent" { return (.IND, "Independent") }
+        let clean = name.trimmingCharacters(in: .whitespaces)
+            .replacingOccurrences(of: #"^The\s+|\s+(?:South Australia|SA)\b|\s+Party$"#, with: "", options: .regularExpression)
+            .trimmingCharacters(in: .whitespaces)
+        return (PartyMatcher.party(clean), clean)
+    }
+
+    /// "CASEY, Dan" and "Dan CASEY" -> the same key.
+    static func ecsaKey(_ name: String) -> String {
+        let parts = name.split(separator: ",", maxSplits: 1)
+        let full = parts.count == 2 ? "\(parts[1]) \(parts[0])" : name
+        return full.lowercased().filter { $0.isLetter || $0 == " " }.split(separator: " ").sorted().joined()
+    }
+
+    /// One district: candidates and enrolment (HAStatic), and the count (HAChange): first preferences are polling
+    /// place, declaration and absent votes; the indicative two-candidate count adds up the same way. Once
+    /// preferences are distributed, finalDistribution has the official first preferences, the final pair and who's
+    /// elected. Mirrors build_data.py parse_ecsa_district.
+    static func parseECSADistrict(static info: [String: Any], change: [String: Any], previousShares: [String: Double]) -> Seat {
+        struct Row { let id: Int; let key: String; let name: String; let party: Party; let partyName: String; var votes: Int }
+        func int(_ v: Any?) -> Int { (v as? Int) ?? (v as? Double).map { Int($0) } ?? 0 }
+        let name = info["districtName"] as? String ?? ""
+        var fp: [Int: Int] = [:], tcp: [Int: Int] = [:]
+        var inTCP = Set<Int>()
+        var informal = int(change["informalDeclarationVotes"])
+        for p in change["pollingPlaces"] as? [[String: Any]] ?? [] {
+            informal += int(p["informalVotes"])
+            for c in p["pollingCandidates"] as? [[String: Any]] ?? [] {
+                let id = int(c["candidateId"])
+                fp[id, default: 0] += int(c["formalVotes"])
+                if let t = c["twoCandidatePref"], !(t is NSNull) { inTCP.insert(id); tcp[id, default: 0] += int(t) }
+            }
+        }
+        for c in change["candidates"] as? [[String: Any]] ?? [] {
+            let id = int(c["candidateId"])
+            fp[id, default: 0] += int(c["declarationVotes"])
+            if let t = c["twoCandidatePrefDeclarationVotes"], !(t is NSNull) { inTCP.insert(id); tcp[id, default: 0] += int(t) }
+        }
+        for r in change["absentOrdinary"] as? [[String: Any]] ?? [] {
+            informal += int(r["informalVotes"])
+            for c in r["candidateVotes"] as? [[String: Any]] ?? [] {
+                let id = int(c["candidateId"])
+                fp[id, default: 0] += int(c["votes"])
+                if let t = c["twoCandidatePrefVotes"], !(t is NSNull), inTCP.contains(id) { tcp[id, default: 0] += int(t) }
+            }
+        }
+        var rows = (info["candidates"] as? [[String: Any]] ?? []).map { c -> Row in
+            let (p, pn) = ecsaParty(id: c["partyId"] as? String ?? "", name: c["partyName"] as? String ?? "")
+            let ballot = c["candidateName"] as? String ?? ""
+            return Row(id: int(c["candidateId"]), key: ecsaKey(ballot), name: vecName(ballot), party: p, partyName: pn,
+                       votes: fp[int(c["candidateId"])] ?? 0)
+        }
+        // Once preferences are distributed: the last round's two candidates still in, and who's elected.
+        let rounds = change["finalDistribution"] as? [[String: Any]] ?? []
+        let standing = (rounds.last?["candidateResults"] as? [[String: Any]] ?? [])
+            .filter { ($0["isExcluded"] as? Bool) != true && int($0["progressiveTotal"]) > 0 }
+        func row(_ r: [String: Any]) -> Int? { rows.firstIndex { $0.key == ecsaKey(r["candidateName"] as? String ?? "") } }
+        let elected = standing.first { ($0["isElected"] as? Bool) == true }.flatMap(row).map { rows[$0].id }
+        var pairs: [(Int, Int)]   // (candidate id, votes)
+        if elected != nil {
+            for r in rounds.first?["candidateResults"] as? [[String: Any]] ?? [] {
+                if let i = row(r), let v = r["progressiveTotal"], !(v is NSNull) { rows[i].votes = int(v) }
+            }
+            pairs = standing.compactMap { r in row(r).map { (rows[$0].id, int(r["progressiveTotal"])) } }
+        } else {
+            pairs = rows.filter { inTCP.contains($0.id) }.map { ($0.id, tcp[$0.id] ?? 0) }
+        }
+        rows.sort { $0.votes > $1.votes }
+        pairs.sort { $0.1 > $1.1 }
+        let formal = rows.reduce(0) { $0 + $1.votes }
+        let tcpTotal = pairs.reduce(0) { $0 + $1.1 }
+        let declared = elected != nil
+        var leader: Int? = elected ?? (tcpTotal > 0 ? pairs.first?.0 : rows.first?.id)
+        var inDoubt = false, tooClose = false, wrongPair = false, pending = false
+        let share = { (i: Int) in pct(rows[i].votes, formal) }
+        if !declared, pairs.count == 2, tcpTotal > 0, rows.count >= 2 {
+            wrongPair = Set(pairs.map(\.0)) != Set(rows.prefix(2).map(\.id))
+            if wrongPair, pairs[0].0 != rows[0].id { leader = nil; inDoubt = true }
+            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 5) { leader = nil; tooClose = true }
+        } else if !declared, pairs.count == 2, tcpTotal == 0 {
+            leader = nil; inDoubt = true; pending = true
+        } else if !declared, tcpTotal == 0, rows.count >= 2, share(0) < 50 {
+            leader = nil; tooClose = true
+        }
+        let candidates = rows.map { c -> Candidate in
+            let s = pct(c.votes, formal)
+            let swing = [Party.IND, .OTH].contains(c.party) ? nil
+                : previousShares["\(name)|\(c.party.rawValue)"].map { ((s - $0) * 10).rounded(.toNearestOrEven) / 10 }
+            return Candidate(name: c.name, party: c.party, partyName: c.partyName, votes: c.votes, pct: s, swing: swing,
+                             elected: declared && c.id == leader)
+        }
+        let tcpSeats = pairs.compactMap { p in rows.first { $0.id == p.0 }.map {
+            Candidate(name: $0.name, party: $0.party, partyName: $0.partyName, votes: p.1, pct: pct(p.1, tcpTotal),
+                      swing: nil, elected: nil)
+        } }
+        let winner = rows.first { $0.id == leader }.map { Winner(name: $0.name, party: $0.party, partyName: $0.partyName) }
+        let enrolled = int(info["districtEnrolled"]), total = formal + informal
+        let known = enrolled > 0 && total > 0
+        return Seat(
+            name: name, region: "SA", mapName: name, key: name,
+            candidates: candidates, tcp: tcpSeats, winner: winner, members: nil, formal: formal,
+            margin: tcpSeats.count == 2 && tcpTotal > 0 && !inDoubt && !wrongPair ? ((tcpSeats[0].pct - 50) * 100).rounded() / 100 : nil,
+            counted: known ? (1000 * Double(total) / Double(enrolled)).rounded() / 10 : nil,
+            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil, tcpPending: pending ? true : nil,
+            enrolled: known ? enrolled : nil, totalVotes: known ? total : nil, counter: "ECSA")
     }
 
     private static let waecParties: [String: (Party, String)] = [

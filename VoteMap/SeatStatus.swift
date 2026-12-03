@@ -14,6 +14,7 @@ extension Seat {
         case "ACT": "Elections ACT"
         case "WA": "WAEC"
         case "TAS": "TEC"
+        case "SA": "ECSA"
         default: "electoral commission"
         }
     }

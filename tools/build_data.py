@@ -334,6 +334,35 @@ def build_state(st, year):
     return election_doc(f"{st}-{year}", st, f"{year} {STATE_NAMES[st]} {kind} Election", year, str(year), geo, seats)
 
 
+# ---------------------------------------------------------------- NT 2028 (after the count, from Wikipedia)
+# The NTEC's website refuses automated requests, so there's no live NT count. tools/fetch_nt_results.py saves
+# Wikipedia's results page (data-raw/ntwiki/nt_2028.wikitext) once it exists; it's used when every division has a
+# declared winner, then kept in tools/data/live/nt-2028-final.json.
+NTWIKI_DIR = RAW / "ntwiki"
+NT2028_FINAL = ROOT / "tools" / "data" / "live" / "nt-2028-final.json"
+NT_DIVISIONS = 25
+
+
+def build_nt_results(year=2028, src=None, date="26 Aug 2028"):
+    """The election from its Wikipedia results page, or None until the page has every division's winner."""
+    f = Path(src or NTWIKI_DIR) / f"nt_{year}.wikitext"
+    if not f.exists():
+        return None
+    seen, seats = set(), []
+    for box in election_boxes(f.read_text()):
+        seat = parse_state_seat(box, "nt")
+        if seat and seat["candidates"] and seat["name"] not in seen:
+            seen.add(seat["name"])
+            seats.append(seat)
+    complete = len(seats) == NT_DIVISIONS and all(
+        s.get("winner") and s["formal"] and any(c.get("elected") for c in s["candidates"]) for s in seats)
+    if not complete:
+        return None
+    geo = pick_boundaries("nt", year, [s["name"] for s in seats])
+    doc = election_doc(f"nt-{year}", "nt", f"{year} Northern Territory Territory Election", year, date, geo, seats)
+    return doc
+
+
 # ---------------------------------------------------------------- Victoria 2026 (live VEC pages)
 # Pages saved by tools/fetch_vic2026.py. Results are provisional until each district is declared.
 VIC2026_DIR = RAW / "vic2026"
@@ -1168,6 +1197,173 @@ def build_wa2029(prev_doc, geo=None, src=None):
     doc = election_doc(f"wa-{year}", "wa", f"{year} Western Australian State Election", year, date, geo, seats)
     doc["provisional"] = any(not s["declared"] for s in seats)
     doc["updated"] = waec_updated(stamps)
+    share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(share) / len(share), 1) if share else None
+    return doc
+
+
+# ---------------------------------------------------------------- SA 2030 (live ECSA results API)
+# Files saved by tools/fetch_sa2030.py: event.json (from ElectionDates), HAStatic.json (enrolment and candidates) and
+# HAChange.json (the count). A candidate's first preferences are their polling place votes plus declaration and
+# absent votes; the indicative two-candidate count adds up the same way. Once preferences are distributed,
+# finalDistribution says who's elected and the final two-candidate result.
+SA2030_DIR = RAW / "sa2030"
+SA2030_FINAL = LIVE_DATA / "sa-2030-final.json"
+ECSA_PARTIES = {  # ECSA's party ids -> (key, display name), as the 2026 results name them
+    "ALP": ("ALP", "Labor"), "LIB": ("LIB", "Liberal"), "GRN": ("GRN", "Greens"), "ONP": ("ONP", "One Nation"),
+    "NAT": ("NAT", "Nationals"), "IND": ("IND", "Independent"), "": ("IND", "Independent"),
+    "AFP": ("OTH", "Australian Family"), "AJP": ("OTH", "Animal Justice"), "FFP": ("OTH", "Family First"),
+    "FGA": ("OTH", "Fair Go for Australians"), "LCP": ("OTH", "Legalise Cannabis"), "RCH": ("OTH", "Real Change SA"),
+    "SAB": ("OTH", "SA-Best"), "UVA": ("OTH", "United Voice Australia"),
+}
+
+
+def ecsa_party(pid, name):
+    if (pid or "") in ECSA_PARTIES:
+        return ECSA_PARTIES[pid or ""]
+    if not name or name.lower() == "independent":
+        return "IND", "Independent"
+    clean = re.sub(r"^The\s+|\s+(?:South Australia|SA)\b|\s+Party$", "", name.strip()).strip()
+    return party_key(clean), clean
+
+
+def ecsa_updated(stamp):
+    """ECSA's lastUpdated ('2026-03-21T21:42:28.387', Adelaide time) in Sydney time like the other counts."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    if not stamp:
+        return None
+    when = datetime.fromisoformat(stamp[:19]).replace(tzinfo=ZoneInfo("Australia/Adelaide"))
+    return when.astimezone(ZoneInfo("Australia/Sydney")).strftime("%A, %-d %B %Y %H:%M:%S")
+
+
+def ecsa_key(name):
+    """'CASEY, Dan' and 'Dan CASEY' -> the same key."""
+    sur, _, given = name.partition(",")
+    full = f"{given} {sur}" if given else name
+    return "".join(sorted(re.sub(r"[^a-z ]", "", full.lower()).split()))
+
+
+def parse_ecsa_district(static, change, prev_shares):
+    """One district: its candidates and enrolment (HAStatic) and its count (HAChange). Mirrors
+    LiveResults.parseECSADistrict."""
+    name = static["districtName"]
+    seat = {"name": name, "region": "SA", "mapName": name, "key": name, "winner": None, "counter": "ECSA",
+            "candidates": [], "tcp": []}
+    fp, tcp = defaultdict(int), defaultdict(int)
+    in_tcp, informal = set(), change.get("informalDeclarationVotes") or 0
+    for p in change.get("pollingPlaces") or []:
+        informal += p.get("informalVotes") or 0
+        for c in p.get("pollingCandidates") or []:
+            fp[c["candidateId"]] += c.get("formalVotes") or 0
+            if c.get("twoCandidatePref") is not None:
+                in_tcp.add(c["candidateId"])
+                tcp[c["candidateId"]] += c["twoCandidatePref"] or 0
+    for c in change.get("candidates") or []:
+        fp[c["candidateId"]] += c.get("declarationVotes") or 0
+        if c.get("twoCandidatePrefDeclarationVotes") is not None:
+            in_tcp.add(c["candidateId"])
+            tcp[c["candidateId"]] += c["twoCandidatePrefDeclarationVotes"] or 0
+    for row in change.get("absentOrdinary") or []:
+        informal += row.get("informalVotes") or 0
+        for c in row.get("candidateVotes") or []:
+            fp[c["candidateId"]] += c.get("votes") or 0
+            if c.get("twoCandidatePrefVotes") is not None and c["candidateId"] in in_tcp:
+                tcp[c["candidateId"]] += c["twoCandidatePrefVotes"] or 0
+    by_key = {}
+    for c in static.get("candidates") or []:
+        party, pname = ecsa_party(c.get("partyId"), c.get("partyName"))
+        cand = {"name": _vec_name(c["candidateName"]), "party": party, "partyName": pname,
+                "votes": fp.get(c["candidateId"], 0), "swing": None, "elected": False, "_id": c["candidateId"]}
+        seat["candidates"].append(cand)
+        by_key[ecsa_key(c["candidateName"])] = cand
+    # Once preferences are distributed: the last round's two candidates still in, and who's elected.
+    final = (change.get("finalDistribution") or [])[-1:] or [{}]
+    standing = [r for r in final[0].get("candidateResults") or [] if not r.get("isExcluded") and r.get("progressiveTotal")]
+    winner = next((by_key.get(ecsa_key(r["candidateName"])) for r in standing if r.get("isElected")), None)
+    if winner:
+        # The distribution's first round has the official first preferences (after rechecks), which can differ
+        # by a vote or two from the polling place figures.
+        for r in (change.get("finalDistribution") or [{}])[0].get("candidateResults") or []:
+            c = by_key.get(ecsa_key(r["candidateName"]))
+            if c and r.get("progressiveTotal") is not None:
+                c["votes"] = r["progressiveTotal"]
+        pairs = [(by_key.get(ecsa_key(r["candidateName"])), r["progressiveTotal"]) for r in standing]
+    else:
+        pairs = [(c, tcp[c["_id"]]) for c in seat["candidates"] if c["_id"] in in_tcp]
+    seat["tcp"] = [{k: c[k] for k in ("name", "party", "partyName", "_id")} | {"votes": v, "swing": None}
+                   for c, v in pairs if c]
+    finish_seat(seat)
+    for c in seat["candidates"]:
+        if c["party"] not in ("IND", "OTH") and (name, c["party"]) in prev_shares:
+            c["swing"] = round(c["pct"] - prev_shares[(name, c["party"])], 1)
+    enrolled = static.get("districtEnrolled") or 0
+    total = seat["formal"] + informal
+    if enrolled and total:
+        seat["enrolled"], seat["totalVotes"] = enrolled, total
+        seat["counted"] = round(100 * total / enrolled, 1)
+    declared = winner is not None
+    seat["declared"] = declared
+    tcp_total = sum(c["votes"] for c in seat["tcp"])
+    lead = winner or (seat["tcp"][0] if tcp_total else (seat["candidates"][0] if seat["candidates"] else None))
+    if not declared and len(seat["tcp"]) == 2 and tcp_total and len(seat["candidates"]) >= 2:
+        pair = {c["_id"] for c in seat["tcp"]}
+        top2 = {c["_id"] for c in seat["candidates"][:2]}
+        if pair != top2:
+            seat.pop("margin", None)
+        if pair != top2 and seat["tcp"][0]["_id"] != seat["candidates"][0]["_id"]:
+            lead = None
+            seat["inDoubt"] = True
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+            lead = None
+            seat["tooClose"] = True
+    elif not declared and len(seat["tcp"]) == 2 and not tcp_total:
+        # ECSA has set up its indicative count between a pair and not counted it yet.
+        seat.pop("margin", None)
+        lead = None
+        seat["tcpPending"] = True
+        seat["inDoubt"] = True
+    elif not declared and not tcp_total and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        seat.pop("margin", None)
+        lead = None
+        seat["tooClose"] = True
+    if lead:
+        seat["winner"] = {"name": lead["name"], "party": lead["party"], "partyName": lead["partyName"]}
+        for c in seat["candidates"]:
+            c["elected"] = declared and c["_id"] == lead["_id"]
+    for c in seat["candidates"] + seat["tcp"]:
+        c.pop("_id", None)
+    return seat
+
+
+def build_sa2030(prev_doc, geo=None, src=None):
+    src = Path(src) if src else SA2030_DIR
+    if not (src / "HAChange.json").exists() or not (src / "HAStatic.json").exists():
+        return None
+    change = json.loads((src / "HAChange.json").read_text())
+    static = json.loads((src / "HAStatic.json").read_text())
+    counts = {d["districtId"]: d for d in change.get("districts") or []}
+    prev = {}
+    for s in prev_doc["seats"]:
+        for c in s["candidates"]:
+            prev[(s["name"], c["party"])] = prev.get((s["name"], c["party"]), 0) + c["pct"]
+    seats = []
+    for d in static.get("districts") or []:
+        if d["districtName"] in counts:
+            seat = parse_ecsa_district(d, counts[d["districtName"]], prev)
+            if seat["candidates"]:
+                seats.append(seat)
+    if not seats:
+        return None
+    from datetime import date as _date
+    day = _date.fromisoformat(change.get("electionDate") or static.get("electionDate"))
+    year = day.year
+    geo = geo or pick_boundaries("sa", year, [s["name"] for s in seats])
+    doc = election_doc(f"sa-{year}", "sa", f"{year} South Australian State Election", year,
+                       f"{day.day} {day.strftime('%b %Y')}", geo, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    doc["updated"] = ecsa_updated(change.get("lastUpdated"))
     share = [s["counted"] for s in seats if s.get("counted") is not None]
     doc["counted"] = round(sum(share) / len(share), 1) if share else None
     return doc
@@ -2626,6 +2822,10 @@ def main():
         docs.append(json.loads(ACT2028_FINAL.read_text()))
     if WA2029_FINAL.exists():
         docs.append(json.loads(WA2029_FINAL.read_text()))
+    if SA2030_FINAL.exists():
+        docs.append(json.loads(SA2030_FINAL.read_text()))
+    if NT2028_FINAL.exists():
+        docs.append(json.loads(NT2028_FINAL.read_text()))
     for f in sorted(LIVE_DATA.glob("tas-*-final.json")):   # Tasmania's next election, whenever it's held
         docs.append(json.loads(f.read_text()))
     # Federal live counts once finished (publish.py saves them), unless the election is in FED_EVENTS by then.
