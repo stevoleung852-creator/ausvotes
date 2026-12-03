@@ -909,6 +909,127 @@ def build_fed_live(src=None):
     return doc
 
 
+# ---------------------------------------------------------------- Queensland 2028 (live ECQ JSON)
+# Files saved by tools/fetch_qld2028.py: event.json, electorates.json, status.json, declared_candidates.json and
+# <electorate>__<count>.json (count: preliminary / primary for first preferences, indicative / preference for the
+# two-candidate count). Results are provisional until each electorate is declared.
+QLD2028_DIR = RAW / "qld2028"
+QLD2028_FINAL = LIVE_DATA / "qld-2028-final.json"
+ECQ_NAMES = {"ALP": "Labor", "LNP": "Liberal National", "GRN": "Greens", "ONP": "One Nation",
+             "KAP": "Katter's Australian", "IND": "Independent"}
+
+
+def ecq_party(code, name):
+    """ECQ party code / registered name -> (key, display name)."""
+    key = party_key(code) if code else ("IND" if not name or name.lower() == "independent" else party_key(name))
+    if key in ECQ_NAMES:
+        return key, ECQ_NAMES[key]
+    tidy = re.sub(r"\s*\((?:Queensland|Qld|QLD)\)|\s+Queensland$|\s+Party$", "", code or name or "").strip()
+    return key, tidy or "Independent"
+
+
+def ecq_updated(stamps):
+    """Latest ECQ 'lastUpdated' ('2024-11-13T14:43:03.615625+10:00'), in Sydney time like the other counts."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    when = [datetime.fromisoformat(s) for s in stamps if s]
+    return max(when).astimezone(ZoneInfo("Australia/Sydney")).strftime("%A, %-d %B %Y %H:%M:%S") if when else None
+
+
+def parse_ecq_electorate(name, enrolled, fp, tcp, declared_order, prev_shares):
+    """One electorate from its first-preference count (preliminary or primary) and two-candidate count
+    (indicative or preference). Mirrors LiveResults.parseECQElectorate."""
+    def cand(c, votes):
+        key, pname = ecq_party(c.get("partyCode"), c.get("party"))
+        return {"name": _vec_name(c.get("ballotName") or c.get("candidateName", "")), "party": key, "partyName": pname,
+                "votes": votes, "_order": c.get("ballotOrderNumber") or c.get("candidateBallotOrder")}
+    seat = {"name": name, "region": "QLD", "mapName": name, "key": name, "winner": None,
+            "candidates": [cand(c, c.get("count") or 0) | {"swing": None, "elected": False} for c in fp.get("candidates", [])],
+            "tcp": [cand(c, c.get("count") or 0) | {"swing": None} for c in (tcp or {}).get("candidates", [])]}
+    finish_seat(seat)
+    for c in seat["candidates"]:
+        if c["party"] not in ("IND", "OTH") and (name, c["party"]) in prev_shares:
+            c["swing"] = round(c["pct"] - prev_shares[(name, c["party"])], 1)
+    total = fp.get("totalVotes") or 0
+    seat["counted"] = round(100 * total / enrolled, 1) if enrolled and total else None
+    if enrolled and total:
+        seat["enrolled"], seat["totalVotes"] = enrolled, total
+    declared = declared_order is not None
+    seat["declared"] = declared
+    tcp_total = sum(c["votes"] for c in seat["tcp"])
+    lead = seat["tcp"][0] if tcp_total else (seat["candidates"][0] if seat["candidates"] else None)
+    if not declared and len(seat["tcp"]) == 2 and tcp_total and len(seat["candidates"]) >= 2:
+        pair = {c["_order"] for c in seat["tcp"]}
+        top2 = {c["_order"] for c in seat["candidates"][:2]}
+        if pair != top2:
+            seat.pop("margin", None)
+        if pair != top2 and seat["tcp"][0]["_order"] != seat["candidates"][0]["_order"]:
+            lead = None
+            seat["inDoubt"] = True
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+            lead = None
+            seat["tooClose"] = True
+    elif not declared and not tcp_total and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        seat.pop("margin", None)
+        lead = None
+        seat["tooClose"] = True
+    if declared:
+        lead = next((c for c in seat["candidates"] if c["_order"] == declared_order), lead)
+    if lead:
+        seat["winner"] = {"name": lead["name"], "party": lead["party"], "partyName": lead["partyName"]}
+        for c in seat["candidates"]:
+            c["elected"] = declared and c["_order"] == lead["_order"]
+    for c in seat["candidates"] + seat["tcp"]:
+        c.pop("_order", None)
+    return seat
+
+
+def build_qld2028(prev_doc, geo=None, src=None):
+    src = Path(src) if src else QLD2028_DIR
+    if not (src / "electorates.json").exists():
+        return None
+    event = json.loads((src / "event.json").read_text()) if (src / "event.json").exists() else {}
+    read = lambda f: json.loads((src / f).read_text()) if (src / f).exists() else {}
+    electorates = [e for e in read("electorates.json").get("electorates", []) if e.get("contestType") == "State"]
+    declared = {d["electorateStub"]: d.get("declaredCandidateBallotOrder")
+                for d in read("declared_candidates.json").get("declaredCandidates", []) if d.get("contest") == "state"}
+    prev = {}
+    for s in prev_doc["seats"]:
+        for c in s["candidates"]:
+            prev[(s["name"], c["party"])] = prev.get((s["name"], c["party"]), 0) + c["pct"]
+    seats, stamps = [], []
+    for e in electorates:
+        el = e["stub"]
+        primary, prelim = read(f"{el}__primary.json"), read(f"{el}__preliminary.json")
+        tcp = read(f"{el}__preference.json") or read(f"{el}__indicative.json")
+        # The official recount, once it has caught up with election night's count (it removes votes counted twice,
+        # so it can end a little below it) or preferences are being distributed.
+        if primary.get("candidates") and (not prelim.get("candidates") or tcp.get("preferenceDistributionDetails")
+                                          or (primary.get("totalVotes") or 0) >= 0.99 * (prelim.get("totalVotes") or 0)):
+            fp = primary
+        elif prelim.get("candidates"):
+            fp = prelim
+        else:
+            continue
+        seat = parse_ecq_electorate(e["electorateName"], e.get("enrolment"), fp, tcp, declared.get(el), prev)
+        if seat["candidates"]:
+            seats.append(seat)
+            stamps += [fp.get("lastUpdated"), (tcp or {}).get("lastUpdated")]
+    if not seats:
+        return None
+    year = event.get("electionDate3") or 2028
+    date = (f"{event['electionDate1']} {event['electionDate2'][:3]} {year}" if event.get("electionDate1")
+            else "28 Oct 2028")
+    geo = geo or pick_boundaries("qld", year, [s["name"] for s in seats])
+    doc = election_doc(f"qld-{year}", "qld", f"{year} Queensland State Election", year, date, geo, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    doc["updated"] = ecq_updated(stamps)
+    share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(share) / len(share), 1) if share else None
+    return doc
+
+
 # ---------------------------------------------------------------- They Vote For You (federal voting records)
 TVFY_DIR = RAW / "tvfy"
 TVFY_PARTY = {  # TVFY's party names -> our keys (others fall back to party_key / OTH)
@@ -2044,6 +2165,8 @@ def main():
     # NSW 2027: the finished count once publish.py has saved it (until then the data site serves the live count).
     if NSW2027_FINAL.exists():
         docs.append(json.loads(NSW2027_FINAL.read_text()))
+    if QLD2028_FINAL.exists():
+        docs.append(json.loads(QLD2028_FINAL.read_text()))
     # Federal live counts once finished (publish.py saves them), unless the election is in FED_EVENTS by then.
     for f in sorted(LIVE_DATA.glob("fed-*-final.json")):
         doc = json.loads(f.read_text())

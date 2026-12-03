@@ -9,6 +9,8 @@ Historical results and boundaries stay bundled in the app.
   --fetch-live       re-download live counts first (tools/fetch_vic2026.py)
                      The NSW 2027 count (tools/fetch_nsw2027.py) needs no flag: it fetches itself from polls closing
                      (13 Mar 2027) until every district is declared. NSW_LIVE=on / off overrides that.
+                     The Queensland 2028 count (tools/fetch_qld2028.py) works the same way, from polls closing
+                     (28 Oct 2028); QLD_LIVE=on / off overrides it.
                      The federal count (tools/fetch_aec_live.py) needs no flag either: every run checks whether the
                      AEC tally room has a federal election up, and fetches it until every division is declared.
                      FED_LIVE=off skips the check.
@@ -24,7 +26,7 @@ Historical results and boundaries stay bundled in the app.
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
-Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/fedlive and data-raw/tvfy,
+Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/qld2028, data-raw/fedlive and data-raw/tvfy,
 so it runs in CI without the large boundary downloads.
 """
 import hashlib
@@ -51,6 +53,17 @@ LIVE = {"vic-2026": ("fetch_vic2026.py", "vic-2022")}
 # (publish.py then saves the result and stops), or 10 weeks at most.
 NSW_POLLS_CLOSE = datetime(2027, 3, 13, 7, 0, tzinfo=timezone.utc)
 NSW_FETCH_UNTIL = datetime(2027, 5, 22, tzinfo=timezone.utc)
+
+
+# Queensland 2028 polls close at 6 pm on 28 October 2028 (AEST, UTC+10; no daylight saving). Same as NSW.
+QLD_POLLS_CLOSE = datetime(2028, 10, 28, 8, 0, tzinfo=timezone.utc)
+QLD_FETCH_UNTIL = datetime(2029, 1, 6, tzinfo=timezone.utc)
+
+
+def qld_counting():
+    if bd.QLD2028_FINAL.exists() or os.environ.get("QLD_LIVE") == "off":
+        return False
+    return os.environ.get("QLD_LIVE") == "on" or QLD_POLLS_CLOSE <= datetime.now(timezone.utc) < QLD_FETCH_UNTIL
 
 
 def nsw_counting():
@@ -107,6 +120,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw2027.py")])
         if r.returncode:
             print("fetch_nsw2027.py failed; keeping the previous NSW pages")
+    if qld_counting():
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_qld2028.py")])
+        if r.returncode:
+            print("fetch_qld2028.py failed; keeping the previous Queensland counts")
     if os.environ.get("FED_LIVE") != "off":
         # Federal: the date isn't fixed, so check the AEC tally room every run (one request while it's empty).
         # Counts already finished (tools/data/live/fed-<year>-final.json) aren't fetched again.
@@ -207,6 +224,24 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"]["nsw-2027.json"] = entry
         print(f"nsw-2027: {len(doc['seats'])} districts, counted {doc.get('counted')}%, NSWEC update {doc.get('updated')}")
+
+    # Queensland 2028: not in the app bundle, so the app picks it up from here (qld-2028.json) once counting starts.
+    if bd.QLD2028_FINAL.exists():
+        doc = json.loads(bd.QLD2028_FINAL.read_text())
+    else:
+        prev = json.loads((BUNDLED / "qld-2024.json").read_text())   # same 93 electorates and boundaries
+        doc = bd.build_qld2028(prev, geo=prev["boundarySet"])
+        if doc and doc["id"] != "qld-2028":
+            doc = None   # a test download of another year
+        if doc and not doc["provisional"] and len(doc["seats"]) == len(prev["seats"]):
+            bd.QLD2028_FINAL.parent.mkdir(parents=True, exist_ok=True)
+            bd.QLD2028_FINAL.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+            print("qld-2028: every electorate declared; saved", bd.QLD2028_FINAL.relative_to(ROOT))
+    if doc:
+        entry = write_json("qld-2028.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
+        manifest["files"]["qld-2028.json"] = entry
+        print(f"qld-2028: {len(doc['seats'])} electorates, counted {doc.get('counted')}%, ECQ update {doc.get('updated')}")
 
     # Federal: the AEC count (fed-<year>.json), from the tally room's CSVs once it has a federal election up.
     fed = bd.build_fed_live()

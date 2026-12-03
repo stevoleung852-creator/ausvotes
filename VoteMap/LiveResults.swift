@@ -10,6 +10,8 @@ struct LiveSource: Sendable {
         case nswec(event: String)
         /// Australian Electoral Commission's tally room: CSV downloads for whichever event it has up.
         case aec
+        /// Electoral Commission of Queensland: static JSON, with the event found by year in its election list.
+        case ecq(year: Int)
     }
 
     let base: URL
@@ -48,6 +50,14 @@ struct LiveSource: Sendable {
                                date: "13 Mar 2027", boundarySet: "nsw-sed2022",
                                // 6 pm AEDT, 13 March 2027
                                pollsClose: Date(timeIntervalSince1970: 1_804_921_200))),
+        "qld-2028": LiveSource(
+            base: URL(string: "https://resultsdata.elections.qld.gov.au")!,
+            format: .ecq(year: 2028),
+            previousElectionID: "qld-2024",   // same 93 electorates and boundaries
+            upcoming: Upcoming(jurisdiction: .qld, title: "2028 Queensland State Election", year: 2028,
+                               date: "28 Oct 2028", boundarySet: "qld-sed2024",
+                               // 6 pm AEST, 28 October 2028
+                               pollsClose: Date(timeIntervalSince1970: 1_856_332_800))),
     ]
 
     /// The next federal election. Its date isn't fixed, so it has no entry above: it's found by looking for a
@@ -108,6 +118,8 @@ enum LiveResults {
             results = try await fetchVEC(source.base, indexPath: indexPath, prefix: prefix, previous: prevShare)
         case .nswec(let event):
             results = try await fetchNSWEC(source.base, event: event, previous: prevShare)
+        case .ecq(let year):
+            results = try await fetchECQ(source.base, year: year, previous: prevShare)
         case .aec:
             guard let count = try await fetchAEC(source.base) else { throw LiveResultsError.notStarted }
             results = count.seats.map { ($0, count.updated) }
@@ -330,6 +342,135 @@ enum LiveResults {
         let header = lines[1]
         let rows = lines.dropFirst(2).filter { $0.count == header.count }.map { Dictionary(zip(header, $0), uniquingKeysWith: { a, _ in a }) }
         return (title.trimmingCharacters(in: .whitespacesAndNewlines), rows)
+    }
+
+    // MARK: Electoral Commission of Queensland (mirrors tools/fetch_qld2028.py and build_data.py build_qld2028)
+
+    private static func json(_ s: String?) -> [String: Any] {
+        guard let d = s?.data(using: .utf8), let o = try? JSONSerialization.jsonObject(with: d) as? [String: Any] else { return [:] }
+        return o
+    }
+
+    private static func fetchECQ(_ base: URL, year: Int, previous: [String: Double]) async throws -> [(Seat, String?)] {
+        let list: String
+        do { list = try await get(base.appending(path: "elections.json")) } catch { throw friendly(error) }
+        let events = json(list)["elections"] as? [[String: Any]] ?? []
+        guard let event = events.first(where: { $0["electionType"] as? String == "State General" && $0["electionDate3"] as? Int == year }),
+              let stub = event["stub"] as? String else { throw LiveResultsError.notStarted }
+        if let opens = (event["resultsOpenDatetime"] as? String).flatMap({ ISO8601DateFormatter.withFractions.date(from: $0) ?? ISO8601DateFormatter().date(from: $0) }),
+           opens > .now { throw LiveResultsError.notStarted }
+        func file(_ name: String) -> URL { base.appending(path: "\(stub)-\(name).json") }
+        let lists = try await fetchAll([file("electorates"), file("status"), file("declared_candidates")])
+        let electorates = (json(lists[file("electorates")])["electorates"] as? [[String: Any]] ?? [])
+            .filter { $0["contestType"] as? String == "State" }
+        guard !electorates.isEmpty else { throw LiveResultsError.noDistricts }
+        var progress: [String: [Double]] = [:]
+        for s in json(lists[file("status")])["countStatuses"] as? [[String: Any]] ?? [] {
+            guard let el = s["electorateStub"] as? String else { continue }
+            progress[el] = (1...4).map { (s["countround\($0)Percentage"] as? Double) ?? 0 }
+        }
+        var declared: [String: Int] = [:]
+        for d in json(lists[file("declared_candidates")])["declaredCandidates"] as? [[String: Any]] ?? []
+        where d["contest"] as? String == "state" {
+            if let el = d["electorateStub"] as? String, let o = d["declaredCandidateBallotOrder"] as? Int { declared[el] = o }
+        }
+        // Per electorate, only the latest of each kind of count (see fetch_qld2028.py).
+        var urls: [URL] = []
+        for e in electorates {
+            guard let el = e["stub"] as? String else { continue }
+            let p = progress[el] ?? [1, 1, 0, 0]
+            urls.append(file("\(p[2] > 0 && (p[2] >= p[0] - 1 || p[3] > 0) ? "primary" : "preliminary")-count-district-\(el)"))
+            if p[3] > 0 { urls.append(file("preference-count-district-\(el)")) }
+            else if p[1] > 0 { urls.append(file("indicative-count-district-\(el)")) }
+        }
+        let pages = try await fetchAll(urls)
+        return electorates.compactMap { e in
+            guard let el = e["stub"] as? String, let name = e["electorateName"] as? String else { return nil }
+            func count(_ c: String) -> [String: Any] { json(pages[file("\(c)-count-district-\(el)")]) }
+            let primary = count("primary"), prelim = count("preliminary")
+            let tcp = count("preference").isEmpty ? count("indicative") : count("preference")
+            func total(_ d: [String: Any]) -> Int { d["totalVotes"] as? Int ?? 0 }
+            let hasCands = { (d: [String: Any]) in !((d["candidates"] as? [Any]) ?? []).isEmpty }
+            let fp: [String: Any]
+            if hasCands(primary), !hasCands(prelim) || tcp["preferenceDistributionDetails"] != nil
+                || Double(total(primary)) >= 0.99 * Double(total(prelim)) { fp = primary }
+            else if hasCands(prelim) { fp = prelim }
+            else { return nil }
+            return parseECQElectorate(name: name, enrolled: e["enrolment"] as? Int, firstPreferences: fp, tcp: tcp,
+                                      declaredOrder: declared[el], previousShares: previous)
+        }
+    }
+
+    private static let ecqNames: [Party: String] = [.ALP: "Labor", .LNP: "Liberal National", .GRN: "Greens", .ONP: "One Nation",
+                                                    .KAP: "Katter's Australian", .IND: "Independent"]
+
+    /// ECQ party code / registered name -> party and display name (mirrors build_data.ecq_party).
+    static func ecqParty(code: String, name: String) -> (Party, String) {
+        let party: Party = !code.isEmpty ? PartyMatcher.party(code)
+            : (name.isEmpty || name.lowercased() == "independent" ? .IND : PartyMatcher.party(name))
+        if let n = ecqNames[party] { return (party, n) }
+        let tidy = (code.isEmpty ? name : code)
+            .replacingOccurrences(of: #"\s*\((?:Queensland|Qld|QLD)\)|\s+Queensland$|\s+Party$"#, with: "", options: .regularExpression)
+            .trimmingCharacters(in: .whitespaces)
+        return (party, tidy.isEmpty ? "Independent" : tidy)
+    }
+
+    /// One electorate (mirrors build_data.parse_ecq_electorate).
+    static func parseECQElectorate(name: String, enrolled: Int?, firstPreferences fp: [String: Any], tcp: [String: Any],
+                                   declaredOrder: Int?, previousShares: [String: Double]) -> (Seat, String?)? {
+        struct Row { let order: Int; let name: String; let party: Party; let partyName: String; let votes: Int }
+        func rows(_ d: [String: Any]) -> [Row] {
+            (d["candidates"] as? [[String: Any]] ?? []).map { c in
+                let (p, pn) = ecqParty(code: c["partyCode"] as? String ?? "", name: c["party"] as? String ?? "")
+                return Row(order: c["ballotOrderNumber"] as? Int ?? -1, name: vecName(c["ballotName"] as? String ?? ""),
+                           party: p, partyName: pn, votes: c["count"] as? Int ?? 0)
+            }.sorted { $0.votes > $1.votes }
+        }
+        let cands = rows(fp), pairs = rows(tcp)
+        guard !cands.isEmpty else { return nil }
+        let formal = cands.reduce(0) { $0 + $1.votes }
+        let tcpTotal = pairs.reduce(0) { $0 + $1.votes }
+        let declared = declaredOrder != nil
+        var leader: Int? = tcpTotal > 0 ? pairs.first?.order : cands.first?.order
+        var inDoubt = false, tooClose = false, wrongPair = false
+        let share = { (i: Int) in pct(cands[i].votes, formal) }
+        if !declared, pairs.count == 2, tcpTotal > 0, cands.count >= 2 {
+            wrongPair = Set(pairs.map(\.order)) != Set(cands.prefix(2).map(\.order))
+            if wrongPair, pairs[0].order != cands[0].order { leader = nil; inDoubt = true }
+            else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 5) { leader = nil; tooClose = true }
+        } else if !declared, tcpTotal == 0, cands.count >= 2, share(0) < 50 {
+            leader = nil; tooClose = true
+        }
+        if let declaredOrder { leader = declaredOrder }
+        let candidates = cands.map { c -> Candidate in
+            let s = pct(c.votes, formal)
+            let swing = [Party.IND, .OTH].contains(c.party) ? nil
+                : previousShares["\(name)|\(c.party.rawValue)"].map { ((s - $0) * 10).rounded(.toNearestOrEven) / 10 }
+            return Candidate(name: c.name, party: c.party, partyName: c.partyName, votes: c.votes, pct: s, swing: swing,
+                             elected: declared && c.order == leader)
+        }
+        let tcpSeats = pairs.map {
+            Candidate(name: $0.name, party: $0.party, partyName: $0.partyName, votes: $0.votes, pct: pct($0.votes, tcpTotal),
+                      swing: nil, elected: nil)
+        }
+        let winner = cands.first { $0.order == leader }.map { Winner(name: $0.name, party: $0.party, partyName: $0.partyName) }
+        let total = fp["totalVotes"] as? Int ?? 0
+        let e = enrolled ?? 0
+        let seat = Seat(
+            name: name, region: "QLD", mapName: name, key: name,
+            candidates: candidates, tcp: tcpSeats, winner: winner, members: nil, formal: formal,
+            margin: tcpSeats.count == 2 && tcpTotal > 0 && !inDoubt && !wrongPair ? ((tcpSeats[0].pct - 50) * 100).rounded() / 100 : nil,
+            counted: e > 0 && total > 0 ? (1000 * Double(total) / Double(e)).rounded() / 10 : nil,
+            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil, tcpPending: nil,
+            enrolled: e > 0 && total > 0 ? e : nil, totalVotes: e > 0 && total > 0 ? total : nil)
+        let stamps = [fp["lastUpdated"], tcp["lastUpdated"]].compactMap { $0 as? String }
+            .compactMap { ISO8601DateFormatter.withFractions.date(from: $0) ?? ISO8601DateFormatter().date(from: $0) }
+        let updated = stamps.max().map { d -> String in
+            let f = DateFormatter(); f.locale = Locale(identifier: "en_AU"); f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+            f.timeZone = TimeZone(identifier: "Australia/Sydney")
+            return f.string(from: d)
+        }
+        return (seat, updated)
     }
 
     // MARK: NSW Electoral Commission (mirrors tools/fetch_nsw2027.py and build_data.py parse_nswec_district)
@@ -829,4 +970,13 @@ enum NSWParty {
         name = name.trimmingCharacters(in: .whitespaces)
         return (PartyMatcher.party(name), name.isEmpty ? "Independent" : name)
     }
+}
+
+extension ISO8601DateFormatter {
+    /// "2024-11-13T14:43:03.615625+10:00" (the ECQ's timestamps, with fractional seconds).
+    nonisolated(unsafe) static let withFractions: ISO8601DateFormatter = {
+        let f = ISO8601DateFormatter()
+        f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        return f
+    }()
 }

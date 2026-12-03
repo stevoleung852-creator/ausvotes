@@ -10,6 +10,7 @@ extension Seat {
         switch region?.uppercased() {
         case "NSW": "NSWEC"
         case "VIC": "VEC"
+        case "QLD": "ECQ"
         default: "electoral commission"
         }
     }
