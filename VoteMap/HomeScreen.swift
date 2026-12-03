@@ -144,6 +144,8 @@ struct HomeScreen: View {
     @State private var openParliament: Jurisdiction?
     @State private var customizing = false
     @State private var path: [AppModule] = []
+    /// Searching federal MPs and senators by name or electorate.
+    @State private var memberSearch = ""
 
     private var visible: [AppModule] { HomeLayout.visible(order: tileOrder, hidden: hiddenTiles) }
     /// Two tiles across on iPhone; three or more when there's room (iPhone Duo open, iPad).
@@ -194,6 +196,12 @@ struct HomeScreen: View {
                 .padding()
             }
             .background(Color(.systemGroupedBackground))
+            .overlay {
+                if !memberSearch.trimmingCharacters(in: .whitespaces).isEmpty {
+                    MemberSearchResults(search: memberSearch)
+                }
+            }
+            .searchable(text: $memberSearch, prompt: "Search MPs and senators")
             .navigationTitle("AusVotes")
             .navigationDestination(for: AppModule.self) { $0.screen(embedded: true) }
             .sheet(isPresented: $customizing) {

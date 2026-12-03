@@ -75,6 +75,9 @@ struct MapScreen: View {
     @AppStorage("map.panelShare") private var panelShare = 0.5
     /// The share while the divider is being dragged.
     @State private var dragShare: Double?
+    /// Finding an electorate by name.
+    @State private var search = ""
+    @State private var searching = false
 
     private var election: Election? { app.electionID(in: store).flatMap(store.election) }
 
@@ -162,6 +165,21 @@ struct MapScreen: View {
                     placesMenu
                 }
             }
+            .searchable(text: $search, isPresented: $searching, prompt: "Search \(app.jurisdiction.seatWord)s")
+            .searchSuggestions {
+                if let election {
+                    if matches(election).isEmpty, !search.trimmingCharacters(in: .whitespaces).isEmpty {
+                        Text("No \(app.jurisdiction.seatWord)s match “\(search)”.").foregroundStyle(.secondary)
+                    }
+                    ForEach(matches(election)) { seat in
+                        Button { pick(seat, in: election) } label: { SeatRow(seat: seat) }
+                            .buttonStyle(.plain)
+                    }
+                }
+            }
+            .onSubmit(of: .search) {
+                if let election, let first = matches(election).first { pick(first, in: election) }
+            }
             .sheet(item: Binding(get: { sizeClass == .regular ? nil : selectedSeat },
                                  set: { selectedSeat = $0 })) { seat in
                 if let election {
@@ -179,6 +197,36 @@ struct MapScreen: View {
                 camera = .region(Self.region(places(for: app.jurisdiction)[0]))
             }
         }
+    }
+
+    /// Electorates whose name matches the search, names that start with it first.
+    private func matches(_ election: Election) -> [Seat] {
+        let q = search.trimmingCharacters(in: .whitespaces)
+        guard !q.isEmpty else { return [] }
+        return election.seats
+            .filter { $0.name.localizedStandardContains(q) }
+            .sorted { a, b in
+                let ap = a.name.lowercased().hasPrefix(q.lowercased()), bp = b.name.lowercased().hasPrefix(q.lowercased())
+                if ap != bp { return ap }
+                return a.name.localizedStandardCompare(b.name) == .orderedAscending
+            }
+    }
+
+    /// Opens a searched-for electorate: zooms the map to it and shows its details.
+    private func pick(_ seat: Seat, in election: Election) {
+        searching = false
+        search = ""
+        if let shape = store.shapes(election.boundarySet).first(where: { $0.name == seat.mapName }) {
+            let rect = shape.polygons.reduce(MKMapRect.null) { $0.union($1.boundingMapRect) }
+            // Pad it so the whole electorate shows with some of its neighbours around it.
+            let pad = max(rect.size.width, rect.size.height) * 0.35
+            var view = rect.insetBy(dx: -pad, dy: -pad)
+            // On narrow screens the details sheet covers the lower two-thirds of the map, so keep the electorate
+            // in the top third.
+            if sizeClass != .regular { view.size.height *= 3 }
+            withAnimation { camera = .rect(view) }
+        }
+        selectedSeat = seat
     }
 
     /// Electorate details beside the map on wide screens.

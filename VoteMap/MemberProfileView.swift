@@ -358,3 +358,58 @@ private struct SeatSummary: View {
         .padding(.vertical, 2)
     }
 }
+
+/// Home search results: current federal MPs and senators whose name, electorate or state matches.
+struct MemberSearchResults: View {
+    @Environment(DataStore.self) private var store
+    let search: String
+
+    private func matches(_ data: PolicyData) -> [PolicyPerson] {
+        let q = search.trimmingCharacters(in: .whitespaces)
+        return data.people
+            .filter { $0.name.localizedStandardContains(q) || $0.electorate.localizedStandardContains(q) }
+            // Names first (searching "Watson" finds Senator Watson before the Member for Watson), then House before Senate.
+            .sorted { a, b in
+                let an = a.name.localizedStandardContains(q), bn = b.name.localizedStandardContains(q)
+                if an != bn { return an }
+                if a.house != b.house { return a.house != "senate" }
+                return a.name.localizedStandardCompare(b.name) == .orderedAscending
+            }
+    }
+
+    var body: some View {
+        List {
+            if let data = store.policyData {
+                let found = matches(data)
+                Section {
+                    if found.isEmpty {
+                        Text("No current MP or senator matches “\(search)”.").foregroundStyle(.secondary)
+                    }
+                    ForEach(Array(found.enumerated()), id: \.offset) { _, person in
+                        NavigationLink { MemberProfileView(person: person) } label: {
+                            HStack(spacing: 12) {
+                                MemberAvatar(name: person.name, party: person.party)
+                                VStack(alignment: .leading, spacing: 1) {
+                                    Text(person.name).font(.subheadline)
+                                    Text("\(person.house == "senate" ? "Senator for" : "Member for") \(person.electorate) · \(person.party.shortName)")
+                                        .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                                }
+                            }
+                            .accessibilityElement(children: .combine)
+                        }
+                    }
+                } header: {
+                    Text(found.isEmpty ? "Federal MPs and senators"
+                                       : "\(found.count) federal \(found.count == 1 ? "member" : "members") matching “\(search)”")
+                } footer: {
+                    Text("Current members of the House of Representatives and the Senate.")
+                }
+            } else if !store.policiesLoaded {
+                ProgressView("Loading members…").frame(maxWidth: .infinity)
+            } else {
+                Text("Member list isn't available.").foregroundStyle(.secondary)
+            }
+        }
+        .listStyle(.insetGrouped)
+    }
+}
