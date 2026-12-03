@@ -306,6 +306,29 @@
       },
       "source": "Liberals and Nationals, $5 billion to eliminate 1 million potholes",
       "sourceUrl": "https://vicliberal.org.au/article/2026-07-12-5-billion-to-eliminate-1-million-potholes-and-get-victorias-roads-back-on-track"
+    },
+    {
+      "id": "vic-roads-5bn",
+      "title": "$5 billion for road maintenance over four years",
+      "wording": "Invest $5 billion in road maintenance over four years, a 25 per cent increase on current spending (Liberals and Nationals, July 2026)",
+      "made": "2026-07-12",
+      "election": 2026,
+      "deadline": "2031-06-30",
+      "category": "Transport",
+      "measure": {
+        "series": "vicRoadMaintenanceSpend",
+        "kind": "cumulative",
+        "start": "2027-06-30",
+        "target": 5,
+        "unit": "$bn",
+        "direction": "atLeast",
+        "scale": 1,
+        "base": null,
+        "field": null,
+        "note": "2026 election commitment. Measured with the budget papers' figure for road maintenance output and asset (capital) spending, the measure the promise's '25 per cent increase on current spending' matches ($5 billion over four years is $1.25 billion a year, against $1.04 billion budgeted for 2026-27). The four years are read as the government's first four budgets, 2027-28 to 2030-31; 2026-27 was set by Labor's May 2026 budget and isn't counted. These are the amounts expected at budget time, not audited actuals: no official actual for operating plus capital road maintenance is published each year. The operating part alone (the Road Asset Management output cost in the transport department's annual report) was $731.8 million in 2025-26."
+      },
+      "source": "Liberals and Nationals, $5 billion to eliminate 1 million potholes",
+      "sourceUrl": "https://vicliberal.org.au/article/2026-07-12-5-billion-to-eliminate-1-million-potholes-and-get-victorias-roads-back-on-track"
     }
   ],
   "series": {
@@ -638,6 +661,33 @@
         [
           "2026-06-30",
           252929
+        ]
+      ]
+    },
+    "vicRoadMaintenanceSpend": {
+      "title": "Victorian road maintenance spending (budgeted, operating plus capital)",
+      "unit": "$bn",
+      "freq": "FY",
+      "decimals": 2,
+      "source": "Victorian Budget Paper No. 3 (Service Delivery) and Department Performance Statement, Road Asset Management output notes",
+      "url": "https://s3.ap-southeast-2.amazonaws.com/vicbudgetfiles2026.27vicbudget/2026-27+State+Budget+-+Department+Performance+Statement.pdf",
+      "notes": "Expected road maintenance output and asset expenditure for each financial year, as stated in that year's budget (date = 30 June). $770m (2023-24, BP3 2023-24 p.310); $964m (2024-25, BP3 2024-25 p.172, including flood-related works); $976m (2025-26, BP3 2025-26 p.183, https://www.parliament.vic.gov.au/49b0b8/globalassets/tabled-paper-documents/tabled-paper-9193/2025-26-bp3---service-delivery.pdf); $1.041bn (2026-27, Department Performance Statement 2026-27 p.133, URL above: 'The total Road Asset Management investment including capital is $1.041 billion'). Budget-time figures, not actuals. For comparison, the Parliamentary Budget Office's estimate of actual output plus asset spending was $958m (2020-21), $731m (2021-22), $938m (2022-23) and $863m (2023-24) (https://static.pbo.vic.gov.au/files/PBO_Victorian-road-network-maintenance-and-repair_PUBLIC.pdf, Figure 16).",
+      "points": [
+        [
+          "2024-06-30",
+          0.77
+        ],
+        [
+          "2025-06-30",
+          0.964
+        ],
+        [
+          "2026-06-30",
+          0.976
+        ],
+        [
+          "2027-06-30",
+          1.041
         ]
       ]
     }
