@@ -14,6 +14,8 @@ struct LiveSource: Sendable {
         case ecq(year: Int)
         /// Elections ACT's results site: one page with every electorate's first preferences, for the year's election.
         case electionsACT(year: Int)
+        /// WA Electoral Commission's results API (JSON), with the event found by year in its election list.
+        case waec(year: Int)
     }
 
     let base: URL
@@ -68,6 +70,14 @@ struct LiveSource: Sendable {
                                date: "21 Oct 2028", boundarySet: "act-sed2024",
                                // 6 pm AEDT, 21 October 2028
                                pollsClose: Date(timeIntervalSince1970: 1_855_724_400))),
+        "wa-2029": LiveSource(
+            base: URL(string: "https://eis.waec.wa.gov.au/api")!,
+            format: .waec(year: 2029),
+            previousElectionID: "wa-2025",   // same 59 districts and boundaries
+            upcoming: Upcoming(jurisdiction: .wa, title: "2029 Western Australian State Election", year: 2029,
+                               date: "10 Mar 2029", boundarySet: "wa-sed2025",
+                               // 6 pm AWST, 10 March 2029
+                               pollsClose: Date(timeIntervalSince1970: 1_867_831_200))),
     ]
 
     /// The next federal election. Its date isn't fixed, so it has no entry above: it's found by looking for a
@@ -130,6 +140,8 @@ enum LiveResults {
             results = try await fetchNSWEC(source.base, event: event, previous: prevShare)
         case .ecq(let year):
             results = try await fetchECQ(source.base, year: year, previous: prevShare)
+        case .waec(let year):
+            results = try await fetchWAEC(source.base, year: year, previous: prevShare)
         case .electionsACT(let year):
             // Only the data site reads the distribution of preferences (spreadsheets), so an electorate it has
             // already shown with its members elected keeps them.
@@ -414,6 +426,140 @@ enum LiveResults {
             return parseECQElectorate(name: name, enrolled: e["enrolment"] as? Int, firstPreferences: fp, tcp: tcp,
                                       declaredOrder: declared[el], previousShares: previous)
         }
+    }
+
+    // MARK: WA Electoral Commission (mirrors tools/fetch_wa2029.py and build_data.py build_wa2029)
+
+    private static func fetchWAEC(_ base: URL, year: Int, previous: [String: Double]) async throws -> [(Seat, String?)] {
+        let list: String
+        do { list = try await get(base.appending(path: "sgElections")) } catch { throw friendly(error) }
+        let events = (try? JSONSerialization.jsonObject(with: Data(list.utf8)) as? [[String: Any]]) ?? []
+        guard let event = events.first(where: {
+            "\($0["Year"] ?? "")" == "\(year)" && ($0["Name"] as? String ?? "").contains("State General Election")
+        }), let name = event["ElectionName"] as? String else { throw LiveResultsError.notStarted }
+        let election = base.appending(path: "sgElections/\(name)")
+        let lists = try await fetchAll(["LACandidateParty", "LAVoteSummary", "LAElectedMembers"].map { election.appending(path: $0) })
+        let summary = json(lists[election.appending(path: "LAVoteSummary")])["LAVoteSummary"] as? [[String: Any]] ?? []
+        guard summary.contains(where: { ($0["FORMAL_LAST_PUBLISHED_NUMBER_ENTERED"] as? Int ?? 0) > 0 }) else {
+            throw LiveResultsError.notStarted
+        }
+        var names: [String: [String: [(String, String)]]] = [:]   // code -> surname -> [(full name, party)]
+        for c in json(lists[election.appending(path: "LACandidateParty")])["LACandidateParty"] as? [[String: Any]] ?? [] {
+            guard let code = c["ELECTORATE_CODE"] as? String, let full = c["BALLOT_PAPER_NAME"] as? String else { continue }
+            let sur = full.split(separator: ",").first.map { $0.trimmingCharacters(in: .whitespaces).uppercased() } ?? full
+            names[code, default: [:]][sur, default: []].append((full, c["PARTY_AFFILIATION"] as? String ?? ""))
+        }
+        var elected: [String: String] = [:]
+        for m in json(lists[election.appending(path: "LAElectedMembers")])["LAElectedMembers"] as? [[String: Any]] ?? []
+        where m["OFFICE_NAME"] as? String == "Legislative Assembly" && (m["APPOINTMENT_STATUS"] as? String)?.lowercased() == "elected" {
+            if let code = m["ELECTORATE_CODE"] as? String { elected[code] = m["BALLOT_PAPER_NAME"] as? String }
+        }
+        let codes = summary.compactMap { $0["ELECTORATE_CODE"] as? String }
+        guard !codes.isEmpty else { throw LiveResultsError.noDistricts }
+        let pages = try await fetchAll(codes.map { election.appending(path: "\($0)/results") })
+        return summary.compactMap { row in
+            guard let code = row["ELECTORATE_CODE"] as? String, let district = row["ELECTORATE_NAME"] as? String else { return nil }
+            let results = json(pages[election.appending(path: "\(code)/results")])
+            return parseWAECDistrict(name: district, results: results, fullNames: names[code] ?? [:], summary: row,
+                                     elected: elected[code], previousShares: previous)
+        }
+    }
+
+    private static let waecParties: [String: (Party, String)] = [
+        "ALP": (.ALP, "Labor"), "LIB": (.LIB, "Liberal"), "NATS": (.NAT, "Nationals"), "GRN": (.GRN, "Greens"),
+        "PHON": (.ONP, "One Nation"), "SFF": (.SFF, "Shooters, Fishers and Farmers"), "IND": (.IND, "Independent"),
+        "": (.IND, "Independent"), "AC": (.OTH, "Christians"), "AJP": (.OTH, "Animal Justice"),
+        "LCWA": (.OTH, "Legalise Cannabis"), "Libertarian": (.OTH, "Libertarian"), "SPPk": (.OTH, "Stop Pedophiles"),
+        "SAP": (.OTH, "Sustainable Australia"),
+    ]
+
+    /// Party abbreviation and registered name -> party and display name (mirrors build_data.waec_party).
+    static func waecParty(abbr: String, full: String) -> (Party, String) {
+        if let p = waecParties[abbr] { return p }
+        if full.isEmpty || full == "(No Party Designation)" || full == "Independent" { return (.IND, "Independent") }
+        let name = full.replacingOccurrences(of: #"^The\s+|\s*\((?:WA)\)|\s+(?:WA|Western Australia)\b|\s+Inc\.?$|\s+Party$"#,
+                                             with: "", options: .regularExpression).trimmingCharacters(in: .whitespaces)
+        return (PartyMatcher.party(name), name)
+    }
+
+    /// One district (mirrors build_data.parse_waec_district).
+    static func parseWAECDistrict(name: String, results: [String: Any], fullNames: [String: [(String, String)]],
+                                  summary: [String: Any], elected: String?, previousShares: [String: Double]) -> (Seat, String?)? {
+        struct Row { let order: Int; let surname: String; let label: String; let name: String; let party: Party; let partyName: String; let votes: Int }
+        var names = fullNames
+        let cands = (results["resultsCandidates"] as? [[String: Any]] ?? []).map { c -> Row in
+            let sur = c["BALLOT_PAPER_NAME"] as? String ?? "", abbr = c["PARTY_AFFILIATION"] as? String ?? ""
+            let key = sur.uppercased()
+            var pick = (sur, "")
+            if let options = names[key], !options.isEmpty {
+                pick = options[0]
+                if options.count > 1 { names[key]?.removeFirst() }
+            }
+            let (p, pn) = waecParty(abbr: abbr, full: pick.1)
+            return Row(order: c["Ballot_Paper_Order"] as? Int ?? -1, surname: key,
+                       label: "\(sur) - \(abbr)".trimmingCharacters(in: .whitespaces).uppercased(),
+                       name: vecName(pick.0), party: p, partyName: pn, votes: c["Votes_Counted"] as? Int ?? 0)
+        }.sorted { $0.votes > $1.votes }
+        guard !cands.isEmpty else { return nil }
+        let pairs: [(Row, Int)] = (results["results2CP"] as? [[String: Any]] ?? []).compactMap { t in
+            let label = (t["Ballot_Paper_Name"] as? String ?? "").trimmingCharacters(in: .whitespaces).uppercased()
+            let sur = label.components(separatedBy: " - ").first ?? label
+            guard let c = cands.first(where: { $0.label == label }) ?? cands.first(where: { $0.surname == sur }) else { return nil }
+            return (c, t["Votes_Counted"] as? Int ?? 0)
+        }.sorted { $0.1 > $1.1 }
+        let formal = cands.reduce(0) { $0 + $1.votes }
+        let tcpTotal = pairs.reduce(0) { $0 + $1.1 }
+        let declared = (summary["ELECTION_STATUS"] as? String)?.lowercased() == "results declared" || elected != nil
+        var leader: Int? = tcpTotal > 0 ? pairs.first?.0.order : cands.first?.order
+        var inDoubt = false, tooClose = false, wrongPair = false, pending = false
+        let share = { (i: Int) in pct(cands[i].votes, formal) }
+        if !declared, pairs.count == 2, tcpTotal > 0, cands.count >= 2 {
+            wrongPair = Set(pairs.map(\.0.order)) != Set(cands.prefix(2).map(\.order))
+            if wrongPair, pairs[0].0.order != cands[0].order { leader = nil; inDoubt = true }
+            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 5) { leader = nil; tooClose = true }
+        } else if !declared, pairs.count == 2, tcpTotal == 0 {
+            leader = nil; inDoubt = true; pending = true
+        } else if !declared, tcpTotal == 0, cands.count >= 2, share(0) < 50 {
+            leader = nil; tooClose = true
+        }
+        if declared, let elected {
+            let sur = elected.split(separator: ",").first.map { $0.trimmingCharacters(in: .whitespaces).uppercased() } ?? ""
+            leader = cands.first { $0.surname == sur }?.order ?? leader
+        }
+        let candidates = cands.map { c -> Candidate in
+            let s = pct(c.votes, formal)
+            let swing = [Party.IND, .OTH].contains(c.party) ? nil
+                : previousShares["\(name)|\(c.party.rawValue)"].map { ((s - $0) * 10).rounded(.toNearestOrEven) / 10 }
+            return Candidate(name: c.name, party: c.party, partyName: c.partyName, votes: c.votes, pct: s, swing: swing,
+                             elected: declared && c.order == leader)
+        }
+        let tcpSeats = pairs.map {
+            Candidate(name: $0.0.name, party: $0.0.party, partyName: $0.0.partyName, votes: $0.1, pct: pct($0.1, tcpTotal),
+                      swing: nil, elected: nil)
+        }
+        let winner = cands.first { $0.order == leader }.map { Winner(name: $0.name, party: $0.party, partyName: $0.partyName) }
+        let enrolled = summary["NUMBER_ELECTORS"] as? Int ?? 0
+        let total = (summary["FORMAL_LAST_PUBLISHED_NUMBER_ENTERED"] as? Int ?? 0) + (summary["INFORMAL_LAST_PUBLISHED_NUMBER_ENTERED"] as? Int ?? 0)
+        let seat = Seat(
+            name: name, region: "WA", mapName: name, key: name,
+            candidates: candidates, tcp: tcpSeats, winner: winner, members: nil, formal: formal,
+            margin: tcpSeats.count == 2 && tcpTotal > 0 && !inDoubt && !wrongPair ? ((tcpSeats[0].pct - 50) * 100).rounded() / 100 : nil,
+            counted: enrolled > 0 && total > 0 ? (1000 * Double(total) / Double(enrolled)).rounded() / 10 : nil,
+            declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil, tcpPending: pending ? true : nil,
+            enrolled: enrolled > 0 && total > 0 ? enrolled : nil, totalVotes: enrolled > 0 && total > 0 ? total : nil,
+            counter: "WAEC")
+        // The WAEC's version date is Perth time ("2025-03-08T21:42:28.387").
+        let stamps = (results["version"] as? [[String: Any]] ?? []).compactMap { $0["LatestVersionDate"] as? String }
+        let parse = DateFormatter()
+        parse.locale = Locale(identifier: "en_US_POSIX")
+        parse.timeZone = TimeZone(identifier: "Australia/Perth")
+        parse.dateFormat = "yyyy-MM-dd'T'HH:mm:ss"
+        let updated = stamps.compactMap { parse.date(from: String($0.prefix(19))) }.max().map { d -> String in
+            let f = DateFormatter(); f.locale = Locale(identifier: "en_AU"); f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+            f.timeZone = TimeZone(identifier: "Australia/Sydney")
+            return f.string(from: d)
+        }
+        return (seat, updated)
     }
 
     private static let ecqNames: [Party: String] = [.ALP: "Labor", .LNP: "Liberal National", .GRN: "Greens", .ONP: "One Nation",

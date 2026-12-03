@@ -1030,6 +1030,149 @@ def build_qld2028(prev_doc, geo=None, src=None):
     return doc
 
 
+# ---------------------------------------------------------------- WA 2029 (live WAEC JSON)
+# Files saved by tools/fetch_wa2029.py: event.json, LACandidateParty.json, LAVoteSummary.json, LAElectedMembers.json and
+# <district code>__results.json. Results are provisional until each district is declared.
+WA2029_DIR = RAW / "wa2029"
+WA2029_FINAL = LIVE_DATA / "wa-2029-final.json"
+WAEC_PARTIES = {  # the WAEC's party abbreviations -> (key, display name), as the 2025 results name them
+    "ALP": ("ALP", "Labor"), "LIB": ("LIB", "Liberal"), "NATS": ("NAT", "Nationals"), "GRN": ("GRN", "Greens"),
+    "PHON": ("ONP", "One Nation"), "SFF": ("SFF", "Shooters, Fishers and Farmers"), "IND": ("IND", "Independent"),
+    "": ("IND", "Independent"), "AC": ("OTH", "Christians"), "AJP": ("OTH", "Animal Justice"),
+    "LCWA": ("OTH", "Legalise Cannabis"), "Libertarian": ("OTH", "Libertarian"), "SPPk": ("OTH", "Stop Pedophiles"),
+    "SAP": ("OTH", "Sustainable Australia"),
+}
+
+
+def waec_party(abbr, full):
+    """Party abbreviation (from a district's results) and registered name (from the candidate list) -> (key, name)."""
+    if (abbr or "") in WAEC_PARTIES:
+        return WAEC_PARTIES[abbr or ""]
+    if not full or full in ("(No Party Designation)", "Independent"):
+        return "IND", "Independent"
+    name = re.sub(r"^The\s+|\s*\((?:WA)\)|\s+(?:WA|Western Australia)\b|\s+Inc\.?$|\s+Party$", "", full).strip()
+    return party_key(name), name
+
+
+def waec_updated(stamps):
+    """Latest WAEC version date ('2025-03-08T21:42:28.387', Perth time), in Sydney time like the other counts."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    when = [datetime.fromisoformat(s[:19]).replace(tzinfo=ZoneInfo("Australia/Perth")) for s in stamps if s]
+    return max(when).astimezone(ZoneInfo("Australia/Sydney")).strftime("%A, %-d %B %Y %H:%M:%S") if when else None
+
+
+def parse_waec_district(name, results, full_names, summary, elected, prev_shares):
+    """One district from its results file, with full names and parties from the candidate list ({surname: [(full
+    name, registered party)]}), its row of the vote summary and its declared member ('LEARY, Scott', or None).
+    Mirrors LiveResults.parseWAECDistrict."""
+    def cand(surname, abbr, order, votes):
+        options = full_names.get(surname.upper(), [])
+        full, registered = options.pop(0) if len(options) > 1 else (options[0] if options else (surname, ""))
+        key, pname = waec_party(abbr, registered)
+        return {"name": _vec_name(full), "party": key, "partyName": pname, "votes": votes, "_order": order,
+                "_label": f"{surname} - {abbr or ''}".strip().upper()}
+    full_names = {k: list(v) for k, v in full_names.items()}
+    seat = {"name": name, "region": "WA", "mapName": name, "key": name, "winner": None, "counter": "WAEC",
+            "candidates": [cand(c["BALLOT_PAPER_NAME"], c.get("PARTY_AFFILIATION"), c.get("Ballot_Paper_Order"),
+                                c.get("Votes_Counted") or 0) | {"swing": None, "elected": False}
+                           for c in results.get("resultsCandidates") or []],
+            "tcp": []}
+    by_label = {c["_label"]: c for c in seat["candidates"]}
+    for t in results.get("results2CP") or []:
+        label = (t.get("Ballot_Paper_Name") or "").strip().upper()
+        c = by_label.get(label) or next((x for x in seat["candidates"]
+                                         if label.split(" - ")[0] == x["_label"].split(" - ")[0]), None)
+        if c:
+            seat["tcp"].append({k: c[k] for k in ("name", "party", "partyName", "_order")}
+                               | {"votes": t.get("Votes_Counted") or 0, "swing": None})
+    finish_seat(seat)
+    for c in seat["candidates"]:
+        if c["party"] not in ("IND", "OTH") and (name, c["party"]) in prev_shares:
+            c["swing"] = round(c["pct"] - prev_shares[(name, c["party"])], 1)
+    enrolled = summary.get("NUMBER_ELECTORS") or 0
+    total = (summary.get("FORMAL_LAST_PUBLISHED_NUMBER_ENTERED") or 0) + (summary.get("INFORMAL_LAST_PUBLISHED_NUMBER_ENTERED") or 0)
+    if enrolled and total:
+        seat["enrolled"], seat["totalVotes"] = enrolled, total
+        seat["counted"] = round(100 * total / enrolled, 1)
+    declared = (summary.get("ELECTION_STATUS") or "").lower() == "results declared" or bool(elected)
+    seat["declared"] = declared
+    tcp_total = sum(c["votes"] for c in seat["tcp"])
+    lead = seat["tcp"][0] if tcp_total else (seat["candidates"][0] if seat["candidates"] else None)
+    if not declared and len(seat["tcp"]) == 2 and tcp_total and len(seat["candidates"]) >= 2:
+        pair = {c["_order"] for c in seat["tcp"]}
+        top2 = {c["_order"] for c in seat["candidates"][:2]}
+        if pair != top2:
+            seat.pop("margin", None)
+        if pair != top2 and seat["tcp"][0]["_order"] != seat["candidates"][0]["_order"]:
+            lead = None
+            seat["inDoubt"] = True
+        elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+            lead = None
+            seat["tooClose"] = True
+    elif not declared and len(seat["tcp"]) == 2 and not tcp_total:
+        # The WAEC has set up its preference count between a new pair and not counted it yet.
+        seat.pop("margin", None)
+        lead = None
+        seat["tcpPending"] = True
+        seat["inDoubt"] = True
+    elif not declared and not tcp_total and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        seat.pop("margin", None)
+        lead = None
+        seat["tooClose"] = True
+    if declared and elected:
+        sur = elected.split(",")[0].strip().upper()
+        lead = next((c for c in seat["candidates"] if c["_label"].split(" - ")[0] == sur), lead)
+    if lead:
+        seat["winner"] = {"name": lead["name"], "party": lead["party"], "partyName": lead["partyName"]}
+        for c in seat["candidates"]:
+            c["elected"] = declared and c["_order"] == lead["_order"]
+    for c in seat["candidates"] + seat["tcp"]:
+        c.pop("_order", None)
+        c.pop("_label", None)
+    return seat
+
+
+def build_wa2029(prev_doc, geo=None, src=None):
+    src = Path(src) if src else WA2029_DIR
+    if not (src / "LAVoteSummary.json").exists():
+        return None
+    read = lambda f: json.loads((src / f).read_text()) if (src / f).exists() else {}
+    event = read("event.json")
+    names = defaultdict(lambda: defaultdict(list))   # code -> surname -> [(full name, party)]
+    for c in read("LACandidateParty.json").get("LACandidateParty") or []:
+        full = c.get("BALLOT_PAPER_NAME") or ""
+        names[c.get("ELECTORATE_CODE")][full.split(",")[0].strip().upper()].append((full, c.get("PARTY_AFFILIATION")))
+    elected = {m["ELECTORATE_CODE"]: m["BALLOT_PAPER_NAME"] for m in read("LAElectedMembers.json").get("LAElectedMembers") or []
+               if m.get("OFFICE_NAME") == "Legislative Assembly" and (m.get("APPOINTMENT_STATUS") or "").lower() == "elected"}
+    prev = {}
+    for s in prev_doc["seats"]:
+        for c in s["candidates"]:
+            prev[(s["name"], c["party"])] = prev.get((s["name"], c["party"]), 0) + c["pct"]
+    seats, stamps = [], []
+    for row in read("LAVoteSummary.json").get("LAVoteSummary") or []:
+        code = row.get("ELECTORATE_CODE")
+        results = read(f"{code}__results.json")
+        if not results.get("resultsCandidates"):
+            continue
+        seat = parse_waec_district(row["ELECTORATE_NAME"], results, names[code], row, elected.get(code), prev)
+        if seat["candidates"]:
+            seats.append(seat)
+            stamps += [v.get("LatestVersionDate") for v in results.get("version") or []]
+    if not seats:
+        return None
+    year = int(event.get("Year") or 2029)
+    date = "10 Mar 2029" if year == 2029 else str(year)
+    geo = geo or pick_boundaries("wa", year, [s["name"] for s in seats])
+    doc = election_doc(f"wa-{year}", "wa", f"{year} Western Australian State Election", year, date, geo, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    doc["updated"] = waec_updated(stamps)
+    share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(share) / len(share), 1) if share else None
+    return doc
+
+
 # ---------------------------------------------------------------- ACT 2028 (live Elections ACT pages)
 # Files saved by tools/fetch_act2028.py: electorate.html (first preferences, all five electorates) and, once the
 # distribution of preferences is published, dop_<Electorate>.xlsx. Each electorate elects five members (Hare-Clark).
@@ -2323,6 +2466,8 @@ def main():
         docs.append(json.loads(QLD2028_FINAL.read_text()))
     if ACT2028_FINAL.exists():
         docs.append(json.loads(ACT2028_FINAL.read_text()))
+    if WA2029_FINAL.exists():
+        docs.append(json.loads(WA2029_FINAL.read_text()))
     # Federal live counts once finished (publish.py saves them), unless the election is in FED_EVENTS by then.
     for f in sorted(LIVE_DATA.glob("fed-*-final.json")):
         doc = json.loads(f.read_text())

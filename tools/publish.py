@@ -13,6 +13,8 @@ Historical results and boundaries stay bundled in the app.
                      (28 Oct 2028); QLD_LIVE=on / off overrides it.
                      So does the ACT 2028 count (tools/fetch_act2028.py), from polls closing (21 Oct 2028);
                      ACT_LIVE=on / off overrides it.
+                     And the WA 2029 count (tools/fetch_wa2029.py), from polls closing (10 Mar 2029);
+                     WA_LIVE=on / off overrides it.
                      The federal count (tools/fetch_aec_live.py) needs no flag either: every run checks whether the
                      AEC tally room has a federal election up, and fetches it until every division is declared.
                      FED_LIVE=off skips the check.
@@ -28,7 +30,7 @@ Historical results and boundaries stay bundled in the app.
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
-Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/qld2028, data-raw/act2028, data-raw/fedlive and data-raw/tvfy,
+Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/qld2028, data-raw/act2028, data-raw/wa2029, data-raw/fedlive and data-raw/tvfy,
 so it runs in CI without the large boundary downloads.
 """
 import hashlib
@@ -65,6 +67,17 @@ QLD_FETCH_UNTIL = datetime(2029, 1, 6, tzinfo=timezone.utc)
 # ACT 2028 polls close at 6 pm on 21 October 2028 (AEDT, UTC+11). Preferences are distributed about a week later.
 ACT_POLLS_CLOSE = datetime(2028, 10, 21, 7, 0, tzinfo=timezone.utc)
 ACT_FETCH_UNTIL = datetime(2028, 12, 16, tzinfo=timezone.utc)
+
+
+# WA 2029 polls close at 6 pm on 10 March 2029 (AWST, UTC+8; no daylight saving).
+WA_POLLS_CLOSE = datetime(2029, 3, 10, 10, 0, tzinfo=timezone.utc)
+WA_FETCH_UNTIL = datetime(2029, 5, 19, tzinfo=timezone.utc)
+
+
+def wa_counting():
+    if bd.WA2029_FINAL.exists() or os.environ.get("WA_LIVE") == "off":
+        return False
+    return os.environ.get("WA_LIVE") == "on" or WA_POLLS_CLOSE <= datetime.now(timezone.utc) < WA_FETCH_UNTIL
 
 
 def act_counting():
@@ -141,6 +154,10 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_act2028.py")])
         if r.returncode:
             print("fetch_act2028.py failed; keeping the previous ACT count")
+    if wa_counting():
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_wa2029.py")])
+        if r.returncode:
+            print("fetch_wa2029.py failed; keeping the previous WA count")
     if os.environ.get("FED_LIVE") != "off":
         # Federal: the date isn't fixed, so check the AEC tally room every run (one request while it's empty).
         # Counts already finished (tools/data/live/fed-<year>-final.json) aren't fetched again.
@@ -278,6 +295,24 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"]["act-2028.json"] = entry
         print(f"act-2028: {len(doc['seats'])} electorates, counted {doc.get('counted')}%, Elections ACT update {doc.get('updated')}")
+
+    # WA 2029: not in the app bundle either (wa-2029.json).
+    if bd.WA2029_FINAL.exists():
+        doc = json.loads(bd.WA2029_FINAL.read_text())
+    else:
+        prev = json.loads((BUNDLED / "wa-2025.json").read_text())   # same 59 districts and boundaries
+        doc = bd.build_wa2029(prev, geo=prev["boundarySet"])
+        if doc and doc["id"] != "wa-2029":
+            doc = None   # a test download of another year
+        if doc and not doc["provisional"] and len(doc["seats"]) == len(prev["seats"]):
+            bd.WA2029_FINAL.parent.mkdir(parents=True, exist_ok=True)
+            bd.WA2029_FINAL.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+            print("wa-2029: every district declared; saved", bd.WA2029_FINAL.relative_to(ROOT))
+    if doc:
+        entry = write_json("wa-2029.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
+        manifest["files"]["wa-2029.json"] = entry
+        print(f"wa-2029: {len(doc['seats'])} districts, counted {doc.get('counted')}%, WAEC update {doc.get('updated')}")
 
     # Federal: the AEC count (fed-<year>.json), from the tally room's CSVs once it has a federal election up.
     fed = bd.build_fed_live()
