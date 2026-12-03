@@ -52,7 +52,9 @@ struct SeatDetailView: View {
                 }
             }
 
-            if let members = seat.members, !members.isEmpty {
+            if let members = seat.members, !members.isEmpty, seat.isLeadOnly {
+                ProjectedMembersSection(seat: seat, members: members)
+            } else if let members = seat.members, !members.isEmpty {
                 Section("\(members.count) members elected") {
                     MemberSplitBar(members: members)
                     ForEach(Array(members.enumerated()), id: \.offset) { i, m in
@@ -220,7 +222,9 @@ struct SeatDetailView: View {
 
     /// "Retained" / "Gained from Liberal" compared with the previous election for this seat.
     private func status(_ history: [(ElectionInfo, Seat)]) -> String? {
-        if seat.members != nil { return "Largest party: \(seat.winner?.party.name ?? "—")" }
+        if seat.members != nil {
+            return "Largest party\(seat.isLeadOnly ? " so far" : ""): \(seat.winner?.party.name ?? "—")"
+        }
         if seat.isLeadOnly {
             let counted = seat.counted.map { ", \(Int($0.rounded()))% counted" } ?? ""
             return "Leading\(counted)"
@@ -236,6 +240,66 @@ struct SeatDetailView: View {
         case ..<10: "fairly safe"
         default: "safe"
         }
+    }
+}
+
+/// A multi-member electorate (ACT) still being counted: each party's seats projected from its first-preference
+/// quotas, until preferences are distributed and the members are elected.
+struct ProjectedMembersSection: View {
+    let seat: Seat
+    let members: [Winner]
+
+    private struct Line: Identifiable {
+        let partyName: String
+        let party: Party
+        let seats: Int
+        let quotas: Double
+        var id: String { partyName }
+    }
+
+    private var lines: [Line] {
+        let quota = 100 / Double(members.count + 1)
+        let shares = Dictionary(grouping: seat.candidates, by: \.partyName).mapValues { $0.reduce(0) { $0 + $1.pct } }
+        return Dictionary(grouping: members, by: \.partyName).map { name, list in
+            Line(partyName: name, party: list[0].party, seats: list.count, quotas: (shares[name] ?? 0) / quota)
+        }
+        .sorted { ($0.seats, $0.quotas) > ($1.seats, $1.quotas) }
+    }
+
+    var body: some View {
+        Section {
+            MemberSplitBar(members: members)
+            ForEach(lines) { l in
+                HStack {
+                    Circle().fill(l.party.color).frame(width: 10, height: 10)
+                    Text(l.partyName).font(.subheadline)
+                    Spacer()
+                    Text("\(l.seats) seat\(l.seats == 1 ? "" : "s")").font(.subheadline.monospacedDigit())
+                    Text(String(format: "%.2f quotas", l.quotas))
+                        .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                        .frame(width: 76, alignment: .trailing)
+                }
+                .accessibilityElement(children: .combine)
+            }
+            Text("Leading: " + members.map(\.name).joined(separator: ", "))
+                .font(.caption).foregroundStyle(.secondary)
+        } header: {
+            Text("\(members.count) seats, projected")
+        } footer: {
+            Text(footer)
+        }
+    }
+
+    private var footer: String {
+        let n = members.count
+        let quota = String(format: "%.1f%%", 100 / Double(n + 1))
+        let full = min(seat.quotaSeats ?? 0, n)
+        let onQuotas = full == 0 ? "No seats are won on full quotas yet"
+            : full == n ? "All \(n) seats are won on full quotas"
+            : "\(full) of the \(n) seats \(full == 1 ? "is" : "are") won on full quotas"
+        return "\(onQuotas) (a quota is \(quota) of first preferences)."
+            + (full < n ? " The rest go to the largest remainders here; preferences can change them." : "")
+            + " Each party's seats go to its highest-polling candidates for now. \(seat.commission) distributes preferences about a week after polling day, which decides who is elected."
     }
 }
 

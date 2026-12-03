@@ -1030,6 +1030,160 @@ def build_qld2028(prev_doc, geo=None, src=None):
     return doc
 
 
+# ---------------------------------------------------------------- ACT 2028 (live Elections ACT pages)
+# Files saved by tools/fetch_act2028.py: electorate.html (first preferences, all five electorates) and, once the
+# distribution of preferences is published, dop_<Electorate>.xlsx. Each electorate elects five members (Hare-Clark).
+# Until preferences are distributed, a party's seats are projected from its first preferences: one seat per full
+# quota, then the seats left go to the largest remainders. Preferences can change those last seats.
+ACT2028_DIR = RAW / "act2028"
+ACT2028_FINAL = LIVE_DATA / "act-2028-final.json"
+ACT_MEMBERS = 5
+ACT_PARTIES = [  # (pattern, key, display name), as the 2024 results name them
+    (r"labor", "ALP", "Labor"), (r"liberal", "LIB", "Liberal"), (r"greens", "GRN", "Greens"),
+    (r"^ungrouped$|^independent$", "IND", "Independent"), (r"labour dlp|democratic labour", "OTH", "Democratic Labour"),
+]
+
+
+def act_party(group):
+    for pat, key, name in ACT_PARTIES:
+        if re.search(pat, group, re.I):
+            return key, name
+    name = re.sub(r"^The\s+|\s+Party$", "", group.strip()) if group.strip() != "Belco Party" else group.strip()
+    return "OTH", name or "Independent"
+
+
+def act_updated(page):
+    """'Counted as at 12:12pm 21/10/2024' -> 'Monday, 21 October 2024 12:12:00' (Canberra time, like the others)."""
+    from datetime import datetime
+    m = re.search(r"Counted as at\s*(\d{1,2}:\d{2}\s*[ap]m)\s*(\d{1,2}/\d{1,2}/\d{4})", page, re.I)
+    if not m:
+        return None
+    when = datetime.strptime(f"{m.group(1).replace(' ', '').upper()} {m.group(2)}", "%I:%M%p %d/%m/%Y")
+    return when.strftime("%A, %-d %B %Y %H:%M:%S")
+
+
+def act_projection(candidates, seats=ACT_MEMBERS):
+    """Seats per party from first preferences: one per full quota, the rest to the largest remainders.
+    Returns ({party: seats}, seats won on full quotas)."""
+    votes = defaultdict(int)
+    for c in candidates:   # ungrouped independents stand alone: their votes don't add up to a group's
+        votes[act_group(c)] += c["votes"]
+    formal = sum(votes.values())
+    if not formal:
+        return {}, 0
+    quota = formal / (seats + 1)
+    won = {p: min(int(v // quota), seats) for p, v in votes.items()}
+    full = min(sum(won.values()), seats)
+    left = sorted(((v / quota - won[p], v, p) for p, v in votes.items()), reverse=True)
+    for _, _, p in left[:max(0, seats - full)]:
+        won[p] += 1
+    return {p: n for p, n in won.items() if n}, full
+
+
+def act_group(c):
+    """The ballot group a candidate stands in: their party, or themselves if ungrouped."""
+    return (c["party"], c["partyName"], c["name"] if c["party"] == "IND" else "")
+
+
+def act_elected(xlsx):
+    """Who a Table 2 spreadsheet says was elected, in order: ['Mark PARTON', 'Deborah MORRIS', ...]."""
+    import zipfile
+    with zipfile.ZipFile(xlsx) as z:
+        strings = z.read("xl/sharedStrings.xml").decode("utf-8", "replace") if "xl/sharedStrings.xml" in z.namelist() else ""
+    found = {}
+    for s in re.findall(r"<si>(.*?)</si>", strings, re.S):
+        s = html_lib.unescape(re.sub(r"<[^>]+>", "", s))
+        for name, n in re.findall(r"([A-Z][\w'’.-]*(?: [\w'’.-]+)*?) elected (\d+)\.", s):
+            found.setdefault(int(n), re.sub(r"^.*(?:excluded|distributed)\.\s*", "", name).strip())
+    return [found[n] for n in sorted(found)]
+
+
+def parse_act_electorate(name, table, prev_shares, elected=None):
+    """One electorate's table from the results page (party groups, each with candidate rows and a group total,
+    then formal / informal / total votes, quota and enrolment), plus who was elected once preferences are
+    distributed. Mirrors LiveResults.parseACTElectorate."""
+    seat = {"name": name, "region": "ACT", "mapName": name, "key": name, "winner": None, "candidates": [], "tcp": [],
+            "counter": "Elections ACT"}
+    stats, group = {}, None
+    for cls, row in re.findall(r'<tr class="([^"]*)"[^>]*>(.*?)</tr>', table, re.S):
+        cells = [_text(c) for c in CELL_RE.findall(row)]
+        if cls == "group-heading" and cells:
+            group = act_party(cells[0])
+        elif cls == "data-row" and group and len(cells) >= 2 and to_num(cells[1]) is not None:
+            sur, _, given = cells[0].partition(",")
+            seat["candidates"].append({"name": title_name(given.strip(), sur.strip().upper()) if given else cells[0].title(),
+                                       "party": group[0], "partyName": group[1], "votes": int(to_num(cells[1])),
+                                       "swing": None, "elected": False})
+        elif cls == "total-row" and len(cells) >= 2:
+            stats[cells[0].lower()] = to_num(cells[1])
+    finish_seat(seat)
+    for p in {c["party"] for c in seat["candidates"]} - {"IND", "OTH"}:
+        if (name, p) in prev_shares:   # the party's swing, on its leading candidate
+            lead = next(c for c in seat["candidates"] if c["party"] == p)
+            lead["swing"] = round(sum(c["pct"] for c in seat["candidates"] if c["party"] == p) - prev_shares[(name, p)], 1)
+    enrolled, total = int(stats.get("enrolment") or 0), int(stats.get("total votes") or 0)
+    if enrolled and total:
+        seat["enrolled"], seat["totalVotes"] = enrolled, total
+        seat["counted"] = round(100 * total / enrolled, 1)
+    key = lambda s: re.sub(r"[^a-z]", "", s.lower())
+    by_name = {key(c["name"]): c for c in seat["candidates"]}
+    chosen = [by_name[key(n)] for n in (elected or []) if key(n) in by_name]
+    seat["declared"] = len(chosen) >= ACT_MEMBERS
+    if seat["declared"]:
+        for c in chosen:
+            c["elected"] = True
+    else:
+        won, full = act_projection(seat["candidates"])
+        chosen = sorted((c for g, n in won.items() for c in [x for x in seat["candidates"] if act_group(x) == g][:n]),
+                        key=lambda c: -c["votes"])
+        seat["quotaSeats"] = full
+    if not chosen:
+        return seat
+    seat["members"] = [{"name": c["name"], "party": c["party"], "partyName": c["partyName"]} for c in chosen]
+    count, fp = defaultdict(int), defaultdict(int)
+    for c in chosen:
+        count[c["party"]] += 1
+    for c in seat["candidates"]:
+        fp[c["party"]] += c["votes"]
+    lead = max(count, key=lambda p: (count[p], fp[p]))
+    seat["winner"] = {"name": f"{count[lead]} of {len(chosen)} seats", "party": lead,
+                      "partyName": next(c["partyName"] for c in chosen if c["party"] == lead)}
+    return seat
+
+
+def build_act2028(prev_doc, geo=None, src=None):
+    src = Path(src) if src else ACT2028_DIR
+    f = src / "electorate.html"
+    if not f.exists():
+        return None
+    page = f.read_text()
+    m = re.search(r"(\d{4})\s+Results for Electorate", page)
+    year = int(m.group(1)) if m else 2028
+    sel = re.search(r'<select id="Electorates">(.*?)</select>', page, re.S)
+    names = [_text(n) for n in re.findall(r"<option[^>]*>(.*?)</option>", sel.group(1))] if sel else []
+    tables = re.findall(r'<table id="ElectorateResults\d+".*?</table>', page, re.S)
+    prev = {}
+    for s in prev_doc["seats"]:
+        for c in s["candidates"]:
+            prev[(s["name"], c["party"])] = prev.get((s["name"], c["party"]), 0) + c["pct"]
+    seats = []
+    for name, table in zip(names, tables):
+        dop = next(src.glob(f"dop_{name}.xlsx"), None)
+        seat = parse_act_electorate(name, table, prev, act_elected(dop) if dop else None)
+        if seat["candidates"]:
+            seats.append(seat)
+    if not seats:
+        return None
+    geo = geo or pick_boundaries("act", year, [s["name"] for s in seats])
+    date = "21 Oct 2028" if year == 2028 else str(year)
+    doc = election_doc(f"act-{year}", "act", f"{year} ACT Territory Election", year, date, geo, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    doc["updated"] = act_updated(page)
+    share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(share) / len(share), 1) if share else None
+    return doc
+
+
 # ---------------------------------------------------------------- They Vote For You (federal voting records)
 TVFY_DIR = RAW / "tvfy"
 TVFY_PARTY = {  # TVFY's party names -> our keys (others fall back to party_key / OTH)
@@ -2167,6 +2321,8 @@ def main():
         docs.append(json.loads(NSW2027_FINAL.read_text()))
     if QLD2028_FINAL.exists():
         docs.append(json.loads(QLD2028_FINAL.read_text()))
+    if ACT2028_FINAL.exists():
+        docs.append(json.loads(ACT2028_FINAL.read_text()))
     # Federal live counts once finished (publish.py saves them), unless the election is in FED_EVENTS by then.
     for f in sorted(LIVE_DATA.glob("fed-*-final.json")):
         doc = json.loads(f.read_text())

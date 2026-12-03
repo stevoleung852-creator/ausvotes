@@ -129,6 +129,9 @@ struct Seat: Codable, Identifiable {
     /// Who is counting it, when the region doesn't say ("AEC" for a federal live count; NSW/VIC regions are
     /// otherwise read as the state commission).
     var counter: String? = nil
+    /// Live ACT counts only, before preferences are distributed: how many of the electorate's members are won on
+    /// full quotas of first preferences. The rest of `members` is projected from the largest remainders.
+    var quotaSeats: Int? = nil
     /// Ahead in a count that isn't finished: show "leading" rather than "won".
     var isLeadOnly: Bool { declared == false }
 

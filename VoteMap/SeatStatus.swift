@@ -11,6 +11,7 @@ extension Seat {
         case "NSW": "NSWEC"
         case "VIC": "VEC"
         case "QLD": "ECQ"
+        case "ACT": "Elections ACT"
         default: "electoral commission"
         }
     }

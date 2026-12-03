@@ -12,6 +12,8 @@ struct LiveSource: Sendable {
         case aec
         /// Electoral Commission of Queensland: static JSON, with the event found by year in its election list.
         case ecq(year: Int)
+        /// Elections ACT's results site: one page with every electorate's first preferences, for the year's election.
+        case electionsACT(year: Int)
     }
 
     let base: URL
@@ -58,6 +60,14 @@ struct LiveSource: Sendable {
                                date: "28 Oct 2028", boundarySet: "qld-sed2024",
                                // 6 pm AEST, 28 October 2028
                                pollsClose: Date(timeIntervalSince1970: 1_856_332_800))),
+        "act-2028": LiveSource(
+            base: URL(string: "https://www.electionresults.act.gov.au")!,
+            format: .electionsACT(year: 2028),
+            previousElectionID: "act-2024",   // same five electorates and boundaries
+            upcoming: Upcoming(jurisdiction: .act, title: "2028 ACT Territory Election", year: 2028,
+                               date: "21 Oct 2028", boundarySet: "act-sed2024",
+                               // 6 pm AEDT, 21 October 2028
+                               pollsClose: Date(timeIntervalSince1970: 1_855_724_400))),
     ]
 
     /// The next federal election. Its date isn't fixed, so it has no entry above: it's found by looking for a
@@ -120,6 +130,11 @@ enum LiveResults {
             results = try await fetchNSWEC(source.base, event: event, previous: prevShare)
         case .ecq(let year):
             results = try await fetchECQ(source.base, year: year, previous: prevShare)
+        case .electionsACT(let year):
+            // Only the data site reads the distribution of preferences (spreadsheets), so an electorate it has
+            // already shown with its members elected keeps them.
+            let done = Set(base.seats.filter { $0.declared == true }.map(\.name))
+            results = try await fetchACT(source.base, year: year, previous: prevShare).filter { !done.contains($0.0.name) }
         case .aec:
             guard let count = try await fetchAEC(source.base) else { throw LiveResultsError.notStarted }
             results = count.seats.map { ($0, count.updated) }
@@ -473,6 +488,125 @@ enum LiveResults {
         return (seat, updated)
     }
 
+    // MARK: Elections ACT (mirrors tools/fetch_act2028.py and build_data.py build_act2028)
+
+    /// Members each ACT electorate elects (Hare-Clark).
+    static let actMembers = 5
+
+    private static func fetchACT(_ base: URL, year: Int, previous: [String: Double]) async throws -> [(Seat, String?)] {
+        let page: String
+        do { page = try await get(base.appending(path: "Results/Electorate")) } catch { throw friendly(error) }
+        guard page.range(of: #"\#(year)\s+Results for Electorate"#, options: .regularExpression) != nil else {
+            throw LiveResultsError.notStarted
+        }
+        return parseACTPage(page, previousShares: previous)
+    }
+
+    /// Every electorate on the results page, with when it was counted.
+    static func parseACTPage(_ page: String, previousShares: [String: Double]) -> [(Seat, String?)] {
+        let updated = actUpdated(page)
+        guard let select = matches(#"<select id="Electorates">(.*?)</select>"#, in: page,
+                                   options: .dotMatchesLineSeparators).first else { return [] }
+        let names = matches(#"<option[^>]*>(.*?)</option>"#, in: select[1], options: .dotMatchesLineSeparators).map { text($0[1]) }
+        let tables = matches(#"<table id="ElectorateResults\d+".*?</table>"#, in: page, options: .dotMatchesLineSeparators)
+            .map { $0[0] }
+        return zip(names, tables).map { (parseACTElectorate(name: $0, table: $1, previousShares: previousShares), updated) }
+    }
+
+    /// "Counted as at 12:12pm 21/10/2024" -> "Monday, 21 October 2024 12:12:00" (Canberra time, like the others).
+    static func actUpdated(_ page: String) -> String? {
+        guard let m = matches(#"Counted as at\s*(\d{1,2}:\d{2})\s*([ap]m)\s*(\d{1,2}/\d{1,2}/\d{4})"#, in: page,
+                              options: .caseInsensitive).first else { return nil }
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.timeZone = TimeZone(identifier: "Australia/Sydney")
+        f.dateFormat = "h:mm a d/M/yyyy"
+        guard let d = f.date(from: "\(m[1]) \(m[2].uppercased()) \(m[3])") else { return nil }
+        f.locale = Locale(identifier: "en_AU")
+        f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+        return f.string(from: d)
+    }
+
+    static func actParty(_ group: String) -> (Party, String) {
+        let table: [(String, Party, String)] = [
+            ("labor", .ALP, "Labor"), ("liberal", .LIB, "Liberal"), ("greens", .GRN, "Greens"),
+            ("^ungrouped$|^independent$", .IND, "Independent"), ("labour dlp|democratic labour", .OTH, "Democratic Labour"),
+        ]
+        let g = group.trimmingCharacters(in: .whitespaces)
+        for (pattern, party, name) in table where g.range(of: pattern, options: [.regularExpression, .caseInsensitive]) != nil {
+            return (party, name)
+        }
+        if g == "Belco Party" { return (.OTH, g) }
+        let name = g.replacingOccurrences(of: #"^The\s+|\s+Party$"#, with: "", options: .regularExpression)
+        return (.OTH, name.isEmpty ? "Independent" : name)
+    }
+
+    /// One electorate's table: party groups (candidate rows and a group total), then formal / informal / total
+    /// votes, quota and enrolment. Until preferences are distributed (only the data site reads those, from
+    /// spreadsheets) each party's seats are projected: one per full quota, the rest to the largest remainders,
+    /// filled by its highest-polling candidates. Mirrors build_data.py parse_act_electorate.
+    static func parseACTElectorate(name: String, table: String, previousShares: [String: Double]) -> Seat {
+        struct Row { let name: String; let party: Party; let partyName: String; let votes: Int }
+        var rows: [Row] = []
+        var stats: [String: Double] = [:]
+        var group: (Party, String)?
+        for r in matches(#"<tr class="([^"]*)"[^>]*>(.*?)</tr>"#, in: table, options: .dotMatchesLineSeparators) {
+            let cells = matches(#"<td[^>]*>(.*?)</td>"#, in: r[2], options: .dotMatchesLineSeparators).map { text($0[1]) }
+            switch r[1] {
+            case "group-heading" where !cells.isEmpty: group = actParty(cells[0])
+            case "data-row" where cells.count >= 2:
+                if let group, let v = number(cells[1]) {
+                    rows.append(Row(name: vecName(cells[0]), party: group.0, partyName: group.1, votes: Int(v)))
+                }
+            case "total-row" where cells.count >= 2: stats[cells[0].lowercased()] = number(cells[1])
+            default: break
+            }
+        }
+        rows.sort { $0.votes > $1.votes }
+        let formal = rows.reduce(0) { $0 + $1.votes }
+        // The party's swing, shown on its leading candidate.
+        var swings: [String: Double] = [:]
+        for p in Set(rows.map(\.party)).subtracting([.IND, .OTH]) {
+            guard let before = previousShares["\(name)|\(p.rawValue)"], let lead = rows.first(where: { $0.party == p }) else { continue }
+            let now = rows.filter { $0.party == p }.reduce(0.0) { $0 + pct($1.votes, formal) }
+            swings[lead.name] = ((now - before) * 10).rounded(.toNearestOrEven) / 10
+        }
+        let candidates = rows.map {
+            Candidate(name: $0.name, party: $0.party, partyName: $0.partyName, votes: $0.votes, pct: pct($0.votes, formal),
+                      swing: swings[$0.name], elected: false)
+        }
+        // Projection. Ungrouped independents stand alone: their votes don't add up to a group's quota.
+        func groupKey(_ r: Row) -> String { "\(r.party.rawValue)|\(r.partyName)|\(r.party == .IND ? r.name : "")" }
+        var groupVotes: [String: Int] = [:]
+        for r in rows { groupVotes[groupKey(r), default: 0] += r.votes }
+        var won: [String: Int] = [:]
+        var full = 0
+        if formal > 0 {
+            let quota = Double(formal) / Double(actMembers + 1)
+            for (g, v) in groupVotes { won[g] = min(Int(Double(v) / quota), actMembers) }
+            full = min(won.values.reduce(0, +), actMembers)
+            let left = groupVotes.map { (g, v) in (rem: Double(v) / quota - Double(won[g] ?? 0), votes: v, g: g) }
+                .sorted { ($0.rem, $0.votes, $0.g) > ($1.rem, $1.votes, $1.g) }
+            for x in left.prefix(max(0, actMembers - full)) { won[x.g, default: 0] += 1 }
+        }
+        let chosen = won.flatMap { g, n in rows.filter { groupKey($0) == g }.prefix(n) }.sorted { $0.votes > $1.votes }
+        let members = chosen.map { Winner(name: $0.name, party: $0.party, partyName: $0.partyName) }
+        var count: [Party: Int] = [:], fp: [Party: Int] = [:]
+        for m in chosen { count[m.party, default: 0] += 1 }
+        for r in rows { fp[r.party, default: 0] += r.votes }
+        let winner = count.keys.max { (count[$0]!, fp[$0] ?? 0) < (count[$1]!, fp[$1] ?? 0) }.map { lead in
+            Winner(name: "\(count[lead]!) of \(chosen.count) seats", party: lead,
+                   partyName: chosen.first { $0.party == lead }!.partyName)
+        }
+        let enrolled = Int(stats["enrolment"] ?? 0), total = Int(stats["total votes"] ?? 0)
+        return Seat(
+            name: name, region: "ACT", mapName: name, key: name, candidates: candidates, tcp: [], winner: winner,
+            members: members.isEmpty ? nil : members, formal: formal, margin: nil,
+            counted: enrolled > 0 && total > 0 ? (1000 * Double(total) / Double(enrolled)).rounded() / 10 : nil,
+            declared: false, enrolled: enrolled > 0 && total > 0 ? enrolled : nil,
+            totalVotes: enrolled > 0 && total > 0 ? total : nil, counter: "Elections ACT", quotaSeats: full)
+    }
+
     // MARK: NSW Electoral Commission (mirrors tools/fetch_nsw2027.py and build_data.py parse_nswec_district)
 
     private static func fetchNSWEC(_ base: URL, event: String, previous: [String: Double]) async throws -> [(Seat, String?)] {
@@ -795,7 +929,9 @@ enum LiveResults {
         var won: [Party: Int] = [:]
         for s in seats {
             for c in s.candidates { votes[c.party, default: 0] += c.votes }
-            if let w = s.winner { won[w.party, default: 0] += 1 }
+            if let members = s.members {   // multi-member electorates (ACT)
+                for m in members { won[m.party, default: 0] += 1 }
+            } else if let w = s.winner { won[w.party, default: 0] += 1 }
         }
         let total = votes.values.reduce(0, +)
         let summary = votes.sorted { $0.value > $1.value }.map {
