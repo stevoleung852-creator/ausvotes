@@ -352,7 +352,7 @@ enum LiveResults {
             wrongPair = Set(pairs.map(\.id)) != Set(cands.prefix(2).map(\.id))
             if wrongPair, pairs[0].id != cands[0].id {
                 leader = nil; inDoubt = true
-            } else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && fpShare(0) - fpShare(1) < 5) {
+            } else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && fpShare(0) - fpShare(1) < 10) {
                 leader = nil; tooClose = true
             }
         } else if !declared, pairs.isEmpty, cands.count >= 2, fpShare(0) < 50 {
@@ -645,7 +645,7 @@ enum LiveResults {
         if !declared, pairs.count == 2, tcpTotal > 0, rows.count >= 2 {
             wrongPair = Set(pairs.map(\.0)) != Set(rows.prefix(2).map(\.id))
             if wrongPair, pairs[0].0 != rows[0].id { leader = nil; inDoubt = true }
-            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 5) { leader = nil; tooClose = true }
+            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 10) { leader = nil; tooClose = true }
         } else if !declared, pairs.count == 2, tcpTotal == 0 {
             leader = nil; inDoubt = true; pending = true
         } else if !declared, tcpTotal == 0, rows.count >= 2, share(0) < 50 {
@@ -725,7 +725,7 @@ enum LiveResults {
         if !declared, pairs.count == 2, tcpTotal > 0, cands.count >= 2 {
             wrongPair = Set(pairs.map(\.0.order)) != Set(cands.prefix(2).map(\.order))
             if wrongPair, pairs[0].0.order != cands[0].order { leader = nil; inDoubt = true }
-            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 5) { leader = nil; tooClose = true }
+            else if pct(pairs[0].1, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 10) { leader = nil; tooClose = true }
         } else if !declared, pairs.count == 2, tcpTotal == 0 {
             leader = nil; inDoubt = true; pending = true
         } else if !declared, tcpTotal == 0, cands.count >= 2, share(0) < 50 {
@@ -807,7 +807,7 @@ enum LiveResults {
         if !declared, pairs.count == 2, tcpTotal > 0, cands.count >= 2 {
             wrongPair = Set(pairs.map(\.order)) != Set(cands.prefix(2).map(\.order))
             if wrongPair, pairs[0].order != cands[0].order { leader = nil; inDoubt = true }
-            else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 5) { leader = nil; tooClose = true }
+            else if pct(pairs[0].votes, tcpTotal) - 50 < 1 || (wrongPair && share(0) - share(1) < 10) { leader = nil; tooClose = true }
         } else if !declared, tcpTotal == 0, cands.count >= 2, share(0) < 50 {
             leader = nil; tooClose = true
         }
@@ -1310,7 +1310,7 @@ enum LiveResults {
             if wrongPair, tcpSeats[0].name != byVotes[0].name {
                 leader = nil
                 inDoubt = true
-            } else if tcpSeats[0].pct - 50 < 1 || (wrongPair && fpLead < 5) {
+            } else if tcpSeats[0].pct - 50 < 1 || (wrongPair && fpLead < 10) {
                 leader = nil
                 tooClose = true
             }
@@ -1439,11 +1439,15 @@ enum LiveResults {
             if wrongPair, tcp[0].name != byVotes[0].name {
                 leader = nil
                 inDoubt = true
-            } else if tcp[0].pct - 50 < 1 || (wrongPair && fpLead < 5) {
+            } else if tcp[0].pct - 50 < 1 || (wrongPair && fpLead < 10) {
                 // Too close to call: under a point ahead, or a narrow first-preference lead.
                 leader = nil
                 tooClose = true
             }
+        } else if !declared, tcp.isEmpty, byVotes.count >= 2, pct(byVotes[0].votes, formal) < 50 {
+            // No preference count published yet, and nobody has half the first preferences: too early to call.
+            leader = nil
+            tooClose = true
         }
         if declared, let box = declaredBox.map(text) {
             leader = raw.first { box.localizedCaseInsensitiveContains($0.name) }?.name ?? leader

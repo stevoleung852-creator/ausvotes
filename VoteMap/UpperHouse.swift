@@ -123,7 +123,9 @@ struct UpperHouse: Codable {
                 // Senate: the Coalition runs as different tickets by state (joint Liberal/Nationals, Liberal,
                 // LNP, CLP), so count them together as it's usually reported.
                 let coalition = house == "Senate" && ["COAL", "LIB", "NAT", "LNP", "CLP"].contains(g.party)
-                let key = coalition ? "COAL" : g.party == "OTH" ? "OTH:" + g.displayName : g.party
+                // Named independents (David Pocock) get a row each; unnamed independent groups share one.
+                let key = coalition ? "COAL" : g.party == "OTH" ? "OTH:" + g.displayName
+                    : g.party == "IND" && g.label != nil ? "IND:" + g.displayName : g.party
                 var e = by[key] ?? (coalition ? "Coalition" : g.displayName, coalition ? Party.coalition.color : g.color, 0, 0)
                 e.seats += r.seatsWon(g)
                 // Votes where known, otherwise the share of this region's formal vote.
@@ -158,7 +160,7 @@ struct UpperHouse: Codable {
     /// One colour per seat, left to right: Labor, Greens, crossbench, undecided, then the Coalition parties.
     var seatColors: [Color] {
         let order = ["ALP", "GRN", "IND", "JLN", "KAP", "CA", "SFF", "ONP", "UAP", "OTH", "CLP", "NAT", "LNP", "COAL", "LIB"]
-        let rank = { (p: String) in order.firstIndex(of: p.hasPrefix("OTH") ? "OTH" : p) ?? 9 }
+        let rank = { (p: String) in order.firstIndex(of: p.hasPrefix("OTH") ? "OTH" : p.hasPrefix("IND") ? "IND" : p) ?? 9 }
         let rows = makeup.sorted { rank($0.party) < rank($1.party) }
         let split = order.firstIndex(of: "CLP")!
         var colors: [Color] = []
@@ -265,11 +267,22 @@ struct UpperHouseRegionRow: View {
         VStack(alignment: .leading, spacing: 3) {
             Text(region.name).font(.subheadline.weight(.semibold))
             Text(status).font(.caption).foregroundStyle(.secondary)
-            HStack(spacing: 2) {
-                ForEach(region.groups.filter { $0.party != "OTH" || $0.name != "Others" }.prefix(6)) { g in
-                    Rectangle().fill(g.color).frame(width: max(2, CGFloat(g.pct) * 2.4), height: 6)
+            // Across the full row: the six biggest groups, then everyone else as one grey segment.
+            let top = Array(region.groups.filter { $0.party != "OTH" || $0.name != "Others" }.prefix(6))
+            let rest = max(0, 100 - top.reduce(0) { $0 + $1.pct })
+            GeometryReader { geo in
+                let gaps = CGFloat(top.count - (rest > 0 ? 0 : 1)) * 2
+                let unit = max(0, geo.size.width - gaps) / 100
+                HStack(spacing: 2) {
+                    ForEach(top) { g in
+                        Rectangle().fill(g.color).frame(width: max(2, CGFloat(g.pct) * unit))
+                    }
+                    if rest > 0 {
+                        Rectangle().fill(Color(.systemGray4)).frame(width: max(2, CGFloat(rest) * unit))
+                    }
                 }
             }
+            .frame(height: 6)
             .clipShape(.capsule)
         }
     }

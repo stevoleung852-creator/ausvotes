@@ -23,7 +23,8 @@ Historical results and boundaries stay bundled in the app.
                      polling day (26 Aug 2028) each run checks Wikipedia's results page (tools/fetch_nt_results.py)
                      and publishes it once every division has a declared winner. NT_RESULTS=on / off overrides it.
                      The federal count (tools/fetch_aec_live.py) needs no flag either: every run checks whether the
-                     AEC tally room has a federal election up, and fetches it until every division is declared.
+                     AEC tally room has a federal election up, and fetches it until every division and every
+                     state's senators are declared (House and Senate, saved separately).
                      FED_LIVE=off skips the check.
                      Tasmania's next House of Assembly count (tools/fetch_tas_live.py) works like the federal one:
                      every run checks the TEC for an election after 2025 until all 35 members are elected.
@@ -199,7 +200,9 @@ def main():
     if os.environ.get("FED_LIVE") != "off":
         # Federal: the date isn't fixed, so check the AEC tally room every run (one request while it's empty).
         # Counts already finished (tools/data/live/fed-<year>-final.json) aren't fetched again.
-        done = ",".join(json.loads(f.read_text()).get("aecEvent", "") for f in bd.LIVE_DATA.glob("fed-*-final.json"))
+        # Both houses: the Senate usually finishes after the House, so an event is done once both are saved.
+        done = ",".join(json.loads(f.read_text()).get("aecEvent", "") for f in bd.LIVE_DATA.glob("fed-*-final.json")
+                        if bd.fed_senate_final_path(f.name[4:8]).exists())
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_aec_live.py"), "--done", done or "-"])
         if r.returncode:
             print("fetch_aec_live.py failed; keeping the previous federal count")
@@ -425,6 +428,30 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"][f"{eid}.json"] = entry
         print(f"{eid}: {len(doc['seats'])} divisions, counted {doc.get('counted')}%, AEC update {doc.get('updated')}")
+
+    # The Senate count (council-fed-<year>.json) from the same tally room files. Saved once every state is declared;
+    # a hand-checked tools/data/upper/fed-<year>.json (published below) replaces it.
+    senate_finals = {f.name[len("council-"):-len("-final.json")]: json.loads(f.read_text())
+                     for f in sorted(bd.LIVE_DATA.glob("council-fed-*-final.json"))}
+    if fed and fed["id"] not in senate_finals:
+        year = int(fed["id"][4:])
+        older = sorted((int(f.stem[len("council-fed-"):]), f) for f in BUNDLED.glob("council-fed-*.json")
+                       if f.stem[len("council-fed-"):].isdigit() and int(f.stem[len("council-fed-"):]) < year)
+        prev_council = json.loads(older[-1][1].read_text()) if older else None
+        senate = bd.build_fed_senate_live(prev_council=prev_council)
+        if senate and senate["id"] == fed["id"]:
+            if all(r["declared"] for r in senate["regions"]) and len(senate["regions"]) == len(bd.SENATE_STATES):
+                bd.LIVE_DATA.mkdir(parents=True, exist_ok=True)
+                bd.fed_senate_final_path(year).write_text(json.dumps(senate, separators=(",", ":"), ensure_ascii=False))
+                print(f"council-{fed['id']}: every state declared; saved the final Senate count")
+            senate_finals[senate["id"]] = senate
+    for eid, doc in senate_finals.items():
+        if (ROOT / "tools" / "data" / "upper" / f"{eid}.json").exists():
+            continue   # the hand-checked result is published below
+        entry = write_json(f"council-{eid}.json", doc)
+        entry.update(kind="council", updated=doc.get("updated"))
+        manifest["files"][f"council-{eid}.json"] = entry
+        print(f"council-{eid}: {len(doc['regions'])} states, {sum(r['declared'] for r in doc['regions'])} declared, AEC update {doc.get('updated')}")
 
     # Tasmania: the TEC count (tas-<year>.json), once it has an election after 2025 up.
     finals = {f.name[:-len("-final.json")]: json.loads(f.read_text()) for f in sorted(bd.LIVE_DATA.glob("tas-*-final.json"))}

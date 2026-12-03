@@ -69,7 +69,7 @@ def to_num(s):
 
 
 def title_name(given, surname):
-    sur = " ".join(p.capitalize() if not p.startswith("MC") else "Mc" + p[2:].capitalize()
+    sur = " ".join(p.capitalize() if not p.upper().startswith("MC") or len(p) < 3 else "Mc" + p[2:].capitalize()
                    for p in surname.split(" "))
     sur = "-".join(w[:1].upper() + w[1:] for w in sur.split("-"))
     sur = re.sub(r"([A-Z])'(\w)", lambda m: m.group(1) + "'" + m.group(2).upper(), sur)
@@ -472,11 +472,15 @@ def parse_vec_district(page, prev_shares):
             seat["inDoubt"] = True
             seat.pop("margin", None)
         # Too close to call: under a point ahead in the two-candidate count, or (when that count is between
-        # the wrong pair) under 5 points ahead on first preferences.
+        # the wrong pair) under 10 points ahead on first preferences.
         elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
             lead = None
             seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        # No preference count published yet, and nobody has half the first preferences: too early to call.
+        lead = None
+        seat["tooClose"] = True
     if declared:
         dname = _text(declared_box.group(1))
         lead = next((c for c in seat["candidates"] if c["name"].lower() in dname.lower()
@@ -763,9 +767,13 @@ def parse_nswec_district(pages, statuses, elected_raw, prev_shares):
             lead = None
             seat["inDoubt"] = True
         elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
             lead = None
             seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        # No preference count published yet, and nobody has half the first preferences: too early to call.
+        lead = None
+        seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2:
         # No two-candidate count yet: a first-preference lead only counts if it's a clear majority.
         if seat["candidates"][0]["pct"] < 50:
@@ -894,9 +902,13 @@ def parse_aec_division(name, state, fp_rows, tcp_rows, elected_row, enrolled):
             lead = None
             seat["inDoubt"] = True
         elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
             lead = None
             seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        # No preference count published yet, and nobody has half the first preferences: too early to call.
+        lead = None
+        seat["tooClose"] = True
     elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
         lead = None
         seat["tooClose"] = True
@@ -945,6 +957,139 @@ def build_fed_live(src=None):
     share = [s["counted"] for s in seats if s.get("counted") is not None]
     doc["counted"] = round(sum(share) / len(share), 1) if share else None
     doc["aecEvent"] = ev
+    return doc
+
+
+# The Senate count, from the same tally room (fetch_aec_live.py saves its CSVs alongside the House ones):
+#   SenateFirstPrefsByStateByVoteTypeDownload   first preferences by candidate, with each group's ticket votes
+#   SenateVotesCountedByStateDownload           enrolment and votes counted by state
+#   SenateSenatorsElectedDownload               senators elected, filled in as each state is declared
+# Until a state is declared, seats come from full quotas of first preferences (the app's live upper house view).
+# Once every state is declared the whole Senate is worked out: the senators elected now plus the state senators
+# elected at the election before (six-year terms), as they were elected. A hand-checked tools/data/upper file for
+# the same election replaces it when added (publish.py publishes those after this).
+SENATE_STATES = [("NSW", "New South Wales", 6), ("VIC", "Victoria", 6), ("QLD", "Queensland", 6),
+                 ("WA", "Western Australia", 6), ("SA", "South Australia", 6), ("TAS", "Tasmania", 6),
+                 ("ACT", "Australian Capital Territory", 2), ("NT", "Northern Territory", 2)]
+SENATE_SEATS = 76
+SENATE_LABELS = {"ALP": "Labor", "LIB": "Liberal", "NAT": "Nationals", "LNP": "LNP", "CLP": "Country Liberal",
+                 "GRN": "Greens", "ONP": "One Nation", "JLN": "Jacqui Lambie Network", "UAP": "United Australia",
+                 "COAL": "Liberal / Nationals", "KAP": "Katter's Australian", "SFF": "Shooters, Fishers and Farmers",
+                 "CA": "Centre Alliance"}
+
+
+def fed_senate_final_path(year):
+    return LIVE_DATA / f"council-fed-{year}-final.json"
+
+
+def senate_party(name):
+    """A Senate group's ticket name -> party key ('Liberal & Nationals' and the like are joint Coalition tickets)."""
+    n = re.sub(r"\s*\([^)]*\)(\s+(Branch|Inc\.?))?$", "", (name or "").strip())
+    if re.search(r"(?i)liberal\s*(&|/|and)\s*(the\s+)?nationals", n):
+        return "COAL"
+    if re.fullmatch(r"(?i)liberal national party( of queensland)?", n):
+        return "LNP"
+    return party_key(n)
+
+
+def build_fed_senate_live(src=None, prev_council=None):
+    """The Senate count saved by fetch_aec_live.py, as an upper house document (None if there isn't one).
+    prev_council: the previous election's Senate document, for the senators who aren't up for election."""
+    src = Path(src) if src else FEDLIVE_DIR
+    if not (src / "event.txt").exists():
+        return None
+    ev = (src / "event.txt").read_text().strip()
+    title, rows = _aec_csv(src / f"SenateFirstPrefsByStateByVoteTypeDownload-{ev}.csv")
+    m = re.match(r"(\d{4}) Federal Election", title or "")
+    if not rows or not m:
+        return None
+    year = int(m.group(1))
+    _, counted = _aec_csv(src / f"SenateVotesCountedByStateDownload-{ev}.csv")
+    el_title, elected = _aec_csv(src / f"SenateSenatorsElectedDownload-{ev}.csv")
+    counted = {r["StateAb"]: r for r in counted}
+    regions, composition = [], defaultdict(int)
+    labels = {}
+    for ab, name, seats in SENATE_STATES:
+        groups = {}
+        for r in rows:
+            if r["StateAb"] != ab:
+                continue
+            g = groups.setdefault(r["Group"], {"code": r["Group"], "ticket": None, "votes": 0, "members": []})
+            g["votes"] += int(r["TotalVotes"] or 0)
+            if r["BallotPosition"] == "0":
+                g["ticket"] = r["PartyName"].strip()
+            else:
+                g["members"].append((r["CandidateDetails"], r["PartyName"].strip()))
+        formal = sum(g["votes"] for g in groups.values())
+        if not formal:
+            continue
+        won_here = [e for e in elected if e["StateAb"] == ab]
+        seats = max(seats, len(won_here))   # 12 a state after a double dissolution
+        quota = formal / (seats + 1)
+        out = []
+        for code, g in groups.items():
+            names = {f"{given.strip()} {sur.strip().title()}".lower() for d, _ in g["members"] if "," in d
+                     for sur, given in [d.split(",", 1)]}
+            if code == "UG":
+                gname, party, label = "Ungrouped", "IND", None
+            elif not g["ticket"]:
+                gname, party, label = f"Group {code}", "IND", None   # an unnamed group of independents
+            elif g["ticket"].lower() in names:
+                # A group named after its lead candidate (David Pocock): shown under that name.
+                gname = g["ticket"]
+                party, label = "IND", gname
+            else:
+                gname, party = g["ticket"], senate_party(g["ticket"])
+                # Known parties by their short name; others (and UAP's successors) by their own ticket name.
+                label = gname if party in ("OTH", "UAP") else SENATE_LABELS.get(party, gname)
+            out.append({"code": code, "name": gname, "party": party, "label": label, "votes": g["votes"],
+                        "pct": pct(g["votes"], formal), "quotas": round(g["votes"] / quota, 2), "members": g["members"]})
+        out.sort(key=lambda g: -g["votes"])
+        declared = len(won_here) >= seats
+        names_elected = []
+        if declared:
+            for g in out:
+                g["won"] = 0
+            for e in sorted(won_here, key=lambda e: int(e["ElectedOrder"] or 0)):
+                full = title_name(e["GivenNm"], e["Surname"])
+                key = f"{e['Surname'].strip().upper()}, {e['GivenNm'].strip()}".upper()
+                g = next((g for g in out if any(d.upper() == key for d, _ in g["members"])), None)
+                party = "IND" if g and g["party"] == "IND" else party_key(e["PartyAb"])
+                if party == "OTH" and g and g["party"] not in ("COAL",):
+                    party = g["party"]
+                if g:
+                    g["won"] += 1
+                names_elected.append(f"{full} ({party})")
+                ckey = (party, full if party == "IND" else (g["name"] if g else full) if party == "OTH"
+                        else SENATE_LABELS.get(party, party))
+                composition[ckey] += 1
+        for g in out:
+            g.pop("members")
+        c = counted.get(ab)
+        regions.append({"name": name, "seats": seats, "groups": out, "formal": formal,
+                        "counted": float(c["TotalPercentage"]) if c and c.get("TotalPercentage") else None,
+                        "declared": declared, "elected": names_elected})
+    if not regions:
+        return None
+    gens = [g for g in map(aec_generated, (title, el_title)) if g]
+    doc = {"id": f"fed-{year}", "house": "Senate", "seats": SENATE_SEATS,
+           "up": sum(r["seats"] for r in regions), "regions": regions,
+           "updated": max(gens).strftime("%A, %-d %B %Y %H:%M:%S") if gens else None,
+           "source": "Australian Electoral Commission", "sourceUrl": "https://tallyroom.aec.gov.au/",
+           "aecEvent": ev}
+    if len(regions) == len(SENATE_STATES) and all(r["declared"] for r in regions) and prev_council and doc["up"] < SENATE_SEATS:
+        # Senators not up for election: the state senators elected last time (six-year terms), as elected.
+        for r in prev_council.get("regions") or []:
+            if r["seats"] < 6:
+                continue   # territory senators serve one term
+            for s in r.get("elected") or []:
+                mm = re.match(r"(.*) \(([A-Z]+)\)$", s)
+                if mm:
+                    party = mm.group(2)
+                    composition[(party, mm.group(1) if party in ("IND", "OTH") else SENATE_LABELS.get(party, party))] += 1
+        if sum(composition.values()) == SENATE_SEATS:
+            doc["composition"] = [{"party": p, "label": l, "seats": n}
+                                  for (p, l), n in sorted(composition.items(), key=lambda kv: -kv[1])]
     return doc
 
 
@@ -1006,9 +1151,13 @@ def parse_ecq_electorate(name, enrolled, fp, tcp, declared_order, prev_shares):
             lead = None
             seat["inDoubt"] = True
         elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
             lead = None
             seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        # No preference count published yet, and nobody has half the first preferences: too early to call.
+        lead = None
+        seat["tooClose"] = True
     elif not declared and not tcp_total and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
         seat.pop("margin", None)
         lead = None
@@ -1147,9 +1296,13 @@ def parse_waec_district(name, results, full_names, summary, elected, prev_shares
             lead = None
             seat["inDoubt"] = True
         elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
             lead = None
             seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        # No preference count published yet, and nobody has half the first preferences: too early to call.
+        lead = None
+        seat["tooClose"] = True
     elif not declared and len(seat["tcp"]) == 2 and not tcp_total:
         # The WAEC has set up its preference count between a new pair and not counted it yet.
         seat.pop("margin", None)
@@ -1325,9 +1478,13 @@ def parse_ecsa_district(static, change, prev_shares):
             lead = None
             seat["inDoubt"] = True
         elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and
-                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 5):
+                                               seat["candidates"][0]["pct"] - seat["candidates"][1]["pct"] < 10):
             lead = None
             seat["tooClose"] = True
+    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+        # No preference count published yet, and nobody has half the first preferences: too early to call.
+        lead = None
+        seat["tooClose"] = True
     elif not declared and len(seat["tcp"]) == 2 and not tcp_total:
         # ECSA has set up its indicative count between a pair and not counted it yet.
         seat.pop("margin", None)
@@ -2846,6 +3003,12 @@ def main():
         docs.append(json.loads(NT2028_FINAL.read_text()))
     for f in sorted(LIVE_DATA.glob("tas-*-final.json")):   # Tasmania's next election, whenever it's held
         docs.append(json.loads(f.read_text()))
+    # Finished Senate counts (publish.py saves them), unless a hand-checked tools/data/upper file exists (build_upper
+    # writes those).
+    for f in sorted(LIVE_DATA.glob("council-fed-*-final.json")):
+        eid = f.name[len("council-"):-len("-final.json")]
+        if not (ROOT / "tools" / "data" / "upper" / f"{eid}.json").exists():
+            (OUT / f"council-{eid}.json").write_text(f.read_text())
     # Federal live counts once finished (publish.py saves them), unless the election is in FED_EVENTS by then.
     for f in sorted(LIVE_DATA.glob("fed-*-final.json")):
         doc = json.loads(f.read_text())

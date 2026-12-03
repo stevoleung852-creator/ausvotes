@@ -189,6 +189,6 @@ struct SeatStatusLegendItem: View {
         "Before polling day the \(commission) picks the two candidates it expects to finish on top in each seat and counts preferences between them. In these seats the votes show a different top two, so that count can't say who's ahead. Tap a grey seat for its numbers."
     }
     static func tooCloseText(_ commission: String) -> String {
-        "Less than a point separates the top two after preferences, or the top two are within 5 points on first preferences while the \(commission) is counting a different pair, or there's no preference count yet and nobody has half the first-preference votes. Tap a light grey seat for its numbers."
+        "Less than a point separates the top two after preferences, or the top two are within 10 points on first preferences while the \(commission) is counting a different pair, or there's no preference count yet and nobody has half the first-preference votes. Tap a light grey seat for its numbers."
     }
 }

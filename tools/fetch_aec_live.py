@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download the AEC's live House of Representatives count for a federal election into data-raw/fedlive/.
+"""Download the AEC's live House of Representatives and Senate count for a federal election into data-raw/fedlive/.
 
 During a count the AEC's tally room (tallyroom.aec.gov.au) links the current event from its home page
 (HouseDefault-<event>.htm) and publishes CSV downloads that it regenerates through the night and the weeks after:
@@ -7,10 +7,14 @@ During a count the AEC's tally room (tallyroom.aec.gov.au) links the current eve
   Downloads/HouseTcpByCandidateByVoteTypeDownload-<event>.csv          two-candidate preferred count
   Downloads/HouseMembersElectedDownload-<event>.csv                    declared members
   Downloads/GeneralEnrolmentByDivisionDownload-<event>.csv             enrolment, for "% counted"
+and for the Senate:
+  Downloads/SenateFirstPrefsByStateByVoteTypeDownload-<event>.csv      first preferences by group and candidate
+  Downloads/SenateVotesCountedByStateDownload-<event>.csv              enrolment and votes counted by state
+  Downloads/SenateSenatorsElectedDownload-<event>.csv                  senators elected, as each state is declared
 They're the same files the app's past federal results are built from (results.aec.gov.au, once the count ends).
 
 Between elections the tally room is empty (404), and a by-election uses it too, so this only saves anything when
-the tally room holds a federal general election. Then it writes event.txt and the four CSVs; otherwise it exits 0
+the tally room holds a federal general election. Then it writes event.txt and the CSVs; otherwise it exits 0
 with nothing saved. Costs one request when there's nothing to fetch.
 
 Usage:
@@ -26,7 +30,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 HEADERS = {"User-Agent": "VoteMap-data-builder/0.1"}
 FILES = ["HouseFirstPrefsByCandidateByVoteTypeDownload", "HouseTcpByCandidateByVoteTypeDownload",
-         "HouseMembersElectedDownload", "GeneralEnrolmentByDivisionDownload"]
+         "HouseMembersElectedDownload", "GeneralEnrolmentByDivisionDownload",
+         # The Senate count (optional: the House files are the ones that matter).
+         "SenateFirstPrefsByStateByVoteTypeDownload", "SenateVotesCountedByStateDownload",
+         "SenateSenatorsElectedDownload"]
 
 
 def get(url):
