@@ -13,6 +13,7 @@ extension Seat {
         case "QLD": "ECQ"
         case "ACT": "Elections ACT"
         case "WA": "WAEC"
+        case "TAS": "TEC"
         default: "electoral commission"
         }
     }

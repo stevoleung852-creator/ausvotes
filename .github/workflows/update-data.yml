@@ -17,6 +17,8 @@
 # (10 Mar 2029) counts.
 # The federal count needs none either: every run checks whether the AEC tally room has a federal election up (one
 # request between elections) and does the same, keeping polling day in tools/data/live/fed-<year>-date.txt.
+# So does Tasmania's next House of Assembly election (no fixed date): every run checks the TEC for results from a
+# year after 2025 (one request a year between elections) and saves tools/data/live/tas-<year>-final.json at the end.
 name: Update data
 
 on:

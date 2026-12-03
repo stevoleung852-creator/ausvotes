@@ -18,6 +18,9 @@ Historical results and boundaries stay bundled in the app.
                      The federal count (tools/fetch_aec_live.py) needs no flag either: every run checks whether the
                      AEC tally room has a federal election up, and fetches it until every division is declared.
                      FED_LIVE=off skips the check.
+                     Tasmania's next House of Assembly count (tools/fetch_tas_live.py) works like the federal one:
+                     every run checks the TEC for an election after 2025 until all 35 members are elected.
+                     TAS_LIVE=off skips the check.
   --fetch-econ       re-download RBA / ABS / ASIC / Treasury figures first (tools/build_econ.py, needs openpyxl;
                      then tools/build_indicators.py for inflation, wages, housing, jobs, GDP, budget, dollar, trade)
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
@@ -30,7 +33,7 @@ Historical results and boundaries stay bundled in the app.
                      then refresh MP photos from Wikimedia Commons (tools/fetch_photos.py; needs Pillow)
 
 Writes site/v1/manifest.json listing each file with a hash, so the app only downloads what changed.
-Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/qld2028, data-raw/act2028, data-raw/wa2029, data-raw/fedlive and data-raw/tvfy,
+Needs only the small bundled JSON (VoteMap/Resources/Data) plus data-raw/vic2026, data-raw/nsw2027, data-raw/qld2028, data-raw/act2028, data-raw/wa2029, data-raw/taslive, data-raw/fedlive and data-raw/tvfy,
 so it runs in CI without the large boundary downloads.
 """
 import hashlib
@@ -165,6 +168,13 @@ def main():
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_aec_live.py"), "--done", done or "-"])
         if r.returncode:
             print("fetch_aec_live.py failed; keeping the previous federal count")
+    if os.environ.get("TAS_LIVE") != "off":
+        # Tasmania: the date isn't fixed either, so check the TEC every run (one request a year while there's
+        # nothing up). Years already counted (tools/data/live/tas-<year>-final.json) aren't fetched again.
+        done = ",".join(f.name[4:8] for f in bd.LIVE_DATA.glob("tas-*-final.json"))
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_tas_live.py"), "--done", done or "-"])
+        if r.returncode:
+            print("fetch_tas_live.py failed; keeping the previous Tasmanian count")
     if "--fetch-live" in args:
         for script, _ in LIVE.values():
             run(script)
@@ -335,6 +345,25 @@ def main():
         entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
         manifest["files"][f"{eid}.json"] = entry
         print(f"{eid}: {len(doc['seats'])} divisions, counted {doc.get('counted')}%, AEC update {doc.get('updated')}")
+
+    # Tasmania: the TEC count (tas-<year>.json), once it has an election after 2025 up.
+    finals = {f.name[:-len("-final.json")]: json.loads(f.read_text()) for f in sorted(bd.LIVE_DATA.glob("tas-*-final.json"))}
+    if os.environ.get("TAS_LIVE") != "off":
+        prev = json.loads((BUNDLED / "tas-2025.json").read_text())   # same five divisions and boundaries
+        tas = bd.build_tas_live(prev, geo=prev["boundarySet"])
+        if tas and tas["year"] > 2025 and tas["id"] not in finals:
+            if not tas["provisional"] and len(tas["seats"]) == len(prev["seats"]):
+                bd.LIVE_DATA.mkdir(parents=True, exist_ok=True)
+                bd.tec_final_path(tas["year"]).write_text(json.dumps(tas, separators=(",", ":"), ensure_ascii=False))
+                print(f"{tas['id']}: every division's members elected; saved the final count")
+            finals[tas["id"]] = tas
+    for eid, doc in finals.items():
+        if (BUNDLED / f"{eid}.json").exists():
+            continue   # the app has it built in now
+        entry = write_json(f"{eid}.json", doc)
+        entry.update(kind="election", updated=doc.get("updated"), provisional=doc.get("provisional"))
+        manifest["files"][f"{eid}.json"] = entry
+        print(f"{eid}: {len(doc['seats'])} divisions, counted {doc.get('counted')}%, TEC update {doc.get('updated')}")
 
     council = bd.build_vic2026_council()
     if council:

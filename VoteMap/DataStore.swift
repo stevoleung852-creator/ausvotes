@@ -90,8 +90,8 @@ final class DataStore {
                 add(newest)
             }
         }
-        // A federal count found earlier (its id, e.g. fed-2028, is only known once found).
-        for id in Self.savedFederalIDs() where !elections.contains(where: { $0.id == id }) {
+        // A federal or Tasmanian count found earlier (its id, e.g. fed-2028, is only known once found).
+        for id in Self.savedUndatedIDs() where !elections.contains(where: { $0.id == id }) {
             let copies = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
             if let newest = copies.max(by: { (Self.vecDate($0.updated) ?? .distantPast) < (Self.vecDate($1.updated) ?? .distantPast) }) {
                 add(newest)
@@ -305,17 +305,18 @@ final class DataStore {
         URL.cachesDirectory.appending(path: "live-\(id).json")
     }
 
-    /// Ids of federal live counts this device has a copy of (saved, or downloaded from the data site).
-    private static func savedFederalIDs() -> [String] {
+    /// Ids of federal and Tasmanian live counts this device has a copy of (saved, or downloaded from the data site).
+    private static func savedUndatedIDs() -> [String] {
         let fm = FileManager.default
         var ids = Set<String>()
-        for name in (try? fm.contentsOfDirectory(atPath: URL.cachesDirectory.path)) ?? [] where name.hasPrefix("live-fed-") {
+        for name in (try? fm.contentsOfDirectory(atPath: URL.cachesDirectory.path)) ?? []
+        where name.hasPrefix("live-") && name.hasSuffix(".json") {
             ids.insert(String(name.dropFirst("live-".count).dropLast(".json".count)))
         }
         if let dir = RemoteData.cachedFile("")?.path, let names = try? fm.contentsOfDirectory(atPath: dir) {
-            for name in names where name.hasPrefix("fed-") && name.hasSuffix(".json") { ids.insert(String(name.dropLast(".json".count))) }
+            for name in names where name.hasSuffix(".json") { ids.insert(String(name.dropLast(".json".count))) }
         }
-        return ids.filter(LiveSource.isLiveFederal).sorted()
+        return ids.filter(LiveSource.isLiveUndated).sorted()
     }
 
     private static func loadSavedLive(_ id: String) -> Election? {
@@ -351,27 +352,59 @@ final class DataStore {
             try? JSONEncoder().encode(e).write(to: Self.savedLiveURL(id), options: .atomic)
             lastLiveFetch[id] = .now
         }
-        await discoverFederal()
+        let listed: [String]? = RemoteData.isConfigured ? (try? await RemoteData.listedFiles()) : nil
+        await discoverFederal(listed: listed)
+        await discoverTasmania(listed: listed)
+    }
+
+    /// Add the data site's copies of counts matching `isLive` the app doesn't have yet. True if the site's copy is
+    /// fresh enough (rebuilt in the last 25 minutes) that there's no need to ask the commission directly.
+    private func addListed(_ listed: [String]?, _ isLive: (String) -> Bool) async -> Bool {
+        guard let listed else { return false }
+        for name in listed where name.hasSuffix(".json") {
+            let id = String(name.dropLast(".json".count))
+            guard isLive(id), !elections.contains(where: { $0.id == id }) else { continue }
+            _ = try? await RemoteData.sync([name])
+            if let e = Self.loadRemote(id) { add(e) }
+        }
+        if let generated = RemoteData.lastGenerated, Date.now.timeIntervalSince(generated) < 25 * 60 { return true }
+        return false
     }
 
     /// A federal election has no fixed date, so look for its count: on the data site's list of files, or (if the site
     /// isn't set up or hasn't rebuilt for 25 minutes) in the AEC's tally room, which is empty between elections.
-    private func discoverFederal() async {
+    private func discoverFederal(listed: [String]?) async {
         guard !elections.contains(where: { LiveSource.isLiveFederal($0.id) && $0.isProvisional }) else { return }
-        if RemoteData.isConfigured, let names = try? await RemoteData.listedFiles() {
-            for name in names where name.hasPrefix("fed-") && name.hasSuffix(".json") {
-                let id = String(name.dropLast(".json".count))
-                guard LiveSource.isLiveFederal(id), !elections.contains(where: { $0.id == id }) else { continue }
-                _ = try? await RemoteData.sync([name])
-                if let e = Self.loadRemote(id) { add(e) }
-            }
-            if let generated = RemoteData.lastGenerated, Date.now.timeIntervalSince(generated) < 25 * 60 { return }
-        }
+        if await addListed(listed, LiveSource.isLiveFederal) { return }
         guard let count = try? await LiveResults.fetchAEC(LiveSource.federal.base) else { return }
         let id = "fed-\(count.year)"
         guard LiveSource.isLiveFederal(id), !elections.contains(where: { $0.id == id }), !count.seats.isEmpty else { return }
         let base = Election(id: id, jurisdiction: .federal, title: "\(count.year) Federal Election", year: count.year,
                             date: count.pollingDay ?? "", boundarySet: election(LiveSource.federal.previousElectionID)?.boundarySet ?? "fed2025",
+                            seatCount: 0, summary: [], seats: [], provisional: true, updated: nil, counted: nil)
+        let e = LiveResults.assemble(base: base, seats: count.seats.sorted { $0.name < $1.name }, updated: count.updated)
+        add(e)
+        try? JSONEncoder().encode(e).write(to: Self.savedLiveURL(id), options: .atomic)
+        lastLiveFetch[id] = .now
+    }
+
+    /// Tasmania's next election has no fixed date either: look on the data site, else on the TEC's results pages
+    /// for each year since the last bundled election (one request a year while there's nothing up).
+    private func discoverTasmania(listed: [String]?) async {
+        guard !elections.contains(where: { LiveSource.isLiveTasmania($0.id) && $0.isProvisional }) else { return }
+        if await addListed(listed, LiveSource.isLiveTasmania) { return }
+        let source = LiveSource.tasmania
+        let have = Set(elections.filter { $0.jurisdiction == .tas }.map(\.year))
+        let thisYear = Calendar(identifier: .gregorian).component(.year, from: .now)
+        let years = stride(from: thisYear, to: LiveSource.lastBundledTasmanianYear, by: -1).filter { !have.contains($0) }
+        let previous = election(source.previousElectionID)
+        guard !years.isEmpty,
+              let count = try? await LiveResults.fetchTEC(source.base, years: years,
+                                                          previous: LiveResults.previousShares(previous)) else { return }
+        let id = "tas-\(count.year)"
+        guard LiveSource.isLiveTasmania(id), !elections.contains(where: { $0.id == id }) else { return }
+        let base = Election(id: id, jurisdiction: .tas, title: "\(count.year) Tasmanian State Election", year: count.year,
+                            date: count.pollingDay ?? "", boundarySet: previous?.boundarySet ?? "tas-sed2025",
                             seatCount: 0, summary: [], seats: [], provisional: true, updated: nil, counted: nil)
         let e = LiveResults.assemble(base: base, seats: count.seats.sorted { $0.name < $1.name }, updated: count.updated)
         add(e)

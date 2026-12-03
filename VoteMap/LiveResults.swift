@@ -16,6 +16,9 @@ struct LiveSource: Sendable {
         case electionsACT(year: Int)
         /// WA Electoral Commission's results API (JSON), with the event found by year in its election list.
         case waec(year: Int)
+        /// Tasmanian Electoral Commission: a results page per division, with first preferences and the distribution
+        /// of preferences as HTML fragments, for the election's year.
+        case tec
     }
 
     let base: URL
@@ -92,14 +95,29 @@ struct LiveSource: Sendable {
         return y > lastBundledFederalYear
     }
 
+    /// Tasmania's next House of Assembly election. Its date isn't fixed either (an early election can be called),
+    /// so it's found the same way as the federal one, by looking on the data site or the TEC's results pages.
+    static let tasmania = LiveSource(base: URL(string: "https://www.tec.tas.gov.au")!, format: .tec,
+                                     previousElectionID: "tas-2025", upcoming: nil)
+    /// Newest Tasmanian election built into the app; a "tas-<year>" after it is a live count.
+    static let lastBundledTasmanianYear = 2025
+
+    static func isLiveTasmania(_ id: String) -> Bool {
+        guard id.hasPrefix("tas-"), let y = Int(id.dropFirst(4)) else { return false }
+        return y > lastBundledTasmanianYear
+    }
+
+    /// A live count for an election with no fixed date (federal or Tasmanian), whose id is only known once found.
+    static func isLiveUndated(_ id: String) -> Bool { isLiveFederal(id) || isLiveTasmania(id) }
+
     /// Where to fetch an election's live count, if it has one.
     static func forElection(_ id: String) -> LiveSource? {
-        byElectionID[id] ?? (isLiveFederal(id) ? federal : nil)
+        byElectionID[id] ?? (isLiveFederal(id) ? federal : isLiveTasmania(id) ? tasmania : nil)
     }
 
     /// Not built into the app: only known once its count has been fetched.
     static func isUnbundled(_ id: String) -> Bool {
-        byElectionID[id]?.upcoming != nil || isLiveFederal(id)
+        byElectionID[id]?.upcoming != nil || isLiveUndated(id)
     }
 }
 
@@ -126,12 +144,17 @@ enum LiveResults {
     static func retryDelay(afterFailures n: Int) -> Duration { .seconds(min(n + 1, 3) * 10 * 60) }
     private static let maxConcurrentRequests = 2
 
-    static func fetch(_ source: LiveSource, base: Election, previous: Election?) async throws -> Election {
-        // Previous result for swings: (district, party) -> first-preference %.
+    /// Previous result for swings: "district|party" -> first-preference %.
+    static func previousShares(_ previous: Election?) -> [String: Double] {
         var prevShare: [String: Double] = [:]
         for s in previous?.seats ?? [] {
             for c in s.candidates { prevShare["\(s.name)|\(c.party.rawValue)", default: 0] += c.pct }
         }
+        return prevShare
+    }
+
+    static func fetch(_ source: LiveSource, base: Election, previous: Election?) async throws -> Election {
+        let prevShare = previousShares(previous)
         let results: [(Seat, String?)]
         switch source.format {
         case .vec(let indexPath, let prefix):
@@ -149,6 +172,11 @@ enum LiveResults {
             results = try await fetchACT(source.base, year: year, previous: prevShare).filter { !done.contains($0.0.name) }
         case .aec:
             guard let count = try await fetchAEC(source.base) else { throw LiveResultsError.notStarted }
+            results = count.seats.map { ($0, count.updated) }
+        case .tec:
+            guard let count = try await fetchTEC(source.base, years: [base.year], previous: prevShare) else {
+                throw LiveResultsError.notStarted
+            }
             results = count.seats.map { ($0, count.updated) }
         }
         var seats: [Seat] = []
@@ -722,20 +750,70 @@ enum LiveResults {
                       swing: swings[$0.name], elected: false)
         }
         // Projection. Ungrouped independents stand alone: their votes don't add up to a group's quota.
-        func groupKey(_ r: Row) -> String { "\(r.party.rawValue)|\(r.partyName)|\(r.party == .IND ? r.name : "")" }
-        var groupVotes: [String: Int] = [:]
-        for r in rows { groupVotes[groupKey(r), default: 0] += r.votes }
-        var won: [String: Int] = [:]
-        var full = 0
-        if formal > 0 {
-            let quota = Double(formal) / Double(actMembers + 1)
-            for (g, v) in groupVotes { won[g] = min(Int(Double(v) / quota), actMembers) }
-            full = min(won.values.reduce(0, +), actMembers)
-            let left = groupVotes.map { (g, v) in (rem: Double(v) / quota - Double(won[g] ?? 0), votes: v, g: g) }
+        let hc = hareClark(rows.map { HareClarkRow(name: $0.name, party: $0.party, partyName: $0.partyName, votes: $0.votes,
+                                                    group: "\($0.party.rawValue)|\($0.partyName)|\($0.party == .IND ? $0.name : "")") },
+                           seats: actMembers)
+        let enrolled = Int(stats["enrolment"] ?? 0), total = Int(stats["total votes"] ?? 0)
+        return Seat(
+            name: name, region: "ACT", mapName: name, key: name, candidates: candidates, tcp: [], winner: hc.winner,
+            members: hc.members.isEmpty ? nil : hc.members, formal: formal, margin: nil,
+            counted: enrolled > 0 && total > 0 ? (1000 * Double(total) / Double(enrolled)).rounded() / 10 : nil,
+            declared: false, enrolled: enrolled > 0 && total > 0 ? enrolled : nil,
+            totalVotes: enrolled > 0 && total > 0 ? total : nil, counter: "Elections ACT", quotaSeats: hc.quotaSeats)
+    }
+
+    // MARK: Hare-Clark (mirrors build_data.py hare_clark_members)
+
+    /// A candidate in a multi-member electorate. `group` is the ballot group whose votes pool: a party, independents
+    /// standing together, or one ungrouped independent.
+    struct HareClarkRow { let name: String; let party: Party; let partyName: String; let votes: Int; let group: String }
+
+    struct HareClarkResult { let members: [Winner]; let winner: Winner?; let declared: Bool; let quotaSeats: Int? }
+
+    /// Who fills an electorate's seats. `elected`: candidate name -> order elected, as far as the distribution of
+    /// preferences has got. `current`: each candidate's votes part-way through it (excluded candidates at 0); else
+    /// first preferences. Until every seat is filled, each group gets the members it has elected or one seat per full
+    /// quota of its votes, whichever is more; the seats left go to the largest remainders among groups that still
+    /// have candidates in the count, filled by their highest-polling candidates.
+    static func hareClark(_ rows: [HareClarkRow], seats: Int, current: [String: Int]? = nil,
+                          elected: [String: Int] = [:]) -> HareClarkResult {
+        func now(_ r: HareClarkRow) -> Int { current?[r.name] ?? r.votes }
+        func inCount(_ r: HareClarkRow) -> Bool { current == nil || now(r) > 0 }
+        let order = Dictionary(uniqueKeysWithValues: rows.enumerated().map { ($1.name, $0) })
+        let done = rows.filter { elected[$0.name] != nil }.sorted { elected[$0.name]! < elected[$1.name]! }
+        let declared = done.count >= seats
+        let formal = rows.reduce(0) { $0 + $1.votes }
+        var chosen: [HareClarkRow] = []
+        var quotaSeats: Int?
+        if declared {
+            chosen = Array(done.prefix(seats))
+        } else if formal > 0 {
+            let quota = Double(formal) / Double(seats + 1)
+            var votes: [String: Int] = [:], wins: [String: Int] = [:]
+            var still = Set<String>()
+            for r in rows {
+                votes[r.group, default: 0] += now(r)
+                if elected[r.name] != nil { wins[r.group, default: 0] += 1 } else if inCount(r) { still.insert(r.group) }
+            }
+            var won: [String: Int] = [:]
+            for (g, v) in votes { won[g] = max(wins[g] ?? 0, min(Int(Double(v) / quota), seats)) }
+            let filled = won.values.reduce(0, +)
+            quotaSeats = min(filled, seats)
+            let left = votes.filter { still.contains($0.key) }
+                .map { (rem: Double($0.value) / quota - Double(won[$0.key] ?? 0), votes: $0.value, g: $0.key) }
                 .sorted { ($0.rem, $0.votes, $0.g) > ($1.rem, $1.votes, $1.g) }
-            for x in left.prefix(max(0, actMembers - full)) { won[x.g, default: 0] += 1 }
+            for x in left.prefix(max(0, seats - filled)) { won[x.g, default: 0] += 1 }
+            for (g, n) in won where n > 0 {
+                let mine = done.filter { $0.group == g }
+                let rest = rows.filter { $0.group == g && elected[$0.name] == nil && inCount($0) }
+                    .sorted { (now($0), -order[$0.name]!) > (now($1), -order[$1.name]!) }
+                chosen += (mine + rest).prefix(n)
+            }
+            chosen.sort { a, b in
+                let ea = elected[a.name] ?? Int.max, eb = elected[b.name] ?? Int.max
+                return ea != eb ? ea < eb : (now(a), -order[a.name]!) > (now(b), -order[b.name]!)
+            }
         }
-        let chosen = won.flatMap { g, n in rows.filter { groupKey($0) == g }.prefix(n) }.sorted { $0.votes > $1.votes }
         let members = chosen.map { Winner(name: $0.name, party: $0.party, partyName: $0.partyName) }
         var count: [Party: Int] = [:], fp: [Party: Int] = [:]
         for m in chosen { count[m.party, default: 0] += 1 }
@@ -744,13 +822,159 @@ enum LiveResults {
             Winner(name: "\(count[lead]!) of \(chosen.count) seats", party: lead,
                    partyName: chosen.first { $0.party == lead }!.partyName)
         }
-        let enrolled = Int(stats["enrolment"] ?? 0), total = Int(stats["total votes"] ?? 0)
+        return HareClarkResult(members: members, winner: winner, declared: declared, quotaSeats: quotaSeats)
+    }
+
+    // MARK: Tasmanian Electoral Commission (mirrors tools/fetch_tas_live.py and build_data.py build_tas_live)
+
+    /// Members each Tasmanian division elects (Hare-Clark).
+    static let tasMembers = 7
+
+    struct TECCount { let year: Int; let pollingDay: String?; let seats: [Seat]; let updated: String? }
+
+    /// The first of `years` whose House of Assembly count the TEC has up with votes counted, or nil if none has.
+    /// Each election's results live at /house-of-assembly/elections-<year>/results/: an index linking a page per
+    /// division, each loading a first preferences fragment and (once counting gets to it) a distribution one.
+    static func fetchTEC(_ base: URL, years: [Int], previous: [String: Double]) async throws -> TECCount? {
+        for year in years {
+            let root = base.appending(path: "house-of-assembly/elections-\(year)")
+            let index: String
+            do { index = try await get(root.appending(path: "results/index.html")) }
+            catch LiveResultsError.unavailable { continue }
+            catch LiveResultsError.notStarted { continue }
+            catch { throw friendly(error) }
+            let divisions = Set(matches(#"href="([a-z]+)/index\.html"#, in: index).map { $0[1] }).sorted()
+            func page(_ d: String) -> URL { root.appending(path: "results/\(d)/index.html") }
+            let pages = try await fetchAll(divisions.map(page))
+            var fragments: [String: (fp: URL?, dist: URL?)] = [:]
+            for d in divisions {
+                for m in matches(#"w3-include-html="([^"]*/(fp|dist)-[^"/]*\.html)""#, in: pages[page(d)] ?? "") {
+                    let url = m[1].hasPrefix("/") ? URL(string: m[1], relativeTo: base)?.absoluteURL
+                        : root.appending(path: "results/\(d)/\(m[1])")
+                    if m[2] == "fp" { fragments[d, default: (nil, nil)].fp = url } else { fragments[d, default: (nil, nil)].dist = url }
+                }
+            }
+            let got = try await fetchAll(fragments.values.flatMap { [$0.fp, $0.dist].compactMap { $0 } })
+            var seats: [Seat] = []
+            var texts: [String] = []
+            for d in divisions {
+                guard let fp = fragments[d]?.fp.flatMap({ got[$0] }) else { continue }
+                let dist = fragments[d]?.dist.flatMap { got[$0] } ?? ""
+                let seat = parseTECDivision(name: d.capitalized, fp: fp, dist: dist, previousShares: previous)
+                if seat.formal > 0 { seats.append(seat); texts += [fp, dist] }
+            }
+            guard !seats.isEmpty else { continue }   // results pages up, but no votes counted yet
+            let home = try? await get(root.appending(path: "index.html"))
+            let day = matches(#"Saturday (\d{1,2}) ([A-Z][a-z]{2})[a-z]* (\#(year))"#, in: home ?? "").first
+                .map { "\($0[1]) \($0[2]) \($0[3])" }
+            return TECCount(year: year, pollingDay: day, seats: seats, updated: tecUpdated(texts))
+        }
+        return nil
+    }
+
+    /// "Results as at: 10:46am Tuesday 29 July 2025" -> "Tuesday, 29 July 2025 10:46:00", the latest of the fragments.
+    static func tecUpdated(_ fragments: [String]) -> String? {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.timeZone = TimeZone(identifier: "Australia/Hobart")
+        f.dateFormat = "h:mm a d MMMM yyyy"
+        let dates = fragments.compactMap { frag -> Date? in
+            guard let m = matches(#"Results as at:(?:&nbsp;|\s)*(\d{1,2}:\d{2})\s*([ap]m)\s+\w+\s+(\d{1,2} [A-Z][a-z]+ \d{4})"#,
+                                  in: frag).first else { return nil }
+            return f.date(from: "\(m[1]) \(m[2].uppercased()) \(m[3])")
+        }
+        guard let d = dates.max() else { return nil }
+        f.locale = Locale(identifier: "en_AU")
+        f.dateFormat = "EEEE, d MMMM yyyy HH:mm:ss"
+        return f.string(from: d)
+    }
+
+    static func tecParty(_ group: String) -> (Party, String) {
+        let table: [(String, Party, String)] = [
+            ("labor", .ALP, "Labor"), ("liberal", .LIB, "Liberal"), ("greens", .GRN, "Greens"),
+            ("nationals", .NAT, "Nationals"), ("shooters", .SFF, "Shooters, Fishers and Farmers"),
+            ("lambie", .JLN, "Jacqui Lambie Network"), ("^group [a-z]+$|^ungrouped$|^independents?$", .IND, "Independent"),
+        ]
+        let g = group.trimmingCharacters(in: .whitespaces)
+        for (pattern, party, name) in table where g.range(of: pattern, options: [.regularExpression, .caseInsensitive]) != nil {
+            return (party, name)
+        }
+        let name = g.replacingOccurrences(of: #"^The\s+|\s+Party$"#, with: "", options: .regularExpression)
+        return (.OTH, name.isEmpty ? "Independent" : name)
+    }
+
+    /// A fragment's groups, each with its candidate rows (ballot name, votes, status), and its summary
+    /// ("total formal votes", "electors on roll", ...). Commented-out rows are dropped.
+    static func tecGroups(_ fragment: String) -> (groups: [(String, [(String, Int, String)])], stats: [String: Double]) {
+        let html = fragment.replacingOccurrences(of: #"(?s)<!--.*?-->"#, with: "", options: .regularExpression)
+        var groups: [(String, [(String, Int, String)])] = []
+        var stats: [String: Double] = [:]
+        for part in matches(#"<h3([^>]*)>(.*?)</h3>(.*?)(?=<h3|$)"#, in: html, options: .dotMatchesLineSeparators) {
+            var rows: [(String, Int, String)] = []
+            for row in matches(#"<tr[^>]*>(.*?)</tr>"#, in: part[3], options: .dotMatchesLineSeparators).map({ $0[1] })
+            where row.contains(#"class="ha-table candidate-name"#) {
+                let cells = matches(#"<td[^>]*>(.*?)</td>"#, in: row, options: .dotMatchesLineSeparators).map { text($0[1]) }
+                guard cells.count >= 3, let v = number(cells[2]) else { continue }
+                if row.contains(#"align="right""#) { stats[cells[1].lowercased()] = v }
+                else { rows.append((cells[1], Int(v), cells.count > 3 ? cells[3] : "")) }
+            }
+            if !part[1].contains("summary") { groups.append((text(part[2]), rows)) }
+        }
+        return (groups, stats)
+    }
+
+    /// One division: first preferences by group, enrolment and ballot papers counted, and (once the distribution of
+    /// preferences has started) who's elected, in order, and everyone's votes now. Mirrors build_data.py
+    /// parse_tec_division.
+    static func parseTECDivision(name: String, fp: String, dist: String, previousShares: [String: Double]) -> Seat {
+        let (groups, stats) = tecGroups(fp)
+        var rows: [HareClarkRow] = []
+        var names: [String: String] = [:]   // ballot name -> display name
+        for (head, list) in groups {
+            let (party, partyName) = tecParty(head)
+            let grouped = party == .IND && head.lowercased() != "ungrouped"
+            for (ballot, votes, _) in list {
+                let n = vecName(ballot)
+                names[ballot] = n
+                // Independents standing together share their votes, like a party; ungrouped ones stand alone.
+                rows.append(HareClarkRow(name: n, party: party, partyName: partyName, votes: votes,
+                                         group: grouped ? "IND|\(head)|\(head)" : "\(party.rawValue)|\(partyName)|\(party == .IND ? n : "")"))
+            }
+        }
+        rows.sort { $0.votes > $1.votes }
+        let formal = rows.reduce(0) { $0 + $1.votes }
+        var swings: [String: Double] = [:]
+        for p in Set(rows.map(\.party)).subtracting([.IND, .OTH]) {
+            guard let before = previousShares["\(name)|\(p.rawValue)"], let lead = rows.first(where: { $0.party == p }) else { continue }
+            let now = rows.filter { $0.party == p }.reduce(0.0) { $0 + pct($1.votes, formal) }
+            swings[lead.name] = ((now - before) * 10).rounded(.toNearestOrEven) / 10
+        }
+        var current: [String: Int]?
+        var elected: [String: Int] = [:]
+        if dist.range(of: #"Results after count:(?:&nbsp;|\s)*\d+"#, options: .regularExpression) != nil {
+            var now: [String: Int] = [:]
+            for (_, list) in tecGroups(dist).groups {
+                for (ballot, votes, status) in list {
+                    guard let n = names[ballot] else { continue }
+                    now[n] = votes
+                    if let m = matches(#"^Elected\s+(\d+)"#, in: status).first { elected[n] = Int(m[1]) }
+                }
+            }
+            current = now
+        }
+        let hc = hareClark(rows, seats: tasMembers, current: current, elected: elected)
+        let candidates = rows.map {
+            Candidate(name: $0.name, party: $0.party, partyName: $0.partyName, votes: $0.votes, pct: pct($0.votes, formal),
+                      swing: swings[$0.name], elected: elected[$0.name] != nil)
+        }
+        let enrolled = Int(stats["electors on roll"] ?? 0), total = Int(stats["total ballot papers counted"] ?? 0)
+        let known = enrolled > 0 && total > 0
         return Seat(
-            name: name, region: "ACT", mapName: name, key: name, candidates: candidates, tcp: [], winner: winner,
-            members: members.isEmpty ? nil : members, formal: formal, margin: nil,
-            counted: enrolled > 0 && total > 0 ? (1000 * Double(total) / Double(enrolled)).rounded() / 10 : nil,
-            declared: false, enrolled: enrolled > 0 && total > 0 ? enrolled : nil,
-            totalVotes: enrolled > 0 && total > 0 ? total : nil, counter: "Elections ACT", quotaSeats: full)
+            name: name, region: "TAS", mapName: name, key: name, candidates: candidates, tcp: [], winner: hc.winner,
+            members: hc.members.isEmpty ? nil : hc.members, formal: formal, margin: nil,
+            counted: known ? (1000 * Double(total) / Double(enrolled)).rounded() / 10 : nil,
+            declared: hc.declared, enrolled: known ? enrolled : nil, totalVotes: known ? total : nil, counter: "TEC",
+            quotaSeats: hc.quotaSeats)
     }
 
     // MARK: NSW Electoral Commission (mirrors tools/fetch_nsw2027.py and build_data.py parse_nswec_district)

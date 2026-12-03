@@ -1205,22 +1205,60 @@ def act_updated(page):
     return when.strftime("%A, %-d %B %Y %H:%M:%S")
 
 
-def act_projection(candidates, seats=ACT_MEMBERS):
-    """Seats per party from first preferences: one per full quota, the rest to the largest remainders.
-    Returns ({party: seats}, seats won on full quotas)."""
-    votes = defaultdict(int)
-    for c in candidates:   # ungrouped independents stand alone: their votes don't add up to a group's
-        votes[act_group(c)] += c["votes"]
-    formal = sum(votes.values())
-    if not formal:
-        return {}, 0
-    quota = formal / (seats + 1)
-    won = {p: min(int(v // quota), seats) for p, v in votes.items()}
-    full = min(sum(won.values()), seats)
-    left = sorted(((v / quota - won[p], v, p) for p, v in votes.items()), reverse=True)
-    for _, _, p in left[:max(0, seats - full)]:
-        won[p] += 1
-    return {p: n for p, n in won.items() if n}, full
+def hare_clark_members(seat, seats, current=None, elected=None):
+    """Who fills a multi-member electorate's seats (Hare-Clark: ACT, Tasmania). Sets members, winner ("N of 7
+    seats", the party with most), declared and, until every seat is filled, quotaSeats.
+    elected: {candidate name: order elected}, as far as the distribution of preferences has got.
+    current: {candidate name: votes now} part-way through it (excluded candidates at 0); else first preferences.
+    Until every seat is filled, each group's seats are projected: the members it has elected or one per full
+    quota of its votes, whichever is more, then the seats left go to the largest remainders among groups that
+    still have candidates in the count, filled by their highest-polling candidates."""
+    cands, elected = seat["candidates"], elected or {}
+    group = lambda c: c.get("_group") or act_group(c)
+    now = lambda c: current.get(c["name"], c["votes"]) if current is not None else c["votes"]
+    done = sorted((c for c in cands if c["name"] in elected), key=lambda c: elected[c["name"]])
+    for c in done:
+        c["elected"] = True
+    seat["declared"] = len(done) >= seats
+    formal = sum(c["votes"] for c in cands)
+    if seat["declared"]:
+        chosen = done[:seats]
+    elif formal:
+        quota = formal / (seats + 1)
+        votes, wins, still = defaultdict(int), defaultdict(int), set()
+        for c in cands:
+            votes[group(c)] += now(c)
+            if c["name"] in elected:
+                wins[group(c)] += 1
+            elif current is None or now(c) > 0:
+                still.add(group(c))
+        won = {g: max(wins[g], min(int(v // quota), seats)) for g, v in votes.items()}
+        full = min(sum(won.values()), seats)
+        left = sorted(((v / quota - won[g], v, g) for g, v in votes.items() if g in still), reverse=True)
+        for _, _, g in left[:max(0, seats - sum(won.values()))]:
+            won[g] += 1
+        chosen = []
+        for g, n in won.items():
+            mine = [c for c in done if group(c) == g]
+            rest = sorted((c for c in cands if group(c) == g and c not in mine and (current is None or now(c) > 0)),
+                          key=lambda c: -now(c))
+            chosen += (mine + rest)[:n]
+        chosen.sort(key=lambda c: (c["name"] not in elected, elected.get(c["name"], 0), -now(c), cands.index(c)))
+        seat["quotaSeats"] = full
+    else:
+        chosen = []
+    if not chosen:
+        return seat
+    seat["members"] = [{"name": c["name"], "party": c["party"], "partyName": c["partyName"]} for c in chosen]
+    count, fp = defaultdict(int), defaultdict(int)
+    for c in chosen:
+        count[c["party"]] += 1
+    for c in cands:
+        fp[c["party"]] += c["votes"]
+    lead = max(count, key=lambda p: (count[p], fp[p]))
+    seat["winner"] = {"name": f"{count[lead]} of {len(chosen)} seats", "party": lead,
+                      "partyName": next(c["partyName"] for c in chosen if c["party"] == lead)}
+    return seat
 
 
 def act_group(c):
@@ -1270,28 +1308,9 @@ def parse_act_electorate(name, table, prev_shares, elected=None):
         seat["counted"] = round(100 * total / enrolled, 1)
     key = lambda s: re.sub(r"[^a-z]", "", s.lower())
     by_name = {key(c["name"]): c for c in seat["candidates"]}
-    chosen = [by_name[key(n)] for n in (elected or []) if key(n) in by_name]
-    seat["declared"] = len(chosen) >= ACT_MEMBERS
-    if seat["declared"]:
-        for c in chosen:
-            c["elected"] = True
-    else:
-        won, full = act_projection(seat["candidates"])
-        chosen = sorted((c for g, n in won.items() for c in [x for x in seat["candidates"] if act_group(x) == g][:n]),
-                        key=lambda c: -c["votes"])
-        seat["quotaSeats"] = full
-    if not chosen:
-        return seat
-    seat["members"] = [{"name": c["name"], "party": c["party"], "partyName": c["partyName"]} for c in chosen]
-    count, fp = defaultdict(int), defaultdict(int)
-    for c in chosen:
-        count[c["party"]] += 1
-    for c in seat["candidates"]:
-        fp[c["party"]] += c["votes"]
-    lead = max(count, key=lambda p: (count[p], fp[p]))
-    seat["winner"] = {"name": f"{count[lead]} of {len(chosen)} seats", "party": lead,
-                      "partyName": next(c["partyName"] for c in chosen if c["party"] == lead)}
-    return seat
+    # The spreadsheets come out once the distribution is finished, so it's all five or first preferences.
+    done = [by_name[key(n)]["name"] for n in (elected or []) if key(n) in by_name]
+    return hare_clark_members(seat, ACT_MEMBERS, elected={n: i for i, n in enumerate(done, 1)} if len(done) >= ACT_MEMBERS else None)
 
 
 def build_act2028(prev_doc, geo=None, src=None):
@@ -1322,6 +1341,145 @@ def build_act2028(prev_doc, geo=None, src=None):
     doc = election_doc(f"act-{year}", "act", f"{year} ACT Territory Election", year, date, geo, seats)
     doc["provisional"] = any(not s["declared"] for s in seats)
     doc["updated"] = act_updated(page)
+    share = [s["counted"] for s in seats if s.get("counted") is not None]
+    doc["counted"] = round(sum(share) / len(share), 1) if share else None
+    return doc
+
+
+# ---------------------------------------------------------------- Tasmania (live TEC pages)
+# Files saved by tools/fetch_tas_live.py: year.txt, polling-day.txt and, per division, fp-<division>.html (first
+# preferences) and dist-<division>.html (the distribution of preferences, once counting gets to it). Tasmania's
+# election date isn't fixed, so the election is whichever year the fetcher found. Each division elects seven
+# members (Hare-Clark). Until the distribution finishes, seats are projected like the ACT's (hare_clark_members),
+# from where the distribution has got to if it's started, else first preferences.
+TASLIVE_DIR = RAW / "taslive"
+TAS_MEMBERS = 7
+TEC_PARTIES = [  # (pattern, key, display name), as the 2025 results name the groups
+    (r"labor", "ALP", "Labor"), (r"liberal", "LIB", "Liberal"), (r"greens", "GRN", "Greens"),
+    (r"nationals", "NAT", "Nationals"), (r"shooters", "SFF", "Shooters, Fishers and Farmers"),
+    (r"lambie", "JLN", "Jacqui Lambie Network"), (r"^group [a-z]+$|^ungrouped$|^independents?$", "IND", "Independent"),
+]
+
+
+def tec_final_path(year):
+    return LIVE_DATA / f"tas-{year}-final.json"
+
+
+def tec_party(group):
+    for pat, key, name in TEC_PARTIES:
+        if re.search(pat, group.strip(), re.I):
+            return key, name
+    return "OTH", re.sub(r"^The\s+|\s+Party$", "", group.strip()) or "Independent"
+
+
+def tec_updated(*fragments):
+    """'Results as at: 10:46am Tuesday 29 July 2025' -> 'Tuesday, 29 July 2025 10:46:00' (Hobart keeps Sydney's
+    time), the latest of the fragments given."""
+    from datetime import datetime
+    stamps = []
+    for f in fragments:
+        m = re.search(r"Results as at:(?:&nbsp;|\s)*(\d{1,2}:\d{2}\s*[ap]m)\s+\w+\s+(\d{1,2} [A-Z][a-z]+ \d{4})", f or "")
+        if m:
+            stamps.append(datetime.strptime(f"{m.group(1).replace(' ', '').upper()} {m.group(2)}", "%I:%M%p %d %B %Y"))
+    return max(stamps).strftime("%A, %-d %B %Y %H:%M:%S") if stamps else None
+
+
+def tec_groups(fragment):
+    """[(group heading, [(ballot name, sitting member, votes, status)])] and the summary {label: number}, from a
+    first preferences or distribution fragment (commented-out rows dropped)."""
+    text = re.sub(r"<!--.*?-->", "", fragment, flags=re.S)
+    groups, stats = [], {}
+    for part in re.split(r"(?=<h3)", text):
+        head = re.match(r"<h3([^>]*)>(.*?)</h3>", part, re.S)
+        if not head:
+            continue
+        rows = []
+        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", part, re.S):
+            cells = CELL_RE.findall(row)
+            if len(cells) < 3 or 'class="ha-table candidate-name' not in row:
+                continue
+            label, num = _text(cells[1]), to_num(_text(cells[2]))
+            if 'align="right"' in row:
+                if num is not None:
+                    stats[label.lower()] = num
+            elif num is not None:
+                rows.append((label, "&bull;" in cells[0] or "•" in cells[0], int(num), _text(cells[3]) if len(cells) > 3 else ""))
+        if "summary" not in head.group(1):
+            groups.append((_text(head.group(2)), rows))
+    return groups, stats
+
+
+def parse_tec_division(name, fp, dist, prev_shares):
+    """One division: first preferences by group and candidate, enrolment and ballot papers; and, once the
+    distribution of preferences has started, who's elected (in order) and each candidate's votes now. Mirrors
+    LiveResults.parseTECDivision."""
+    seat = {"name": name, "region": "TAS", "mapName": name, "key": name, "winner": None, "candidates": [], "tcp": [],
+            "counter": "TEC"}
+    groups, stats = tec_groups(fp)
+    names = {}
+    for head, rows in groups:
+        party, party_name = tec_party(head)
+        grouped = party == "IND" and head.lower() != "ungrouped"
+        for ballot, sitting, votes, _ in rows:
+            sur, _, given = ballot.partition(",")
+            c = {"name": title_name(given.strip(), sur.strip().upper()) if given else ballot.title(), "party": party,
+                 "partyName": party_name, "votes": votes, "swing": None, "elected": False}
+            if grouped:   # independents standing together share their votes, like a party
+                c["_group"] = ("IND", head, head)
+            seat["candidates"].append(c)
+            names[ballot] = c["name"]
+    finish_seat(seat)
+    for p in {c["party"] for c in seat["candidates"]} - {"IND", "OTH"}:
+        if (name, p) in prev_shares:   # the party's swing, on its leading candidate
+            lead = next(c for c in seat["candidates"] if c["party"] == p)
+            lead["swing"] = round(sum(c["pct"] for c in seat["candidates"] if c["party"] == p) - prev_shares[(name, p)], 1)
+    enrolled, total = int(stats.get("electors on roll") or 0), int(stats.get("total ballot papers counted") or 0)
+    if enrolled and total:
+        seat["enrolled"], seat["totalVotes"] = enrolled, total
+        seat["counted"] = round(100 * total / enrolled, 1)
+    current, elected = None, {}
+    if dist and re.search(r"Results after count:(?:&nbsp;|\s)*\d+", dist):
+        current = {}
+        for _, rows in tec_groups(dist)[0]:
+            for ballot, _, votes, status in rows:
+                if ballot in names:
+                    current[names[ballot]] = votes
+                    m = re.match(r"Elected\s+(\d+)", status)
+                    if m:
+                        elected[names[ballot]] = int(m.group(1))
+    hare_clark_members(seat, TAS_MEMBERS, current=current, elected=elected)
+    for c in seat["candidates"]:
+        c.pop("_group", None)
+    return seat
+
+
+def build_tas_live(prev_doc, geo=None, src=None):
+    src = Path(src) if src else TASLIVE_DIR
+    if not (src / "year.txt").exists():
+        return None
+    year = int((src / "year.txt").read_text().strip())
+    prev = {}
+    for s in prev_doc["seats"]:
+        for c in s["candidates"]:
+            prev[(s["name"], c["party"])] = prev.get((s["name"], c["party"]), 0) + c["pct"]
+    seats, frags = [], []
+    for f in sorted(src.glob("fp-*.html")):
+        div = f.stem[3:]
+        fp = f.read_text()
+        dist = (src / f"dist-{div}.html").read_text() if (src / f"dist-{div}.html").exists() else ""
+        seat = parse_tec_division(div.capitalize(), fp, dist, prev)
+        if seat["candidates"] and seat["formal"]:
+            seats.append(seat)
+            frags += [fp, dist]
+    if not seats:
+        return None
+    day = (src / "polling-day.txt").read_text().strip() if (src / "polling-day.txt").exists() else ""
+    m = re.search(r"(\d{1,2}) ([A-Z][a-z]{2})[a-z]* (\d{4})", day)
+    date = f"{m.group(1)} {m.group(2)} {m.group(3)}" if m else str(year)
+    geo = geo or pick_boundaries("tas", year, [s["name"] for s in seats])
+    doc = election_doc(f"tas-{year}", "tas", f"{year} Tasmanian State Election", year, date, geo, seats)
+    doc["provisional"] = any(not s["declared"] for s in seats)
+    doc["updated"] = tec_updated(*frags)
     share = [s["counted"] for s in seats if s.get("counted") is not None]
     doc["counted"] = round(sum(share) / len(share), 1) if share else None
     return doc
@@ -2468,6 +2626,8 @@ def main():
         docs.append(json.loads(ACT2028_FINAL.read_text()))
     if WA2029_FINAL.exists():
         docs.append(json.loads(WA2029_FINAL.read_text()))
+    for f in sorted(LIVE_DATA.glob("tas-*-final.json")):   # Tasmania's next election, whenever it's held
+        docs.append(json.loads(f.read_text()))
     # Federal live counts once finished (publish.py saves them), unless the election is in FED_EVENTS by then.
     for f in sorted(LIVE_DATA.glob("fed-*-final.json")):
         doc = json.loads(f.read_text())

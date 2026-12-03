@@ -281,17 +281,38 @@ struct ProjectedMembersSection: View {
                 }
                 .accessibilityElement(children: .combine)
             }
-            Text("Leading: " + members.map(\.name).joined(separator: ", "))
-                .font(.caption).foregroundStyle(.secondary)
+            if elected.isEmpty {
+                Text("Leading: " + members.map(\.name).joined(separator: ", "))
+                    .font(.caption).foregroundStyle(.secondary)
+            } else {
+                Text("Elected: " + elected.joined(separator: ", "))
+                    .font(.caption)
+                let rest = members.map(\.name).filter { !elected.contains($0) }
+                if !rest.isEmpty {
+                    Text("Leading for the rest: " + rest.joined(separator: ", "))
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+            }
         } header: {
-            Text("\(members.count) seats, projected")
+            Text(elected.isEmpty ? "\(members.count) seats, projected" : "\(elected.count) of \(members.count) seats elected")
         } footer: {
             Text(footer)
         }
     }
 
+    /// Members the distribution of preferences has elected so far, in the order they were elected.
+    private var elected: [String] {
+        let done = Set(seat.candidates.filter { $0.elected == true }.map(\.name))
+        return members.map(\.name).filter(done.contains)
+    }
+
     private var footer: String {
         let n = members.count
+        if !elected.isEmpty {
+            return "\(seat.commission) is distributing preferences: \(elected.count) of the \(n) members are elected so far."
+                + " The rest are projected from where the count has got to: each party's votes now, one seat per full"
+                + " quota and the rest to the largest remainders, filled by its highest-polling candidates still in the count."
+        }
         let quota = String(format: "%.1f%%", 100 / Double(n + 1))
         let full = min(seat.quotaSeats ?? 0, n)
         let onQuotas = full == 0 ? "No seats are won on full quotas yet"
