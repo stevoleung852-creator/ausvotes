@@ -464,9 +464,19 @@ struct SeatTrendChart: View {
         }
     }
 
+    /// The four parties with the most votes over the years, plus any that reached 15% at one election (a new party
+    /// surging, like One Nation in 2026, has a small total but belongs on the chart). At most six.
     private var topParties: [Party] {
-        var totals: [Party: Double] = [:]
-        for (_, s) in history { for c in s.candidates { totals[c.party, default: 0] += c.pct } }
-        return totals.filter { $0.key != .OTH }.sorted { $0.value > $1.value }.prefix(4).map(\.key)
+        var totals: [Party: Double] = [:], best: [Party: Double] = [:]
+        for (_, s) in history {
+            for c in s.candidates {
+                totals[c.party, default: 0] += c.pct
+                best[c.party] = max(best[c.party] ?? 0, s.share(of: c.party))
+            }
+        }
+        let ranked = totals.filter { $0.key != .OTH }.sorted { $0.value > $1.value }.map(\.key)
+        let top = Array(ranked.prefix(4))
+        let surging = ranked.dropFirst(4).filter { (best[$0] ?? 0) >= 15 }
+        return Array((top + surging).prefix(6))
     }
 }
