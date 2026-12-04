@@ -1675,7 +1675,8 @@ struct EconomyScreen: View {
                         }
                         .padding(.horizontal, 16)
                       } else {
-                        regionPicker.padding(.horizontal, 16).padding(.bottom, 4)
+                       VStack(spacing: 0) {
+                        regionPicker.padding(.horizontal, 16).padding(.top, 8)
                         if region != nil {
                             PartyKey(terms: terms).frame(maxWidth: .infinity, alignment: .leading)
                                 .padding(.horizontal, 20).padding(.bottom, 4)
@@ -1711,6 +1712,7 @@ struct EconomyScreen: View {
                              ?? "Shading shows the party in government: blue for the Coalition (Liberal–National), red for Labor. Tap a figure for how it went under each prime minister, what affects it, and the official data.")
                             .font(.caption).foregroundStyle(.secondary)
                             .padding(.horizontal, 20).padding(.vertical, 12)
+                       }
                       }
                     }
                     .background(Color(.systemGroupedBackground))
@@ -1853,7 +1855,7 @@ struct EconomyScreen: View {
                         .accessibilityAddTraits(selected ? .isSelected : [])
                     }
                 }
-                .padding(.horizontal, 16).padding(.vertical, 8)
+                .padding(.horizontal, 16).padding(.bottom, 12)
             }
             .onChange(of: activeTopic) { _, id in
                 guard let id else { return }
