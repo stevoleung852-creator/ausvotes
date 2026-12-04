@@ -1857,6 +1857,9 @@ struct EconomyScreen: View {
                 }
                 .padding(.horizontal, 16).padding(.bottom, 12)
             }
+            // Keeps the chip row off the top edge of the page's safe area. Touching it, the row took the navigation
+            // bar's height as its own inset and drew its chips below the bar, out of sight and out of reach.
+            .padding(.top, 1)
             .onChange(of: activeTopic) { _, id in
                 guard let id else { return }
                 withAnimation(.snappy) { chips.scrollTo(id, anchor: .center) }
