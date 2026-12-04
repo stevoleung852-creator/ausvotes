@@ -65,7 +65,7 @@ struct SpendingCompare: Codable {
 struct SpendingCompareView: View {
     let compare: SpendingCompare
     @State private var byGovernment = false
-    @AppStorage("spending.noCovid") private var noCovid = false
+    @AppStorage("spending.noCovid") private var noCovid = true
 
     private var rows: [SpendingCompare.Row] { noCovid ? compare.noCovid : compare.all }
     private var years: [String: [String]] { noCovid ? compare.yearsNoCovid : compare.years }

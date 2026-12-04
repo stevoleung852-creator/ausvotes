@@ -1617,6 +1617,10 @@ struct EconomyScreen: View {
     @AppStorage(CustomChartStore.key) private var customRaw = ""
     @State private var editing: CustomChart?
     @State private var expandedChart: CustomChart?
+    @State private var query = ""
+    @State private var searching = false
+    /// The topic card at the top of the screen, highlighted in the jump bar.
+    @State private var activeTopic: String?
 
     /// A saved chart's bars-or-lines setting, written back to the saved list.
     private func barsBinding(_ id: UUID) -> Binding<Bool> {
@@ -1656,7 +1660,21 @@ struct EconomyScreen: View {
                     let all = region.map { StateEconomy.series(data, $0, national: national) } ?? national
                     let terms = region.map { StateEconomy.terms(store.leaders(of: $0)) } ?? data.terms
                     let rows = region.map { StateEconomy.rows(data, $0) } ?? [:]
+                    ScrollViewReader { proxy in
                     ScrollView {
+                      if !query.trimmingCharacters(in: .whitespaces).isEmpty {
+                        searchResults(all: all) { card, id in
+                            let box = toggles.box(for: card)
+                            if !box.on.contains(id) { box.on.append(id) }
+                            searching = false
+                            query = ""
+                            Task {
+                                try? await Task.sleep(for: .milliseconds(350))
+                                withAnimation { proxy.scrollTo(card.id, anchor: .top) }
+                            }
+                        }
+                        .padding(.horizontal, 16)
+                      } else {
                         regionPicker.padding(.horizontal, 16).padding(.bottom, 4)
                         if region != nil {
                             PartyKey(terms: terms).frame(maxWidth: .infinity, alignment: .leading)
@@ -1671,24 +1689,41 @@ struct EconomyScreen: View {
                                                     onExpand: { expandedChart = chart },
                                                     onEdit: { editing = chart },
                                                     onDelete: { customRaw = CustomChartStore.encode(customCharts.filter { $0.id != chart.id }) })
+                                    .id(chart.orderID)
                                 case .card(let card):
                                     if card.series.contains(where: { all[$0] != nil }) {
                                         EconomyCardView(card: card, data: data, all: all, terms: terms, stateRows: rows, national: national,
                                                         toggles: toggles.box(for: card)) {
                                             fullScreen = card
                                         }
+                                        .id(card.id)
                                     }
                                 }
                             }
                             CreateChartTile { editing = CustomChart(name: "", series: [], fromYear: nil, scaled: false) }
                         }
+                        .scrollTargetLayout()
                         .padding(.horizontal, 16)
                         Text(region.map { r in "\(r.label): shading shows the party in government in the state: blue for the Liberals or Coalition, red for Labor. \(StateEconomy.nationalOnly) Tap a figure for its trend against Australia's." }
                              ?? "Shading shows the party in government: blue for the Coalition (Liberal–National), red for Labor. Tap a figure for how it went under each prime minister, what affects it, and the official data.")
                             .font(.caption).foregroundStyle(.secondary)
                             .padding(.horizontal, 20).padding(.vertical, 12)
+                      }
                     }
                     .background(Color(.systemGroupedBackground))
+                    .onScrollTargetVisibilityChange(idType: String.self, threshold: 0.15) { ids in
+                        if let first = ids.first, first != activeTopic { activeTopic = first }
+                    }
+                    .safeAreaInset(edge: .top, spacing: 0) {
+                        if query.trimmingCharacters(in: .whitespaces).isEmpty {
+                            topicBar(topics: topics(all: all)) { id in
+                                activeTopic = id
+                                withAnimation(.snappy) { proxy.scrollTo(id, anchor: .top) }
+                            }
+                        }
+                    }
+                    .searchable(text: $query, isPresented: $searching, prompt: "Search figures, e.g. wage growth")
+                    }
                     // On the page's own scroll view, not the whole screen: otherwise the full-screen chart and the
                     // chart builder (shown over it) inherit pull-to-refresh.
                     .refreshable { await store.refreshEconomy() }
@@ -1730,6 +1765,96 @@ struct EconomyScreen: View {
                 CustomiseEconomyView(all: customCharts.map(\.item) + EconomyCard.all.map(\.item), order: $order, hidden: $hidden)
             }
         }
+    }
+
+    /// Figures matching the search, each with the chart it's in. Tapping one switches it on in that chart and
+    /// scrolls there.
+    @ViewBuilder
+    private func searchResults(all: [String: EconSeries], open: @escaping (EconomyCard, String) -> Void) -> some View {
+        let words = query.lowercased().split(whereSeparator: { !$0.isLetter && !$0.isNumber }).map { w in
+            w.count > 3 && w.hasSuffix("s") ? String(w.dropLast()) : String(w)
+        }
+        let cards = blocks.compactMap { if case .card(let c) = $0 { c } else { nil } }
+        let matches: [(card: EconomyCard, series: EconSeries)] = cards.flatMap { card in
+            card.series.compactMap { all[$0] }.filter { s in
+                let hay = "\(s.title) \(s.chip) \(card.title)".lowercased()
+                    .split(whereSeparator: { !$0.isLetter && !$0.isNumber })
+                return words.allSatisfy { w in hay.contains { $0.hasPrefix(w) } }
+            }.map { (card, $0) }
+        }
+        if matches.isEmpty {
+            ContentUnavailableView.search(text: query).padding(.top, 40)
+        } else {
+            VStack(alignment: .leading, spacing: 0) {
+                ForEach(Array(matches.enumerated()), id: \.offset) { i, m in
+                    Button { open(m.card, m.series.id) } label: {
+                        HStack(spacing: 12) {
+                            Circle().fill(m.series.color).frame(width: 8, height: 8)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(m.series.title).font(.subheadline).foregroundStyle(.primary)
+                                Label("In \(m.card.title)", systemImage: m.card.symbol)
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            if let last = m.series.points.last {
+                                Text(m.series.format(last.value)).font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
+                            }
+                            Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                        }
+                        .padding(.vertical, 10)
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityHint("Shows it in the \(m.card.title) chart")
+                    if i < matches.count - 1 { Divider() }
+                }
+            }
+            .padding(.horizontal, 16).padding(.vertical, 4)
+            .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
+        }
+    }
+
+    /// The cards on screen, in order, for the jump bar: (id, short name, symbol).
+    private func topics(all: [String: EconSeries]) -> [(id: String, title: String, symbol: String)] {
+        blocks.compactMap { block in
+            switch block {
+            case .card(let c): c.series.contains { all[$0] != nil } ? (c.id, c.title, c.symbol) : nil
+            case .chart(let c): (c.orderID, c.name.isEmpty ? "My chart" : c.name, "chart.xyaxis.line")
+            }
+        }
+    }
+
+    /// A row of topic chips pinned under the search bar; tapping one jumps to that card. The card at the top
+    /// of the screen is highlighted, and the row scrolls to keep it in view.
+    private func topicBar(topics: [(id: String, title: String, symbol: String)], jump: @escaping (String) -> Void) -> some View {
+        ScrollViewReader { chips in
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(topics, id: \.id) { t in
+                        let selected = activeTopic == t.id
+                        Button { jump(t.id) } label: {
+                            Label(t.title, systemImage: t.symbol)
+                                .font(.footnote.weight(.semibold))
+                                .lineLimit(1)
+                                .padding(.horizontal, 12).padding(.vertical, 7)
+                                .background(selected ? Color.accentColor.opacity(0.16) : Color(.tertiarySystemFill), in: .capsule)
+                                .foregroundStyle(selected ? Color.accentColor : .primary)
+                        }
+                        .buttonStyle(.plain)
+                        .id(t.id)
+                        .accessibilityHint("Jumps to the \(t.title) chart")
+                        .accessibilityAddTraits(selected ? .isSelected : [])
+                    }
+                }
+                .padding(.horizontal, 16).padding(.vertical, 8)
+            }
+            .onChange(of: activeTopic) { _, id in
+                guard let id else { return }
+                withAnimation(.snappy) { chips.scrollTo(id, anchor: .center) }
+            }
+        }
+        .background(.bar)
+        .overlay(alignment: .bottom) { Divider() }
     }
 
     /// Australia or one state, as a row of chips.
@@ -1819,10 +1944,16 @@ private struct EconomyCardView: View {
     let national: [String: EconSeries]
     @Bindable var toggles: EconomyToggles.Box
     let onExpand: () -> Void
+    @State private var showAll = false
 
     var body: some View {
         let available = card.series.filter { all[$0] != nil }
         let shown = available.filter { toggles.on.contains($0) }.compactMap { all[$0] }
+        // Collapsed, the list shows the figures switched on in the chart (or the first three), unless that
+        // would hide only one row.
+        let short = shown.isEmpty ? Array(available.prefix(3)) : shown.map(\.id)
+        let collapsible = available.count - short.count > 1
+        let rows = collapsible && !showAll ? available.filter { short.contains($0) } : available
         VStack(alignment: .leading, spacing: 12) {
             HStack {
                 Label(card.title, systemImage: card.symbol).font(.headline)
@@ -1842,12 +1973,11 @@ private struct EconomyCardView: View {
                 MultiSeriesChart(series: shown, terms: terms)
                     .environment(\.econChartHeight, 200)
                     .environment(\.econBars, toggles.bars)
-                AskAIRow(prompt: AskAIPrompt(question: "I'm looking at \(card.title.lowercased()) figures for Australia. What's behind these trends, how do they relate to each other, and how have governments of each side affected them?",
-                                             context: shown.map(\.askAISummary)),
-                         subtitle: "What's behind these trends")
+                AskAIWhyRow(prompt: AskAIPrompt(question: "I'm looking at \(card.title.lowercased()) figures for Australia. What's behind these trends, how do they relate to each other, and how have governments of each side affected them?",
+                                                context: shown.map(\.askAISummary)))
             }
             VStack(spacing: 0) {
-                ForEach(available, id: \.self) { id in
+                ForEach(rows, id: \.self) { id in
                     if let s = all[id] {
                         NavigationLink {
                             if let pair = stateRows[id] {
@@ -1865,16 +1995,37 @@ private struct EconomyCardView: View {
                                     }
                                 }
                                 Spacer()
-                                Text(s.points.last.map { s.format($0.value) } ?? "").font(.subheadline.monospacedDigit())
-                                    .foregroundStyle(.secondary)
+                                VStack(alignment: .trailing, spacing: 1) {
+                                    Text(s.points.last.map { s.format($0.value) } ?? "").font(.subheadline.monospacedDigit())
+                                        .foregroundStyle(.secondary)
+                                    if let change = s.yearChange {
+                                        Text("\(change.then) a year ago").font(.caption2.monospacedDigit()).foregroundStyle(.tertiary)
+                                    }
+                                }
+                                .accessibilityElement(children: .ignore)
+                                .accessibilityLabel(s.yearChange.map { "\($0.now), \($0.spoken)" } ?? (s.points.last.map { s.format($0.value) } ?? ""))
                                 Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
                             }
                             .padding(.vertical, 8)
                             .contentShape(.rect)
                         }
                         .buttonStyle(.plain)
-                        if id != available.last { Divider() }
+                        if id != rows.last || collapsible { Divider() }
                     }
+                }
+                if collapsible {
+                    Button { withAnimation(.snappy) { showAll.toggle() } } label: {
+                        HStack {
+                            Text(showAll ? "Show fewer" : "Show all \(available.count) figures")
+                            Spacer()
+                            Image(systemName: showAll ? "chevron.up" : "chevron.down").font(.caption.weight(.semibold))
+                        }
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(Color.accentColor)
+                        .padding(.vertical, 10)
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
                 }
             }
             if card.id == "spendingCats", let compare = data.spendingCompare {
@@ -1907,6 +2058,44 @@ private struct EconomyCardView: View {
         }
         .padding(16)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
+    }
+}
+
+/// Under a card's chart: one row that opens the Ask AI menu about the figures shown.
+private struct AskAIWhyRow: View {
+    let prompt: AskAIPrompt
+
+    var body: some View {
+        AskAIMenu(prompt: prompt) {
+            HStack(spacing: 8) {
+                Image(systemName: "sparkles")
+                Text("Ask AI what's behind these trends")
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right").font(.caption.weight(.semibold))
+            }
+            .font(.subheadline.weight(.semibold))
+            .foregroundStyle(Color.accentColor)
+            .padding(.horizontal, 12).padding(.vertical, 11)
+            .background(LinearGradient(colors: [Color.indigo.opacity(0.12), Color.purple.opacity(0.08)],
+                                       startPoint: .leading, endPoint: .trailing),
+                        in: .rect(cornerRadius: 12))
+            .contentShape(.rect(cornerRadius: 12))
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("Ask AI what's behind these trends")
+    }
+}
+
+extension EconSeries {
+    /// The value a year before the newest one, and the newest: ("$265.4bn", "$286.6bn", "up from $265.4bn a year earlier").
+    /// Neutral wording only: whether a rise is good depends on the figure and on who you ask.
+    var yearChange: (then: String, now: String, spoken: String)? {
+        guard let last = points.last,
+              let t = Calendar.current.date(byAdding: .year, value: -1, to: last.date),
+              let before = points.last(where: { $0.date <= t })?.value else { return nil }
+        let now = format(last.value), then = format(before)
+        if now == then { return (then, now, "unchanged from a year earlier") }
+        return (then, now, "\(last.value > before ? "up" : "down") from \(then) a year earlier")
     }
 }
 
