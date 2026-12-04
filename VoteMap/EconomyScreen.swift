@@ -1681,7 +1681,7 @@ struct EconomyScreen: View {
                                 .padding(.horizontal, 20).padding(.bottom, 4)
                         }
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: sizeClass == .regular ? 400 : 300), spacing: 16, alignment: .top)],
-                                  spacing: 16) {
+                                  spacing: 16 - EconomyScreen.jumpGap) {
                             ForEach(blocks) { block in
                                 switch block {
                                 case .chart(let chart):
@@ -1689,6 +1689,7 @@ struct EconomyScreen: View {
                                                     onExpand: { expandedChart = chart },
                                                     onEdit: { editing = chart },
                                                     onDelete: { customRaw = CustomChartStore.encode(customCharts.filter { $0.id != chart.id }) })
+                                    .padding(.top, EconomyScreen.jumpGap)
                                     .id(chart.orderID)
                                 case .card(let card):
                                     if card.series.contains(where: { all[$0] != nil }) {
@@ -1696,11 +1697,13 @@ struct EconomyScreen: View {
                                                         toggles: toggles.box(for: card)) {
                                             fullScreen = card
                                         }
+                                        .padding(.top, EconomyScreen.jumpGap)
                                         .id(card.id)
                                     }
                                 }
                             }
                             CreateChartTile { editing = CustomChart(name: "", series: [], fromYear: nil, scaled: false) }
+                                .padding(.top, EconomyScreen.jumpGap)
                         }
                         .scrollTargetLayout()
                         .padding(.horizontal, 16)
@@ -1813,6 +1816,10 @@ struct EconomyScreen: View {
             .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
         }
     }
+
+    /// Space above each card, part of the card's own frame so a jump to it lands with this gap under the
+    /// jump bar. The grid's own row spacing is reduced by the same amount, so cards stay 16 points apart.
+    static let jumpGap: CGFloat = 12
 
     /// The cards on screen, in order, for the jump bar: (id, short name, symbol).
     private func topics(all: [String: EconSeries]) -> [(id: String, title: String, symbol: String)] {
