@@ -612,6 +612,7 @@ struct PolicyDetailView: View {
     @State private var expanded: Set<String> = []
     @State private var showAllVotes = false
     @State private var showAssistant = false
+    @State private var playingVideo: VideoToPlay?
     @AppStorage(ReadPolicies.key) private var readRaw = ""
     private var isRead: Bool { ReadPolicies.ids(readRaw).contains(policy.id) }
 
@@ -648,7 +649,7 @@ struct PolicyDetailView: View {
                 .buttonStyle(.plain)
             }
 
-            PolicyVideosSection(policy: policy)
+            PolicyVideosSection(policy: policy, playing: $playingVideo)
 
             Section {
                 ForEach(policy.parties) { s in
@@ -730,6 +731,7 @@ struct PolicyDetailView: View {
         }
         .wideScreenMargins()
         .sheet(isPresented: $showAssistant) { PolicyAssistantView(policy: policy) }
+        .sheet(item: $playingVideo) { VideoPlayerSheet(item: $0) }
         .navigationTitle(title)
         .toolbar(removing: .title)
         .toolbar {

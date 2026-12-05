@@ -792,7 +792,9 @@ struct WatchSittingButton: View {
 struct PolicyVideosSection: View {
     @Environment(DataStore.self) private var store
     let policy: Policy
-    @State private var playing: VideoToPlay?
+    /// Owned by the page, which presents the player once from its List. A sheet on this Section was
+    /// applied to every row, and on iPad opening a video then also closed the screen that showed the page.
+    @Binding var playing: VideoToPlay?
     @State private var showAll = false
 
     private struct Item: Identifiable {
@@ -841,7 +843,6 @@ struct PolicyVideosSection: View {
             } footer: {
                 Text("Recordings from Parliament House's YouTube channel (from March 2024). Votes play from the moment they were taken; speeches open at the start of that day's sitting.")
             }
-            .sheet(item: $playing) { VideoPlayerSheet(item: $0) }
         }
     }
 
