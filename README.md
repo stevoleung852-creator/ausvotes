@@ -50,17 +50,17 @@ Sources (raw files in `data-raw/`, simplified boundaries in `data-build/geo/` ma
 
 ## Victoria 2026 (counting in progress)
 
-The 28 Nov 2026 results come from the VEC's live district pages and are provisional: each district shows who is leading, how much is counted, and the VEC's last-updated time, until it is declared.
+The 28 Nov 2026 results use the [VEC district pages](https://www.vec.vic.gov.au/results/2026-results/district-election-page). The app distinguishes seat calls from formal declarations. Preference distributions replace the early two-candidate counts, even if the finalists differ from the two first-preference leaders. While the VEC withholds the Ripon preference totals, the app labels [ABC News' call for Megan Read](https://www.abc.net.au/news/elections/vic/2026/guide/ripo) as a projection. A VEC preference count or declaration supersedes that call.
 
-**In the app:** while Victoria 2026 is on screen and the app is open, it downloads the latest count from the VEC every 10 minutes (2 requests at a time), plus on the banner's refresh button or pull-to-refresh on Results. If a refresh fails it keeps the last results, says why, and waits longer before retrying (10, 20, then 30 minutes). The newest count fetched is saved on the device, so the app opens with it next time. Code: `VoteMap/LiveResults.swift` (a Swift port of the Python parser) and `DataStore.refreshLive`.
-
-Every device running the app fetches ~90 pages per refresh straight from the VEC. That's fine for personal use; before releasing the app publicly, put a small server in between that fetches once and serves all users.
+While Victoria 2026 is on screen, the app checks the data site every 10 minutes or on manual refresh. If the site is stale or has invalid preference candidates, the app reads district pages directly from the VEC, two at a time. On failure it keeps the last results and backs off before retrying. See `VoteMap/LiveResults.swift` and `DataStore.refreshLive`.
 
 **Bundled snapshot:** to update the copy that ships inside the app:
 
 ```bash
 python3 -I tools/fetch_vic2026.py   # re-download the 88 district pages (about 1 minute)
+python3 -I tools/fetch_vic2026_council.py  # refresh all eight upper house regions
 python3 -I tools/build_data.py      # rebuild the app data
+python3 -m unittest discover -s tools -p test_vic2026.py
 ```
 
 Then rebuild the app. The data folder is bundled as a whole, so no Xcode project changes are needed.

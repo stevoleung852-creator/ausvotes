@@ -13,7 +13,7 @@ struct SeatDetailView: View {
     /// The question for Ask AI, with this seat's figures.
     private var askPrompt: AskAIPrompt {
         let place = "\(seat.name), \(election.jurisdiction.label)"
-        let undecided = seat.isInDoubt || seat.isTooClose || seat.tcpIsWrongPair || election.isProvisional
+        let undecided = seat.isInDoubt || seat.isTooClose || seat.tcpIsWrongPair || seat.winner == nil
         var facts = ["Election: \(election.title) (\(election.date))\(election.isProvisional ? ", still being counted" : "")"]
         if let c = seat.counted { facts.append("Counted so far: about \(Int(c.rounded()))% of enrolled voters") }
         facts += seat.candidates.prefix(8).map { "First preferences: \($0.name) (\($0.partyName)) \(String(format: "%.1f", $0.pct))%" }
@@ -23,10 +23,14 @@ struct SeatDetailView: View {
         }
         if seat.tcpIsWrongPair { facts.append("The two-candidate count isn't between the top two on first preferences, so it may not show the real contest") }
         if seat.isInDoubt { facts.append("Status in the app: in doubt") } else if seat.isTooClose { facts.append("Status in the app: too close to call") }
-        if let w = seat.winner, !undecided { facts.append("Winner: \(w.name) (\(w.partyName))") }
+        if let w = seat.winner, !undecided {
+            let status = seat.abcProjection == true ? "ABC projection, awaiting VEC preferences" : (seat.isLeadOnly ? "Provisional leader" : "Winner")
+            facts.append("\(status): \(w.name) (\(w.partyName))")
+        }
         if let m = seat.margin, !seat.tcpIsWrongPair { facts.append("Margin: \(String(format: "%.1f", m)) points") }
         let q = undecided
             ? "Why is the seat of \(place) still undecided, and how could preferences decide who wins?"
+            : seat.isLeadOnly ? "Explain the provisional result in \(place) and what the swing tells us. Make clear that the seat is awaiting declaration."
             : "Explain the result in the seat of \(place) at the \(String(election.year)) election: who won, why, and what the swing tells us."
         return AskAIPrompt(question: q, context: facts, source: "electoral commission's results")
     }
@@ -92,7 +96,8 @@ struct SeatDetailView: View {
                 Section {
                     TwoCandidateBar(a: seat.tcp[0], b: seat.tcp[1])
                 } header: {
-                    Text(seat.isInDoubt || seat.tcpIsWrongPair ? "Two-candidate count (not the leading pair)" : "Two-candidate preferred")
+                    Text(seat.preferencesDistributed == true ? "After preference distribution" :
+                         seat.isInDoubt || seat.tcpIsWrongPair ? "Two-candidate count (not the leading pair)" : "Two-candidate preferred")
                 } footer: {
                     if seat.tcpIsWrongPair, seat.candidates.count >= 2 {
                         let a = seat.candidates[0], b = seat.candidates[1]
@@ -226,6 +231,7 @@ struct SeatDetailView: View {
             return "Largest party\(seat.isLeadOnly ? " so far" : ""): \(seat.winner?.party.name ?? "—")"
         }
         if seat.isLeadOnly {
+            if seat.abcProjection == true { return "ABC projection · awaiting VEC preferences" }
             let counted = seat.counted.map { ", \(Int($0.rounded()))% counted" } ?? ""
             return "Leading\(counted)"
         }

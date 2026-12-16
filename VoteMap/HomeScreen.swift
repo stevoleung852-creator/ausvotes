@@ -261,7 +261,8 @@ struct HomeScreen: View {
                         Text("LIVE").font(.caption.weight(.heavy))
                             .padding(.horizontal, 7).padding(.vertical, 3)
                             .background(.orange, in: .capsule).foregroundStyle(.white)
-                        Text(live.counted.map { "About \(Int($0.rounded()))% counted" } ?? "Counting in progress")
+                        Text(full.allVictoriaSeatsCalled ? "Awaiting final declarations" :
+                             live.counted.map { "About \(Int($0.rounded()))% counted" } ?? "Counting in progress")
                             .font(.caption.weight(.medium)).foregroundStyle(.secondary)
                         Spacer()
                         Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
@@ -313,7 +314,7 @@ struct HomeScreen: View {
                 .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(.orange.opacity(0.35), lineWidth: 1))
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("\(live.title), live. \(full.leadingCaption). " + all.map { "\($0.party.name) \($0.seats)" }.joined(separator: ", "))
+            .accessibilityLabel("\(live.title), live. \(full.majorityCaption). \(full.leadingCaption). " + all.map { "\($0.party.name) \($0.seats)" }.joined(separator: ", "))
         }
     }
 

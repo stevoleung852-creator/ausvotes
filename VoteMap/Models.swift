@@ -96,9 +96,23 @@ extension Election {
         }
     }
     var declaredSeatCount: Int { seats.filter { $0.declared == true }.count }
+    var allVictoriaSeatsCalled: Bool {
+        id == "vic-2026" && seatCount == 88 && summary.reduce(0) { $0 + $1.seats } == seatCount
+    }
+    var coalitionSeats: Int {
+        summary.filter { Party.coalitionMembers.contains($0.party) }.reduce(0) { $0 + $1.seats }
+    }
+    var majorityCaption: String {
+        let needed = seatCount / 2 + 1
+        if allVictoriaSeatsCalled, coalitionSeats >= needed {
+            return "Coalition majority · \(coalitionSeats) of \(seatCount) seats · \(needed) needed"
+        }
+        return "\(needed) seats needed for a majority"
+    }
     /// "Leading in the count · no seats declared yet", or how many are declared, for a live count.
     var leadingCaption: String {
         let d = declaredSeatCount
+        if allVictoriaSeatsCalled { return "All \(seatCount) seats called · \(d) declared by the VEC" }
         if d == 0 { return "Seats leading in the count · none declared yet" }
         return "\(d) of \(seats.count) seats declared · the rest are leading"
     }
@@ -152,6 +166,10 @@ struct Seat: Codable, Identifiable {
     /// Live ACT counts only, before preferences are distributed: how many of the electorate's members are won on
     /// full quotas of first preferences. The rest of `members` is projected from the largest remainders.
     var quotaSeats: Int? = nil
+    /// The VEC's preference distribution supersedes its indicative two-candidate count.
+    var preferencesDistributed: Bool? = nil
+    /// Used only while the VEC has withheld the Ripon preference count.
+    var abcProjection: Bool? = nil
     /// Ahead in a count that isn't finished: show "leading" rather than "won".
     var isLeadOnly: Bool { declared == false }
 

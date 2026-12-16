@@ -99,10 +99,12 @@ final class DataStore {
         }
         // Start from the newest live count this device has fetched before, if any.
         for id in LiveSource.byElectionID.keys where LiveSource.byElectionID[id]?.upcoming == nil {
+            guard let bundled = election(id) else { continue }
             let candidates = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
+                .filter { Self.canRefresh(bundled, with: $0) }
             guard let newest = candidates.max(by: { (Self.vecDate($0.updated) ?? .distantPast) < (Self.vecDate($1.updated) ?? .distantPast) })
             else { continue }
-            if let s = Self.vecDate(newest.updated), let b = Self.vecDate(election(id)?.updated), s <= b { continue }
+            if newest.isProvisional, let s = Self.vecDate(newest.updated), let b = Self.vecDate(bundled.updated), s <= b { continue }
             apply(newest)
         }
     }
@@ -301,6 +303,21 @@ final class DataStore {
         return f.date(from: raw)
     }
 
+    /// Older caches and site builds read party names as candidates after the VEC changed its tables.
+    /// Reject those copies before they can replace the bundled results, including on a cold launch.
+    static func canRefresh(_ base: Election, with next: Election) -> Bool {
+        guard base.id == next.id else { return false }
+        guard base.id == "vic-2026" else { return true }
+        guard next.seats.count == base.seats.count, Set(next.seats.map(\.name)) == Set(base.seats.map(\.name)),
+              next.declaredSeatCount >= base.declaredSeatCount else { return false }
+        if next.isProvisional, let old = vecDate(base.updated), let new = vecDate(next.updated), new < old { return false }
+        return next.seats.allSatisfy { seat in
+            seat.tcp.allSatisfy { finalist in
+                seat.candidates.contains { $0.name == finalist.name && $0.party == finalist.party }
+            }
+        }
+    }
+
     private static func savedLiveURL(_ id: String) -> URL {
         URL.cachesDirectory.appending(path: "live-\(id).json")
     }
@@ -481,14 +498,15 @@ final class DataStore {
                     councils[id] = c
                 }
                 if let generated = RemoteData.lastGenerated, Date.now.timeIntervalSince(generated) < 25 * 60,
-                   let url = RemoteData.cachedFile("\(id).json") {
-                    serverCopy = try? JSONDecoder().decode(Election.self, from: Data(contentsOf: url))
+                   let remote = Self.loadRemote(id), Self.canRefresh(base, with: remote) {
+                    serverCopy = remote
                 }
             }
             if let serverCopy {
                 fresh = serverCopy
             } else {
                 fresh = try await LiveResults.fetch(source, base: base, previous: election(source.previousElectionID))
+                guard Self.canRefresh(base, with: fresh) else { throw LiveResultsError.nothingParsed }
             }
             apply(fresh)
             try? JSONEncoder().encode(fresh).write(to: Self.savedLiveURL(id), options: .atomic)

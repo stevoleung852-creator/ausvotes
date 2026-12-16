@@ -34,6 +34,15 @@ enum AIProvider: String, CaseIterable, Identifiable, Sendable {
 
     var needsAPIKey: Bool { self != .appleIntelligence }
 
+    /// The company that runs the service, named in the consent prompt.
+    var company: String {
+        switch self {
+        case .appleIntelligence: "Apple"
+        case .anthropic: "Anthropic"
+        case .openAI: "OpenAI"
+        }
+    }
+
     var defaultModel: String {
         switch self {
         case .appleIntelligence: ""
@@ -96,6 +105,14 @@ enum AISettings {
     static func apiKey(for provider: AIProvider) -> String? {
         guard let key = KeychainStore.read(account: provider.rawValue), !key.isEmpty else { return nil }
         return key
+    }
+
+    /// Whether the person has allowed questions to be sent to this provider. Apple Intelligence runs on the
+    /// device, so it needs no permission; Claude and ChatGPT ask once, before anything is sent.
+    static func consentKey(for provider: AIProvider) -> String { "aiConsent.\(provider.rawValue)" }
+
+    static func hasConsent(_ provider: AIProvider) -> Bool {
+        !provider.needsAPIKey || UserDefaults.standard.bool(forKey: consentKey(for: provider))
     }
 
     /// Ready to answer: Apple Intelligence available, or a key saved for Claude / ChatGPT.

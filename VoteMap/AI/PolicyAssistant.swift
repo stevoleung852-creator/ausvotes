@@ -202,9 +202,23 @@ struct PolicyAssistantView: View {
     @State private var error: String?
     @State private var client = AIClient()
     @State private var copied = false
+    @AppStorage(AISettings.consentKey(for: .anthropic)) private var consentAnthropic = false
+    @AppStorage(AISettings.consentKey(for: .openAI)) private var consentOpenAI = false
+    @State private var declined = false
+    /// Bumped whenever the list reappears (e.g. back from settings), so a key saved there is picked up.
+    @State private var keyCheck = 0
 
     private var provider: AIProvider { forcedProvider ?? AIProvider(rawValue: providerRaw) ?? .anthropic }
-    private var ready: Bool { AISettings.isReady(provider) }
+    private var ready: Bool { _ = keyCheck; return AISettings.isReady(provider) }
+    /// Claude and ChatGPT get nothing until the person allows it (asked once per provider).
+    private var consented: Bool {
+        switch provider {
+        case .appleIntelligence: true
+        case .anthropic: consentAnthropic
+        case .openAI: consentOpenAI
+        }
+    }
+    private var canAnswer: Bool { ready && consented }
 
     var body: some View {
         NavigationStack {
@@ -224,11 +238,14 @@ struct PolicyAssistantView: View {
                     // The chart normally sits inside the first answer (under "How each party voted");
                     // on its own only when there's no answer to put it in.
                     let firstAnswer = messages.first { $0.role == .assistant && !$0.text.isEmpty }?.id
-                    if let policy, !ready || (firstAnswer == nil && error != nil) {
+                    if ready && !consented { consentSection }
+                    if let policy, !canAnswer || (firstAnswer == nil && error != nil) {
                         Section { PartyVoteChart(policy: policy) }
                     }
 
-                    if ready {
+                    if ready && !consented {
+                        // Asked above, before the chart.
+                    } else if ready {
                         ForEach(messages.filter { !$0.hidden && !$0.text.isEmpty }) { m in
                             MessageBubble(message: m,
                                           chart: m.id == firstAnswer ? policy : nil,
@@ -300,6 +317,7 @@ struct PolicyAssistantView: View {
                     }
                     Color.clear.frame(height: 1).id("bottom").listRowBackground(Color.clear)
                 }
+                .onAppear { keyCheck += 1 }
             }
             .navigationTitle(navTitle)
             .navigationBarTitleDisplayMode(.inline)
@@ -310,9 +328,39 @@ struct PolicyAssistantView: View {
                         .accessibilityLabel("AI settings")
                 }
             }
-            .task(id: providerRaw) {
-                if ready && messages.isEmpty { await start() }
+            .task(id: "\(providerRaw)-\(consented)-\(ready)") {
+                if canAnswer && messages.isEmpty { await start() }
             }
+        }
+    }
+
+    /// Asked before the first question goes to Claude or ChatGPT: what is sent, to whom, and a way to say no.
+    @ViewBuilder private var consentSection: some View {
+        Section {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Send this to \(provider.title)?").font(.headline)
+                Text("To answer, AusVotes sends this policy's public voting record, short Hansard excerpts and the questions you ask to \(provider.company) (\(provider.title)), straight from this device using your API key. Nothing personal is sent, such as your name, location or contacts. AusVotes has no server and never sees your questions. \(provider.company) handles them under its own privacy policy.")
+                    .font(.subheadline)
+                if let url = provider.privacyURL {
+                    Link("\(provider.company) privacy policy", destination: url).font(.subheadline)
+                }
+                HStack {
+                    Button("Don't Allow") { declined = true }
+                        .buttonStyle(.bordered)
+                    Spacer()
+                    Button("Allow") {
+                        declined = false
+                        UserDefaults.standard.set(true, forKey: AISettings.consentKey(for: provider))
+                    }
+                    .buttonStyle(.borderedProminent)
+                }
+                .padding(.top, 4)
+            }
+            .padding(.vertical, 4)
+        } footer: {
+            Text(declined
+                 ? "Nothing was sent. You can switch to Apple Intelligence in settings (the gear), or use the buttons below to ask in your own Claude or ChatGPT app."
+                 : "You can change this any time in AI settings (the gear).")
         }
     }
 
@@ -340,6 +388,7 @@ struct PolicyAssistantView: View {
     }
 
     private func respond() async {
+        guard AISettings.hasConsent(provider) else { return }
         busy = true
         error = nil
         let history = messages

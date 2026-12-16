@@ -82,7 +82,7 @@ struct ResultsScreen: View {
                     }
                 }
                 if let election, search.isEmpty, house == 0 || council == nil {
-                    Section(election.isProvisional ? "Seats leading (count in progress)" : "Seats won") {
+                    Section(election.isProvisional ? (election.allVictoriaSeatsCalled ? "Seats called" : "Seats leading (count in progress)") : "Seats won") {
                         // One row with tight lines (no list dividers) so the card stays short.
                         VStack(alignment: .leading, spacing: 7) {
                         SeatsBar(election: election).padding(.bottom, 4)
@@ -115,8 +115,17 @@ struct ResultsScreen: View {
                         Text("Percentages are first-preference vote share.").font(.caption).foregroundStyle(.secondary)
                             .padding(.top, 2)
                         if election.isProvisional {
-                            Text("Seats are leading until the \(election.seats.first?.commission ?? "electoral commission") declares them. They're called from its count; news sites may call more seats sooner by predicting preferences.")
-                                .font(.caption).foregroundStyle(.secondary)
+                            if election.allVictoriaSeatsCalled {
+                                Text("The VEC has declared \(election.declaredSeatCount) of \(election.seatCount) seats. Other calls are provisional.")
+                                    .font(.caption).foregroundStyle(.secondary)
+                                if election.seats.contains(where: { $0.abcProjection == true }) {
+                                    Text("Ripon uses the ABC projection while the VEC withholds preference totals.")
+                                        .font(.caption).foregroundStyle(.secondary)
+                                }
+                            } else {
+                                Text("Seats are leading until the \(election.seats.first?.commission ?? "electoral commission") declares them. They're called from its count; news sites may call more seats sooner by predicting preferences.")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
                             if let abc = election.abcResultsURL {
                                 Link(destination: abc) {
                                     Label("Compare with ABC News", systemImage: "arrow.up.right.square").font(.subheadline)
@@ -227,7 +236,7 @@ struct ResultsScreen: View {
 
     /// "12 seats" after the count; while counting, "12 leading", "12 won" or "5 won · 7 leading".
     private func seatText(_ t: PartyTotal, in e: Election) -> String {
-        guard e.isProvisional, t.seats > 0 else { return "\(t.seats) \(t.seats == 1 ? "seat" : "seats")" }
+        guard e.isProvisional, !e.allVictoriaSeatsCalled, t.seats > 0 else { return "\(t.seats) \(t.seats == 1 ? "seat" : "seats")" }
         let won = e.declaredSeats(t.party)
         if won == 0 { return "\(t.seats) leading" }
         if won >= t.seats { return "\(t.seats) won" }
@@ -263,6 +272,8 @@ struct SeatRow: View {
                         Text("In doubt · three-way: \(seat.tcp.map { $0.party.shortName }.joined(separator: " v "))")
                     } else if seat.isInDoubt {
                         Text("In doubt · \(seat.candidates.prefix(2).map { $0.party.shortName }.joined(separator: " v ")) on first preferences")
+                    } else if seat.abcProjection == true {
+                        Text("\(seat.winner?.name ?? "—") · \(seat.winner?.partyName ?? "") · ABC projection")
                     } else {
                         Text("\(seat.winner?.name ?? "—") · \(seat.winner?.partyName ?? "")\(seat.isLeadOnly ? " · leading" : "")")
                     }
@@ -311,7 +322,8 @@ struct SeatsBar: View {
                 }
             }
             .frame(height: 22)
-            Text("\(total / 2 + 1) seats needed for a majority").font(.caption).foregroundStyle(.secondary)
+            Text(election.majorityCaption).font(.caption).foregroundStyle(.secondary)
+                .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity)
         }
         .padding(.vertical, 4)

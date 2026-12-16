@@ -446,12 +446,20 @@ def parse_vec_district(page, prev_shares):
                     seat["tcp"].append({"name": cand["name"], "party": cand["party"], "partyName": cand["partyName"],
                                         "votes": int(to_num(value)), "swing": None})
         else:
+            # The distribution lists Candidate before Party, the reverse of the indicative 2CP.
+            distribution = bool(rows and rows[0][:3] == ["Candidate", "Party", "Votes after distribution"])
             for cells in ([_text(c) for c in CELL_RE.findall(r)] for r in ROW_RE.findall(tables[1])):
                 if len(cells) < 3 or to_num(cells[2]) is None:
                     continue
-                seat["tcp"].append({"name": _vec_name(cells[1]), "party": party_key(cells[0]),
-                                    "partyName": clean_party(cells[0]) or "Independent",
+                candidate = cells[0 if distribution else 1]
+                if candidate not in raw_names:
+                    raise ValueError(f"{name}: unknown preference candidate {candidate!r}")
+                c = seat["candidates"][raw_names.index(candidate)]
+                seat["tcp"].append({"name": c["name"], "party": c["party"], "partyName": c["partyName"],
                                     "votes": int(to_num(cells[2])), "swing": None})
+            if distribution and len(seat["tcp"]) == 2:
+                seat["preferencesDistributed"] = True
+    ballot = dict(zip(raw_names, seat["candidates"]))
     finish_seat(seat)
     # Swing vs this district's 2022 result for the same party (main parties only).
     for c in seat["candidates"]:
@@ -462,26 +470,37 @@ def parse_vec_district(page, prev_shares):
     seat["counted"] = round(100 * total / enrolled, 1) if enrolled else None
     if enrolled and total:  # for "30,949 of 57,294 enrolled voters counted"
         seat["enrolled"], seat["totalVotes"] = int(enrolled), int(total)
-    declared_box = re.search(r"Successful candidate</h3>(.*?)</div>", page, re.S)
-    declared = declared_box and "will display here" not in declared_box.group(1)
-    seat["declared"] = bool(declared)
+    declared_box = re.search(r"(?:Elected member</h2>|Successful candidate</h3>)(.*?)</div>", page, re.S)
+    declaration = _text(declared_box.group(1)).casefold() if declared_box else ""
+    elected = next((c for raw, c in ballot.items()
+                    if declaration.startswith((raw.casefold(), c["name"].casefold()))), None)
+    declared = seat["declared"] = elected is not None
     lead = seat["tcp"][0] if seat["tcp"] else (seat["candidates"][0] if seat["candidates"] else None)
     # The VEC picks each district's two finalists before polling day. When the count shows a different
     # top two, its two-candidate count is between the wrong pair: trust it only if its leader also leads
     # on first preferences; otherwise the seat is in doubt until the VEC recounts the right pair.
     # The VEC has picked a new pair for its two-candidate count and reset it to zero while it rechecks the
     # votes: no preference figures yet, so nobody is shown as ahead.
-    if not declared and seat["tcp"] and sum(c["votes"] for c in seat["tcp"]) == 0:
+    if declared:
+        lead = elected
+    elif seat.get("preferencesDistributed"):
+        # The actual finalists can differ from the first-preference leaders. Even a narrow
+        # lead after distribution is meaningful, but a tie still needs the VEC's decision.
+        if seat["tcp"][0]["votes"] == seat["tcp"][1]["votes"]:
+            lead = None
+            seat["tooClose"] = True
+            seat.pop("margin", None)
+    elif seat["tcp"] and sum(c["votes"] for c in seat["tcp"]) == 0:
         lead = None
         seat["inDoubt"] = True
         seat["tcpPending"] = True
         seat.pop("margin", None)
-    elif not declared and len(seat["tcp"]) >= 3:
+    elif len(seat["tcp"]) >= 3:
         # A three-way count: whoever is knocked out third decides it on preferences, so nobody is shown ahead.
         lead = None
         seat["inDoubt"] = True
         seat.pop("margin", None)
-    elif not declared and len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
+    elif len(seat["tcp"]) == 2 and len(seat["candidates"]) >= 2:
         pair = {c["name"] for c in seat["tcp"]}
         top2 = {c["name"] for c in seat["candidates"][:2]}
         if pair != top2:
@@ -496,14 +515,17 @@ def parse_vec_district(page, prev_shares):
         elif seat["tcp"][0]["pct"] - 50 < 1 or (pair != top2 and wrong_pair_too_close(seat)):
             lead = None
             seat["tooClose"] = True
-    elif not declared and not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
+    elif not seat["tcp"] and len(seat["candidates"]) >= 2 and seat["candidates"][0]["pct"] < 50:
         # No preference count published yet, and nobody has half the first preferences: too early to call.
         lead = None
-        seat["tooClose"] = True
-    if declared:
-        dname = _text(declared_box.group(1))
-        lead = next((c for c in seat["candidates"] if c["name"].lower() in dname.lower()
-                     or dname.lower().startswith(c["name"].split()[-1].lower())), lead)
+        # ABC News called Ripon for Megan Read while the VEC withheld its preference totals.
+        # https://www.abc.net.au/news/elections/vic/2026/guide/ripo
+        if name == "Ripon" and "removed the 2-candidate-preferred totals" in page:
+            lead = ballot.get("READ, Megan")
+        if lead:
+            seat["abcProjection"] = True
+        else:
+            seat["tooClose"] = True
     if lead:
         seat["winner"] = {"name": lead["name"], "party": lead["party"], "partyName": lead["partyName"]}
         for c in seat["candidates"]:

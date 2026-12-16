@@ -24,7 +24,7 @@ extension Seat {
 
     /// The commission's two-candidate count isn't between the top two on first preferences.
     var tcpIsWrongPair: Bool {
-        tcp.count == 2 && candidates.count >= 2
+        preferencesDistributed != true && tcp.count == 2 && candidates.count >= 2
             && Set(tcp.map(\.name)) != Set(candidates.prefix(2).map(\.name))
     }
 }

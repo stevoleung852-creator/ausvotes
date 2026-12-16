@@ -52,8 +52,11 @@ struct AISettingsView: View {
             Section("What's sent") {
                 Text(provider == .appleIntelligence
                      ? "Nothing leaves this device."
-                     : "When you ask, the policy's public voting record and Hansard excerpts are sent to \(provider.title) with your question. Nothing personal is sent.")
+                     : "When you ask, the policy's public voting record and Hansard excerpts are sent to \(provider.company) (\(provider.title)) with your question. Nothing personal is sent.")
                     .font(.footnote)
+                if provider.needsAPIKey {
+                    ConsentToggle(provider: provider).id(provider)
+                }
             }
         }
         .navigationTitle("AI Assistant")
@@ -66,6 +69,21 @@ struct AISettingsView: View {
         case .anthropic: .orange
         case .openAI: .teal
         }
+    }
+}
+
+/// Allow or withdraw sending questions to Claude / ChatGPT (also asked the first time you ask).
+private struct ConsentToggle: View {
+    let provider: AIProvider
+    @AppStorage private var allowed: Bool
+
+    init(provider: AIProvider) {
+        self.provider = provider
+        _allowed = AppStorage(wrappedValue: false, AISettings.consentKey(for: provider))
+    }
+
+    var body: some View {
+        Toggle("Allow sending to \(provider.title)", isOn: $allowed)
     }
 }
 

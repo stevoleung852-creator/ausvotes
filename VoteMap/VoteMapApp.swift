@@ -179,7 +179,7 @@ struct CountingBanner: View {
     }
 
     private var summary: String {
-        var parts = ["Counting in progress: seats show who's leading"]
+        var parts = [election.allVictoriaSeatsCalled ? election.leadingCaption : "Counting in progress: seats show who's leading"]
         if let c = election.counted { parts.append("about \(Int(c.rounded()))% of enrolled voters counted") }
         if let u = Self.shortTime(election.updated) { parts.append("\((election.seats.first?.commission ?? "electoral commission")) update \(u)") }
         return parts.joined(separator: " · ")

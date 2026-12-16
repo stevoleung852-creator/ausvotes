@@ -1403,6 +1403,7 @@ enum LiveResults {
             }
         }
         var tcpRaw: [(name: String, party: Party, partyName: String, votes: Int)] = []
+        var distributed = false
         if tables.count > 1 {
             let tcpRows = rows(tables[1], headers: true)
             if let header = tcpRows.first, header.count > 1, header.first?.isEmpty == true,
@@ -1415,11 +1416,15 @@ enum LiveResults {
                     tcpRaw.append((c.name, c.party, c.partyName, Int(v)))
                 }
             } else {
+                // The VEC reverses the Candidate and Party columns after distributing preferences.
+                let distribution = tcpRows.first?.prefix(3).elementsEqual(["Candidate", "Party", "Votes after distribution"]) == true
                 for row in rows(tables[1]) where row.count >= 3 {
                     guard let v = number(row[2]) else { continue }
-                    let pn = PartyMatcher.clean(row[0])
-                    tcpRaw.append((vecName(row[1]), PartyMatcher.party(row[0]), pn.isEmpty ? "Independent" : pn, Int(v)))
+                    guard let i = rawNames.firstIndex(of: row[distribution ? 0 : 1]) else { return nil }
+                    let c = raw[i]
+                    tcpRaw.append((c.name, c.party, c.partyName, Int(v)))
                 }
+                distributed = distribution && tcpRaw.count == 2
             }
         }
         let formal = raw.reduce(0) { $0 + $1.votes }
@@ -1429,23 +1434,35 @@ enum LiveResults {
                       pct: pct($0.votes, tcpTotal), swing: nil, elected: nil)
         }
 
-        let declaredBox = matches(#"Successful candidate</h3>(.*?)</div>"#, in: page, options: .dotMatchesLineSeparators).first?[1]
-        let declared = declaredBox.map { !$0.contains("will display here") } ?? false
+        let declaredBox = matches(#"(?:Elected member</h2>|Successful candidate</h3>)(.*?)</div>"#, in: page,
+                                  options: .dotMatchesLineSeparators).first.map { text($0[1]).lowercased() } ?? ""
+        let elected = raw.indices.first {
+            declaredBox.hasPrefix(rawNames[$0].lowercased()) || declaredBox.hasPrefix(raw[$0].name.lowercased())
+        }
+        let declared = elected != nil
         var leader = tcp.first?.name ?? raw.max { $0.votes < $1.votes }?.name
         // The VEC picks the two finalists before polling day. If the count shows a different top two and
         // its two-candidate leader isn't ahead on first preferences either, the seat is in doubt.
         let byVotes = raw.sorted { $0.votes > $1.votes }
-        var inDoubt = false, tooClose = false, tcpPending = false
-        if !declared, !tcp.isEmpty, tcpTotal == 0 {
+        var inDoubt = false, tooClose = false, tcpPending = false, abcProjection = false
+        if let elected {
+            leader = raw[elected].name
+        } else if distributed {
+            // The actual finalists can differ from the first-preference leaders.
+            if tcp[0].votes == tcp[1].votes {
+                leader = nil
+                tooClose = true
+            }
+        } else if !tcp.isEmpty, tcpTotal == 0 {
             // The VEC has picked a new pair and reset its two-candidate count while it rechecks the votes.
             leader = nil
             inDoubt = true
             tcpPending = true
-        } else if !declared, tcp.count >= 3 {
+        } else if tcp.count >= 3 {
             // A three-way count: whoever is knocked out third decides it on preferences.
             leader = nil
             inDoubt = true
-        } else if !declared, tcp.count == 2, byVotes.count >= 2 {
+        } else if tcp.count == 2, byVotes.count >= 2 {
             let wrongPair = Set(tcp.map(\.name)) != Set(byVotes.prefix(2).map(\.name))
             let fpLead = pct(byVotes[0].votes, formal) - pct(byVotes[1].votes, formal)
             if wrongPair, tcp[0].name != byVotes[0].name {
@@ -1456,13 +1473,16 @@ enum LiveResults {
                 leader = nil
                 tooClose = true
             }
-        } else if !declared, tcp.isEmpty, byVotes.count >= 2, pct(byVotes[0].votes, formal) < 50 {
-            // No preference count published yet, and nobody has half the first preferences: too early to call.
-            leader = nil
-            tooClose = true
-        }
-        if declared, let box = declaredBox.map(text) {
-            leader = raw.first { box.localizedCaseInsensitiveContains($0.name) }?.name ?? leader
+        } else if tcp.isEmpty, byVotes.count >= 2, pct(byVotes[0].votes, formal) < 50 {
+            // https://www.abc.net.au/news/elections/vic/2026/guide/ripo
+            if name == "Ripon", page.contains("removed the 2-candidate-preferred totals"),
+               let i = rawNames.firstIndex(of: "READ, Megan") {
+                leader = raw[i].name
+                abcProjection = true
+            } else {
+                leader = nil
+                tooClose = true
+            }
         }
 
         let candidates = raw.sorted { $0.votes > $1.votes }.map { c -> Candidate in
@@ -1480,13 +1500,13 @@ enum LiveResults {
         let seat = Seat(
             name: name, region: "VIC", mapName: name, key: name,
             candidates: candidates, tcp: tcp, winner: winner, members: nil, formal: formal,
-            // No margin when the VEC's count is against someone outside the top two: it would overstate the lead.
-            margin: tcp.count == 2 && !inDoubt && Set(tcp.map(\.name)) == Set(byVotes.prefix(2).map(\.name))
+            margin: tcp.count == 2 && !inDoubt && (distributed ? leader != nil : Set(tcp.map(\.name)) == Set(byVotes.prefix(2).map(\.name)))
                 ? ((tcp[0].pct - 50) * 100).rounded() / 100 : nil,
             counted: enrolled > 0 ? (1000 * total / enrolled).rounded() / 10 : nil,
             declared: declared, inDoubt: inDoubt ? true : nil, tooClose: tooClose ? true : nil,
             tcpPending: tcpPending ? true : nil,
-            enrolled: enrolled > 0 ? Int(enrolled) : nil, totalVotes: total > 0 ? Int(total) : nil)
+            enrolled: enrolled > 0 ? Int(enrolled) : nil, totalVotes: total > 0 ? Int(total) : nil,
+            preferencesDistributed: distributed ? true : nil, abcProjection: abcProjection ? true : nil)
         let updated = matches(#"Last updated:\s*([^<]+)"#, in: page).first.map { $0[1].trimmingCharacters(in: .whitespacesAndNewlines) }
         return (seat, updated)
     }
