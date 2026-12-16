@@ -397,6 +397,9 @@ struct ParliamentOverview: View {
                 // No votes to show: the note goes last, after the seats, rather than ahead of them.
                 if showsVotes && !hasVotes { latestVotes }
                 Text(footer).font(.footnote).foregroundStyle(.secondary)
+                if let abc = seats.election.abcResultsURL {
+                    Link("ABC News lower house results", destination: abc).font(.footnote)
+                }
             }
             .padding(20)
             .frame(maxWidth: 760)
@@ -558,11 +561,14 @@ struct ParliamentOverview: View {
                     PartySeatRow(name: p.name, color: p.color, seats: p.seats, total: u.seats, change: nil)
                 }
                 if u.undecided > 0 {
-                    PartySeatRow(name: "Not decided yet", color: Hemicycle.uncalledColor, seats: u.undecided,
-                                 total: u.seats, change: nil)
+                    PartySeatRow(name: u.hasCalls ? "In doubt" : "Not decided yet", color: Hemicycle.uncalledColor,
+                                 seats: u.undecided, total: u.seats, change: nil)
                 }
                 Text(upperNote(u)).font(.caption).foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
+                if u.hasCalls, let s = u.callsSource, let url = u.callsUrl.flatMap(URL.init(string:)) {
+                    Link("\(s) upper house results", destination: url).font(.caption)
+                }
             }
         }
     }
@@ -591,6 +597,9 @@ struct ParliamentOverview: View {
         }
         let year = u.id.split(separator: "-").last.map(String.init) ?? ""
         if u.composition == nil {
+            if let credit = u.callsCredit {
+                return "Still counting the \(year) election: seats shown are ones each party has won or is likely to win. \(credit)"
+            }
             return "Still counting the \(year) election: seats shown are ones already won on a full quota of first preferences."
         }
         return "After the \(year) election\(u.isHalf ? ", counting members elected at the election before" : "")." + (u.source.map { " Source: \($0)." } ?? "") + " Governments rarely hold a majority here, so they need other parties or independents to pass laws."
@@ -605,7 +614,10 @@ struct ParliamentOverview: View {
 
     private var footer: String {
         let won = seats.isCounting ? "Seats leading in the count so far" : "Seats won at the \(seats.election.year) election"
-        return "\(won), from the electoral commission's results. Members can change between elections, through by-elections or leaving their party."
+        let lower = seats.isCounting && seats.election.abcResultsURL != nil
+            ? " Lower house seat calls follow the electoral commission's count and ABC News." : ""
+        let calls = seats.upper?.hasCalls == true ? " Upper house seat calls are from \(seats.upper?.callsSource ?? "ABC News") until the count is final." : ""
+        return "\(won), from the electoral commission's results.\(lower)\(calls) Members can change between elections, through by-elections or leaving their party."
     }
 }
 

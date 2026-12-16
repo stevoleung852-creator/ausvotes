@@ -6,6 +6,9 @@ Eight regions elect five members each. Each page lists the groups' first-prefere
 build (publish.py) turns the pages into council-vic-2026.json.
 
     python3 -I tools/fetch_vic2026_council.py
+
+It also saves ABC News' Legislative Council results page (abc-lc-results.html), whose seat calls ("won",
+"likely", "in doubt") the app shows, credited to ABC News, until the VEC declares each region.
 """
 import re
 import sys
@@ -15,6 +18,7 @@ from pathlib import Path
 
 BASE = "https://www.vec.vic.gov.au"
 INDEX = BASE + "/results/2026-results/region-election-page"
+ABC_LC = "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
 OUT = Path(__file__).resolve().parent.parent / "data-raw" / "vic2026_council"
 HEADERS = {"User-Agent": "VoteMap-data-builder/0.1"}
 
@@ -39,6 +43,16 @@ def main():
             failed.append((slug, str(e)))
         time.sleep(0.5)
     print(f"Saved {len(links) - len(failed)} of {len(links)} region pages")
+    # ABC News' seat calls. Nice to have: keep the last copy if it fails.
+    try:
+        page = get(ABC_LC)
+        if "lcr-card" in page:
+            (OUT / "abc-lc-results.html").write_text(page)
+            print("abc-lc-results")
+        else:
+            print("ABC page has no region cards; its layout may have changed. Keeping the last copy.")
+    except Exception as e:
+        print("ABC page failed, keeping the last copy:", e)
     for slug, err in failed:
         print("FAILED", slug, err)
     sys.exit(1 if failed else 0)

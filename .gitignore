@@ -29,3 +29,5 @@ data-raw/wa2029/
 data-raw/taslive/
 data-raw/sa2030/
 data-raw/ntwiki/
+# ABC News page (re-fetched for its seat calls; not ours to republish)
+data-raw/vic2026_council/abc-lc-results.html

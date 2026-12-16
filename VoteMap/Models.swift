@@ -117,7 +117,7 @@ extension Election {
         return "\(d) of \(seats.count) seats declared · the rest are leading"
     }
     /// The ABC's live results page for this election (its own projection), e.g. abc.net.au/news/elections/vic/2026/results.
-    var abcResultsURL: URL? { URL(string: "https://www.abc.net.au/news/elections/\(jurisdiction.rawValue)/\(year)/results") }
+    var abcResultsURL: URL? { URL(string: "https://www.abc.net.au/news/elections/\(jurisdiction.rawValue)/\(year)/results?sortBy=latest&filter=all&selectedRegion=all&selectedParty=all&partyWonBy=all&partyHeldBy=all") }
 }
 
 struct PartyTotal: Codable, Identifiable {

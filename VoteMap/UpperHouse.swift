@@ -24,6 +24,12 @@ struct UpperHouse: Codable {
         var displayName: String { UpperHouse.displayName(party: party, label: label) }
     }
     struct Region: Codable, Identifiable {
+        /// A media seat call for one group while counting: seats won and seats likely (ABC News for Victoria 2026).
+        struct Call: Codable {
+            let group: String
+            let won: Int
+            let likely: Int
+        }
         let name: String
         let seats: Int
         let groups: [Group]
@@ -31,11 +37,24 @@ struct UpperHouse: Codable {
         let counted: Double?
         let declared: Bool
         let elected: [String]
+        /// Seat calls while counting, and how many seats they leave in doubt.
+        let calls: [Call]?
+        let inDoubt: Int?
         var id: String { name }
         /// The share of the vote that makes one quota: 1 / (seats + 1).
         var quotaPct: Double { 100 / Double(seats + 1) }
-        /// Seats a group has won: the final result where known, otherwise full quotas on first preferences.
-        func seatsWon(_ g: Group) -> Int { g.won ?? Int(g.quotas.rounded(.down)) }
+        /// Seats a group has won: the final result where known, then the seat calls (won or likely), otherwise
+        /// full quotas on first preferences.
+        func seatsWon(_ g: Group) -> Int {
+            if let w = g.won { return w }
+            if let calls { return calls.first { $0.group == g.code }.map { $0.won + $0.likely } ?? 0 }
+            return Int(g.quotas.rounded(.down))
+        }
+        /// Of `seatsWon`, how many are only called as likely.
+        func seatsLikely(_ g: Group) -> Int {
+            g.won == nil ? calls?.first { $0.group == g.code }?.likely ?? 0 : 0
+        }
+        var hasCalls: Bool { calls != nil && !isFinal && !declared }
         var isFinal: Bool { groups.contains { $0.won != nil } }
         var decided: Int { min(seats, groups.reduce(0) { $0 + seatsWon($1) }) }
     }
@@ -67,6 +86,16 @@ struct UpperHouse: Codable {
     /// Tasmania: when the make-up was last checked, and its members.
     let asOf: String?
     let members: [Member]?
+    /// Who made the seat calls in `regions` (ABC News), a link to them, and when they were last updated.
+    let callsSource: String?
+    let callsUrl: String?
+    let callsUpdated: String?
+    var hasCalls: Bool { regions.contains(where: \.hasCalls) }
+    /// "Seat calls: ABC News (updated 5:00pm, 16 Dec)."
+    var callsCredit: String? {
+        guard hasCalls, let callsSource else { return nil }
+        return "Seat calls (won or likely): \(callsSource)" + (callsUpdated.map { ", updated \($0)" } ?? "") + "."
+    }
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -81,6 +110,9 @@ struct UpperHouse: Codable {
         composition = try c.decodeIfPresent([Seats].self, forKey: .composition)
         asOf = try c.decodeIfPresent(String.self, forKey: .asOf)
         members = try c.decodeIfPresent([Member].self, forKey: .members)
+        callsSource = try c.decodeIfPresent(String.self, forKey: .callsSource)
+        callsUrl = try c.decodeIfPresent(String.self, forKey: .callsUrl)
+        callsUpdated = try c.decodeIfPresent(String.self, forKey: .callsUpdated)
     }
 
     static func color(_ party: String) -> Color {
@@ -122,11 +154,12 @@ struct UpperHouse: Codable {
             for g in r.groups {
                 // Senate: the Coalition runs as different tickets by state (joint Liberal/Nationals, Liberal,
                 // LNP, CLP), so count them together as it's usually reported.
-                let coalition = house == "Senate" && ["COAL", "LIB", "NAT", "LNP", "CLP"].contains(g.party)
+                // With seat calls (ABC News), count them together the way the calls are reported too.
+                let coalition = (house == "Senate" || hasCalls) && ["COAL", "LIB", "NAT", "LNP", "CLP"].contains(g.party)
                 // Named independents (David Pocock) get a row each; unnamed independent groups share one.
                 let key = coalition ? "COAL" : g.party == "OTH" ? "OTH:" + g.displayName
                     : g.party == "IND" && g.label != nil ? "IND:" + g.displayName : g.party
-                var e = by[key] ?? (coalition ? "Coalition" : g.displayName, coalition ? Party.coalition.color : g.color, 0, 0)
+                var e = by[key] ?? (coalition ? (house == "Senate" ? "Coalition" : "Liberal / Nationals") : g.displayName, coalition ? Party.coalition.color : g.color, 0, 0)
                 e.seats += r.seatsWon(g)
                 // Votes where known, otherwise the share of this region's formal vote.
                 e.votes += g.votes.map(Double.init) ?? g.pct / 100 * Double(r.formal ?? 0)
@@ -194,7 +227,7 @@ struct UpperHouseSummary: View {
                 if !council.isFinal {
                     HStack {
                         Circle().fill(Color.gray.opacity(0.5)).frame(width: 8, height: 8)
-                        Text("Still to be decided by preferences").foregroundStyle(.secondary)
+                        Text(council.hasCalls ? "In doubt" : "Still to be decided by preferences").foregroundStyle(.secondary)
                         Spacer()
                         Text("\(council.elected - council.decided) seats").monospacedDigit().foregroundStyle(.secondary)
                     }
@@ -220,6 +253,8 @@ struct UpperHouseSummary: View {
             if council.isHalf {
                 parts.append("Members serve two terms, so only \(council.elected) of the \(council.seats) seats were up for election.")
             }
+        } else if let credit = council.callsCredit {
+            parts.append("Still counting. Seats are ones each party has won or is likely to win. \(credit) The VEC declares the final result once preferences are distributed.")
         } else {
             parts.append("Seats here are ones a party has already won on its own first preferences (a full quota). The rest are decided when preferences are distributed after counting finishes, usually two to three weeks after polling day.")
         }
@@ -294,6 +329,15 @@ struct UpperHouseRegionRow: View {
             return winners.joined(separator: " · ")
         }
         if region.declared { return "Declared · \(region.elected.count) elected" }
+        if region.hasCalls {
+            let called = region.groups.filter { region.seatsWon($0) > 0 }.map { g in
+                let l = region.seatsLikely(g), w = region.seatsWon(g) - l
+                return "\(g.displayName) " + (l == 0 ? "\(w)" : w == 0 ? "\(l) likely" : "\(w) + \(l) likely")
+            }
+            var s = (called + ((region.inDoubt ?? 0) > 0 ? ["\(region.inDoubt!) in doubt"] : [])).joined(separator: " · ")
+            if let c = region.counted { s += " · \(Int(c.rounded()))% counted" }
+            return s
+        }
         var s = "\(region.decided) of \(region.seats) seats on full quotas"
         if let c = region.counted { s += " · \(Int(c.rounded()))% counted" }
         return s
@@ -304,9 +348,37 @@ struct UpperHouseRegionRow: View {
 struct UpperHouseRegionView: View {
     let region: UpperHouse.Region
     let house: String
+    /// For the seat calls' credit and link.
+    var council: UpperHouse? = nil
 
     var body: some View {
         List {
+            if region.hasCalls {
+                Section {
+                    ForEach(region.groups.filter { region.seatsWon($0) > 0 }) { g in
+                        let l = region.seatsLikely(g), w = region.seatsWon(g) - l
+                        HStack {
+                            Circle().fill(g.color).frame(width: 8, height: 8)
+                            Text(g.displayName)
+                            Spacer()
+                            Text(l == 0 ? "\(w) won" : w == 0 ? "\(l) likely" : "\(w) won, \(l) likely")
+                                .monospacedDigit().foregroundStyle(.secondary)
+                        }
+                    }
+                    if let d = region.inDoubt, d > 0 {
+                        LabeledContent("In doubt", value: "\(d)")
+                    }
+                } header: {
+                    Text("Seats called so far")
+                } footer: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(council?.callsCredit ?? "Seat calls are a projection until the VEC declares the region.")
+                        if let s = council?.callsSource, let url = council?.callsUrl.flatMap(URL.init(string:)) {
+                            Link("\(s) upper house results", destination: url)
+                        }
+                    }
+                }
+            }
             Section {
                 LabeledContent("Seats", value: "\(region.seats)")
                 if let c = region.counted, !region.isFinal { LabeledContent("Counted", value: "\(Int(c.rounded()))% of enrolled voters") }
@@ -388,7 +460,7 @@ struct UpperHouseElectionView: View {
             }
             Section(council.regions.count > 1 ? council.regionWord : "Votes by group") {
                 ForEach(council.regions) { r in
-                    NavigationLink { UpperHouseRegionView(region: r, house: council.house) } label: {
+                    NavigationLink { UpperHouseRegionView(region: r, house: council.house, council: council) } label: {
                         UpperHouseRegionRow(region: r)
                     }
                 }

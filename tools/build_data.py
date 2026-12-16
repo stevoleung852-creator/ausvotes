@@ -540,7 +540,7 @@ VIC2026_COUNCIL_DIR = RAW / "vic2026_council"
 def build_vic2026_council():
     """The 2026 Legislative Council (upper house) count from the VEC's region pages: each region's groups with
     first-preference votes, share and quotas, plus the elected members once declared. None if there are no pages."""
-    pages = sorted(VIC2026_COUNCIL_DIR.glob("*.html")) if VIC2026_COUNCIL_DIR.exists() else []
+    pages = sorted(VIC2026_COUNCIL_DIR.glob("*-region-results.html")) if VIC2026_COUNCIL_DIR.exists() else []
     regions, updated = [], None
     for f in pages:
         page = f.read_text()
@@ -581,8 +581,67 @@ def build_vic2026_council():
                         "declared": bool(elected), "elected": elected})
     if not regions:
         return None
-    return {"id": "vic-2026", "house": "Legislative Council", "regions": regions, "updated": updated,
-            "seats": sum(r["seats"] for r in regions)}
+    doc = {"id": "vic-2026", "house": "Legislative Council", "regions": regions, "updated": updated,
+           "seats": sum(r["seats"] for r in regions)}
+    add_abc_council_calls(doc, VIC2026_COUNCIL_DIR / "abc-lc-results.html")
+    return doc
+
+
+ABC_LC_URL = "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
+# ABC's party names on its results page, to the parties' keys here.
+# "Liberal/National" is the joint ticket in country regions and the Liberals' own in Melbourne.
+ABC_PARTY = {"liberal/national": ("COAL", "LIB", "NAT"), "liberal": ("LIB", "COAL"), "nationals": ("NAT", "COAL"),
+             "labor": ("ALP",), "greens": ("GRN",), "one nation": ("ONP",), "shooters fishers": ("SFF",)}
+
+
+def parse_abc_council(page):
+    """ABC News' Legislative Council seat calls: {region name: {"calls": [(party, won, likely)], "inDoubt": n}},
+    plus when ABC last updated them ("5:00pm, 16 Dec")."""
+    regions = {}
+    for card in re.findall(r'<div class="lcr-card">(.*?)</ul>', page, re.S):
+        name = re.search(r"<h3>(.*?)</h3>", card, re.S)
+        if not name:
+            continue
+        calls, doubt = [], 0
+        for li in re.findall(r"<li[^>]*>(.*?)</li>", card, re.S):
+            label, value = (list(map(_text, re.findall(r"<span>(.*?)</span>", li, re.S))) + ["", ""])[:2]
+            m = re.fullmatch(r"(?:(\d+))?\s*(?:\+?\s*(\d+) likely)?", value.strip())
+            if not m or not value.strip():
+                continue
+            won, likely = int(m.group(1) or 0), int(m.group(2) or 0)
+            if label.lower() == "in doubt":
+                doubt += won
+            else:
+                calls.append((label, won, likely))
+        regions[_text(name.group(1))] = {"calls": calls, "inDoubt": doubt}
+    upd = re.search(r'class="lcr-status">.*?Updated\s*([^<]+)', page, re.S)
+    return regions, (upd.group(1).strip() if upd else None)
+
+
+def add_abc_council_calls(doc, path):
+    """Adds ABC News' seat calls (won / likely / in doubt) to each region of a live upper house count, matched to
+    the region's groups by party (or by name for minor parties). Regions the VEC has declared keep its result."""
+    if not path.exists():
+        return
+    calls, updated = parse_abc_council(path.read_text())
+    used = 0
+    for r in doc["regions"]:
+        c = calls.get(r["name"])
+        if not c or r["declared"]:
+            continue
+        out = []
+        for label, won, likely in c["calls"]:
+            keys = ABC_PARTY.get(label.lower(), ())
+            g = next((g for g in r["groups"] if g["party"] in keys), None) or \
+                next((g for g in r["groups"] if label.lower() in g["name"].lower()), None)
+            if g is None:
+                print(f"ABC call not matched in {r['name']}: {label}")
+                continue
+            out.append({"group": g["code"], "won": won, "likely": likely})
+        r["calls"], r["inDoubt"] = out, c["inDoubt"]
+        used += 1
+    if used:
+        doc.update({"callsSource": "ABC News", "callsUrl": ABC_LC_URL, "callsUpdated": updated})
 
 
 def build_vic2026(prev_doc, geo=None):

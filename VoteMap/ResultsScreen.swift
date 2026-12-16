@@ -74,7 +74,7 @@ struct ResultsScreen: View {
                     Section(council.regions.count > 1 ? council.regionWord : "Votes by group") {
                         ForEach(council.regions) { r in
                             pickable("region:" + r.name) {
-                                UpperHouseRegionView(region: r, house: council.house)
+                                UpperHouseRegionView(region: r, house: council.house, council: council)
                             } label: {
                                 UpperHouseRegionRow(region: r)
                             }
@@ -126,12 +126,13 @@ struct ResultsScreen: View {
                                 Text("Seats are leading until the \(election.seats.first?.commission ?? "electoral commission") declares them. They're called from its count; news sites may call more seats sooner by predicting preferences.")
                                     .font(.caption).foregroundStyle(.secondary)
                             }
-                            if let abc = election.abcResultsURL {
-                                Link(destination: abc) {
-                                    Label("Compare with ABC News", systemImage: "arrow.up.right.square").font(.subheadline)
-                                }
-                                .padding(.top, 2)
+                        }
+                        // The latest election: ABC News' results, which match these seat calls.
+                        if store.elections(for: election.jurisdiction).last?.id == election.id, let abc = election.abcResultsURL {
+                            Link(destination: abc) {
+                                Label("ABC News lower house results", systemImage: "arrow.up.right.square").font(.subheadline)
                             }
+                            .padding(.top, 2)
                         }
                         }
                         .padding(.vertical, 4)
@@ -186,7 +187,7 @@ struct ResultsScreen: View {
                     .id("debates-" + election.id)
             } else if let id = picked, id.hasPrefix("region:"), let council = election.flatMap({ store.councils[$0.id] }),
                       let region = council.regions.first(where: { "region:" + $0.name == id }) {
-                NavigationStack { UpperHouseRegionView(region: region, house: council.house) }.id(id)
+                NavigationStack { UpperHouseRegionView(region: region, house: council.house, council: council) }.id(id)
             } else if let election, let name = picked, let seat = election.seats.first(where: { $0.name == name }) {
                 NavigationStack { SeatDetailView(seat: seat, election: election) }.id("\(election.id)-\(name)")
             } else {
