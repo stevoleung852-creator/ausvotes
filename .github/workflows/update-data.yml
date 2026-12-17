@@ -30,6 +30,7 @@ on:
     branches: [main]
     paths:
       - "tools/**"
+      - "web/**"
       - "data-raw/**"
       - "VoteMap/Resources/Data/**"
       - ".github/workflows/update-data.yml"
