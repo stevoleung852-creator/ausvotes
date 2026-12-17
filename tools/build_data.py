@@ -537,6 +537,76 @@ def parse_vec_district(page, prev_shares):
 VIC2026_COUNCIL_DIR = RAW / "vic2026_council"
 
 
+VIC_COALITION = {"liberal", "the nationals", "nationals"}
+
+
+def _vic_council_groups(page, table, formal):
+    """The groups in one VEC region page and the members elected there.
+
+    Two layouts: during the count a table of groups (code, name, above and below the line, total, %, quotas);
+    after the declaration a table of candidates (name, party, first preferences, %) in ballot order, with the
+    elected members listed above it ("1st elected: HEATH, Renee" then the party)."""
+    groups, elected = [], []
+    rows = [[_text(c) for c in CELL_RE.findall(r)] for r in ROW_RE.findall(table)]
+    for cells in rows:
+        if len(cells) < 7 or to_num(cells[4]) is None:
+            continue
+        name = cells[1]
+        # Unnamed groups ("Group J") and ungrouped candidates ("SMITH, Jo") are independents.
+        ungrouped = re.fullmatch(r"(Group [A-Z]+|Ungrouped.*)", name) is not None or re.fullmatch(r"[A-Z'’ -]+, .+", name)
+        joint = re.search(r"liberal\s*/\s*the nationals|liberal.*national", name, re.I)
+        groups.append({"code": cells[0], "name": name,
+                       "party": "IND" if ungrouped else "COAL" if joint else party_key(name),
+                       "votes": int(to_num(cells[4])), "pct": to_num(cells[5].rstrip("%")) or 0.0,
+                       "quotas": to_num(cells[6]) or 0.0})
+    if groups:
+        box = re.search(r"(?:Successful|Elected) candidates?</h3>(.*?)</div>", page, re.S)
+        if box and "will display" not in box.group(1):
+            items = re.findall(r"<li[^>]*>(.*?)</li>", box.group(1), re.S) or re.split(r"<br\s*/?>|</p>|\n", box.group(1))
+            elected = [n for n in (_text(x) for x in items) if n and "display" not in n.lower()]
+        return sorted(groups, key=lambda g: -g["votes"]), elected
+
+    # Candidate layout: consecutive candidates of one party (or one joint Liberal / Nationals ticket, or one
+    # unnamed group) form a group, lettered A, B, C... in ballot order.
+    runs = []   # [labels set, candidate names, votes]
+    for cells in rows:
+        if len(cells) != 4 or to_num(cells[2]) is None:
+            continue
+        cand, label, votes = cells[0], cells[1].strip(), int(to_num(cells[2]))
+        key = "coalition" if label.lower() in VIC_COALITION else label.lower()
+        if runs and runs[-1][0] == key:
+            runs[-1][1].add(label); runs[-1][2].append(cand); runs[-1][3] += votes
+        else:
+            runs.append([key, {label}, [cand], votes])
+    quota = formal / 6 if formal else 0
+    won = {}
+    names = {}
+    for m in re.finditer(r"<b>\s*\d+(?:st|nd|rd|th) elected:\s*(.*?)</b>\s*(?:<br\s*/?>\s*)*<em>(.*?)</em>", page, re.S):
+        cand, label = _text(m.group(1)), _text(m.group(2))
+        for i, r in enumerate(runs):
+            if cand in r[2]:
+                won[i] = won.get(i, 0) + 1
+        last, _, first = cand.partition(", ")
+        names[cand] = (f"{first} {re.sub(r'\bMc([a-z])', lambda x: 'Mc' + x.group(1).upper(), last.title())}".strip(), label)
+    for i, (key, labels, cands, votes) in enumerate(runs):
+        code = chr(ord("A") + i) if i < 26 else f"A{chr(ord('A') + i - 26)}"
+        if key == "coalition":
+            name, party = ("Liberal / The Nationals", "COAL") if len(labels) > 1 else (next(iter(labels)), party_key(next(iter(labels))))
+        elif not key:
+            name, party = f"Group {code}", "IND"
+        else:
+            name, party = next(iter(labels)), party_key(next(iter(labels)))
+        g = {"code": code, "name": name, "party": party, "votes": votes,
+             "pct": round(100 * votes / formal, 2) if formal else 0.0,
+             "quotas": round(votes / quota, 2) if quota else 0.0}
+        if names:
+            g["won"] = won.get(i, 0)
+        groups.append(g)
+    for cand, (display, label) in names.items():
+        elected.append(f"{display} ({party_key(label) if label.lower() not in VIC_COALITION else ('NAT' if 'national' in label.lower() else 'LIB')})")
+    return sorted(groups, key=lambda g: -g["votes"]), elected
+
+
 def build_vic2026_council():
     """The 2026 Legislative Council (upper house) count from the VEC's region pages: each region's groups with
     first-preference votes, share and quotas, plus the elected members once declared. None if there are no pages."""
@@ -548,38 +618,22 @@ def build_vic2026_council():
         tables = re.findall(r"<table.*?</table>", page, re.S)
         if not m or not tables:
             continue
-        groups = []
-        for row in ROW_RE.findall(tables[0]):
-            cells = [_text(c) for c in CELL_RE.findall(row)]
-            if len(cells) < 7 or to_num(cells[4]) is None:
-                continue
-            name = cells[1]
-            # Unnamed groups ("Group J") and ungrouped candidates ("SMITH, Jo") are independents.
-            ungrouped = re.fullmatch(r"(Group [A-Z]+|Ungrouped.*)", name) is not None or re.fullmatch(r"[A-Z'’ -]+, .+", name)
-            joint = re.search(r"liberal\s*/\s*the nationals|liberal.*national", name, re.I)
-            groups.append({"code": cells[0], "name": name,
-                           "party": "IND" if ungrouped else "COAL" if joint else party_key(name),
-                           "votes": int(to_num(cells[4])), "pct": to_num(cells[5].rstrip("%")) or 0.0,
-                           "quotas": to_num(cells[6]) or 0.0})
-        groups.sort(key=lambda g: -g["votes"])
-        declared_box = re.search(r"(?:Successful|Elected) candidates?</h3>(.*?)</div>", page, re.S)
-        elected = []
-        if declared_box and "will display" not in declared_box.group(1):
-            box = declared_box.group(1)
-            items = re.findall(r"<li[^>]*>(.*?)</li>", box, re.S)
-            if not items:   # one name per line or paragraph instead of a list
-                items = re.split(r"<br\s*/?>|</p>|\n", box)
-            elected = [n for n in (_text(x) for x in items) if n and "display" not in n.lower()]
+        formal = int(to_num(_stat(page, "Formal votes:")) or 0)
+        groups, elected = _vic_council_groups(page, tables[0], formal)
+        if not groups:
+            print(f"{f.name}: no groups read from the VEC page; leaving this count out")
+            continue
         enrolled = to_num(_stat(page, "Total enrolled voters:")) or 0
         total = to_num(_stat(page, "Total votes:").split("(")[0]) or 0
         upd = re.search(r"Last updated:\s*([^<]+)", page)
         if upd:
             updated = max(updated or "", upd.group(1).strip())
         regions.append({"name": re.sub(r"\s+Region$", "", _text(m.group(1))) , "seats": 5, "groups": groups,
-                        "formal": int(to_num(_stat(page, "Formal votes:")) or 0),
+                        "formal": formal,
                         "counted": round(100 * total / enrolled, 1) if enrolled else None,
-                        "declared": bool(elected), "elected": elected})
-    if not regions:
+                        "declared": len(elected) >= 5, "elected": elected})
+    # Never publish a partial or empty chamber: a page the parser can't read leaves the last good file in place.
+    if len(regions) != VIC_REGIONS:
         return None
     doc = {"id": "vic-2026", "house": "Legislative Council", "regions": regions, "updated": updated,
            "seats": sum(r["seats"] for r in regions)}
