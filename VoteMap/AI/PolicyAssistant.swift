@@ -202,6 +202,7 @@ struct PolicyAssistantView: View {
     @State private var error: String?
     @State private var client = AIClient()
     @State private var copied = false
+    @State private var handoff: ExternalAIHandoff?
     @AppStorage(AISettings.consentKey(for: .anthropic)) private var consentAnthropic = false
     @AppStorage(AISettings.consentKey(for: .openAI)) private var consentOpenAI = false
     @State private var declined = false
@@ -293,10 +294,10 @@ struct PolicyAssistantView: View {
                     }
 
                     Section {
-                        Button { open("https://claude.ai/new?q=") } label: {
+                        Button { handoff = ExternalAIHandoff(.anthropic, text: handoffFor(true)) } label: {
                             Label("Ask in Claude", systemImage: "asterisk")
                         }
-                        Button { open("https://chatgpt.com/?q=") } label: {
+                        Button { handoff = ExternalAIHandoff(.openAI, text: handoffFor(true)) } label: {
                             Label("Ask in ChatGPT", systemImage: "bubble.left.and.text.bubble.right")
                         }
                         Button {
@@ -328,6 +329,7 @@ struct PolicyAssistantView: View {
                         .accessibilityLabel("AI settings")
                 }
             }
+            .externalAIConsent($handoff)
             .task(id: "\(providerRaw)-\(consented)-\(ready)") {
                 if canAnswer && messages.isEmpty { await start() }
             }
@@ -406,14 +408,6 @@ struct PolicyAssistantView: View {
         busy = false
     }
 
-    /// Opens Claude or ChatGPT (the app if installed, otherwise the website) with the question filled in.
-    private func open(_ base: String) {
-        let text = handoffFor(true)
-        var allowed = CharacterSet.urlQueryAllowed
-        allowed.remove(charactersIn: "&+=?#")
-        guard let q = text.addingPercentEncoding(withAllowedCharacters: allowed), let url = URL(string: base + q) else { return }
-        UIApplication.shared.open(url)   // not the in-app browser: lets the Claude / ChatGPT app take the link
-    }
 }
 
 private struct MessageBubble: View {

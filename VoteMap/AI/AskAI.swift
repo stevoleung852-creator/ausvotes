@@ -27,10 +27,6 @@ struct AskAIPrompt {
         return s.count > 1800 ? String(s.prefix(1800)) + "…" : s
     }
 
-    private var encoded: String { text.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed.subtracting(CharacterSet(charactersIn: "&=+?#"))) ?? "" }
-    /// Opens a new chat with the question typed in (the apps open these links when installed).
-    var chatGPTURL: URL? { URL(string: "https://chatgpt.com/?q=\(encoded)") }
-    var claudeURL: URL? { URL(string: "https://claude.ai/new?q=\(encoded)") }
 }
 
 /// "Ask AI" with a menu: the app's own assistant (where there is one), ChatGPT, Claude, any other app, or copy.
@@ -40,6 +36,7 @@ struct AskAIMenu<Label: View>: View {
     var inApp: (() -> Void)? = nil
     @ViewBuilder var label: Label
     @State private var showOnDevice = false
+    @State private var handoff: ExternalAIHandoff?
 
     var body: some View {
         Menu {
@@ -51,11 +48,12 @@ struct AskAIMenu<Label: View>: View {
                 Button { inApp() } label: { SwiftUI.Label("Ask in AusVotes", systemImage: "sparkles") }
             }
             Section("Open in") {
-                if let url = prompt.chatGPTURL {
-                    Button { open(url) } label: { SwiftUI.Label("ChatGPT", systemImage: "bubble.left.and.text.bubble.right") }
+                // Each asks first: what is sent, and to whom.
+                Button { handoff = ExternalAIHandoff(.openAI, text: prompt.text) } label: {
+                    SwiftUI.Label("ChatGPT", systemImage: "bubble.left.and.text.bubble.right")
                 }
-                if let url = prompt.claudeURL {
-                    Button { open(url) } label: { SwiftUI.Label("Claude", systemImage: "asterisk") }
+                Button { handoff = ExternalAIHandoff(.anthropic, text: prompt.text) } label: {
+                    SwiftUI.Label("Claude", systemImage: "asterisk")
                 }
                 ShareLink(item: prompt.text) {
                     SwiftUI.Label("Another app…", systemImage: "square.and.arrow.up")
@@ -70,15 +68,7 @@ struct AskAIMenu<Label: View>: View {
         .sheet(isPresented: $showOnDevice) {
             PolicyAssistantView(ask: prompt, title: prompt.title ?? prompt.question)
         }
-    }
-
-    /// Copies the question too, so it's ready to paste if the chat opens without it (signed out, or the app
-    /// ignores the pre-filled text).
-    /// Opens through the system rather than the app's in-app browser, so the ChatGPT or Claude app opens when
-    /// it's installed (these are universal links), and Safari otherwise.
-    private func open(_ url: URL) {
-        UIPasteboard.general.string = prompt.text
-        UIApplication.shared.open(url)
+        .externalAIConsent($handoff)
     }
 }
 

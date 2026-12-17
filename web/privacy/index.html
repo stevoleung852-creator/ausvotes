@@ -16,7 +16,7 @@
 <main>
   <h1>Privacy policy</h1>
   <p class="lead">AusVotes doesn't collect personal information, doesn't have accounts, and doesn't track you.</p>
-  <p class="muted">Last updated 1 December 2026.</p>
+  <p class="muted">Last updated 18 December 2026.</p>
 
   <h2>What the app collects</h2>
   <p>Nothing about you. There's no sign-in, no analytics, no advertising and no tracking across apps or websites. AusVotes doesn't run its own server that receives your information.</p>
@@ -38,9 +38,22 @@
     <li><strong>Links</strong> to official sources (electoral commissions, parliaments, the ABS and others) open in a browser and are covered by those sites' own policies.</li>
   </ul>
 
-  <h2>AI features</h2>
-  <p><strong>Ask AI</strong> writes a question containing only the public figures on screen (for example a seat's vote counts or an economic chart's values). When you choose ChatGPT, Claude or another app, it opens that app or website with the question, and copies the question to your clipboard so you can paste it. What happens next is covered by that service's privacy policy. Nothing is sent unless you choose to.</p>
-  <p><strong>The in-app assistant</strong> can use Apple Intelligence, which runs on your device, or Claude or ChatGPT with an API key you provide. If you choose Claude or ChatGPT, your question and the related public figures are sent directly from your device to Anthropic or OpenAI under your own account and their terms. AusVotes never sees them.</p>
+  <h2>AI features and third-party AI services</h2>
+  <p>AusVotes can explain what's on screen using an AI service. You choose which one, and nothing goes to a third-party AI service until you've seen what will be sent and who it goes to, and agreed.</p>
+  <table>
+    <tr><th>Service</th><th>Who receives the data</th><th>When</th></tr>
+    <tr><td>Apple Intelligence</td><td>No one: it runs on your device</td><td>Whenever you use it</td></tr>
+    <tr><td>Claude</td><td>Anthropic PBC (<a href="https://www.anthropic.com/legal/privacy">privacy policy</a>)</td><td>Only after you tap Allow or Send to Claude</td></tr>
+    <tr><td>ChatGPT</td><td>OpenAI (<a href="https://openai.com/policies/privacy-policy">privacy policy</a>)</td><td>Only after you tap Allow or Send to ChatGPT</td></tr>
+  </table>
+  <p><strong>What is sent.</strong> The question you asked or typed, plus the public information it's about: a policy's parliamentary voting record, short excerpts from public Hansard transcripts, or public figures shown on screen (such as vote counts or economic data). No personal information is sent: no name, account, email, location, contacts, photos, device identifiers or usage history.</p>
+  <p><strong>How it is sent.</strong> There are two ways, and each asks first:</p>
+  <ul>
+    <li><strong>In-app assistant with your own API key.</strong> The first time you use Claude or ChatGPT in the app, a prompt explains what will be sent to Anthropic or OpenAI and asks for your permission. If you tap Allow, questions go directly from your device to that company using the API key you entered (stored in the iOS Keychain). You can withdraw permission at any time with the "Allow sending to Claude / ChatGPT" switch in AI settings.</li>
+    <li><strong>Open in ChatGPT or Claude.</strong> Each time you choose ChatGPT or Claude from an Ask AI menu, a screen shows the full question, says which company will receive it and asks you to confirm. Only then does AusVotes open the ChatGPT or Claude app or website with the question filled in, and copy it to your clipboard.</li>
+  </ul>
+  <p><strong>How it is used.</strong> Only to answer your question. AusVotes doesn't keep, read or receive your questions or the answers, and has no server of its own. Anthropic and OpenAI process them under their own privacy policies (linked above), which provide the same or greater protection for your information as this policy.</p>
+  <p><strong>Choosing not to share.</strong> If you tap Don't Allow or Don't Send, nothing is sent. Apple Intelligence works without sending anything off your device.</p>
 
   <h2>Children</h2>
   <p>AusVotes is a general-audience app and doesn't knowingly collect information from anyone, including children.</p>
