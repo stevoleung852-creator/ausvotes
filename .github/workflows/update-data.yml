@@ -1,9 +1,9 @@
 # Rebuilds the VoteMap data site and publishes it to GitHub Pages.
 #  - on every push of tools, data or this file (GitHub's schedule is often hours late)
-#  - every 10 minutes: re-check the RBA cash rate (one page) and, while a count is live, the Victorian count
+#  - every 10 minutes: refresh ACSC bulletins, re-check the RBA cash rate (one page) and, while a count is live, the Victorian count
 #    from the VEC (one fetch serves every app user)
 #  - daily (03:00 Melbourne time): also refresh voting records, Hansard, MP photos (Wikimedia Commons)
-#    and RBA/ABS/ASIC figures, and commit them
+#    and RBA/ABS/ASIC figures and ACSC annual reports, and commit them
 # Needs repository secrets TVFY_KEY (They Vote For You), OA_KEY (OpenAustralia), YOUTUBE_KEY (YouTube Data API).
 #  - every run also downloads new House votes from Parliament's divisions service (divisions.aph.gov.au)
 #    and new NSW, Victorian, Queensland and SA Parliament votes (NSW Hansard API; Victorian and SA minutes; Queensland Record of Proceedings)
@@ -88,23 +88,23 @@ jobs:
           TVFY_KEY: ${{ secrets.TVFY_KEY }}
           OA_KEY: ${{ secrets.OA_KEY }}
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
-        run: python3 -I tools/publish.py --fetch-rba --fetch-videos --fetch-house-votes ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
+        run: python3 -I tools/publish.py --fetch-cyber --fetch-rba --fetch-videos --fetch-house-votes ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
 
-      - name: Save new House votes and Acts
+      - name: Save new votes, Acts and cyber bulletins
         # Every run, so the next one only downloads votes it hasn't seen (nothing to commit most of the time).
         if: steps.what.outputs.policies == '' && steps.what.outputs.econ == ''
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt tools/data/live
-          git diff --cached --quiet || (git commit -m "New House votes, state votes and Acts" && git pull --rebase --autostash && git push)
+          git add VoteMap/Resources/Data/cyber.json data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt tools/data/live
+          git diff --cached --quiet || (git commit -m "Update votes, Acts and cyber bulletins" && git pull --rebase --autostash && git push)
 
       - name: Commit refreshed voting records
         if: steps.what.outputs.policies != '' || steps.what.outputs.econ != ''
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add data-raw/tvfy data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/debates.json VoteMap/Resources/Data/leaders.json
+          git add VoteMap/Resources/Data/cyber.json data-raw/tvfy data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/debates.json VoteMap/Resources/Data/leaders.json
           git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts, MP photos, videos" && git push)
 
       - uses: actions/upload-pages-artifact@v3

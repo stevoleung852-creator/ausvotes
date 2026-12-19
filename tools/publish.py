@@ -31,6 +31,7 @@ Historical results and boundaries stay bundled in the app.
                      TAS_LIVE=off skips the check.
   --fetch-econ       re-download RBA / ABS / ASIC / Treasury figures first (tools/build_econ.py, needs openpyxl;
                      then tools/build_indicators.py for inflation, wages, housing, jobs, GDP, budget, dollar, trade)
+  --fetch-cyber      refresh ACSC bulletins, and annual statistics with --fetch-econ
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
   --fetch-videos     check Parliament's YouTube channel for new recordings (tools/fetch_youtube.py; needs
                      YOUTUBE_KEY or tools/.youtube_key; a couple of quota units when nothing is new)
@@ -644,6 +645,14 @@ def main():
         entry.update(kind="economy", updated=doc.get("built"))
         manifest["files"]["economy.json"] = entry
         print(f"economy: cash rate {doc['cashRate']['latest']}")
+
+    cyber = BUNDLED / "cyber.json"
+    if cyber.exists():
+        import build_cyber
+        doc = build_cyber.update(annual="--fetch-econ" in args) if "--fetch-cyber" in args else json.loads(cyber.read_text())
+        entry = write_json("cyber.json", doc)
+        entry.update(kind="cyber", updated=max(doc[key]["updated"] for key in ("alerts", "advisories")))
+        manifest["files"]["cyber.json"] = entry
 
     (SITE / "manifest.json").write_text(json.dumps(manifest, indent=1))
     # The public pages (home, support, privacy) live in web/ and sit at the site root beside v1/.

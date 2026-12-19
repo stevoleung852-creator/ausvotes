@@ -1,0 +1,141 @@
+{
+  "years": [
+    {
+      "start": 2021,
+      "path": "/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2022_0.pdf",
+      "reports": 76000,
+      "qualifier": "Over",
+      "small": 39555,
+      "medium": 88407,
+      "large": 62233
+    },
+    {
+      "start": 2022,
+      "path": "/publication/asd-cyber-threat-report-2022-2023",
+      "reports": 94000,
+      "qualifier": "Nearly",
+      "small": 46000,
+      "medium": 97200,
+      "large": 71600
+    },
+    {
+      "start": 2023,
+      "path": "/publication/annual-cyber-threat-report-2023-2024",
+      "reports": 87400,
+      "qualifier": "Over",
+      "small": 49600,
+      "medium": 62800,
+      "large": 63600
+    },
+    {
+      "start": 2024,
+      "path": "/publication/annual-cyber-threat-report-2024-2025",
+      "reports": 84700,
+      "qualifier": "Over",
+      "overall": 80850,
+      "small": 56600,
+      "medium": 97200,
+      "large": 202700
+    },
+    {
+      "start": 2025,
+      "path": "/publication/annual-cyber-threat-report-2025-26/year-in-review",
+      "reports": 82000,
+      "qualifier": "Over",
+      "overall": 93500,
+      "small": 55400,
+      "medium": 141300,
+      "large": 148100
+    }
+  ],
+  "alerts": {
+    "items": [
+      {
+        "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+        "published": "2026-12-17T02:21:32Z",
+        "path": "/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd"
+      },
+      {
+        "title": "Further critical vulnerabilities in Microsoft web applications",
+        "published": "2026-12-11T05:26:22Z",
+        "path": "/alert/further-critical-vulnerabilities-in-microsoft-web-applications"
+      },
+      {
+        "title": "Australian businesses targeted with fake IT support calls",
+        "published": "2026-12-10T04:23:32Z",
+        "path": "/alert/australian-businesses-targeted-with-fake-it-support-calls"
+      },
+      {
+        "title": "Critical vulnerability in Microsoft .NET Framework",
+        "published": "2026-12-10T01:40:10Z",
+        "path": "/alert/critical-vulnerability-in-microsoft-net-framework"
+      },
+      {
+        "title": "Vulnerabilities are moving quickly, so patch, protect, prevent",
+        "published": "2026-11-17T01:41:43Z",
+        "path": "/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent"
+      },
+      {
+        "title": "Critical vulnerabilities in Fortinet products",
+        "published": "2026-10-23T05:11:47Z",
+        "path": "/alert/critical-vulnerabilities-in-fortinet-products"
+      },
+      {
+        "title": "Critical vulnerabilities in PHP",
+        "published": "2026-10-21T03:01:26Z",
+        "path": "/alert/critical-vulnerabilities-in-php"
+      },
+      {
+        "title": "Protecting operational technology and edge devices",
+        "published": "2026-10-14T02:17:37Z",
+        "path": "/alert/protecting-operational-technology-and-edge-devices"
+      },
+      {
+        "title": "Critical vulnerabilities in Citrix NetScaler ADC and Citrix NetScaler Gateway products",
+        "published": "2026-10-01T00:39:24Z",
+        "path": "/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products"
+      },
+      {
+        "title": "Risks of AI misalignment to Australian organisations",
+        "published": "2026-09-24T23:43:51Z",
+        "path": "/alert/risks-of-ai-misalignment-to-australian-organisations"
+      },
+      {
+        "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
+        "published": "2026-09-09T02:58:57Z",
+        "path": "/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability"
+      }
+    ],
+    "updated": "2026-12-19T23:25:00Z"
+  },
+  "advisories": {
+    "items": [
+      {
+        "title": "Recent experiences of AI-enabled offensive security tools",
+        "published": "2026-12-03T00:58:48Z",
+        "path": "/advisory/recent-experiences-of-ai-enabled-offensive-security-tools"
+      },
+      {
+        "title": "Chinese government-linked cyber threat actors combine automated and hands-on hacking tools to steal sensitive data",
+        "published": "2026-10-08T22:10:58Z",
+        "path": "/advisory/chinese-government-linked-cyber-threat-actors-combine-automated-and-hands-on-hacking-tools-to-steal-sensitive-data"
+      },
+      {
+        "title": "Protect your organisations’ AI services",
+        "published": "2026-09-25T00:14:48Z",
+        "path": "/advisory/protect-your-organisations-ai-services"
+      },
+      {
+        "title": "North Korean \"WaterPlum,\" commonly referred to as “Contagious Interview,” cyber actor group targeting IT professionals",
+        "published": "2026-09-22T06:06:17Z",
+        "path": "/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals"
+      },
+      {
+        "title": "Digital camouflage: crypters make malware undetectable",
+        "published": "2026-09-08T11:27:55Z",
+        "path": "/advisory/digital-camouflage-crypters-make-malware-undetectable"
+      }
+    ],
+    "updated": "2026-12-19T23:25:00Z"
+  }
+}
