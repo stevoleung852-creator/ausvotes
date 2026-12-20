@@ -336,6 +336,9 @@ struct ParliamentOverview: View {
     /// what are they voting on" without another tap.
     var showsVotes = false
     @Environment(DataStore.self) private var store
+    @Environment(AppState.self) private var app
+    /// Every election for this parliament on the card, not just the newest four.
+    @State private var showAllElections = false
     /// The width the headline numbers have, to choose between three cards and one.
     @State private var contentWidth: CGFloat = 0
 
@@ -389,6 +392,7 @@ struct ParliamentOverview: View {
                     }
                 }
                 if let u = seats.upper { upperHouseCard(u) }
+                electionsCard
                 AskAIRow(prompt: askPrompt,
                          subtitle: seats.upper == nil ? "Who holds power and what it means for passing laws"
                                                   : "Who holds power in both houses and what it means for passing laws")
@@ -408,6 +412,51 @@ struct ParliamentOverview: View {
         .background(Color(.systemGroupedBackground))
         .navigationTitle(showsTitle ? seats.jurisdiction.shortLabel : "")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Every election for this parliament, newest first, each opening its results by seat (candidates, votes,
+    /// swings, and the upper house where there is one) without going through the map.
+    @ViewBuilder private var electionsCard: some View {
+        let j = seats.jurisdiction
+        let all = Array(store.elections(for: j).reversed())
+        if !all.isEmpty {
+            let shown = showAllElections ? all : Array(all.prefix(4))
+            card {
+                VStack(alignment: .leading, spacing: 0) {
+                    Text("Election results").font(.headline)
+                    Text("Every \(j.seatWord)'s result, with candidates, votes and swings.")
+                        .font(.caption).foregroundStyle(.secondary)
+                        .padding(.bottom, 6)
+                    ForEach(shown) { e in
+                        NavigationLink {
+                            ResultsScreen(embedded: true)
+                                .onAppear { app.jurisdiction = j; app.select(e.id) }
+                        } label: {
+                            HStack(spacing: 12) {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(e.title).font(.subheadline.weight(.medium)).foregroundStyle(.primary)
+                                    Text(((e.date == String(e.year) ? [] : [e.date]) + ["\(e.seatCount) seats"] + (e.isProvisional ? ["counting"] : [])).joined(separator: " · "))
+                                        .font(.caption).foregroundStyle(.secondary)
+                                }
+                                Spacer(minLength: 0)
+                                Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                            }
+                            .padding(.vertical, 10)
+                            .contentShape(.rect)
+                        }
+                        .buttonStyle(.plain)
+                        .simultaneousGesture(TapGesture().onEnded { app.jurisdiction = j; app.select(e.id) })
+                        .accessibilityHint("Opens the results by seat")
+                        if e.id != shown.last?.id { Divider() }
+                    }
+                    if all.count > shown.count {
+                        Divider()
+                        Button("All \(all.count) elections") { withAnimation { showAllElections = true } }
+                            .font(.subheadline).padding(.top, 10)
+                    }
+                }
+            }
+        }
     }
 
     private var hasVotes: Bool {
