@@ -66,6 +66,21 @@ struct ParliamentSeats: Identifiable {
     }
 
     @MainActor
+    /// The parliament after one election: its seats, the election before it for the change, the government
+    /// formed after it, and that election's upper house count where there is one.
+    static func load(_ j: Jurisdiction, store: DataStore, electionID id: String) -> ParliamentSeats? {
+        let list = store.elections(for: j)
+        guard let i = list.firstIndex(where: { $0.id == id }) else { return nil }
+        if i == list.count - 1 { return load(j, store: store) }
+        guard let e = store.election(id) else { return nil }
+        let info = list[i]
+        let previous = i > 0 ? store.election(list[i - 1].id) : nil
+        let leader = store.leaders(of: j).after(election: id, date: info.date, provisional: info.isProvisional)
+        return ParliamentSeats(jurisdiction: j, election: e, previous: previous, government: leader?.party,
+                               upper: j == .tas ? nil : store.councils[id].flatMap { $0.regions.isEmpty ? nil : $0 })
+    }
+
+    @MainActor
     static func load(_ j: Jurisdiction, store: DataStore) -> ParliamentSeats? {
         let list = store.elections(for: j)
         guard let latest = list.last, let e = store.election(latest.id) else { return nil }
@@ -328,7 +343,15 @@ extension ParliamentSeats {
 /// A parliament at a glance: who governs, the seat chart, and every party's seats. Fills the right-hand
 /// column on wide screens, or its own page on narrow ones.
 struct ParliamentOverview: View {
-    let seats: ParliamentSeats
+    /// The parliament now (after its latest election).
+    private let latest: ParliamentSeats
+    /// An earlier election picked in the year strip (nil: the latest).
+    @State private var pickedElection: String?
+    /// What the page shows: the latest parliament, or the one after the picked election.
+    private var seats: ParliamentSeats {
+        pickedElection.flatMap { ParliamentSeats.load(latest.jurisdiction, store: store, electionID: $0) } ?? latest
+    }
+    private var isLatest: Bool { seats.election.id == latest.election.id }
     @Environment(\.horizontalSizeClass) private var sizeClass
     /// Off in the right-hand column, where the large heading already names the parliament.
     var showsTitle = true
@@ -337,10 +360,14 @@ struct ParliamentOverview: View {
     var showsVotes = false
     @Environment(DataStore.self) private var store
     @Environment(AppState.self) private var app
-    /// Every election for this parliament on the card, not just the newest four.
-    @State private var showAllElections = false
     /// The width the headline numbers have, to choose between three cards and one.
     @State private var contentWidth: CGFloat = 0
+
+    init(seats: ParliamentSeats, showsTitle: Bool = true, showsVotes: Bool = false) {
+        latest = seats
+        self.showsTitle = showsTitle
+        self.showsVotes = showsVotes
+    }
 
     var body: some View {
         ScrollView {
@@ -359,7 +386,7 @@ struct ParliamentOverview: View {
                         .font(.subheadline).foregroundStyle(.secondary)
                 }
                 metrics
-                if showsVotes && hasVotes { latestVotes }
+                if showsVotes && isLatest && hasVotes { latestVotes }
                 card {
                     VStack(spacing: 10) {
                         Hemicycle(colors: seats.seatColors, majority: seats.majority)
@@ -392,16 +419,22 @@ struct ParliamentOverview: View {
                     }
                 }
                 if let u = seats.upper { upperHouseCard(u) }
-                electionsCard
                 AskAIRow(prompt: askPrompt,
                          subtitle: seats.upper == nil ? "Who holds power and what it means for passing laws"
                                                   : "Who holds power in both houses and what it means for passing laws")
                     .padding(16)
                     .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
                 // No votes to show: the note goes last, after the seats, rather than ahead of them.
-                if showsVotes && !hasVotes { latestVotes }
+                if showsVotes && isLatest && !hasVotes { latestVotes }
                 Text(footer).font(.footnote).foregroundStyle(.secondary)
-                if let abc = seats.election.abcResultsURL {
+                NavigationLink {
+                    ResultsScreen(embedded: true).onAppear { openResults() }
+                } label: {
+                    Label("Every \(seats.jurisdiction.seatWord)'s result in \(String(seats.election.year))", systemImage: "list.number")
+                        .font(.subheadline.weight(.medium))
+                }
+                .simultaneousGesture(TapGesture().onEnded { openResults() })
+                if isLatest, let abc = seats.election.abcResultsURL {
                     Link("ABC News lower house results", destination: abc).font(.footnote)
                 }
             }
@@ -410,53 +443,20 @@ struct ParliamentOverview: View {
             .frame(maxWidth: .infinity)
         }
         .background(Color(.systemGroupedBackground))
+        .safeAreaInset(edge: .top) {
+            ParliamentYearStrip(elections: store.elections(for: latest.jurisdiction), selected: seats.election.id) { id in
+                withAnimation(.snappy) { pickedElection = id == latest.election.id ? nil : id }
+            }
+            .background(.bar)
+        }
         .navigationTitle(showsTitle ? seats.jurisdiction.shortLabel : "")
         .navigationBarTitleDisplayMode(.inline)
     }
 
-    /// Every election for this parliament, newest first, each opening its results by seat (candidates, votes,
-    /// swings, and the upper house where there is one) without going through the map.
-    @ViewBuilder private var electionsCard: some View {
-        let j = seats.jurisdiction
-        let all = Array(store.elections(for: j).reversed())
-        if !all.isEmpty {
-            let shown = showAllElections ? all : Array(all.prefix(4))
-            card {
-                VStack(alignment: .leading, spacing: 0) {
-                    Text("Election results").font(.headline)
-                    Text("Every \(j.seatWord)'s result, with candidates, votes and swings.")
-                        .font(.caption).foregroundStyle(.secondary)
-                        .padding(.bottom, 6)
-                    ForEach(shown) { e in
-                        NavigationLink {
-                            ResultsScreen(embedded: true)
-                                .onAppear { app.jurisdiction = j; app.select(e.id) }
-                        } label: {
-                            HStack(spacing: 12) {
-                                VStack(alignment: .leading, spacing: 2) {
-                                    Text(e.title).font(.subheadline.weight(.medium)).foregroundStyle(.primary)
-                                    Text(((e.date == String(e.year) ? [] : [e.date]) + ["\(e.seatCount) seats"] + (e.isProvisional ? ["counting"] : [])).joined(separator: " · "))
-                                        .font(.caption).foregroundStyle(.secondary)
-                                }
-                                Spacer(minLength: 0)
-                                Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
-                            }
-                            .padding(.vertical, 10)
-                            .contentShape(.rect)
-                        }
-                        .buttonStyle(.plain)
-                        .simultaneousGesture(TapGesture().onEnded { app.jurisdiction = j; app.select(e.id) })
-                        .accessibilityHint("Opens the results by seat")
-                        if e.id != shown.last?.id { Divider() }
-                    }
-                    if all.count > shown.count {
-                        Divider()
-                        Button("All \(all.count) elections") { withAnimation { showAllElections = true } }
-                            .font(.subheadline).padding(.top, 10)
-                    }
-                }
-            }
-        }
+    /// Points Results at the election shown here, for the seat-by-seat list.
+    private func openResults() {
+        app.jurisdiction = seats.jurisdiction
+        app.select(seats.election.id)
     }
 
     private var hasVotes: Bool {
@@ -942,5 +942,43 @@ private struct TilePressStyle: ButtonStyle {
         configuration.label
             .scaleEffect(configuration.isPressed ? 0.97 : 1)
             .animation(.snappy(duration: 0.15), value: configuration.isPressed)
+    }
+}
+
+
+/// The years of a parliament's elections, to see it after any of them. Same look as the Results year strip.
+private struct ParliamentYearStrip: View {
+    let elections: [ElectionInfo]
+    let selected: String
+    let pick: (String) -> Void
+
+    var body: some View {
+        ScrollViewReader { proxy in
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 6) {
+                    ForEach(elections) { e in
+                        let isOn = e.id == selected
+                        Button { pick(e.id) } label: {
+                            HStack(spacing: 4) {
+                                if e.isProvisional { Circle().fill(.orange).frame(width: 7, height: 7) }
+                                Text(String(e.year))
+                            }
+                            .font(.subheadline.weight(.semibold).monospacedDigit())
+                            .padding(.horizontal, 12).padding(.vertical, 6)
+                            .background(isOn ? Color.accentColor : Color.secondary.opacity(0.15), in: .capsule)
+                            .foregroundStyle(isOn ? Color.white : Color.primary)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("\(e.year) election")
+                        .accessibilityAddTraits(isOn ? .isSelected : [])
+                        .id(e.id)
+                    }
+                }
+                .padding(.horizontal)
+            }
+            .onAppear { proxy.scrollTo(selected, anchor: .trailing) }
+            .onChange(of: selected) { _, id in withAnimation { proxy.scrollTo(id, anchor: .center) } }
+        }
+        .padding(.vertical, 6)
     }
 }
