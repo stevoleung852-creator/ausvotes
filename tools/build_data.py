@@ -3124,7 +3124,7 @@ def write(doc, index):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.json"):
-        if old.name not in ("economy.json", "photos.json", "videos.json", "leaders.json", "cyber.json", "videos-vic.json", "donations.json", "current.json", "nsw-guide.json"):   # built separately (build_econ, fetch_photos, fetch_youtube)
+        if old.name not in ("economy.json", "photos.json", "videos.json", "leaders.json", "cyber.json", "videos-vic.json", "videos-states.json", "donations.json", "current.json", "nsw-guide.json"):   # built separately (build_econ, fetch_photos, fetch_youtube)
             old.unlink()
     index, canonical, docs = [], set(), []
     for eid, ev, year, date, geo in FED_EVENTS:

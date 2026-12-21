@@ -34,7 +34,7 @@ Historical results and boundaries stay bundled in the app.
   --fetch-public     refresh disclosure returns and parliamentary membership daily, NSW ballot each run
   --fetch-cyber      refresh ACSC bulletins, and annual statistics with --fetch-econ
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
-  --fetch-videos     check Parliament's YouTube channel for new recordings (tools/fetch_youtube.py; needs
+  --fetch-videos     check parliamentary YouTube channels for new recordings (tools/fetch_youtube.py; needs
                      YOUTUBE_KEY or tools/.youtube_key; a couple of quota units when nothing is new)
   --fetch-house-votes  download new House votes from Parliament's divisions service (tools/fetch_aph_divisions.py)
                      and new Acts from the Federal Register of Legislation (tools/fetch_acts.py)
@@ -595,6 +595,9 @@ def main():
         (SITE / "videos.json").write_bytes(data)
         manifest["files"]["videos.json"] = {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
                                             "kind": "videos"}
+
+    states = json.loads((BUNDLED / "videos-states.json").read_text())
+    manifest["files"]["videos-states.json"] = dict(write_json("videos-states.json", states), kind="videos")
 
     for name, kind in [("videos-vic.json", "videos"), ("current.json", "members"),
                        ("donations.json", "donations"), ("nsw-guide.json", "guide")]:
