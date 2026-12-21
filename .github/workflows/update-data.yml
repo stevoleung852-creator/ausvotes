@@ -81,14 +81,14 @@ jobs:
           fi
 
       - name: Install spreadsheet, PDF and image libraries
-        run: python3 -m pip install --quiet openpyxl pillow pypdf
+        run: python3 -m pip install --quiet openpyxl pillow pypdf beautifulsoup4
 
       - name: Build site
         env:
           TVFY_KEY: ${{ secrets.TVFY_KEY }}
           OA_KEY: ${{ secrets.OA_KEY }}
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
-        run: python3 -I tools/publish.py --fetch-cyber --fetch-rba --fetch-videos --fetch-house-votes ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
+        run: python3 -I tools/publish.py --fetch-public --fetch-cyber --fetch-rba --fetch-videos --fetch-house-votes ${{ steps.what.outputs.live }} ${{ steps.what.outputs.policies }} ${{ steps.what.outputs.econ }}
 
       - name: Save new votes, Acts and cyber bulletins
         # Every run, so the next one only downloads votes it hasn't seen (nothing to commit most of the time).
@@ -96,15 +96,15 @@ jobs:
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add VoteMap/Resources/Data/cyber.json data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt tools/data/live
-          git diff --cached --quiet || (git commit -m "Update votes, Acts and cyber bulletins" && git pull --rebase --autostash && git push)
+          git add VoteMap/Resources/Data/{current,donations,nsw-guide,videos-vic,cyber}.json data-raw/youtube/vic.json data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt tools/data/live
+          git diff --cached --quiet || (git commit -m "Update public records, votes and bulletins" && git pull --rebase --autostash && git push)
 
       - name: Commit refreshed voting records
         if: steps.what.outputs.policies != '' || steps.what.outputs.econ != ''
         run: |
           git config user.name "votemap-bot"
           git config user.email "votemap-bot@users.noreply.github.com"
-          git add VoteMap/Resources/Data/cyber.json data-raw/tvfy data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/debates.json VoteMap/Resources/Data/leaders.json
+          git add VoteMap/Resources/Data/{current,donations,nsw-guide,videos-vic,cyber}.json tools/data/live data-raw/tvfy data-raw/aph data-raw/legislation data-raw/nsw data-raw/vic data-raw/qld data-raw/sa data-raw/tas data-raw/act data-raw/nt data-raw/oa data-raw/photos data-raw/youtube VoteMap/Resources/Data/economy.json VoteMap/Resources/Data/photos.json VoteMap/Resources/Data/videos.json VoteMap/Resources/Data/debates.json VoteMap/Resources/Data/leaders.json
           git diff --cached --quiet || (git commit -m "Refresh voting records, Hansard excerpts, MP photos, videos" && git push)
 
       - uses: actions/upload-pages-artifact@v3

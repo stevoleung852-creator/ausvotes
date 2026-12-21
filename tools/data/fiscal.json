@@ -1,0 +1,162 @@
+[
+  {
+    "end": "2026-06-30",
+    "metric": "budget",
+    "original": -28.284,
+    "latest": -22.254,
+    "share": -0.8,
+    "actual": true
+  },
+  {
+    "end": "2026-06-30",
+    "metric": "debt",
+    "original": 555.999,
+    "latest": 549.969,
+    "share": 18.7,
+    "actual": true
+  },
+  {
+    "end": "2026-06-30",
+    "metric": "spending",
+    "original": 788.056,
+    "latest": 786.612,
+    "share": 26.8,
+    "actual": true
+  },
+  {
+    "end": "2026-06-30",
+    "metric": "tax",
+    "original": 699.529,
+    "latest": 704.152,
+    "share": 24.0,
+    "actual": true
+  },
+  {
+    "end": "2027-06-30",
+    "metric": "budget",
+    "original": -31.542,
+    "latest": -25.062,
+    "share": -0.8,
+    "actual": false
+  },
+  {
+    "end": "2027-06-30",
+    "metric": "debt",
+    "original": 616.621,
+    "latest": 584.453,
+    "share": 18.9,
+    "actual": false
+  },
+  {
+    "end": "2027-06-30",
+    "metric": "spending",
+    "original": 829.64,
+    "latest": 831.951,
+    "share": 26.9,
+    "actual": false
+  },
+  {
+    "end": "2027-06-30",
+    "metric": "tax",
+    "original": 737.101,
+    "latest": 743.897,
+    "share": 24.1,
+    "actual": false
+  },
+  {
+    "end": "2028-06-30",
+    "metric": "budget",
+    "original": -31.0,
+    "latest": -34.189,
+    "share": -1.1,
+    "actual": false
+  },
+  {
+    "end": "2028-06-30",
+    "metric": "debt",
+    "original": 668.765,
+    "latest": 646.055,
+    "share": 20.4,
+    "actual": false
+  },
+  {
+    "end": "2028-06-30",
+    "metric": "spending",
+    "original": 853.867,
+    "latest": 855.064,
+    "share": 26.9,
+    "actual": false
+  },
+  {
+    "end": "2028-06-30",
+    "metric": "tax",
+    "original": 756.961,
+    "latest": 753.481,
+    "share": 23.7,
+    "actual": false
+  },
+  {
+    "end": "2029-06-30",
+    "metric": "budget",
+    "original": -34.445,
+    "latest": -46.646,
+    "share": -1.4,
+    "actual": false
+  },
+  {
+    "end": "2029-06-30",
+    "metric": "debt",
+    "original": 725.518,
+    "latest": 716.833,
+    "share": 21.6,
+    "actual": false
+  },
+  {
+    "end": "2029-06-30",
+    "metric": "spending",
+    "original": 882.829,
+    "latest": 886.99,
+    "share": 26.7,
+    "actual": false
+  },
+  {
+    "end": "2029-06-30",
+    "metric": "tax",
+    "original": 782.898,
+    "latest": 773.42,
+    "share": 23.3,
+    "actual": false
+  },
+  {
+    "end": "2030-06-30",
+    "metric": "budget",
+    "original": -25.259,
+    "latest": -29.76,
+    "share": -0.9,
+    "actual": false
+  },
+  {
+    "end": "2030-06-30",
+    "metric": "debt",
+    "original": 767.803,
+    "latest": 766.721,
+    "share": 21.9,
+    "actual": false
+  },
+  {
+    "end": "2030-06-30",
+    "metric": "spending",
+    "original": 920.052,
+    "latest": 921.701,
+    "share": 26.3,
+    "actual": false
+  },
+  {
+    "end": "2030-06-30",
+    "metric": "tax",
+    "original": 826.24,
+    "latest": 820.38,
+    "share": 23.4,
+    "actual": false
+  }
+]

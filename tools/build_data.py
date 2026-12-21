@@ -2158,6 +2158,16 @@ def vote_lists(voters):
     return out
 
 
+def directory_entry(m):
+    """Include the chair in searches without treating their job title as a party."""
+    name = f"{m['name']['first']} {m['name']['last']}"
+    key = TVFY_PARTY.get(m["party"]) or party_key(m["party"])
+    if m["party"] in PRESIDING:
+        key = {"Milton Dick": "ALP", "Sue Lines": "ALP", "Slade Brockman": "LIB"}.get(name, "OTH")
+    return dict(name=name, party=key, partyName=PRESIDING_NAMES.get(m["party"], m["party"]),
+                electorate=m["electorate"], house=m["house"])
+
+
 def build_policies():
     if not (TVFY_DIR / "people.json").exists():
         return None
@@ -2165,12 +2175,8 @@ def build_policies():
     people, index = [], {}
     for p in people_raw:
         m = p["latest_member"]
-        if m["party"] in PRESIDING:
-            continue
-        key = TVFY_PARTY.get(m["party"]) or party_key(m["party"])
         index[p["id"]] = len(people)
-        people.append({"name": f"{m['name']['first']} {m['name']['last']}", "party": key, "partyName": m["party"],
-                       "electorate": m["electorate"], "house": m["house"]})
+        people.append(directory_entry(m))
     policies, division_lists = [], {}
     for meta in json.loads((TVFY_DIR / "policies.json").read_text()):
         path = TVFY_DIR / "policies" / f"{meta['id']}.json"
@@ -3118,7 +3124,7 @@ def write(doc, index):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.json"):
-        if old.name not in ("economy.json", "photos.json", "videos.json", "leaders.json", "cyber.json"):   # built separately (build_econ, fetch_photos, fetch_youtube)
+        if old.name not in ("economy.json", "photos.json", "videos.json", "leaders.json", "cyber.json", "videos-vic.json", "donations.json", "current.json", "nsw-guide.json"):   # built separately (build_econ, fetch_photos, fetch_youtube)
             old.unlink()
     index, canonical, docs = [], set(), []
     for eid, ev, year, date, geo in FED_EVENTS:

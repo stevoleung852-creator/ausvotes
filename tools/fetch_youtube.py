@@ -33,7 +33,7 @@ CACHE = CACHE_DIR / "videos.json"
 OUT = ROOT / "VoteMap" / "Resources" / "Data" / "videos.json"
 KEY_FILE = ROOT / "tools" / ".youtube_key"
 CHANNEL = "UCzx6ti0rql6Q2Dc2zSAPmuA"
-UPLOADS = "UU" + CHANNEL[2:]
+VICTORIA = "UCbt8SycZej80mabDtc-wuEQ"
 API = "https://www.googleapis.com/youtube/v3/"
 UA = {"User-Agent": "VoteMap-data-builder/0.1"}
 MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
@@ -131,13 +131,21 @@ def main():
     key = os.environ.get("YOUTUBE_KEY") or (KEY_FILE.read_text().strip() if KEY_FILE.exists() else "")
     if not key:
         sys.exit(f"Put a YouTube Data API key in {KEY_FILE} or the YOUTUBE_KEY environment variable")
+    for channel in (CHANNEL, VICTORIA):
+        refresh(key, channel)
+
+
+def refresh(key, channel):
+    vic = channel == VICTORIA
+    cache_file = CACHE.with_name("vic.json") if vic else CACHE
+    output = OUT.with_name("videos-vic.json") if vic else OUT
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache = {v["id"]: v for v in json.loads(CACHE.read_text())} if CACHE.exists() else {}
+    cache = {v["id"]: v for v in json.loads(cache_file.read_text())} if cache_file.exists() else {}
 
     # Newest uploads first; stop once a whole page is already known (after the first full run).
     new_ids, token, pages = [], None, 0
     while True:
-        params = {"part": "contentDetails", "maxResults": 50, "playlistId": UPLOADS}
+        params = {"part": "contentDetails", "maxResults": 50, "playlistId": "UU" + channel[2:]}
         if token:
             params["pageToken"] = token
         page = get("playlistItems", key, **params)
@@ -149,7 +157,7 @@ def main():
         if not token or (cache and not fresh):
             break
 
-    todo = new_ids + [i for i, v in cache.items() if not v.get("done")]
+    todo = new_ids + [i for i, v in cache.items() if not v.get("done") or not v.get("published")]
     seen = set()
     todo = [i for i in todo if not (i in seen or seen.add(i))]
     for i in range(0, len(todo), 50):
@@ -158,21 +166,29 @@ def main():
         found = {it["id"] for it in batch.get("items", [])}
         for it in batch.get("items", []):
             cache[it["id"]] = record(it)
+            cache[it["id"]]["published"] = it["snippet"]["publishedAt"]
         for gone in set(todo[i:i + 50]) - found:   # deleted or made private
             cache.pop(gone, None)
 
     for v in cache.values():
         v["k"] = kind(v.get("title", v["t"]))
-    CACHE.write_text(json.dumps(sorted(cache.values(), key=lambda v: v["id"]), separators=(",", ":")))
+        if vic:
+            title = v.get("title", v["t"])
+            v["k"] = "qt" if "question time" in title.lower() else "other"
+            v["d"] = canberra(datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).date().isoformat()
+            v["t"] = title
+    cache_file.write_text(json.dumps(sorted(cache.values(), key=lambda v: v["id"]), separators=(",", ":")))
     videos = [{k: v for k, v in rec.items() if k not in ("done", "title")} for rec in cache.values() if rec.get("done")]
-    videos.sort(key=lambda v: (v["d"], v.get("s", "")), reverse=True)
-    doc = {"source": "Australian Parliament House (YouTube @AUSParliamentLive)", "channel": CHANNEL, "videos": videos}
-    OUT.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
+    videos.sort(key=lambda v: (v["d"], v.get("published", v.get("s", ""))), reverse=True)
+    doc = {"source": "Australian Parliament House (YouTube @AUSParliamentLive)", "channel": channel, "videos": videos}
+    if vic:
+        doc["source"] = "Parliament of Victoria (YouTube @parliamentofvictoria)"
+    output.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
     kinds = {}
     for v in videos:
         kinds[v["k"]] = kinds.get(v["k"], 0) + 1
     print(f"{len(videos)} videos ({pages} playlist pages, {len(todo)} looked up); {kinds}; "
-          f"oldest {videos[-1]['d'] if videos else '-'}; videos.json {OUT.stat().st_size // 1024} KB")
+          f"oldest {videos[-1]['d'] if videos else '-'}; {output.name} {output.stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":

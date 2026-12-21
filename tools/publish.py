@@ -31,6 +31,7 @@ Historical results and boundaries stay bundled in the app.
                      TAS_LIVE=off skips the check.
   --fetch-econ       re-download RBA / ABS / ASIC / Treasury figures first (tools/build_econ.py, needs openpyxl;
                      then tools/build_indicators.py for inflation, wages, housing, jobs, GDP, budget, dollar, trade)
+  --fetch-public     refresh disclosure returns and parliamentary membership daily, NSW ballot each run
   --fetch-cyber      refresh ACSC bulletins, and annual statistics with --fetch-econ
   --fetch-rba        re-check only the RBA cash rate (one page; used every 10 minutes)
   --fetch-videos     check Parliament's YouTube channel for new recordings (tools/fetch_youtube.py; needs
@@ -497,6 +498,25 @@ def main():
         entry.update(kind="council")
         manifest["files"][name] = entry
 
+    import build_nsw_guide
+    if "--fetch-public" in args:
+        import build_current
+        import build_donations
+        from zoneinfo import ZoneInfo
+        today = datetime.now(ZoneInfo("Australia/Sydney")).date().isoformat()
+        current = json.loads(build_current.OUT.read_text())
+        gifts = json.loads(build_donations.OUT.read_text())
+        if "--fetch-policies" in args or any(c["checked"] < today for c in current.values()):
+            build_current.update()
+        if min(gifts["giftsChecked"], gifts["expensesChecked"]) < today:
+            build_donations.build()
+        build_nsw_guide.refresh()
+    if build_nsw_guide.COUNCIL.exists():
+        council = json.loads(build_nsw_guide.COUNCIL.read_text())
+        entry = write_json("council-nsw-2027.json", council)
+        entry.update(kind="council", updated=council["updated"])
+        manifest["files"]["council-nsw-2027.json"] = entry
+
     pol = bd.build_policies()
     if pol:
         entry = write_json("policies.json", pol)
@@ -576,6 +596,13 @@ def main():
         manifest["files"]["videos.json"] = {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
                                             "kind": "videos"}
 
+    for name, kind in [("videos-vic.json", "videos"), ("current.json", "members"),
+                       ("donations.json", "donations"), ("nsw-guide.json", "guide")]:
+        data = json.loads((BUNDLED / name).read_text())
+        entry = write_json(name, data)
+        entry.update(kind=kind, updated=data.get("checked") or data.get("giftsChecked"))
+        manifest["files"][name] = entry
+
     debates = BUNDLED / "debates.json"
     if debates.exists():
         data = debates.read_bytes()
@@ -639,7 +666,9 @@ def main():
                           "series": fed.get("series", {})}
                 if doc.get("promises") != legacy:
                     doc["promises"], changed = legacy, True
-        if changed:
+        import build_fiscal
+        build_fiscal.apply(doc)
+        if changed or doc != json.loads(econ.read_text()):
             econ.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
         entry = write_json("economy.json", doc)
         entry.update(kind="economy", updated=doc.get("built"))

@@ -153,10 +153,10 @@ def monthly_average(points):
     return [(period_end(m), sum(vs) / len(vs)) for m, vs in sorted(by_month.items())]
 
 
-def budget_tables():
+def budget_tables(document=None, estimates=False):
     """Underlying cash balance, net debt, payments and tax receipts by financial year (actuals):
     {'balance': [...], 'debt': [...], 'payments': [...], 'tax': [...]}."""
-    xml = zipfile.ZipFile(RAW / "budget_historical.docx").read("word/document.xml").decode()
+    xml = zipfile.ZipFile(document or RAW / "budget_historical.docx").read("word/document.xml").decode()
     tables = re.findall(r"<w:tbl>.*?</w:tbl>", xml, re.S)
 
     def rows(t):
@@ -173,6 +173,8 @@ def budget_tables():
         r = rows(t)
         head = " ".join(" ".join(x) for x in r[:4])
         for row in r:
+            if estimates and row:
+                row[0] = row[0].removesuffix(" (e)")
             if not row or not re.fullmatch(r"\d{4}-\d{2}", row[0]):
                 continue   # skips forecast years, written "2025-26 (e)"
             vals = [num(c) for c in row[1:] if c]
@@ -192,7 +194,7 @@ def budget_tables():
         for fy, (m, pct) in sorted(d.items()):
             end = f"{int(fy[:4]) + 1}-06-30"
             if end >= "2006-06-30":
-                out.append((end, pct, round(m / 1000, 1)))
+                out.append((end, pct, round(m / 1000, 3 if estimates else 1)))
         return out
     return {"balance": fy_points(balance), "debt": fy_points(debt), "payments": fy_points(payments),
             "tax": fy_points(tax)}
