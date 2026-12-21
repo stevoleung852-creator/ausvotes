@@ -142,6 +142,22 @@ def write_json(name, obj):
     return {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)}
 
 
+def refresh_nsw_votes(daily):
+    # Re-reading every uncorrected Hansard can exceed the entire Pages job.
+    # Leave room for live broadcasts, including when a request stalls mid-write.
+    folder = ROOT / "data-raw" / "nsw"
+    previous = {p: p.read_bytes() for p in (folder / "divisions.json", folder / "members.json") if p.exists()}
+    command = [sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw_divisions.py")]
+    if not daily:
+        command.append("--incremental")
+    try:
+        subprocess.run(command, timeout=900 if daily else 90, check=True)
+    except (subprocess.TimeoutExpired, subprocess.CalledProcessError) as exc:
+        for path, data in previous.items():
+            path.write_bytes(data)
+        print("Keeping saved NSW votes:", type(exc).__name__, flush=True)
+
+
 def main():
     args = set(sys.argv[1:])
     if "--fetch-policies" in args:
@@ -240,9 +256,7 @@ def main():
             if r.returncode:
                 print("fetch_state_acts.py failed; keeping the previous state Acts")
         # NSW Parliament votes (its Hansard API). Same: keep the last copy if it's down.
-        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_nsw_divisions.py")])
-        if r.returncode:
-            print("fetch_nsw_divisions.py failed; keeping the previous NSW votes")
+        refresh_nsw_votes("--fetch-policies" in args)
         # Victorian Parliament votes (its official minutes). Same: keep the last copy if it's down.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "fetch_vic_divisions.py")])
         if r.returncode:

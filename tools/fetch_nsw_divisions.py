@@ -163,8 +163,11 @@ def main():
         key = f"{day}|{chamber}"
         keep.add(key)
         have = cache["days"].get(key)
-        if have and have.get("toc") == toc and not have.get("draft") and have.get("v") == 2:
-            continue
+        if have and have.get("toc") == toc and have.get("v") == 2:
+            # Frequent Watch updates still pick up new days and corrected records.
+            # Revisit drafts whose ID hasn't changed on the full daily refresh.
+            if not have.get("draft") or (draft and "--incremental" in sys.argv):
+                continue
         try:
             cache["days"][key] = {"toc": toc, "draft": draft, "v": 2, "divisions": parse_day(day, chamber, toc, members)}
             print(f"{day} {chamber}: {len(cache['days'][key]['divisions'])} divisions", flush=True)
