@@ -686,6 +686,17 @@ def main():
         entry.update(kind="cyber", updated=max(doc[key]["updated"] for key in ("alerts", "advisories")))
         manifest["files"]["cyber.json"] = entry
 
+    # Take this snapshot last. A delayed archive refresh must never turn into a
+    # fresh live badge. Keep it out of the app's persistent manifest cache.
+    if "--fetch-videos" in args:
+        import build_broadcasts
+        try:
+            status = build_broadcasts.snapshot()
+        except Exception as exc:
+            print("Live video lookup unavailable:", type(exc).__name__)
+            status = {"checked": None, "streams": []}
+        write_json("broadcasts.json", status)
+        print("On-air chamber streams:", len(status["streams"]))
     (SITE / "manifest.json").write_text(json.dumps(manifest, indent=1))
     # The public pages (home, support, privacy) live in web/ and sit at the site root beside v1/.
     web = ROOT / "web"
