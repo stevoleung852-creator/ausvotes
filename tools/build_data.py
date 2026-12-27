@@ -2526,11 +2526,13 @@ def build_vic_votes():
         index[key] = len(people)
         people.append({"name": name, "party": pk, "partyName": pname, "electorate": electorate, "house": house})
     rows, lists = [], {}
-    for p in cache["papers"].values():
-        per_day = defaultdict(int)
+    # Numbered per house and day, not per paper: a sitting that runs past midnight puts votes from one day in two
+    # papers, and two votes with the same number would share one list of names.
+    per_day = defaultdict(int)
+    for p in sorted(cache["papers"].values(), key=lambda p: (p["first"], p["last"], p["link"])):
         for d in p["divisions"]:
-            per_day[d["date"]] += 1
-            number = per_day[d["date"]]
+            per_day[d["house"], d["date"]] += 1
+            number = per_day[d["house"], d["date"]]
             title = caps_title(d["title"]) or "Vote"
             if d.get("committee") and "committee" not in title.lower():
                 title += " — Committee of the whole"
