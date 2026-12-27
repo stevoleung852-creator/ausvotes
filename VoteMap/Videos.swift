@@ -1,25 +1,56 @@
 import SwiftUI
 import WebKit
 
-// MARK: - Data (built by tools/fetch_youtube.py from Parliament House's YouTube channel)
+// MARK: - Data (built by tools/fetch_youtube.py from official parliamentary channels)
 
 struct VideoData: Codable {
     let source: String
     let channel: String
     let videos: [ParliamentVideo]
+    let jurisdiction: Jurisdiction?
+}
+
+struct RecordingChannel: Identifiable, Hashable {
+    let id: String
+    let name: String
+    let jurisdiction: Jurisdiction
+
+    var url: URL { URL(string: "https://www.youtube.com/channel/")!.appending(path: id) }
 }
 
 struct ParliamentVideo: Codable, Identifiable, Hashable {
     let id: String
     /// Title without its date ("Senate [Part 2]", "Joint Committee on Law Enforcement").
     let t: String
-    /// house | senate | federation | qt | committee | press | other
+    /// house | senate | federation | sitting | qt | committee | press | other
     let k: String
-    /// Date of the sitting or event, yyyy-MM-dd (Canberra).
+    /// Federal sitting date or the state publisher’s local upload date, yyyy-MM-dd.
     let d: String
     /// When the live stream started (UTC, ISO 8601), for jumping to a moment.
     let s: String?
     let len: Int
+
+    var published: String? = nil
+    var externalOnly: Bool? = nil
+    var channel: RecordingChannel? = nil
+    enum CodingKeys: String, CodingKey { case id, t, k, d, s, len, published, externalOnly }
+    var jurisdiction: Jurisdiction { channel?.jurisdiction ?? .federal }
+    var publisher: String { channel?.name ?? "Australian Parliament House" }
+
+    func matches(_ query: String) -> Bool {
+        if query.isEmpty || query.contains(id) { return true }
+        return publisher.localizedCaseInsensitiveContains(query) ||
+               t.localizedCaseInsensitiveContains(query) || kind.label.localizedCaseInsensitiveContains(query)
+    }
+
+    /// Put the sitting time and date first when multiple broadcasts share a long title prefix.
+    var listTitle: String {
+        let prefix = "Queensland Parliament - Legislative Assembly Live - "
+        guard jurisdiction == .qld && t.hasPrefix(prefix) else { return t }
+        let parts = String(t.dropFirst(prefix.count)).components(separatedBy: " - ")
+        if parts.count == 2 { return parts[1] + " · " + parts[0] }
+        return parts.joined(separator: " · ")
+    }
 
     var kind: VideoKind { VideoKind(rawValue: k) ?? .other }
     var start: Date? { s.flatMap { ISO8601DateFormatter().date(from: $0) } }
@@ -27,6 +58,18 @@ struct ParliamentVideo: Codable, Identifiable, Hashable {
 
     func youtubeURL(at seconds: Int = 0) -> URL? {
         URL(string: "https://www.youtube.com/watch?v=\(id)" + (seconds > 0 ? "&t=\(seconds)s" : ""))
+    }
+
+    func playback(for search: String) -> VideoToPlay {
+        let text = search.trimmingCharacters(in: .whitespacesAndNewlines)
+        if text.contains(id), let link = URLComponents(string: text),
+           let time = link.queryItems?.first(where: { $0.name == "t" || $0.name == "start" })?.value,
+           let seconds = Int(time.hasSuffix("s") ? String(time.dropLast()) : time),
+           seconds > 0, seconds < len {
+            return VideoToPlay(video: self, seconds: seconds,
+                               note: String(format: "Starting at %d:%02d from your link", seconds / 60, seconds % 60))
+        }
+        return VideoToPlay(video: self, seconds: 0)
     }
 
     var dateLabel: String {
@@ -41,13 +84,14 @@ struct ParliamentVideo: Codable, Identifiable, Hashable {
 }
 
 enum VideoKind: String, CaseIterable, Identifiable {
-    case house, senate, federation, qt, committee, press, other
+    case house, senate, federation, sitting, qt, committee, press, other
     var id: String { rawValue }
     var label: String {
         switch self {
         case .house: "House of Representatives"
         case .senate: "Senate"
         case .federation: "Federation Chamber"
+        case .sitting: "Chamber sitting"
         case .qt: "Question Time"
         case .committee: "Committee"
         case .press: "Press conference"
@@ -56,7 +100,7 @@ enum VideoKind: String, CaseIterable, Identifiable {
     }
     var symbol: String {
         switch self {
-        case .house, .senate, .federation: "building.columns"
+        case .house, .senate, .federation, .sitting: "building.columns"
         case .qt: "questionmark.bubble"
         case .committee: "person.3"
         case .press: "mic"
@@ -68,13 +112,15 @@ enum VideoKind: String, CaseIterable, Identifiable {
 /// Lookups into the video archive.
 struct VideoLibrary {
     let videos: [ParliamentVideo]
+    let channels: [RecordingChannel]
+    let counts: [Jurisdiction: Int]
     private let byDay: [String: [ParliamentVideo]]
 
     static let day: DateFormatter = {
         let f = DateFormatter()
         f.calendar = Calendar(identifier: .gregorian)
         f.locale = Locale(identifier: "en_AU")
-        f.timeZone = TimeZone(identifier: "Australia/Sydney")
+        f.timeZone = .autoupdatingCurrent   // Date-only labels should not move a day abroad.
         f.dateFormat = "yyyy-MM-dd"
         return f
     }()
@@ -87,9 +133,34 @@ struct VideoLibrary {
         return f
     }()
 
-    init(_ data: VideoData?) {
-        videos = data?.videos ?? []
-        byDay = Dictionary(grouping: videos, by: \.d)
+    init(_ data: VideoData?, victoria: VideoData? = nil, states: [VideoData] = []) {
+        var publishers: [RecordingChannel] = []
+        var combined: [ParliamentVideo] = []
+        var seen = Set<String>()
+
+        func add(_ feed: VideoData, _ location: Jurisdiction, _ name: String) {
+            let source = RecordingChannel(id: feed.channel, name: name, jurisdiction: location)
+            guard !publishers.contains(where: { $0.id == source.id }) else { return }
+            publishers.append(source)
+            for var video in feed.videos where seen.insert(video.id).inserted {
+                video.channel = source
+                combined.append(video)
+            }
+        }
+        if let data { add(data, .federal, "Australian Parliament House") }
+        // Match federal voting records only against federal sitting streams.
+        byDay = Dictionary(grouping: combined, by: \.d)
+        if let victoria { add(victoria, .vic, "Parliament of Victoria") }
+        for feed in states {
+            if let j = feed.jurisdiction, j != .federal {
+                add(feed, j, feed.source)
+            }
+        }
+        channels = publishers
+        counts = combined.reduce(into: [:]) { $0[$1.jurisdiction, default: 0] += 1 }
+        videos = combined.sorted {
+            ($0.published ?? $0.s ?? $0.d, $0.id) > ($1.published ?? $1.s ?? $1.d, $1.id)
+        }
     }
 
     var isEmpty: Bool { videos.isEmpty }
@@ -104,7 +175,7 @@ struct VideoLibrary {
     /// The live stream that covers a vote, and how far into it the vote happened (seconds),
     /// from They Vote For You's time of the vote (Canberra time). A minute early, to catch it being put.
     func moment(of vote: PolicyVote) -> (video: ParliamentVideo, seconds: Int)? {
-        guard let time = vote.time, !time.isEmpty,
+        guard !vote.isState, let time = vote.time, !time.isEmpty,
               let when = Self.minute.date(from: "\(vote.date) \(time)") else { return nil }
         let covering = sitting(house: vote.house, date: vote.date).compactMap { v -> (ParliamentVideo, Int)? in
             guard let start = v.start else { return nil }
@@ -256,9 +327,10 @@ struct DebateView: View {
 
 // MARK: - Watch page
 
-/// The Watch page: the newest debate up top, then rows of debates and Parliament's videos, each with "See all"
-/// (the browse layout of TV apps like Apple TV and HBO Max).
+/// Chamber broadcasts, then the most recent upload across the parliaments.
 struct WatchScreen: View {
+    @State private var board = BroadcastBoard()
+    @Environment(\.scenePhase) private var phase
     var embedded = false
     @Environment(DataStore.self) private var store
     @State private var search = ""
@@ -266,7 +338,8 @@ struct WatchScreen: View {
 
     private var debates: [Debate] { store.debates.sorted { $0.date > $1.date } }
     private let rows: [(VideoListScreen.Filter, String)] = [
-        (.qt, "Question Time"), (.chambers, "House and Senate"), (.committees, "Committees"), (.press, "Press conferences"),
+        (.all, "Recent uploads"), (.qt, "Question Time"), (.chambers, "Chamber sittings"),
+        (.committees, "Committees and hearings"), (.press, "Press conferences"),
     ]
 
     var body: some View {
@@ -275,24 +348,28 @@ struct WatchScreen: View {
                 if search.trimmingCharacters(in: .whitespaces).isEmpty {
                     ScrollView {
                         LazyVStack(alignment: .leading, spacing: 26) {
-                            if let first = debates.first { FeaturedDebate(debate: first) }
+                            LiveNowSection(board: board)
+                            if let newest = store.videos.videos.first {
+                                Button { playing = VideoToPlay(video: newest, seconds: 0) } label: {
+                                    VStack(alignment: .leading, spacing: 8) {
+                                        Thumb(id: newest.id, len: newest.len, high: true)
+                                        Label("Latest upload · \(newest.publisher)", systemImage: "play.circle.fill")
+                                            .font(.subheadline.weight(.semibold)).foregroundStyle(.blue)
+                                        Text(newest.t).font(.title3.bold()).multilineTextAlignment(.leading)
+                                    }
+                                    .frame(maxWidth: 740, alignment: .leading)
+                                    .padding(.horizontal)
+                                }
+                                .buttonStyle(.plain)
+                            }
+                            ParliamentBrowser(library: store.videos)
+                            recordingShelves
+                            if let first = debates.first, store.videos.isEmpty { FeaturedDebate(debate: first) }
                             ForEach(DebateScope.allCases) { scope in
                                 let list = debates.filter(scope.includes)
                                 if !list.isEmpty {
                                     ShelfHeader(title: scope.title, subtitle: scope.subtitle(list)) { DebatesListView(scope: scope) }
                                     Shelf { ForEach(list) { d in NavigationLink { DebateView(debate: d) } label: { DebateCard(debate: d) }.buttonStyle(.plain) } }
-                                }
-                            }
-                            ForEach(rows, id: \.1) { filter, title in
-                                let videos = Array(store.videos.videos.filter { filter.includes($0) }.prefix(12))
-                                if !videos.isEmpty {
-                                    ShelfHeader(title: title, subtitle: nil) { VideoListScreen(filter: filter) }
-                                    Shelf {
-                                        ForEach(videos) { v in
-                                            Button { playing = VideoToPlay(video: v, seconds: 0) } label: { VideoCard(video: v) }
-                                                .buttonStyle(.plain)
-                                        }
-                                    }
                                 }
                             }
                             NavigationLink { VideoListScreen() } label: {
@@ -302,7 +379,7 @@ struct WatchScreen: View {
                             .buttonStyle(.bordered)
                             .controlSize(.large)
                             .padding(.horizontal)
-                            Text("Debates come from the broadcasters' YouTube channels where they posted them; Parliament's recordings from Australian Parliament House's channel. Videos and their pictures load from YouTube.")
+                            Text("Recordings and thumbnails come from parliamentary YouTube channels. Debates are sourced separately from broadcasters. Broadcast links open the parliament’s own website.")
                                 .font(.caption).foregroundStyle(.secondary).padding(.horizontal)
                         }
                         .padding(.vertical, 12)
@@ -312,19 +389,57 @@ struct WatchScreen: View {
                     searchResults
                 }
             }
-            .searchable(text: $search, prompt: "Search debates and videos")
+            .searchable(text: $search, prompt: "Search videos or paste a YouTube link")
             .navigationTitle("Watch")
             .navigationBarTitleDisplayMode(.inline)
-            .task { await store.refreshPolicies() }
+            .task(id: phase) {
+                guard phase == .active else { return }
+                while !Task.isCancelled {
+                    await store.refreshWatch()
+                    try? await Task.sleep(for: .seconds(600))
+                }
+            }
+            .task(id: phase) {
+                if phase == .active { await board.monitor() }
+            }
+            .refreshable {
+                async let live: Void = board.refresh()
+                await store.refreshWatch()
+                await live
+            }
             .sheet(item: $playing) { VideoPlayerSheet(item: $0) }
+        }
+    }
+
+    @ViewBuilder private var recordingShelves: some View {
+        ForEach(rows, id: \.1) { filter, title in
+            let videos = Array(store.videos.videos.dropFirst().lazy.filter { filter.includes($0) }.prefix(12))
+            if !videos.isEmpty {
+                ShelfHeader(title: title, subtitle: nil) { VideoListScreen(filter: filter) }
+                Shelf {
+                    ForEach(videos) { v in
+                        Button { playing = VideoToPlay(video: v, seconds: 0) } label: { VideoCard(video: v) }
+                            .buttonStyle(.plain)
+                    }
+                }
+            }
         }
     }
 
     private var searchResults: some View {
         let q = search.trimmingCharacters(in: .whitespaces)
         let ds = debates.filter { "\($0.title) \($0.electionLabel) \($0.note) \($0.host)".localizedCaseInsensitiveContains(q) }
-        let vs = store.videos.videos.filter { $0.t.localizedCaseInsensitiveContains(q) || $0.kind.label.localizedCaseInsensitiveContains(q) }
+        let selected = Jurisdiction.matching(q)
+        let vs = store.videos.videos.filter { video in
+            if let selected { return video.jurisdiction == selected }
+            return video.matches(q)
+        }
         return List {
+            if let place = selected {
+                ParliamentDestination(place: place) {
+                    Label(place.label + (place.broadcast != nil ? " broadcasts" : " recordings"), systemImage: "building.columns")
+                }
+            }
             if !ds.isEmpty {
                 Section("Debates") {
                     ForEach(ds) { d in NavigationLink { DebateView(debate: d) } label: { DebateListRow(debate: d) } }
@@ -333,11 +448,11 @@ struct WatchScreen: View {
             if !vs.isEmpty {
                 Section("Parliament") {
                     ForEach(vs.prefix(100)) { v in
-                        Button { playing = VideoToPlay(video: v, seconds: 0) } label: { VideoRow(video: v) }.buttonStyle(.plain)
+                        Button { playing = v.playback(for: search) } label: { VideoRow(video: v) }.buttonStyle(.plain)
                     }
                 }
             }
-            if ds.isEmpty && vs.isEmpty { ContentUnavailableView.search(text: q) }
+            if ds.isEmpty && vs.isEmpty && selected == nil { ContentUnavailableView.search(text: q) }
         }
     }
 }
@@ -463,9 +578,9 @@ private struct VideoCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             Thumb(id: video.id, len: video.len)
-            Text(video.t).font(.subheadline.weight(.medium)).lineLimit(2).multilineTextAlignment(.leading)
+            Text(video.listTitle).font(.subheadline.weight(.medium)).lineLimit(3).multilineTextAlignment(.leading)
                 .frame(maxWidth: .infinity, alignment: .leading)
-            Text(VideoLibrary.day.date(from: video.d)?.formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated)) ?? video.d)
+            Text((video.jurisdiction.shortLabel + " · ") + (VideoLibrary.day.date(from: video.d)?.formatted(.dateTime.day().month(.abbreviated).year()) ?? video.d))
                 .font(.caption).foregroundStyle(.secondary)
         }
         .frame(width: 200)
@@ -548,21 +663,97 @@ private struct DebateListRow: View {
     }
 }
 
-/// Every video in one category (or all), newest first, with search: "See all" from the Watch page.
+private extension Jurisdiction {
+    /// Official parliamentary services where there is no verified, active YouTube archive.
+    var broadcast: URL? {
+        switch self {
+        case .tas: URL(string: "https://www.parliament.tas.gov.au/broadcast")
+        case .act: URL(string: "https://broadcast.parliament.act.gov.au/")
+        case .nt: URL(string: "https://parliament.nt.gov.au/about/broadcast/video-broadcast")
+        default: nil
+        }
+    }
+
+    static func matching(_ text: String) -> Jurisdiction? {
+        allCases.first {
+            $0.shortLabel.caseInsensitiveCompare(text) == .orderedSame ||
+            $0.label.caseInsensitiveCompare(text) == .orderedSame
+        }
+    }
+}
+
+private struct ParliamentDestination<Content: View>: View {
+    let place: Jurisdiction
+    @ViewBuilder var label: () -> Content
+    var body: some View {
+        if let url = place.broadcast {
+            Link(destination: url, label: label)
+                .accessibilityHint("Opens the parliament’s broadcast service")
+        } else {
+            NavigationLink { VideoListScreen(parliament: place) } label: { label() }
+        }
+    }
+}
+
+private struct ParliamentBrowser: View {
+    let library: VideoLibrary
+    @Environment(\.dynamicTypeSize) private var textSize
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline) {
+                Text("Browse by parliament").font(.headline)
+                Spacer()
+                NavigationLink("All videos") { VideoListScreen() }.font(.subheadline)
+            }
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 9),
+                                      count: textSize.isAccessibilitySize ? 2 : 3), spacing: 9) {
+                ForEach(Jurisdiction.allCases) { place in
+                    let external = place.broadcast != nil
+                    let count = library.counts[place, default: 0]
+                    ParliamentDestination(place: place) {
+                        VStack(alignment: .leading, spacing: 4) {
+                            HStack(spacing: 2) {
+                                Text(place.shortLabel).font(.subheadline.bold()).foregroundStyle(.primary)
+                                Spacer(minLength: 0)
+                                Image(systemName: external ? "arrow.up.right" : "chevron.right")
+                                    .font(.caption2.weight(.semibold)).foregroundStyle(.secondary)
+                            }
+                            Text(external ? "Broadcasts" : "\(count.formatted()) videos")
+                                .font(.caption).foregroundStyle(external ? Color.accentColor : Color.secondary)
+                                .lineLimit(1).minimumScaleFactor(0.8)
+                        }
+                        .padding(.horizontal, 12).padding(.vertical, 11)
+                        .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 14))
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(place.label + (external ? " broadcasts" : " · \(count) videos"))
+                    .accessibilityIdentifier("watch.\(place.rawValue)")
+                }
+            }
+        }
+        .padding(.horizontal)
+    }
+}
+
+/// Combined archive, with separate selectors for parliament and type of recording.
 struct VideoListScreen: View {
     @Environment(DataStore.self) private var store
     @State var filter: Filter = .all
+    @State var parliament: Jurisdiction?
     @State private var search = ""
     @State private var playing: VideoToPlay?
+    @State private var dayLimit = 45
 
     enum Filter: String, CaseIterable, Identifiable {
-        case all = "All", debates = "Debates", chambers = "Chambers", qt = "Question Time", committees = "Committees", press = "Press"
+        case all = "All", chambers = "Chambers", qt = "Question Time", committees = "Committees", press = "Press", debates = "Debates"
         var id: String { rawValue }
         func includes(_ v: ParliamentVideo) -> Bool {
             switch self {
             case .all: true
-            case .debates: false   // shown from the debates list instead
-            case .chambers: ["house", "senate", "federation"].contains(v.k)
+            case .debates: false
+            case .chambers: ["house", "senate", "federation", "sitting"].contains(v.k)
             case .qt: v.k == "qt"
             case .committees: v.k == "committee"
             case .press: v.k == "press"
@@ -570,65 +761,107 @@ struct VideoListScreen: View {
         }
     }
 
+    private var recordings: [ParliamentVideo] {
+        guard let parliament else { return store.videos.videos }
+        return store.videos.videos.filter { $0.jurisdiction == parliament }
+    }
+
     var body: some View {
-        Group {
-            let shown = filtered
-            let days = Dictionary(grouping: shown, by: \.d).sorted { $0.key > $1.key }
-            List {
-                Section {
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: 8) {
-                            ForEach(Filter.allCases) { f in
-                                Button { filter = f } label: {
-                                    Text(f.rawValue)
-                                        .font(.subheadline.weight(.medium))
-                                        .padding(.horizontal, 14).padding(.vertical, 7)
-                                        .background(filter == f ? Color.accentColor : Color.secondary.opacity(0.15), in: .capsule)
-                                        .foregroundStyle(filter == f ? .white : .primary)
-                                }
-                                .buttonStyle(.borderless)
-                                .accessibilityAddTraits(filter == f ? .isSelected : [])
-                            }
-                        }
-                    }
-                    .listRowInsets(EdgeInsets(top: 8, leading: 12, bottom: 8, trailing: 12))
-                } footer: {
-                    Text(filter == .debates ? "Election debates, mostly from the broadcasters' own YouTube uploads. Videos and their pictures load from YouTube." : "Recordings from Australian Parliament House's YouTube channel\(store.videos.oldestYear.map { ", since \($0)" } ?? ""). Videos and their pictures load from YouTube.")
+        let scope = recordings
+        let q = search.trimmingCharacters(in: .whitespacesAndNewlines)
+        let selected = Jurisdiction.matching(q)
+        let shown = scope.filter { video in
+            guard filter.includes(video) else { return false }
+            if let selected { return video.jurisdiction == selected }
+            return video.matches(q)
+        }
+        let days = Dictionary(grouping: shown, by: \.d).sorted { $0.key > $1.key }
+        List {
+            controls(scope)
+            if filter == .debates {
+                if store.debates.isEmpty {
+                    ContentUnavailableView("No debates yet", systemImage: "person.2.wave.2")
                 }
-                if filter == .debates {
-                    if store.debates.isEmpty {
-                        ContentUnavailableView("No debates yet", systemImage: "person.2.wave.2",
-                                               description: Text("Election debates appear here when broadcasters post them."))
-                    }
-                    ForEach(store.debates) { d in DebateSections(debate: d, playing: $playing) }
-                } else if store.videos.isEmpty {
-                    ContentUnavailableView("No videos yet", systemImage: "play.rectangle",
-                                           description: Text("They'll appear after the next data update."))
-                } else if shown.isEmpty {
-                    ContentUnavailableView.search(text: search)
-                }
-                ForEach(filter == .debates ? [] : Array(days.prefix(120)), id: \.key) { day, videos in
-                    Section(videos[0].dateLabel) {
+                ForEach(store.debates.filter {
+                    q.isEmpty || "\($0.title) \($0.electionLabel) \($0.host)".localizedCaseInsensitiveContains(q)
+                }) { d in DebateSections(debate: d, playing: $playing) }
+            } else if scope.isEmpty {
+                ContentUnavailableView("No videos yet", systemImage: "play.rectangle",
+                                       description: Text("Pull down to check for updates."))
+            } else if shown.isEmpty {
+                ContentUnavailableView.search(text: search)
+            } else {
+                ForEach(Array(days.prefix(dayLimit)), id: \.key) { day, videos in
+                    Section((parliament != nil && parliament != .federal ? "Uploaded " : "") + videos[0].dateLabel) {
                         ForEach(videos) { v in
-                            Button { playing = VideoToPlay(video: v, seconds: 0) } label: { VideoRow(video: v) }
+                            Button { playing = v.playback(for: search) } label: { VideoRow(video: v) }
                                 .buttonStyle(.plain)
                         }
                     }
                 }
+                if days.count > dayLimit {
+                    Button("Show older recordings") { dayLimit += 45 }
+                }
             }
-            .searchable(text: $search, prompt: "Search videos")
-            .navigationTitle(filter == .all ? "All videos" : filter.rawValue)
-            .navigationBarTitleDisplayMode(.inline)
-            .task { await store.refreshPolicies() }
-            .refreshable { await store.refreshPolicies() }
-            .sheet(item: $playing) { VideoPlayerSheet(item: $0) }
         }
+        .searchable(text: $search, prompt: "Search videos or paste a link")
+        .navigationTitle(parliament?.label ?? (filter == .all ? "All videos" : filter.rawValue))
+        .navigationBarTitleDisplayMode(.inline)
+        .onChange(of: search) { dayLimit = 45 }
+        .onChange(of: filter) { dayLimit = 45 }
+        .onChange(of: parliament) { filter = .all; dayLimit = 45; search = "" }
+        .task { await store.refreshWatch() }
+        .refreshable { await store.refreshWatch() }
+        .sheet(item: $playing) { VideoPlayerSheet(item: $0) }
     }
 
-    private var filtered: [ParliamentVideo] {
-        let q = search.trimmingCharacters(in: .whitespaces)
-        return store.videos.videos.filter {
-            filter.includes($0) && (q.isEmpty || $0.t.localizedCaseInsensitiveContains(q) || $0.kind.label.localizedCaseInsensitiveContains(q))
+    private func controls(_ scope: [ParliamentVideo]) -> some View {
+        Section {
+            Picker("Parliament", selection: $parliament) {
+                Text("All parliaments").tag(Jurisdiction?.none)
+                ForEach(Jurisdiction.allCases.filter { $0.broadcast == nil }) { j in
+                    Text(j.label).tag(Optional(j))
+                }
+            }
+            if let parliament {
+                ForEach(store.videos.channels.filter { $0.jurisdiction == parliament }) { source in
+                    Link(destination: source.url) {
+                        HStack {
+                            Label(source.name, systemImage: "play.rectangle.fill").font(.subheadline)
+                            Spacer(minLength: 4)
+                            Image(systemName: "arrow.up.right").font(.caption)
+                        }
+                    }
+                }
+            }
+            let options = Filter.allCases.filter { f in
+                parliament == nil || f == .all || scope.contains(where: f.includes)
+            }
+            if options.count > 1 {
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(options) { f in
+                            Button { filter = f } label: {
+                                Text(f.rawValue).font(.subheadline.weight(.medium))
+                                    .padding(.horizontal, 14).padding(.vertical, 7)
+                                    .background(filter == f ? Color.accentColor : Color.secondary.opacity(0.15), in: .capsule)
+                                    .foregroundStyle(filter == f ? .white : .primary)
+                            }
+                            .buttonStyle(.borderless)
+                            .accessibilityAddTraits(filter == f ? .isSelected : [])
+                        }
+                    }
+                }
+                .listRowInsets(EdgeInsets(top: 8, leading: 12, bottom: 8, trailing: 12))
+            }
+        } footer: {
+            if filter == .debates {
+                Text("Debates come from broadcasters’ YouTube channels.")
+            } else if let parliament, parliament != .federal {
+                Text("Official YouTube channels · \(scope.count.formatted()) recordings grouped by upload date. Some videos can only play on YouTube.")
+            } else {
+                Text("Parliamentary recordings and thumbnails load from YouTube.")
+            }
         }
     }
 }
@@ -645,9 +878,12 @@ struct VideoRow: View {
             .frame(width: 112, height: 63)
             .clipShape(.rect(cornerRadius: 8))
             VStack(alignment: .leading, spacing: 3) {
-                Text(video.t).font(.subheadline.weight(.medium)).lineLimit(2)
+                Text(video.listTitle).font(.subheadline.weight(.medium)).lineLimit(5)
                 Label(subtitle, systemImage: video.kind.symbol)
-                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                    .font(.caption).foregroundStyle(.secondary)
+                if video.externalOnly == true {
+                    Label("Watch on YouTube", systemImage: "arrow.up.right").font(.caption).foregroundStyle(.blue)
+                }
             }
             Spacer(minLength: 0)
         }
@@ -657,7 +893,7 @@ struct VideoRow: View {
     }
 
     private var subtitle: String {
-        video.t.hasPrefix(video.kind.label) ? video.lengthLabel : "\(video.kind.label) · \(video.lengthLabel)"
+        video.jurisdiction.shortLabel + " · " + video.lengthLabel
     }
 }
 
@@ -669,6 +905,7 @@ struct VideoToPlay: Identifiable {
     var note: String?
     /// The channel that posted it, when it isn't Parliament's own (debates).
     var channel: String? = nil
+    var sourceName: String { channel ?? video.publisher }
     var id: String { "\(video.id)@\(seconds)" }
 }
 
@@ -676,29 +913,51 @@ struct VideoToPlay: Identifiable {
 struct VideoPlayerSheet: View {
     let item: VideoToPlay
     @Environment(\.dismiss) private var dismiss
-    @Environment(\.openURL) private var openURL
+    @State private var unavailable = false
 
     var body: some View {
         NavigationStack {
             List {
                 Section {
-                    YouTubePlayer(id: item.video.id, start: item.seconds)
-                        .aspectRatio(16 / 9, contentMode: .fit)
+                    if unavailable || item.video.externalOnly == true, let url = item.video.youtubeURL(at: item.seconds) {
+                        Button { UIApplication.shared.open(url) } label: {
+                            Thumb(id: item.video.id, len: item.video.len, high: true)
+                                .overlay {
+                                    Label("Watch on YouTube", systemImage: "play.fill")
+                                        .font(.headline).foregroundStyle(.white)
+                                        .padding(12).background(.black.opacity(0.8), in: .capsule)
+                                }
+                        }
+                        .buttonStyle(.plain)
                         .listRowInsets(EdgeInsets())
+                        if item.video.externalOnly == true {
+                            Text("The publisher allows playback on YouTube only.")
+                                .font(.subheadline).foregroundStyle(.secondary)
+                        } else {
+                            Text("The in-app player couldn’t load. Open YouTube or try again here.")
+                                .font(.subheadline).foregroundStyle(.secondary)
+                            Button("Retry in-app player") { unavailable = false }
+                        }
+                    } else {
+                        YouTubePlayer(id: item.video.id, start: item.seconds) { unavailable = true }
+                            .aspectRatio(16 / 9, contentMode: .fit)
+                            .listRowInsets(EdgeInsets())
+                    }
                 }
                 Section {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(item.video.t).font(.headline)
-                        Text(item.channel.map { "\($0) · \(item.video.dateLabel)" }
-                             ?? (item.video.t.hasPrefix(item.video.kind.label) ? item.video.dateLabel : "\(item.video.kind.label) · \(item.video.dateLabel)"))
+                        Text(item.sourceName)
+                            .font(.subheadline.weight(.medium))
+                        Text((item.video.jurisdiction == .federal ? "" : "Uploaded ") + item.video.dateLabel)
                             .font(.subheadline).foregroundStyle(.secondary)
                         if let note = item.note { Text(note).font(.footnote).padding(.top, 2) }
                     }
                     if let url = item.video.youtubeURL(at: item.seconds) {
-                        Button { openURL(url) } label: { Label("Open in YouTube", systemImage: "arrow.up.right.square") }
+                        Button { UIApplication.shared.open(url) } label: { Label("Open in YouTube", systemImage: "arrow.up.right.square") }
                     }
                 } footer: {
-                    Text("From \(item.channel ?? "Australian Parliament House")'s YouTube channel. Playing a video connects to YouTube.")
+                    Text("From \(item.sourceName)'s YouTube channel. Playing a video connects to YouTube.")
                 }
             }
             .navigationTitle("Watch")
@@ -709,9 +968,10 @@ struct VideoPlayerSheet: View {
     }
 }
 
-private struct YouTubePlayer: UIViewRepresentable {
+struct YouTubePlayer: UIViewRepresentable {
     let id: String
-    let start: Int
+    let start: Int?
+    let failed: @MainActor () -> Void
 
     func makeUIView(context: Context) -> WKWebView {
         let config = WKWebViewConfiguration()
@@ -719,6 +979,7 @@ private struct YouTubePlayer: UIViewRepresentable {
         config.mediaTypesRequiringUserActionForPlayback = []
         config.websiteDataStore = .nonPersistent()
         let web = WKWebView(frame: .zero, configuration: config)
+        web.navigationDelegate = context.coordinator
         web.isOpaque = false
         web.backgroundColor = .black
         web.scrollView.isScrollEnabled = false
@@ -726,9 +987,11 @@ private struct YouTubePlayer: UIViewRepresentable {
     }
 
     func updateUIView(_ web: WKWebView, context: Context) {
-        guard context.coordinator.loaded != "\(id)@\(start)" else { return }
-        context.coordinator.loaded = "\(id)@\(start)"
-        let src = "https://www.youtube-nocookie.com/embed/\(id)?playsinline=1&rel=0&start=\(start)"
+        // Omit the seek parameter on an active stream so the player joins at the live edge.
+        let seek = start.map { "&start=" + String($0) } ?? ""
+        let src = "https://www.youtube-nocookie.com/embed/" + id + "?playsinline=1&rel=0" + seek
+        guard context.coordinator.loaded != src else { return }
+        context.coordinator.loaded = src
         let html = """
         <!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">
         <style>html,body{margin:0;height:100%;background:#000}iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
@@ -739,8 +1002,21 @@ private struct YouTubePlayer: UIViewRepresentable {
         web.loadHTMLString(html, baseURL: URL(string: "https://stevoleung852-creator.github.io/ausvotes/"))
     }
 
-    func makeCoordinator() -> Coordinator { Coordinator() }
-    final class Coordinator { var loaded = "" }
+    func makeCoordinator() -> Coordinator { Coordinator(failed: failed) }
+
+    @MainActor final class Coordinator: NSObject, WKNavigationDelegate {
+        var loaded = ""
+        let failed: @MainActor () -> Void
+        init(failed: @escaping @MainActor () -> Void) { self.failed = failed }
+
+        func webViewWebContentProcessDidTerminate(_ webView: WKWebView) { failed() }
+        func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) {
+            if (error as NSError).code != NSURLErrorCancelled { failed() }
+        }
+        func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
+            if (error as NSError).code != NSURLErrorCancelled { failed() }
+        }
+    }
 }
 
 // MARK: - "Watch" buttons used elsewhere

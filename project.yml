@@ -7,9 +7,9 @@ options:
 settings:
   base:
     SWIFT_VERSION: "6.0"
-    MARKETING_VERSION: "1.0"
+    MARKETING_VERSION: "1.2"
     DEVELOPMENT_TEAM: CVVQ7AH93X
-    CURRENT_PROJECT_VERSION: "95"
+    CURRENT_PROJECT_VERSION: "99"
 targets:
   VoteMap:
     type: application
@@ -25,9 +25,12 @@ targets:
     info:
       path: VoteMap/Info.plist
       properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         # Data site for live counts and voting records (tools/publish.py). Empty = bundled data only.
         VoteMapDataURL: $(DATA_BASE_URL)
+        UIBackgroundModes: [fetch]
+        BGTaskSchedulerPermittedIdentifiers: [com.stephenleung.ausvotes.nsw]
         NSAppTransportSecurity:
           NSAllowsLocalNetworking: true
         # Launch screen: the app icon on the icon's dark navy (Assets.xcassets), matched by SplashView in the app.
@@ -55,3 +58,16 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
         TARGETED_DEVICE_FAMILY: "1,2"
         CODE_SIGN_STYLE: Automatic
+    scheme:
+      testTargets: [ChamberTests]
+  ChamberTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.stephenleung.ausvotes.chambertests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/AusVotes.app/AusVotes"
+    dependencies:
+      - target: VoteMap

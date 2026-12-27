@@ -52,6 +52,7 @@ struct EconomyData: Codable {
     }
     struct Unemployment: Codable { let points: [RatePoint], latest: RatePoint }
 
+    let fiscalUpdate: [FiscalMetric]?
     let terms: [Term]
     let cashRate: CashRate
     /// Monthly unemployment rate. Optional so older data files still load.
@@ -1677,6 +1678,21 @@ struct EconomyScreen: View {
                       } else {
                        VStack(spacing: 0) {
                         regionPicker.padding(.horizontal, 16).padding(.top, 8)
+                        if region == nil, let update = data.fiscalUpdate, !update.isEmpty {
+                            NavigationLink { FiscalComparison(metrics: update) } label: {
+                                HStack(spacing: 12) {
+                                    Image(systemName: "chart.bar.doc.horizontal").font(.title2).foregroundStyle(.blue)
+                                    VStack(alignment: .leading, spacing: 4) {
+                                        Text("Federal Budget update").font(.headline)
+                                        Text("2025–26 outcome and revised forecasts").font(.caption).foregroundStyle(.secondary)
+                                    }
+                                    Spacer()
+                                    Image(systemName: "chevron.right").foregroundStyle(.secondary)
+                                }
+                                .padding().background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
+                            }
+                            .buttonStyle(.plain).padding(.horizontal, 16).padding(.top, 8)
+                        }
                         if region != nil {
                             PartyKey(terms: terms).frame(maxWidth: .infinity, alignment: .leading)
                                 .padding(.horizontal, 20).padding(.bottom, 4)

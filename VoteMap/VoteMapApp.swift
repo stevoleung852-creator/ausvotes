@@ -1,5 +1,6 @@
 import SwiftUI
 import Observation
+import BackgroundTasks
 
 @main
 struct VoteMapApp: App {
@@ -16,6 +17,9 @@ struct VoteMapApp: App {
                 .overlay {
                     if showSplash { SplashView(isShowing: $showSplash) }
                 }
+        }
+        .backgroundTask(.appRefresh(NSWCountAlerts.identifier)) {
+            await NSWCountAlerts.refresh()
         }
     }
 }
@@ -55,7 +59,7 @@ struct RootView: View {
         TabView(selection: $app.selectedTab) {
             Tab("Home", systemImage: "house", value: AppModule?.none) { HomeScreen() }
             ForEach(TabBarLayout.tabs(savedTabs)) { module in
-                Tab(module.title, systemImage: module.symbol, value: Optional(module)) {
+                Tab(module.tabTitle, systemImage: module.symbol, value: Optional(module)) {
                     module.screen(embedded: false)
                 }
             }

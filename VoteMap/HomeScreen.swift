@@ -4,7 +4,7 @@ import SwiftUI
 
 /// Each section of the app: a Home tile, and optionally a tab.
 enum AppModule: String, CaseIterable, Identifiable, Hashable {
-    case map, results, history, policies, economy, parties, watch, taxes, promises
+    case map, results, history, policies, economy, parties, watch, taxes, promises, cyber, donations, current
     var id: String { rawValue }
 
     var title: String {
@@ -18,6 +18,17 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .watch: "Watch"
         case .taxes: "Tax changes"
         case .promises: "Promise tracker"
+        case .cyber: "Cyber Security"
+        case .donations: "Political Donations"
+        case .current: "Current Parliament"
+        }
+    }
+
+    var tabTitle: String {
+        switch self {
+        case .donations: "Donations"
+        case .current: "Parliament"
+        default: title
         }
     }
 
@@ -32,6 +43,9 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .watch: "play.rectangle.fill"
         case .taxes: "building.columns.fill"
         case .promises: "checkmark.seal.fill"
+        case .cyber: "lock.shield.fill"
+        case .donations: "banknote.fill"
+        case .current: "person.3.fill"
         }
     }
 
@@ -46,6 +60,9 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .watch: .red
         case .taxes: .brown
         case .promises: .mint
+        case .cyber: Color(hex: 0x007B82)
+        case .donations: Color(hex: 0x23754B)
+        case .current: Color(hex: 0x444F9D)
         }
     }
 
@@ -62,6 +79,9 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .watch: WatchScreen(embedded: embedded)
         case .taxes: TaxesScreen(embedded: embedded)
         case .promises: PromisesScreen(embedded: embedded)
+        case .cyber: CyberSecurityScreen(embedded: embedded)
+        case .donations: DonationsScreen(embedded: embedded)
+        case .current: CurrentParliamentScreen(embedded: embedded)
         }
     }
 }
@@ -160,7 +180,12 @@ struct HomeScreen: View {
                     liveCard
                     governsStrip
                     HStack(alignment: .top, spacing: 12) {
-                        nextElectionCard
+                        if Jurisdiction.upcoming.first?.0 == .nsw {
+                            NavigationLink { NSWGuide() } label: { nextElectionCard }
+                                .buttonStyle(.plain)
+                        } else {
+                            nextElectionCard
+                        }
                         latestVoteCard
                     }
                     .fixedSize(horizontal: false, vertical: true)
@@ -356,7 +381,7 @@ struct HomeScreen: View {
             let days = Calendar.current.dateComponents([.day], from: Calendar.current.startOfDay(for: .now),
                                                        to: Calendar.current.startOfDay(for: date)).day ?? 0
             VStack(alignment: .leading, spacing: 6) {
-                Label("Next election", systemImage: "calendar").font(.caption.weight(.semibold)).foregroundStyle(.blue)
+                Label(j == .nsw ? "NSW election ›" : "Next election", systemImage: "calendar").font(.caption.weight(.semibold)).foregroundStyle(.blue)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text("\(days)").font(.system(.largeTitle, design: .rounded).weight(.bold)).monospacedDigit()
                     Text(days == 1 ? "day" : "days").font(.subheadline).foregroundStyle(.secondary)
@@ -488,6 +513,12 @@ struct HomeScreen: View {
             return "\(store.elections.count) elections since 2006"
         case .taxes:
             return "\(store.economyData?.taxChanges?.changes.count ?? 0) changes"
+        case .donations:
+            return "Donors and spending"
+        case .current:
+            return "Seats and changes"
+        case .cyber:
+            return "Alerts and help"
         case .promises:
             // Only promises the app can check against its figures are shown, so count those.
             let govs = store.economyData?.promiseGovernments ?? (store.economyData?.promises.map { [$0] } ?? [])
@@ -538,9 +569,12 @@ private struct SectionHeader: View {
 /// (or a note where there's only one house).
 private struct GovernsChip: View {
     let seats: ParliamentSeats
+    @Environment(DataStore.self) private var store
 
     var body: some View {
         let g = seats.governmentBloc
+        let current = seats.isCounting ? nil : store.chambers[seats.jurisdiction.rawValue]
+        let government = seats.government.flatMap { current?.bloc($0) } ?? g.seats
         VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 6) {
                 // Place and government at the same size; the place in grey so the government stands out.
@@ -551,14 +585,16 @@ private struct GovernsChip: View {
             .font(.subheadline.weight(.semibold))
             HStack(alignment: .top, spacing: 10) {
                 house(seats.upper == nil ? "One house" : "Lower",
-                      Hemicycle(colors: seats.seatColors, majority: seats.majority),
-                      "\(g.seats)/\(seats.total)", g.color)
+                      Hemicycle(colors: current?.colors ?? seats.seatColors, majority: seats.majority),
+                      "\(government)/\(seats.total)", g.color)
                 if let u = seats.upper, let top = u.makeup.first {
                     let counting = u.undecided > 0 && u.composition == nil
+                    let chamber = counting ? nil : store.chambers[seats.jurisdiction.rawValue + "U"]
+                    let upperSeats = seats.government.flatMap { chamber?.bloc($0) }
                     house("Upper",
-                          Hemicycle(colors: u.seatColors, majority: u.majority),
-                          counting ? "counting" : "\(top.seats)/\(u.seats)",
-                          counting ? Hemicycle.uncalledColor : top.color)
+                          Hemicycle(colors: chamber?.colors ?? u.seatColors, majority: u.majority),
+                          counting ? "counting" : "\(upperSeats ?? top.seats)/\(u.seats)",
+                          counting ? Hemicycle.uncalledColor : (upperSeats == nil ? top.color : g.color))
                 } else {
                     Text("No upper house")
                         .font(.caption2).foregroundStyle(.tertiary)

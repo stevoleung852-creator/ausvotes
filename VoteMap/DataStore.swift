@@ -100,6 +100,8 @@ final class DataStore {
         // Start from the newest live count this device has fetched before, if any.
         for id in LiveSource.byElectionID.keys where LiveSource.byElectionID[id]?.upcoming == nil {
             guard let bundled = election(id) else { continue }
+            // A finished VEC count bundled with 1.2 supersedes provisional and pre-audit caches.
+            if id == "vic-2026", !bundled.isProvisional { continue }
             let candidates = [Self.loadSavedLive(id), Self.loadRemote(id)].compactMap { $0 }
                 .filter { Self.canRefresh(bundled, with: $0) }
             guard let newest = candidates.max(by: { (Self.vecDate($0.updated) ?? .distantPast) < (Self.vecDate($1.updated) ?? .distantPast) })
@@ -116,7 +118,7 @@ final class DataStore {
             DataStore.loadNewest("photos.json", as: PhotoData.self)
         }.value
         async let videoData = Task.detached(priority: .utility) {
-            DataStore.loadNewest("videos.json", as: VideoData.self)
+            DataStore.recordings()
         }.value
         if policyData == nil { policyData = await policies }
         if nswVotes == nil {
@@ -142,13 +144,19 @@ final class DataStore {
         }
         policiesLoaded = true
         photos = MemberPhotos(await photoData)
-        videos = VideoLibrary(await videoData)
+        videos = await videoData
     }
 
     /// Photos of current federal MPs and senators (Wikimedia Commons), newest of downloaded and bundled.
     /// Read off the main thread so a large photo file doesn't hold up launch; views fill in when it's ready.
     private(set) var photos = MemberPhotos(nil)
-    /// Parliament House's YouTube recordings (since March 2024).
+    private(set) var chambers = DataStore.loadNewest("current.json", as: [String: Chamber].self) ?? [:]
+    private(set) var nswGuide = DataStore.loadNewest("nsw-guide.json", as: NSWBallot.self)
+    nonisolated private static func recordings() -> VideoLibrary {
+        VideoLibrary(loadNewest("videos.json", as: VideoData.self),
+                     victoria: loadNewest("videos-vic.json", as: VideoData.self),
+                     states: loadNewest("videos-states.json", as: [VideoData].self) ?? [])
+    }
     private(set) var videos = VideoLibrary(nil)
     /// Election debates (official broadcaster uploads), built by tools/build_debates.py.
     private(set) var debates: [Debate] = DataStore.loadNewest("debates.json", as: DebateData.self)?.debates ?? []
@@ -275,11 +283,20 @@ final class DataStore {
         return nil
     }
 
+    private static let watchFiles = ["videos-vic.json", "videos.json", "videos-states.json", "debates.json"]
+
+    /// A failed votes or photos download should never prevent a Watch refresh.
+    func refreshWatch() async {
+        _ = try? await RemoteData.sync(Self.watchFiles)
+        videos = await Task.detached(priority: .utility) { DataStore.recordings() }.value
+        debates = Self.loadNewest("debates.json", as: DebateData.self)?.debates ?? debates
+    }
+
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
     /// Votes come first and show as soon as they arrive (Home's "Latest vote"), without waiting for the rest.
     func refreshPolicies() async {
         await refreshFiles(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "votes-tas.json", "votes-act.json", "votes-nt.json"])
-        await refreshFiles(["photos.json", "videos.json", "debates.json", "leaders.json"] + councilFiles)
+        await refreshFiles(["photos.json", "leaders.json", "current.json", "nsw-guide.json"] + Self.watchFiles + councilFiles)
     }
 
     private func refreshFiles(_ names: [String]) async {
@@ -316,10 +333,14 @@ final class DataStore {
         if updated.contains("debates.json") {
             debates = Self.loadNewest("debates.json", as: DebateData.self)?.debates ?? debates
         }
-        if updated.contains("videos.json") {
-            videos = VideoLibrary(await Task.detached(priority: .utility) {
-                DataStore.loadNewest("videos.json", as: VideoData.self)
-            }.value)
+        if updated.contains("current.json") {
+            chambers = Self.loadNewest("current.json", as: [String: Chamber].self) ?? chambers
+        }
+        if updated.contains("nsw-guide.json") {
+            nswGuide = Self.loadNewest("nsw-guide.json", as: NSWBallot.self) ?? nswGuide
+        }
+        if updated.contains(where: { $0.hasPrefix("videos") }) {
+            videos = await Task.detached(priority: .utility) { DataStore.recordings() }.value
         }
     }
 
@@ -492,7 +513,7 @@ final class DataStore {
     private(set) var councils: [String: UpperHouse] = [:]
 
     /// Every council file the app knows about: one per election with an upper house, and Tasmania's.
-    private var councilFiles: [String] { elections.map { "council-\($0.id).json" } + ["council-tas.json"] }
+    private var councilFiles: [String] { elections.map { "council-\($0.id).json" } + ["council-tas.json"] + (elections.contains { $0.id == "nsw-2027" } ? [] : ["council-nsw-2027.json"]) }
 
     private func loadCouncils(_ files: [String]) {
         for f in files {
@@ -508,6 +529,12 @@ final class DataStore {
         if let c = councils[id] { return c }
         // A new lower house election with no upper house count yet (shouldn't happen, but keep the last one).
         return elections(for: j).reversed().lazy.compactMap { self.councils[$0.id] }.first
+    }
+
+    func refreshNSWGuide() async {
+        _ = try? await RemoteData.sync(["nsw-guide.json", "council-nsw-2027.json"])
+        nswGuide = Self.loadNewest("nsw-guide.json", as: NSWBallot.self) ?? nswGuide
+        loadCouncils(["council-nsw-2027.json"])
     }
 
     func refreshLive(_ id: String) async {

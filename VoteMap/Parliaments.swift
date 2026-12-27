@@ -328,11 +328,15 @@ extension ParliamentSeats {
         }
         return bloc(government!)
     }
-    /// The larger of Labor and the Coalition that isn't in government.
+    /// The official opposition can be a third party. Keep independents separate.
     var oppositionBloc: Bloc {
-        let g = governmentBloc
+        if election.id == "vic-2026", !isCounting { return bloc(.GRN) }
         let labor = bloc(.ALP), coalition = bloc(.LIB)
-        return g.name == labor.name ? coalition : labor
+        let traditional = governmentBloc.name == labor.name ? coalition : labor
+        guard !isCounting else { return traditional }
+        let parties: [Party] = [.GRN, .ONP, .KAP, .JLN, .SFF]
+        return parties.map(bloc).filter { $0.name != governmentBloc.name }
+            .reduce(traditional) { $1.seats > $0.seats ? $1 : $0 }
     }
     var crossbench: Int { max(0, total - governmentBloc.seats - oppositionBloc.seats - uncalled) }
     var hasMajority: Bool { governmentBloc.seats >= majority }
@@ -384,6 +388,14 @@ struct ParliamentOverview: View {
                     }
                     Text("\(seats.houseName) · \(seats.total) seats · \(String(seats.election.year)) election")
                         .font(.subheadline).foregroundStyle(.secondary)
+                }
+                if isLatest {
+                    NavigationLink {
+                        CurrentParliamentScreen(embedded: true, jurisdiction: seats.jurisdiction)
+                    } label: {
+                        Label("Current Parliament and changes", systemImage: "person.3.fill")
+                            .font(.subheadline.weight(.semibold))
+                    }
                 }
                 metrics
                 if showsVotes && isLatest && hasVotes { latestVotes }
@@ -647,11 +659,14 @@ struct ParliamentOverview: View {
             return "Tasmania's Legislative Council is elected separately: two or three of its 15 divisions vote each May. Most members are independents." + (u.source.map { " Source: \($0)." } ?? "")
         }
         let year = u.id.split(separator: "-").last.map(String.init) ?? ""
-        if u.composition == nil {
+        if !u.isFinal && u.composition == nil {
             if let credit = u.callsCredit {
                 return "Still counting the \(year) election: seats shown are ones each party has won or is likely to win. \(credit)"
             }
             return "Still counting the \(year) election: seats shown are ones already won on a full quota of first preferences."
+        }
+        if u.id == "vic-2026" {
+            return "All 40 seats declared by the VEC. The Coalition won 16 seats, the Greens and One Nation won 9 each, and Labor won 6."
         }
         return "After the \(year) election\(u.isHalf ? ", counting members elected at the election before" : "")." + (u.source.map { " Source: \($0)." } ?? "") + " Governments rarely hold a majority here, so they need other parties or independents to pass laws."
     }

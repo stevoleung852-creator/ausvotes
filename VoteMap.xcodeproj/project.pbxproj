@@ -11,16 +11,22 @@
 		0746A7A269332124F8CC687F /* VotingGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = D945EE418788FE18C8ADB9CD /* VotingGuide.swift */; };
 		0E3A446BFD7A8FAFC998E8B8 /* Data in Resources */ = {isa = PBXBuildFile; fileRef = 9F653E3D1F5785E714ECABD4 /* Data */; };
 		0E7128F1F26FACE58999323E /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B726E8D6B0A15596886B994 /* HomeScreen.swift */; };
+		1395ED318A0FAA0C4463F280 /* LiveNow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 544A1996DFDD14EEF71D8154 /* LiveNow.swift */; };
+		189FE68D8F87305D7C17AD14 /* CyberResources.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC37925EE12EAF94AE011F87 /* CyberResources.swift */; };
 		203AD25DBD637193196ACF68 /* EconomyScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC8D18BF59B5F886C099C1C /* EconomyScreen.swift */; };
+		2204C2B7402271865A757F88 /* NSWGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8FFBF6DEBA56D1158C3A4FC /* NSWGuide.swift */; };
 		307527709D938B0F8552C312 /* SeatStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5EA2C326E71E6AF3E382AC9 /* SeatStatus.swift */; };
 		3341F4E85B9E170D9661122D /* VoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9829A6F92642C65EBEA3779D /* VoteDetailView.swift */; };
 		3472BA59FE30BB0E503F40C2 /* Leaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7740169F7CBE3425D9B1DE4 /* Leaders.swift */; };
 		3B17415D1DE57F4BB612B2B8 /* UpperHouse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AD81A0DCE6A249310208411 /* UpperHouse.swift */; };
+		3D3C2F8FC21418573EF774BB /* CurrentParliament.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD82E58DCABE0358719DD57D /* CurrentParliament.swift */; };
 		437857406BB9FFA87E3C208C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6FE1FC4A2C7FA2D2AABC2A89 /* PrivacyInfo.xcprivacy */; };
 		46444ADCE0ECC3A052E22EF9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C750DCA6DFEC952E236E017 /* Assets.xcassets */; };
 		4992E799B845FB3154B42AEF /* SeatMiniMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF1A6593BB34A06B861A657 /* SeatMiniMap.swift */; };
+		4AF47EBA4314907F4BFD3B81 /* FiscalComparison.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2711E723B759B691595479D /* FiscalComparison.swift */; };
 		4F992040DA1A9D75418C0B82 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F31FFF39DAD64138F123741 /* SplashView.swift */; };
 		5891DCF5821044F1730A0BFF /* Promises.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B7DF8776D05E99B21F7D99 /* Promises.swift */; };
+		635F8490111808C6A5F4B0D6 /* ChamberGuideTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A790C6E73CF2FBCBF46BA18D /* ChamberGuideTests.swift */; };
 		6FB5C92556653FC27AD46899 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C89A7890D672AA4B0020DE /* MapScreen.swift */; };
 		72763D49651348250FBD5C47 /* PolicyAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ACD023E985C4AB9163E42C /* PolicyAssistant.swift */; };
 		7278C9A096DC431BBFC93C36 /* ResultsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C173FAC1EBDD996FB54798D /* ResultsScreen.swift */; };
@@ -33,15 +39,19 @@
 		953DB7BD1130128D6095A003 /* BillJourney.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67FA48C37DE2931EC6BB9042 /* BillJourney.swift */; };
 		9ADF1BE8681847D5AE3CB9A0 /* Parliaments.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFCFA3FD33F0E8F2A52BABB /* Parliaments.swift */; };
 		9E8C926BF754EF42D12A8288 /* InAppBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B266C3B25F2A7182A2CD5414 /* InAppBrowser.swift */; };
+		9ED878513E10F3CEFD02B928 /* NSWReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9030866573DD16EC4083F6F5 /* NSWReminders.swift */; };
 		B13190C6210B8D32A476A9A4 /* ExternalAIConsent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 268EBCDAF745DDD1A4D77BF9 /* ExternalAIConsent.swift */; };
+		B343FCC9D4822A3E13E09A98 /* CyberSecurityScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AADACE8DB73676377A6CD253 /* CyberSecurityScreen.swift */; };
 		B633CE22AEA87506B2383C1C /* AIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F9D50C9D947DD12C7F717FE /* AIClient.swift */; };
 		BA97C48287D9B2701D2B40A7 /* RemoteData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D4347EC6885D2E9196A553 /* RemoteData.swift */; };
+		BB45DA5D7D070AF85BB9C1E5 /* DonationsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71442B14B054F3FC08F0B4B /* DonationsScreen.swift */; };
 		BC05D28D744968F859021129 /* AIProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEB0D9D4F0F2AAAAF6721059 /* AIProvider.swift */; };
 		C45AAE1F6A6F308B5C861D46 /* AskAI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 986030C7D245E2EF9BC4AEC0 /* AskAI.swift */; };
 		C48EE73793974838ACD2FC16 /* PartiesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40D5B3A6A5BAD7BEA8ADE073 /* PartiesScreen.swift */; };
 		C4EFEB6D11863260240C9D41 /* HistoryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C650EDD42FE95910024FE1E /* HistoryScreen.swift */; };
 		C78DB8857E101A321CA304CD /* SeatDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97B52C1750246960B12AB129 /* SeatDetailView.swift */; };
 		C84736E410DDDBD117869113 /* MemberPhotos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BAD0A675DED294C9D25B131 /* MemberPhotos.swift */; };
+		CA40D461AD0350907DB5AED6 /* ChamberBroadcasts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4AA42E3F52AEDF339D5963 /* ChamberBroadcasts.swift */; };
 		CC8BD451AECD28F022DEBD7C /* MemberProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9621BACC121309995D6CC731 /* MemberProfileView.swift */; };
 		D6D6EF8AA68F6564232140FE /* VoteMapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 910CCAADAD66037C93FE0150 /* VoteMapApp.swift */; };
 		EB38936E8E446372AF426159 /* AISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 984F694254D02B7CEFBC7050 /* AISettingsView.swift */; };
@@ -50,6 +60,16 @@
 		F92E5F8CD643EDAF651B8730 /* ChartSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */; };
 		FCE6F2C7AF29BAE393A6C537 /* PoliciesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA084CA81301F98517A0106A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 61341CC1C06F365234118397 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C0FD9B09A108A13D890D963;
+			remoteInfo = VoteMap;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		00785741166E5FCFD74D0BA3 /* VoteMap.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VoteMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -66,7 +86,9 @@
 		3E3261EC20662721A09F459F /* LatestVotes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatestVotes.swift; sourceTree = "<group>"; };
 		40D5B3A6A5BAD7BEA8ADE073 /* PartiesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartiesScreen.swift; sourceTree = "<group>"; };
 		51ACD023E985C4AB9163E42C /* PolicyAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PolicyAssistant.swift; sourceTree = "<group>"; };
+		544A1996DFDD14EEF71D8154 /* LiveNow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveNow.swift; sourceTree = "<group>"; };
 		5C173FAC1EBDD996FB54798D /* ResultsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsScreen.swift; sourceTree = "<group>"; };
+		5F4AA42E3F52AEDF339D5963 /* ChamberBroadcasts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChamberBroadcasts.swift; sourceTree = "<group>"; };
 		61B9740972D05BD357554EE8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		67FA48C37DE2931EC6BB9042 /* BillJourney.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillJourney.swift; sourceTree = "<group>"; };
 		6FE1FC4A2C7FA2D2AABC2A89 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -74,6 +96,7 @@
 		7AC8D18BF59B5F886C099C1C /* EconomyScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EconomyScreen.swift; sourceTree = "<group>"; };
 		7BAD0A675DED294C9D25B131 /* MemberPhotos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemberPhotos.swift; sourceTree = "<group>"; };
 		7C750DCA6DFEC952E236E017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9030866573DD16EC4083F6F5 /* NSWReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSWReminders.swift; sourceTree = "<group>"; };
 		910CCAADAD66037C93FE0150 /* VoteMapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoteMapApp.swift; sourceTree = "<group>"; };
 		9621BACC121309995D6CC731 /* MemberProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemberProfileView.swift; sourceTree = "<group>"; };
 		97B52C1750246960B12AB129 /* SeatDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatDetailView.swift; sourceTree = "<group>"; };
@@ -82,15 +105,23 @@
 		986030C7D245E2EF9BC4AEC0 /* AskAI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskAI.swift; sourceTree = "<group>"; };
 		9B726E8D6B0A15596886B994 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
 		9F653E3D1F5785E714ECABD4 /* Data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Data; path = VoteMap/Resources/Data; sourceTree = SOURCE_ROOT; };
+		A71442B14B054F3FC08F0B4B /* DonationsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DonationsScreen.swift; sourceTree = "<group>"; };
+		A790C6E73CF2FBCBF46BA18D /* ChamberGuideTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChamberGuideTests.swift; sourceTree = "<group>"; };
+		A8FFBF6DEBA56D1158C3A4FC /* NSWGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSWGuide.swift; sourceTree = "<group>"; };
+		AADACE8DB73676377A6CD253 /* CyberSecurityScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CyberSecurityScreen.swift; sourceTree = "<group>"; };
+		AD82E58DCABE0358719DD57D /* CurrentParliament.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentParliament.swift; sourceTree = "<group>"; };
 		AEB2F2AF61F1F815FC83ABF3 /* CustomCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCharts.swift; sourceTree = "<group>"; };
 		B266C3B25F2A7182A2CD5414 /* InAppBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InAppBrowser.swift; sourceTree = "<group>"; };
 		B7740169F7CBE3425D9B1DE4 /* Leaders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Leaders.swift; sourceTree = "<group>"; };
 		B9B7DF8776D05E99B21F7D99 /* Promises.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Promises.swift; sourceTree = "<group>"; };
+		BC37925EE12EAF94AE011F87 /* CyberResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CyberResources.swift; sourceTree = "<group>"; };
+		C0DC7EE8099115FD852025B4 /* ChamberTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ChamberTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C219164A08D9D0FFAEB71DAA /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoliciesScreen.swift; sourceTree = "<group>"; };
 		D5D4347EC6885D2E9196A553 /* RemoteData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteData.swift; sourceTree = "<group>"; };
 		D5EA2C326E71E6AF3E382AC9 /* SeatStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatStatus.swift; sourceTree = "<group>"; };
 		D945EE418788FE18C8ADB9CD /* VotingGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VotingGuide.swift; sourceTree = "<group>"; };
+		E2711E723B759B691595479D /* FiscalComparison.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FiscalComparison.swift; sourceTree = "<group>"; };
 		E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartSelection.swift; sourceTree = "<group>"; };
 		EA5F539F546296B385C2860B /* SpendingCompare.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpendingCompare.swift; sourceTree = "<group>"; };
 		EEB0D9D4F0F2AAAAF6721059 /* AIProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIProvider.swift; sourceTree = "<group>"; };
@@ -99,6 +130,14 @@
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		145D45B42892EB027B86C57C /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A790C6E73CF2FBCBF46BA18D /* ChamberGuideTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
 		44CB70CEE35835E4EEE57719 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
@@ -112,10 +151,16 @@
 			children = (
 				7C750DCA6DFEC952E236E017 /* Assets.xcassets */,
 				67FA48C37DE2931EC6BB9042 /* BillJourney.swift */,
+				5F4AA42E3F52AEDF339D5963 /* ChamberBroadcasts.swift */,
 				E995EF08BE95EA868DCFBAE4 /* ChartSelection.swift */,
+				AD82E58DCABE0358719DD57D /* CurrentParliament.swift */,
 				AEB2F2AF61F1F815FC83ABF3 /* CustomCharts.swift */,
+				BC37925EE12EAF94AE011F87 /* CyberResources.swift */,
+				AADACE8DB73676377A6CD253 /* CyberSecurityScreen.swift */,
 				0325BB60C79AD95965854C21 /* DataStore.swift */,
+				A71442B14B054F3FC08F0B4B /* DonationsScreen.swift */,
 				7AC8D18BF59B5F886C099C1C /* EconomyScreen.swift */,
+				E2711E723B759B691595479D /* FiscalComparison.swift */,
 				0C650EDD42FE95910024FE1E /* HistoryScreen.swift */,
 				9B726E8D6B0A15596886B994 /* HomeScreen.swift */,
 				B266C3B25F2A7182A2CD5414 /* InAppBrowser.swift */,
@@ -123,11 +168,14 @@
 				3E3261EC20662721A09F459F /* LatestVotes.swift */,
 				FCB1E18D8C235C6E6FA554CC /* LawGuide.swift */,
 				B7740169F7CBE3425D9B1DE4 /* Leaders.swift */,
+				544A1996DFDD14EEF71D8154 /* LiveNow.swift */,
 				389C258A3C7D29AF8BD32FAA /* LiveResults.swift */,
 				74C89A7890D672AA4B0020DE /* MapScreen.swift */,
 				7BAD0A675DED294C9D25B131 /* MemberPhotos.swift */,
 				9621BACC121309995D6CC731 /* MemberProfileView.swift */,
 				C219164A08D9D0FFAEB71DAA /* Models.swift */,
+				A8FFBF6DEBA56D1158C3A4FC /* NSWGuide.swift */,
+				9030866573DD16EC4083F6F5 /* NSWReminders.swift */,
 				FAFCFA3FD33F0E8F2A52BABB /* Parliaments.swift */,
 				40D5B3A6A5BAD7BEA8ADE073 /* PartiesScreen.swift */,
 				D0BDAD8E9C8C10216895B9D9 /* PoliciesScreen.swift */,
@@ -155,6 +203,7 @@
 		5481CEB3398C56F40184D9E5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				C0DC7EE8099115FD852025B4 /* ChamberTests.xctest */,
 				00785741166E5FCFD74D0BA3 /* VoteMap.app */,
 			);
 			name = Products;
@@ -176,6 +225,7 @@
 		DE2C14193B791D2D7BE77944 = {
 			isa = PBXGroup;
 			children = (
+				145D45B42892EB027B86C57C /* Tests */,
 				52BC92E9332EAB3C697A6CE0 /* VoteMap */,
 				5481CEB3398C56F40184D9E5 /* Products */,
 			);
@@ -184,6 +234,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		0F041705ED51BC73FC08AC58 /* ChamberTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38C14DF483DA3A9911260E5A /* Build configuration list for PBXNativeTarget "ChamberTests" */;
+			buildPhases = (
+				247AA713B2B9B506153DBB8A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED43B4CC10A6C6232E855322 /* PBXTargetDependency */,
+			);
+			name = ChamberTests;
+			packageProductDependencies = (
+			);
+			productName = ChamberTests;
+			productReference = C0DC7EE8099115FD852025B4 /* ChamberTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		9C0FD9B09A108A13D890D963 /* VoteMap */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = BC760AE37866BC9EEB00BB67 /* Build configuration list for PBXNativeTarget "VoteMap" */;
@@ -211,6 +279,9 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					0F041705ED51BC73FC08AC58 = {
+						DevelopmentTeam = CVVQ7AH93X;
+					};
 					9C0FD9B09A108A13D890D963 = {
 						DevelopmentTeam = CVVQ7AH93X;
 						ProvisioningStyle = Automatic;
@@ -232,6 +303,7 @@
 			projectRoot = "";
 			targets = (
 				9C0FD9B09A108A13D890D963 /* VoteMap */,
+				0F041705ED51BC73FC08AC58 /* ChamberTests */,
 			);
 		};
 /* End PBXProject section */
@@ -250,6 +322,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		247AA713B2B9B506153DBB8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				635F8490111808C6A5F4B0D6 /* ChamberGuideTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69533A9502C488F3CBCFBA35 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -259,22 +339,31 @@
 				EB38936E8E446372AF426159 /* AISettingsView.swift in Sources */,
 				C45AAE1F6A6F308B5C861D46 /* AskAI.swift in Sources */,
 				953DB7BD1130128D6095A003 /* BillJourney.swift in Sources */,
+				CA40D461AD0350907DB5AED6 /* ChamberBroadcasts.swift in Sources */,
 				F92E5F8CD643EDAF651B8730 /* ChartSelection.swift in Sources */,
+				3D3C2F8FC21418573EF774BB /* CurrentParliament.swift in Sources */,
 				948CE17259EDE77F0C92A0E9 /* CustomCharts.swift in Sources */,
+				189FE68D8F87305D7C17AD14 /* CyberResources.swift in Sources */,
+				B343FCC9D4822A3E13E09A98 /* CyberSecurityScreen.swift in Sources */,
 				7B57FD382D2ECFB4C3F74556 /* DataStore.swift in Sources */,
+				BB45DA5D7D070AF85BB9C1E5 /* DonationsScreen.swift in Sources */,
 				203AD25DBD637193196ACF68 /* EconomyScreen.swift in Sources */,
 				B13190C6210B8D32A476A9A4 /* ExternalAIConsent.swift in Sources */,
+				4AF47EBA4314907F4BFD3B81 /* FiscalComparison.swift in Sources */,
 				C4EFEB6D11863260240C9D41 /* HistoryScreen.swift in Sources */,
 				0E7128F1F26FACE58999323E /* HomeScreen.swift in Sources */,
 				9E8C926BF754EF42D12A8288 /* InAppBrowser.swift in Sources */,
 				79E33ACE0FFCBFE68CC76817 /* LatestVotes.swift in Sources */,
 				F88A51530F97A8F05EB59321 /* LawGuide.swift in Sources */,
 				3472BA59FE30BB0E503F40C2 /* Leaders.swift in Sources */,
+				1395ED318A0FAA0C4463F280 /* LiveNow.swift in Sources */,
 				7FEA82BC695CC84BED04CDA2 /* LiveResults.swift in Sources */,
 				6FB5C92556653FC27AD46899 /* MapScreen.swift in Sources */,
 				C84736E410DDDBD117869113 /* MemberPhotos.swift in Sources */,
 				CC8BD451AECD28F022DEBD7C /* MemberProfileView.swift in Sources */,
 				0738F0BC18007EDBD9D6B77A /* Models.swift in Sources */,
+				2204C2B7402271865A757F88 /* NSWGuide.swift in Sources */,
+				9ED878513E10F3CEFD02B928 /* NSWReminders.swift in Sources */,
 				9ADF1BE8681847D5AE3CB9A0 /* Parliaments.swift in Sources */,
 				C48EE73793974838ACD2FC16 /* PartiesScreen.swift in Sources */,
 				FCE6F2C7AF29BAE393A6C537 /* PoliciesScreen.swift in Sources */,
@@ -298,7 +387,32 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		ED43B4CC10A6C6232E855322 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C0FD9B09A108A13D890D963 /* VoteMap */;
+			targetProxy = AA084CA81301F98517A0106A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		1184BF4CBF2B4439BA19A2C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stephenleung.ausvotes.chambertests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AusVotes.app/AusVotes";
+			};
+			name = Debug;
+		};
 		2D4B7579E7D6AB98C0E11B4E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -333,7 +447,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 95;
+				CURRENT_PROJECT_VERSION = 99;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -353,7 +467,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -364,6 +478,23 @@
 				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
+		};
+		665ACD4E517BB794A869C59F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stephenleung.ausvotes.chambertests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AusVotes.app/AusVotes";
+			};
+			name = Release;
 		};
 		6D004085099E0F3E60D42496 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -451,7 +582,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 95;
+				CURRENT_PROJECT_VERSION = 99;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -465,7 +596,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -479,6 +610,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		38C14DF483DA3A9911260E5A /* Build configuration list for PBXNativeTarget "ChamberTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1184BF4CBF2B4439BA19A2C2 /* Debug */,
+				665ACD4E517BB794A869C59F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		BC760AE37866BC9EEB00BB67 /* Build configuration list for PBXNativeTarget "VoteMap" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

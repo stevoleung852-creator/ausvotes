@@ -55,6 +55,7 @@ struct UpperHouse: Codable {
             g.won == nil ? calls?.first { $0.group == g.code }?.likely ?? 0 : 0
         }
         var hasCalls: Bool { calls != nil && !isFinal && !declared }
+        var awaitingQuotas: Bool { !isFinal && formal == nil && !hasCalls && groups.allSatisfy { $0.quotas == 0 } }
         var isFinal: Bool { groups.contains { $0.won != nil } }
         var decided: Int { min(seats, groups.reduce(0) { $0 + seatsWon($1) }) }
     }
@@ -162,7 +163,12 @@ struct UpperHouse: Codable {
                 var e = by[key] ?? (coalition ? (house == "Senate" ? "Coalition" : "Liberal / Nationals") : g.displayName, coalition ? Party.coalition.color : g.color, 0, 0)
                 e.seats += r.seatsWon(g)
                 // Votes where known, otherwise the share of this region's formal vote.
-                e.votes += g.votes.map(Double.init) ?? g.pct / 100 * Double(r.formal ?? 0)
+                if regions.count == 1 && r.formal == nil {
+                    // NSWEC gives percentages before its formal-vote check count.
+                    e.votes += g.pct / 100
+                } else {
+                    e.votes += g.votes.map(Double.init) ?? g.pct / 100 * Double(r.formal ?? 0)
+                }
                 by[key] = e
             }
         }
@@ -253,6 +259,8 @@ struct UpperHouseSummary: View {
             if council.isHalf {
                 parts.append("Members serve two terms, so only \(council.elected) of the \(council.seats) seats were up for election.")
             }
+        } else if council.regions.first?.awaitingQuotas == true {
+            parts.append("Initial count. Quotas and seats will appear when formal vote totals are available.")
         } else if let credit = council.callsCredit {
             parts.append("Still counting. Seats are ones each party has won or is likely to win. \(credit) The VEC declares the final result once preferences are distributed.")
         } else {
@@ -338,6 +346,7 @@ struct UpperHouseRegionRow: View {
             if let c = region.counted { s += " · \(Int(c.rounded()))% counted" }
             return s
         }
+        if region.awaitingQuotas { return "Initial count · awaiting formal totals" }
         var s = "\(region.decided) of \(region.seats) seats on full quotas"
         if let c = region.counted { s += " · \(Int(c.rounded()))% counted" }
         return s
@@ -385,7 +394,8 @@ struct UpperHouseRegionView: View {
                 if let f = region.formal, region.isFinal { LabeledContent("Formal votes", value: f.formatted()) }
                 LabeledContent("One quota", value: String(format: "%.1f%% of the vote", region.quotaPct))
             } footer: {
-                Text(region.isFinal || region.declared
+                Text(region.awaitingQuotas ? "The initial count does not establish quotas. All seats remain undecided." :
+                     region.isFinal || region.declared
                      ? "A group wins a seat for each full quota of votes; the rest go to whoever does best once preferences from smaller groups are counted."
                      : "Not yet declared. A group with a full quota has won a seat; the remaining seats go to the groups that do best once preferences are distributed.")
             }
@@ -428,8 +438,10 @@ struct UpperHouseRegionView: View {
         let where_ = house == "Senate" ? "the Senate in \(region.name)" : "the \(house) in \(region.name)"
         var facts = ["Seats elected here: \(region.seats); one quota is \(String(format: "%.1f", region.quotaPct))% of the vote"]
         if let c = region.counted, !region.isFinal { facts.append("Counted so far: about \(Int(c.rounded()))%") }
+        if region.awaitingQuotas { facts.append("Initial count only. No quotas established or seats declared.") }
         facts += region.groups.prefix(12).map { g in
-            "\(g.name): \(String(format: "%.1f", g.pct))% (\(String(format: "%.2f", g.quotas)) quotas)" + (g.won.map { ", won \($0)" } ?? "")
+            if region.awaitingQuotas { return "\(g.name) · \(g.pct)%" }
+            return "\(g.name): \(String(format: "%.1f", g.pct))% (\(String(format: "%.2f", g.quotas)) quotas)" + (g.won.map { ", won \($0)" } ?? "")
         }
         if !region.elected.isEmpty { facts.append("Elected: " + region.elected.joined(separator: ", ")) }
         let q = region.isFinal || region.declared
@@ -439,6 +451,7 @@ struct UpperHouseRegionView: View {
     }
 
     private func detail(_ g: UpperHouse.Group) -> String {
+        if region.awaitingQuotas { return (g.votes.map { "\($0.formatted()) votes · " } ?? "") + "Awaiting quota" }
         var s = (g.votes.map { "\($0.formatted()) votes · " } ?? "") + String(format: "%.2f quotas", g.quotas)
         let won = region.seatsWon(g)
         if won > 0 { s += " · \(won) seat" + (won == 1 ? "" : "s") + " won" }
