@@ -245,15 +245,45 @@ final class DataStore {
             if u == remote, let d = remoteBuilt { return d }
             return (try? u.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast
         }
-        for url in candidates.sorted(by: { modified($0) > modified($1) }) {
+        // Vote files say how recent their votes are, so go by that first: the bundled copy's file date is only
+        // when the app was built, which would let old bundled votes win over newer downloaded ones.
+        let isVotes = name == "policies.json" || name.hasPrefix("votes-")
+        let ages = Dictionary(uniqueKeysWithValues: candidates.map {
+            ($0, (data: isVotes && candidates.count > 1 ? votesDate($0) : nil, file: modified($0)))
+        })
+        func isNewer(_ a: URL, _ b: URL) -> Bool {
+            guard let x = ages[a], let y = ages[b] else { return false }
+            if let p = x.data, let q = y.data, p != q { return p > q }
+            return x.file > y.file
+        }
+        for url in candidates.sorted(by: isNewer) {
             if let d = try? Data(contentsOf: url), let v = try? JSONDecoder().decode(T.self, from: d) { return v }
         }
         return nil
     }
 
+    /// How recent a vote file's data is, from its own "fetched" date ("2026-12-24", or "27 Dec 2026" federally).
+    nonisolated private static func votesDate(_ url: URL) -> Date? {
+        struct Stamp: Decodable { let fetched: String }
+        guard let d = try? Data(contentsOf: url), let raw = try? JSONDecoder().decode(Stamp.self, from: d).fetched else { return nil }
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_AU")
+        for format in ["yyyy-MM-dd", "d MMM yyyy"] {
+            f.dateFormat = format
+            if let date = f.date(from: raw) { return date }
+        }
+        return nil
+    }
+
     /// Check the data site for newer voting records (cheap: one small manifest request if unchanged).
+    /// Votes come first and show as soon as they arrive (Home's "Latest vote"), without waiting for the rest.
     func refreshPolicies() async {
-        let updated = (try? await RemoteData.sync(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "votes-tas.json", "votes-act.json", "votes-nt.json", "photos.json", "videos.json", "debates.json", "leaders.json"] + councilFiles)) ?? []
+        await refreshFiles(["policies.json", "votes-nsw.json", "votes-vic.json", "votes-qld.json", "votes-sa.json", "votes-tas.json", "votes-act.json", "votes-nt.json"])
+        await refreshFiles(["photos.json", "videos.json", "debates.json", "leaders.json"] + councilFiles)
+    }
+
+    private func refreshFiles(_ names: [String]) async {
+        let updated = (try? await RemoteData.sync(names, skippingFailures: true)) ?? []
         loadCouncils(councilFiles.filter(updated.contains))
         if updated.contains("votes-nsw.json") {
             nswVotes = await Task.detached(priority: .utility) { DataStore.loadNewest("votes-nsw.json", as: PolicyData.self) }.value

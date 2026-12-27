@@ -481,7 +481,9 @@ struct ParliamentOverview: View {
                 }
                 .padding(.bottom, 6)
                 if j == .vic && seats.election.year > 2022 {
-                    Text("Votes of the parliament elected in 2022. The one elected in \(String(seats.election.year)) hasn't sat yet.")
+                    Text(data?.hasVotesSinceVic2026 == true
+                         ? "Votes before the 28 November 2026 election are from the parliament elected in 2022."
+                         : "Votes of the parliament elected in 2022. None recorded yet from the one elected in \(String(seats.election.year)).")
                         .font(.caption).foregroundStyle(.secondary)
                         .padding(.bottom, 4)
                 }

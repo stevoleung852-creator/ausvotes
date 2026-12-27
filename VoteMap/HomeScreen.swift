@@ -372,9 +372,20 @@ struct HomeScreen: View {
         }
     }
 
-    /// The newest recorded vote in federal Parliament.
+    /// The newest recorded vote in any parliament, federal or state (federal wins a tie on the same day).
+    private var newestVote: (jurisdiction: Jurisdiction, data: PolicyData, vote: PolicyVote)? {
+        var newest: (jurisdiction: Jurisdiction, data: PolicyData, vote: PolicyVote)?
+        for j in [Jurisdiction.federal] + Jurisdiction.allCases.filter({ $0 != .federal }) {
+            guard let data = j == .federal ? store.policyData : store.stateVotes(j),
+                  let vote = data.latestVotes?.first else { continue }   // each list is newest first
+            if newest.map({ vote.date > $0.vote.date }) ?? true { newest = (j, data, vote) }
+        }
+        return newest
+    }
+
+    /// The newest recorded vote across every parliament, saying which one it was in.
     @ViewBuilder private var latestVoteCard: some View {
-        if let data = store.policyData, let vote = data.latestVotes?.first {
+        if let (j, data, vote) = newestVote {
             NavigationLink {
                 if let lists = data.divisionVotes?[vote.id] {
                     VoteDetailView(vote: vote, lists: lists, data: data)
@@ -386,13 +397,19 @@ struct HomeScreen: View {
                     Label("Latest vote", systemImage: "building.columns").font(.caption.weight(.semibold)).foregroundStyle(.green)
                     Text(vote.title).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
                         .lineLimit(3).multilineTextAlignment(.leading)
+                    // What was voted on: "Passed" on a debate motion doesn't mean the bill in the title passed.
+                    if let kind = vote.voteKind {
+                        Text(kind.label).font(.caption.weight(.medium)).foregroundStyle(.secondary)
+                            .multilineTextAlignment(.leading)
+                    }
                     Spacer(minLength: 0)
                     Text(vote.passed ? "Passed" : "Didn't pass").font(.caption2.weight(.bold))
                         .foregroundStyle(vote.passed ? .green : .red)
                         .padding(.horizontal, 6).padding(.vertical, 2)
                         .background((vote.passed ? Color.green : .red).opacity(0.15), in: .capsule)
                         .fixedSize()
-                    Text("\(vote.houseShort) · \(vote.displayDate)").font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                    Text("\(j == .federal ? "Federal" : j.shortLabel) \(vote.houseShort) · \(vote.displayDate)")
+                        .font(.caption).foregroundStyle(.secondary).lineLimit(2)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                 .padding()

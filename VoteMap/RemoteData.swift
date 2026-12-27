@@ -43,9 +43,10 @@ enum RemoteData {
     }
 
     /// Fetch the manifest and download any changed files among `names`.
-    /// Returns the names that were updated.
+    /// Returns the names that were updated. With `skippingFailures`, a file that can't be downloaded is left for
+    /// next time and the others still count; otherwise the first failure stops the sync.
     @discardableResult
-    static func sync(_ names: [String]) async throws -> [String] {
+    static func sync(_ names: [String], skippingFailures: Bool = false) async throws -> [String] {
         guard let base = baseURL else { return [] }
         try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         let remote = try JSONDecoder().decode(Manifest.self, from: try await get(base.appending(path: "manifest.json")))
@@ -56,8 +57,13 @@ enum RemoteData {
         for name in names {
             guard let entry = remote.files[name] else { continue }
             if applied[name]?.sha256 == entry.sha256, cachedFile(name) != nil { continue }
-            let data = try await get(base.appending(path: name))
-            try data.write(to: dir.appending(path: name), options: .atomic)
+            do {
+                let data = try await get(base.appending(path: name))
+                try data.write(to: dir.appending(path: name), options: .atomic)
+            } catch {
+                if skippingFailures { continue }
+                throw error
+            }
             applied[name] = entry
             updated.append(name)
         }

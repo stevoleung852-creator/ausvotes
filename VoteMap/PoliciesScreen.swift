@@ -23,6 +23,9 @@ struct PolicyData: Codable {
     let divisionVotes: [String: DivisionVotes]?
     /// Every vote in Parliament over the last six months, newest first, linked to a policy yet or not.
     let latestVotes: [PolicyVote]?
+
+    /// Victorian votes: some are from the parliament elected on 28 November 2026.
+    var hasVotesSinceVic2026: Bool { (latestVotes?.first?.date ?? "") > "2026-11-28" }
 }
 
 /// Yes/No lists for one vote in Parliament (built by tools/build_data.py from They Vote For You).
@@ -980,7 +983,9 @@ private struct StateVotesSections: View {
             return "Every recorded vote in the Legislative Assembly (Queensland's only house of parliament), from the Queensland Parliament's Record of Proceedings. Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally."
         }
         let source = parliament == .vic
-            ? "from the Parliament of Victoria's official minutes. These are votes of the parliament elected in 2022; the one elected in November 2026 hasn't sat yet"
+            ? "from the Parliament of Victoria's official minutes. " + (data?.hasVotesSinceVic2026 == true
+                ? "Votes before the 28 November 2026 election are from the parliament elected in 2022"
+                : "These are votes of the parliament elected in 2022; none are recorded yet from the one elected in November 2026")
             : "from the NSW Parliament's Hansard"
         return "Every recorded vote in the Legislative Assembly and Legislative Council, \(source). Policy report cards like the federal ones aren't available for state parliaments: nobody tracks state votes by topic the way They Vote For You does federally."
     }
