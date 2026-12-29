@@ -74,11 +74,10 @@ python3 -I tools/fetch_tvfy.py   # ~370 requests, about 4 minutes
 python3 -I tools/build_data.py
 ```
 
-Each policy also shows **In the news** (up to 5 Guardian Australia headlines, links only, per the key's "links back to the Guardian" terms) and **In Parliament** (up to 6 short Hansard excerpts via OpenAustralia, max 2 per party, each linking to the full debate). Keys go in `tools/.guardian_key` and `tools/.oa_key` (git-ignored):
+Each policy also shows **In Parliament** (up to 6 short Hansard excerpts via OpenAustralia, max 2 per party, each linking to the full debate). The key goes in `tools/.oa_key` (git-ignored):
 
 ```bash
 python3 -I tools/fetch_oa.py         # ~280-560 requests, ~8 min
-python3 -I tools/fetch_guardian.py   # ~360 requests, ~7 min; free key allows 500/day
 ```
 
 Covers current federal MPs and senators only; provisional policies are skipped. A party's score is the average of its members' agreement scores (0–100), labelled with They Vote For You's wording ("voted consistently for", etc.).
