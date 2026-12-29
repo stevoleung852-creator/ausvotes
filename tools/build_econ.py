@@ -8,7 +8,8 @@
     tools/.venv/bin/python -I tools/build_econ.py [--fetch]
     python3 -I tools/build_econ.py --rba-only
 
---fetch downloads the latest files first (finds current ABS/ASIC links on their pages).
+--fetch downloads the latest files first (finds current ABS/ASIC links on their pages). A figure whose site is down keeps
+  its previous values in economy.json; the rest are still updated, and the exit code is 1.
 --rba-only re-checks just the RBA cash rate page and updates that part of the existing economy.json
   (one small request; no spreadsheets or openpyxl needed). Used by the 10-minute data job.
 Needs openpyxl (tools/.venv: python3 -m venv tools/.venv && tools/.venv/bin/pip install openpyxl).
@@ -82,21 +83,29 @@ def get(url):
         return r.read()
 
 
-def fetch():
-    RAW.mkdir(parents=True, exist_ok=True)
+def fetch_cash_rate():
     (RAW / "rba_cashrate.html").write_bytes(get("https://www.rba.gov.au/statistics/cash-rate/"))
+
+
+def fetch_migration():
     page = get("https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release").decode()
     m = re.search(r'href="([^"]*/310101\.xlsx)"', page)
     (RAW / "abs_310101.xlsx").write_bytes(get("https://www.abs.gov.au" + m.group(1)))
+
+
+def fetch_insolvencies():
     page = get("https://www.asic.gov.au/regulatory-resources/find-a-document/statistics/insolvency-statistics/").decode()
     m = re.search(r'href="(https://download\.asic\.gov\.au/[^"]*series-1-and-series-2[^"]*\.xlsx)"', page)
     (RAW / "asic_series1.xlsx").write_bytes(get(m.group(1)))
-    page = get("https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release").decode()
-    m = re.search(r'href="([^"]*/62020001\.xlsx)"', page)
-    (RAW / "abs_6202001.xlsx").write_bytes(get("https://www.abs.gov.au" + m.group(1)))
     hist = RAW / "asic_series1_hist.xlsx"  # frozen historical table (Jan 1999 - Jul 2022); fetch once
     if not hist.exists():
         hist.write_bytes(get("https://download.asic.gov.au/media/ayrfmlft/asic-insolvency-statistics-series-1-published-8-september-2022.xlsx"))
+
+
+def fetch_unemployment():
+    page = get("https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release").decode()
+    m = re.search(r'href="([^"]*/62020001\.xlsx)"', page)
+    (RAW / "abs_6202001.xlsx").write_bytes(get("https://www.abs.gov.au" + m.group(1)))
 
 
 def cash_rate():
@@ -274,14 +283,29 @@ def main():
     if "--rba-only" in sys.argv:
         rba_only()
         return
-    if "--fetch" in sys.argv:
-        fetch()
+    RAW.mkdir(parents=True, exist_ok=True)
+    old = json.loads(OUT.read_text()) if OUT.exists() else {}
+    kept = []
+
+    def section(name, download, build):
+        if "--fetch" not in sys.argv:
+            return build()
+        try:
+            download()
+            return build()
+        except Exception as e:  # noqa: BLE001
+            if name not in old:
+                raise
+            kept.append(name)
+            print(f"KEPT THE OLD {name}: {type(e).__name__} {e} {getattr(e, 'url', '') or ''}")
+            return old[name]
+
     doc = {
         "terms": [t for t in term_list() if t["end"] is None or t["end"] > START.isoformat()],
-        "cashRate": cash_rate(),
-        "unemployment": unemployment(),
-        "migration": migration(),
-        "insolvencies": insolvencies(),
+        "cashRate": section("cashRate", fetch_cash_rate, cash_rate),
+        "unemployment": section("unemployment", fetch_unemployment, unemployment),
+        "migration": section("migration", fetch_migration, migration),
+        "insolvencies": section("insolvencies", fetch_insolvencies, insolvencies),
         # When these figures were last downloaded, in Melbourne time (shown on each card in the app).
         "built": datetime.now(ZoneInfo("Australia/Melbourne")).isoformat(timespec="seconds"),
         "sources": {
@@ -291,8 +315,9 @@ def main():
             "insolvencies": "ASIC Insolvency Statistics Series 1 (historical table Sept 2022 and current release)",
         },
     }
-    if OUT.exists():   # sections added by the other builders (indicators, breakdowns, spendingCompare...): keep them
-        old = json.loads(OUT.read_text())
+    if kept:     # don't call old figures freshly downloaded
+        doc["built"] = old["built"]
+    if old:      # sections added by the other builders (indicators, breakdowns, spendingCompare...): keep them
         for k, v in old.items():
             if k != "stateFacts":
                 doc.setdefault(k, v)
@@ -306,6 +331,8 @@ def main():
     for pm in ("Howard", "Rudd", "Gillard", "Abbott", "Turnbull", "Morrison", "Albanese"):
         mv = [m for m in cr["moves"] if m["pm"] == pm]
         print(f"  {pm}: up {sum(1 for m in mv if m['change'] > 0)}, down {sum(1 for m in mv if m['change'] < 0)}")
+    if kept:
+        sys.exit(f"Kept the previous figures for: {', '.join(kept)}")
 
 
 if __name__ == "__main__":

@@ -168,7 +168,9 @@ def main():
         run("fetch_oa.py")        # reads OA_KEY env var or tools/.oa_key
     if "--fetch-econ" in args:
         print("running build_econ.py --fetch…", flush=True)  # needs openpyxl in this Python
-        subprocess.run([sys.executable, "-I", "-W", "ignore", str(ROOT / "tools" / "build_econ.py"), "--fetch"], check=True)
+        r = subprocess.run([sys.executable, "-I", "-W", "ignore", str(ROOT / "tools" / "build_econ.py"), "--fetch"])
+        if r.returncode:   # one site being down mustn't stop everything else from being saved and published
+            print("::warning::build_econ.py: an RBA, ABS or ASIC site failed; keeping its previous figures", flush=True)
         # Inflation, wages, housing, jobs, GDP, budget, dollar, trade: keep going if a source is down.
         r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_indicators.py"), "--fetch"])
         if r.returncode:
@@ -188,7 +190,9 @@ def main():
             print("build_spending.py failed; keeping the previous spending figures")
     if "--fetch-rba" in args and "--fetch-econ" not in args:
         print("running build_econ.py --rba-only…", flush=True)
-        subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_econ.py"), "--rba-only"], check=True)
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "build_econ.py"), "--rba-only"])
+        if r.returncode:
+            print("::warning::build_econ.py: the RBA page failed; keeping the previous cash rate", flush=True)
     if nsw_counting():
         # The NSW count fetches itself while it's on (no workflow variable to remember). Nice to have:
         # if the NSWEC is unreachable, keep the pages from the last run.
